@@ -1,0 +1,201 @@
+{
+ "id": "psir-justice-rawls",
+ "topic": "p1a3",
+ "gs": "Paper I",
+ "subject": "Political theory",
+ "title": "Justice: Rawls and his critics",
+ "summary": "The original position, two principles, and the libertarian, communitarian, feminist and capability replies.",
+ "intro": "John Rawls asked a simple question: what rules would free and equal people choose if they did not know their own place in society? A Theory of Justice (1971) revived political philosophy, and most later theories of justice are arguments with it.",
+ "sections": [
+  {
+   "h": "The idea before Rawls",
+   "points": [
+    {
+     "b": "Plato",
+     "t": "Justice as each part of the soul and the city doing its own work."
+    },
+    {
+     "b": "Aristotle",
+     "t": "Distributive justice gives by merit; corrective justice repairs wrongs. Treat equals equally and unequals unequally."
+    },
+    {
+     "b": "Utilitarians",
+     "t": "The greatest happiness of the greatest number. Rawls objects that this can sacrifice a few for the gain of many."
+    }
+   ]
+  },
+  {
+   "h": "Rawls: justice as fairness",
+   "points": [
+    {
+     "b": "Original position",
+     "t": "A thought experiment in the social contract tradition of Locke, Rousseau and Kant."
+    },
+    {
+     "b": "Veil of ignorance",
+     "t": "The parties do not know their class, talents, religion or idea of the good life, so they choose fairly."
+    },
+    {
+     "b": "Primary goods",
+     "t": "Rights, liberties, opportunities, income, wealth and the social bases of self-respect: things every person needs whatever their plans."
+    },
+    {
+     "b": "First principle",
+     "t": "Equal basic liberties for all."
+    },
+    {
+     "b": "Second principle",
+     "t": "Inequalities must be attached to positions open to all under fair equality of opportunity, and must give the greatest benefit to the least advantaged (the difference principle)."
+    },
+    {
+     "b": "Order of priority",
+     "t": "Liberty comes first, then fair opportunity, then the difference principle."
+    },
+    {
+     "b": "Basis",
+     "t": "Talents are morally arbitrary. Nobody deserves a better start in life, so the gains should be shared."
+    }
+   ]
+  },
+  {
+   "h": "Later Rawls",
+   "points": [
+    {
+     "b": "Political Liberalism, 1993",
+     "t": "People who hold different moral doctrines can agree on political principles through an overlapping consensus."
+    },
+    {
+     "b": "The Law of Peoples, 1999",
+     "t": "Extends the idea to relations between peoples, but does not apply the difference principle globally. Charles Beitz and Thomas Pogge criticise this."
+    }
+   ]
+  },
+  {
+   "h": "The debate in one table",
+   "table": {
+    "head": [
+     "Critic",
+     "Work",
+     "Main objection"
+    ],
+    "rows": [
+     [
+      "Robert Nozick (libertarian)",
+      "Anarchy, State, and Utopia, 1974",
+      "Justice depends on how holdings arose: just acquisition, transfer and rectification. Redistribution violates self-ownership."
+     ],
+     [
+      "Michael Sandel (communitarian)",
+      "Liberalism and the Limits of Justice, 1982",
+      "The \"unencumbered self\" does not exist; community shapes identity."
+     ],
+     [
+      "Alasdair MacIntyre (communitarian)",
+      "After Virtue, 1981",
+      "Justice makes sense only within a shared tradition."
+     ],
+     [
+      "Michael Walzer (communitarian)",
+      "Spheres of Justice, 1983",
+      "Different goods need different principles; no single good should dominate the others (\"complex equality\")."
+     ],
+     [
+      "Susan Moller Okin (feminist)",
+      "Justice, Gender, and the Family, 1989",
+      "Rawls neglects justice inside the family."
+     ],
+     [
+      "G.A. Cohen (socialist)",
+      "Rescuing Justice and Equality, 2008",
+      "A just society needs an egalitarian ethos, not only just rules."
+     ],
+     [
+      "Amartya Sen",
+      "The Idea of Justice, 2009",
+      "Compare real lives (nyaya) in place of designing perfect institutions (niti)."
+     ],
+     [
+      "Martha Nussbaum",
+      "Frontiers of Justice, 2006",
+      "Contract theory leaves out disability, nationality and other species."
+     ]
+    ]
+   }
+  },
+  {
+   "h": "What communitarians get right and wrong",
+   "points": [
+    {
+     "b": "Right",
+     "t": "People reason from within languages, families and traditions. A purely neutral state is hard to find."
+    },
+    {
+     "b": "Wrong",
+     "t": "Communities can be unjust to women, Dalits and minorities. If the community decides justice, who protects the dissenter?"
+    },
+    {
+     "b": "Common ground",
+     "t": "Will Kymlicka shows that a liberal can value culture as the context in which individuals choose."
+    }
+   ]
+  },
+  {
+   "h": "Indian links",
+   "points": [
+    {
+     "b": "B.R. Ambedkar",
+     "t": "Justice as liberty, equality and fraternity together. Annihilation of Caste shows why an appeal to community alone is not enough."
+    },
+    {
+     "b": "Constitution",
+     "t": "Equal liberties in Part III, fair opportunity in Article 16, and concern for the least advantaged in Articles 38, 39 and 46 can be read alongside Rawls."
+    },
+    {
+     "b": "Caution",
+     "t": "The Constitution predates Rawls. Say \"parallel\", not \"influence\"."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  "Do not write that Rawls supports equal incomes. He allows inequality that improves the position of the worst off.",
+  "The communitarian critique is mainly about the self and community. Nozick's critique is about property and liberty; keep them apart.",
+  "Name a book and one precise idea for each thinker instead of listing names."
+ ],
+ "q": {
+  "text": "Examine the communitarian critique of Rawls's theory of justice.",
+  "marks": 15,
+  "frame": [
+   "Introduction: Rawls's aim and the original position in two lines.",
+   "Critique 1, the self: Sandel's unencumbered self, Taylor on atomism.",
+   "Critique 2, the good: MacIntyre and Walzer on shared meanings.",
+   "Rawls's reply: political, not metaphysical; overlapping consensus.",
+   "Evaluation: Ambedkar and Okin show the danger of leaving justice to the community.",
+   "Conclusion: the debate made liberalism more aware of culture without giving up individual rights."
+  ]
+ },
+ "sources": [
+  {
+   "t": "UPSC Civil Services Examination 2026 notice (syllabus)",
+   "u": "https://www.upsc.gov.in/uploads/2026/05/Civil-Services-Preliminary-Examination-2026-Notice-E.pdf"
+  },
+  {
+   "t": "John Rawls, A Theory of Justice, 1971; Political Liberalism, 1993",
+   "u": ""
+  },
+  {
+   "t": "Will Kymlicka, Contemporary Political Philosophy",
+   "u": ""
+  },
+  {
+   "t": "Amartya Sen, The Idea of Justice, 2009",
+   "u": ""
+  },
+  {
+   "t": "Stanford Encyclopedia of Philosophy: John Rawls",
+   "u": "https://plato.stanford.edu/entries/rawls/"
+  }
+ ],
+ "opt": "psir",
+ "updated": "2026-12-23"
+}

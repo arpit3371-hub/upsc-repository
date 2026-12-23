@@ -1,0 +1,210 @@
+{
+ "id": "psir-nuclear-question",
+ "topic": "p2b7",
+ "gs": "Paper II",
+ "subject": "India and the world",
+ "title": "India and the nuclear question",
+ "summary": "From disarmament advocate to responsible nuclear power: phases, doctrine, debates and recent change.",
+ "intro": "India argued for disarmament, refused the Non-Proliferation Treaty, tested in 1974 and 1998, and was then accepted into civil nuclear trade without signing the treaty. The main theme is one of changing means with a steady claim to autonomy.",
+ "sections": [
+  {
+   "h": "Phases",
+   "table": {
+    "head": [
+     "Period",
+     "Policy",
+     "Key events"
+    ],
+    "rows": [
+     [
+      "1947 to 1964",
+      "Peaceful use and disarmament",
+      "Atomic Energy Commission 1948; Nehru's call for a test \"standstill\" 1954; Partial Test Ban Treaty 1963"
+     ],
+     [
+      "1964 to 1974",
+      "Option kept open",
+      "China's test 1964; refusal of the NPT 1968; Pokhran test, 18 May 1974"
+     ],
+     [
+      "1974 to 1998",
+      "Ambiguity",
+      "Rajiv Gandhi Action Plan 1988; opposition to NPT extension 1995 and CTBT 1996"
+     ],
+     [
+      "1998 to 2005",
+      "Declared nuclear power",
+      "Tests of 11 and 13 May 1998; doctrine made public on 4 January 2003"
+     ],
+     [
+      "Since 2005",
+      "Accommodation",
+      "India-US joint statement 2005; NSG waiver, September 2008; membership of three export control regimes"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Why India refused the NPT",
+   "points": [
+    {
+     "b": "Unequal",
+     "t": "It recognises as nuclear powers only those that tested before 1 January 1967."
+    },
+    {
+     "b": "One-sided duties",
+     "t": "Strict limits on the rest, with weak disarmament duties for the five."
+    },
+    {
+     "b": "Security",
+     "t": "It gave no answer to China's bomb or to China-Pakistan cooperation."
+    },
+    {
+     "b": "Phrase to quote",
+     "t": "Jaswant Singh called the order \"nuclear apartheid\" (Foreign Affairs, 1998)."
+    }
+   ]
+  },
+  {
+   "h": "Nuclear doctrine",
+   "points": [
+    {
+     "b": "Credible minimum deterrent",
+     "t": "Enough to deter, not to match others weapon for weapon."
+    },
+    {
+     "b": "No first use",
+     "t": "Retaliation only after a nuclear attack on India or on Indian forces anywhere."
+    },
+    {
+     "b": "Massive retaliation",
+     "t": "Meant to cause unacceptable damage."
+    },
+    {
+     "b": "Exception",
+     "t": "India keeps the option of nuclear retaliation against a major biological or chemical attack."
+    },
+    {
+     "b": "Civilian control",
+     "t": "The Political Council of the Nuclear Command Authority is chaired by the Prime Minister."
+    },
+    {
+     "b": "Non-nuclear States",
+     "t": "No use against them."
+    }
+   ]
+  },
+  {
+   "h": "Scholars and positions",
+   "points": [
+    {
+     "b": "K. Subrahmanyam",
+     "t": "Deterrence was necessary, and restraint would give it legitimacy."
+    },
+    {
+     "b": "C. Raja Mohan",
+     "t": "Crossing the Rubicon (2003): 1998 opened the way to realism and to a new relation with the USA."
+    },
+    {
+     "b": "George Perkovich",
+     "t": "India's Nuclear Bomb (1999): domestic politics, scientists and status mattered as much as threats."
+    },
+    {
+     "b": "Bharat Karnad",
+     "t": "The policy is too cautious; India needs a larger and tested arsenal."
+    },
+    {
+     "b": "Praful Bidwai and Achin Vanaik",
+     "t": "Weapons lower security and betray India's moral position."
+    },
+    {
+     "b": "Waltz and Sagan",
+     "t": "Their debate: does the spread of weapons bring stability or accidents?"
+    }
+   ]
+  },
+  {
+   "h": "Civil nuclear cooperation",
+   "points": [
+    {
+     "b": "The bargain",
+     "t": "India separated civil and military facilities, accepted IAEA safeguards on civil ones and kept a voluntary moratorium on tests."
+    },
+    {
+     "b": "What it gained",
+     "t": "Access to uranium and reactors while staying outside the NPT."
+    },
+    {
+     "b": "Regimes",
+     "t": "MTCR (2016), Wassenaar Arrangement (2017), Australia Group (2018). NSG membership is still blocked, chiefly by China."
+    },
+    {
+     "b": "SHANTI Act, 2025",
+     "t": "Replaced the Atomic Energy Act, 1962 and the Civil Liability for Nuclear Damage Act, 2010, and opened civil nuclear power to private Indian companies. The stated goal is 100 GW by 2047."
+    }
+   ]
+  },
+  {
+   "h": "Current challenges",
+   "points": [
+    {
+     "b": "Two fronts",
+     "t": "China's growing arsenal and Pakistan's tactical weapons and refusal of no first use."
+    },
+    {
+     "b": "No first use debate",
+     "t": "Some want ambiguity. Others say the pledge keeps weapons at low alert and wins trust at no real cost."
+    },
+    {
+     "b": "Arms control in decline",
+     "t": "New START expired on 5 February 2026 without a replacement."
+    },
+    {
+     "b": "Technology",
+     "t": "Missile defence, hypersonic weapons and cyber risks to command systems."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  "India has signed neither the NPT nor the CTBT, but it signed the Partial Test Ban Treaty of 1963.",
+  "The 1974 test was described as a \"peaceful nuclear explosion\".",
+  "The NSG waiver of 2008 is not NSG membership."
+ ],
+ "q": {
+  "text": "India's nuclear policy shows change in means and continuity in purpose. Examine.",
+  "marks": 15,
+  "frame": [
+   "Introduction: from Nehru's standstill proposal to a declared doctrine.",
+   "Change: open option, ambiguity, tests, civil nuclear agreement.",
+   "Continuity: strategic autonomy, opposition to discrimination, support for universal disarmament.",
+   "Perspectives: Perkovich, Raja Mohan, Karnad, Bidwai and Vanaik.",
+   "Present: two-front challenge, NFU debate, SHANTI Act.",
+   "Conclusion: restraint has been an asset; review the doctrine without giving up its logic."
+  ]
+ },
+ "sources": [
+  {
+   "t": "UPSC Civil Services Examination 2026 notice (syllabus)",
+   "u": "https://www.upsc.gov.in/uploads/2026/05/Civil-Services-Preliminary-Examination-2026-Notice-E.pdf"
+  },
+  {
+   "t": "Ministry of External Affairs",
+   "u": "https://www.mea.gov.in/"
+  },
+  {
+   "t": "PIB backgrounder on the SHANTI Act, 2025",
+   "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=2206598"
+  },
+  {
+   "t": "Arms Control Association on the end of New START",
+   "u": "https://www.armscontrol.org/act/2026-03/news/new-start-expires-us-urges-modernized-treaty"
+  },
+  {
+   "t": "ORF, India and Non-Proliferation Export Control Regimes",
+   "u": "https://orfonline.org/research/india-and-non-proliferation-export-control-regimes"
+  }
+ ],
+ "opt": "psir",
+ "updated": "2026-12-23"
+}

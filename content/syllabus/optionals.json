@@ -1,0 +1,242 @@
+[
+ {
+  "id": "agriculture",
+  "name": "Agriculture",
+  "lit": false
+ },
+ {
+  "id": "animal-husbandry-and-veterinary-science",
+  "name": "Animal Husbandry and Veterinary Science",
+  "lit": false
+ },
+ {
+  "id": "anthropology",
+  "name": "Anthropology",
+  "lit": false
+ },
+ {
+  "id": "botany",
+  "name": "Botany",
+  "lit": false
+ },
+ {
+  "id": "chemistry",
+  "name": "Chemistry",
+  "lit": false
+ },
+ {
+  "id": "civil-engineering",
+  "name": "Civil Engineering",
+  "lit": false
+ },
+ {
+  "id": "commerce-and-accountancy",
+  "name": "Commerce and Accountancy",
+  "lit": false
+ },
+ {
+  "id": "economics",
+  "name": "Economics",
+  "lit": false
+ },
+ {
+  "id": "electrical-engineering",
+  "name": "Electrical Engineering",
+  "lit": false
+ },
+ {
+  "id": "geography",
+  "name": "Geography",
+  "lit": false
+ },
+ {
+  "id": "geology",
+  "name": "Geology",
+  "lit": false
+ },
+ {
+  "id": "history",
+  "name": "History",
+  "lit": false
+ },
+ {
+  "id": "law",
+  "name": "Law",
+  "lit": false
+ },
+ {
+  "id": "management",
+  "name": "Management",
+  "lit": false
+ },
+ {
+  "id": "mathematics",
+  "name": "Mathematics",
+  "lit": false
+ },
+ {
+  "id": "mechanical-engineering",
+  "name": "Mechanical Engineering",
+  "lit": false
+ },
+ {
+  "id": "medical-science",
+  "name": "Medical Science",
+  "lit": false
+ },
+ {
+  "id": "philosophy",
+  "name": "Philosophy",
+  "lit": false
+ },
+ {
+  "id": "physics",
+  "name": "Physics",
+  "lit": false
+ },
+ {
+  "id": "psir",
+  "name": "Political Science and International Relations",
+  "lit": false
+ },
+ {
+  "id": "psychology",
+  "name": "Psychology",
+  "lit": false
+ },
+ {
+  "id": "public-administration",
+  "name": "Public Administration",
+  "lit": false
+ },
+ {
+  "id": "sociology",
+  "name": "Sociology",
+  "lit": false
+ },
+ {
+  "id": "statistics",
+  "name": "Statistics",
+  "lit": false
+ },
+ {
+  "id": "zoology",
+  "name": "Zoology",
+  "lit": false
+ },
+ {
+  "id": "assamese-literature",
+  "name": "Assamese Literature",
+  "lit": true
+ },
+ {
+  "id": "bengali-literature",
+  "name": "Bengali Literature",
+  "lit": true
+ },
+ {
+  "id": "bodo-literature",
+  "name": "Bodo Literature",
+  "lit": true
+ },
+ {
+  "id": "dogri-literature",
+  "name": "Dogri Literature",
+  "lit": true
+ },
+ {
+  "id": "english-literature",
+  "name": "English Literature",
+  "lit": true
+ },
+ {
+  "id": "gujarati-literature",
+  "name": "Gujarati Literature",
+  "lit": true
+ },
+ {
+  "id": "hindi-literature",
+  "name": "Hindi Literature",
+  "lit": true
+ },
+ {
+  "id": "kannada-literature",
+  "name": "Kannada Literature",
+  "lit": true
+ },
+ {
+  "id": "kashmiri-literature",
+  "name": "Kashmiri Literature",
+  "lit": true
+ },
+ {
+  "id": "konkani-literature",
+  "name": "Konkani Literature",
+  "lit": true
+ },
+ {
+  "id": "maithili-literature",
+  "name": "Maithili Literature",
+  "lit": true
+ },
+ {
+  "id": "malayalam-literature",
+  "name": "Malayalam Literature",
+  "lit": true
+ },
+ {
+  "id": "manipuri-literature",
+  "name": "Manipuri Literature",
+  "lit": true
+ },
+ {
+  "id": "marathi-literature",
+  "name": "Marathi Literature",
+  "lit": true
+ },
+ {
+  "id": "nepali-literature",
+  "name": "Nepali Literature",
+  "lit": true
+ },
+ {
+  "id": "odia-literature",
+  "name": "Odia Literature",
+  "lit": true
+ },
+ {
+  "id": "punjabi-literature",
+  "name": "Punjabi Literature",
+  "lit": true
+ },
+ {
+  "id": "sanskrit-literature",
+  "name": "Sanskrit Literature",
+  "lit": true
+ },
+ {
+  "id": "santhali-literature",
+  "name": "Santhali Literature",
+  "lit": true
+ },
+ {
+  "id": "sindhi-literature",
+  "name": "Sindhi Literature",
+  "lit": true
+ },
+ {
+  "id": "tamil-literature",
+  "name": "Tamil Literature",
+  "lit": true
+ },
+ {
+  "id": "telugu-literature",
+  "name": "Telugu Literature",
+  "lit": true
+ },
+ {
+  "id": "urdu-literature",
+  "name": "Urdu Literature",
+  "lit": true
+ }
+]

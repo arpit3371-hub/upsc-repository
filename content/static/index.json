@@ -62,5 +62,41 @@
   "subject": "Ethics",
   "title": "Emotional intelligence in administration",
   "summary": "Models, uses, limits and a method for case studies."
+ },
+ {
+  "id": "psir-justice-rawls",
+  "opt": "psir",
+  "topic": "p1a3",
+  "gs": "Paper I",
+  "subject": "Political theory",
+  "title": "Justice: Rawls and his critics",
+  "summary": "The original position, two principles, and the libertarian, communitarian, feminist and capability replies."
+ },
+ {
+  "id": "psir-federalism",
+  "opt": "psir",
+  "topic": "p1b7",
+  "gs": "Paper I",
+  "subject": "Indian government and politics",
+  "title": "Federalism in India",
+  "summary": "Design, scholars, four phases, commissions and present disputes."
+ },
+ {
+  "id": "psir-ir-approaches",
+  "opt": "psir",
+  "topic": "p2a5",
+  "gs": "Paper II",
+  "subject": "International relations",
+  "title": "Approaches to international relations",
+  "summary": "Idealist, Realist, Marxist, Functionalist and Systems theory, with newer approaches and a common test case."
+ },
+ {
+  "id": "psir-nuclear-question",
+  "opt": "psir",
+  "topic": "p2b7",
+  "gs": "Paper II",
+  "subject": "India and the world",
+  "title": "India and the nuclear question",
+  "summary": "From disarmament advocate to responsible nuclear power: phases, doctrine, debates and recent change."
  }
 ]

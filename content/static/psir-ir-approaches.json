@@ -1,0 +1,214 @@
+{
+ "id": "psir-ir-approaches",
+ "topic": "p2a5",
+ "gs": "Paper II",
+ "subject": "International relations",
+ "title": "Approaches to international relations",
+ "summary": "Idealist, Realist, Marxist, Functionalist and Systems theory, with newer approaches and a common test case.",
+ "intro": "Theories of international relations are like lenses. Each brings some facts into focus and leaves others blurred. A strong answer explains a theory, applies it to an event and then says what it misses.",
+ "sections": [
+  {
+   "h": "Five approaches in the syllabus",
+   "table": {
+    "head": [
+     "Approach",
+     "Main thinkers",
+     "Central claim"
+    ],
+    "rows": [
+     [
+      "Idealist",
+      "Immanuel Kant, Woodrow Wilson, Norman Angell",
+      "Law, democracy, trade and institutions can reduce war"
+     ],
+     [
+      "Realist",
+      "Thucydides, Hans Morgenthau, Kenneth Waltz",
+      "States seek power or security in an anarchic world"
+     ],
+     [
+      "Marxist",
+      "Lenin, Andre Gunder Frank, Immanuel Wallerstein",
+      "Capitalism and class shape world politics"
+     ],
+     [
+      "Functionalist",
+      "David Mitrany, Ernst Haas",
+      "Cooperation in technical fields can grow into peace"
+     ],
+     [
+      "Systems",
+      "Morton Kaplan",
+      "The structure of the system explains patterns of behaviour"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Realism in detail",
+   "points": [
+    {
+     "b": "Classical",
+     "t": "Morgenthau, Politics Among Nations (1948): politics has its roots in human nature, and national interest is defined in terms of power."
+    },
+    {
+     "b": "E.H. Carr",
+     "t": "The Twenty Years' Crisis (1939) attacked utopian hopes between the wars, yet warned that pure realism offers no goal."
+    },
+    {
+     "b": "Structural",
+     "t": "Waltz, Theory of International Politics (1979): anarchy and the distribution of capabilities, not human nature, explain behaviour."
+    },
+    {
+     "b": "Defensive and offensive",
+     "t": "Waltz's states seek enough security. For John Mearsheimer (2001) great powers seek as much power as they can."
+    },
+    {
+     "b": "Limits",
+     "t": "It struggles with peaceful change, such as the end of the Cold War, and with non-state actors."
+    }
+   ]
+  },
+  {
+   "h": "Idealism and its heirs",
+   "points": [
+    {
+     "b": "Roots",
+     "t": "Kant's Perpetual Peace (1795) and Wilson's Fourteen Points (1918)."
+    },
+    {
+     "b": "Interwar failure",
+     "t": "The League of Nations could not stop aggression in Manchuria and Abyssinia."
+    },
+    {
+     "b": "Neoliberal institutionalism",
+     "t": "Robert Keohane and Joseph Nye: complex interdependence, 1977. Institutions lower the cost of cooperation even under anarchy."
+    }
+   ]
+  },
+  {
+   "h": "Marxist approaches",
+   "points": [
+    {
+     "b": "Lenin",
+     "t": "Imperialism is the highest stage of capitalism; rivalry for markets leads to war."
+    },
+    {
+     "b": "Dependency",
+     "t": "Gunder Frank: the \"development of underdevelopment\" in the periphery."
+    },
+    {
+     "b": "World-systems",
+     "t": "Wallerstein: core, semi-periphery and periphery in one capitalist world economy."
+    },
+    {
+     "b": "Robert Cox",
+     "t": "\"Theory is always for someone and for some purpose\" (1981). He used Gramsci's hegemony to explain world order."
+    }
+   ]
+  },
+  {
+   "h": "Functionalist and systems theory",
+   "points": [
+    {
+     "b": "Mitrany",
+     "t": "A Working Peace System (1943): form follows function, so begin with practical needs."
+    },
+    {
+     "b": "Haas",
+     "t": "Neo-functionalism: integration in one sector creates pressure in others, called spillover. Europe is the main case."
+    },
+    {
+     "b": "Limit",
+     "t": "National politics can stop spillover, as Brexit showed."
+    },
+    {
+     "b": "Kaplan",
+     "t": "System and Process in International Politics (1957) set out six models, including balance of power and loose bipolar."
+    },
+    {
+     "b": "Limit of systems theory",
+     "t": "It is abstract and says little about how systems change."
+    }
+   ]
+  },
+  {
+   "h": "Beyond the syllabus, to add value",
+   "points": [
+    {
+     "b": "Constructivism",
+     "t": "Alexander Wendt: \"Anarchy is what states make of it\" (1992). Ideas and identity matter."
+    },
+    {
+     "b": "Feminism",
+     "t": "J. Ann Tickner and Cynthia Enloe ask whose security is counted."
+    },
+    {
+     "b": "Global South",
+     "t": "Amitav Acharya calls for a \"Global IR\" that draws on non-Western history. Kautilya's mandala theory is one Indian source."
+    }
+   ]
+  },
+  {
+   "h": "One event, many lenses: the war in Ukraine",
+   "points": [
+    {
+     "b": "Realist",
+     "t": "A contest over spheres of influence and security."
+    },
+    {
+     "b": "Liberal",
+     "t": "A breach of the UN Charter that tests institutions and sanctions."
+    },
+    {
+     "b": "Marxist",
+     "t": "Rivalry within the capitalist world economy, with energy and arms interests."
+    },
+    {
+     "b": "Constructivist",
+     "t": "A clash of identities and histories."
+    },
+    {
+     "b": "Lesson",
+     "t": "No single lens is enough, but each asks a question the others miss."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  "Idealism is not a synonym for liberalism in all its forms. It is best used for the interwar school.",
+  "Waltz does not base his theory on human nature. That is Morgenthau.",
+  "\"Anarchy\" means absence of a central authority, not chaos."
+ ],
+ "q": {
+  "text": "Compare the Realist and Marxist approaches to the study of international relations. Which explains the present world order better?",
+  "marks": 15,
+  "frame": [
+   "Introduction: both reject idealist hopes, for different reasons.",
+   "Compare: unit of analysis, source of conflict, role of the economy, possibility of change.",
+   "Apply: US-China rivalry through security and through supply chains and technology.",
+   "Limits: Realism neglects the economy; Marxism understates security and nationalism.",
+   "Conclusion: a combined view, with your own reasoned preference."
+  ]
+ },
+ "sources": [
+  {
+   "t": "UPSC Civil Services Examination 2026 notice (syllabus)",
+   "u": "https://www.upsc.gov.in/uploads/2026/05/Civil-Services-Preliminary-Examination-2026-Notice-E.pdf"
+  },
+  {
+   "t": "John Baylis, Steve Smith and Patricia Owens, The Globalization of World Politics",
+   "u": ""
+  },
+  {
+   "t": "Hans Morgenthau, Politics Among Nations, 1948",
+   "u": ""
+  },
+  {
+   "t": "Kenneth Waltz, Theory of International Politics, 1979",
+   "u": ""
+  }
+ ],
+ "opt": "psir",
+ "updated": "2026-12-23"
+}

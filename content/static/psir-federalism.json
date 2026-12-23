@@ -1,0 +1,207 @@
+{
+ "id": "psir-federalism",
+ "topic": "p1b7",
+ "gs": "Paper I",
+ "subject": "Indian government and politics",
+ "title": "Federalism in India",
+ "summary": "Design, scholars, four phases, commissions and present disputes.",
+ "intro": "India is called a Union of States in Article 1. Its federation was designed to hold a diverse country together, and in practice it has moved with the party system: centralised when one party dominates, bargaining when many share power.",
+ "sections": [
+  {
+   "h": "How scholars describe it",
+   "table": {
+    "head": [
+     "Scholar",
+     "Description",
+     "Reason"
+    ],
+    "rows": [
+     [
+      "K.C. Wheare",
+      "Quasi-federal",
+      "Strong Centre with subsidiary federal features"
+     ],
+     [
+      "Granville Austin",
+      "Cooperative federalism",
+      "Centre and States depend on each other"
+     ],
+     [
+      "W.H. Morris-Jones",
+      "Bargaining federalism",
+      "Results come from negotiation, even hard bargaining"
+     ],
+     [
+      "Ivor Jennings",
+      "A federation with a strong centralising tendency",
+      "Emergency and residuary powers"
+     ],
+     [
+      "Alfred Stepan",
+      "\"Holding together\" federation",
+      "Power was devolved to keep one polity united, unlike the \"coming together\" of the USA"
+     ],
+     [
+      "Stepan, Linz and Yadav",
+      "State-nation",
+      "Many cultural identities within one political loyalty"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Constitutional design",
+   "points": [
+    {
+     "b": "Legislative",
+     "t": "Three lists in the Seventh Schedule; residuary power with the Union (Article 248)."
+    },
+    {
+     "b": "Administrative",
+     "t": "Articles 256 and 257 on directions, all-India services, and Governors appointed by the Union."
+    },
+    {
+     "b": "Financial",
+     "t": "Article 280 Finance Commission, Article 282 grants, Article 279A GST Council."
+    },
+    {
+     "b": "Emergency",
+     "t": "Articles 352, 356 and 360 can turn the system nearly unitary."
+    },
+    {
+     "b": "Asymmetry",
+     "t": "Articles 371 to 371J and the Fifth and Sixth Schedules give special arrangements."
+    },
+    {
+     "b": "Meeting places",
+     "t": "Inter-State Council (Article 263), Zonal Councils, GST Council."
+    }
+   ]
+  },
+  {
+   "h": "Four phases",
+   "points": [
+    {
+     "b": "1950 to 1967",
+     "t": "One-party dominance, which Rajni Kothari called the \"Congress system\". Disputes were settled inside the party."
+    },
+    {
+     "b": "1967 to 1989",
+     "t": "Confrontation. Frequent use of Article 356 and demands for autonomy: Rajamannar Committee 1971, Anandpur Sahib Resolution 1973, West Bengal memorandum 1977."
+    },
+    {
+     "b": "1989 to 2014",
+     "t": "Coalitions gave regional parties a voice in Delhi. S.R. Bommai (1994) limited the misuse of Article 356."
+    },
+    {
+     "b": "Since 2014",
+     "t": "One-party dominance at the Centre again, along with GST, the end of the Planning Commission and sharper disputes over Governors and funds."
+    }
+   ]
+  },
+  {
+   "h": "Integration and regional aspirations",
+   "points": [
+    {
+     "b": "Linguistic States",
+     "t": "The States Reorganisation Act, 1956 followed the Fazl Ali Commission. Many feared division; recognition mostly strengthened unity."
+    },
+    {
+     "b": "Sub-regional demands",
+     "t": "Jharkhand, Chhattisgarh and Uttarakhand (2000) and Telangana (2014) grew from development and identity together."
+    },
+    {
+     "b": "Autonomy and conflict",
+     "t": "Punjab, the North-East and Jammu and Kashmir show that delay and distrust turn demands into conflict."
+    },
+    {
+     "b": "Water disputes",
+     "t": "Article 262 and the 1956 Act provide tribunals, but awards are slow and hard to enforce, as with the Cauvery and the Ravi-Beas."
+    }
+   ]
+  },
+  {
+   "h": "Commissions and cases",
+   "points": [
+    {
+     "b": "Sarkaria Commission, 1988",
+     "t": "Article 356 only as a last resort; a permanent Inter-State Council."
+    },
+    {
+     "b": "Punchhi Commission, 2010",
+     "t": "Localised emergency provisions; a fixed tenure for Governors."
+    },
+    {
+     "b": "S.R. Bommai, 1994",
+     "t": "Federalism is part of the basic structure; the majority must be tested on the floor of the House."
+    },
+    {
+     "b": "Mohit Minerals, 2022",
+     "t": "GST Council recommendations have persuasive value and do not bind Parliament or the States."
+    },
+    {
+     "b": "Presidential Reference opinion, 20 November 2025",
+     "t": "Courts cannot fix timelines for Governors or the President on Bills, or treat Bills as assented to, though prolonged unexplained delay may invite limited review."
+    }
+   ]
+  },
+  {
+   "h": "Two readings of the present",
+   "points": [
+    {
+     "b": "Centralisation thesis",
+     "t": "Cesses outside the shared pool, central schemes and the role of Governors narrow State autonomy."
+    },
+    {
+     "b": "Cooperation thesis",
+     "t": "GST pools sovereignty, and Finance Commission transfers and competition among States give new room."
+    },
+    {
+     "b": "Synthesis",
+     "t": "The issue is less the text than the working. Regular Inter-State Council meetings and agreed conventions for Governors would build trust."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  "Do not stop at \"quasi-federal\". Wheare is the start of the debate, not its conclusion.",
+  "Link each phase to the party system; this is what separates an optional answer from a GS answer.",
+  "Bommai did not abolish Article 356. It made its use open to judicial review."
+ ],
+ "q": {
+  "text": "The nature of Indian federalism has depended more on the party system than on the constitutional text. Discuss.",
+  "marks": 20,
+  "frame": [
+   "Introduction: Article 1 and the \"holding together\" design.",
+   "Theory: Wheare, Austin, Morris-Jones, Stepan.",
+   "Evidence: the four phases, with Article 356 as the measure.",
+   "Counterpoint: text and courts also matter, as in Bommai, the 101st Amendment and Finance Commissions.",
+   "Present: dominance, GST, Governors, delimitation debate.",
+   "Conclusion: strong institutions for consultation can make federalism less dependent on electoral change."
+  ]
+ },
+ "sources": [
+  {
+   "t": "UPSC Civil Services Examination 2026 notice (syllabus)",
+   "u": "https://www.upsc.gov.in/uploads/2026/05/Civil-Services-Preliminary-Examination-2026-Notice-E.pdf"
+  },
+  {
+   "t": "The Constitution of India, legislative.gov.in",
+   "u": "https://legislative.gov.in/constitution-of-india/"
+  },
+  {
+   "t": "Supreme Court opinion in the Presidential Reference, 20 November 2025",
+   "u": "https://api.sci.gov.in/supremecourt/2025/39157/39157_2025_1_1501_66169_Judgement_20-Nov-2025.pdf"
+  },
+  {
+   "t": "M.P. Singh and Rekha Saxena, Indian Politics",
+   "u": ""
+  },
+  {
+   "t": "Alfred Stepan, Federalism and Democracy: Beyond the U.S. Model, 1999",
+   "u": ""
+  }
+ ],
+ "opt": "psir",
+ "updated": "2026-12-23"
+}

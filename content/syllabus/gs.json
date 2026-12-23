@@ -1,0 +1,480 @@
+[
+ {
+  "id": "GS1",
+  "title": "Mains, General Studies I",
+  "sub": "Indian Heritage and Culture, History and Geography of the World and Society",
+  "items": [
+   {
+    "t": "Indian culture will cover the salient aspects of Art Forms, Literature and Architecture from ancient to modern times.",
+    "topics": [
+     "a01"
+    ]
+   },
+   {
+    "t": "Modern Indian history from about the middle of the eighteenth century until the present: significant events, personalities, issues.",
+    "topics": [
+     "a02"
+    ]
+   },
+   {
+    "t": "The Freedom Struggle: its various stages and important contributors/contributions from different parts of the country.",
+    "topics": [
+     "a03"
+    ]
+   },
+   {
+    "t": "Post-independence consolidation and reorganisation within the country.",
+    "topics": [
+     "a04"
+    ]
+   },
+   {
+    "t": "History of the world will include events from the 18th century such as industrial revolution, world wars, redrawal of national boundaries, colonisation, decolonisation, political philosophies like communism, capitalism, socialism etc.: their forms and effect on the society.",
+    "topics": [
+     "a05"
+    ]
+   },
+   {
+    "t": "Salient features of Indian Society, Diversity of India.",
+    "topics": [
+     "a06"
+    ]
+   },
+   {
+    "t": "Role of women and women's organisation, population and associated issues, poverty and developmental issues, urbanisation, their problems and their remedies.",
+    "topics": [
+     "a07",
+     "a08",
+     "a09",
+     "a10"
+    ]
+   },
+   {
+    "t": "Effects of globalisation on Indian society.",
+    "topics": [
+     "a11"
+    ]
+   },
+   {
+    "t": "Social empowerment, communalism, regionalism and secularism.",
+    "topics": [
+     "a12"
+    ]
+   },
+   {
+    "t": "Salient features of the world's physical geography.",
+    "topics": [
+     "a13"
+    ]
+   },
+   {
+    "t": "Distribution of key natural resources across the world (including South Asia and the Indian sub-continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+    "topics": [
+     "a14"
+    ]
+   },
+   {
+    "t": "Important geophysical phenomena such as earthquakes, tsunami, volcanic activity, cyclone etc., geographical features and their location: changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+    "topics": [
+     "a15"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "GS2",
+  "title": "Mains, General Studies II",
+  "sub": "Governance, Constitution, Polity, Social Justice and International Relations",
+  "items": [
+   {
+    "t": "Indian Constitution: historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+    "topics": [
+     "b01"
+    ]
+   },
+   {
+    "t": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+    "topics": [
+     "b02"
+    ]
+   },
+   {
+    "t": "Separation of powers between various organs, dispute redressal mechanisms and institutions.",
+    "topics": [
+     "b03"
+    ]
+   },
+   {
+    "t": "Comparison of the Indian constitutional scheme with that of other countries.",
+    "topics": [
+     "b04"
+    ]
+   },
+   {
+    "t": "Parliament and State legislatures: structure, functioning, conduct of business, powers and privileges and issues arising out of these.",
+    "topics": [
+     "b05"
+    ]
+   },
+   {
+    "t": "Structure, organisation and functioning of the Executive and the Judiciary: Ministries and Departments of the Government; pressure groups and formal/informal associations and their role in the Polity.",
+    "topics": [
+     "b06"
+    ]
+   },
+   {
+    "t": "Salient features of the Representation of People's Act.",
+    "topics": [
+     "b07"
+    ]
+   },
+   {
+    "t": "Appointment to various Constitutional posts, powers, functions and responsibilities of various Constitutional Bodies.",
+    "topics": [
+     "b08"
+    ]
+   },
+   {
+    "t": "Statutory, regulatory and various quasi-judicial bodies.",
+    "topics": [
+     "b09"
+    ]
+   },
+   {
+    "t": "Government policies and interventions for development in various sectors and issues arising out of their design and implementation.",
+    "topics": [
+     "b10"
+    ]
+   },
+   {
+    "t": "Development processes and the development industry: the role of NGOs, SHGs, various groups and associations, donors, charities, institutional and other stakeholders.",
+    "topics": [
+     "b11"
+    ]
+   },
+   {
+    "t": "Welfare schemes for vulnerable sections of the population by the Centre and States and the performance of these schemes; mechanisms, laws, institutions and bodies constituted for the protection and betterment of these vulnerable sections.",
+    "topics": [
+     "b12"
+    ]
+   },
+   {
+    "t": "Issues relating to development and management of Social Sector/Services relating to Health, Education, Human Resources.",
+    "topics": [
+     "b13",
+     "b14"
+    ]
+   },
+   {
+    "t": "Issues relating to poverty and hunger.",
+    "topics": [
+     "b15"
+    ]
+   },
+   {
+    "t": "Important aspects of governance, transparency and accountability, e-governance: applications, models, successes, limitations, and potential; citizens' charters, transparency and accountability and institutional and other measures.",
+    "topics": [
+     "b16"
+    ]
+   },
+   {
+    "t": "Role of civil services in a democracy.",
+    "topics": [
+     "b17"
+    ]
+   },
+   {
+    "t": "India and its neighbourhood: relations.",
+    "topics": [
+     "b18"
+    ]
+   },
+   {
+    "t": "Bilateral, regional and global groupings and agreements involving India and/or affecting India's interests.",
+    "topics": [
+     "b19"
+    ]
+   },
+   {
+    "t": "Effect of policies and politics of developed and developing countries on India's interests, Indian diaspora.",
+    "topics": [
+     "b20"
+    ]
+   },
+   {
+    "t": "Important International institutions, agencies and fora: their structure, mandate.",
+    "topics": [
+     "b21"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "GS3",
+  "title": "Mains, General Studies III",
+  "sub": "Technology, Economic Development, Biodiversity, Environment, Security and Disaster Management",
+  "items": [
+   {
+    "t": "Indian Economy and issues relating to planning, mobilisation of resources, growth, development and employment.",
+    "topics": [
+     "c01"
+    ]
+   },
+   {
+    "t": "Inclusive growth and issues arising from it.",
+    "topics": [
+     "c02"
+    ]
+   },
+   {
+    "t": "Government Budgeting.",
+    "topics": [
+     "c03"
+    ]
+   },
+   {
+    "t": "Major crops, cropping patterns in various parts of the country, different types of irrigation and irrigation systems, storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+    "topics": [
+     "c04"
+    ]
+   },
+   {
+    "t": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System: objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+    "topics": [
+     "c05"
+    ]
+   },
+   {
+    "t": "Food processing and related industries in India: scope and significance, location, upstream and downstream requirements, supply chain management.",
+    "topics": [
+     "c06"
+    ]
+   },
+   {
+    "t": "Land reforms in India.",
+    "topics": [
+     "c07"
+    ]
+   },
+   {
+    "t": "Effects of liberalisation on the economy, changes in industrial policy and their effects on industrial growth.",
+    "topics": [
+     "c08"
+    ]
+   },
+   {
+    "t": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+    "topics": [
+     "c09"
+    ]
+   },
+   {
+    "t": "Investment models.",
+    "topics": [
+     "c10"
+    ]
+   },
+   {
+    "t": "Science and Technology: developments and their applications and effects in everyday life.",
+    "topics": [
+     "c11"
+    ]
+   },
+   {
+    "t": "Achievements of Indians in science and technology; indigenisation of technology and developing new technology.",
+    "topics": [
+     "c12"
+    ]
+   },
+   {
+    "t": "Awareness in the fields of IT, Space, Computers, robotics, nano-technology, bio-technology and issues relating to intellectual property rights.",
+    "topics": [
+     "c13"
+    ]
+   },
+   {
+    "t": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+    "topics": [
+     "c14"
+    ]
+   },
+   {
+    "t": "Disaster and disaster management.",
+    "topics": [
+     "c15"
+    ]
+   },
+   {
+    "t": "Linkages between development and spread of extremism.",
+    "topics": [
+     "c16"
+    ]
+   },
+   {
+    "t": "Role of external state and non-state actors in creating challenges to internal security.",
+    "topics": [
+     "c17"
+    ]
+   },
+   {
+    "t": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+    "topics": [
+     "c18"
+    ]
+   },
+   {
+    "t": "Security challenges and their management in border areas; linkages of organised crime with terrorism.",
+    "topics": [
+     "c19"
+    ]
+   },
+   {
+    "t": "Various Security forces and agencies and their mandate.",
+    "topics": [
+     "c20"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "GS4",
+  "title": "Mains, General Studies IV",
+  "sub": "Ethics, Integrity and Aptitude",
+  "lead": "This paper includes questions to test the candidates' attitude and approach to issues relating to integrity, probity in public life and their problem solving approach to various issues and conflicts faced in dealing with society. Questions may use the case study approach.",
+  "items": [
+   {
+    "t": "Ethics and Human Interface: Essence, determinants and consequences of Ethics in human actions; dimensions of ethics; ethics in private and public relationships. Human Values: lessons from the lives and teachings of great leaders, reformers and administrators; role of family, society and educational institutions in inculcating values.",
+    "topics": [
+     "d01"
+    ]
+   },
+   {
+    "t": "Attitude: content, structure, function; its influence and relation with thought and behaviour; moral and political attitudes; social influence and persuasion.",
+    "topics": [
+     "d02"
+    ]
+   },
+   {
+    "t": "Aptitude and foundational values for Civil Service: integrity, impartiality and non-partisanship, objectivity, dedication to public service, empathy, tolerance and compassion towards the weaker sections.",
+    "topics": [
+     "d03"
+    ]
+   },
+   {
+    "t": "Emotional intelligence: concepts, and their utilities and application in administration and governance.",
+    "topics": [
+     "d04"
+    ]
+   },
+   {
+    "t": "Contributions of moral thinkers and philosophers from India and world.",
+    "topics": [
+     "d05"
+    ]
+   },
+   {
+    "t": "Public/Civil service values and Ethics in Public administration: Status and problems; ethical concerns and dilemmas in government and private institutions; laws, rules, regulations and conscience as sources of ethical guidance; accountability and ethical governance; strengthening of ethical and moral values in governance; ethical issues in international relations and funding; corporate governance.",
+    "topics": [
+     "d06",
+     "d08"
+    ]
+   },
+   {
+    "t": "Probity in Governance: Concept of public service; Philosophical basis of governance and probity; Information sharing and transparency in government, Right to Information, Codes of Ethics, Codes of Conduct, Citizen's Charters, Work culture, Quality of service delivery, Utilisation of public funds, challenges of corruption.",
+    "topics": [
+     "d07"
+    ]
+   },
+   {
+    "t": "Case Studies on above issues.",
+    "topics": []
+   }
+  ]
+ },
+ {
+  "id": "Essay",
+  "title": "Mains, Essay",
+  "sub": "",
+  "items": [
+   {
+    "t": "Candidates may be required to write essays on multiple topics. They will be expected to keep closely to the subject of the essay, to arrange their ideas in orderly fashion, and to write concisely. Credit will be given for effective and exact expression.",
+    "topics": []
+   }
+  ]
+ },
+ {
+  "id": "Prelims",
+  "title": "Prelims, Paper I: General Studies",
+  "sub": "200 marks, two hours",
+  "items": [
+   {
+    "t": "Current events of national and international importance.",
+    "topics": []
+   },
+   {
+    "t": "History of India and Indian National Movement.",
+    "topics": [
+     "a02",
+     "a03"
+    ]
+   },
+   {
+    "t": "Indian and World Geography: Physical, Social, Economic Geography of India and the World.",
+    "topics": [
+     "a13"
+    ]
+   },
+   {
+    "t": "Indian Polity and Governance: Constitution, Political System, Panchayati Raj, Public Policy, Rights Issues, etc.",
+    "topics": [
+     "b01",
+     "b08"
+    ]
+   },
+   {
+    "t": "Economic and Social Development: Sustainable Development, Poverty, Inclusion, Demographics, Social Sector Initiatives, etc.",
+    "topics": [
+     "c03"
+    ]
+   },
+   {
+    "t": "General issues on Environmental ecology, Biodiversity and Climate Change that do not require subject specialisation.",
+    "topics": []
+   },
+   {
+    "t": "General Science.",
+    "topics": []
+   }
+  ],
+  "more": {
+   "title": "Prelims, Paper II: CSAT",
+   "sub": "200 marks, two hours; qualifying at 33%",
+   "items": [
+    {
+     "t": "Comprehension.",
+     "topics": []
+    },
+    {
+     "t": "Interpersonal skills including communication skills.",
+     "topics": []
+    },
+    {
+     "t": "Logical reasoning and analytical ability.",
+     "topics": []
+    },
+    {
+     "t": "Decision making and problem solving.",
+     "topics": []
+    },
+    {
+     "t": "General mental ability.",
+     "topics": []
+    },
+    {
+     "t": "Basic numeracy (numbers and their relations, orders of magnitude, etc.) (Class X level), Data interpretation (charts, graphs, tables, data sufficiency etc., Class X level).",
+     "topics": []
+    }
+   ]
+  }
+ }
+]

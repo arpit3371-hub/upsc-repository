@@ -1,0 +1,370 @@
+{
+ "month": "2026-12",
+ "news": [
+  {
+   "id": "henna-unesco",
+   "date": "2026-12-03",
+   "subject": "Art and culture",
+   "gs": [
+    "GS1"
+   ],
+   "title": "Henna becomes India's 17th intangible heritage element",
+   "text": "UNESCO's committee, meeting at Xiamen in China, extended a shared listing on henna to India. Sixteen Arab States had first secured it in 2024, so it is a joint entry and not India's alone.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "UNESCO",
+     "u": "https://www.unesco.org/en/articles/henna-now-indias-17th-element-unescos-representative-list-intangible-cultural-heritage-humanity"
+    },
+    {
+     "t": "The Statesman",
+     "u": "https://www.thestatesman.com/india/india-joins-multinational-unesco-inscription-on-henna-taking-total-number-of-indias-inscribed-intangible-cultural-heritage-elements-to-17-1503670618.html"
+    }
+   ]
+  },
+  {
+   "id": "quad-ctwg",
+   "date": "2026-12-04",
+   "subject": "International relations",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "title": "Quad adopts common principles on counter-terrorism",
+   "text": "The fourth meeting of the Quad's working group, held in Canberra, endorsed High-Level Principles on Counterterrorism. It condemned cross-border terrorism and discussed the misuse of drones and new technology.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "US Department of State",
+     "u": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/joint-statement-on-the-quad-counterterrorism-working-group"
+    },
+    {
+     "t": "Ministry of Foreign Affairs, Japan",
+     "u": "https://www.mofa.go.jp/fp/is_sc/pagewe_000001_00002.html"
+    }
+   ]
+  },
+  {
+   "id": "dna-evidence",
+   "date": "2026-12-08",
+   "subject": "Polity",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "title": "DNA evidence alone cannot prove guilt",
+   "text": "In Javed Rehman Shaikh v. State of Maharashtra (2026 INSC 1328), reported on 8 December, the Supreme Court held that a DNA report is opinion evidence. It needs independent support, and its weight depends on how samples were taken and kept.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "LiveLaw",
+     "u": "https://www.livelaw.in/supreme-court/dna-evidence-alone-cannot-sustain-conviction-without-corroboration-supreme-court-acquits-man-in-child-rape-murder-case-561685"
+    },
+    {
+     "t": "Verdictum",
+     "u": "https://www.verdictum.in/supreme-court/javed-rehman-shaikh-v-the-state-of-maharashtra-2026-insc-1328-conviction-dna-evidence-1627357"
+    }
+   ]
+  },
+  {
+   "id": "sagarmala-2",
+   "date": "2026-12-09",
+   "subject": "Economy",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Cabinet approves Sagarmala 2.0",
+   "text": "A ten-year port scheme, from 2026-27 to 2035-36, with an outlay of ₹8,872.85 crore. It gives up to half the cost of approved projects to States, ports and public agencies, and stresses road and rail links and coastal shipping.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "Business Standard",
+     "u": "https://www.business-standard.com/amp/industry/news/cabinet-approves-sagarmala-2-0-with-8-872-crore-outlay-for-10-years-126120901069_1.html"
+    },
+    {
+     "t": "Summary of PIB releases, 10 December",
+     "u": "https://www.legacyias.com/pib-summaries-10-december-2026/"
+    }
+   ]
+  },
+  {
+   "id": "copra-msp",
+   "date": "2026-12-09",
+   "subject": "Agriculture",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Support price for copra raised for 2027",
+   "text": "Milling copra rises by ₹401 to ₹12,428 a quintal and ball copra by ₹417 to ₹12,917. The milling price is 50% above the estimated cost of ₹8,285. NAFED and NCCF remain the central agencies for buying.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "ANI",
+     "u": "https://www.aninews.in/news/business/cabinet-raises-copra-msp-by-up-to-rs-417-per-quintal-for-2027-marketing-season20261209163044/"
+    },
+    {
+     "t": "DD News",
+     "u": "https://ddnews.gov.in/en/cabinet-raises-copra-msp-by-%E2%82%B9401-%E2%82%B9417-per-quintal-for-2027-season/"
+    }
+   ]
+  },
+  {
+   "id": "myanmar-shipping",
+   "date": "2026-12-09",
+   "subject": "International relations",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "title": "Cabinet clears a coastal shipping pact with Myanmar",
+   "text": "The five-year agreement will let shipping firms of both countries run coastal services under a joint committee. The unfinished Paletwa to Zorinpui road still limits the wider Kaladan route to the North-East.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "Drishti IAS",
+     "u": "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-myanmar-coastal-shipping-agreement"
+    },
+    {
+     "t": "The Sentinel, Assam",
+     "u": "https://www.sentinelassam.com/more-news/editorial/kaladan-back-in-focus"
+    }
+   ]
+  },
+  {
+   "id": "czech-visit",
+   "date": "2026-12-10",
+   "subject": "International relations",
+   "gs": [
+    "GS2"
+   ],
+   "title": "India and the Czech Republic widen their strategic partnership",
+   "text": "The Prime Minister's visit to Prague produced a plan for defence cooperation, a nuclear research understanding, and working groups on mining and education. The formal aim is at least to double trade by 2030.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "ANI",
+     "u": "https://www.aninews.in/news/world/europe/india-czech-republic-deepen-defence-co-production-inking-nuclear-and-cybersecurity-pacts-under-strategic-partnership20261211042952/"
+    },
+    {
+     "t": "The Wire",
+     "u": "https://m.thewire.in/article/diplomacy/india-czech-republic-seek-to-triple-trade-deepen-defence-ties"
+    }
+   ]
+  },
+  {
+   "id": "human-rights-day",
+   "date": "2026-12-10",
+   "subject": "Society",
+   "gs": [
+    "GS2",
+    "GS4"
+   ],
+   "title": "Human Rights Day 2026",
+   "text": "The theme was Making Humanity Together. The National Human Rights Commission planned its function at Vigyan Bhawan with a conference on children's rights and climate justice.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "National Human Rights Commission",
+     "u": "https://nhrc.nic.in/media/press-release/nhrc,-india-to-organise-a-function-to-commemorate-human-rights-day-at-vigyan-bhawan,-new-delhi-on-10th-december-2026"
+    },
+    {
+     "t": "India Legal",
+     "u": "https://indialegallive.com/constitutional-law-news/courts-news/human-rights-day-2026-nhrc-chairperson-justice-v-ramasubramanian-calls-for-collective-efforts-to-protect-human-dignity/"
+    }
+   ]
+  },
+  {
+   "id": "cyclone-kaani",
+   "date": "2026-12-11",
+   "subject": "Geography and disasters",
+   "gs": [
+    "GS1",
+    "GS3"
+   ],
+   "title": "Cyclone Kaani crosses the Maldives",
+   "text": "The storm crossed Laamu Atoll on 11 December and then weakened away from India's coast. The Maldives proposed the name, which means the sea trumpet tree; the weather office in New Delhi assigned it.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "India Meteorological Department bulletin",
+     "u": "https://mausam.imd.gov.in/backend/assets/cyclone_pdf/34_National_Bulletin_No_34-11Dec2026_2030IST.pdf"
+    },
+    {
+     "t": "Business Today",
+     "u": "https://www.businesstoday.in/india/story/who-named-cyclone-kaani-the-maldivian-connection-as-130-kmph-winds-threaten-the-islands-572074-2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "canada-cepa",
+   "date": "2026-12-12",
+   "subject": "International relations",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "title": "India and Canada conclude talks on an economic partnership",
+   "text": "During the Prime Minister's visit to Ottawa, both sides welcomed the end of negotiations that began in 2010. They also agreed to deepen work on uranium supply and small modular reactors.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "Prime Minister of Canada, joint statement",
+     "u": "https://www.pm.gc.ca/en/news/statements/2026/12/12/joint-statement-prime-minister-carney-and-prime-minister"
+    },
+    {
+     "t": "Deccan Herald",
+     "u": "https://www.deccanherald.com/india/pm-modi-says-india-canada-to-deepen-energy-partnership-eyes-greater-nuclear-cooperation-4252319"
+    }
+   ]
+  },
+  {
+   "id": "health-review",
+   "date": "2026-12-15",
+   "subject": "Society",
+   "gs": [
+    "GS2"
+   ],
+   "title": "Health Ministry's review of 2026",
+   "text": "Maternal deaths fell from 130 to 87 per lakh live births between 2014-16 and 2022-24. More than 98 crore digital health identities had been created by 30 November.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "eHealth Network",
+     "u": "https://ehealth.eletsonline.com/2026/12/abdm-year-end-review-2026/"
+    },
+    {
+     "t": "Kashmir Images, text of the release",
+     "u": "https://thekashmirimages.com/2026/12/16/ministry-of-health-and-family-welfare-releases-year-end-review-of-achievements-and-key-initiatives/"
+    }
+   ]
+  },
+  {
+   "id": "ganga-floodplain",
+   "date": "2026-12-16",
+   "subject": "Environment",
+   "gs": [
+    "GS3",
+    "GS1"
+   ],
+   "title": "Supreme Court bars construction on the Ganga floodplain",
+   "text": "In Ashok Kumar Sinha v. Union of India, the Court barred building in the active floodplain and in the one-in-25-year and one-in-100-year zones. It ordered satellite watch and marking of boundaries by 11 governments of the basin.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "Bar and Bench",
+     "u": "https://www.barandbench.com/news/supreme-court-bans-all-construction-across-ganga-floodplains-orders-immediate-removal-of-illegal-structures"
+    },
+    {
+     "t": "Down To Earth",
+     "u": "https://www.downtoearth.org.in/rivers/supreme-court-bars-construction-across-ganga-floodplains-orders-satellite-surveillance"
+    }
+   ]
+  },
+  {
+   "id": "special-educators",
+   "date": "2026-12-16",
+   "subject": "Society",
+   "gs": [
+    "GS2"
+   ],
+   "title": "No general eligibility test for qualified special educators",
+   "text": "The Supreme Court (2026 INSC 1369) held that States cannot add the general Teacher Eligibility Test to the qualifications set by the Rehabilitation Council of India, the statutory body for this field.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "LiveLaw",
+     "u": "https://www.livelaw.in/supreme-court/tet-cannot-be-made-mandatory-qualification-for-special-educators-over-above-rci-qualifications-supreme-court-562916"
+    },
+    {
+     "t": "Deccan Chronicle",
+     "u": "https://www.deccanchronicle.com/nation/sc-rejects-tet-condition-for-special-educators-2014568"
+    }
+   ]
+  },
+  {
+   "id": "semicon-design",
+   "date": "2026-12-19",
+   "subject": "Science and technology",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Chip design programme opens under Semicon 2.0",
+   "text": "The design pillar aims to support 200 companies. Semicon 2.0, approved in July 2026 with ₹1,27,500 crore, has six pillars: design, machines and materials, fabs, packaging, research and talent.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "PIB",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351749&reg=3&lang=1"
+    },
+    {
+     "t": "ETV Bharat",
+     "u": "https://www.etvbharat.com/en/bharat/india-aims-for-global-top-five-chip-design-company-in-10-years-says-vaishnaw-enn26121805943"
+    }
+   ]
+  },
+  {
+   "id": "winter-session",
+   "date": "2026-12-21",
+   "subject": "Polity",
+   "gs": [
+    "GS2"
+   ],
+   "title": "Winter Session of Parliament begins",
+   "text": "The session is scheduled from 21 to 30 December. Business listed includes Bills to amend the GST laws, company law and the governance of banks.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "Taxscan",
+     "u": "https://www.taxscan.in/other-taxations/parliament-winter-session-2026-five-key-bills-affecting-taxpayers-companies-and-banks-explained-read-bill"
+    },
+    {
+     "t": "ANI",
+     "u": "https://www.aninews.in/news/national/general-news/proceedings-begin-in-both-houses-of-parliament-gst-bills-delhi-legislation-on-agenda20261223110815/"
+    }
+   ]
+  },
+  {
+   "id": "quantum-chip",
+   "date": "2026-12-21",
+   "subject": "Science and technology",
+   "gs": [
+    "GS3"
+   ],
+   "title": "An Indian-designed 10-qubit quantum processor is unveiled",
+   "text": "Srsti Quantum developed the superconducting chip with SRM Institute of Science and Technology. It was shown in Andhra Pradesh, which plans a Quantum Valley at Amaravati. Independent tests of its performance have not been reported.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "Swarajya",
+     "u": "https://swarajyamag.com/news-brief/indias-first-homegrown-10-qubit-quantum-processor-unveiled-in-andhra-pradesh-begins-exports-to-us-and-europe"
+    },
+    {
+     "t": "The Quantum Insider",
+     "u": "https://thequantuminsider.com/2026/12/21/india-first-domestically-designed-quantum-chip-amaravati/"
+    }
+   ]
+  },
+  {
+   "id": "delhi-colonies",
+   "date": "2026-12-22",
+   "subject": "Polity",
+   "gs": [
+    "GS2",
+    "GS1"
+   ],
+   "title": "Rajya Sabha extends protection for Delhi's unauthorised colonies",
+   "text": "The Bill moves the protection from demolition to 31 December 2030. It delays action and does not make the colonies regular. The Lok Sabha's approval had not been reported when this was written.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "The Tribune",
+     "u": "https://www.tribuneindia.com/news/delhi/slum-dwellers-unauthorised-colonies-get-four-year-relief-from-demolition/"
+    },
+    {
+     "t": "UNI",
+     "u": "https://www.uniindia.com/national/rs-delhis-unauthorised-colonies-slums-till-2030/285990"
+    }
+   ]
+  }
+ ]
+}

@@ -17,6 +17,11 @@
  "log": [
   {
    "date": "2026-12-23",
+   "text": "New tab: the whole month's news under one head.",
+   "ref": ""
+  },
+  {
+   "date": "2026-12-23",
    "text": "Site opened with 12 issues, 170 value additions, 16 Prelims questions and 9 Mains answers."
   },
   {
@@ -59,5 +64,9 @@
    "text": "107th Amendment receives the President's assent.",
    "ref": "i-delimitation-107"
   }
+ ],
+ "months": [
+  "2026-12",
+  "2026-11"
  ]
 }

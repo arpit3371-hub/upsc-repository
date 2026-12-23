@@ -1,0 +1,28 @@
+{
+ "month": "2026-11",
+ "partial": true,
+ "news": [
+  {
+   "id": "health-accounts",
+   "date": "2026-11-15",
+   "subject": "Society",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "title": "National Health Accounts 2023-24",
+   "text": "Families paid 42.7% of all health spending from their own pockets, down from 64.2% in 2013-14. Government spending rose to ₹4.14 lakh crore, about 1.43% of GDP, against the policy goal of 2.5%.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "ANI",
+     "u": "https://aninews.in/news/national/general-news/government-health-spending-triples-households-out-of-pocket-expenditure-share-falls-sharply-national-health-accounts-202382112420261115143313/"
+    },
+    {
+     "t": "Drishti IAS",
+     "u": "https://www.drishtiias.com/daily-updates/daily-news-analysis/national-health-accounts-2023-24"
+    }
+   ]
+  }
+ ]
+}

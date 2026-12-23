@@ -1,4 +1,4 @@
-# Mimansa
+# Mimansa: The Well of Analysis
 
 Mimansa, founded by Arpit Jain, researcher and PhD scholar: UPSC current affairs with analysis, Prelims and Mains practice, and value additions for every General Studies topic.
 

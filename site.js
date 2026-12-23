@@ -21,7 +21,7 @@ const has=(o,q)=>{const t=JSON.stringify(o).toLowerCase();return q.toLowerCase()
 const gs=a=>(a||[]).map(g=>`<b>${E(g)}</b>`).join('');
 const item=i=>`<a class="item" href="#i-${E(i.id)}">${pic(i)?`<span class="ph">${pic(i)}${tag(i.image)}</span>`:''}<div><div class="m">${gs(i.gs)}<span>${E(i.subject)}</span><span>${E(fmt(i.date))}</span>${read.includes(i.id)?'<span class="done">Read</span>':''}</div><h3>${E(i.title)}</h3><p>${E(i.summary)}</p></div></a>`;
 const save=k=>{const on=saved.includes(k);return`<button class="save" data-save="${E(k)}" aria-pressed="${on}">${on?'Saved':'Save to my notes'}</button>`};
-const card=b=>`<div class="card"><div class="m">${gs(b.gs)}<span>${E(TY[b.type]?.[1])}</span></div><h3><a href="#b-${E(b.id)}">${E(b.title)}</a></h3><p class="meta">${E(b.meta)}</p><p>${E(b.gist)}</p><p class="line">${E(b.line)}</p>${save('b-'+b.id)}</div>`;
+const card=b=>`<div class="card" data-t="${E(b.type)}"><div class="m">${gs(b.gs)}<span>${E(TY[b.type]?.[1])}</span></div><h3><a href="#b-${E(b.id)}">${E(b.title)}</a></h3><p class="meta">${E(b.meta)}</p><p>${E(b.gist)}</p><p class="line">${E(b.line)}</p>${save('b-'+b.id)}</div>`;
 const bars=n=>`<div class="bars">${n.series.map((s,k)=>`<span>${E(s.p)}</span><i class="${k==n.series.length-1?'now':''}" style="width:${Math.max(1,Math.min(100,+s.v/+n.max*100))||1}%"></i><b>${E((+s.v).toFixed(n.id=='flfpr'||n.id=='gdp'||n.id=='ur'?1:2))}${E(n.unit)}</b>`).join('')}</div>`;
 const links=a=>`<ul class="src">${(a||[]).filter(s=>/^https:\/\//.test(s.u)).map(s=>`<li><a href="${E(s.u)}" target="_blank" rel="noopener">${E(s.t)}</a></li>`).join('')}</ul>`;
 const srcs=a=>`<ul class="src">${(a||[]).map(s=>/^https:\/\//.test(s.u)?`<li><a href="${E(s.u)}" target="_blank" rel="noopener">${E(s.t)}</a></li>`:`<li>${E(s.t)}</li>`).join('')}</ul>`;
@@ -132,6 +132,20 @@ function mainsView(){
   const ps=['','GS1','GS2','GS3','GS4','Essay'];$('mpapers').innerHTML=ps.map(p=>`<button data-mp="${p}" aria-pressed="${mp===p}">${p||'All papers'}</button>`).join('');
   const l=mains.filter(m=>!mp||m.paper==mp).sort((a,b)=>ps.indexOf(a.paper)-ps.indexOf(b.paper)||a.marks-b.marks);
   $('mcount').textContent=`${l.length} question${l.length==1?'':'s'} with approach and model answer`;$('mlist').innerHTML=l.map(mitem).join('');
+  if(prac)pracView();else get('practice.json').then(d=>{prac=d;pracView()}).catch(()=>{$('pracw').hidden=true});
+}
+// practice questions: content/practice.json, answers open on demand
+let prac=null,pk='ans',pn=20;
+function pracView(){
+  const F={ans:['With model answers',p=>p.answer],'2026-11':[],'2026-10':[]},ms=[...new Set(prac.map(p=>p.month))].sort().reverse();
+  const o=[['ans','With model answers'],...ms.map(m=>[m,mname(m)]),['','All']];
+  $('prch').innerHTML=o.map(([k,t])=>`<button data-pk="${k}" aria-pressed="${pk===k}">${E(t)}</button>`).join('');
+  const l=prac.filter(p=>(!mp||p.gs.includes(mp))&&(!pk||(pk=='ans'?p.answer:p.month==pk)));
+  $('prcount').textContent=l.length?`${l.length} question${l.length==1?'':'s'}${mp?' for '+mp:''}`:'No practice question for this choice. Choose another paper or month.';
+  const pts=a=>{let h='',u='';const f=()=>{if(u)h+=`<ul>${u}</ul>`;u=''};for(const p of a){if(/[:?]$/.test(p)&&p.length<90){f();h+=`<h4>${E(p.replace(/:$/,''))}</h4>`}else{const m=/^([^.:]{3,70}):\s(.+)$/.exec(p);u+=`<li>${m?`<strong>${E(m[1])}:</strong> ${E(m[2])}`:E(p)}</li>`}}f();return h};
+  const head=p=>`<span class="m">${gs(p.gs)}<span>${E(p.marks)} marks</span></span><span class="qq">${E(p.q)}</span>`;
+  $('prlist').innerHTML=l.slice(0,pn).map(p=>p.answer?`<details class="pr"><summary>${head(p)}<em>Answer</em></summary><div class="pa"><p><strong>Introduction.</strong> ${E(p.answer.intro)}</p>${pts(p.answer.points)}<p><strong>Conclusion.</strong> ${E(p.answer.close)}</p></div></details>`:`<div class="pr"><div class="nq">${head(p)}</div></div>`).join('');
+  $('prmore').hidden=l.length<=pn;
 }
 const mbody=x=>`<a class="back" href="#mains">All Mains questions</a><div class="m"><b>${E(x.paper)}</b><span>${E(x.topic)}</span><span>${E(x.marks)} marks</span><span>${E(x.words)} words</span></div><h1 class="mq">${E(x.q)}</h1>${x.case?`<div class="ans"><h2>The case</h2><p>${E(x.case)}</p></div>`:''}<div class="row">${save('m-'+x.id)}<button class="quiet" data-copy="m-${E(x.id)}">Copy answer</button></div><div class="ans"><h2>Approach</h2>${list(x.approach)}</div><h2>Model answer</h2>${x.essay?`<div class="essay">${x.essay.map(p=>`<p>${E(p)}</p>`).join('')}</div>`:`<p><strong>Introduction.</strong> ${E(x.intro)}</p>${x.parts.map(p=>`<section><h2>${E(p.h)}</h2><ol class="pts">${p.points.map(t=>`<li><strong>${E(t.b)}.</strong> ${E(t.t)}</li>`).join('')}</ol></section>`).join('')}<p><strong>Conclusion.</strong> ${E(x.close)}</p>`}${issueLink(x)}<h2>Sources</h2>${srcs(x.sources)}`;
 let prof={name:'Arpit Jain',role:'Researcher and PhD scholar',sections:[]};
@@ -166,7 +180,7 @@ async function route(move){
   isItem?itemView(k):V[v]();
   const cur=isItem?{i:'issues',b:'bank',n:'numbers',m:'mains',l:'live'}[k[0]]:v;
   document.querySelectorAll('nav a,.name').forEach(a=>a.getAttribute('href')=='#'+cur?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
-  const cn=document.querySelector('nav a[aria-current]');badge();if(move)scrollTo(0,0);
+  document.body.dataset.v=cur;badge();if(move)scrollTo(0,0);
 }
 const badge=()=>$('nsaved').textContent=saved.length||'';
 async function more(){
@@ -193,7 +207,9 @@ addEventListener('click',e=>{
   else if(d.pq){pans[d.pq]=+d.n;try{localStorage.setItem('aj-prelims',JSON.stringify(pans))}catch{};const p=pre.find(x=>x.id==d.pq);prelimsView();const w=$('q-'+p.id);if(w){w.tabIndex=-1;w.focus({preventScroll:true})}}
   else if(d.month){mon=d.month;$('mo-sub').value='';loadMonth(mon).then(()=>{monthView();$('mchips').querySelector(`[data-month="${mon}"]`)?.focus()})}
   else if(b.id=='mocopy')copy($('mth').textContent+'\n\n'+mrows.map(x=>`${x.date.length>7?fmt(x.date):mname(x.date)} | ${x.subject} | ${x.gs.join(', ')}\n${x.title}\n${x.text}`).join('\n\n'),t=>{b.textContent=t;setTimeout(()=>b.textContent='Copy this list',2500)});
-  else if('mp'in d){mp=d.mp;mainsView();$('mpapers').querySelector(`[data-mp="${mp}"]`).focus()}
+  else if('pk'in d){pk=d.pk;pn=20;pracView();$('prch').querySelector(`[data-pk="${pk}"]`).focus()}
+  else if(b.id=='prmore'){pn+=20;pracView()}
+  else if('mp'in d){mp=d.mp;pn=20;mainsView();$('mpapers').querySelector(`[data-mp="${mp}"]`).focus()}
   else if(b.id=='preset'){pans={};try{localStorage.removeItem('aj-prelims')}catch{};prelimsView()}
   else if('go'in d){at+=+d.go;flip=0;spot();$('spot').querySelector(`[data-go="${d.go}"]`).focus()}
   else if('side'in d){flip=+d.side;held=true;play();spot();$('spot').querySelector(`[data-side="${flip}"]`).focus()}

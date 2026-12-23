@@ -1,0 +1,90 @@
+{
+ "id": "psir-salient-features",
+ "opt": "psir",
+ "topic": "p1b3",
+ "gs": "Paper I",
+ "subject": "Indian government and politics",
+ "title": "Salient features of the Indian Constitution",
+ "summary": "Preamble, rights and duties, Directive Principles, parliamentary system, amendment, judicial review and basic structure.",
+ "intro": "The Constitution gives India a democratic form, a social purpose and a set of limits on power. The debates on it are mostly debates about how these three fit together.",
+ "sections": [
+  {
+   "h": "The topic in brief",
+   "paras": [
+    "The **Preamble** states the aims. **Fundamental Rights** limit the State, and **Directive Principles** direct it. The **parliamentary system** makes the executive responsible to the people's House. **Article 368** allows change, and the **basic structure doctrine** guards the identity of the whole. Tension among these features is not a defect. It is the way in which the Constitution stays alive."
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "h": "Philosophy of the Preamble",
+   "q": "\"The Preamble is the key to the minds of the makers of the Constitution.\" Discuss.",
+   "paras": [
+    "The Preamble grew out of the **Objectives Resolution**, moved by **Nehru** on 13 December 1946. In eighty-odd words it says three things: where authority comes from, what kind of State India is, and what it hopes to give its citizens. **K.M. Munshi** called it the **horoscope** of our sovereign democratic republic, and **Ernest Barker** was so impressed that he placed it at the opening of his Principles of Social and Political Theory.",
+    "**The source** is \"We, the People of India\". Authority comes neither from the British Parliament nor from God, a proposal for which was put to the vote and lost. Critics note that the people had not directly elected the Assembly, but later elections and general acceptance supplied the consent.",
+    "**The nature of the State** is given in five words. **Sovereign** means free inside and outside. **Socialist**, added in 1976, means in Indian law a **welfare State** committed to equality of opportunity and not State ownership of everything. **Secular**, added at the same time, made explicit what Articles 25 to 28 already contained. **Rajeev Bhargava** describes Indian secularism as **principled distance**: the State may help or restrain any religion for the sake of liberty and equality. **Democratic** covers social and economic democracy as well as elections. **Republic** means that no office belongs to a family by right.",
+    "**The aims** are **justice**, social, economic and political, which comes first; **liberty** of thought, expression, belief, faith and worship; **equality** of status and opportunity; and **fraternity**, assuring the dignity of the individual and the unity and integrity of the nation. The first idea reflects the Russian Revolution and the other three the French. **Ambedkar** added fraternity because he thought it was the greatest need of a society divided by caste.",
+    "Its **legal status** has changed. In the **Berubari** opinion (1960) the Court said that it was not a part of the Constitution. **Kesavananda Bharati (1973)** reversed this and used the Preamble to find the basic structure. It is neither a source of power nor a limit by itself, but it helps judges to **interpret** unclear words. In **Balram Singh (2024)** the Court refused to remove the words socialist and secular.",
+    "There are critics of its content. Some say that the additions of 1976 were made during the **Emergency**, when the opposition was in jail. Others, such as **T.N. Madan** and **Ashis Nandy**, doubt whether secularism as an idea suits a deeply religious society. The left replies that socialism has remained a word on paper, as wealth has become more unequal.",
+    "The Preamble is often read aloud at protests and in schools, which shows that it has moved from law into public life. In disputes over citizenship, religious freedom, inequality and federal balance all sides quote it. It does not settle these disputes. It gives them a **common language**. Its order also teaches something: justice is named before liberty, and the nation's unity is linked with the **dignity of the individual**. A unity bought by the humiliation of any citizen would fail its test."
+   ]
+  },
+  {
+   "h": "Fundamental Rights, Directive Principles and Duties",
+   "q": "Examine the changing relationship between Fundamental Rights and Directive Principles of State Policy.",
+   "paras": [
+    "The makers of the Constitution divided human claims into two groups. **Part III** contains rights that courts can enforce. **Part IV** contains principles that are **fundamental in the governance of the country** but cannot be enforced by any court. **Granville Austin** called the two together the **conscience of the Constitution**. How they should be related has been one of the great arguments of Indian public law.",
+    "The division was practical. **B.N. Rau** learned from **Ireland** and from **Felix Frankfurter** to separate justiciable from non-justiciable rights. The new State was poor, and courts could not order it to provide work or schooling overnight. **Ambedkar** defended the Directives as **instruments of instruction**. A government that ignored them would have to answer to the electorate.",
+    "The relationship passed through four stages. In **Champakam Dorairajan (1951)** the Court said that the Directives must run **subsidiary** to Fundamental Rights, and Parliament answered with the First Amendment. In **Golaknath (1967)** rights became beyond the reach of amendment. Then the balance moved the other way. The **25th Amendment (1971)** gave Article 39(b) and (c) priority over some rights, and **Kesavananda (1973)** accepted part of this. The **42nd Amendment (1976)** gave priority to all Directives. Finally **Minerva Mills (1980)** struck this down and announced the present view: the Constitution is founded on the **balance** between Parts III and IV. They are like **two wheels of a chariot**, and to give absolute primacy to one is to disturb the harmony.",
+    "Since then courts have used Directives to **enlarge rights**. **Article 21** now covers livelihood (**Olga Tellis, 1985**), education (**Unnikrishnan, 1993**, followed by Article 21A), health, food and a clean environment.",
+    "**Fundamental Duties** entered in 1976 on the advice of the **Swaran Singh Committee**. Critics ask why duties should be listed at all in a constitution meant to restrain power, and point to the Emergency as their birthplace. Supporters quote **Gandhi**, for whom rights flow from duty well done. They are not enforceable, yet courts have used them in cases on environment.",
+    "The deeper issue is political. Liberals fear that a State which speaks of social aims may **eat up freedom**. Socialists reply that rights without bread are empty. **Upendra Baxi** believes that both suffer when the poor cannot reach the courts. **Amartya Sen** gives the most helpful answer: freedoms of different kinds **support each other**, since free speech helps to prevent famine and literacy makes the vote meaningful.",
+    "India's record is mixed. Laws on education, food security and work turned some Directives into **statutory rights**. The rural employment guarantee of 2005 was replaced in July 2026 by a new law with 125 days of work but a fixed allocation, and the debate on whether this strengthens or weakens the right is itself a debate about Part IV. The two Parts are best seen as **means and end**: rights are the means by which citizens claim the social order that the Directives describe."
+   ]
+  },
+  {
+   "h": "Parliamentary system, amendment, judicial review and basic structure",
+   "q": "\"The Indian Constitution is a wonderful adjustment between parliamentary sovereignty and judicial supremacy.\" Discuss.",
+   "paras": [
+    "Britain has a sovereign Parliament and no written constitution. The United States has a written constitution guarded by a powerful court. India chose a place between the two, and much of its constitutional history is the search for the right point on that line.",
+    "The **parliamentary system** was chosen with care. **K.T. Shah** and others proposed a presidential form. **Ambedkar** replied that no system can give stability and responsibility in equal measure. The presidential form gives more **stability**, and the parliamentary more **responsibility**, because the government is examined every day through questions, motions and debates. The Assembly preferred responsibility. Indians also had some experience of it. The proposal for a presidential system has returned from time to time, but critics warn that in a diverse country it would put too much in **one person's hands**.",
+    "**Amendment** follows a middle road between rigidity and flexibility. **K.C. Wheare** praised the variety: some provisions change by simple majority, most by special majority, and federal ones also need half the States. The Constitution has been amended more than a hundred times in seventy-five years. The **107th Amendment** of December 2026, which enlarges the Lok Sabha, needed ratification by the States.",
+    "**Judicial review** rests on Articles 13, 32, 136, 226 and 246. **Ambedkar** called Article 32 the very soul of the Constitution. The courts test both laws and executive action, and after **Maneka Gandhi (1978)** procedure too must be just, fair and reasonable.",
+    "The conflict came over amendment. Land reform laws were challenged, Parliament protected them through the **Ninth Schedule**, and **Golaknath** then denied Parliament the power to touch rights. In **Kesavananda Bharati (1973)** the largest Bench in the history of the Court found a middle way. Parliament may amend everything, but it may not alter the **basic structure**. The idea came partly from a lecture by the German jurist **Dietrich Conrad**. It was applied in **Indira Gandhi v. Raj Narain (1975)**, **Minerva Mills (1980)** and the **NJAC case (2015)**.",
+    "**Critics** call it undemocratic. The words are not in the text, and judges who are chosen by judges decide what elected members may not do. **Raju Ramachandran** argued that the doctrine had served its purpose and should be buried. Vice-President **Jagdeep Dhankhar** questioned it in 2023. **Defenders** such as **Nani Palkhivala** and **Fali Nariman** answered that a power created by the Constitution cannot be used to destroy it. **Sudhir Krishnaswamy**, in **Democracy and Constitutionalism in India (2009)**, gives a careful defence: the doctrine is a sound form of **structural interpretation**. The experience of the Emergency convinced many who had doubted it.",
+    "Both powers are therefore limited. Parliament cannot destroy the Constitution, and judges cannot make policy simply because they think it wise. The adjustment works when each side shows **restraint**. It fails when Parliament passes laws without discussion or when courts try to govern. The true sovereign, in the end, is neither Parliament nor the Court but **the people under a Constitution that they have given to themselves**."
+   ]
+  }
+ ],
+ "traps": [
+  "The words Socialist, Secular and Integrity came in 1976, but the ideas behind them are older.",
+  "Do not say that Directive Principles have no legal value. They guide interpretation and support laws.",
+  "Judicial review and judicial activism are not the same. The first is a power, the second a manner of using it."
+ ],
+ "q": {
+  "text": "The basic structure doctrine has saved Indian democracy but it has not made it safe. Discuss.",
+  "marks": 20,
+  "frame": [
+   "Introduction: Kesavananda and its context.",
+   "How it saved: Emergency amendments, judicial independence, secularism and federalism.",
+   "What it cannot do: ordinary laws, weak institutions, falling standards of debate.",
+   "Criticism and defence: Ramachandran, Krishnaswamy.",
+   "Conclusion: doctrine as last defence, politics as first."
+  ]
+ },
+ "sources": [
+  {
+   "t": "The Constitution of India",
+   "u": "https://legislative.gov.in/constitution-of-india/"
+  },
+  {
+   "t": "Granville Austin, Working a Democratic Constitution, 1999",
+   "u": ""
+  },
+  {
+   "t": "Sudhir Krishnaswamy, Democracy and Constitutionalism in India, 2009",
+   "u": ""
+  }
+ ],
+ "updated": "2026-12-23"
+}

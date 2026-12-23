@@ -411,13 +411,159 @@
   ]
  },
  {
+  "id": "psir-indian-nationalism",
+  "opt": "psir",
+  "topic": "p1b1",
+  "gs": "Paper I",
+  "subject": "Indian government and politics",
+  "title": "Indian nationalism: strategies and perspectives",
+  "summary": "From constitutional petition to mass satyagraha, militant, peasant and worker struggles, and how scholars read the movement.",
+  "concepts": [
+   "From constitutionalism to mass satyagraha",
+   "Militant, peasant and workers' movements",
+   "Perspectives on the national movement"
+  ]
+ },
+ {
+  "id": "psir-making-constitution",
+  "opt": "psir",
+  "topic": "p1b2",
+  "gs": "Paper I",
+  "subject": "Indian government and politics",
+  "title": "Making of the Indian Constitution",
+  "summary": "Legacies of British rule and the different social and political visions that met in the Constituent Assembly.",
+  "concepts": [
+   "Legacies of British rule",
+   "Different social and political perspectives in the Constituent Assembly"
+  ]
+ },
+ {
+  "id": "psir-salient-features",
+  "opt": "psir",
+  "topic": "p1b3",
+  "gs": "Paper I",
+  "subject": "Indian government and politics",
+  "title": "Salient features of the Indian Constitution",
+  "summary": "Preamble, rights and duties, Directive Principles, parliamentary system, amendment, judicial review and basic structure.",
+  "concepts": [
+   "Philosophy of the Preamble",
+   "Fundamental Rights, Directive Principles and Duties",
+   "Parliamentary system, amendment, judicial review and basic structure"
+  ]
+ },
+ {
+  "id": "psir-principal-organs",
+  "opt": "psir",
+  "topic": "p1b4",
+  "gs": "Paper I",
+  "subject": "Indian government and politics",
+  "title": "Principal organs of government: envisaged role and actual working",
+  "summary": "President and Prime Minister, Parliament, Supreme Court, and the Governor, Chief Minister and State legislatures.",
+  "concepts": [
+   "President, Prime Minister and Cabinet",
+   "Parliament: envisaged role and decline",
+   "The Supreme Court: from positivism to activism",
+   "Governor, Chief Minister and State legislatures"
+  ]
+ },
+ {
+  "id": "psir-grassroots-democracy",
+  "opt": "psir",
+  "topic": "p1b5",
+  "gs": "Paper I",
+  "subject": "Indian government and politics",
+  "title": "Grassroots democracy",
+  "summary": "Panchayati Raj, municipal government, the 73rd and 74th Amendments, and grassroots movements.",
+  "concepts": [
+   "Panchayati Raj and the 73rd Amendment",
+   "The 74th Amendment and urban self-government",
+   "Grassroots movements"
+  ]
+ },
+ {
+  "id": "psir-statutory-institutions",
+  "opt": "psir",
+  "topic": "p1b6",
+  "gs": "Paper I",
+  "subject": "Indian government and politics",
+  "title": "Statutory institutions and commissions",
+  "summary": "Election Commission, CAG, Finance Commission, UPSC and the commissions for Scheduled Castes, Tribes, women, minorities, backward classes and human rights.",
+  "concepts": [
+   "Election Commission of India",
+   "Comptroller and Auditor General and the Finance Commission",
+   "Commissions for rights and representation"
+  ]
+ },
+ {
   "id": "psir-federalism",
   "opt": "psir",
   "topic": "p1b7",
   "gs": "Paper I",
   "subject": "Indian government and politics",
   "title": "Federalism in India",
-  "summary": "Design, scholars, four phases, commissions and present disputes."
+  "summary": "Design, scholars, four phases, commissions and present disputes.",
+  "concepts": [
+   "Nature of Indian federalism: from quasi-federal to holding together",
+   "Changing nature of Centre-State relations",
+   "Regional aspirations and inter-State disputes"
+  ]
+ },
+ {
+  "id": "psir-planning-development",
+  "opt": "psir",
+  "topic": "p1b8",
+  "gs": "Paper I",
+  "subject": "Indian government and politics",
+  "title": "Planning and economic development",
+  "summary": "Nehruvian and Gandhian perspectives, planning, Green Revolution, land reforms and liberalisation.",
+  "concepts": [
+   "Nehruvian and Gandhian perspectives on development",
+   "Land reforms, Green Revolution and agrarian relations",
+   "Liberalisation and economic reforms"
+  ]
+ },
+ {
+  "id": "psir-caste-religion-ethnicity",
+  "opt": "psir",
+  "topic": "p1b9",
+  "gs": "Paper I",
+  "subject": "Indian government and politics",
+  "title": "Caste, religion and ethnicity in Indian politics",
+  "summary": "How social identities enter politics, how politics changes them, and what this means for democracy.",
+  "concepts": [
+   "Caste in Indian politics",
+   "Religion, secularism and communalism",
+   "Ethnicity and regional identity"
+  ]
+ },
+ {
+  "id": "psir-party-system",
+  "opt": "psir",
+  "topic": "p1b10",
+  "gs": "Paper I",
+  "subject": "Indian government and politics",
+  "title": "Party system, coalitions, pressure groups and electoral behaviour",
+  "summary": "National and regional parties, patterns of coalition, interest groups, voting and the changing profile of legislators.",
+  "concepts": [
+   "Evolution of the party system",
+   "Regional parties and coalition politics",
+   "Pressure groups",
+   "Electoral behaviour and the changing profile of legislators"
+  ]
+ },
+ {
+  "id": "psir-social-movements",
+  "opt": "psir",
+  "topic": "p1b11",
+  "gs": "Paper I",
+  "subject": "Indian government and politics",
+  "title": "Social movements in India",
+  "summary": "Civil liberties and human rights, women's and environmental movements.",
+  "concepts": [
+   "Civil liberties and human rights movement",
+   "Women's movement",
+   "Environmental movements"
+  ]
  },
  {
   "id": "psir-ir-approaches",

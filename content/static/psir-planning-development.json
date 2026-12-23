@@ -1,0 +1,88 @@
+{
+ "id": "psir-planning-development",
+ "opt": "psir",
+ "topic": "p1b8",
+ "gs": "Paper I",
+ "subject": "Indian government and politics",
+ "title": "Planning and economic development",
+ "summary": "Nehruvian and Gandhian perspectives, planning, Green Revolution, land reforms and liberalisation.",
+ "intro": "Every constitution promises justice, but the economy decides who receives it. India's debates on development are therefore also debates on power: State or market, village or factory, landlord or tiller.",
+ "sections": [
+  {
+   "h": "The topic in brief",
+   "paras": [
+    "The **Nehruvian** model joined planning, heavy industry and democracy. The **Gandhian** alternative asked for village industry and limits to wants. **Land reform** and the **Green Revolution** changed rural power unequally. Since **1991 liberalisation** has raised growth and widened gaps. Scholars ask not only whether growth took place, but **which classes shaped it and who was left behind**."
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "h": "Nehruvian and Gandhian perspectives on development",
+   "q": "Compare the Nehruvian and Gandhian perspectives on development.",
+   "paras": [
+    "Two of the greatest leaders of the national movement imagined two different Indias. They agreed on ending poverty and on non-violence. They disagreed on what a good life is, and so on **what development means**.",
+    "For **Nehru** India's weakness was backwardness, and the cure was **science, industry and planning**. He had been impressed by Soviet progress and by British Fabian socialism, but he rejected dictatorship. The **National Planning Committee** of 1938, which he chaired, and the **Planning Commission** of March 1950 carried out this vision. The **Second Five Year Plan (1956-61)**, built on the model of **P.C. Mahalanobis**, put heavy industry first, because a country that makes machines can later make everything else. The **Industrial Policy Resolution of 1956** gave the public sector the **commanding heights** of the economy. Dams were the **temples of modern India**. Growth would come through a **mixed economy**, and social justice through land reform, education and the socialistic pattern. **Sukhamoy Chakravarty**, in **Development Planning: The Indian Experience (1987)**, explains the logic: planning promised growth without the inequality of the market.",
+    "For **Gandhi** the problem was not lack of machines but lack of **work, self-respect and self-rule**. Mass production should give way to **production by the masses**. Villages should meet their own basic needs, power should be decentralised, and the rich should act as **trustees**. The earth, in words often credited to him, has enough for everyone's need but not for everyone's greed. **Shriman Narayan's Gandhian Plan (1944)** and **J.C. Kumarappa's Economy of Permanence** gave the idea an economic form. Kumarappa separated an economy that uses renewable resources from one that lives by plundering nature, long before ecology became a subject.",
+    "Their letters of **October 1945** show the difference openly. Gandhi wrote that India must live in villages if she is to attain true freedom. Nehru replied that he did not understand why a village should necessarily embody truth and non-violence.",
+    "The results of the Nehruvian path were mixed. India gained steel plants, scientific institutes, food security in time and freedom from foreign control. But growth stayed near **3.5% a year** until 1980, which **Raj Krishna** called the **Hindu rate of growth**. Agriculture and primary education were neglected, and controls grew into what C. Rajagopalachari called the **licence-permit-quota raj**. **Partha Chatterjee** sees planning as a way for the new State to stand **above politics** and claim to represent the whole nation, while it left the power of landlords and industrialists mostly untouched.",
+    "The Gandhian path was never tried on a large scale. **Khadi boards**, Bhoodan and panchayats were its small islands. **Marxists** call it romantic, and economists doubt that village production could have fed a growing people.",
+    "Today the two views meet in unexpected ways. **Sustainable development**, local energy and support for small producers sound Gandhian. Semiconductor plants and industrial corridors sound Nehruvian. **Amartya Sen** adds what both practised too little: universal schooling and health. The most useful conclusion is that Nehru answered the question **how to grow**, and Gandhi the question **why and how much**."
+   ]
+  },
+  {
+   "h": "Land reforms, Green Revolution and agrarian relations",
+   "q": "Examine the political consequences of land reforms and the Green Revolution in India.",
+   "paras": [
+    "At independence most of those who worked the land did not own it. **Zamindars** and other intermediaries took rent from tenants who had no security. The Congress had promised change, and the **J.C. Kumarappa Committee (1949)** recommended thorough reform. What was done, and what was left undone, shaped rural politics for generations.",
+    "**Land reform** had three main parts. The first, **abolition of intermediaries**, was carried out in the 1950s and is counted a success. About two crore tenants came into direct relation with the State. The second, **tenancy reform**, gave security and fair rent on paper, but owners often evicted tenants before the law took effect. The third, **ceilings** on holdings, came late, with high limits and many exceptions, and land was divided among relatives on paper. Less than two per cent of cultivated land was redistributed. The exceptions prove that politics decides. **Kerala** abolished tenancy, and **West Bengal's Operation Barga** from 1978 recorded some fourteen lakh sharecroppers. In both States an organised left party stood behind the law. **P.S. Appu** and the 1973 task force on agrarian relations gave a plain reason for failure elsewhere: **lack of political will**, since those who made the laws belonged to the landed classes.",
+    "The **Green Revolution** came in the mid-1960s, after droughts and dependence on American wheat. High-yielding seeds, fertiliser, tube wells and support prices were given first to areas that were already well watered, such as Punjab, Haryana and western Uttar Pradesh. **M.S. Swaminathan** led the science and **C. Subramaniam** the policy. India became self-sufficient in grain, a great political achievement, because food aid had come with pressure.",
+    "The social effects were uneven. **Francine Frankel**, in **India's Green Revolution: Economic Gains and Political Costs (1971)**, warned that gains went mainly to larger farmers and would sharpen conflict. A class of **capitalist farmers** arose. **Rudolph and Rudolph** named the middle group **bullock capitalists**. Backward and middle castes such as **Jats, Yadavs, Kurmis and Reddys** gained wealth and then office. **Charan Singh** became their voice, and in the 1980s **Mahendra Singh Tikait** and **Sharad Joshi** led new farmers' movements for prices and not for land.",
+    "Those without land gained less. Wages rose in some areas, but attacks on **Dalit labourers**, as at Kilvenmani in 1968 and Belchhi in 1977, showed the anger of the newly powerful. The **Naxalbari** rising of 1967 was one response. Ecological costs, falling water tables and debt came later. **Vandana Shiva** and others link them with the technology itself.",
+    "The farmers' protest of 2020-21 can be read as the late child of this history. Farmers of the Green Revolution belt defended the system of assured purchase that had made them. Agriculture now gives work to over two-fifths of workers but less than a fifth of national income, and **farmer distress** remains. **The lesson is that technology without reform of power makes the strong stronger. Reform without credit, water and markets leaves the new owner weak.** India did much of the first and little of the second."
+   ]
+  },
+  {
+   "h": "Liberalisation and economic reforms",
+   "q": "Discuss the political economy of economic reforms in India since 1991.",
+   "paras": [
+    "In the summer of **1991** India had foreign exchange for about two weeks of imports. The Gulf War, high deficits and the fall of the Soviet Union had come together. A minority government under **P.V. Narasimha Rao**, with **Manmohan Singh** as Finance Minister, devalued the rupee, abolished most industrial licences, opened trade and invited foreign investment. The change is remembered as a break, though **Arvind Panagariya**, **Dani Rodrik** and **Arvind Subramanian** trace its beginning to the 1980s, when attitudes to business had already become friendlier.",
+    "The first question for political science is how a democracy could do this at all. Reform hurts organised groups at once and helps others only later. **Rob Jenkins**, in **Democratic Politics and Economic Reform in India (1999)**, answers that leaders worked by **stealth**. They used the skills of Indian politics: small steps, compensation, division among opponents and competition between States. **Ashutosh Varshney** adds that reforms such as trade policy belonged to **elite politics** and drew little public attention, because identity conflicts filled the mass arena at that time. Reforms that touch **mass politics**, such as labour, land and farm markets, remained difficult. The repeal of the three farm laws in 2021 confirms his point.",
+    "The second question is about **power**. The State has not withdrawn so much as changed its form, from producer to **regulator**. **Atul Kohli**, in **Poverty amid Plenty in the New India (2012)**, sees a narrow alliance of **political and business elites**, pro-business rather than pro-market. **Pranab Bardhan's** old balance of three classes has tilted towards big capital.",
+    "The third is about **results**. Average growth rose to about 6 or 7% a year, and India became one of the five largest economies. Extreme poverty fell greatly. **Jagdish Bhagwati** and **Arvind Panagariya** credit growth and ask for deeper reform. **Jean Drèze and Amartya Sen**, in **An Uncertain Glory (2013)**, reply that India looks like islands of California in a sea of sub-Saharan Africa. Growth has created too few **good jobs**, and the share of manufacturing has hardly moved. Studies by **Lucas Chancel** and **Thomas Piketty** find that the income share of the top one per cent is at or near a historic high, though the data are debated.",
+    "Politics has learned to combine both sides. From 2004 **rights-based laws** on work, education, forests and food accompanied growth. Since 2014 the stress has moved to **direct delivery** of visible goods such as houses, toilets, gas and cash through digital identity. **Yamini Aiyar** calls the receiver a **labharthi**, a beneficiary of a leader's care, where earlier laws spoke of a citizen with rights. The **Planning Commission** was replaced by **NITI Aayog** in 2015, which advises but does not allot funds.",
+    "Reform is now accepted by all major parties in practice, whatever they say in opposition. The argument has moved from **whether to how and for whom**. A democracy can live with inequality for a time if people believe that their children will rise. When that belief fades, the reform itself loses its **political foundation**."
+   ]
+  }
+ ],
+ "traps": [
+  "Use the phrase political economy seriously. Name the classes and groups that gain.",
+  "Do not present Gandhi as simply against machines or Nehru as simply pro-Soviet.",
+  "Give one figure for growth and one for inequality, with the caution that data are disputed."
+ ],
+ "q": {
+  "text": "India's development strategy has changed several times but the structure of rural power has changed little. Comment.",
+  "marks": 20,
+  "frame": [
+   "Introduction: planning, Green Revolution, reforms.",
+   "Change: zamindari abolition, rise of middle castes, migration.",
+   "Continuity: landlessness, caste, gender in land ownership.",
+   "Scholars: Frankel, Bardhan, Chatterjee, Kohli.",
+   "Way forward and conclusion."
+  ]
+ },
+ "sources": [
+  {
+   "t": "Francine Frankel, India's Political Economy, 1947-2004",
+   "u": ""
+  },
+  {
+   "t": "Atul Kohli, Poverty amid Plenty in the New India, 2012",
+   "u": ""
+  },
+  {
+   "t": "PIB on the rural employment law, 2025",
+   "u": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc20251222741501.pdf"
+  }
+ ],
+ "updated": "2026-12-23"
+}

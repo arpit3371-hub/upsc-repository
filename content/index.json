@@ -17,8 +17,13 @@
  "log": [
   {
    "date": "2026-12-23",
-   "text": "New tab: the whole month's news under one head.",
+   "text": "Monthly news now covers October, November and December 2026.",
    "ref": ""
+  },
+  {
+   "date": "2026-12-23",
+   "text": "Environmental clearance entry updated with the Vanashakti ruling of July 2026.",
+   "ref": "b-eia"
   },
   {
    "date": "2026-12-23",
@@ -67,6 +72,7 @@
  ],
  "months": [
   "2026-12",
-  "2026-11"
+  "2026-11",
+  "2026-10"
  ]
 }

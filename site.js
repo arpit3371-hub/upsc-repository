@@ -154,7 +154,7 @@ function monthView(){
   mrows=all.filter(x=>(!g||x.gs.includes(g))&&(!s||x.subject==s)&&(!q||has([x.title,x.text,x.subject,x.gs,x.from||''],q)));
   $('mocount').textContent=(mrows.length?`${mrows.length} item${mrows.length==1?'':'s'}`:'Nothing matches. Try a shorter word or clear a filter.')+(f.partial?'. This month is covered only in part, because the site opened in December 2026.':'');
   $('mocopy').hidden=!mrows.length;
-  $('molist').innerHTML=[...new Set(mrows.map(x=>x.subject))].sort().map(s=>`<section class="mo"><h2>${E(s)}</h2><ul>${mrows.filter(x=>x.subject==s).map(x=>`<li><time datetime="${E(x.date)}">${E(day(x.date).toLocaleDateString('en-IN',{day:'numeric',month:'short'}))}</time><div><h3>${x.full?`<a href="#i-${E(x.id)}">${E(x.title)}</a>`:E(x.title)}</h3><p>${E(x.text)}</p><div class="m">${gs(x.gs)}${x.full?`<a href="#i-${E(x.id)}">Read the full analysis</a>`:`${['Newspaper','Article','PPT'].includes(x.from)?`<span>${E(x.from)}</span>`:''}${(x.src||[]).map(r=>/^https:\/\//.test(r.u||'')?`<a href="${E(r.u)}" target="_blank" rel="noopener">${E(r.t)}</a>`:`<span>${E(r.t)}</span>`).join('')}`}</div></div></li>`).join('')}</ul></section>`).join('');
+  $('molist').innerHTML=[...new Set(mrows.map(x=>x.subject))].sort().map(s=>`<section class="mo"><h2>${E(s)}</h2><ul>${mrows.filter(x=>x.subject==s).map(x=>`<li><time datetime="${E(x.date)}">${E(x.date.length>7?day(x.date).toLocaleDateString('en-IN',{day:'numeric',month:'short'}):day(x.date+'-01').toLocaleDateString('en-IN',{month:'short'}))}</time><div><h3>${x.full?`<a href="#i-${E(x.id)}">${E(x.title)}</a>`:E(x.title)}</h3><p>${E(x.text)}</p><div class="m">${gs(x.gs)}${x.full?`<a href="#i-${E(x.id)}">Read the full analysis</a>`:`${['Newspaper','Article','PPT'].includes(x.from)?`<span>${E(x.from)}</span>`:''}${(x.src||[]).map(r=>/^https:\/\//.test(r.u||'')?`<a href="${E(r.u)}" target="_blank" rel="noopener">${E(r.t)}</a>`:`<span>${E(r.t)}</span>`).join('')}`}</div></div></li>`).join('')}</ul></section>`).join('');
 }
 const V={month:monthView,live:liveView,about:aboutView,prelims:prelimsView,mains:mainsView,today,issues:issuesView,bank:bankView,numbers:numbersView,saved:savedView};
 async function route(move){
@@ -192,7 +192,7 @@ addEventListener('click',e=>{
   else if('type'in d){type=d.type;shown=36;bankView();$('types').querySelector(`[data-type="${type}"]`).focus()}
   else if(d.pq){pans[d.pq]=+d.n;try{localStorage.setItem('aj-prelims',JSON.stringify(pans))}catch{};const p=pre.find(x=>x.id==d.pq);prelimsView();const w=$('q-'+p.id);if(w){w.tabIndex=-1;w.focus({preventScroll:true})}}
   else if(d.month){mon=d.month;$('mo-sub').value='';loadMonth(mon).then(()=>{monthView();$('mchips').querySelector(`[data-month="${mon}"]`)?.focus()})}
-  else if(b.id=='mocopy')copy($('mth').textContent+'\n\n'+mrows.map(x=>`${fmt(x.date)} | ${x.subject} | ${x.gs.join(', ')}\n${x.title}\n${x.text}`).join('\n\n'),t=>{b.textContent=t;setTimeout(()=>b.textContent='Copy this list',2500)});
+  else if(b.id=='mocopy')copy($('mth').textContent+'\n\n'+mrows.map(x=>`${x.date.length>7?fmt(x.date):mname(x.date)} | ${x.subject} | ${x.gs.join(', ')}\n${x.title}\n${x.text}`).join('\n\n'),t=>{b.textContent=t;setTimeout(()=>b.textContent='Copy this list',2500)});
   else if('mp'in d){mp=d.mp;mainsView();$('mpapers').querySelector(`[data-mp="${mp}"]`).focus()}
   else if(b.id=='preset'){pans={};try{localStorage.removeItem('aj-prelims')}catch{};prelimsView()}
   else if('go'in d){at+=+d.go;flip=0;spot();$('spot').querySelector(`[data-go="${d.go}"]`).focus()}

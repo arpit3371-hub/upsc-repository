@@ -1,6 +1,5 @@
 {
  "month": "2026-11",
- "partial": true,
  "news": [
   {
    "id": "health-accounts",
@@ -23,6 +22,1355 @@
      "u": "https://www.drishtiias.com/daily-updates/daily-news-analysis/national-health-accounts-2023-24"
     }
    ]
+  },
+  {
+   "id": "2611-electoral-rolls-after-the-special-intensive-revi",
+   "date": "2026-11",
+   "subject": "Polity",
+   "gs": [
+    "GS2"
+   ],
+   "title": "Electoral rolls after the Special Intensive Revision",
+   "text": "In 13 States and UTs the electorate fell from 49.61 crore to 45.22 crore after the SIR. Draft rolls in the Special Summary Revision then added nearly 75 lakh names. On 25 November the Election Commission told States to correct flagged entries through field visits and Form 8, not automated matching.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-immunity-for-election-commissioners-under-challe",
+   "date": "2026-11",
+   "subject": "Polity",
+   "gs": [
+    "GS2"
+   ],
+   "title": "Immunity for Election Commissioners under challenge",
+   "text": "The Supreme Court issued notice on petitions against Section 16 of the 2023 Act, which gives present and former Election Commissioners immunity from civil and criminal proceedings for official acts. Article 324(5) protects the CEC from removal except in the manner of a Supreme Court judge.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-judicial-diversity-and-pendency",
+   "date": "2026-11",
+   "subject": "Polity",
+   "gs": [
+    "GS2"
+   ],
+   "title": "Judicial diversity and pendency",
+   "text": "A former Chief Justice of India wrote to the President seeking a more diverse Bench in the Supreme Court. Over 5 crore cases are pending across courts.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-is-dissent-defection",
+   "date": "2026-11",
+   "subject": "Polity",
+   "gs": [
+    "GS2"
+   ],
+   "title": "Is dissent defection?",
+   "text": "In the Supreme Court it was argued that legislators who opposed their party leadership in 2022 had not left the party, and that dissent is not defection. The Tenth Schedule was added by the 52nd Amendment (1985); the 91st (2003) removed the split exception.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-online-takedowns-rise-sharply",
+   "date": "2026-11",
+   "subject": "Governance",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "title": "Online takedowns rise sharply",
+   "text": "Meta restricted 54.39 lakh pieces of content and accounts in India in January to June 2026 under local laws. The IT Amendment Rules, 2026 cut the time to act on a court order or government notice from 36 hours to three, and added rules on labelling AI-generated content.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-the-24-hour-rule-runs-from-detention",
+   "date": "2026-11-05",
+   "subject": "Polity",
+   "gs": [
+    "GS2"
+   ],
+   "title": "The 24-hour rule runs from detention",
+   "text": "The Supreme Court held that the 24 hours within which an arrested person must be produced before a magistrate run from the time liberty is first curtailed, not from the formal arrest memo. This protects Article 22(2).",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-long-custody-and-bail-under-the-uapa",
+   "date": "2026-11-25",
+   "subject": "Polity",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "title": "Long custody and bail under the UAPA",
+   "text": "The Supreme Court set up a three-judge Bench to decide whether long custody can override the bail bar in Section 43D(5) of the UAPA.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-obc-creamy-layer-status-not-salary-alone",
+   "date": "2026-11-06",
+   "subject": "Polity",
+   "gs": [
+    "GS1",
+    "GS2"
+   ],
+   "title": "OBC creamy layer: status, not salary alone",
+   "text": "The Supreme Court reaffirmed its judgment of 11 March 2026 that creamy layer status cannot be decided only on parental salary income. Completed selections and seniority will not be disturbed.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-census-2027-first-digital-census",
+   "date": "2026-11",
+   "subject": "Governance",
+   "gs": [
+    "GS1",
+    "GS2"
+   ],
+   "title": "Census 2027: first digital Census",
+   "text": "The Registrar General mapped 24.25 lakh houselisting blocks. Caste will be counted in full for the first time since 1931. The reference date is 1 March 2027, and 1 October 2026 for snowbound areas.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-ladakh-hill-council-polls-and-the-sixth-schedule",
+   "date": "2026-11",
+   "subject": "Polity",
+   "gs": [
+    "GS2"
+   ],
+   "title": "Ladakh: hill council polls and the Sixth Schedule demand",
+   "text": "Elections to all eight Hill Development Councils were set for 4 December. Leaders seek statehood, Sixth Schedule status and safeguards for jobs and land. The Sixth Schedule now covers tribal areas of Assam, Meghalaya, Tripura and Mizoram.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-cauvery-court-backs-the-expert-body",
+   "date": "2026-11-20",
+   "subject": "Polity",
+   "gs": [
+    "GS2"
+   ],
+   "title": "Cauvery: Court backs the expert body",
+   "text": "The Supreme Court rejected Tamil Nadu's plea to recover a shortfall of 11.719 tmc ft from Karnataka in a deficit year, backing the Cauvery Water Management Authority. Article 262 lets Parliament bar courts from inter-State water disputes.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-office-of-profit-minister-and-professor",
+   "date": "2026-11",
+   "subject": "Polity",
+   "gs": [
+    "GS2"
+   ],
+   "title": "Office of profit: minister and professor",
+   "text": "A note in Bihar said a minister who joined a university as an assistant professor may face disqualification. Articles 102(1)(a) and 191(1)(a) disqualify members holding an office of profit unless exempted by law. In Jaya Bachchan (2006), actual receipt of profit was held not necessary.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-fcra-amendment-bill-2026",
+   "date": "2026-11",
+   "subject": "Governance",
+   "gs": [
+    "GS2"
+   ],
+   "title": "FCRA Amendment Bill, 2026",
+   "text": "A Joint Parliamentary Committee deferred clause-by-clause scrutiny. The Bill would let a designated authority take over assets created with foreign funds when an NGO's registration is cancelled or lapses.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-contempt-and-article-144",
+   "date": "2026-11",
+   "subject": "Polity",
+   "gs": [
+    "GS2"
+   ],
+   "title": "Contempt and Article 144",
+   "text": "In the Thirupparankundram lamp case the Supreme Court found wilful disobedience of its order and suspended the temple trustees. Article 144 requires all authorities to act in aid of the Court; Article 129 gives it the power to punish for contempt.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-two-child-norm-called-outdated",
+   "date": "2026-11",
+   "subject": "Polity",
+   "gs": [
+    "GS1",
+    "GS2"
+   ],
+   "title": "Two-child norm called outdated",
+   "text": "A Bench said laws barring people with more than two children from local body posts have lost relevance, as India's fertility rate has fallen to 1.9. It asked a larger Bench to revisit Javed v. State of Haryana (2003).",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-sales-tax-cess-is-within-state-power",
+   "date": "2026-11",
+   "subject": "Polity",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "title": "Sales tax cess is within State power",
+   "text": "A seven-judge Bench affirmed S. Kodar (1975): a cess levied as a percentage of sales tax is a tax on sale under Entry 54, List II. After GST, Entry 54 covers only five petroleum products and alcoholic liquor for human consumption.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-forest-rights-act-cultivation-alone-is-not-enoug",
+   "date": "2026-11-06",
+   "subject": "Polity",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "title": "Forest Rights Act: cultivation alone is not enough",
+   "text": "In A. John Kennedy v. State of Tamil Nadu the Supreme Court held that commercial cultivation on forest land, without residence in and dependence on the forest, creates no rights under the 2006 Act. The Gram Sabha starts the claims process.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-money-laundering-authority-needs-a-judicial-memb",
+   "date": "2026-11",
+   "subject": "Polity",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "title": "Money-laundering authority needs a judicial member",
+   "text": "A three-judge Bench held that every Bench of the Adjudicating Authority under the PMLA must include at least one judicial member. The Authority confirms or rejects attachments made by the Enforcement Directorate.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-hindu-succession-no-birthright-in-inherited-prop",
+   "date": "2026-11",
+   "subject": "Polity",
+   "gs": [
+    "GS1",
+    "GS2"
+   ],
+   "title": "Hindu succession: no birthright in inherited property",
+   "text": "Property that a man inherits from his father under Section 8 of the Hindu Succession Act is his own, so his son gets no share by birth. Ancestral property under the Mitakshara school still carries a birthright, including for daughters since 2005.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-karnataka-s-higher-sc-and-st-quota-struck-down",
+   "date": "2026-11",
+   "subject": "Polity",
+   "gs": [
+    "GS2"
+   ],
+   "title": "Karnataka's higher SC and ST quota struck down",
+   "text": "The High Court struck down the 2022 law that raised SC reservation from 15% to 17% and ST from 3% to 7%, taking the total above 50%. The State has appealed. Laws placed in the Ninth Schedule after 24 April 1973 can be tested against the basic structure (I.R. Coelho, 2007).",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-digital-citizenship-certificates",
+   "date": "2026-11",
+   "subject": "Polity",
+   "gs": [
+    "GS2"
+   ],
+   "title": "Digital citizenship certificates",
+   "text": "The Citizenship Rules, 2009 were amended so that certificates of registration and naturalisation are issued digitally. The 1955 Act gives five routes: birth, descent, registration, naturalisation and incorporation of territory.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-uniform-civil-code-maharashtra-next",
+   "date": "2026-11",
+   "subject": "Polity",
+   "gs": [
+    "GS2"
+   ],
+   "title": "Uniform Civil Code: Maharashtra next",
+   "text": "Maharashtra is preparing a draft code after Uttarakhand and Gujarat. Article 44 is the Directive Principle. Uttarakhand's code came into force on 27 January 2025 and exempts Scheduled Tribes.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-renaming-west-bengal-and-the-eighth-schedule",
+   "date": "2026-11",
+   "subject": "Polity",
+   "gs": [
+    "GS2"
+   ],
+   "title": "Renaming West Bengal and the Eighth Schedule",
+   "text": "West Bengal plans an Assembly resolution to rename the State Paschim Banga. Under Article 3 Parliament may alter a State's name by law, after seeking the State legislature's views, which are not binding.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-accessible-aadhaar-e-kyc",
+   "date": "2026-11",
+   "subject": "Governance",
+   "gs": [
+    "GS2"
+   ],
+   "title": "Accessible Aadhaar e-KYC",
+   "text": "The Supreme Court warned of contempt because blind and low-vision persons still cannot complete face authentication. In Amar Jain (2025) it had held that digital access is part of Article 21.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-visa-categories-simplified",
+   "date": "2026-11",
+   "subject": "Governance",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "title": "Visa categories simplified",
+   "text": "The Home Ministry cut the main visa categories from 13 to 9 and subcategories from 49 to 23. The Immigration and Foreigners Act, 2025 replaced four older laws.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-fast-track-special-courts-extended",
+   "date": "2026-11",
+   "subject": "Governance",
+   "gs": [
+    "GS1",
+    "GS2"
+   ],
+   "title": "Fast Track Special Courts extended",
+   "text": "The Cabinet extended the scheme for 850 courts, including exclusive POCSO courts, till 31 March 2031. It is funded from the Nirbhaya Fund.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-leader-of-opposition-in-bengal-set-aside",
+   "date": "2026-11",
+   "subject": "Polity",
+   "gs": [
+    "GS2"
+   ],
+   "title": "Leader of Opposition in Bengal set aside",
+   "text": "The Calcutta High Court set aside the Speaker's recognition of a Leader of Opposition in the Assembly. In Parliament the post is recognised under a 1977 Act, and the Speaker has by custom required 10% of the House strength.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-constitution-day-77-years",
+   "date": "2026-11-26",
+   "subject": "Polity",
+   "gs": [
+    "GS2"
+   ],
+   "title": "Constitution Day: 77 years",
+   "text": "The President called for a national goal of decolonisation in institutions and flagged pending cases. The Constituent Assembly took 2 years, 11 months and 18 days; the Constitution was adopted on 26 November 1949.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-india-and-the-united-states-after-the-midterms",
+   "date": "2026-11",
+   "subject": "International relations",
+   "gs": [
+    "GS2"
+   ],
+   "title": "India and the United States after the midterms",
+   "text": "The Democrats won both the House and the Senate on 3 November. On 25 November the US Trade Representative proposed a tariff of up to 25% on India after a Section 301 probe into excess capacity, which could fall to 17% with a trade agreement. India denied any structural excess capacity.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-india-and-nepal-re-imagine-their-partnership",
+   "date": "2026-11-23",
+   "subject": "International relations",
+   "gs": [
+    "GS2"
+   ],
+   "title": "India and Nepal re-imagine their partnership",
+   "text": "Prime Minister Balendra Shah made his first bilateral visit abroad to India on 22 and 23 November. The joint vision covers the economy, energy, health, technology, agriculture and sports.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-manila-summits-asean-east-asia-summit-and-the-qu",
+   "date": "2026-11-17",
+   "subject": "International relations",
+   "gs": [
+    "GS2"
+   ],
+   "title": "Manila summits: ASEAN, East Asia Summit and the Quad",
+   "text": "The Prime Minister attended the 23rd ASEAN-India Summit and the 21st East Asia Summit in Manila, and then the Quad Leaders' Summit.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-india-and-bangladesh-extradition-and-a-river-tre",
+   "date": "2026-11",
+   "subject": "International relations",
+   "gs": [
+    "GS2"
+   ],
+   "title": "India and Bangladesh: extradition and a river treaty",
+   "text": "Dhaka said it will seek the extradition of former Prime Minister Sheikh Hasina; India called extradition a legal matter. The Ganga Waters Treaty of 1996 expires in December 2026 and talks have stalled.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-indian-ocean-rim-association-meets-in-new-delhi",
+   "date": "2026-11-27",
+   "subject": "International relations",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "title": "Indian Ocean Rim Association meets in New Delhi",
+   "text": "India, chair for 2025 to 2027, hosted the Council of Ministers. The Delhi Communique backed freedom of navigation and the safety of seafarers. On 25 November the Colombo Security Conclave adopted a roadmap for 2026-27 in Male.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-diaspora-and-tighter-mobility",
+   "date": "2026-11",
+   "subject": "International relations",
+   "gs": [
+    "GS1",
+    "GS2"
+   ],
+   "title": "Diaspora and tighter mobility",
+   "text": "Some US firms ended visa sponsorship for foreign consulting staff, and enrolment of Indian students in US universities fell. The 19th Pravasi Bharatiya Divas will be held in Kolkata from 7 to 9 January 2027.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-india-and-china-talk-on-the-eastern-sector",
+   "date": "2026-11-08",
+   "subject": "International relations",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "title": "India and China talk on the eastern sector",
+   "text": "A second round of Corps Commander-level talks for Arunachal Pradesh began, focusing on rules of engagement. India sanctioned 26 roads along the Line of Actual Control in the State.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-free-trade-agreements-from-signing-to-using",
+   "date": "2026-11",
+   "subject": "International relations",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "title": "Free trade agreements: from signing to using",
+   "text": "The Prime Minister asked industry whether it had planned to use India's many trade agreements. The India-EU agreement, concluded in January 2026, was awaiting signature.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-first-summit-of-the-us-china-and-russia",
+   "date": "2026-11-19",
+   "subject": "International relations",
+   "gs": [
+    "GS2"
+   ],
+   "title": "First summit of the US, China and Russia",
+   "text": "The three leaders met at Shenzhen on the sidelines of APEC and issued a short Declaration toward Peace. India, which is not an APEC member, said it had taken note.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-icj-finds-that-myanmar-committed-genocide",
+   "date": "2026-11-19",
+   "subject": "International relations",
+   "gs": [
+    "GS2"
+   ],
+   "title": "ICJ finds that Myanmar committed genocide",
+   "text": "In The Gambia v. Myanmar, the International Court of Justice held for the first time that a State had committed genocide, against the Rohingya. Duties under the Genocide Convention are owed to all parties. ICJ judgments bind, but enforcement rests with the Security Council.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-russia-and-ukraine-talks-and-strikes",
+   "date": "2026-11",
+   "subject": "International relations",
+   "gs": [
+    "GS2"
+   ],
+   "title": "Russia and Ukraine: talks and strikes",
+   "text": "Talks in Abu Dhabi produced a prisoner exchange, while the Kerch bridge was hit. India proposed a role in Black Sea shipping safety, as wheat, fertiliser and sunflower oil come from the region.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-hormuz-and-indian-seafarers",
+   "date": "2026-11-16",
+   "subject": "International relations",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "title": "Hormuz and Indian seafarers",
+   "text": "A gas tanker was attacked near the Strait of Hormuz; one Indian went missing and 21 crew were evacuated to Oman. At least 23 Indians, mostly seafarers, have been killed since the war began.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-japanese-forces-to-train-in-india",
+   "date": "2026-11-19",
+   "subject": "International relations",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "title": "Japanese forces to train in India",
+   "text": "At the 2+2 dialogue in Tokyo, India agreed to let Japan's Self-Defence Forces use Indian ranges for live-fire training for the first time.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-india-and-the-uae-to-co-develop-defence-systems",
+   "date": "2026-11",
+   "subject": "International relations",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "title": "India and the UAE to co-develop defence systems",
+   "text": "The 14th Joint Defence Cooperation Committee agreed on next-generation systems. The two have a Comprehensive Strategic Partnership (2017) and a trade pact in force since May 2022.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-india-and-egypt-open-trade-talks",
+   "date": "2026-11-15",
+   "subject": "International relations",
+   "gs": [
+    "GS2"
+   ],
+   "title": "India and Egypt open trade talks",
+   "text": "The Joint Trade Committee in Cairo agreed to draft terms of reference for a trade agreement and to promote trade in local currencies.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-first-sco-civilisational-dialogue-forum",
+   "date": "2026-11-22",
+   "subject": "International relations",
+   "gs": [
+    "GS1",
+    "GS2"
+   ],
+   "title": "First SCO Civilisational Dialogue Forum",
+   "text": "India hosted the forum at Purana Qila from 20 to 22 November. The Indraprastha Communique called for protecting heritage and fighting illicit trafficking of cultural property.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-pli-schemes-at-six-years",
+   "date": "2026-11-12",
+   "subject": "Economy",
+   "gs": [
+    "GS3"
+   ],
+   "title": "PLI schemes at six years",
+   "text": "A NITI Aayog and IIM Ahmedabad study found investment of ₹2.40 lakh crore (76% of target) but only 8.49 lakh jobs (28% of target) up to March 2026. Incentives paid were 18.51% of the ₹1.91 lakh crore outlay.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-critical-minerals-building-material-security",
+   "date": "2026-11",
+   "subject": "Economy",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Critical minerals: building material security",
+   "text": "China brought in export licences for some capital goods. India approved ₹2,814 crore to support processing of lithium and nickel, and prohibited exports of battery black mass on 11 November.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-states-cash-transfers-squeeze-budgets",
+   "date": "2026-11",
+   "subject": "Economy",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "title": "States' cash transfers squeeze budgets",
+   "text": "A PRS study of 128 schemes found that States will spend about ₹4 lakh crore on unconditional cash transfers in 2026-27, about 1% of GDP and more than double the level of 2022-23.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-poverty-and-targeting",
+   "date": "2026-11",
+   "subject": "Economy",
+   "gs": [
+    "GS1",
+    "GS3"
+   ],
+   "title": "Poverty and targeting",
+   "text": "A World Bank brief put extreme poverty at $3 a day at 2.6% in 2022-23, down from 27.1% in 2011-12. A study of the free food grain scheme found that 13.2% of beneficiary households should not have been included.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-record-exports-wide-deficit",
+   "date": "2026-11",
+   "subject": "Economy",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Record exports, wide deficit",
+   "text": "Goods exports reached $49.47 billion in October and imports $89.35 billion, leaving a deficit of $39.88 billion. Net FDI was minus $4.95 billion in September.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-labour-codes-at-one-year",
+   "date": "2026-11-21",
+   "subject": "Economy",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Labour Codes at one year",
+   "text": "The four Codes completed a year in force. Real factory wages rose only 0.7% in 2024-25, while youth unemployment rose from 14.6% to 15.9%, according to the World Bank brief.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-banking-provisioning-and-liquidity",
+   "date": "2026-11",
+   "subject": "Economy",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Banking: provisioning and liquidity",
+   "text": "The RBI cut the minimum daily cash reserve balance from 99% to 90% of the requirement from 1 December. The Expected Credit Loss model takes effect from 1 April 2027.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-the-rice-paradox-record-stocks-rising-prices",
+   "date": "2026-11-06",
+   "subject": "Agriculture",
+   "gs": [
+    "GS3"
+   ],
+   "title": "The rice paradox: record stocks, rising prices",
+   "text": "Rice prices rose after a weak monsoon even though central stocks were a record 55.5 million tonnes on 1 October. Traders and millers must declare stocks every Friday.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-support-for-grid-scale-energy-storage",
+   "date": "2026-11",
+   "subject": "Economy",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Support for grid-scale energy storage",
+   "text": "The Cabinet approved viability gap funding of ₹14,500 crore for 92 GWh of storage: 60 GWh pumped storage, 30 GWh batteries and 2 GWh of new technologies.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-core-industries-grow-10-9-in-october",
+   "date": "2026-11",
+   "subject": "Economy",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Core industries grow 10.9% in October",
+   "text": "This is the highest in the new series with base year 2022-23, which has nine industries after iron ore was added. Electricity made the largest contribution.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-gst-collections",
+   "date": "2026-11",
+   "subject": "Economy",
+   "gs": [
+    "GS3"
+   ],
+   "title": "GST collections",
+   "text": "Gross collections were ₹2.31 lakh crore in October, up 23%. In the GST Council the Centre has one-third of the votes, the States two-thirds, and decisions need three-fourths.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-cap-proposed-on-some-foreign-remittances",
+   "date": "2026-11",
+   "subject": "Economy",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Cap proposed on some foreign remittances",
+   "text": "The RBI proposed a cap of ₹50 lakh on select remittances under the Liberalised Remittance Scheme, which now allows $2.5 lakh a person a year.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-patna-s-first-municipal-bond",
+   "date": "2026-11",
+   "subject": "Economy",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "title": "Patna's first municipal bond",
+   "text": "Patna listed a ₹200 crore bond, the first from Bihar. Bengaluru issued India's first municipal bond in 1997.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-margins-capped-on-137-cancer-medicines",
+   "date": "2026-11",
+   "subject": "Economy",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "title": "Margins capped on 137 cancer medicines",
+   "text": "The National Pharmaceutical Pricing Authority acted under the Drugs (Prices Control) Order, 2013.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-gi-row-over-hapus",
+   "date": "2026-11",
+   "subject": "Economy",
+   "gs": [
+    "GS1",
+    "GS3"
+   ],
+   "title": "GI row over Hapus",
+   "text": "Konkan Alphonso growers, who hold a GI tag from 2018, opposed an application for Valsad Hapus from Gujarat. Registration under the 1999 Act lasts 10 years and can be renewed.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-seaborne-trade-slows",
+   "date": "2026-11",
+   "subject": "Economy",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Seaborne trade slows",
+   "text": "UNCTAD found that seaborne trade grew 1.9% in 2025 and expects no growth in 2026, because of disruption at Hormuz, the Red Sea, the Black Sea and Panama. India's ports handle about 95% of its trade by volume.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-ten-years-of-demonetisation",
+   "date": "2026-11-08",
+   "subject": "Economy",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Ten years of demonetisation",
+   "text": "Cash with the public stood at ₹42.55 lakh crore, far above the level before 2016. About 99% of the demonetised notes had returned to banks.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-fertiliser-subsidy-for-rabi-2026-27",
+   "date": "2026-11-11",
+   "subject": "Agriculture",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Fertiliser subsidy for rabi 2026-27",
+   "text": "The Cabinet approved nutrient-based subsidy rates with an outlay of about ₹62,370 crore, 64% more than last rabi. DAP stays at ₹1,350 a bag. Urea is outside this scheme.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-credit-guarantees-for-micro-units-and-stand-up-i",
+   "date": "2026-11-11",
+   "subject": "Schemes",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "title": "Credit guarantees for micro units and Stand-Up India",
+   "text": "The Cabinet extended the Credit Guarantee Fund for Micro Units to 31 March 2031 with a corpus of ₹5,000 crore, and Stand-Up India with a corpus of ₹4,111 crore.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-the-new-rural-job-guarantee-law",
+   "date": "2026-11",
+   "subject": "Schemes",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "title": "The new rural job guarantee law",
+   "text": "The VB-G RAM G Act, 2025, which replaced MGNREGA from 1 July 2026, guarantees 125 days of work a year, up from 100. Funding moves to allocations fixed by the Centre; critics fear this may weaken the right to work.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-lakhpati-didis",
+   "date": "2026-11",
+   "subject": "Schemes",
+   "gs": [
+    "GS1",
+    "GS2"
+   ],
+   "title": "Lakhpati Didis",
+   "text": "Self-help groups under the rural livelihoods mission have about 3.46 crore women earning at least ₹1 lakh a year; a later statement put it at over 3.7 crore.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-swachh-bharat-mission-grameen-phase-ii",
+   "date": "2026-11",
+   "subject": "Schemes",
+   "gs": [
+    "GS2"
+   ],
+   "title": "Swachh Bharat Mission (Grameen) Phase II",
+   "text": "About 5.26 lakh villages have reached ODF Plus (Model) status. A new self-assessment for gram panchayats, Swachh Seva Aankalan, was introduced.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-epfo-3-0",
+   "date": "2026-11",
+   "subject": "Schemes",
+   "gs": [
+    "GS3"
+   ],
+   "title": "EPFO 3.0",
+   "text": "The rollout is planned around February 2027, with contributions linked to the Universal Account Number and withdrawals through UPI.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-vibrant-villages-programme",
+   "date": "2026-11",
+   "subject": "Schemes",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "title": "Vibrant Villages Programme",
+   "text": "Works worth ₹5,610 crore were launched in Arunachal Pradesh. The programme treats border villages as India's first villages, not the last.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-pm-surya-ghar",
+   "date": "2026-11",
+   "subject": "Schemes",
+   "gs": [
+    "GS3"
+   ],
+   "title": "PM Surya Ghar",
+   "text": "More than 21 lakh of the 65 lakh homes with rooftop solar have received a zero electricity bill. The target is 1 crore households.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-udan-routes-that-end-with-the-subsidy",
+   "date": "2026-11",
+   "subject": "Schemes",
+   "gs": [
+    "GS3"
+   ],
+   "title": "UDAN: routes that end with the subsidy",
+   "text": "Shivamogga airport lost its only scheduled flights at the end of the three-year subsidy. Routes often collapse once viability gap funding ends.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-delhi-s-winter-air-and-the-clean-air-programme",
+   "date": "2026-11",
+   "subject": "Environment",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Delhi's winter air and the clean air programme",
+   "text": "Stage III curbs were invoked in Delhi-NCR. The pollution board set an emission limit of 50 mg per cubic metre for 17 highly polluting industries. Funding is in doubt after the 16th Finance Commission ended air-quality grants for million-plus cities.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-a-very-strong-el-nino",
+   "date": "2026-11-13",
+   "subject": "Geography and disasters",
+   "gs": [
+    "GS1",
+    "GS3"
+   ],
+   "title": "A very strong El Nino",
+   "text": "The US weather agency said El Nino will stay strong to very strong through January to March 2027. India's southwest monsoon was 12.6% below the long period average.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-new-rules-for-solid-and-battery-waste",
+   "date": "2026-11",
+   "subject": "Environment",
+   "gs": [
+    "GS3"
+   ],
+   "title": "New rules for solid and battery waste",
+   "text": "The Solid Waste Management Rules, 2026 require four-stream segregation: wet, dry, sanitary and special-care waste. Wayanad became India's first e-waste-free district.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-the-siang-project-and-its-critics",
+   "date": "2026-11",
+   "subject": "Environment",
+   "gs": [
+    "GS1",
+    "GS3"
+   ],
+   "title": "The Siang project and its critics",
+   "text": "The 11,200 MW project in Arunachal Pradesh faced resistance from the Adi community at Geku, where the survey was done under police protection.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-great-nicobar-port-in-a-biodiversity-hotspot",
+   "date": "2026-11",
+   "subject": "Environment",
+   "gs": [
+    "GS1",
+    "GS3"
+   ],
+   "title": "Great Nicobar: port in a biodiversity hotspot",
+   "text": "The Calcutta High Court deferred to 13 January 2027 its hearing on alleged violations of the Forest Rights Act. A survey recorded 643 leatherback nests at Galathea Bay in 2023-24.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-tigers-cheetahs-and-elephants",
+   "date": "2026-11",
+   "subject": "Environment",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Tigers, cheetahs and elephants",
+   "text": "Maharashtra withdrew the Tiger Conservation Plans of four reserves pending approval. India now has 62 cheetahs, 43 of them born in India.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-cyclone-akvan",
+   "date": "2026-11-20",
+   "subject": "Geography and disasters",
+   "gs": [
+    "GS1",
+    "GS3"
+   ],
+   "title": "Cyclone Akvan",
+   "text": "The storm, named by Iran, weakened before crossing the coast near Gopalpur and brought heavy rain to Odisha and West Bengal.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-yamuna-treated-as-one-ecosystem",
+   "date": "2026-11-04",
+   "subject": "Environment",
+   "gs": [
+    "GS1",
+    "GS3"
+   ],
+   "title": "Yamuna treated as one ecosystem",
+   "text": "The Supreme Court asked the pollution board to monitor water quality at every State and district boundary. Its expert committee advised phasing out river sand mining in three years.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-ozone-hole-large-but-shallower",
+   "date": "2026-11",
+   "subject": "Environment",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Ozone hole: large but shallower",
+   "text": "The 2026 Antarctic hole was the largest in a decade, at about 27.3 million sq km, but shallower. The layer remains on track to recover.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-first-nationwide-count-of-turtle-nests",
+   "date": "2026-11",
+   "subject": "Environment",
+   "gs": [
+    "GS3"
+   ],
+   "title": "First nationwide count of turtle nests",
+   "text": "The assessment counted 18,713 solitary Olive Ridley nests in 2024-25. Mass nesting, called arribada, takes place at Gahirmatha, Rushikulya and the Devi river mouth.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-green-india-mission-falls-short",
+   "date": "2026-11",
+   "subject": "Environment",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Green India Mission falls short",
+   "text": "A parliamentary panel called the mission a complete failure on its targets. It is one of eight missions under the climate action plan of 2008.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-tuberculosis-a-missed-target-a-rejected-patent",
+   "date": "2026-11-12",
+   "subject": "Science and technology",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "title": "Tuberculosis: a missed target, a rejected patent",
+   "text": "WHO said about 10.6 million people developed TB in 2025. India missed its 2025 goal of ending TB. The Patent Office rejected a patent on the BPaL drug combination, opening the way for cheaper generics.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-ai-and-india",
+   "date": "2026-11",
+   "subject": "Science and technology",
+   "gs": [
+    "GS3"
+   ],
+   "title": "AI and India",
+   "text": "AI start-ups raised about $1.6 billion in January to September 2026, and more computing power is planned under the IndiaAI Mission. Petitions challenge a large data centre campus in Visakhapatnam.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-india-s-space-sector",
+   "date": "2026-11",
+   "subject": "Science and technology",
+   "gs": [
+    "GS3"
+   ],
+   "title": "India's space sector",
+   "text": "After two PSLV failures, ISRO redesigned the third stage. The first industry-built PSLV has slipped to early 2027. Matsya-6000, India's crewed deep-sea vehicle, will dive in early 2027.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-antimicrobial-resistance",
+   "date": "2026-11",
+   "subject": "Science and technology",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "title": "Antimicrobial resistance",
+   "text": "The Health Ministry proposed stricter rules for antimicrobials. A study of Chennai Metro surfaces found 206 resistance gene families.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-india-s-first-h5n1-vaccine-for-poultry",
+   "date": "2026-11",
+   "subject": "Science and technology",
+   "gs": [
+    "GS3"
+   ],
+   "title": "India's first H5N1 vaccine for poultry",
+   "text": "ICAR-NIHSAD, Bhopal developed it. Bird flu has reached dairy cattle in the US and many wild mammals, which shows the need for a One Health approach.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-supercomputers-china-on-top",
+   "date": "2026-11",
+   "subject": "Science and technology",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Supercomputers: China on top",
+   "text": "LineShine at Shenzhen topped the list at 2.198 exaflops. India's best, Shakti Cloud, is at No. 35.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-voyager-1-is-one-light-day-away",
+   "date": "2026-11-18",
+   "subject": "Science and technology",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Voyager 1 is one light-day away",
+   "text": "It is the first human-made object at this distance, about 26 billion km. The BepiColombo mission entered orbit around Mercury.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-ligo-india",
+   "date": "2026-11",
+   "subject": "Science and technology",
+   "gs": [
+    "GS3"
+   ],
+   "title": "LIGO-India",
+   "text": "The gravitational-wave observatory at Aundha, Hingoli is set to begin its first observing run in 2030.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-ai-models-design-virus-genomes",
+   "date": "2026-11",
+   "subject": "Science and technology",
+   "gs": [
+    "GS3"
+   ],
+   "title": "AI models design virus genomes",
+   "text": "Researchers used the Evo models to design genomes of bacteriophages; 16 of about 300 designs worked. Uses include treatment of resistant infections; biosecurity is a concern.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-agnipath-revised",
+   "date": "2026-11-04",
+   "subject": "Defence and security",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Agnipath revised",
+   "text": "The Cabinet kept the 25% regular absorption after four years and offered the rest an optional second tour of two years. Those willing who meet the selection criteria can then join as regular soldiers.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-cyber-fraud-new-rbi-draft-rules",
+   "date": "2026-11",
+   "subject": "Defence and security",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Cyber fraud: new RBI draft rules",
+   "text": "Customers may name a trusted person who must approve large transfers, and use a stop switch to block all future debits at once.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-china-and-pakistan-hold-a-joint-army-exercise",
+   "date": "2026-11",
+   "subject": "Defence and security",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "title": "China and Pakistan hold a joint army exercise",
+   "text": "Karakoram-2026 in Xinjiang was their first army-level joint exercise, covering high-altitude operations and drones.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-manipur-and-the-anti-naxal-theatre",
+   "date": "2026-11",
+   "subject": "Defence and security",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Manipur and the anti-Naxal theatre",
+   "text": "The inquiry into the 2023 violence got a sixth extension, to 20 May 2027. The CRPF moved a battalion from Sukma to Manipur, the first such withdrawal.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-drug-trafficking",
+   "date": "2026-11",
+   "subject": "Defence and security",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Drug trafficking",
+   "text": "Police in Keralam broke an international MDMA network, and over 70 kg of heroin worth about ₹700 crore was seized in Chennai.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-defence-modernisation",
+   "date": "2026-11",
+   "subject": "Defence and security",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Defence modernisation",
+   "text": "The Defence Acquisition Council approved Project 18A destroyers, about ₹80,000 crore and about 75% indigenous. The last Project 17A frigate, Vindhyagiri, was delivered.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-pralay-missile-completes-user-trials",
+   "date": "2026-11",
+   "subject": "Defence and security",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Pralay missile completes user trials",
+   "text": "It is a quasi-ballistic, surface-to-surface missile with a range of 150 to 500 km and conventional warheads, developed by DRDO.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-il-76-lands-at-mudh-nyoma",
+   "date": "2026-11",
+   "subject": "Defence and security",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Il-76 lands at Mudh-Nyoma",
+   "text": "The Air Force landing in eastern Ladakh, at 13,629 feet, is the highest for the type.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-first-anaemia-survey-using-venous-blood",
+   "date": "2026-11",
+   "subject": "Society",
+   "gs": [
+    "GS1",
+    "GS2"
+   ],
+   "title": "First anaemia survey using venous blood",
+   "text": "It found anaemia in 41.8% of children, 56% of women and 44% of pregnant women.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-reform-of-entrance-examinations",
+   "date": "2026-11",
+   "subject": "Society",
+   "gs": [
+    "GS2",
+    "GS4"
+   ],
+   "title": "Reform of entrance examinations",
+   "text": "A task force held consultations; most States backed weightage for Class 12 marks in NEET-UG, more than one attempt a year and a computer-based test.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-equity-rules-on-campus",
+   "date": "2026-11-05",
+   "subject": "Society",
+   "gs": [
+    "GS1",
+    "GS2"
+   ],
+   "title": "Equity rules on campus",
+   "text": "The Centre told the Supreme Court that it plans a committee to revisit the UGC equity regulations, 2026, which the Court has stayed.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-unpaid-care-work-to-be-counted",
+   "date": "2026-11",
+   "subject": "Society",
+   "gs": [
+    "GS1",
+    "GS2"
+   ],
+   "title": "Unpaid care work to be counted",
+   "text": "Official labour surveys will add questions on unpaid care work. Women spend about 289 minutes a day on domestic work, and men about 88 (Time Use Survey 2024).",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-an-ageing-keralam",
+   "date": "2026-11",
+   "subject": "Society",
+   "gs": [
+    "GS1",
+    "GS2"
+   ],
+   "title": "An ageing Keralam",
+   "text": "The State set up a dedicated department for the elderly. Its share of people aged 60 and above is projected to rise from 13% (2011) to 23% (2036).",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-vitamin-b12-deficiency",
+   "date": "2026-11",
+   "subject": "Society",
+   "gs": [
+    "GS2"
+   ],
+   "title": "Vitamin B12 deficiency",
+   "text": "An ICMR study found about two-thirds of adolescents deficient. The vitamin is found naturally only in animal foods.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-north-and-south-block-to-become-a-museum",
+   "date": "2026-11-11",
+   "subject": "Art and culture",
+   "gs": [
+    "GS1"
+   ],
+   "title": "North and South Block to become a museum",
+   "text": "The Cabinet committee approved ₹3,230 crore for the Yuge Yugeen Bharat National Museum. Ancestral remains of Nagas returned to Kohima from Oxford.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-janjatiya-gaurav-diwas",
+   "date": "2026-11-15",
+   "subject": "Art and culture",
+   "gs": [
+    "GS1"
+   ],
+   "title": "Janjatiya Gaurav Diwas",
+   "text": "The day honours Birsa Munda. The national event was held at Gadchiroli.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-underwater-finds-at-poompuhar",
+   "date": "2026-11",
+   "subject": "Art and culture",
+   "gs": [
+    "GS1"
+   ],
+   "title": "Underwater finds at Poompuhar",
+   "text": "Three phases of exploration off the Tamil Nadu coast found over 250 ceramic pieces, ring wells and the first torpedo jar fragment from an Indian underwater survey.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-india-biennale-at-purana-qila",
+   "date": "2026-11",
+   "subject": "Art and culture",
+   "gs": [
+    "GS1"
+   ],
+   "title": "India Biennale at Purana Qila",
+   "text": "The second edition runs from 4 December 2026 to 21 March 2027 across 22 venues.",
+   "from": "Monthly compilation",
+   "src": []
+  },
+  {
+   "id": "2611-india-s-pavilion-wins-at-venice",
+   "date": "2026-11",
+   "subject": "Art and culture",
+   "gs": [
+    "GS1"
+   ],
+   "title": "India's pavilion wins at Venice",
+   "text": "The India Pavilion at the Venice Biennale 2026 won the Visitors' Lion.",
+   "from": "Monthly compilation",
+   "src": []
   }
  ]
 }

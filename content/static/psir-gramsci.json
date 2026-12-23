@@ -10,77 +10,21 @@
  "sections": [
   {
    "h": "Hegemony",
-   "points": [
-    {
-     "b": "Meaning",
-     "t": "Intellectual and moral leadership by which a class makes its view of the world the common sense of society."
-    },
-    {
-     "b": "Not only ideas",
-     "t": "It needs real concessions to allied groups and a base in the economy."
-    },
-    {
-     "b": "Integral State",
-     "t": "The State is political society plus civil society: \"hegemony protected by the armour of coercion\"."
-    },
-    {
-     "b": "Common sense and good sense",
-     "t": "Common sense is a mixed, inherited view. Its healthy core, good sense, can be developed into criticism."
-    },
-    {
-     "b": "Counter-hegemony",
-     "t": "A new bloc must win leadership before it wins power."
-    }
+   "paras": [
+    "Gramsci asked why revolution failed in Western Europe although conditions seemed ready. His answer was **hegemony**: the **intellectual and moral leadership** by which a class makes its view of the world the common sense of society. It is not only a matter of ideas, for it needs real concessions to allied groups. The State in the full sense is therefore political society plus civil society, **\"hegemony protected by the armour of coercion\"**. **Common sense** is a mixed, inherited view, and its healthy core, **good sense**, can grow into criticism."
    ]
   },
   {
-   "h": "Strategy",
-   "points": [
-    {
-     "b": "War of manoeuvre",
-     "t": "Direct attack on the State, as in Russia in 1917, where civil society was weak."
-    },
-    {
-     "b": "War of position",
-     "t": "A slow struggle in schools, unions, press and culture, needed in the West."
-    },
-    {
-     "b": "Historic bloc",
-     "t": "Unity of economic structure with ideas and institutions."
-    },
-    {
-     "b": "Passive revolution",
-     "t": "Change led from above that absorbs opposition, as in Italian unification."
-    },
-    {
-     "b": "Modern prince",
-     "t": "The party as a collective educator, an idea taken from Machiavelli."
-    }
+   "h": "Strategy: war of position",
+   "paras": [
+    "In Russia in 1917 civil society was weak, so a direct attack, or **war of manoeuvre**, could succeed. In the West a **war of position** is needed, a slow struggle in schools, unions, press and culture. A new **historic bloc** must win leadership before it wins power. When change is led from above and absorbs opposition, as in Italian unification, he calls it **passive revolution**. The party is the **\"modern prince\"**, a collective educator."
    ]
   },
   {
    "h": "Intellectuals",
-   "points": [
-    {
-     "b": "All are intellectuals",
-     "t": "But not all have that function in society."
-    },
-    {
-     "b": "Traditional",
-     "t": "Priests, scholars and teachers who feel independent of class."
-    },
-    {
-     "b": "Organic",
-     "t": "Those who grow with a class and give it self-awareness, such as managers, organisers and journalists."
-    },
-    {
-     "b": "Subaltern",
-     "t": "Groups under the leadership of others. The Southern Question joins peasants and workers."
-    }
-   ]
-  },
-  {
-   "h": "Compared with other Marxists",
+   "paras": [
+    "All people are intellectuals, he says, but not all have that function in society. **Traditional intellectuals** such as priests and scholars feel independent of class. **Organic intellectuals** grow with a class and give it self-awareness. **Subaltern** groups live under the leadership of others and must build their own."
+   ],
    "table": {
     "head": [
      "Theme",
@@ -112,76 +56,22 @@
    }
   },
   {
-   "h": "Scholars' debate",
-   "table": {
-    "head": [
-     "Scholar",
-     "View"
-    ],
-    "rows": [
-     [
-      "Norberto Bobbio",
-      "Gramsci moves civil society into the superstructure"
-     ],
-     [
-      "Perry Anderson",
-      "\"The Antinomies of Antonio Gramsci\" (1976) finds his terms shift and underrate coercion in the West"
-     ],
-     [
-      "Laclau and Mouffe",
-      "Hegemony and Socialist Strategy (1985) frees hegemony from class for a radical democracy"
-     ],
-     [
-      "Stuart Hall",
-      "Uses it to read Thatcherism as authoritarian populism"
-     ],
-     [
-      "Robert Cox",
-      "Extends it to world order"
-     ],
-     [
-      "Ranajit Guha",
-      "The colonial State in India was \"dominance without hegemony\""
-     ],
-     [
-      "Partha Chatterjee",
-      "Indian nationalism as passive revolution"
-     ]
-    ]
-   }
+   "h": "The scholars' debate",
+   "paras": [
+    "**Norberto Bobbio** stressed that Gramsci moves **civil society into the superstructure**. **Perry Anderson**, in **\"The Antinomies of Antonio Gramsci\" (1976)**, found that his terms shift and that he underrates **coercion in the West**. **Ernesto Laclau and Chantal Mouffe**, in **Hegemony and Socialist Strategy (1985)**, freed hegemony from class and used it for a **radical democracy**. **Stuart Hall** used it to read Thatcherism as **authoritarian populism**, and **Robert Cox** extended it to **world order**.",
+    "Indian scholarship has been especially creative. **Ranajit Guha** called the colonial State **dominance without hegemony**, and **Partha Chatterjee** read Indian nationalism as a **passive revolution**."
+   ]
   },
   {
    "h": "Evaluation",
-   "points": [
-    {
-     "b": "Strength",
-     "t": "Explains why people consent to unequal orders and why culture is political."
-    },
-    {
-     "b": "Weakness",
-     "t": "Fragmentary notes, written under censorship, allow opposite readings. How does one know when hegemony has been won?"
-    }
+   "paras": [
+    "Gramsci explains why people **consent to unequal orders** and why culture is political. The Notebooks are fragments written under censorship, so opposite readings are possible, and he does not say clearly how one knows when hegemony has been won."
    ]
   },
   {
    "h": "Contemporary relevance",
-   "points": [
-    {
-     "b": "Media and platforms",
-     "t": "Agenda setting, influencers and algorithms shape common sense."
-    },
-    {
-     "b": "Populism",
-     "t": "Leaders of right and left compete to define \"the people\"."
-    },
-    {
-     "b": "Interregnum",
-     "t": "His line that the old is dying and the new cannot yet be born is widely used for the present world order."
-    },
-    {
-     "b": "India",
-     "t": "Bipan Chandra described the national movement as a Gramscian war of position. Anti-caste and farmers' movements build counter-hegemony."
-    }
+   "paras": [
+    "Agenda setting, influencers and algorithms now shape **common sense**. Leaders of right and left compete to define **the people**. His remark that the old is dying and the new cannot be born is widely applied to the present **world order**. In India **Bipan Chandra** described the national movement as a **war of position**, and anti-caste and farmers' movements can be read as counter-hegemony."
    ]
   }
  ],

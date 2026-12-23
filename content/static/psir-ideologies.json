@@ -9,7 +9,10 @@
  "intro": "An ideology explains the present, imagines a better future and suggests how to get there. The six in the syllabus can be compared on four points: human nature, the State, freedom and method of change.",
  "sections": [
   {
-   "h": "At a glance",
+   "h": "Comparing ideologies",
+   "paras": [
+    "An ideology explains the present, imagines a better future and suggests how to get there. The six in the syllabus can be compared on human nature, the State and the method of change."
+   ],
    "table": {
     "head": [
      "Ideology",
@@ -59,141 +62,39 @@
   },
   {
    "h": "Liberalism",
-   "points": [
-    {
-     "b": "Classical",
-     "t": "Locke, Adam Smith: rights, free trade and limited rule."
-    },
-    {
-     "b": "Modern",
-     "t": "T.H. Green, Hobhouse, Keynes: the State should create conditions for freedom."
-    },
-    {
-     "b": "Contemporary",
-     "t": "Rawls's egalitarian form and the neo-liberal form of Hayek and Friedman."
-    },
-    {
-     "b": "Berlin, 1958",
-     "t": "Negative liberty is freedom from interference. Positive liberty is self-mastery, open to misuse. Philip Pettit adds freedom as non-domination."
-    },
-    {
-     "b": "Critics",
-     "t": "Communitarians, Marxists, feminists. Patrick Deneen argues that liberalism failed because it succeeded."
-    }
+   "paras": [
+    "**Classical liberalism** in **Locke** and **Adam Smith** stands for rights, free trade and limited rule. **Modern liberalism** in **T.H. Green**, **L.T. Hobhouse** and **Keynes** asks the State to create the conditions of freedom. In our time **Rawls** gives it an egalitarian form, while **Hayek** and **Friedman** give it a neo-liberal one. **Isaiah Berlin (1958)** separated **negative liberty**, freedom from interference, from **positive liberty**, or self-mastery, and warned that the second can be misused. **Philip Pettit** adds a third idea, freedom as **non-domination**. **Patrick Deneen** argues that liberalism failed because it succeeded: it dissolved the ties on which it depended."
    ]
   },
   {
-   "h": "Socialism",
-   "points": [
-    {
-     "b": "Forms",
-     "t": "Early or \"utopian\" (Owen, Fourier), Fabian (the Webbs), syndicalist, guild (G.D.H. Cole), democratic."
-    },
-    {
-     "b": "Bernstein",
-     "t": "Evolutionary socialism through votes and reform."
-    },
-    {
-     "b": "Rosa Luxemburg",
-     "t": "Reform alone cannot end capitalism."
-    },
-    {
-     "b": "Third Way",
-     "t": "Anthony Giddens, adopted by Tony Blair."
-    },
-    {
-     "b": "India",
-     "t": "Nehru's planning, Lohia's joining of caste and class, JP's total revolution."
-    }
-   ]
-  },
-  {
-   "h": "Marxism",
-   "points": [
-    {
-     "b": "Core",
-     "t": "History as class struggle, exploitation, communism."
-    },
-    {
-     "b": "After Marx",
-     "t": "Lenin: vanguard party and imperialism. Mao: peasants. Gramsci: hegemony. Frankfurt School: culture industry."
-    },
-    {
-     "b": "Balance",
-     "t": "Strong as a critique of capitalism, weak as a design for free institutions."
-    }
+   "h": "Socialism and Marxism",
+   "paras": [
+    "Socialism has many forms, from the **utopian** plans of **Owen** and **Fourier** to the **Fabianism** of the **Webbs** and the **guild socialism** of **G.D.H. Cole**. **Eduard Bernstein** believed in **evolutionary** change through votes, but **Rosa Luxemburg** replied that reform alone cannot end capitalism. **Anthony Giddens** later offered a **Third Way**. In India **Nehru** relied on planning, **Lohia** joined caste with class, and **Jayaprakash Narayan** called for **total revolution**.",
+    "**Marxism** is one form of socialism. It reads history as class struggle and aims at a classless society. **Lenin** added the vanguard party and a theory of imperialism, **Mao** the peasantry, **Gramsci** hegemony, and the **Frankfurt School** the **culture industry**. It is strong as a **critique of capitalism** and weak as a **design for free institutions**."
    ]
   },
   {
    "h": "Fascism",
-   "points": [
-    {
-     "b": "Features",
-     "t": "Extreme nationalism, leader worship, contempt for parliament, corporatist economy, enemies within, glory of war."
-    },
-    {
-     "b": "Mussolini",
-     "t": "\"Everything in the State, nothing outside the State, nothing against the State.\""
-    },
-    {
-     "b": "Explanations",
-     "t": "Marxists: a weapon of capital in crisis. Erich Fromm: escape from freedom. Arendt: totalitarianism, mainly for Nazism. Robert Paxton: judge it by actions and stages."
-    },
-    {
-     "b": "Umberto Eco",
-     "t": "\"Ur-Fascism\" (1995): a list of family traits. Use the word with care and do not apply it to every strong leader."
-    }
+   "paras": [
+    "Fascism joins extreme nationalism, worship of the leader, contempt for parliament and glory of war. **Mussolini** summed it up: **\"Everything in the State, nothing outside the State, nothing against the State.\"** Marxists explain it as a weapon of capital in crisis. **Erich Fromm** saw an **escape from freedom**. **Robert Paxton** asks us to judge it by **actions and stages** and not by words, and **Umberto Eco**, in **\"Ur-Fascism\" (1995)**, lists its family traits. The word should be used with care and not for every strong leader."
    ]
   },
   {
    "h": "Gandhism",
-   "points": [
-    {
-     "b": "Core",
-     "t": "Truth, non-violence, swaraj, trusteeship, sarvodaya."
-    },
-    {
-     "b": "Is it an ideology?",
-     "t": "He said \"There is no such thing as Gandhism\". It is better seen as a way of life with political effects."
-    }
+   "paras": [
+    "Gandhian thought rests on truth, non-violence, swaraj, trusteeship and sarvodaya. Gandhi himself said, **\"There is no such thing as Gandhism\"**. It is better understood as a **way of life with political effects** than as a closed doctrine."
    ]
   },
   {
    "h": "Feminism",
-   "points": [
-    {
-     "b": "Waves",
-     "t": "Vote and law; body, family and work; difference and diversity; digital activism such as #MeToo."
-    },
-    {
-     "b": "Schools",
-     "t": "Liberal (Wollstonecraft, Mill), socialist, radical (Kate Millett), postmodern (Judith Butler), intersectional."
-    },
-    {
-     "b": "Slogan",
-     "t": "\"The personal is political.\""
-    },
-    {
-     "b": "India",
-     "t": "Savitribai Phule and Tarabai Shinde in the nineteenth century. Dalit feminism (Sharmila Rege, Gopal Guru on \"Dalit women talk differently\"). Nivedita Menon on seeing like a feminist."
-    }
+   "paras": [
+    "Feminism has moved in waves: vote and law; body, family and work; difference and diversity; and digital activism such as **#MeToo**. **Mary Wollstonecraft** and **J.S. Mill** represent the liberal school, **Kate Millett** the radical, and **Judith Butler** the postmodern. Its best-known slogan is **\"the personal is political\"**. In India **Savitribai Phule** and **Tarabai Shinde** wrote and worked in the nineteenth century. **Sharmila Rege** and **Gopal Guru** brought out the distinct voice of **Dalit women**, and **Nivedita Menon** shows what it means to see like a feminist."
    ]
   },
   {
    "h": "Contemporary relevance",
-   "points": [
-    {
-     "b": "Populism",
-     "t": "Cas Mudde: a thin ideology that sets a pure people against a corrupt elite and joins with left or right."
-    },
-    {
-     "b": "Ecologism",
-     "t": "Limits to growth challenge both liberal and socialist faith in production."
-    },
-    {
-     "b": "Mixed forms",
-     "t": "Real governments combine market, welfare and nationalism."
-    }
+   "paras": [
+    "**Cas Mudde** calls populism a **thin ideology** that sets a pure people against a corrupt elite and joins with left or right. **Ecologism** challenges the faith of both liberals and socialists in endless production. Real governments mix market, welfare and nationalism, so ideologies are best used as **maps for comparison** and not as labels."
    ]
   }
  ],

@@ -8,152 +8,47 @@
  "intro": "John Rawls asked a simple question: what rules would free and equal people choose if they did not know their own place in society? A Theory of Justice (1971) revived political philosophy, and most later theories of justice are arguments with it.",
  "sections": [
   {
-   "h": "The idea before Rawls",
-   "points": [
-    {
-     "b": "Plato",
-     "t": "Justice as each part of the soul and the city doing its own work."
-    },
-    {
-     "b": "Aristotle",
-     "t": "Distributive justice gives by merit; corrective justice repairs wrongs. Treat equals equally and unequals unequally."
-    },
-    {
-     "b": "Utilitarians",
-     "t": "The greatest happiness of the greatest number. Rawls objects that this can sacrifice a few for the gain of many."
-    }
+   "h": "Justice before Rawls",
+   "paras": [
+    "For **Plato** justice meant each part of the soul and the city doing its own work. **Aristotle** divided it into **distributive justice**, which gives by merit, and **corrective justice**, which repairs wrongs. The **utilitarians** measured right by the greatest happiness of the greatest number. Rawls's main objection to them was that such a rule could **sacrifice a few for the gain of many**."
    ]
   },
   {
-   "h": "Rawls: justice as fairness",
-   "points": [
-    {
-     "b": "Original position",
-     "t": "A thought experiment in the social contract tradition of Locke, Rousseau and Kant."
-    },
-    {
-     "b": "Veil of ignorance",
-     "t": "The parties do not know their class, talents, religion or idea of the good life, so they choose fairly."
-    },
-    {
-     "b": "Primary goods",
-     "t": "Rights, liberties, opportunities, income, wealth and the social bases of self-respect: things every person needs whatever their plans."
-    },
-    {
-     "b": "First principle",
-     "t": "Equal basic liberties for all."
-    },
-    {
-     "b": "Second principle",
-     "t": "Inequalities must be attached to positions open to all under fair equality of opportunity, and must give the greatest benefit to the least advantaged (the difference principle)."
-    },
-    {
-     "b": "Order of priority",
-     "t": "Liberty comes first, then fair opportunity, then the difference principle."
-    },
-    {
-     "b": "Basis",
-     "t": "Talents are morally arbitrary. Nobody deserves a better start in life, so the gains should be shared."
-    }
+   "h": "Justice as fairness",
+   "paras": [
+    "**John Rawls** returned to the social contract tradition of Locke, Rousseau and Kant. He imagines an **original position** in which people choose the rules of their society behind a **veil of ignorance**. They do not know their class, talents, religion or idea of the good life, so they have to choose fairly. What they distribute are **primary goods**: rights, liberties, opportunities, income, wealth and the social bases of self-respect.",
+    "They would choose **two principles**. The first gives **equal basic liberties** to all. The second allows inequalities only if they are attached to positions open to everyone under **fair equality of opportunity** and work to the **greatest benefit of the least advantaged**. The last part is the famous **difference principle**. Liberty has priority over opportunity, and opportunity over the difference principle. Behind all this lies a moral claim: **talents are morally arbitrary**. Nobody deserves a better start in life, so its gains should be shared."
    ]
   },
   {
    "h": "Later Rawls",
-   "points": [
-    {
-     "b": "Political Liberalism, 1993",
-     "t": "People who hold different moral doctrines can agree on political principles through an overlapping consensus."
-    },
-    {
-     "b": "The Law of Peoples, 1999",
-     "t": "Extends the idea to relations between peoples, but does not apply the difference principle globally. Charles Beitz and Thomas Pogge criticise this."
-    }
+   "paras": [
+    "In **Political Liberalism (1993)** Rawls accepted that citizens hold different moral doctrines. They can still agree on political principles through an **overlapping consensus**. In **The Law of Peoples (1999)** he extended his idea to relations between peoples but did not apply the difference principle globally. **Charles Beitz** and **Thomas Pogge** criticise him for this."
    ]
   },
   {
-   "h": "The debate in one table",
-   "table": {
-    "head": [
-     "Critic",
-     "Work",
-     "Main objection"
-    ],
-    "rows": [
-     [
-      "Robert Nozick (libertarian)",
-      "Anarchy, State, and Utopia, 1974",
-      "Justice depends on how holdings arose: just acquisition, transfer and rectification. Redistribution violates self-ownership."
-     ],
-     [
-      "Michael Sandel (communitarian)",
-      "Liberalism and the Limits of Justice, 1982",
-      "The \"unencumbered self\" does not exist; community shapes identity."
-     ],
-     [
-      "Alasdair MacIntyre (communitarian)",
-      "After Virtue, 1981",
-      "Justice makes sense only within a shared tradition."
-     ],
-     [
-      "Michael Walzer (communitarian)",
-      "Spheres of Justice, 1983",
-      "Different goods need different principles; no single good should dominate the others (\"complex equality\")."
-     ],
-     [
-      "Susan Moller Okin (feminist)",
-      "Justice, Gender, and the Family, 1989",
-      "Rawls neglects justice inside the family."
-     ],
-     [
-      "G.A. Cohen (socialist)",
-      "Rescuing Justice and Equality, 2008",
-      "A just society needs an egalitarian ethos, not only just rules."
-     ],
-     [
-      "Amartya Sen",
-      "The Idea of Justice, 2009",
-      "Compare real lives (nyaya) in place of designing perfect institutions (niti)."
-     ],
-     [
-      "Martha Nussbaum",
-      "Frontiers of Justice, 2006",
-      "Contract theory leaves out disability, nationality and other species."
-     ]
-    ]
-   }
-  },
-  {
-   "h": "What communitarians get right and wrong",
-   "points": [
-    {
-     "b": "Right",
-     "t": "People reason from within languages, families and traditions. A purely neutral state is hard to find."
-    },
-    {
-     "b": "Wrong",
-     "t": "Communities can be unjust to women, Dalits and minorities. If the community decides justice, who protects the dissenter?"
-    },
-    {
-     "b": "Common ground",
-     "t": "Will Kymlicka shows that a liberal can value culture as the context in which individuals choose."
-    }
+   "h": "The libertarian reply",
+   "paras": [
+    "**Robert Nozick**, in **Anarchy, State, and Utopia (1974)**, argued that justice depends on **how holdings arose**. If acquisition and transfer were just, the result is just, however unequal, and past wrongs call for rectification. Redistribution to keep a pattern violates **self-ownership**. His critique is about property and liberty and must be kept apart from the communitarian one."
    ]
   },
   {
-   "h": "Indian links",
-   "points": [
-    {
-     "b": "B.R. Ambedkar",
-     "t": "Justice as liberty, equality and fraternity together. Annihilation of Caste shows why an appeal to community alone is not enough."
-    },
-    {
-     "b": "Constitution",
-     "t": "Equal liberties in Part III, fair opportunity in Article 16, and concern for the least advantaged in Articles 38, 39 and 46 can be read alongside Rawls."
-    },
-    {
-     "b": "Caution",
-     "t": "The Constitution predates Rawls. Say \"parallel\", not \"influence\"."
-    }
+   "h": "The communitarian critique",
+   "paras": [
+    "**Michael Sandel**, in **Liberalism and the Limits of Justice (1982)**, says that Rawls's person is an **\"unencumbered self\"**, cut off from the ties that make us who we are. **Alasdair MacIntyre**, in **After Virtue (1981)**, holds that justice makes sense only within a **shared tradition**. **Michael Walzer**, in **Spheres of Justice (1983)**, argues that different goods need different principles and that no single good, such as money, should dominate the rest. He calls this **complex equality**.",
+    "The critics are right that people reason from within languages, families and traditions. But communities can be unjust to women, Dalits and minorities. If the community decides justice, **who protects the dissenter?** **Will Kymlicka** offers common ground: a liberal can value culture as the **context in which individuals choose**."
+   ]
+  },
+  {
+   "h": "Feminist, socialist and capability critiques",
+   "paras": [
+    "**Susan Moller Okin**, in **Justice, Gender, and the Family (1989)**, says that Rawls neglects justice **inside the home**. **G.A. Cohen** argues that a just society needs an **egalitarian ethos** and not only just rules. **Amartya Sen**, in **The Idea of Justice (2009)**, asks us to compare real lives, which he calls **nyaya**, in place of designing perfect institutions, or **niti**. **Martha Nussbaum**, in **Frontiers of Justice (2006)**, adds that contract theory leaves out disability, nationality and other species."
+   ]
+  },
+  {
+   "h": "Indian links and contemporary relevance",
+   "paras": [
+    "**B.R. Ambedkar** saw justice as liberty, equality and fraternity together, and **Annihilation of Caste** shows why an appeal to community alone is not enough. Part III of the Constitution, Article 16 and the concern for the weakest in Articles 38, 39 and 46 can be read **alongside** Rawls. The Constitution came first, so speak of a parallel and not of influence. The difference principle remains a useful test today for taxation, reservation and welfare: does a policy improve the position of the **worst off**?"
    ]
   }
  ],

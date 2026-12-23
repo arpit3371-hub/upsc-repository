@@ -9,23 +9,9 @@
  "sections": [
   {
    "h": "From drifting continents to moving plates",
-   "points": [
-    {
-     "b": "Continental drift",
-     "t": "Alfred Wegener, 1912: continents were once joined as Pangaea. Evidence came from matching coasts, rocks, fossils and old glacial deposits. He could not explain the force."
-    },
-    {
-     "b": "Sea-floor spreading",
-     "t": "Harry Hess, early 1960s: new crust forms at mid-ocean ridges and moves outward. Matching magnetic stripes on both sides support it."
-    },
-    {
-     "b": "Plate tectonics",
-     "t": "The lithosphere is broken into plates that move over the weaker asthenosphere. Mantle convection, ridge push and slab pull are the main driving forces."
-    }
-   ]
-  },
-  {
-   "h": "Plate boundaries",
+   "paras": [
+    "In 1912 **Alfred Wegener** proposed **continental drift**: the continents were once joined as **Pangaea**. Matching coasts, rocks, fossils and glacial deposits supported him, but he could not explain the force. In the early 1960s **Harry Hess** explained **sea-floor spreading**, by which new crust forms at mid-ocean ridges and moves outward, leaving matching **magnetic stripes** on both sides. Together these ideas became **plate tectonics**. The rigid lithosphere is broken into plates that move over the weaker **asthenosphere**, driven mainly by mantle convection, **ridge push** and **slab pull**."
+   ],
    "table": {
     "head": [
      "Boundary",
@@ -63,81 +49,21 @@
   },
   {
    "h": "What this means for India",
-   "points": [
-    {
-     "b": "Himalaya",
-     "t": "Formed by the collision of the Indian and Eurasian plates. The Indian plate still pushes north, so strain keeps building."
-    },
-    {
-     "b": "Andaman and Nicobar",
-     "t": "Lies near a subduction zone, which explains the 2004 earthquake and tsunami and the volcano on Barren Island."
-    },
-    {
-     "b": "Peninsula",
-     "t": "Old and stable, but not free of earthquakes: Latur 1993 and Bhuj 2001 are reminders."
-    },
-    {
-     "b": "Deccan Traps",
-     "t": "Vast basalt flows about 66 million years old; they weather into black cotton soil."
-    }
+   "paras": [
+    "The **Himalaya** rose from the collision of the Indian and Eurasian plates. The Indian plate still pushes north, so **strain keeps building**. The **Andaman and Nicobar Islands** lie near a subduction zone, which explains the tsunami of 2004 and the volcano on **Barren Island**. The Peninsula is old and stable but **not free of earthquakes**, as Latur (1993) and Bhuj (2001) showed. The **Deccan Traps**, vast basalt flows about 66 million years old, weather into **black cotton soil**."
    ]
   },
   {
    "h": "How the monsoon works",
-   "points": [
-    {
-     "b": "Differential heating",
-     "t": "Land heats faster than sea, creating low pressure over north-west India. This explains the start, not the whole system."
-    },
-    {
-     "b": "Shift of the ITCZ",
-     "t": "In summer the belt of converging winds moves north over the Ganga plain as the monsoon trough. South-east trade winds cross the Equator and turn into south-westerlies."
-    },
-    {
-     "b": "Tibetan Plateau and jets",
-     "t": "The heated plateau helps form the upper-air high and the tropical easterly jet. The westerly jet moves north of the Himalaya before the onset."
-    },
-    {
-     "b": "Somali jet",
-     "t": "A strong low-level wind that carries moisture across the Arabian Sea."
-    },
-    {
-     "b": "Two branches",
-     "t": "The Arabian Sea branch strikes the Western Ghats. The Bay of Bengal branch reaches the north-east and turns up the Ganga plain."
-    },
-    {
-     "b": "Normal dates",
-     "t": "Onset over Kerala on 1 June; withdrawal from north-west India starts around 17 September."
-    },
-    {
-     "b": "Normal rain",
-     "t": "The June to September average is about 87 cm, roughly three-quarters of the year's rain."
-    }
+   "paras": [
+    "The older view, **differential heating**, says that land heats faster than sea and draws in moist winds. It explains the start but **not the whole system**. In summer the **Inter-Tropical Convergence Zone** moves north over the Ganga plain, and the south-east trade winds cross the Equator and turn into **south-westerlies**. The heated **Tibetan Plateau** helps to form the **tropical easterly jet**, while the westerly jet moves north of the Himalaya. The **Somali jet** carries moisture across the Arabian Sea.",
+    "The **Arabian Sea branch** strikes the Western Ghats, and the **Bay of Bengal branch** reaches the north-east and turns up the Ganga plain. The normal onset over Kerala is **1 June**, and withdrawal from north-west India begins around **17 September**. The June to September average is about **87 cm**, roughly three-quarters of the year's rain."
    ]
   },
   {
    "h": "Why it varies",
-   "points": [
-    {
-     "b": "El Niño",
-     "t": "Warmer central and eastern Pacific waters often weaken the monsoon, but not every El Niño year is a drought year."
-    },
-    {
-     "b": "La Niña",
-     "t": "Often linked with good rain."
-    },
-    {
-     "b": "Indian Ocean Dipole",
-     "t": "A positive phase, with a warmer western Indian Ocean, can support the monsoon and offset El Niño."
-    },
-    {
-     "b": "Breaks",
-     "t": "When the trough shifts to the Himalayan foothills, the plains turn dry while the foothills get heavy rain."
-    },
-    {
-     "b": "Winter rain",
-     "t": "North-west India gets it from western disturbances; coastal Tamil Nadu from the north-east monsoon."
-    }
+   "paras": [
+    "**El Niño** often weakens the monsoon, but not every El Niño year is a drought year. **La Niña** is often linked with good rain. A **positive Indian Ocean Dipole**, with a warmer western Indian Ocean, can support the monsoon and offset El Niño. **Breaks** occur when the trough shifts to the foothills, leaving the plains dry. In winter north-west India gets rain from **western disturbances**, and coastal Tamil Nadu from the **north-east monsoon**."
    ]
   }
  ],

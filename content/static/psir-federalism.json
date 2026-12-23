@@ -9,157 +9,38 @@
  "sections": [
   {
    "h": "How scholars describe it",
-   "table": {
-    "head": [
-     "Scholar",
-     "Description",
-     "Reason"
-    ],
-    "rows": [
-     [
-      "K.C. Wheare",
-      "Quasi-federal",
-      "Strong Centre with subsidiary federal features"
-     ],
-     [
-      "Granville Austin",
-      "Cooperative federalism",
-      "Centre and States depend on each other"
-     ],
-     [
-      "W.H. Morris-Jones",
-      "Bargaining federalism",
-      "Results come from negotiation, even hard bargaining"
-     ],
-     [
-      "Ivor Jennings",
-      "A federation with a strong centralising tendency",
-      "Emergency and residuary powers"
-     ],
-     [
-      "Alfred Stepan",
-      "\"Holding together\" federation",
-      "Power was devolved to keep one polity united, unlike the \"coming together\" of the USA"
-     ],
-     [
-      "Stepan, Linz and Yadav",
-      "State-nation",
-      "Many cultural identities within one political loyalty"
-     ]
-    ]
-   }
+   "paras": [
+    "**K.C. Wheare** called India **quasi-federal**, because a strong Centre had only subsidiary federal features. **Ivor Jennings** spoke of a federation with a **strong centralising tendency**. **Granville Austin** preferred **cooperative federalism**, in which Centre and States depend on each other. **W.H. Morris-Jones** saw **bargaining federalism**, where results come from negotiation. **Alfred Stepan** offers the most useful idea. India is a **\"holding together\"** federation, in which power was devolved to keep one polity united, unlike the **\"coming together\"** of the United States. With **Juan Linz** and **Yogendra Yadav** he also calls India a **state-nation**, where many cultural identities live within one political loyalty."
+   ]
   },
   {
    "h": "Constitutional design",
-   "points": [
-    {
-     "b": "Legislative",
-     "t": "Three lists in the Seventh Schedule; residuary power with the Union (Article 248)."
-    },
-    {
-     "b": "Administrative",
-     "t": "Articles 256 and 257 on directions, all-India services, and Governors appointed by the Union."
-    },
-    {
-     "b": "Financial",
-     "t": "Article 280 Finance Commission, Article 282 grants, Article 279A GST Council."
-    },
-    {
-     "b": "Emergency",
-     "t": "Articles 352, 356 and 360 can turn the system nearly unitary."
-    },
-    {
-     "b": "Asymmetry",
-     "t": "Articles 371 to 371J and the Fifth and Sixth Schedules give special arrangements."
-    },
-    {
-     "b": "Meeting places",
-     "t": "Inter-State Council (Article 263), Zonal Councils, GST Council."
-    }
+   "paras": [
+    "The Seventh Schedule gives three lists, and **residuary power** rests with the Union. Articles 256 and 257 allow directions to States, and Governors are appointed by the Union. Money moves through the **Finance Commission** (Article 280), grants (Article 282) and the **GST Council** (Article 279A). Emergency powers in Articles 352, 356 and 360 can make the system nearly unitary. **Asymmetry** is part of the design, through Articles 371 to 371J and the Fifth and Sixth Schedules."
    ]
   },
   {
    "h": "Four phases",
-   "points": [
-    {
-     "b": "1950 to 1967",
-     "t": "One-party dominance, which Rajni Kothari called the \"Congress system\". Disputes were settled inside the party."
-    },
-    {
-     "b": "1967 to 1989",
-     "t": "Confrontation. Frequent use of Article 356 and demands for autonomy: Rajamannar Committee 1971, Anandpur Sahib Resolution 1973, West Bengal memorandum 1977."
-    },
-    {
-     "b": "1989 to 2014",
-     "t": "Coalitions gave regional parties a voice in Delhi. S.R. Bommai (1994) limited the misuse of Article 356."
-    },
-    {
-     "b": "Since 2014",
-     "t": "One-party dominance at the Centre again, along with GST, the end of the Planning Commission and sharper disputes over Governors and funds."
-    }
+   "paras": [
+    "From 1950 to 1967 one party ruled almost everywhere, and disputes were settled inside what **Rajni Kothari** called the **\"Congress system\"**. From 1967 to 1989 came **confrontation**, with frequent use of Article 356 and demands for autonomy in the **Rajamannar Committee (1971)**, the **Anandpur Sahib Resolution (1973)** and the West Bengal memorandum (1977). From 1989 to 2014 coalitions gave regional parties a voice in Delhi, and **S.R. Bommai (1994)** limited the misuse of Article 356. Since 2014 one party has again been dominant at the Centre, along with GST, the end of the Planning Commission and sharper disputes over Governors and funds. The lesson is that the **party system has shaped federalism as much as the text**."
    ]
   },
   {
    "h": "Integration and regional aspirations",
-   "points": [
-    {
-     "b": "Linguistic States",
-     "t": "The States Reorganisation Act, 1956 followed the Fazl Ali Commission. Many feared division; recognition mostly strengthened unity."
-    },
-    {
-     "b": "Sub-regional demands",
-     "t": "Jharkhand, Chhattisgarh and Uttarakhand (2000) and Telangana (2014) grew from development and identity together."
-    },
-    {
-     "b": "Autonomy and conflict",
-     "t": "Punjab, the North-East and Jammu and Kashmir show that delay and distrust turn demands into conflict."
-    },
-    {
-     "b": "Water disputes",
-     "t": "Article 262 and the 1956 Act provide tribunals, but awards are slow and hard to enforce, as with the Cauvery and the Ravi-Beas."
-    }
+   "paras": [
+    "Many feared that **linguistic States** would divide India. After the **States Reorganisation Act, 1956** recognition mostly **strengthened unity**. Jharkhand, Chhattisgarh, Uttarakhand and later Telangana grew from development and identity together. Punjab, the North-East and Jammu and Kashmir show the other side: delay and distrust can turn demands into conflict. Water disputes under Article 262 go to tribunals, but awards are slow and hard to enforce, as with the **Cauvery** and the **Ravi-Beas**."
    ]
   },
   {
    "h": "Commissions and cases",
-   "points": [
-    {
-     "b": "Sarkaria Commission, 1988",
-     "t": "Article 356 only as a last resort; a permanent Inter-State Council."
-    },
-    {
-     "b": "Punchhi Commission, 2010",
-     "t": "Localised emergency provisions; a fixed tenure for Governors."
-    },
-    {
-     "b": "S.R. Bommai, 1994",
-     "t": "Federalism is part of the basic structure; the majority must be tested on the floor of the House."
-    },
-    {
-     "b": "Mohit Minerals, 2022",
-     "t": "GST Council recommendations have persuasive value and do not bind Parliament or the States."
-    },
-    {
-     "b": "Presidential Reference opinion, 20 November 2025",
-     "t": "Courts cannot fix timelines for Governors or the President on Bills, or treat Bills as assented to, though prolonged unexplained delay may invite limited review."
-    }
+   "paras": [
+    "The **Sarkaria Commission (1988)** wanted Article 356 only as a last resort and a permanent Inter-State Council. The **Punchhi Commission (2010)** proposed localised emergency provisions and a fixed tenure for Governors. **Bommai** made federalism part of the **basic structure** and sent majorities to the floor of the House. **Mohit Minerals (2022)** held that GST Council recommendations have only **persuasive value**. In its opinion of **20 November 2025** on the Presidential Reference, the Court said that judges cannot fix **timelines** for Governors or the President, or treat Bills as assented to, though prolonged unexplained delay may invite limited review."
    ]
   },
   {
-   "h": "Two readings of the present",
-   "points": [
-    {
-     "b": "Centralisation thesis",
-     "t": "Cesses outside the shared pool, central schemes and the role of Governors narrow State autonomy."
-    },
-    {
-     "b": "Cooperation thesis",
-     "t": "GST pools sovereignty, and Finance Commission transfers and competition among States give new room."
-    },
-    {
-     "b": "Synthesis",
-     "t": "The issue is less the text than the working. Regular Inter-State Council meetings and agreed conventions for Governors would build trust."
-    }
+   "h": "Contemporary relevance: two readings",
+   "paras": [
+    "One view sees **centralisation** in cesses outside the shared pool, central schemes and the role of Governors. The other sees **cooperation**, since GST pools sovereignty and competition among States gives new room. The truth lies less in the text than in its working. Regular Inter-State Council meetings and agreed conventions for Governors would build **trust**."
    ]
   }
  ],

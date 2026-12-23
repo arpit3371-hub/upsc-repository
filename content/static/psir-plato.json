@@ -9,145 +9,36 @@
  "intro": "Plato (c. 427 to 347 BC) wrote after democratic Athens had executed Socrates. His question in the Republic is whether justice is good in itself. His answer joins the soul and the city: both are just when reason rules and each part does its own work.",
  "sections": [
   {
-   "h": "Theory of justice",
-   "points": [
-    {
-     "b": "Views rejected",
-     "t": "Cephalus and Polemarchus: honesty and giving each his due. Thrasymachus: justice is the interest of the stronger. Glaucon: justice is a compromise among the weak."
-    },
-    {
-     "b": "Method",
-     "t": "The city is the soul in larger letters, so study justice in the city first."
-    },
-    {
-     "b": "Three parts of the soul",
-     "t": "Reason, spirit and appetite, with the virtues of wisdom, courage and temperance."
-    },
-    {
-     "b": "Three classes",
-     "t": "Rulers, auxiliaries and producers. The \"noble lie\" of the metals asks people to accept their place."
-    },
-    {
-     "b": "Justice",
-     "t": "\"Doing one's own business\" and not meddling in another's. It is the harmony of the whole, not a legal right of the individual."
-    }
+   "h": "Justice in the soul and the city",
+   "paras": [
+    "The Republic begins by clearing the ground. **Cephalus** and **Polemarchus** offer honesty and giving each his due. **Thrasymachus** says that **justice is the interest of the stronger**. **Glaucon** calls it a compromise among the weak. Plato's reply is that the city is the soul **in larger letters**, so we should look for justice there first.",
+    "The soul has **reason, spirit and appetite**, and the city has **rulers, auxiliaries and producers**. Wisdom, courage and temperance belong to these parts. Justice is the harmony that results when each does **\"one's own business\"** and does not meddle with another's. It is therefore a **quality of the whole** and not a legal right of the individual. The **noble lie** of the metals asks people to accept their place."
    ]
   },
   {
    "h": "The philosopher-ruler",
-   "points": [
-    {
-     "b": "Basis",
-     "t": "Political rule is an art that needs knowledge of the Form of the Good. The allegories of the sun, the line and the cave explain the climb from opinion to knowledge."
-    },
-    {
-     "b": "Quotation",
-     "t": "\"Until philosophers are kings, or the kings and princes of this world have the spirit and power of philosophy\", cities will have no rest from evils (Republic V, Jowett)."
-    },
-    {
-     "b": "Education",
-     "t": "A long, State-run training from music and gymnastics to mathematics and dialectic, with practical service before rule at fifty."
-    },
-    {
-     "b": "Communism",
-     "t": "Guardians hold no private property or family, to remove the conflict between office and interest. It applies only to guardians."
-    },
-    {
-     "b": "Women",
-     "t": "Women of ability can be guardians, a radical claim in Athens."
-    }
+   "paras": [
+    "Plato treats ruling as an art that needs knowledge. The allegories of the **sun, the line and the cave** explain the climb from opinion to the **Form of the Good**. His most famous sentence follows: **\"Until philosophers are kings, or the kings and princes of this world have the spirit and power of philosophy\"**, cities will have no rest from evils (Republic V, Jowett).",
+    "Such rulers need a long State education, from music and gymnastics to mathematics and dialectic, with practical service before rule at fifty. The guardians own **no private property and have no private family**, so that office never serves private interest. This communism is **political in aim** and applies only to them. Plato also says that women of ability can be guardians, a radical claim in Athens."
    ]
   },
   {
-   "h": "From ideal to law",
-   "points": [
-    {
-     "b": "Decline of regimes",
-     "t": "Ideal rule falls into timocracy, oligarchy, democracy and tyranny. Democracy fails through excess of freedom."
-    },
-    {
-     "b": "Statesman",
-     "t": "If the true statesman is absent, rule by law is the next best."
-    },
-    {
-     "b": "Laws",
-     "t": "The second-best State rests on law, a mixed constitution and private property under limits."
-    }
+   "h": "From the ideal to the rule of law",
+   "paras": [
+    "Plato knew that the ideal could decay. It falls into **timocracy, oligarchy, democracy and tyranny**, and democracy fails through an excess of freedom. In the **Statesman** he accepts that law is the next best when the true ruler is absent. The **Laws** describes a second-best State with a mixed constitution and private property under limits. It does not reject the Republic. It applies it to real conditions."
    ]
   },
   {
-   "h": "Scholars' debate",
-   "table": {
-    "head": [
-     "Scholar",
-     "Work",
-     "View"
-    ],
-    "rows": [
-     [
-      "Aristotle",
-      "Politics, Book II",
-      "Too much unity destroys the city; common property will be neglected"
-     ],
-     [
-      "Karl Popper",
-      "The Open Society and Its Enemies, 1945",
-      "Plato is an enemy of the open society and a source of totalitarian thinking"
-     ],
-     [
-      "Ernest Barker",
-      "Greek Political Theory",
-      "The Republic is a work of moral education, not a programme of tyranny"
-     ],
-     [
-      "Leo Strauss",
-      "The City and Man, 1964",
-      "The Republic shows with irony the limits of what politics can achieve"
-     ],
-     [
-      "Julia Annas",
-      "An Introduction to Plato's Republic, 1981",
-      "Doubts that Plato is a feminist, since he argues from the good of the State and not from women's rights"
-     ]
-    ]
-   }
-  },
-  {
-   "h": "Evaluation",
-   "points": [
-    {
-     "b": "Strength",
-     "t": "He asks permanent questions: should power need competence, and can the corrupt rule justly?"
-    },
-    {
-     "b": "Weakness",
-     "t": "No check on rulers, no space for dissent, and a class order that leaves producers out of politics."
-    },
-    {
-     "b": "Balanced view",
-     "t": "The totalitarian charge is partly unfair. Plato wants virtue, not mass mobilisation, and gives rulers no private gain. But the absence of consent is a real defect."
-    }
+   "h": "The scholars' debate",
+   "paras": [
+    "**Aristotle** was the first critic. Too much unity destroys the city, and **common property will be neglected**. The strongest modern attack came from **Karl Popper**, who in **The Open Society and Its Enemies (1945)** called Plato an enemy of the open society and a source of **totalitarian thinking**. **Ernest Barker** disagrees and reads the Republic as a work of **moral education**. **Leo Strauss**, in **The City and Man (1964)**, finds irony in it: the book shows the **limits of politics**. **Julia Annas** doubts that Plato was a feminist, because he argues from the good of the State and not from **women's rights**.",
+    "On balance Popper is only partly fair. Plato wants virtue and not mass mobilisation, and he gives rulers no private gain. But there is **no check on rulers, no space for dissent and no consent**, and this remains a real defect."
    ]
   },
   {
    "h": "Contemporary relevance",
-   "points": [
-    {
-     "b": "Expert rule",
-     "t": "Central banks, courts and regulators raise his question again: when should knowledge outweigh votes?"
-    },
-    {
-     "b": "Conflict of interest",
-     "t": "Asset disclosure for ministers and officials follows his concern that rulers must not trade in office."
-    },
-    {
-     "b": "Post-truth politics",
-     "t": "The cave is a striking image of life inside filtered information."
-    },
-    {
-     "b": "India",
-     "t": "Compare Gandhi's view that public service demands self-restraint, and Ambedkar's attack on fixed classes in Annihilation of Caste, where he rejects Plato's three classes as too crude for the variety of individuals."
-    }
+   "paras": [
+    "Central banks, courts and regulators raise Plato's question again: when should **knowledge outweigh votes**? Asset disclosure by ministers follows his fear of rulers who trade in office. The **cave** is a striking image of life inside filtered information. In India, **Ambedkar's Annihilation of Caste** compares chaturvarnya with Plato's scheme and finds three classes too crude for the variety of individuals."
    ]
   }
  ],

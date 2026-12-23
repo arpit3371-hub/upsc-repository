@@ -9,27 +9,9 @@
  "sections": [
   {
    "h": "Four stages",
-   "points": [
-    {
-     "b": "Moderates, 1885 to 1905",
-     "t": "Prayer, petition and protest. Their lasting gift was the economic critique of British rule, led by Dadabhai Naoroji's drain theory."
-    },
-    {
-     "b": "Extremists, 1905 to 1918",
-     "t": "Swadeshi, boycott and national education after the partition of Bengal. Tilak, Lajpat Rai, Bipin Chandra Pal and Aurobindo Ghose widened the base."
-    },
-    {
-     "b": "Gandhian mass movements, 1919 to 1942",
-     "t": "Non-Cooperation, Civil Disobedience and Quit India, with constructive work between them."
-    },
-    {
-     "b": "Final phase, 1942 to 1947",
-     "t": "Quit India, the Indian National Army trials, the naval revolt of 1946, the Cabinet Mission and partition."
-    }
-   ]
-  },
-  {
-   "h": "The three great movements compared",
+   "paras": [
+    "The **Moderates (1885 to 1905)** relied on prayer, petition and protest. Their lasting gift was the economic critique of British rule, led by **Dadabhai Naoroji's drain theory**. After the partition of Bengal the **Extremists (1905 to 1918)**, with **Tilak, Lajpat Rai, Bipin Chandra Pal and Aurobindo Ghose**, widened the base through **swadeshi, boycott and national education**. From 1919 **Gandhi** turned the movement into mass politics, with **constructive work** between the great campaigns. The **final phase (1942 to 1947)** joined Quit India, the Indian National Army trials, the **naval revolt of 1946** and the Cabinet Mission, and ended in freedom and partition."
+   ],
    "table": {
     "head": [
      "Point",
@@ -67,48 +49,14 @@
   },
   {
    "h": "Other streams",
-   "points": [
-    {
-     "b": "Revolutionaries",
-     "t": "Ghadar movement abroad, the Hindustan Socialist Republican Association, Bhagat Singh and Surya Sen. They later linked freedom with socialism."
-    },
-    {
-     "b": "Peasants and workers",
-     "t": "Champaran 1917, Kheda and Ahmedabad 1918, Bardoli 1928, Tebhaga 1946. The All India Trade Union Congress began in 1920 and the All India Kisan Sabha in 1936."
-    },
-    {
-     "b": "Tribal resistance",
-     "t": "Birsa Munda's Ulgulan of 1899-1900 and Alluri Sitarama Raju's Rampa rebellion of 1922-24 defended land and forest rights."
-    },
-    {
-     "b": "Women",
-     "t": "Sarojini Naidu, Aruna Asaf Ali, Usha Mehta, Rani Gaidinliu and thousands of local volunteers."
-    },
-    {
-     "b": "Social reform",
-     "t": "Ambedkar's Mahad Satyagraha of 1927 asked that freedom also mean equality within society."
-    }
+   "paras": [
+    "**Revolutionaries** such as the Ghadar party, **Bhagat Singh** and **Surya Sen** came to link freedom with **socialism**. Peasants and workers rose at Champaran (1917), Kheda and Ahmedabad (1918), **Bardoli (1928)** and in the **Tebhaga** movement (1946). The All India Trade Union Congress began in 1920 and the All India Kisan Sabha in 1936. Tribal communities defended land and forest rights in **Birsa Munda's Ulgulan (1899-1900)** and **Alluri Sitarama Raju's Rampa rebellion (1922-24)**. Women such as **Sarojini Naidu, Aruna Asaf Ali, Usha Mehta and Rani Gaidinliu** led and organised. **Ambedkar's Mahad Satyagraha (1927)** asked that freedom also mean **equality within society**."
    ]
   },
   {
    "h": "How historians disagree",
-   "points": [
-    {
-     "b": "Imperialist or Cambridge view",
-     "t": "Politics was competition among elites for power and office."
-    },
-    {
-     "b": "Nationalist view",
-     "t": "Colonial exploitation united a people behind a common idea of freedom."
-    },
-    {
-     "b": "Marxist view",
-     "t": "Class interests shaped both the reach and the limits of the movement."
-    },
-    {
-     "b": "Subaltern view",
-     "t": "Peasants, tribal people and workers acted on their own ideas, not only on orders from leaders."
-    }
+   "paras": [
+    "The **Cambridge** view saw politics as competition among elites for power and office. **Nationalist** historians saw a people united against exploitation by a common idea of freedom. **Marxists** such as **R. Palme Dutt** and, in a different way, **Bipan Chandra** studied the role of class. **Subaltern** historians led by **Ranajit Guha** argued that peasants, tribal people and workers acted on **their own ideas**, and not only on orders from leaders. A balanced answer shows a **broad alliance with real inner tensions**."
    ]
   }
  ],

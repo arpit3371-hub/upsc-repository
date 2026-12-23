@@ -10,23 +10,15 @@
  "sections": [
   {
    "h": "What a right is",
-   "points": [
-    {
-     "b": "Hohfeld",
-     "t": "Four relations: claim, liberty, power and immunity. A claim-right always has someone else's duty on the other side."
-    },
-    {
-     "b": "Function",
-     "t": "Will theory (H.L.A. Hart): rights protect choice. Interest theory (Raz, MacCormick): rights protect interests."
-    },
-    {
-     "b": "Weight",
-     "t": "Dworkin: rights are trumps over general welfare. Nozick: rights are side constraints on what others may do."
-    }
+   "paras": [
+    "A right is a justified claim that places a duty on others. **Wesley Hohfeld** showed that the word covers four relations: **claim, liberty, power and immunity**. Only a claim-right always has another person's duty on its other side. Theorists also differ on what rights are for. The **will theory** of **H.L.A. Hart** says that rights protect **choice**. The **interest theory** of **Joseph Raz** and **Neil MacCormick** says that they protect **interests**. **Ronald Dworkin** calls rights **trumps** over general welfare, and **Nozick** treats them as **side constraints** on what others may do."
    ]
   },
   {
-   "h": "Theories",
+   "h": "Where rights come from",
+   "paras": [
+    "**Locke** and **Paine** traced rights to nature or reason. **Bentham** dismissed this as **\"nonsense upon stilts\"** and said that rights come from law. The weakness of his view is that unjust law then gives no protection. **Burke** based rights on **tradition**, **T.H. Green** on the conditions for **moral growth**, and **Laski** on **social utility**. **Marx**, in **On the Jewish Question**, argued that the rights of man protect the egoistic owner cut off from the community. He was not an enemy of all rights, only of those that hide unequal power. Feminists such as **Okin** and **Pateman** extend the inquiry to the home, where the older language of rights did not reach."
+   ],
    "table": {
     "head": [
      "Theory",
@@ -82,98 +74,27 @@
   },
   {
    "h": "Kinds of rights",
-   "points": [
-    {
-     "b": "Civil and political",
-     "t": "Life, speech, vote, fair trial."
-    },
-    {
-     "b": "Social and economic",
-     "t": "Work, health, education, social security."
-    },
-    {
-     "b": "Collective",
-     "t": "Culture, development, clean environment, self-determination."
-    },
-    {
-     "b": "Three generations",
-     "t": "Karel Vasak linked them with liberty, equality and fraternity. The idea is useful, but it should not suggest a ranking."
-    },
-    {
-     "b": "Group rights",
-     "t": "Kymlicka: self-government, special representation and polyethnic rights can support individual freedom, if groups do not oppress their own members."
-    }
+   "paras": [
+    "**Karel Vasak** linked three generations of rights with liberty, equality and fraternity: civil and political rights, social and economic rights, and collective rights such as development and a clean environment. The scheme is useful but should not suggest a ranking. **Will Kymlicka** defends **group rights** of self-government, representation and culture, on one condition: groups must not **oppress their own members**."
    ]
   },
   {
-   "h": "Human rights",
-   "points": [
-    {
-     "b": "Universal Declaration, 10 December 1948",
-     "t": "Followed by the two Covenants of 1966. All rights are called universal, indivisible and interdependent (Vienna, 1993)."
-    },
-    {
-     "b": "Grounds",
-     "t": "James Griffin: personhood. Charles Beitz: a practice that regulates how States treat people. Donnelly: a modern reply to modern threats."
-    },
-    {
-     "b": "Relativist critique",
-     "t": "\"Asian values\" and the charge of Western origin."
-    },
-    {
-     "b": "Reply",
-     "t": "Amartya Sen finds arguments for tolerance and freedom in many traditions, including Ashoka and Akbar. Hansa Mehta helped change \"all men\" to \"all human beings\" in the Declaration."
-    },
-    {
-     "b": "Makau Mutua",
-     "t": "Criticises the picture of savages, victims and saviours."
-    },
-    {
-     "b": "Arendt",
-     "t": "Those without a State lose the right to have rights."
-    }
+   "h": "Human rights: universal or relative?",
+   "paras": [
+    "The **Universal Declaration of 10 December 1948** was followed by two Covenants in 1966, and the Vienna conference of 1993 called all human rights **universal, indivisible and interdependent**. **James Griffin** grounds them in **personhood**, and **Charles Beitz** in a shared **practice** that regulates how States treat people. **Jack Donnelly** sees them as a modern reply to modern threats.",
+    "Relativists speak of \"Asian values\" and Western origin. **Makau Mutua** criticises a story of **savages, victims and saviours**. **Amartya Sen** answers that arguments for tolerance and freedom exist in many traditions, including those of **Ashoka and Akbar**. India also helped to shape the text: **Hansa Mehta** pressed for \"all human beings\" in place of \"all men\". **Hannah Arendt** points to a deeper problem. Those without a State lose the very **right to have rights**."
    ]
   },
   {
-   "h": "In India",
-   "points": [
-    {
-     "b": "Part III and Part IV",
-     "t": "Fundamental Rights are justiciable. Many social rights came through Article 21, such as education, food and livelihood."
-    },
-    {
-     "b": "Expansion",
-     "t": "Maneka Gandhi (1978), Puttaswamy (2017), Navtej Johar (2018)."
-    },
-    {
-     "b": "Climate",
-     "t": "M.K. Ranjitsinh (2024) recognised a right against the adverse effects of climate change."
-    },
-    {
-     "b": "Upendra Baxi",
-     "t": "\"Taking suffering seriously\": public interest litigation as a tool of the poor."
-    },
-    {
-     "b": "NHRC",
-     "t": "Advisory powers and limited reach over the armed forces weaken protection."
-    }
+   "h": "Rights in India",
+   "paras": [
+    "Part III makes Fundamental Rights justiciable, and many social rights entered through **Article 21**, such as education, food and livelihood. The path runs from **Maneka Gandhi (1978)** to **Puttaswamy (2017)** on privacy and **Navtej Johar (2018)** on private choice. **M.K. Ranjitsinh (2024)** recognised a right against the adverse effects of climate change. **Upendra Baxi** described public interest litigation as **\"taking suffering seriously\"**. The National Human Rights Commission remains weak because its powers are advisory."
    ]
   },
   {
    "h": "Contemporary relevance",
-   "points": [
-    {
-     "b": "Privacy and data",
-     "t": "The Digital Personal Data Protection Act, 2023 gives rights, with wide exemptions for the State."
-    },
-    {
-     "b": "Refugees",
-     "t": "India is not a party to the 1951 Convention. Protection depends on policy and Article 21."
-    },
-    {
-     "b": "Selective use",
-     "t": "Powerful States apply human rights unevenly, which hurts the idea but does not disprove it."
-    }
+   "paras": [
+    "The **Digital Personal Data Protection Act, 2023** gives rights over data but leaves wide exemptions for the State. India is not a party to the **1951 Refugee Convention**, so refugees depend on policy and Article 21. Powerful States apply human rights unevenly. This **hurts the idea but does not disprove it**."
    ]
   }
  ],

@@ -10,134 +10,9 @@
  "sections": [
   {
    "h": "Origin of the State",
-   "points": [
-    {
-     "b": "Aggañña Sutta (DN 27)",
-     "t": "Greed leads to private fields, theft, lying and violence. People choose the most able person to keep order and give him a share of rice."
-    },
-    {
-     "b": "Mahasammata",
-     "t": "The first king is \"the great elect\", agreed on by the people."
-    },
-    {
-     "b": "Khattiya and raja",
-     "t": "Titles explained by work: lord of the fields, and one who pleases others by dhamma."
-    },
-    {
-     "b": "Meaning",
-     "t": "Kingship is human and conditional. No god creates it."
-    },
-    {
-     "b": "Limit",
-     "t": "The text does not state a right to remove a bad king, so call it an early or partial contract theory."
-    }
-   ]
-  },
-  {
-   "h": "Equality and critique of varna",
-   "points": [
-    {
-     "b": "Work, not birth",
-     "t": "Classes arose from division of labour. A person is noble by conduct."
-    },
-    {
-     "b": "Open order",
-     "t": "The sangha admitted people of all varnas, and later women as nuns, though under extra rules."
-    }
-   ]
-  },
-  {
-   "h": "Republics and the sangha",
-   "points": [
-    {
-     "b": "Conditions of welfare",
-     "t": "In the Mahaparinibbana Sutta (DN 16) the Buddha lists seven practices that keep the Vajjis strong, beginning with frequent assemblies and concord."
-    },
-    {
-     "b": "Procedure",
-     "t": "The Vinaya records motions, quorum, votes and committees."
-    },
-    {
-     "b": "Caution",
-     "t": "The republics were ruled by Kshatriya clan heads and were not mass democracies."
-    }
-   ]
-  },
-  {
-   "h": "The righteous king",
-   "points": [
-    {
-     "b": "Ten royal virtues",
-     "t": "Among them giving, morality, honesty, gentleness, self-control, non-anger, non-violence and patience."
-    },
-    {
-     "b": "Chakkavatti",
-     "t": "The wheel-turning king wins by dhamma and not by the sword (DN 26)."
-    },
-    {
-     "b": "Poverty and crime",
-     "t": "When a king fails to help the poor, theft and violence spread."
-    },
-    {
-     "b": "Kutadanta Sutta (DN 5)",
-     "t": "Give seed to farmers, capital to traders and wages to officials, and disorder will end without harsh punishment."
-    }
-   ]
-  },
-  {
-   "h": "Ashoka",
-   "points": [
-    {
-     "b": "Kalinga",
-     "t": "Rock Edict XIII records remorse for about 100,000 killed and 150,000 deported, and prefers victory by dhamma."
-    },
-    {
-     "b": "Tolerance",
-     "t": "Rock Edict XII asks for restraint in speech and respect for other sects."
-    },
-    {
-     "b": "Welfare",
-     "t": "Roads, wells, medical care, officers of dhamma, and constant attention to people's business."
-    },
-    {
-     "b": "Realism",
-     "t": "He kept the army and warned the forest peoples."
-    }
-   ]
-  },
-  {
-   "h": "Scholars' debate",
-   "table": {
-    "head": [
-     "Scholar",
-     "View"
-    ],
-    "rows": [
-     [
-      "Steven Collins",
-      "The Aggañña Sutta has a contract idea but is also satire and moral teaching"
-     ],
-     [
-      "Romila Thapar",
-      "Ashoka's dhamma was a policy to hold a diverse empire together, not simply Buddhism"
-     ],
-     [
-      "Uma Chakravarti",
-      "The Social Dimensions of Early Buddhism: challenges Brahmin rank, but does not call for social revolution"
-     ],
-     [
-      "B.R. Ambedkar",
-      "Buddhism as a revolution for equality, followed by a Brahmanical counter-revolution"
-     ],
-     [
-      "Amartya Sen",
-      "Ashoka and Buddhist councils as part of India's tradition of public reasoning"
-     ]
-    ]
-   }
-  },
-  {
-   "h": "Compared",
+   "paras": [
+    "The **Aggañña Sutta (Digha Nikaya 27)** tells how greed led to private fields, theft, lying and violence. People then chose the most able among them to keep order and gave him a **share of rice**. He is called **Mahasammata**, the great elect. Kingship here is **human and conditional**, and no god creates it. The text does not state a right to remove a bad king, so it is best called an **early or partial contract theory**."
+   ],
    "table": {
     "head": [
      "Point",
@@ -168,24 +43,40 @@
    }
   },
   {
+   "h": "Equality and the critique of varna",
+   "paras": [
+    "Classes arose from **division of labour**, and a person is noble **by conduct and not by birth**. The sangha admitted people of all varnas and later admitted women as nuns, though under extra rules."
+   ]
+  },
+  {
+   "h": "Republics and the sangha",
+   "paras": [
+    "In the **Mahaparinibbana Sutta** the Buddha lists seven practices that keep the **Vajjis** strong, beginning with frequent assemblies and concord. The monastic code records motions, quorum, votes and committees. Caution is needed: these republics were ruled by **Kshatriya clan heads** and were not mass democracies."
+   ]
+  },
+  {
+   "h": "The righteous king and welfare",
+   "paras": [
+    "The good ruler follows **ten royal virtues**, among them giving, honesty, gentleness, non-anger and non-violence. The **chakkavatti** wins by dhamma and not by the sword. Two suttas join ethics with economics. When a king fails to help the poor, theft and violence spread. In the **Kutadanta Sutta** the king is told to give **seed to farmers, capital to traders and wages to officials**, and disorder will end without harsh punishment."
+   ]
+  },
+  {
+   "h": "Ashoka",
+   "paras": [
+    "**Rock Edict XIII** records his remorse for the Kalinga war, with about 100,000 killed and 150,000 deported, and prefers **victory by dhamma**. **Rock Edict XII** asks for restraint in speech and respect for other sects. He built roads and wells, provided medical care and appointed officers of dhamma. He was also a realist who **kept his army** and warned the forest peoples."
+   ]
+  },
+  {
+   "h": "The scholars' debate",
+   "paras": [
+    "**Steven Collins** accepts a contract idea in the Aggañña Sutta but shows that it is also **satire and moral teaching**. **Romila Thapar** argues that Ashoka's dhamma was a **policy to hold a diverse empire together** and not simply Buddhism. **Uma Chakravarti** finds that early Buddhism challenged Brahmin rank but **did not call for social revolution**. **B.R. Ambedkar** went further and saw a **revolution for equality**, followed by a Brahmanical counter-revolution. **Amartya Sen** places Ashoka and the Buddhist councils within India's tradition of **public reasoning**.",
+    "Against the Dharmashastra and the Arthashastra, the Buddhist tradition gives politics a **stronger ethical base**: consent, conduct and welfare. Its weakness is that the checks on power are **moral and not institutional**."
+   ]
+  },
+  {
    "h": "Contemporary relevance",
-   "points": [
-    {
-     "b": "State symbols",
-     "t": "The Lion Capital and the chakra link the Republic with Ashoka."
-    },
-    {
-     "b": "Social policy",
-     "t": "Poverty as the root of crime supports welfare and livelihood policy over punishment alone."
-    },
-    {
-     "b": "Dialogue",
-     "t": "Rock Edict XII is a strong text for a plural society and against hate speech."
-    },
-    {
-     "b": "Engaged Buddhism",
-     "t": "Ambedkar's conversion on 14 October 1956 made it a path to dignity. India also uses Buddhist heritage in cultural diplomacy."
-    }
+   "paras": [
+    "The Lion Capital and the chakra link the Republic with Ashoka. The idea that **poverty is the root of crime** supports welfare over punishment alone. Rock Edict XII is a strong text against hate speech. **Ambedkar's conversion on 14 October 1956** made Buddhism a path to **dignity**, and India also uses Buddhist heritage in its cultural diplomacy."
    ]
   }
  ],

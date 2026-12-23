@@ -10,94 +10,27 @@
  "sections": [
   {
    "h": "Text and date",
-   "points": [
-    {
-     "b": "Traditional view",
-     "t": "Written by Kautilya, or Chanakya, minister of Chandragupta Maurya in the fourth century BCE."
-    },
-    {
-     "b": "Modern view",
-     "t": "Thomas Trautmann (1971) found more than one hand through statistical study. Patrick Olivelle dates the surviving text to the early centuries CE with older parts. State the debate, then use the ideas."
-    },
-    {
-     "b": "Structure",
-     "t": "15 books and 180 topics on government, law, foreign policy and war."
-    }
+   "paras": [
+    "**R. Shamasastry** published the rediscovered text in 1909. Tradition gives it to **Kautilya**, minister of Chandragupta Maurya in the fourth century BCE. Modern scholars are cautious. **Thomas Trautmann (1971)** found more than one hand through statistical study, and **Patrick Olivelle** dates the surviving text to the **early centuries CE**, with older parts. State the debate in a line and then use the ideas."
    ]
   },
   {
-   "h": "State and king",
-   "points": [
-    {
-     "b": "Origin",
-     "t": "People suffering matsya nyaya, the law of the fishes, chose Manu as king and gave him a share of produce. The story is told by royal agents, so read it with care."
-    },
-    {
-     "b": "Saptanga",
-     "t": "King, ministers, territory with people, fort, treasury, army and ally. The health of each affects the rest."
-    },
-    {
-     "b": "Danda",
-     "t": "Too harsh terrifies, too mild brings contempt, just punishment wins respect."
-    },
-    {
-     "b": "Ruler's ideal",
-     "t": "\"In the happiness of his subjects lies the king's happiness.\" He must control his senses, follow a strict timetable and be accessible."
-    }
+   "h": "The State and its seven limbs",
+   "paras": [
+    "People suffering **matsya nyaya**, the law of the fishes, chose Manu as king and gave him a share of their produce. The story is told by royal agents, so it should be read with care. The State has seven limbs, or **saptanga**: king, ministers, territory with people, fort, treasury, army and ally. The health of each affects the rest. **Danda** holds them together, but it must be just, for harsh punishment terrifies and mild punishment brings contempt. The ideal is stated in the best-known line of the book: **\"In the happiness of his subjects lies the king's happiness.\"** The ruler has to conquer his own senses before he conquers others."
    ]
   },
   {
    "h": "Economy and administration",
-   "points": [
-    {
-     "b": "Artha first",
-     "t": "Wealth is the root of dharma and pleasure."
-    },
-    {
-     "b": "Active State",
-     "t": "Mines, forests, irrigation, trade rules, standard weights and famine relief."
-    },
-    {
-     "b": "Officials",
-     "t": "Departments under superintendents, secret tests of integrity and transfer of officers. He lists forty ways of embezzlement."
-    },
-    {
-     "b": "Fish in water",
-     "t": "Just as one cannot know when a fish drinks water, one cannot easily know when an official steals."
-    },
-    {
-     "b": "Law",
-     "t": "Four feet: dharma, evidence, custom and royal edict, with the later overriding the earlier."
-    }
+   "paras": [
+    "For Kautilya **artha comes first**, because wealth is the root of dharma and pleasure. His State is active in mines, forests, irrigation, trade rules, weights and famine relief. He distrusts officials and lists **forty ways of embezzlement**. Just as one cannot know when a **fish drinks water**, one cannot easily know when an officer steals. His remedies are audit, secret tests, informers and transfers. Law has four feet, dharma, evidence, custom and royal edict, and the later **overrides the earlier**. This is a clear step beyond the Dharmashastra."
    ]
   },
   {
    "h": "Foreign policy",
-   "points": [
-    {
-     "b": "Mandala",
-     "t": "The immediate neighbour is a likely enemy and the neighbour's neighbour a likely friend. Twelve kings form the circle."
-    },
-    {
-     "b": "Shadgunya",
-     "t": "Peace, war, waiting, preparing to march, seeking shelter and dual policy."
-    },
-    {
-     "b": "Upayas",
-     "t": "Conciliation, gifts, division and force."
-    },
-    {
-     "b": "Three powers",
-     "t": "Counsel ranks above material strength, and material strength above personal energy."
-    },
-    {
-     "b": "Conquest",
-     "t": "The righteous conqueror is content with submission. Conquered people's customs should be respected."
-    }
-   ]
-  },
-  {
-   "h": "Kautilya and Machiavelli",
+   "paras": [
+    "The **mandala** theory sees the immediate neighbour as a likely enemy and the neighbour's neighbour as a likely friend, within a circle of twelve kings. Policy has six forms, or **shadgunya**: peace, war, waiting, preparing to march, seeking shelter and **dvaidhibhava**, which means peace with one and war with another at the same time. Four means support it: conciliation, gifts, division and force. Among the three powers, **good counsel ranks above** material strength and personal energy. The righteous conqueror is content with submission and respects the **customs of the conquered**."
+   ],
    "table": {
     "head": [
      "Point",
@@ -129,68 +62,16 @@
    }
   },
   {
-   "h": "Scholars' debate",
-   "table": {
-    "head": [
-     "Scholar",
-     "View"
-    ],
-    "rows": [
-     [
-      "Max Weber",
-      "Truly radical \"Machiavellianism\", beside which The Prince is harmless"
-     ],
-     [
-      "Roger Boesche",
-      "The First Great Political Realist (2002)"
-     ],
-     [
-      "R.P. Kangle",
-      "The aim is protection and welfare, not cruelty for its own sake"
-     ],
-     [
-      "Romila Thapar",
-      "Reads the core as evidence for Mauryan administration, with later additions"
-     ],
-     [
-      "George Modelski",
-      "Mandala as an early model of an international system (1964)"
-     ]
-    ]
-   }
-  },
-  {
-   "h": "Evaluation",
-   "points": [
-    {
-     "b": "Strength",
-     "t": "Links economy, administration and foreign policy, and asks for a disciplined ruler."
-    },
-    {
-     "b": "Weakness",
-     "t": "Heavy surveillance, unequal punishments by varna and little room for the citizen."
-    }
+   "h": "The scholars' debate",
+   "paras": [
+    "**Max Weber** wrote that truly radical **\"Machiavellianism\"** is found in the Arthashastra, beside which The Prince is **harmless**. **Roger Boesche** called Kautilya **the first great political realist**. **R.P. Kangle** answers that the aim is **protection and welfare** and not cruelty for its own sake. **Romila Thapar** uses the core as evidence for **Mauryan administration**, with later additions. **George Modelski (1964)** saw in the mandala an early model of an **international system**.",
+    "The phrase \"Indian Machiavelli\" is therefore weak. Kautilya is wider in scope, joins power with duties and, by the traditional date, comes far earlier. His limits are heavy surveillance, punishments that differ by varna and little room for the citizen."
    ]
   },
   {
    "h": "Contemporary relevance",
-   "points": [
-    {
-     "b": "Neighbourhood policy",
-     "t": "Mandala helps explain rivalry among neighbours, but geography is not fate: trade and institutions can change it."
-    },
-    {
-     "b": "Comprehensive power",
-     "t": "Treasury before army is an early form of comprehensive national power."
-    },
-    {
-     "b": "Strategic autonomy",
-     "t": "Dual policy, peace with one and competition with another, resembles multi-alignment."
-    },
-    {
-     "b": "Anti-corruption",
-     "t": "Audit, rotation and informers remain standard tools."
-    }
+   "paras": [
+    "Mandala helps to explain rivalry among neighbours, but **geography is not fate**, since trade and institutions can change it. The rule of treasury before army is an early form of **comprehensive national power**. Dual policy resembles today's **multi-alignment**, and audit, rotation and informers remain standard tools against corruption."
    ]
   }
  ],

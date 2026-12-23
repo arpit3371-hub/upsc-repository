@@ -8,49 +8,16 @@
  "intro": "A hazard becomes a disaster only when it meets people and property that are exposed and unprepared. So the aim has moved from relief after the event to reducing risk before it.",
  "sections": [
   {
-   "h": "Basic idea",
-   "points": [
-    {
-     "b": "Risk",
-     "t": "Grows with hazard, exposure and vulnerability, and falls with capacity."
-    },
-    {
-     "b": "Cycle",
-     "t": "Prevention, mitigation and preparedness before; response, recovery and rebuilding after."
-    },
-    {
-     "b": "Legal meaning",
-     "t": "The Disaster Management Act, 2005 covers natural and man-made events beyond the coping capacity of the affected community."
-    }
+   "h": "From relief to risk reduction",
+   "paras": [
+    "A hazard becomes a disaster only when it meets people and property that are **exposed and unprepared**. Risk grows with hazard, exposure and vulnerability, and **falls with capacity**. This is why policy has moved from relief after the event to **prevention, mitigation and preparedness** before it."
    ]
   },
   {
    "h": "India's exposure",
-   "points": [
-    {
-     "b": "Earthquakes",
-     "t": "Nearly 59% of the land is prone to moderate to very strong shaking."
-    },
-    {
-     "b": "Floods",
-     "t": "Over 40 million hectares, about 12% of the land."
-    },
-    {
-     "b": "Cyclones and tsunamis",
-     "t": "About 5,700 km of a coastline long counted as 7,516 km."
-    },
-    {
-     "b": "Drought",
-     "t": "About 68% of the cultivable area."
-    },
-    {
-     "b": "Note",
-     "t": "These are long-used official figures. Newer hazard maps may refine them, so quote them as estimates."
-    }
-   ]
-  },
-  {
-   "h": "Institutions",
+   "paras": [
+    "Nearly **59% of the land** is prone to moderate to very strong earthquakes. Over 40 million hectares, about **12% of the land**, is prone to floods. About **5,700 km of coast** faces cyclones and tsunamis, and about **68% of the cultivable area** faces drought. These are long-used official figures, so quote them as estimates."
+   ],
    "table": {
     "head": [
      "Level",
@@ -98,61 +65,20 @@
   },
   {
    "h": "What the 2025 amendment changed",
-   "points": [
-    {
-     "b": "Plans",
-     "t": "National and State authorities now prepare the disaster plans themselves."
-    },
-    {
-     "b": "Cities",
-     "t": "States may set up urban authorities for capitals and cities with municipal corporations."
-    },
-    {
-     "b": "Data",
-     "t": "National and State disaster databases."
-    },
-    {
-     "b": "Concern",
-     "t": "Critics say it adds centralisation and gives local bodies duties without assured funds."
-    }
+   "paras": [
+    "National and State authorities now **prepare the disaster plans themselves**. States may set up **urban disaster management authorities** for capitals and cities with municipal corporations, and disaster databases are to be kept. Critics say that the law adds **centralisation** and gives local bodies **duties without assured funds**."
    ]
   },
   {
    "h": "Global frameworks",
-   "points": [
-    {
-     "b": "Sendai Framework, 2015 to 2030",
-     "t": "Seven targets and four priorities: understand risk, strengthen governance, invest in resilience, and prepare to build back better."
-    },
-    {
-     "b": "Coalition for Disaster Resilient Infrastructure",
-     "t": "Launched by India in 2019, with its secretariat in New Delhi."
-    },
-    {
-     "b": "Early Warnings for All",
-     "t": "A United Nations initiative of 2022 to cover every person with early warning by the end of 2027."
-    }
+   "paras": [
+    "The **Sendai Framework (2015 to 2030)** has seven targets and four priorities: understand risk, strengthen governance, invest in resilience, and **build back better**. It is voluntary. India launched the **Coalition for Disaster Resilient Infrastructure** in 2019. The UN's **Early Warnings for All** aims to cover every person by the end of 2027."
    ]
   },
   {
    "h": "What works",
-   "points": [
-    {
-     "b": "Odisha",
-     "t": "After the 1999 super cyclone killed about 10,000 people, shelters, warnings and drills cut deaths sharply in Phailin (2013) and later storms."
-    },
-    {
-     "b": "Community first",
-     "t": "Neighbours save most lives in the first hours, so train volunteers such as Aapda Mitra."
-    },
-    {
-     "b": "Build safely",
-     "t": "Enforce building codes and retrofit schools and hospitals."
-    },
-    {
-     "b": "Use nature",
-     "t": "Mangroves, wetlands and floodplains absorb shocks at low cost."
-    }
+   "paras": [
+    "**Odisha** is the best lesson. After the super cyclone of 1999 killed about 10,000 people, shelters, warnings and drills cut deaths sharply in **Phailin (2013)** and later storms. Neighbours save most lives in the first hours, so volunteers such as **Aapda Mitra** must be trained. Building codes need to be enforced and schools and hospitals strengthened. **Mangroves, wetlands and floodplains** absorb shocks at low cost."
    ]
   }
  ],

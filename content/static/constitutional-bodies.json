@@ -8,7 +8,10 @@
  "intro": "A constitutional body draws its existence from the Constitution, so an ordinary law cannot abolish it. Its independence depends on four things: how members are appointed, how long they serve, how they are removed and who controls their money and staff.",
  "sections": [
   {
-   "h": "Know them by article",
+   "h": "What makes a body constitutional",
+   "paras": [
+    "A constitutional body draws its existence from the Constitution, so **an ordinary law cannot abolish it**. Its independence depends on four things: **appointment, tenure, removal, and control over money and staff**."
+   ],
    "table": {
     "head": [
      "Body",
@@ -86,65 +89,20 @@
   },
   {
    "h": "How independence is protected",
-   "points": [
-    {
-     "b": "CAG",
-     "t": "Removed only like a Supreme Court judge; cannot hold further government office; expenses are charged on the Consolidated Fund."
-    },
-    {
-     "b": "Chief Election Commissioner",
-     "t": "Removed only like a Supreme Court judge. Other Election Commissioners can be removed on the CEC's recommendation."
-    },
-    {
-     "b": "UPSC members",
-     "t": "The President can remove a member for misbehaviour only after a Supreme Court inquiry. The Chairman cannot take any further government job."
-    },
-    {
-     "b": "Finance Commission",
-     "t": "Its advice is not binding, but an explanatory memorandum must go to Parliament."
-    }
+   "paras": [
+    "The **Comptroller and Auditor General** is removed only like a Supreme Court judge, cannot hold further government office, and has expenses charged on the Consolidated Fund. The **Chief Election Commissioner** has the same security, while other Election Commissioners can be removed on the CEC's recommendation. A **UPSC member** can be removed for misbehaviour only after a Supreme Court inquiry. The advice of the **Finance Commission** is not binding, but an explanatory memorandum must go to Parliament."
    ]
   },
   {
    "h": "Where they fall short",
-   "points": [
-    {
-     "b": "Appointments",
-     "t": "The executive has a large say. The law on Election Commissioners passed in 2023 is debated for this reason."
-    },
-    {
-     "b": "Advice without teeth",
-     "t": "Reports of the SC and ST Commissions are often tabled late and discussed little."
-    },
-    {
-     "b": "Post-audit",
-     "t": "The CAG examines spending after it happens and does not control the release of money, unlike the office in Britain."
-    },
-    {
-     "b": "State bodies",
-     "t": "Many States delay State Finance Commissions and weaken State Election Commissions."
-    }
+   "paras": [
+    "The first weakness is **appointment**, where the executive has a large say. The law on Election Commissioners passed in 2023, after **Anoop Baranwal**, is debated for this reason. The second is **advice without teeth**: reports of the SC and ST Commissions are often tabled late. The third is **timing**, since the CAG examines spending after it happens and does not control the release of money, unlike the office in Britain. The fourth is the weakness of **State bodies**, as many States delay State Finance Commissions."
    ]
   },
   {
-   "h": "Reforms to quote",
-   "points": [
-    {
-     "b": "Broad selection panel",
-     "t": "The Dinesh Goswami Committee and the 255th Law Commission report support wider consultation for the Election Commission."
-    },
-    {
-     "b": "Equal protection",
-     "t": "Give all Election Commissioners the same security of tenure as the CEC."
-    },
-    {
-     "b": "Time limits",
-     "t": "Fix a period for tabling reports with an action-taken note."
-    },
-    {
-     "b": "Own secretariat and budget",
-     "t": "Reduce dependence on the ministry being examined."
-    }
+   "h": "Reforms",
+   "paras": [
+    "The **Dinesh Goswami Committee** and the **255th Law Commission report** support wider consultation in appointments to the Election Commission. All Election Commissioners should have the **same security of tenure** as the CEC. Reports should be tabled within a **fixed period** with an action-taken note, and each body needs its own secretariat and budget. Constitutional status is therefore **necessary but not sufficient**. Independence rests on design, resources and political restraint together."
    ]
   }
  ],

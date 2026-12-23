@@ -9,31 +9,9 @@
  "sections": [
   {
    "h": "Making of the Constitution",
-   "points": [
-    {
-     "b": "Constituent Assembly",
-     "t": "Formed under the Cabinet Mission Plan of 1946 and first met on 9 December 1946. Members were elected indirectly by provincial assemblies or came from the princely states."
-    },
-    {
-     "b": "Objectives Resolution",
-     "t": "Moved by Nehru on 13 December 1946 and adopted on 22 January 1947. It later shaped the Preamble."
-    },
-    {
-     "b": "Drafting Committee",
-     "t": "Set up on 29 August 1947 with B.R. Ambedkar as chairman. B.N. Rau was the constitutional adviser."
-    },
-    {
-     "b": "Adoption",
-     "t": "Adopted on 26 November 1949; in full force from 26 January 1950."
-    },
-    {
-     "b": "Size",
-     "t": "Originally 395 articles, 22 parts and 8 schedules. There are now 12 schedules."
-    }
-   ]
-  },
-  {
-   "h": "Borrowed ideas, adapted to India",
+   "paras": [
+    "The Constituent Assembly was formed under the **Cabinet Mission Plan of 1946** and first met on **9 December 1946**. Its members were elected indirectly by provincial assemblies or came from the princely states. **Nehru** moved the **Objectives Resolution** on 13 December 1946. It was adopted on 22 January 1947 and later shaped the Preamble. The Drafting Committee was set up on 29 August 1947 under **B.R. Ambedkar**, with **B.N. Rau** as constitutional adviser. The Constitution was adopted on **26 November 1949** and came into full force on **26 January 1950**, with 395 articles, 22 parts and 8 schedules. There are now 12 schedules."
+   ],
    "table": {
     "head": [
      "Source",
@@ -85,69 +63,20 @@
   },
   {
    "h": "Three ways to amend",
-   "points": [
-    {
-     "b": "Simple majority",
-     "t": "For example, forming new States or creating a Legislative Council. These are not treated as amendments under Article 368."
-    },
-    {
-     "b": "Special majority",
-     "t": "A majority of the total membership and two-thirds of members present and voting, in each House. Used for Fundamental Rights and Directive Principles."
-    },
-    {
-     "b": "Special majority with ratification",
-     "t": "At least half the State legislatures must also agree, for federal matters such as the Seventh Schedule, the election of the President and Article 368 itself."
-    }
+   "paras": [
+    "Some changes need only a **simple majority**, such as forming new States, and are not treated as amendments under Article 368. Most need a **special majority**, which is a majority of the total membership and two-thirds of those present and voting in each House. Federal matters also need **ratification by half the State legislatures**."
    ]
   },
   {
    "h": "Road to the basic structure",
-   "points": [
-    {
-     "b": "Shankari Prasad, 1951, and Sajjan Singh, 1965",
-     "t": "Parliament can amend any part, including Fundamental Rights."
-    },
-    {
-     "b": "Golaknath, 1967",
-     "t": "Parliament cannot take away Fundamental Rights."
-    },
-    {
-     "b": "24th Amendment, 1971",
-     "t": "Restored Parliament's power to amend every part."
-    },
-    {
-     "b": "Kesavananda Bharati, 1973",
-     "t": "By 7 to 6: every part can be amended, but the basic structure cannot be destroyed."
-    },
-    {
-     "b": "Minerva Mills, 1980",
-     "t": "Limited amending power is itself basic; harmony between Fundamental Rights and Directive Principles is basic."
-    },
-    {
-     "b": "I.R. Coelho, 2007",
-     "t": "Laws placed in the Ninth Schedule after 24 April 1973 can be tested against the basic structure."
-    },
-    {
-     "b": "NJAC case, 2015",
-     "t": "Struck down the 99th Amendment to protect judicial independence."
-    }
+   "paras": [
+    "In **Shankari Prasad (1951)** and **Sajjan Singh (1965)** the Court let Parliament amend any part. **Golaknath (1967)** reversed this for Fundamental Rights, and the **24th Amendment (1971)** restored Parliament's power. Then **Kesavananda Bharati (1973)** found the middle path by seven to six: **every part can be amended, but the basic structure cannot be destroyed**. **Minerva Mills (1980)** held that limited amending power is itself basic, as is harmony between Fundamental Rights and Directive Principles. **I.R. Coelho (2007)** opened to this test the laws placed in the Ninth Schedule after 24 April 1973, and the **NJAC case (2015)** struck down the 99th Amendment to protect judicial independence."
    ]
   },
   {
    "h": "Both sides of the doctrine",
-   "points": [
-    {
-     "b": "For",
-     "t": "It protects democracy, secularism, federalism and judicial review from a passing majority."
-    },
-    {
-     "b": "Against",
-     "t": "The phrase is not in the text, the list is open-ended and unelected judges decide it."
-    },
-    {
-     "b": "Balanced view",
-     "t": "The Court has used it rarely against amendments. Its real force is as a warning, and clearer reasoning would strengthen it."
-    }
+   "paras": [
+    "**Supporters** say that it protects democracy, secularism, federalism and judicial review from a **passing majority**. **Critics** reply that the phrase is not in the text, that the list is open-ended and that **unelected judges** decide it. Germany offers a comparison, since its **eternity clause** writes such limits into the Constitution itself. The Court has used the doctrine rarely against amendments. Its real force is as a **warning**, and clearer reasoning would make it stronger. **Granville Austin** described the Constitution as a seamless web of national unity, social revolution and democracy, a useful way to explain why no strand may be cut."
    ]
   }
  ],

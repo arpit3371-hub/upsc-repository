@@ -10,146 +10,33 @@
  "sections": [
   {
    "h": "Human nature and the state of nature",
-   "points": [
-    {
-     "b": "Method",
-     "t": "Politics as a science, reasoning like geometry from simple elements."
-    },
-    {
-     "b": "Motive",
-     "t": "A \"restless desire of power after power, that ceaseth only in death\". Power is a means to secure future goods."
-    },
-    {
-     "b": "Equality",
-     "t": "The weakest can kill the strongest, so nobody is safe."
-    },
-    {
-     "b": "Causes of quarrel",
-     "t": "Competition, diffidence and glory."
-    },
-    {
-     "b": "Condition",
-     "t": "A war of all against all, where life is \"solitary, poor, nasty, brutish, and short\". War means a known readiness to fight, not constant battle."
-    }
+   "paras": [
+    "Hobbes reasons like a geometer, from simple elements to large conclusions. Human beings show a **\"restless desire of power after power, that ceaseth only in death\"**, because power is the means to secure every future good. They are roughly **equal**, since the weakest can kill the strongest, and so nobody is safe. **Competition, diffidence and glory** lead to a war of all against all, in which life is **\"solitary, poor, nasty, brutish, and short\"**. War here means a known readiness to fight, not constant battle."
    ]
   },
   {
    "h": "Covenant and sovereignty",
-   "points": [
-    {
-     "b": "Right of nature",
-     "t": "Liberty to use one's power for self-preservation."
-    },
-    {
-     "b": "Laws of nature",
-     "t": "Rules found by reason: seek peace; give up right when others do; keep covenants."
-    },
-    {
-     "b": "The covenant",
-     "t": "Made by each with each, not with the sovereign. So the sovereign cannot break it."
-    },
-    {
-     "b": "Why absolute",
-     "t": "\"Covenants, without the sword, are but words\". Divided power brings back war."
-    },
-    {
-     "b": "Powers",
-     "t": "Law, judgment, war, taxes, appointments and control of doctrines."
-    },
-    {
-     "b": "Representation",
-     "t": "The sovereign is an artificial person whose acts are authorised by all."
-    }
+   "paras": [
+    "Reason shows the way out through **laws of nature**: seek peace, give up right when others do, and keep covenants. The covenant is made **by each with each and not with the sovereign**, so the sovereign cannot break it. Power has to be undivided because **\"covenants, without the sword, are but words\"**. The sovereign makes law, judges, wages war, taxes and controls doctrines. It is an **artificial person** whose acts are authorised by all.",
+    "There are limits. No one can give up the right to resist death. **\"The end of obedience is protection\"**, so when protection fails the duty ends. Subjects remain free wherever the law is silent."
    ]
   },
   {
-   "h": "Limits on obedience",
-   "points": [
-    {
-     "b": "Self-defence",
-     "t": "No one can give up the right to resist death or wounds."
-    },
-    {
-     "b": "Protection",
-     "t": "\"The end of obedience is protection\". When protection fails, the duty ends."
-    },
-    {
-     "b": "Liberty",
-     "t": "Absence of external impediments. Subjects are free where the law is silent."
-    }
+   "h": "The scholars' debate",
+   "paras": [
+    "**C.B. Macpherson** saw in the state of nature a picture of market society and called Hobbes a theorist of **possessive individualism**. **Leo Strauss** made him the founder of **modern natural right**, because he begins from rights and not duties. **Howard Warrender** argued that the laws of nature oblige as **commands of God**. **David Gauthier** and **Jean Hampton** explain the covenant through **rational choice** and the prisoner's dilemma. **Quentin Skinner** reads Leviathan as a reply to the **republican idea of liberty** of the 1640s. **Carole Pateman** argues that the contract hides a **sexual contract** that subjects women."
    ]
   },
   {
-   "h": "Scholars' debate",
-   "table": {
-    "head": [
-     "Scholar",
-     "Reading"
-    ],
-    "rows": [
-     [
-      "C.B. Macpherson",
-      "The state of nature is a picture of market society: \"possessive individualism\""
-     ],
-     [
-      "Leo Strauss",
-      "Founder of modern natural right, since he starts from right and not duty"
-     ],
-     [
-      "Howard Warrender",
-      "The laws of nature oblige as commands of God"
-     ],
-     [
-      "David Gauthier and Jean Hampton",
-      "Explain the covenant through rational choice and games such as the prisoner's dilemma"
-     ],
-     [
-      "Quentin Skinner",
-      "A reply to republican ideas of liberty in the 1640s"
-     ],
-     [
-      "Carole Pateman",
-      "The contract hides a sexual contract that subjects women"
-     ]
-    ]
-   }
-  },
-  {
-   "h": "Evaluation",
-   "points": [
-    {
-     "b": "Individualist and absolutist",
-     "t": "The base is individual, equal and consenting. The structure is absolute. This is the main tension."
-    },
-    {
-     "b": "Criticism by Locke",
-     "t": "It makes no sense to escape foxes and accept a lion as protector."
-    },
-    {
-     "b": "Contribution",
-     "t": "A secular, legal and representative idea of the State."
-    }
+   "h": "Individualist or absolutist?",
+   "paras": [
+    "He is both. The base is **individual, equal and consenting**, while the structure is **absolute**. **Locke** mocked the result: it makes no sense to escape foxes and accept a lion as protector. Still, Hobbes gave modern politics a **secular, legal and representative** idea of the State. He did not defend the divine right of kings, for authority comes from below."
    ]
   },
   {
    "h": "Contemporary relevance",
-   "points": [
-    {
-     "b": "State failure",
-     "t": "Civil wars and collapsed States show what the loss of a common power means."
-    },
-    {
-     "b": "Security and liberty",
-     "t": "Emergency powers, surveillance and pandemic rules use the Hobbesian argument. Ask who judges when the danger is over."
-    },
-    {
-     "b": "International relations",
-     "t": "States without a common power resemble his state of nature, a base for realism."
-    },
-    {
-     "b": "India",
-     "t": "Matsya nyaya, the law of the fishes, in Kautilya is a close parallel; there the king is bound by duties to subjects."
-    }
+   "paras": [
+    "Civil wars and collapsed States show what the **loss of a common power** means. Emergency powers, surveillance and pandemic rules rest on a Hobbesian argument, and the citizen must ask **who decides when the danger is over**. In international relations States without a common power resemble his state of nature, a base for **realism**. In India the closest parallel is **matsya nyaya**, the law of the fishes, in **Kautilya**, where the king is also bound by duties to his subjects."
    ]
   }
  ],

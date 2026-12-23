@@ -8,7 +8,10 @@
  "intro": "Emotional intelligence is the ability to recognise, understand and manage emotions in oneself and in others, and to use that understanding in decisions. It does not replace reason. It keeps reason working under pressure.",
  "sections": [
   {
-   "h": "Two models",
+   "h": "Meaning and models",
+   "paras": [
+    "Emotional intelligence is the ability to recognise, understand and manage emotions in oneself and in others, and to use that understanding in decisions. It does not replace reason. It **keeps reason working under pressure**. **Peter Salovey and John Mayer** gave the idea its scientific form in 1990, and **Daniel Goleman** made it popular in 1995."
+   ],
    "table": {
     "head": [
      "Point",
@@ -36,123 +39,26 @@
   },
   {
    "h": "The five parts at work",
-   "points": [
-    {
-     "b": "Self-awareness",
-     "t": "A Collector notices anger rising in a public hearing and does not decide in that mood."
-    },
-    {
-     "b": "Self-regulation",
-     "t": "A police officer stays calm when provoked by a crowd."
-    },
-    {
-     "b": "Motivation",
-     "t": "A teacher keeps working in a remote school without quick reward."
-    },
-    {
-     "b": "Empathy",
-     "t": "A land acquisition officer understands that land is identity as well as income."
-    },
-    {
-     "b": "Social skills",
-     "t": "A sub-divisional magistrate brings two communities to one table before a festival."
-    }
+   "paras": [
+    "**Self-awareness** is seen when a Collector notices anger rising in a public hearing and does not decide in that mood. **Self-regulation** keeps a police officer calm before a hostile crowd. **Motivation** keeps a teacher at work in a remote school without quick reward. **Empathy** helps a land acquisition officer to see that land is **identity as well as income**. **Social skills** let a magistrate bring two communities to one table before a festival."
    ]
   },
   {
    "h": "Why administrators need it",
-   "points": [
-    {
-     "b": "Crisis",
-     "t": "People remember tone as much as relief. Calm, clear communication reduces panic and rumour."
-    },
-    {
-     "b": "Conflict",
-     "t": "Listening first lowers tension and brings out the real demand."
-    },
-    {
-     "b": "Team leadership",
-     "t": "Staff report mistakes early when they do not fear humiliation."
-    },
-    {
-     "b": "Pressure",
-     "t": "It helps an officer refuse an improper request firmly without personal hostility."
-    },
-    {
-     "b": "Policy",
-     "t": "Behaviour changes, as in sanitation or vaccination, through trust and not orders alone."
-    }
+   "paras": [
+    "In a crisis people remember **tone as much as relief**. In conflict, listening first lowers tension and brings out the real demand. Staff report mistakes early when they do not fear humiliation. It helps an officer to **refuse an improper request firmly** without hostility. Change in behaviour, as in sanitation or vaccination, comes through **trust and not orders alone**."
    ]
   },
   {
    "h": "Limits",
-   "points": [
-    {
-     "b": "Can be misused",
-     "t": "A manipulator also reads emotions well. It must be joined to integrity."
-    },
-    {
-     "b": "Hard to measure",
-     "t": "Self-reported tests are open to bias."
-    },
-    {
-     "b": "Not a substitute",
-     "t": "It cannot replace knowledge, law or fair systems."
-    },
-    {
-     "b": "Risk of partiality",
-     "t": "Strong empathy for the person present may hurt those who are absent."
-    }
+   "paras": [
+    "A manipulator also reads emotions well, so emotional intelligence **must be joined to integrity**. It is hard to measure, cannot replace knowledge or law, and may lead to **partiality** towards the person present over those who are absent."
    ]
   },
   {
-   "h": "How to build it",
-   "points": [
-    {
-     "b": "Pause",
-     "t": "Leave time between feeling and response, especially before writing an order."
-    },
-    {
-     "b": "Reflect",
-     "t": "Keep a short diary of difficult decisions."
-    },
-    {
-     "b": "Listen",
-     "t": "Repeat the other person's point before replying."
-    },
-    {
-     "b": "Seek feedback",
-     "t": "Ask juniors as well as seniors."
-    },
-    {
-     "b": "Field exposure",
-     "t": "Spend time in villages, wards and relief camps."
-    }
-   ]
-  },
-  {
-   "h": "Use it in a case study",
-   "points": [
-    {
-     "b": "Step 1",
-     "t": "Name the emotions of each stakeholder, including your own."
-    },
-    {
-     "b": "Step 2",
-     "t": "Separate facts from feelings."
-    },
-    {
-     "b": "Step 3",
-     "t": "List lawful options and their effect on people."
-    },
-    {
-     "b": "Step 4",
-     "t": "Choose, and explain how you will communicate the decision."
-    },
-    {
-     "b": "Step 5",
-     "t": "Follow up, because trust is built after the decision."
-    }
+   "h": "How to build and use it",
+   "paras": [
+    "Pause before writing an order. Keep a short diary of difficult decisions, repeat the other person's point before replying, seek feedback from juniors, and spend time in villages and relief camps. In a **case study**, name the emotions of each stakeholder, separate **facts from feelings**, list lawful options, choose one, and explain **how you will communicate it**. Then follow up, because trust is built after the decision."
    ]
   }
  ],

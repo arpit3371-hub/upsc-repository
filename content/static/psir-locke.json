@@ -9,139 +9,39 @@
  "intro": "John Locke (1632 to 1704) published Two Treatises of Government in 1689, though most of it was written earlier, before the Revolution of 1688. The First Treatise attacks Filmer's divine right. The Second builds government on natural rights, consent and trust.",
  "sections": [
   {
-   "h": "State of nature and rights",
-   "points": [
-    {
-     "b": "State of nature",
-     "t": "A state of freedom and equality, governed by a law of nature known by reason. It is not a state of licence."
-    },
-    {
-     "b": "Rights",
-     "t": "Life, liberty and estate, which together he calls \"property\"."
-    },
-    {
-     "b": "Inconveniences",
-     "t": "No settled law, no impartial judge and no power to carry out judgment."
-    }
+   "h": "State of nature and natural rights",
+   "paras": [
+    "Locke's state of nature is one of freedom and equality under a **law of nature** known by reason. It is not a state of licence. People have rights to **life, liberty and estate**, which together he calls **\"property\"**. What they lack is a settled law, an impartial judge and a power to carry out judgment."
    ]
   },
   {
-   "h": "Property",
-   "points": [
-    {
-     "b": "Labour",
-     "t": "A person owns their body, so mixing labour with nature creates a claim."
-    },
-    {
-     "b": "Limits",
-     "t": "No waste, and \"enough, and as good, left in common for others\"."
-    },
-    {
-     "b": "Money",
-     "t": "By agreeing to money, people accept unequal possessions that do not spoil."
-    }
+   "h": "The theory of property",
+   "paras": [
+    "Everyone owns their own body, so by **mixing labour** with nature a person gains a claim. Two limits apply: nothing should be wasted, and there must be **\"enough, and as good, left in common for others\"**. The use of money, to which people agree, then allows unequal possessions that do not spoil."
    ]
   },
   {
-   "h": "Government",
-   "points": [
-    {
-     "b": "Purpose",
-     "t": "\"The great and chief end\" of uniting into commonwealths is \"the preservation of their property\"."
-    },
-    {
-     "b": "Consent",
-     "t": "Express or tacit. Even using the highways counts as tacit consent, a much criticised claim."
-    },
-    {
-     "b": "Trust",
-     "t": "Government is a trustee. The legislature is supreme but not arbitrary; it cannot take property without consent."
-    },
-    {
-     "b": "Powers",
-     "t": "Legislative, executive and federative (foreign affairs)."
-    },
-    {
-     "b": "Resistance",
-     "t": "\"Wherever law ends, tyranny begins\". The people may resist after a long train of abuses."
-    },
-    {
-     "b": "Toleration",
-     "t": "The Letter Concerning Toleration (1689) separates Church and State, but excludes atheists and those loyal to a foreign power."
-    }
+   "h": "Government as a trust",
+   "paras": [
+    "The **\"great and chief end\"** of uniting into commonwealths is the preservation of property in this wide sense. Government rests on **consent**, express or tacit, and is a **trust**. The legislature is supreme but cannot be arbitrary. **\"Wherever law ends, tyranny begins\"**, and after a long train of abuses the people may resist. The **Letter Concerning Toleration (1689)** separates Church and State, though it excludes atheists and those loyal to a foreign power."
    ]
   },
   {
-   "h": "Scholars' debate",
-   "table": {
-    "head": [
-     "Scholar",
-     "Reading"
-    ],
-    "rows": [
-     [
-      "C.B. Macpherson",
-      "Defends unlimited capitalist accumulation and a class-divided right to rule"
-     ],
-     [
-      "James Tully",
-      "Property is held under natural law with duties; also shows how the theory justified taking Native American land"
-     ],
-     [
-      "John Dunn",
-      "His politics cannot be understood without his theology"
-     ],
-     [
-      "Richard Ashcraft",
-      "A radical Whig pamphleteer, close to popular movements"
-     ],
-     [
-      "Jeremy Waldron",
-      "Religious belief gives a strong base for his idea of basic equality"
-     ],
-     [
-      "Robert Nozick",
-      "Uses the proviso for a theory of just acquisition"
-     ]
-    ]
-   }
+   "h": "The scholars' debate",
+   "paras": [
+    "**C.B. Macpherson** made the sharpest charge: Locke defends **unlimited capitalist accumulation**. **James Tully** replies that property is held under natural law **with duties**. He also shows how the theory was used to justify taking **Native American land**. **John Dunn** insists that Locke's politics cannot be understood without his **theology**, and **Jeremy Waldron** finds in that religious belief a strong base for **basic equality**. **Richard Ashcraft** sees a **radical** close to popular movements. **Robert Nozick** uses the proviso for his own theory of just acquisition."
+   ]
   },
   {
    "h": "Evaluation",
-   "points": [
-    {
-     "b": "Strength",
-     "t": "Limits on government, rule of law, consent and toleration became the grammar of constitutionalism."
-    },
-    {
-     "b": "Contradictions",
-     "t": "Universal rights sit beside his links with colonial Carolina and the slave trade."
-    },
-    {
-     "b": "Weakness",
-     "t": "Tacit consent proves too little, and there is no clear judge of when resistance is right, except the people."
-    }
+   "paras": [
+    "Limited government, consent, rule of law and toleration became the grammar of constitutionalism. But universal rights sit beside Locke's links with **colonial Carolina and the slave trade**. **Tacit consent** proves too little, for merely using a highway is hardly agreement. And apart from the people themselves there is no clear judge of when resistance is right."
    ]
   },
   {
    "h": "Contemporary relevance",
-   "points": [
-    {
-     "b": "Constitutional democracy",
-     "t": "Limited government, judicial review and rights bear his mark through the American and later constitutions."
-    },
-    {
-     "b": "Property debates",
-     "t": "Land acquisition, data ownership and intellectual property return to the question of labour, waste and what is left for others."
-    },
-    {
-     "b": "Climate",
-     "t": "\"Enough, and as good\" is used to argue for fair shares of the atmosphere."
-    },
-    {
-     "b": "India",
-     "t": "Rights here are guaranteed by a Constitution with social duties. The right to property was moved out of Fundamental Rights in 1978, a non-Lockean choice."
-    }
+   "paras": [
+    "Judicial review and written rights carry his mark. Disputes on **land acquisition, data ownership and intellectual property** return to labour, waste and what is left for others. **\"Enough, and as good\"** is now used to argue for fair shares of the **atmosphere**. India made a non-Lockean choice in 1978, when the right to property was moved out of Fundamental Rights."
    ]
   }
  ],

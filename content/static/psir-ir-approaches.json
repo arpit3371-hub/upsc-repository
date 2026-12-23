@@ -8,7 +8,10 @@
  "intro": "Theories of international relations are like lenses. Each brings some facts into focus and leaves others blurred. A strong answer explains a theory, applies it to an event and then says what it misses.",
  "sections": [
   {
-   "h": "Five approaches in the syllabus",
+   "h": "Theories as lenses",
+   "paras": [
+    "Theories of international relations bring some facts into focus and leave others blurred. A strong answer explains a theory, applies it to an event and then says **what it misses**."
+   ],
    "table": {
     "head": [
      "Approach",
@@ -45,133 +48,39 @@
    }
   },
   {
-   "h": "Realism in detail",
-   "points": [
-    {
-     "b": "Classical",
-     "t": "Morgenthau, Politics Among Nations (1948): politics has its roots in human nature, and national interest is defined in terms of power."
-    },
-    {
-     "b": "E.H. Carr",
-     "t": "The Twenty Years' Crisis (1939) attacked utopian hopes between the wars, yet warned that pure realism offers no goal."
-    },
-    {
-     "b": "Structural",
-     "t": "Waltz, Theory of International Politics (1979): anarchy and the distribution of capabilities, not human nature, explain behaviour."
-    },
-    {
-     "b": "Defensive and offensive",
-     "t": "Waltz's states seek enough security. For John Mearsheimer (2001) great powers seek as much power as they can."
-    },
-    {
-     "b": "Limits",
-     "t": "It struggles with peaceful change, such as the end of the Cold War, and with non-state actors."
-    }
+   "h": "Realism",
+   "paras": [
+    "**Hans Morgenthau**, in **Politics Among Nations (1948)**, found the roots of politics in **human nature** and defined national interest in terms of **power**. Before him **E.H. Carr**, in **The Twenty Years' Crisis (1939)**, had attacked utopian hopes, yet warned that pure realism offers no goal. **Kenneth Waltz (1979)** moved the cause from human nature to **structure**: anarchy and the distribution of capabilities explain behaviour. His States seek enough security, a **defensive** realism. For **John Mearsheimer (2001)** great powers seek as much power as they can, an **offensive** one. Realism struggles to explain peaceful change, such as the end of the Cold War."
    ]
   },
   {
    "h": "Idealism and its heirs",
-   "points": [
-    {
-     "b": "Roots",
-     "t": "Kant's Perpetual Peace (1795) and Wilson's Fourteen Points (1918)."
-    },
-    {
-     "b": "Interwar failure",
-     "t": "The League of Nations could not stop aggression in Manchuria and Abyssinia."
-    },
-    {
-     "b": "Neoliberal institutionalism",
-     "t": "Robert Keohane and Joseph Nye: complex interdependence, 1977. Institutions lower the cost of cooperation even under anarchy."
-    }
+   "paras": [
+    "Idealism grew from **Kant's Perpetual Peace (1795)** and **Woodrow Wilson's Fourteen Points (1918)**. The League of Nations failed over Manchuria and Abyssinia, but the hope returned in new form. **Robert Keohane and Joseph Nye (1977)** described **complex interdependence**, and showed that institutions lower the cost of cooperation even under anarchy."
    ]
   },
   {
    "h": "Marxist approaches",
-   "points": [
-    {
-     "b": "Lenin",
-     "t": "Imperialism is the highest stage of capitalism; rivalry for markets leads to war."
-    },
-    {
-     "b": "Dependency",
-     "t": "Gunder Frank: the \"development of underdevelopment\" in the periphery."
-    },
-    {
-     "b": "World-systems",
-     "t": "Wallerstein: core, semi-periphery and periphery in one capitalist world economy."
-    },
-    {
-     "b": "Robert Cox",
-     "t": "\"Theory is always for someone and for some purpose\" (1981). He used Gramsci's hegemony to explain world order."
-    }
+   "paras": [
+    "**Lenin** called imperialism the **highest stage of capitalism**. **Andre Gunder Frank** spoke of the **\"development of underdevelopment\"**, and **Immanuel Wallerstein** divided one capitalist world economy into **core, semi-periphery and periphery**. **Robert Cox**, using Gramsci, gave the field one of its most quoted lines: **\"Theory is always for someone and for some purpose.\"**"
    ]
   },
   {
-   "h": "Functionalist and systems theory",
-   "points": [
-    {
-     "b": "Mitrany",
-     "t": "A Working Peace System (1943): form follows function, so begin with practical needs."
-    },
-    {
-     "b": "Haas",
-     "t": "Neo-functionalism: integration in one sector creates pressure in others, called spillover. Europe is the main case."
-    },
-    {
-     "b": "Limit",
-     "t": "National politics can stop spillover, as Brexit showed."
-    },
-    {
-     "b": "Kaplan",
-     "t": "System and Process in International Politics (1957) set out six models, including balance of power and loose bipolar."
-    },
-    {
-     "b": "Limit of systems theory",
-     "t": "It is abstract and says little about how systems change."
-    }
+   "h": "Functionalism and systems theory",
+   "paras": [
+    "**David Mitrany**, in **A Working Peace System (1943)**, wanted **form to follow function**: begin with practical needs and peace will grow. **Ernst Haas** added **spillover**, by which integration in one sector creates pressure in others. Europe is the main case, and **Brexit** shows the limit. **Morton Kaplan (1957)** set out six models of the international system, including the balance of power and loose bipolarity. His work is orderly but **abstract**, and says little about how systems change."
    ]
   },
   {
-   "h": "Beyond the syllabus, to add value",
-   "points": [
-    {
-     "b": "Constructivism",
-     "t": "Alexander Wendt: \"Anarchy is what states make of it\" (1992). Ideas and identity matter."
-    },
-    {
-     "b": "Feminism",
-     "t": "J. Ann Tickner and Cynthia Enloe ask whose security is counted."
-    },
-    {
-     "b": "Global South",
-     "t": "Amitav Acharya calls for a \"Global IR\" that draws on non-Western history. Kautilya's mandala theory is one Indian source."
-    }
+   "h": "Beyond the syllabus",
+   "paras": [
+    "**Alexander Wendt** argued in 1992 that **\"anarchy is what states make of it\"**, so ideas and identity matter. **J. Ann Tickner** and **Cynthia Enloe** ask **whose security** is counted. **Amitav Acharya** calls for a **\"Global IR\"** that draws on non-Western history, where **Kautilya's mandala** is one Indian source."
    ]
   },
   {
-   "h": "One event, many lenses: the war in Ukraine",
-   "points": [
-    {
-     "b": "Realist",
-     "t": "A contest over spheres of influence and security."
-    },
-    {
-     "b": "Liberal",
-     "t": "A breach of the UN Charter that tests institutions and sanctions."
-    },
-    {
-     "b": "Marxist",
-     "t": "Rivalry within the capitalist world economy, with energy and arms interests."
-    },
-    {
-     "b": "Constructivist",
-     "t": "A clash of identities and histories."
-    },
-    {
-     "b": "Lesson",
-     "t": "No single lens is enough, but each asks a question the others miss."
-    }
+   "h": "Contemporary relevance: the war in Ukraine",
+   "paras": [
+    "A **realist** sees a contest over spheres of influence. A **liberal** sees a breach of the UN Charter that tests institutions and sanctions. A **Marxist** looks at rivalry within the world economy, with energy and arms interests. A **constructivist** sees a clash of identities and histories. No single lens is enough, but **each asks a question the others miss**."
    ]
   }
  ],

@@ -9,40 +9,16 @@
  "intro": "Democracy means rule by the people, but every word needs argument: who are the people, and how do they rule? The three models in the syllabus answer the second question differently.",
  "sections": [
   {
-   "h": "Classical and elite theories",
-   "points": [
-    {
-     "b": "Athens",
-     "t": "Direct rule by citizens, but women, slaves and foreigners were left out."
-    },
-    {
-     "b": "Protective",
-     "t": "Bentham and James Mill: votes protect people from rulers."
-    },
-    {
-     "b": "Developmental",
-     "t": "Rousseau and J.S. Mill: taking part improves citizens."
-    },
-    {
-     "b": "Schumpeter, 1942",
-     "t": "Democracy is a method in which leaders compete for votes. The people choose rulers, not policies."
-    },
-    {
-     "b": "Downs, 1957",
-     "t": "Parties seek votes, and voters have little reason to be well informed."
-    },
-    {
-     "b": "Dahl",
-     "t": "Polyarchy: contestation and participation. He later stressed the danger of economic inequality."
-    },
-    {
-     "b": "Macpherson",
-     "t": "\"Protective\", \"developmental\", \"equilibrium\" and \"participatory\" models; markets limit real democracy."
-    }
+   "h": "From Athens to competitive elitism",
+   "paras": [
+    "Athens practised direct rule by citizens but left out women, slaves and foreigners. Modern theory began with a **protective** view: for **Bentham** and **James Mill**, votes guard people against rulers. **Rousseau** and **J.S. Mill** added a **developmental** view, in which taking part improves citizens. In 1942 **Joseph Schumpeter** lowered these hopes. Democracy, he said, is only a **method in which leaders compete for votes**; the people choose rulers and not policies. **Anthony Downs (1957)** added that voters have little reason to be well informed. **Robert Dahl** described actual systems as **polyarchies**, marked by contestation and participation, and later warned about economic inequality. **C.B. Macpherson** argued that **markets limit real democracy**."
    ]
   },
   {
    "h": "Three models",
+   "paras": [
+    "The syllabus names three models. **Representative** democracy works at large scale but can become distant. **Participatory** democracy, defended by **Carole Pateman** and **Benjamin Barber**, builds active citizens but needs time. **Deliberative** democracy, associated with **Habermas**, **Rawls**, **Joshua Cohen** and **John Dryzek**, finds legitimacy in the **exchange of reasons** among equals."
+   ],
    "table": {
     "head": [
      "Point",
@@ -85,82 +61,21 @@
    }
   },
   {
-   "h": "Debates",
-   "points": [
-    {
-     "b": "Delegate or trustee",
-     "t": "Burke told the electors of Bristol in 1774 that a member owes them judgment, not mere obedience."
-    },
-    {
-     "b": "Why democracy?",
-     "t": "Instrumental reasons: better laws and peace. Intrinsic reasons: equal respect."
-    },
-    {
-     "b": "Agonism",
-     "t": "Chantal Mouffe: conflict is part of politics. Turn enemies into adversaries."
-    },
-    {
-     "b": "Difference",
-     "t": "Iris Marion Young: groups that suffer oppression need specific representation. Greeting and storytelling also count as public reason."
-    },
-    {
-     "b": "Hélène Landemore",
-     "t": "Open democracy: ordinary citizens chosen by lot can reason well."
-    }
+   "h": "Key debates",
+   "paras": [
+    "**Edmund Burke** told the electors of Bristol in 1774 that a representative owes them his **judgment** and not mere obedience. This is the source of the delegate and trustee debate. Critics of deliberation make two strong points. **Chantal Mouffe** says that conflict is part of politics, and the task is to turn **enemies into adversaries**. **Iris Marion Young** says that calm argument favours the well spoken, so oppressed groups need specific representation and other forms of speech, such as storytelling, must count. **Hélène Landemore** is more hopeful and argues that ordinary citizens chosen **by lot** can reason well, as citizens' assemblies in Ireland suggest."
    ]
   },
   {
    "h": "Indian democracy",
-   "points": [
-    {
-     "b": "Ambedkar",
-     "t": "Democracy on Indian soil is a top-dressing unless society changes."
-    },
-    {
-     "b": "Rajni Kothari",
-     "t": "Democracy politicised caste and was itself changed by it."
-    },
-    {
-     "b": "Yogendra Yadav",
-     "t": "A \"second democratic upsurge\" in the 1990s brought in lower castes and the poor."
-    },
-    {
-     "b": "Ashutosh Varshney",
-     "t": "\"Battles half won\": strong in elections, weaker between them."
-    },
-    {
-     "b": "Christophe Jaffrelot",
-     "t": "A silent revolution of the lower castes, and later a majoritarian turn."
-    },
-    {
-     "b": "Amartya Sen",
-     "t": "Public reasoning has old roots in India. Free press and elections help prevent famine."
-    }
+   "paras": [
+    "**Ambedkar** called democracy in India a **top-dressing** on an undemocratic soil. **Rajni Kothari** showed that democracy **politicised caste** and was changed by it. **Yogendra Yadav** described a **second democratic upsurge** in the 1990s that brought in lower castes and the poor, and **Christophe Jaffrelot** wrote of a **silent revolution**, followed later by a majoritarian turn. **Ashutosh Varshney** speaks of **\"battles half won\"**: India is strong in elections and weaker between them. **Amartya Sen** finds old roots of **public reasoning** in India and links a free press and elections with the prevention of famine."
    ]
   },
   {
    "h": "Contemporary relevance",
-   "points": [
-    {
-     "b": "Global decline",
-     "t": "V-Dem's 2026 report counts 92 autocracies and 87 democracies at the end of 2025, with 74% of people living in autocracies."
-    },
-    {
-     "b": "Disputed measure",
-     "t": "V-Dem calls India an electoral autocracy. The Indian government rejects such ratings as subjective. Use the figure and the objection together."
-    },
-    {
-     "b": "How democracies weaken",
-     "t": "Levitsky and Ziblatt: elected leaders bend courts, media and rules of restraint."
-    },
-    {
-     "b": "Digital public sphere",
-     "t": "More voices, but also false information and closed circles."
-    },
-    {
-     "b": "Women",
-     "t": "One-third reservation in legislatures is in the Constitution since 2023, but it depends on a census and delimitation."
-    }
+   "paras": [
+    "The **V-Dem report of 2026** counts 92 autocracies and 87 democracies at the end of 2025, with 74% of people living in autocracies. It calls India an electoral autocracy, a rating the Indian government rejects as **subjective**. A good answer uses the figure and the objection together. **Steven Levitsky and Daniel Ziblatt** explain that democracies now die slowly, when elected leaders bend courts, media and unwritten rules of restraint. Digital media gives more people a voice but also spreads falsehood. One-third reservation for women in legislatures has been in the Constitution since 2023, but it still depends on a census and delimitation."
    ]
   }
  ],

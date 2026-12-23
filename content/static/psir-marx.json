@@ -10,73 +10,27 @@
  "sections": [
   {
    "h": "Alienation",
-   "points": [
-    {
-     "b": "Source",
-     "t": "Economic and Philosophic Manuscripts of 1844, published only in 1932."
-    },
-    {
-     "b": "Four forms",
-     "t": "Workers are separated from the product, from the act of work, from their human nature (species-being) and from one another."
-    },
-    {
-     "b": "Cause",
-     "t": "Private property and wage labour, not machines as such."
-    },
-    {
-     "b": "Fetishism",
-     "t": "In Capital, relations among people appear as relations among things."
-    }
+   "paras": [
+    "In the **Economic and Philosophic Manuscripts of 1844**, published only in 1932, Marx describes how workers are separated from the **product**, from the **act of work**, from their **human nature** and from **one another**. The cause is private property and wage labour, not machines as such. The same concern returns in **Capital** as **commodity fetishism**, where relations among people appear as relations among things."
    ]
   },
   {
    "h": "Historical materialism",
-   "points": [
-    {
-     "b": "Statement",
-     "t": "1859 Preface: social existence determines consciousness."
-    },
-    {
-     "b": "Base and superstructure",
-     "t": "Forces and relations of production form the base on which law, politics and ideas arise."
-    },
-    {
-     "b": "Change",
-     "t": "When relations of production hold back productive forces, an age of social revolution begins."
-    },
-    {
-     "b": "Agency",
-     "t": "\"Men make their own history, but they do not make it as they please\" (Eighteenth Brumaire)."
-    },
-    {
-     "b": "Ideology",
-     "t": "\"The ideas of the ruling class are in every epoch the ruling ideas.\""
-    }
+   "paras": [
+    "The Preface of 1859 states the core: it is not consciousness that determines existence, but **social existence that determines consciousness**. The forces and relations of production form a **base** on which law, politics and ideas arise. When relations hold back productive forces, an age of social revolution begins. Marx was not a simple determinist. In the **Eighteenth Brumaire** he writes that **\"men make their own history, but they do not make it as they please\"**. On ideology his line is famous: **\"the ideas of the ruling class are in every epoch the ruling ideas.\"**"
    ]
   },
   {
-   "h": "Class, exploitation and revolution",
-   "points": [
-    {
-     "b": "Class struggle",
-     "t": "The Communist Manifesto (1848) reads history as a history of class struggles."
-    },
-    {
-     "b": "Surplus value",
-     "t": "Workers produce more value than they receive as wages. The rest is profit."
-    },
-    {
-     "b": "Crisis",
-     "t": "Competition, concentration and falling profit rates create repeated crises."
-    },
-    {
-     "b": "Communism",
-     "t": "A lower stage that rewards labour, and a higher stage: \"from each according to his ability, to each according to his needs\"."
-    }
+   "h": "Class, exploitation and communism",
+   "paras": [
+    "The **Communist Manifesto (1848)** reads history as the history of **class struggles**. Workers create more value than they receive in wages, and this **surplus value** is the source of profit. Competition and concentration bring repeated crises. After capitalism comes a lower stage that rewards labour, and then a higher one: **\"from each according to his ability, to each according to his needs\"**."
    ]
   },
   {
    "h": "The State",
+   "paras": [
+    "Marx left no single theory of the State. Three models can be drawn from his writings. The phrase **\"withering away\"** of the State belongs to **Engels**."
+   ],
    "table": {
     "head": [
      "Model",
@@ -103,72 +57,16 @@
    }
   },
   {
-   "h": "Scholars' debate",
-   "table": {
-    "head": [
-     "Scholar",
-     "View"
-    ],
-    "rows": [
-     [
-      "Louis Althusser",
-      "A break separates the young humanist from the mature scientific Marx"
-     ],
-     [
-      "Shlomo Avineri and Erich Fromm",
-      "Alienation gives unity to all his work"
-     ],
-     [
-      "G.A. Cohen",
-      "Defends a functional, technological reading of history (1978)"
-     ],
-     [
-      "Miliband and Poulantzas",
-      "Debate whether the State serves capital through its personnel or its structure"
-     ],
-     [
-      "Karl Popper",
-      "Historicist predictions are not science"
-     ],
-     [
-      "Max Weber",
-      "Status, party and ideas matter beside class"
-     ]
-    ]
-   }
-  },
-  {
-   "h": "Evaluation",
-   "points": [
-    {
-     "b": "Strength",
-     "t": "Shows the power of economic structure, the hidden side of free contract and the link between ideas and interests."
-    },
-    {
-     "b": "Weakness",
-     "t": "Underrates nationalism, religion, caste and gender. The revolution came in less industrial countries, and States that used his name became authoritarian."
-    }
+   "h": "The scholars' debate",
+   "paras": [
+    "The first debate is about unity. **Louis Althusser** saw a **break** between the young humanist and the mature scientific Marx. **Shlomo Avineri** and **Erich Fromm** hold that **alienation** joins all his work. The second is about history: **G.A. Cohen (1978)** defends a functional and **technological** reading. The third is about the State, where **Miliband** and **Poulantzas** divide over personnel and structure. Among critics, **Karl Popper** denies that historicist predictions are science, and **Max Weber** shows that **status, party and ideas** matter beside class.",
+    "Marx's strength is to reveal the hidden side of free contract and the link between ideas and interests. His weakness is that he underrates **nationalism, religion, caste and gender**. The revolution came in less industrial countries, and States that used his name became authoritarian."
    ]
   },
   {
    "h": "Contemporary relevance",
-   "points": [
-    {
-     "b": "Gig work",
-     "t": "Platform workers controlled by algorithms bring back alienation and the question of who owns the means of production."
-    },
-    {
-     "b": "Inequality",
-     "t": "Thomas Piketty's work on wealth revives the concern, though not the theory."
-    },
-    {
-     "b": "Automation",
-     "t": "Machines could free time or throw workers out. Marx's point is that ownership decides."
-    },
-    {
-     "b": "India",
-     "t": "Ambedkar's Buddha or Karl Marx accepts the aim of ending exploitation but rejects violence and dictatorship. M.N. Roy moves beyond class to the individual. Caste shows that class alone is not enough."
-    }
+   "paras": [
+    "**Platform workers** managed by algorithms bring alienation back, along with the question of who owns the means of production. **Thomas Piketty's** work on wealth revives the concern with inequality, though not the theory. In India **Ambedkar**, in **Buddha or Karl Marx**, accepts the aim of ending exploitation but rejects violence and dictatorship, and **M.N. Roy** moves beyond class to the individual. Caste shows that **class alone is not enough**."
    ]
   }
  ],

@@ -8,7 +8,10 @@
  "intro": "Aptitude is the potential to do a job well. Foundational values decide what that ability is used for. A skilled officer without values is dangerous; a well-meaning officer without skill is ineffective.",
  "sections": [
   {
-   "h": "The values, with a simple test",
+   "h": "Ability and values",
+   "paras": [
+    "Aptitude is the potential to do a job well. **Foundational values decide what that ability is used for.** A skilled officer without values is dangerous, and a well-meaning officer without skill is ineffective."
+   ],
    "table": {
     "head": [
      "Value",
@@ -61,90 +64,26 @@
   },
   {
    "h": "Pairs that confuse",
-   "points": [
-    {
-     "b": "Integrity and honesty",
-     "t": "Honesty is telling the truth. Integrity is wider: consistent moral conduct even at a cost."
-    },
-    {
-     "b": "Impartiality and non-partisanship",
-     "t": "Impartiality is about citizens. Non-partisanship is about politics."
-    },
-    {
-     "b": "Neutrality, passive and active",
-     "t": "Passive neutrality only follows orders. Active neutrality gives frank advice on law and the public interest, then carries out lawful decisions."
-    },
-    {
-     "b": "Empathy, sympathy and compassion",
-     "t": "Sympathy feels for a person, empathy understands from within, compassion acts."
-    },
-    {
-     "b": "Aptitude and attitude",
-     "t": "Aptitude is capacity. Attitude is a settled leaning for or against something."
-    }
+   "paras": [
+    "**Honesty** is telling the truth. **Integrity** is wider and means consistent moral conduct even at a cost. **Impartiality** is about citizens and **non-partisanship** is about politics. Neutrality can be **passive**, which only follows orders, or **active**, which gives frank advice on law and the public interest and then carries out lawful decisions. **Sympathy** feels for a person, **empathy** understands from within, and **compassion** acts."
    ]
   },
   {
    "h": "Where they come from",
-   "points": [
-    {
-     "b": "Constitution",
-     "t": "Equality in Article 14, and the Preamble's justice, liberty, equality and fraternity."
-    },
-    {
-     "b": "Conduct rules",
-     "t": "The All India Services (Conduct) Rules, 1968, ask for integrity, political neutrality and courtesy to the public."
-    },
-    {
-     "b": "Second Administrative Reforms Commission",
-     "t": "Its fourth report, Ethics in Governance (2007), asked for stronger codes and action against corruption."
-    },
-    {
-     "b": "Nolan Committee, United Kingdom, 1995",
-     "t": "Selflessness, integrity, objectivity, accountability, openness, honesty and leadership."
-    },
-    {
-     "b": "Indian thought",
-     "t": "Nishkama karma from the Gita: do your duty without attachment to reward."
-    }
+   "paras": [
+    "The base is constitutional: equality in **Article 14** and the ideals of the Preamble. The **All India Services (Conduct) Rules, 1968** ask for integrity, political neutrality and courtesy. The **Second Administrative Reforms Commission**, in its fourth report, **Ethics in Governance (2007)**, asked for stronger codes and action against corruption. In Britain the **Nolan Committee (1995)** named **selflessness, integrity, objectivity, accountability, openness, honesty and leadership**. Indian thought adds **nishkama karma** from the Gita: do your duty without attachment to reward."
    ]
   },
   {
    "h": "When values clash",
-   "points": [
-    {
-     "b": "Rules or compassion",
-     "t": "Use the discretion the rule allows, record reasons and suggest a change in the rule if it causes injustice."
-    },
-    {
-     "b": "Loyalty or integrity",
-     "t": "Loyalty is owed to the Constitution, not to a person."
-    },
-    {
-     "b": "Transparency or confidentiality",
-     "t": "Disclose by default; withhold only for a reason the law recognises."
-    },
-    {
-     "b": "Speed or fairness",
-     "t": "An emergency may shorten procedure but should not remove accountability."
-    }
+   "paras": [
+    "Between rules and compassion, use the **discretion that the rule allows**, record reasons, and suggest a change if the rule causes injustice. Between loyalty and integrity, remember that **loyalty is owed to the Constitution and not to a person**. Between openness and secrecy, **disclose by default** and withhold only for a reason the law recognises. An emergency may shorten procedure but **should not remove accountability**."
    ]
   },
   {
    "h": "Examples to use",
-   "points": [
-    {
-     "b": "T.N. Seshan",
-     "t": "Enforced the election code using existing powers."
-    },
-    {
-     "b": "Armstrong Pame",
-     "t": "Mobilised citizens to build a road in Manipur."
-    },
-    {
-     "b": "Sardar Patel",
-     "t": "Defended a civil service that could speak its mind."
-    }
+   "paras": [
+    "**T.N. Seshan** enforced the election code using existing powers. **Armstrong Pame** mobilised citizens to build a road in Manipur. **Sardar Patel** defended a civil service that could **speak its mind**."
    ]
   }
  ],

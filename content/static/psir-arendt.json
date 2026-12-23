@@ -10,27 +10,15 @@
  "sections": [
   {
    "h": "Totalitarianism",
-   "points": [
-    {
-     "b": "Work",
-     "t": "The Origins of Totalitarianism (1951) studies antisemitism, imperialism and the Nazi and Stalinist systems."
-    },
-    {
-     "b": "New form",
-     "t": "Not ordinary tyranny. It rests on ideology and terror, isolates people and tries to remove spontaneity."
-    },
-    {
-     "b": "Ground",
-     "t": "Loneliness, superfluous masses and the decline of the nation-state."
-    },
-    {
-     "b": "Right to have rights",
-     "t": "Stateless people lose the very place where rights count. Human rights without membership prove weak."
-    }
+   "paras": [
+    "**The Origins of Totalitarianism (1951)** studies antisemitism, imperialism and the Nazi and Stalinist systems. Arendt finds a **new form of rule**, different from ordinary tyranny. It rests on **ideology and terror**, isolates people and tries to remove human spontaneity. It grew from loneliness, superfluous masses and the decline of the nation-state. Stateless people taught her that human rights fail without membership. What they lose is the **\"right to have rights\"**."
    ]
   },
   {
-   "h": "The Human Condition, 1958",
+   "h": "The Human Condition",
+   "paras": [
+    "In her book of 1958 she divides active life into three. **Labour** meets endless biological needs and leaves nothing lasting. **Work** makes a durable world of things. **Action** is speech and deeds among equals and depends on **plurality**. Politics belongs to action alone."
+   ],
    "table": {
     "head": [
      "Activity",
@@ -57,122 +45,28 @@
    }
   },
   {
-   "h": "Politics, freedom and power",
-   "points": [
-    {
-     "b": "Public realm",
-     "t": "A space of appearance where equals speak and act. The private is for necessity."
-    },
-    {
-     "b": "Rise of the social",
-     "t": "Housekeeping concerns enter politics; administration replaces action."
-    },
-    {
-     "b": "Natality",
-     "t": "Each birth is a new beginning, so human beings can start something new."
-    },
-    {
-     "b": "Freedom",
-     "t": "Found in acting with others, not in withdrawal from politics."
-    },
-    {
-     "b": "Power",
-     "t": "The human ability to act in concert. It belongs to a group and lasts while the group stays together."
-    },
-    {
-     "b": "Violence",
-     "t": "Instrumental. It can destroy power but never create it."
-    },
-    {
-     "b": "Promise and forgiveness",
-     "t": "Give stability to action, whose results cannot be predicted."
-    },
-    {
-     "b": "Councils",
-     "t": "On Revolution (1963) admires town meetings and workers' councils more than party rule."
-    }
+   "h": "Freedom, power and violence",
+   "paras": [
+    "Politics needs a **public realm**, a space where equals appear to one another. Modern life weakens it through the **rise of the social**, when housekeeping concerns enter politics and administration replaces action. Hope lies in **natality**: every birth is a new beginning. Freedom is found in **acting with others** and not in withdrawal.",
+    "**Power** is the human ability to **act in concert**. It belongs to a group and lasts only while the group stays together. **Violence** is an instrument. It can **destroy power but never create it**. In **On Revolution (1963)** she admires town meetings and workers' councils more than party rule."
    ]
   },
   {
-   "h": "Eichmann and judgment",
-   "points": [
-    {
-     "b": "Banality of evil",
-     "t": "Eichmann in Jerusalem (1963) saw not a demon but a man who had stopped thinking."
-    },
-    {
-     "b": "Civil disobedience",
-     "t": "A collective, public act of citizens (Crises of the Republic, 1972)."
-    }
+   "h": "Eichmann and the banality of evil",
+   "paras": [
+    "At the trial of Adolf Eichmann she saw not a demon but a man who had **stopped thinking**. The phrase **\"banality of evil\"** does not excuse him, and she supported his punishment. **Bettina Stangneth** has since used new sources to show that he was a **committed Nazi**. This weakens the example but not the general idea."
    ]
   },
   {
-   "h": "Scholars' debate",
-   "table": {
-    "head": [
-     "Scholar",
-     "View"
-    ],
-    "rows": [
-     [
-      "Margaret Canovan",
-      "Her thought must be read from the experience of totalitarianism; she renews republicanism"
-     ],
-     [
-      "Jürgen Habermas",
-      "Takes up communicative power but finds the split between social and political too rigid"
-     ],
-     [
-      "Seyla Benhabib",
-      "A \"reluctant modernist\", useful for a feminist public sphere if revised"
-     ],
-     [
-      "Hanna Pitkin",
-      "Questions her fear of \"the social\": what do citizens talk about if not justice?"
-     ],
-     [
-      "Bettina Stangneth",
-      "New sources show Eichmann was a committed Nazi, which weakens her example, though not the general idea"
-     ]
-    ]
-   }
-  },
-  {
-   "h": "Evaluation",
-   "points": [
-    {
-     "b": "Strength",
-     "t": "Restores dignity to politics as speech, plurality and beginning."
-    },
-    {
-     "b": "Weakness",
-     "t": "Idealises the Greek polis, which depended on slaves and women's work, and leaves poverty outside politics."
-    }
+   "h": "The scholars' debate",
+   "paras": [
+    "**Margaret Canovan** argues that her thought must be read from the **experience of totalitarianism**, and that she renews **republicanism**. **Jürgen Habermas** takes up her idea of **communicative power** but finds the split between social and political too rigid. **Seyla Benhabib** calls her a **reluctant modernist**, useful for a feminist public sphere if revised. **Hanna Pitkin** asks the hardest question: what do citizens talk about if **not justice**? The critics agree that she idealises a Greek polis that depended on slaves and on women's work, and that she leaves **poverty** outside politics."
    ]
   },
   {
    "h": "Contemporary relevance",
-   "points": [
-    {
-     "b": "Refugees",
-     "t": "Statelessness of the Rohingya and others shows the force of the right to have rights."
-    },
-    {
-     "b": "Post-truth",
-     "t": "\"Truth and Politics\" (1967) warns that when facts are treated as opinions, the common world breaks."
-    },
-    {
-     "b": "Protest",
-     "t": "Peaceful movements show power without office. The State's use of force may show loss of power."
-    },
-    {
-     "b": "Bureaucracy and AI",
-     "t": "Thoughtless obedience to systems renews the question of personal responsibility."
-    },
-    {
-     "b": "India",
-     "t": "Gandhi's satyagraha is a strong case of power as action in concert. In On Violence she notes that it would have met a different end against Hitler or Stalin."
-    }
+   "paras": [
+    "The Rohingya and other stateless people show the force of the right to have rights. **\"Truth and Politics\" (1967)** warns that when facts are treated as opinions **the common world breaks**. Peaceful movements show power without office, while a State's resort to force may reveal its loss. Obedience to automated systems renews the question of **personal responsibility**. **Gandhi's satyagraha** is a strong case of power as action in concert, though she noted that it would have met a different end against Hitler or Stalin."
    ]
   }
  ],

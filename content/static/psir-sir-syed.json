@@ -9,126 +9,28 @@
  "intro": "Sir Syed Ahmed Khan (1817 to 1898) faced a community that had lost power after 1857 and distrusted modern education. His programme joined reason in religion, English education and loyalty to British rule. His politics remains debated because it asked how a minority can be safe under majority rule.",
  "sections": [
   {
-   "h": "Life and work",
-   "points": [
-    {
-     "b": "1857",
-     "t": "A judicial officer at Bijnor who stayed loyal. In The Causes of the Indian Revolt he blamed the absence of Indians from the legislature and the government's ignorance of the people."
-    },
-    {
-     "b": "Scientific Society",
-     "t": "Begun in 1864 to translate modern works into Urdu."
-    },
-    {
-     "b": "Tahzib-ul-Akhlaq",
-     "t": "Journal of social reform from 1870."
-    },
-    {
-     "b": "Aligarh",
-     "t": "The Muhammadan Anglo-Oriental school opened in 1875 and the college followed. It became Aligarh Muslim University in 1920."
-    },
-    {
-     "b": "Educational Conference",
-     "t": "Founded in 1886 to spread modern education."
-    }
+   "h": "A life shaped by 1857",
+   "paras": [
+    "Sir Syed was a judicial officer at Bijnor in 1857 and stayed loyal to the British. In **The Causes of the Indian Revolt** he blamed the government's ignorance of the people and the **absence of Indians from the legislature**. He believed that Muslims would recover only through modern learning. The **Scientific Society** (1864) translated modern works into Urdu, the journal **Tahzib-ul-Akhlaq** (1870) attacked harmful customs, and the **Muhammadan Anglo-Oriental school** opened at Aligarh in 1875. It became Aligarh Muslim University in 1920."
    ]
   },
   {
-   "h": "Thought",
-   "points": [
-    {
-     "b": "Reason and faith",
-     "t": "The Word of God (scripture) and the Work of God (nature) cannot conflict. Where they seem to, reinterpret the reading."
-    },
-    {
-     "b": "Ijtihad",
-     "t": "Independent reasoning in place of blind imitation. Critics called his followers \"naturis\"."
-    },
-    {
-     "b": "Education before politics",
-     "t": "A backward community will lose in open political contest, so it must first learn."
-    },
-    {
-     "b": "Loyalism",
-     "t": "British rule was seen as a guarantee of peace and time for reform."
-    }
+   "h": "Reason and faith",
+   "paras": [
+    "His religious thought rests on one idea: the **Word of God** (scripture) and the **Work of God** (nature) cannot conflict. Where they seem to, the reading must be revised. He therefore defended **ijtihad**, independent reasoning, against blind imitation. His critics called his followers \"naturis\"."
+   ]
+  },
+  {
+   "h": "Education before politics",
+   "paras": [
+    "He feared that a backward community would lose in open political contest, so it had to **learn first**. Loyalty to British rule was partly conviction and partly the strategy of a defeated community that needed peace and time."
    ]
   },
   {
    "h": "Politics and representation",
-   "points": [
-    {
-     "b": "Early unity",
-     "t": "He compared Hindus and Muslims to the two eyes of a bride."
-    },
-    {
-     "b": "Turning points",
-     "t": "The Hindi-Urdu dispute from 1867 and the founding of the Congress in 1885."
-    },
-    {
-     "b": "Lucknow, 1887",
-     "t": "He opposed competitive examinations and elections. By population, he said, there would be four votes for the Hindu to every one for the Muslim."
-    },
-    {
-     "b": "Meerut, 1888",
-     "t": "He asked whether two \"nations\" could \"sit on the same throne and remain equal in power\", and answered no."
-    },
-    {
-     "b": "Meaning of qaum",
-     "t": "The Urdu word can mean community, people or nation, so the English \"nation\" needs care."
-    }
-   ]
-  },
-  {
-   "h": "Scholars' debate",
-   "table": {
-    "head": [
-     "Scholar",
-     "View"
-    ],
-    "rows": [
-     [
-      "David Lelyveld",
-      "Aligarh's First Generation: community solidarity among an elite, not a plan for a separate State"
-     ],
-     [
-      "Francis Robinson",
-      "Separatism grew from the interests of the Muslim elite of the United Provinces"
-     ],
-     [
-      "Aziz Ahmad",
-      "Founder of Islamic modernism in India"
-     ],
-     [
-      "Pakistani nationalist writing",
-      "Father of the two-nation theory"
-     ],
-     [
-      "Shan Muhammad",
-      "A reformer who feared majority rule, not an enemy of Hindus"
-     ]
-    ]
-   }
-  },
-  {
-   "h": "Evaluation",
-   "points": [
-    {
-     "b": "Strength",
-     "t": "Courage in religious reform and a lasting institution."
-    },
-    {
-     "b": "Weakness",
-     "t": "Focus on well-born men, caution on women's education, trust in colonial rule and distrust of representative government."
-    },
-    {
-     "b": "Balanced view",
-     "t": "He sought safeguards within a common country. Later politics gave his words a meaning he did not live to see."
-    }
-   ]
-  },
-  {
-   "h": "Compared",
+   "paras": [
+    "He once compared Hindus and Muslims to the **two eyes of a bride**. His views hardened after the Hindi-Urdu dispute of 1867 and the founding of the Congress. At **Lucknow in 1887** he opposed competitive examinations and elections, saying that there would be **four votes for the Hindu to every one for the Muslim**. At **Meerut in 1888** he asked whether **two \"nations\" could \"sit on the same throne and remain equal in power\"**, and answered no. The Urdu word **qaum** can mean community, people or nation, so the English word needs care."
+   ],
    "table": {
     "head": [
      "Point",
@@ -155,24 +57,16 @@
    }
   },
   {
+   "h": "The scholars' debate",
+   "paras": [
+    "Was he the father of the two-nation theory? **Pakistani nationalist writing** says so. **David Lelyveld**, in **Aligarh's First Generation**, disagrees and finds **community solidarity among an elite**, not a plan for a separate State. **Francis Robinson** explains later separatism through the **interests of the Muslim elite of the United Provinces**. **Aziz Ahmad** honours him as the founder of **Islamic modernism** in India, and **Shan Muhammad** sees a reformer who **feared majority rule** but was no enemy of Hindus. The demand for Pakistan belongs to the 1940s and should not be credited to him.",
+    "On balance he was a **moderniser in religion and a conservative in politics**. His courage in reform and his institution have lasted. His limits were a focus on well-born men, caution about women's education and distrust of representative government."
+   ]
+  },
+  {
    "h": "Contemporary relevance",
-   "points": [
-    {
-     "b": "Minority rights",
-     "t": "Articles 29 and 30 answer his fear through rights inside a democracy, not through avoidance of elections."
-    },
-    {
-     "b": "Educational gap",
-     "t": "The Sachar Committee (2006) found low educational and economic indicators among Muslims, which keeps his first concern alive."
-    },
-    {
-     "b": "AMU",
-     "t": "In November 2024 a seven-judge Bench overruled the reasoning of Azeez Basha (1967) and left the university's minority status to be decided by a regular Bench."
-    },
-    {
-     "b": "Reform from within",
-     "t": "His method of ijtihad informs debates on personal law and gender justice."
-    }
+   "paras": [
+    "**Articles 29 and 30** answer his fear with **rights inside a democracy** and not by avoiding elections. The **Sachar Committee (2006)** found low educational and economic indicators among Muslims, which keeps his first concern alive. In **November 2024** a seven-judge Bench overruled the reasoning of **Azeez Basha (1967)** and left the minority status of the Aligarh university to be decided by a regular Bench. His method of **ijtihad** still informs debates on personal law and gender justice."
    ]
   }
  ],

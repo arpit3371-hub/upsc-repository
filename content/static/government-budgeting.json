@@ -9,60 +9,15 @@
  "sections": [
   {
    "h": "Constitutional basis",
-   "points": [
-    {
-     "b": "Article 112",
-     "t": "Annual Financial Statement of estimated receipts and spending."
-    },
-    {
-     "b": "Article 265",
-     "t": "No tax except by authority of law."
-    },
-    {
-     "b": "Article 266",
-     "t": "Consolidated Fund and Public Account. Money leaves the Consolidated Fund only by law."
-    },
-    {
-     "b": "Article 267",
-     "t": "Contingency Fund, held for the President to meet unforeseen needs. Its corpus was raised from ₹500 crore to ₹30,000 crore in 2021."
-    },
-    {
-     "b": "Articles 113 to 116",
-     "t": "Demands for grants, Appropriation Bill, supplementary grants, and vote on account."
-    }
+   "paras": [
+    "The Constitution does not use the word \"budget\". **Article 112** asks for an **Annual Financial Statement**. Behind it stands one democratic rule: **no tax without law** (Article 265) and **no spending without the consent of the legislature**. Money leaves the **Consolidated Fund** only by law. The **Contingency Fund** (Article 267) meets unforeseen needs, and its corpus was raised from ₹500 crore to **₹30,000 crore in 2021**. Articles 113 to 116 cover demands for grants, appropriation, supplementary grants and the vote on account."
    ]
   },
   {
    "h": "Stages in Parliament",
-   "points": [
-    {
-     "b": "1. Presentation",
-     "t": "On 1 February since 2017, so that spending can start with the new financial year."
-    },
-    {
-     "b": "2. General discussion",
-     "t": "No vote is taken."
-    },
-    {
-     "b": "3. Scrutiny by standing committees",
-     "t": "Departmental committees examine the demands."
-    },
-    {
-     "b": "4. Voting on demands",
-     "t": "Only the Lok Sabha votes. Demands not discussed in time are passed together by the guillotine."
-    },
-    {
-     "b": "5. Appropriation Bill",
-     "t": "Allows withdrawal from the Consolidated Fund."
-    },
-    {
-     "b": "6. Finance Bill",
-     "t": "Gives effect to the tax proposals."
-    }
-   ]
-  },
-  {
-   "h": "Deficits in one table",
+   "paras": [
+    "The budget has been presented on **1 February** since 2017, so that spending can start with the new financial year. A **general discussion** follows without a vote. Departmental **standing committees** then examine the demands. **Only the Lok Sabha votes** on them, and those not discussed in time are passed together by the **guillotine**. The **Appropriation Bill** allows withdrawal of money, and the **Finance Bill** gives effect to the tax proposals."
+   ],
    "table": {
     "head": [
      "Measure",
@@ -95,73 +50,20 @@
   },
   {
    "h": "Fiscal responsibility",
-   "points": [
-    {
-     "b": "FRBM Act, 2003",
-     "t": "Set targets for cutting deficits and asked for policy statements with the budget."
-    },
-    {
-     "b": "N.K. Singh Committee, 2017",
-     "t": "Suggested debt as the main anchor: 60% of GDP in all, 40% for the Centre and 20% for the States, with a fiscal council."
-    },
-    {
-     "b": "The debate",
-     "t": "Strict rules build trust and hold down interest costs. Rules without flexibility can force cuts in capital spending during a slowdown."
-    },
-    {
-     "b": "Quality matters",
-     "t": "Borrowing for assets that raise growth differs from borrowing for routine spending."
-    }
+   "paras": [
+    "The **FRBM Act, 2003** set targets for cutting deficits. The **N.K. Singh Committee (2017)** suggested **debt as the main anchor**: 60% of GDP in all, with 40% for the Centre and 20% for the States, and a fiscal council. The debate has two sides. **Strict rules** build trust and hold down interest costs. **Rules without flexibility** can force cuts in capital spending during a slowdown. What matters most is **quality**, since borrowing for assets that raise growth differs from borrowing for routine spending."
    ]
   },
   {
    "h": "Control by Parliament",
-   "points": [
-    {
-     "b": "Policy cut",
-     "t": "Reduces the demand to ₹1, to reject the policy itself."
-    },
-    {
-     "b": "Economy cut",
-     "t": "Reduces it by a stated amount."
-    },
-    {
-     "b": "Token cut",
-     "t": "Reduces it by ₹100, to raise a specific grievance."
-    },
-    {
-     "b": "Public Accounts Committee",
-     "t": "22 members: 15 from the Lok Sabha and 7 from the Rajya Sabha. It examines the CAG's reports."
-    },
-    {
-     "b": "Estimates Committee",
-     "t": "30 members, all from the Lok Sabha."
-    },
-    {
-     "b": "Committee on Public Undertakings",
-     "t": "22 members: 15 and 7."
-    }
+   "paras": [
+    "A **policy cut** reduces a demand to ₹1 to reject the policy itself, an **economy cut** reduces it by a stated amount, and a **token cut** of ₹100 raises a grievance. The **Public Accounts Committee**, with 22 members, examines the CAG's reports. The **Estimates Committee** has 30 members, all from the Lok Sabha, and the **Committee on Public Undertakings** has 22."
    ]
   },
   {
    "h": "Ways of budgeting",
-   "points": [
-    {
-     "b": "Zero-based",
-     "t": "Every programme must justify itself afresh each cycle."
-    },
-    {
-     "b": "Outcome",
-     "t": "Links money to measurable results."
-    },
-    {
-     "b": "Gender",
-     "t": "Shows how spending reaches women. A gender budget statement has been presented since 2005-06."
-    },
-    {
-     "b": "Recent reform",
-     "t": "The Railway Budget was merged, and the plan and non-plan labels were dropped, from 2017-18."
-    }
+   "paras": [
+    "**Zero-based budgeting** asks every programme to justify itself afresh. **Outcome budgeting** links money to results. **Gender budgeting**, presented since 2005-06, shows how spending reaches women. From 2017-18 the **Railway Budget was merged** and the plan and non-plan labels were dropped."
    ]
   }
  ],

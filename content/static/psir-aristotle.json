@@ -9,49 +9,22 @@
  "intro": "Aristotle (384 to 322 BC) begins from observation. His school is said to have studied 158 constitutions. For him politics is a practical science whose aim is the good life, and the best workable State is one that avoids extremes.",
  "sections": [
   {
-   "h": "The State and its purpose",
-   "points": [
-    {
-     "b": "Natural growth",
-     "t": "Household, village, then polis. The State comes into being for life and continues for the good life."
-    },
-    {
-     "b": "Political animal",
-     "t": "Human beings are by nature political because they have speech and a sense of justice. One who lives outside the city is below or above humanity."
-    },
-    {
-     "b": "Teleology",
-     "t": "A thing's nature is its purpose. The polis is prior to the individual as a whole is to its part."
-    },
-    {
-     "b": "Citizen",
-     "t": "One who shares in deliberative and judicial office, ruling and being ruled in turn."
-    }
+   "h": "The natural State",
+   "paras": [
+    "Aristotle starts from observation. The household grows into the village and the village into the polis. The State comes into being for life but continues for the **good life**. Human beings are by nature **political animals**, because they have speech and a sense of justice. His method is **teleological**: a thing's nature is its purpose, so the polis is prior to the individual as the whole is to its part. A **citizen** is one who shares in deliberation and judgment, **ruling and being ruled in turn**."
    ]
   },
   {
-   "h": "Justice and equality",
-   "points": [
-    {
-     "b": "General justice",
-     "t": "Complete virtue in relation to others."
-    },
-    {
-     "b": "Distributive justice",
-     "t": "Offices and honours in proportion to merit and contribution. Equals should be treated equally, unequals unequally."
-    },
-    {
-     "b": "Corrective justice",
-     "t": "Restores balance in dealings, without regard to status."
-    },
-    {
-     "b": "Rule of law",
-     "t": "Law is free from passion, so it is safer than the rule of one man. Equity corrects law where it is too general."
-    }
+   "h": "Justice and the rule of law",
+   "paras": [
+    "**General justice** is complete virtue in relation to others. **Distributive justice** gives offices and honours in proportion to merit: equals should be treated equally and unequals unequally. **Corrective justice** restores balance in dealings, without regard to status. Law is **free from passion**, so it is safer than the rule of one man, and **equity** corrects it where it is too general."
    ]
   },
   {
    "h": "Constitutions",
+   "paras": [
+    "He classifies States by the number of rulers and by whether they serve the common good. Notice that **democracy is a corrupt form** here, because it means rule by the poor in their own interest."
+   ],
    "table": {
     "head": [
      "Rulers",
@@ -79,92 +52,26 @@
   },
   {
    "h": "Polity and revolution",
-   "points": [
-    {
-     "b": "Polity",
-     "t": "A blend of oligarchy and democracy, resting on a large middle class that neither envies nor despises."
-    },
-    {
-     "b": "Wisdom of the many",
-     "t": "Many ordinary people together may judge better than one expert, as at a feast to which all contribute."
-    },
-    {
-     "b": "Causes of revolution",
-     "t": "A feeling of injustice: some want equality, others want superiority. Triggers include insolence, fear, corruption and sudden change of balance."
-    },
-    {
-     "b": "Remedies",
-     "t": "Moderation, respect for law, education in the spirit of the constitution, and no profit from office."
-    }
+   "paras": [
+    "The best workable State is **polity**, a blend of oligarchy and democracy resting on a large **middle class** that neither envies nor despises. Aristotle also trusts the **wisdom of the many**: ordinary people together may judge better than one expert, as at a feast to which all contribute. Revolutions begin in a **feeling of injustice**. Some want equality and others want superiority. The remedies are moderation, respect for law, no profit from office, and **education in the spirit of the constitution**."
    ]
   },
   {
    "h": "Limits",
-   "points": [
-    {
-     "b": "Slavery",
-     "t": "He defends natural slavery without evidence, though he criticises enslavement by mere conquest."
-    },
-    {
-     "b": "Women",
-     "t": "He denies them full deliberative authority."
-    },
-    {
-     "b": "Property",
-     "t": "Private in ownership and generous in use: \"each cares most for his own\"."
-    }
+   "paras": [
+    "Aristotle defends **natural slavery** without evidence, though he criticises enslavement by mere conquest. He denies women full deliberative authority. **Susan Moller Okin** shows that his teleology gives women a function that serves male citizens. These are not small exceptions. They decide who counts as a citizen at all."
    ]
   },
   {
-   "h": "Scholars' debate",
-   "table": {
-    "head": [
-     "Scholar",
-     "View"
-    ],
-    "rows": [
-     [
-      "Hannah Arendt",
-      "Recovers his difference between household and public life, and politics as action"
-     ],
-     [
-      "Alasdair MacIntyre",
-      "Returns to Aristotelian virtue and shared practice against liberal individualism"
-     ],
-     [
-      "Martha Nussbaum",
-      "Reads him for a social democratic politics of capabilities"
-     ],
-     [
-      "John Rawls",
-      "Uses the \"Aristotelian Principle\": people enjoy exercising developed abilities"
-     ],
-     [
-      "Susan Moller Okin",
-      "His teleology assigns women a function that serves male citizens"
-     ]
-    ]
-   }
+   "h": "The scholars' debate",
+   "paras": [
+    "Modern thinkers have taken very different things from him. **Hannah Arendt** recovers his difference between the household and public life and his idea of **politics as action**. **Alasdair MacIntyre** returns to **virtue and shared practice** against liberal individualism. **Martha Nussbaum** reads him in a social democratic way and builds on him for the **capability approach**. Even **Rawls** uses what he calls the **Aristotelian Principle**, that people enjoy exercising their developed abilities."
+   ]
   },
   {
    "h": "Contemporary relevance",
-   "points": [
-    {
-     "b": "Middle class and stability",
-     "t": "Studies of democracy still link a broad middle class with moderation. Rising inequality makes his warning live."
-    },
-    {
-     "b": "Deliberation",
-     "t": "The wisdom of the many supports deliberative democracy, citizens' juries and gram sabhas."
-    },
-    {
-     "b": "Affirmative action",
-     "t": "Treating unequals unequally supports reasonable classification under Articles 14 to 16, but the standard of \"merit\" must itself be just."
-    },
-    {
-     "b": "Constitutional morality",
-     "t": "Laws last only if citizens are educated in their spirit."
-    }
+   "paras": [
+    "Studies of democracy still link a broad middle class with moderation, so rising inequality makes his warning live. The wisdom of the many supports deliberative democracy and **gram sabhas**. Treating unequals unequally supports **reasonable classification** under Articles 14 to 16, provided that the standard of merit is itself just."
    ]
   }
  ],

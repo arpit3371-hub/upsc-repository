@@ -10,134 +10,34 @@
  "sections": [
   {
    "h": "Utility revised",
-   "points": [
-    {
-     "b": "Quality",
-     "t": "Pleasures differ in kind: \"better to be Socrates dissatisfied than a fool satisfied\"."
-    },
-    {
-     "b": "Utility in the largest sense",
-     "t": "Based on the permanent interests of man as a progressive being."
-    }
+   "paras": [
+    "Mill inherited Bentham's utilitarianism and changed it from within. Pleasures differ in **quality**, so it is **\"better to be Socrates dissatisfied than a fool satisfied\"**. Utility must be understood in the largest sense, based on the permanent interests of man as a **progressive being**. Liberty matters because it helps such beings to grow."
    ]
   },
   {
-   "h": "Liberty",
-   "points": [
-    {
-     "b": "Harm principle",
-     "t": "\"The sole end for which mankind are warranted, individually or collectively, in interfering with the liberty of action of any of their number, is self-protection.\""
-    },
-    {
-     "b": "Speech",
-     "t": "A silenced opinion may be true, may hold part of the truth, or may keep the accepted truth alive by challenging it."
-    },
-    {
-     "b": "Individuality",
-     "t": "Experiments in living help both persons and society. Custom can be a despot."
-    },
-    {
-     "b": "Tyranny of the majority",
-     "t": "Social pressure can be worse than law. He learned this from Tocqueville."
-    },
-    {
-     "b": "Limit",
-     "t": "The principle is not applied to children or to what he calls \"backward states of society\"."
-    }
+   "h": "On Liberty",
+   "paras": [
+    "The heart of the book is the **harm principle**: **\"the sole end for which mankind are warranted, individually or collectively, in interfering with the liberty of action of any of their number, is self-protection.\"** It limits society's pressure as well as State law, because the **tyranny of the majority**, an idea he owed to **Tocqueville**, can be worse than legal force.",
+    "He defends free speech with a careful argument. A silenced opinion may be true, may hold part of the truth, or may keep accepted truth alive by challenging it. He also values **individuality** and **experiments in living**. But he did not apply the principle to children or to what he called **\"backward states of society\"**, an exception that should never be left out of an answer."
    ]
   },
   {
-   "h": "Government and equality",
-   "points": [
-    {
-     "b": "Representative government",
-     "t": "The best form because it develops the active character of citizens."
-    },
-    {
-     "b": "Tensions",
-     "t": "He wants participation and also competence: plural votes for the educated, open ballot, proportional representation, skilled commission to draft laws."
-    },
-    {
-     "b": "Women",
-     "t": "\"The legal subordination of one sex to the other is wrong in itself.\" He argues for equality in marriage, work and the vote."
-    },
-    {
-     "b": "Economy",
-     "t": "Later editions of the Principles of Political Economy favour workers' cooperatives and limits on inheritance."
-    }
+   "h": "Representative government and women",
+   "paras": [
+    "Representative government is best because it **develops the active character** of citizens. Yet Mill also wanted competence, through **plural votes** for the educated, proportional representation and a skilled commission to draft laws. This is why he is called a **reluctant democrat**. On women he was far ahead of his time: **\"the legal subordination of one sex to the other\"** is, he says, **\"wrong in itself\"**. In economics his later writing favoured **workers' cooperatives** and limits on inheritance."
    ]
   },
   {
-   "h": "Scholars' debate",
-   "table": {
-    "head": [
-     "Scholar",
-     "Reading"
-    ],
-    "rows": [
-     [
-      "Ernest Barker",
-      "\"The prophet of an empty liberty and an abstract individual\""
-     ],
-     [
-      "Isaiah Berlin",
-      "Defender of negative liberty and variety, in spite of his utilitarian language"
-     ],
-     [
-      "C.L. Ten and John Gray",
-      "Differ on whether liberty can really be derived from utility"
-     ],
-     [
-      "James Fitzjames Stephen",
-      "Morality and society need more restraint than Mill allows (1873)"
-     ],
-     [
-      "Bhikhu Parekh and Uday Mehta",
-      "His liberalism carries a colonial ranking of peoples"
-     ],
-     [
-      "Carole Pateman",
-      "Values his educative theory of participation"
-     ]
-    ]
-   }
-  },
-  {
-   "h": "Evaluation",
-   "points": [
-    {
-     "b": "Self-regarding acts",
-     "t": "The line between acts that affect oneself and others is hard to draw. Mill's reply: harm to interests that ought to count as rights, not mere dislike."
-    },
-    {
-     "b": "Empty liberty?",
-     "t": "The charge ignores his stress on education, cooperatives and women's equality."
-    },
-    {
-     "b": "Reluctant democrat",
-     "t": "Fair to a degree: he trusts democracy only with education and checks."
-    }
+   "h": "The scholars' debate",
+   "paras": [
+    "**Ernest Barker** called Mill **\"the prophet of an empty liberty and an abstract individual\"**. **Isaiah Berlin** defends him as a champion of **negative liberty and variety**. **C.L. Ten** and **John Gray** differ on whether liberty can really be derived from utility. **James Fitzjames Stephen** argued in 1873 that society needs more restraint than Mill allows. **Bhikhu Parekh** and **Uday Mehta** expose the **colonial ranking of peoples** within his liberalism. **Carole Pateman** values his **educative theory of participation**.",
+    "Barker's charge ignores Mill's stress on education, cooperatives and women's equality. The more serious problem is the line between **self-regarding** and other-regarding acts. Mill's reply is that only harm to interests that ought to count as **rights** matters, and not mere dislike."
    ]
   },
   {
    "h": "Contemporary relevance",
-   "points": [
-    {
-     "b": "Free speech",
-     "t": "Hate speech and online falsehood test the harm principle. Mill allows punishing words that incite a mob, but not opinions merely because they offend."
-    },
-    {
-     "b": "India",
-     "t": "Shreya Singhal (2015) separated discussion and advocacy from incitement, a line close to Mill. Navtej Johar (2018) protected private choice against social morality."
-    },
-    {
-     "b": "Paternalism",
-     "t": "Laws on helmets, alcohol, online gaming and drugs raise his question about protecting people from themselves."
-    },
-    {
-     "b": "Representation",
-     "t": "The low share of women in legislatures keeps The Subjection of Women current."
-    }
+   "paras": [
+    "Hate speech and online falsehood test the harm principle every day. Mill would punish words that **incite a mob**, but not opinions merely because they offend. **Shreya Singhal (2015)** drew a similar line between advocacy and incitement, and **Navtej Johar (2018)** protected private choice against social morality. Laws on helmets, alcohol and online gaming raise his question about **paternalism**, and the low share of women in legislatures keeps **The Subjection of Women** current."
    ]
   }
  ],

@@ -9,24 +9,17 @@
  "intro": "Political theory asks two kinds of question: how does political life work, and how should it work? Its history is an argument over whether these two can be separated.",
  "sections": [
   {
-   "h": "Meaning",
-   "points": [
-    {
-     "b": "Political theory",
-     "t": "Systematic thinking about the State, power, freedom, justice and obligation."
-    },
-    {
-     "b": "Three tasks",
-     "t": "Describe, explain and evaluate. A theory that only describes cannot guide; one that only prescribes may ignore facts."
-    },
-    {
-     "b": "Theory, philosophy, science, ideology",
-     "t": "Philosophy seeks first principles, science seeks tested regularities, ideology seeks action. Political theory draws on all three but must stay open to criticism."
-    }
+   "h": "What political theory does",
+   "paras": [
+    "Political theory is systematic thinking about the State, power, freedom, justice and obligation. It has three tasks: to describe political life, to explain it and to evaluate it. A theory that only describes cannot guide us, and one that only prescribes may lose touch with facts. It is close to philosophy, which seeks **first principles**, to science, which seeks **tested regularities**, and to ideology, which seeks **action**. It draws on all three but must remain open to criticism."
    ]
   },
   {
-   "h": "Approaches",
+   "h": "The main approaches",
+   "paras": [
+    "The older approaches were **normative**, asking what ought to be, **historical**, as in **George Sabine's** study of how ideas grow, and **institutional**, as in the work of **Bryce and Dicey** on constitutions. After the Second World War **behaviouralism** changed the discipline. **Charles Merriam**, **David Easton** and **Robert Dahl** wanted observable conduct, reliable method and data. Its limit was that it avoided the big questions of the day. In 1969 Easton himself announced a **post-behavioural revolution** and called for **relevance and action**, without giving up science.",
+    "Critical approaches ask whose experience counts as knowledge. **Marxists** begin from class and material life. **Feminists** such as **Susan Moller Okin** and **Carole Pateman** show how theory left out the family and women. **Postcolonial** writers such as **Partha Chatterjee** question categories taken from Europe."
+   ],
    "table": {
     "head": [
      "Approach",
@@ -82,74 +75,26 @@
   },
   {
    "h": "Decline and revival",
-   "points": [
-    {
-     "b": "Decline thesis",
-     "t": "David Easton blamed living off old ideas. Alfred Cobban saw loss of direction. Peter Laslett wrote in 1956 that \"for the moment, anyway, political philosophy is dead\"."
-    },
-    {
-     "b": "Causes",
-     "t": "Logical positivism, behaviouralism, and the belief that ideology had ended (Daniel Bell)."
-    },
-    {
-     "b": "Reply",
-     "t": "Isaiah Berlin: as long as people disagree about ends, political theory cannot die."
-    },
-    {
-     "b": "Revival",
-     "t": "Strauss, Oakeshott, Arendt and Voegelin kept it alive. Rawls (1971) brought normative theory back to the centre."
-    }
+   "paras": [
+    "In the 1950s many believed that political theory was dying. **Easton** blamed the habit of living off old ideas, and **Alfred Cobban** saw a loss of direction. **Peter Laslett** wrote in 1956 that **\"for the moment, anyway, political philosophy is dead\"**. Logical positivism, behaviouralism and **Daniel Bell's** idea of the end of ideology all fed this mood. **Isaiah Berlin** gave the best reply: as long as people disagree about the ends of life, political theory cannot die. **Leo Strauss**, **Michael Oakeshott**, **Hannah Arendt** and **Eric Voegelin** kept it alive, and **John Rawls's A Theory of Justice (1971)** brought normative theory back to the centre."
    ]
   },
   {
-   "h": "Reading texts",
-   "points": [
-    {
-     "b": "Textual",
-     "t": "Strauss: great books speak to permanent questions."
-    },
-    {
-     "b": "Contextual",
-     "t": "Quentin Skinner and the Cambridge School: ask what the author was doing in that setting."
-    },
-    {
-     "b": "Conceptual",
-     "t": "W.B. Gallie: terms such as democracy are \"essentially contested\"."
-    }
+   "h": "How to read a text",
+   "paras": [
+    "**Strauss** believed that great books speak to **permanent questions**. **Quentin Skinner** and the Cambridge School reply that we must ask **what the author was doing** in a particular setting. **W.B. Gallie** adds that words such as democracy are **\"essentially contested\"**, so argument about their meaning is part of politics itself."
    ]
   },
   {
    "h": "Theory from India",
-   "points": [
-    {
-     "b": "Swaraj in ideas",
-     "t": "K.C. Bhattacharya called for freedom from borrowed categories."
-    },
-    {
-     "b": "Bhikhu Parekh",
-     "t": "Asked why independent India produced little original political theory, and urged work on its own experience."
-    },
-    {
-     "b": "Comparative political theory",
-     "t": "Fred Dallmayr and others bring Indian, Islamic and Confucian ideas into a common conversation."
-    }
+   "paras": [
+    "**K.C. Bhattacharya** called for **swaraj in ideas**, freedom from borrowed categories. **Bhikhu Parekh** asked why independent India produced so little original political theory and urged thinkers to work on its own experience. **Fred Dallmayr** and others have since developed **comparative political theory**, which brings Indian, Islamic and Confucian ideas into one conversation."
    ]
   },
   {
    "h": "Contemporary relevance",
-   "points": [
-    {
-     "b": "Artificial intelligence",
-     "t": "Who is responsible for a machine's decision? Facts alone cannot answer."
-    },
-    {
-     "b": "Climate",
-     "t": "Duties to future generations need normative theory."
-    },
-    {
-     "b": "Data and democracy",
-     "t": "Big data brings behavioural methods back, along with the old question: relevance for what?"
-    }
+   "paras": [
+    "New problems have made normative theory necessary again. Facts alone cannot tell us who is responsible for a decision made by **artificial intelligence**, or what we owe to **future generations** under climate change. Big data has also brought behavioural methods back, and with them the old post-behavioural question: **relevance for what?**"
    ]
   }
  ],

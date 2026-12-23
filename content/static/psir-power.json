@@ -10,27 +10,9 @@
  "sections": [
   {
    "h": "Power",
-   "points": [
-    {
-     "b": "Weber",
-     "t": "The chance to carry out one's will even against resistance."
-    },
-    {
-     "b": "Power over and power to",
-     "t": "Domination or shared capacity. Arendt stresses the second."
-    },
-    {
-     "b": "Lukes, 1974",
-     "t": "Three dimensions, below."
-    },
-    {
-     "b": "Foucault",
-     "t": "Power is spread through society. It produces knowledge, norms and even subjects. Where there is power there is resistance."
-    },
-    {
-     "b": "Feminist view",
-     "t": "Patriarchy joins home, work and State. Intersectionality (Kimberlé Crenshaw) shows how forms of power combine."
-    }
+   "paras": [
+    "**Max Weber** defined power as the chance to carry out one's will **even against resistance**. **Hannah Arendt** thought of it differently, as the capacity to **act together**. In 1974 **Steven Lukes** brought order to the debate with **three dimensions**. **Robert Dahl** looked at who wins open decisions. **Bachrach and Baratz** asked what is kept **off the agenda**. Lukes added the deepest form: power that **shapes wants and beliefs** so that conflict never appears. His critics ask who can say what another person's real interests are.",
+    "**Michel Foucault** moved the question again. Power is spread through society and is not held by one centre. It produces **knowledge, norms and even subjects**, and where there is power there is **resistance**. Feminists show how patriarchy joins home, work and State, and **Kimberlé Crenshaw's** idea of **intersectionality** shows how forms of power combine."
    ],
    "table": {
     "head": [
@@ -59,120 +41,27 @@
   },
   {
    "h": "Hegemony",
-   "points": [
-    {
-     "b": "Gramsci",
-     "t": "Leadership through consent, protected by coercion."
-    },
-    {
-     "b": "In international relations",
-     "t": "Realists use it for the dominance of one State. Robert Cox uses Gramsci's wider sense."
-    },
-    {
-     "b": "Counter-hegemony",
-     "t": "Movements that change common sense, for instance on caste or gender."
-    }
+   "paras": [
+    "For **Gramsci** hegemony is **leadership through consent**, protected by coercion. In international relations realists use the word for the dominance of one State, while **Robert Cox** uses Gramsci's wider sense. Movements against caste or patriarchy build **counter-hegemony** when they change common sense."
    ]
   },
   {
    "h": "Ideology",
-   "points": [
-    {
-     "b": "Origin",
-     "t": "Destutt de Tracy meant a science of ideas."
-    },
-    {
-     "b": "Marx",
-     "t": "Ideas of the ruling class that hide real relations."
-    },
-    {
-     "b": "Mannheim",
-     "t": "All groups think from a position. Ideology keeps an order, utopia challenges it."
-    },
-    {
-     "b": "Althusser",
-     "t": "Ideological State apparatuses such as schools, family and media reproduce the order."
-    },
-    {
-     "b": "Neutral use",
-     "t": "A set of beliefs that guides action, such as liberalism."
-    },
-    {
-     "b": "End of ideology",
-     "t": "Bell (1960) and Fukuyama (1989) announced it. Populism, religion and identity politics showed that it had not ended."
-    }
+   "paras": [
+    "**Destutt de Tracy** first used the word for a science of ideas. **Marx** gave it a critical meaning: ideas of the ruling class that hide real relations. **Karl Mannheim** held that all groups think from a position, and contrasted **ideology**, which keeps an order, with **utopia**, which challenges it. **Louis Althusser** pointed to **ideological State apparatuses** such as schools, family and media. **Daniel Bell (1960)** and **Francis Fukuyama (1989)** announced the end of ideology. Populism, religion and identity politics have shown that it did not end."
    ]
   },
   {
    "h": "Legitimacy",
-   "points": [
-    {
-     "b": "Weber's types",
-     "t": "Traditional, charismatic and legal-rational authority."
-    },
-    {
-     "b": "Beetham",
-     "t": "Power is legitimate when it follows rules, when the rules rest on shared beliefs, and when there is evidence of consent."
-    },
-    {
-     "b": "Rawls",
-     "t": "Power is legitimate when used under a constitution that all could reasonably accept."
-    },
-    {
-     "b": "Habermas",
-     "t": "A legitimation crisis arises when a welfare State cannot meet the expectations it creates."
-    },
-    {
-     "b": "Easton",
-     "t": "Specific support for policies and diffuse support for the system."
-    }
+   "paras": [
+    "Weber named three sources of authority: **traditional, charismatic and legal-rational**. **David Beetham** found this too close to mere belief. For him power is legitimate when it **follows rules**, when the rules rest on **shared beliefs**, and when there is evidence of **consent**. **Rawls** ties legitimacy to a constitution that all could reasonably accept. **Habermas** warns of a **legitimation crisis** when a welfare State cannot meet the expectations it creates. **David Easton** separates **specific support** for policies from **diffuse support** for the system.",
+    "The four concepts form a chain. Power needs legitimacy to last, ideology supplies reasons, and hegemony turns those reasons into **common sense**. When rules, beliefs and consent part ways, authority becomes bare force again."
    ]
   },
   {
-   "h": "Links among the four",
-   "points": [
-    {
-     "b": "Chain",
-     "t": "Power needs legitimacy to last. Ideology supplies reasons. Hegemony makes those reasons common sense."
-    },
-    {
-     "b": "Break",
-     "t": "When rules, beliefs and consent part ways, authority turns back into bare force."
-    }
-   ]
-  },
-  {
-   "h": "Indian examples",
-   "points": [
-    {
-     "b": "Colonial rule",
-     "t": "Ranajit Guha: dominance without hegemony."
-    },
-    {
-     "b": "Caste",
-     "t": "Gopal Guru: humiliation as a form of power. M.N. Srinivas: the dominant caste."
-    },
-    {
-     "b": "Sources of legitimacy",
-     "t": "Elections, welfare delivery, leadership and nation. Charisma can weaken institutions, as Ambedkar warned."
-    }
-   ]
-  },
-  {
-   "h": "Contemporary relevance",
-   "points": [
-    {
-     "b": "Surveillance capitalism",
-     "t": "Shoshana Zuboff: prediction and shaping of behaviour for profit, a case of the third dimension."
-    },
-    {
-     "b": "Soft power",
-     "t": "Joseph Nye: attraction as power among States."
-    },
-    {
-     "b": "Performance legitimacy",
-     "t": "Some regimes rest on growth. A slowdown then becomes a political danger."
-    }
+   "h": "Indian examples and contemporary relevance",
+   "paras": [
+    "**Ranajit Guha** described colonial rule as **dominance without hegemony**. **M.N. Srinivas** gave us the idea of the **dominant caste**, and **Gopal Guru** treats **humiliation** as a form of power. Elections, welfare and leadership are sources of legitimacy today, though charisma can weaken institutions, as **Ambedkar** warned. **Shoshana Zuboff's surveillance capitalism**, which predicts and shapes behaviour for profit, is a new case of Lukes's third dimension. **Joseph Nye's soft power** applies attraction to relations among States."
    ]
   }
  ],

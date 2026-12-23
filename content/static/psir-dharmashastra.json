@@ -10,69 +10,21 @@
  "sections": [
   {
    "h": "Texts and sources",
-   "points": [
-    {
-     "b": "Texts",
-     "t": "Dharmasutras of Apastamba, Gautama, Baudhayana and Vasishtha come first; then the smritis of Manu, Yajnavalkya and Narada. Dates are approximate, broadly from the later centuries BCE to about the fifth century CE."
-    },
-    {
-     "b": "Sources of dharma",
-     "t": "Manu names the Veda, smriti, the conduct of the good and one's own satisfaction."
-    },
-    {
-     "b": "Custom",
-     "t": "Usages of regions, castes, guilds and families had legal force."
-    }
+   "paras": [
+    "The **Dharmasutras** of Apastamba, Gautama, Baudhayana and Vasishtha came first, followed by the smritis of **Manu, Yajnavalkya and Narada**. Their dates are approximate and run broadly from the later centuries BCE to about the fifth century CE. Manu names four sources of dharma: the Veda, smriti, the conduct of the good and one's own satisfaction. The **customs** of regions, castes and guilds also had legal force. The texts disagree with one another, so the Dharmashastra is a **tradition of argument** and not one book."
    ]
   },
   {
-   "h": "Meaning of dharma",
-   "points": [
-    {
-     "b": "Root",
-     "t": "From dhri, to hold. It covers cosmic order, law, morality and duty, so \"religion\" is a poor translation."
-    },
-    {
-     "b": "Kinds",
-     "t": "Common duties for all, duties of varna and stage of life, one's own duty, the king's duty and duty in distress."
-    },
-    {
-     "b": "Purusharthas",
-     "t": "Dharma, artha, kama and moksha. Dharma should guide the pursuit of wealth and pleasure."
-    },
-    {
-     "b": "Above the king",
-     "t": "The Brihadaranyaka Upanishad (1.4.14) calls dharma the power above power, through which the weak can stand against the strong."
-    }
+   "h": "Dharma above the king",
+   "paras": [
+    "The word comes from **dhri, to hold**. It covers cosmic order, law, morality and duty, so \"religion\" is a poor translation. There are common duties for all, duties of varna and stage of life, the duties of a king and duties in distress. Among the four aims of life, dharma should guide the pursuit of **artha** and **kama**. The **Brihadaranyaka Upanishad (1.4.14)** calls dharma the **power above power**, through which the weak can stand against the strong. The political meaning is clear: **the king does not create dharma, he protects it**."
    ]
   },
   {
-   "h": "The State and the king",
-   "points": [
-    {
-     "b": "Origin",
-     "t": "Manu says the Lord created the king to protect all when the world was without one and in fear. The king is made of particles of the gods."
-    },
-    {
-     "b": "Danda",
-     "t": "Punishment alone protects people while they sleep. It must be used with care; wrongly used, it destroys the king."
-    },
-    {
-     "b": "Rajadharma",
-     "t": "Protection, justice, moderate taxes, consultation with ministers, care for the helpless."
-    },
-    {
-     "b": "Saptanga",
-     "t": "Manu too lists seven limbs of the State."
-    },
-    {
-     "b": "Limits",
-     "t": "Dharma, custom, council, moral fear and, in the Mahabharata, even action against a wicked king."
-    }
-   ]
-  },
-  {
-   "h": "Dharmashastra and Arthashastra",
+   "h": "Kingship, danda and rajadharma",
+   "paras": [
+    "Manu says that the Lord created the king to protect all when the world was in fear, and that he is made of particles of the gods. Yet this divine origin is no licence. **Danda**, the power to punish, protects people while they sleep, but if wrongly used it **destroys the king himself**. **Rajadharma** asks for protection, justice, moderate taxes, consultation with ministers and care of the helpless. The ruler is limited by dharma, custom, council and moral fear, and in the **Mahabharata** even by action against a wicked king."
+   ],
    "table": {
     "head": [
      "Point",
@@ -109,68 +61,22 @@
    }
   },
   {
-   "h": "Scholars' debate",
-   "table": {
-    "head": [
-     "Scholar",
-     "View"
-    ],
-    "rows": [
-     [
-      "P.V. Kane",
-      "History of Dharmashastra: a vast, changing legal tradition"
-     ],
-     [
-      "K.P. Jayaswal",
-      "Hindu Polity finds constitutional limits in ancient kingship"
-     ],
-     [
-      "Patrick Olivelle",
-      "Manu is a single-author work of an age when Brahmin privilege felt threatened"
-     ],
-     [
-      "Robert Lingat",
-      "Dharma gains force as law through custom and the king's decision"
-     ],
-     [
-      "B.R. Ambedkar",
-      "The texts give religious sanction to graded inequality; burned the Manusmriti at Mahad on 25 December 1927"
-     ],
-     [
-      "Uma Chakravarti",
-      "\"Brahmanical patriarchy\" joins control of caste with control of women"
-     ]
-    ]
-   }
+   "h": "The scholars' debate",
+   "paras": [
+    "**P.V. Kane**, in his **History of Dharmashastra**, shows a vast and changing legal tradition. **K.P. Jayaswal**, in **Hindu Polity**, found **constitutional limits** in ancient kingship, a nationalist reading that many now consider too generous. **Robert Lingat** explains that dharma gains force as law through **custom and the king's decision**. **Patrick Olivelle** reads Manu as the work of a single author in an age when **Brahmin privilege felt threatened**.",
+    "The deepest criticism is social. **B.R. Ambedkar** held that these texts give religious sanction to **graded inequality**, and he burned the Manusmriti at Mahad on **25 December 1927**. **Uma Chakravarti** adds the idea of **\"Brahmanical patriarchy\"**, in which control of caste and control of women support each other."
+   ]
   },
   {
    "h": "Evaluation",
-   "points": [
-    {
-     "b": "Strength",
-     "t": "Power has duties, law is higher than the ruler, and local custom is respected."
-    },
-    {
-     "b": "Weakness",
-     "t": "Duties and punishments differ by varna and gender. There is no equal citizen and no institution to enforce dharma against the king."
-    }
+   "paras": [
+    "The tradition teaches that power has duties and that law stands above the ruler. But duties and punishments **differ by varna and gender**. There is no equal citizen, and no institution can enforce dharma against the king."
    ]
   },
   {
    "h": "Contemporary relevance",
-   "points": [
-    {
-     "b": "Duties",
-     "t": "Often linked with Fundamental Duties in Article 51A. The Constitution asks the same duties of all citizens, which is a break with varna duties."
-    },
-    {
-     "b": "Rule of law",
-     "t": "The idea that rulers are under law has an Indian expression, useful in answers, if equality is added."
-    },
-    {
-     "b": "Constitutional morality",
-     "t": "In Sabarimala (2018) and Navtej Johar (2018) the Court placed constitutional morality above social morality. A nine-judge Bench heard the larger Sabarimala questions in 2026 and reserved its judgment in May, so check the latest position."
-    }
+   "paras": [
+    "Its stress on duty is often linked with **Article 51A**. The Constitution, however, asks the **same duties of all citizens**, which is a break with varna. The idea that rulers are under law gives the **rule of law** an Indian expression, if equality is added to it. In **Sabarimala** and **Navtej Johar (both 2018)** the Court placed **constitutional morality** above social morality. A nine-judge Bench heard the larger Sabarimala questions in 2026 and reserved its judgment in May, so check the latest position."
    ]
   }
  ],

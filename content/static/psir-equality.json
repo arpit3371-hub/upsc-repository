@@ -9,28 +9,16 @@
  "intro": "Equality does not mean that people are the same. It means that differences such as birth, caste, sex or wealth should not decide a person's worth and chances. The hard question is Amartya Sen's: equality of what?",
  "sections": [
   {
-   "h": "Dimensions",
-   "points": [
-    {
-     "b": "Legal and political",
-     "t": "Equality before law, one person one vote."
-    },
-    {
-     "b": "Social",
-     "t": "No rank by birth, equal respect."
-    },
-    {
-     "b": "Economic",
-     "t": "Limits on inequality that turns wealth into power."
-    },
-    {
-     "b": "Formal and substantive",
-     "t": "Formal equality removes legal bars. Substantive equality asks whether people can really use the chance."
-    }
+   "h": "Meaning and dimensions",
+   "paras": [
+    "Equality does not claim that people are identical. It claims that birth, caste, sex or wealth should not decide a person's worth and chances. It has a **legal and political** side in equal laws and equal votes, a **social** side in equal respect, and an **economic** side that stops wealth from turning into power. **Formal equality** removes legal bars. **Substantive equality** asks whether people can really use the chances they are given."
    ]
   },
   {
    "h": "Equality of what?",
+   "paras": [
+    "The question comes from **Amartya Sen**, and the answers divide modern theorists. **Rawls** speaks of primary goods. **Ronald Dworkin** prefers **equality of resources**, with insurance against bad luck. Sen and **Martha Nussbaum** look at **capabilities**, what people are able to do and be. **Michael Walzer** wants **complex equality**, in which no good dominates other spheres. **Elizabeth Anderson** shifts the question from distribution to **relations**: the aim is to end oppression so that people can stand as equals."
+   ],
    "table": {
     "head": [
      "Answer",
@@ -80,111 +68,27 @@
   },
   {
    "h": "Equality and liberty",
-   "points": [
-    {
-     "b": "Conflict view",
-     "t": "Tocqueville feared levelling. Hayek and Nozick: to keep a pattern of equality, the State must interfere all the time."
-    },
-    {
-     "b": "Harmony view",
-     "t": "R.H. Tawney: freedom for the pike is death for the minnows. Laski: liberty needs economic equality."
-    },
-    {
-     "b": "Synthesis",
-     "t": "Equal liberty is the aim. Equality is a condition for everyone's liberty, but the means must respect rights."
-    },
-    {
-     "b": "Levelling down",
-     "t": "Is it better if all are equally poor? Critics say no; some prefer priority to the worst off."
-    }
+   "paras": [
+    "One tradition sees conflict. **Tocqueville** feared levelling. **Hayek** and **Nozick** argued that to keep any pattern of equality the State must interfere all the time. Another tradition sees harmony. **R.H. Tawney** remarked that **freedom for the pike is death for the minnows**, and **Laski** held that liberty is empty without economic equality. The better view joins them: **equal liberty** is the aim, and equality is a condition of everyone's liberty, though the means must respect rights. Critics also raise the **levelling-down objection**: it cannot be an improvement if all are made equally poor. For this reason some prefer **priority to the worst off**."
    ]
   },
   {
-   "h": "Affirmative action",
-   "points": [
-    {
-     "b": "Backward-looking case",
-     "t": "Repair for past wrong."
-    },
-    {
-     "b": "Forward-looking case",
-     "t": "Fair opportunity, diversity, representation in power and role models."
-    },
-    {
-     "b": "Against",
-     "t": "Merit, creamy layer, stigma, group boxes that harden identity."
-    },
-    {
-     "b": "Reply",
-     "t": "Marc Galanter (Competing Equalities): merit reflects resources, inheritance and effort together. Michael Sandel questions the moral pride attached to merit."
-    }
+   "h": "Affirmative action in theory",
+   "paras": [
+    "There are two kinds of argument in favour. The **backward-looking** case repairs past wrong. The **forward-looking** case builds fair opportunity, diversity and representation in power. Critics speak of merit, stigma, the creamy layer and group identities that harden. **Marc Galanter**, in **Competing Equalities**, replies that merit itself reflects **resources, inheritance and effort** together. **Michael Sandel** questions the moral pride attached to merit."
    ]
   },
   {
-   "h": "Indian path",
-   "points": [
-    {
-     "b": "Text",
-     "t": "Articles 14, 15, 16, 17 and 46."
-    },
-    {
-     "b": "N.M. Thomas, 1976",
-     "t": "Reservation is a part of equality, not an exception to it."
-    },
-    {
-     "b": "Indra Sawhney, 1992",
-     "t": "Upheld 27% for OBCs, excluded the creamy layer, general ceiling of 50%."
-    },
-    {
-     "b": "Janhit Abhiyan, 2022",
-     "t": "Upheld the 10% quota for economically weaker sections, 3 to 2. The dissent objected to leaving out the poor among SCs, STs and OBCs."
-    },
-    {
-     "b": "Davinder Singh, 1 August 2024",
-     "t": "By 6 to 1, States may sub-classify Scheduled Castes."
-    },
-    {
-     "b": "Comparison",
-     "t": "In June 2023 the US Supreme Court ended race-conscious admission in the Harvard case. The Indian Constitution expressly permits special provisions."
-    }
-   ]
-  },
-  {
-   "h": "Scholars on India",
-   "points": [
-    {
-     "b": "Ambedkar",
-     "t": "Graded inequality needs more than legal equality."
-    },
-    {
-     "b": "André Béteille",
-     "t": "Distinguishes equality as a right from equality as a policy, and warns against group rights in place of institutions."
-    },
-    {
-     "b": "Gopal Guru",
-     "t": "Equality must include dignity and an end to humiliation."
-    },
-    {
-     "b": "Satish Deshpande",
-     "t": "Upper-caste advantage appears as \"castelessness\" and merit."
-    }
+   "h": "The Indian path",
+   "paras": [
+    "Articles 14, 15, 16, 17 and 46 give the base. In **N.M. Thomas (1976)** the Supreme Court saw reservation as **a part of equality and not an exception to it**. **Indra Sawhney (1992)** upheld 27% for OBCs, excluded the creamy layer and set a general ceiling of 50%. **Janhit Abhiyan (2022)** upheld the EWS quota by three to two, with a dissent against leaving out the poor among SCs, STs and OBCs. In **Davinder Singh (1 August 2024)** the Court held by six to one that States may **sub-classify Scheduled Castes**. The contrast with the United States is sharp: in June 2023 its Supreme Court ended race-conscious admission in the **Harvard case**, while the Indian Constitution expressly permits special provisions.",
+    "Scholars differ on what this path has achieved. **Ambedkar** warned that **graded inequality** needs more than legal equality. **André Béteille** separates equality as a **right** from equality as a **policy** and fears that group claims may weaken institutions. **Gopal Guru** insists that equality must include **dignity** and an end to humiliation. **Satish Deshpande** shows how upper-caste advantage hides behind a claim of **castelessness** and merit."
    ]
   },
   {
    "h": "Contemporary relevance",
-   "points": [
-    {
-     "b": "Private sector and promotion",
-     "t": "Debates on extending representation to new fields."
-    },
-    {
-     "b": "Caste enumeration",
-     "t": "New data may reshape quotas and sub-quotas."
-    },
-    {
-     "b": "Digital divide",
-     "t": "Equal access to online education and AI tools is a new form of opportunity."
-    }
+   "paras": [
+    "Debate now turns to representation in the private sector, to caste enumeration that may reshape quotas, and to the **digital divide**, since access to online education and AI tools has become a new form of opportunity."
    ]
   }
  ],

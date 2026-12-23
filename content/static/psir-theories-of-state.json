@@ -9,7 +9,10 @@
  "intro": "Max Weber defined the State as the body that successfully claims the monopoly of legitimate physical force in a territory. Theories of the State differ on whom that force serves: the individual, the market, competing groups, a dominant class, a bureaucracy or men.",
  "sections": [
   {
-   "h": "Six theories in one view",
+   "h": "The question behind every theory",
+   "paras": [
+    "**Max Weber** defined the State by its claim to the **monopoly of legitimate physical force** in a territory. Each theory of the State then asks whom this force serves: the individual, the market, competing groups, a dominant class, a bureaucracy or men."
+   ],
    "table": {
     "head": [
      "Theory",
@@ -51,142 +54,45 @@
    }
   },
   {
-   "h": "Liberal and neo-liberal",
-   "points": [
-    {
-     "b": "Classical liberal",
-     "t": "Limited government, rule of law and natural rights."
-    },
-    {
-     "b": "Positive or welfare liberal",
-     "t": "T.H. Green: the State should remove hindrances to the good life. The welfare State grew from this and from Keynes and Beveridge."
-    },
-    {
-     "b": "Neo-liberal critique",
-     "t": "Hayek: central planning lacks dispersed knowledge and threatens freedom (The Road to Serfdom, 1944). Nozick: nothing more than a minimal State is justified."
-    },
-    {
-     "b": "Paradox",
-     "t": "Andrew Gamble: \"the free economy and the strong State\" go together."
-    }
+   "h": "Liberal and neo-liberal theories",
+   "paras": [
+    "**Classical liberals** such as **Locke** wanted a limited State that protects natural rights. **T.H. Green** changed this into a **positive liberalism** in which the State removes hindrances to the good life. The welfare State grew from this idea and from the work of **Keynes** and **Beveridge**. Neo-liberals turned against it. **Friedrich Hayek**, in **The Road to Serfdom (1944)**, argued that planners can never have the knowledge spread among millions of people and that planning threatens freedom. **Robert Nozick** held that nothing more than a **minimal State** can be justified. Yet neo-liberalism does not abolish the State. **Andrew Gamble** describes its paradox as **\"the free economy and the strong State\"**."
    ]
   },
   {
-   "h": "Pluralist",
-   "points": [
-    {
-     "b": "Early pluralism",
-     "t": "Laski attacked the single sovereign: unions, churches and other groups also command loyalty."
-    },
-    {
-     "b": "American pluralism",
-     "t": "Dahl's polyarchy: power is spread among many groups."
-    },
-    {
-     "b": "Neo-pluralism",
-     "t": "Lindblom admits that business holds a privileged position."
-    },
-    {
-     "b": "Elite critique",
-     "t": "Pareto, Mosca, Michels and C. Wright Mills say that a minority always rules."
-    }
+   "h": "Pluralist theory and its critics",
+   "paras": [
+    "**Harold Laski**, in his early work, attacked the idea of a single sovereign: unions, churches and other associations also command loyalty. **Robert Dahl** later described Western democracies as **polyarchies**, where power is spread among many groups. **Charles Lindblom** admitted that business holds a **privileged position**, a view called neo-pluralism. Elite theorists go further. For **Pareto**, **Mosca**, **Michels** and **C. Wright Mills**, a minority always rules, whatever the form of government."
    ]
   },
   {
-   "h": "Marxist",
-   "points": [
-    {
-     "b": "Instrument or structure",
-     "t": "Miliband studied the social background of those who hold office. Poulantzas pointed to the structure that forces any State to serve capital."
-    },
-    {
-     "b": "Gramsci",
-     "t": "Rule by consent through civil society."
-    },
-    {
-     "b": "Strategic-relational",
-     "t": "Bob Jessop: the State is a field of struggle that favours some strategies over others."
-    }
+   "h": "Marxist theory",
+   "paras": [
+    "Marxists see the State as an organ of class rule but disagree on how it works. **Ralph Miliband** studied the **social background** of those who hold high office. **Nicos Poulantzas** replied that the **structure** of capitalism makes any State serve capital, whoever holds office, and that the State has **relative autonomy**. **Gramsci** showed that rule also depends on consent won in civil society. **Bob Jessop** joined these ideas in his **strategic-relational approach**, which sees the State as a field of struggle that favours some strategies over others."
    ]
   },
   {
-   "h": "Post-colonial",
-   "points": [
-    {
-     "b": "Alavi, 1972",
-     "t": "Colonial rule created a powerful bureaucracy and army before a strong local bourgeoisie. The State then balances several propertied classes."
-    },
-    {
-     "b": "Critique",
-     "t": "John Saul and Colin Leys question how \"overdeveloped\" it really is."
-    },
-    {
-     "b": "Soft State",
-     "t": "Gunnar Myrdal: laws are made but not enforced."
-    },
-    {
-     "b": "Chatterjee",
-     "t": "Civil society for the few, political society for the many who bargain with the State for survival."
-    }
+   "h": "Post-colonial theory",
+   "paras": [
+    "In 1972 **Hamza Alavi** argued that colonial rule had left an **\"overdeveloped\" State**, with a powerful bureaucracy and army but no strong local bourgeoisie to control them. Such a State balances several propertied classes. **John Saul** and **Colin Leys** questioned how overdeveloped it really was. **Gunnar Myrdal** spoke of the **soft State**, which makes laws but does not enforce them. **Partha Chatterjee** separates the **civil society** of a few citizens with rights from the **political society** of the many, who bargain with the State to survive."
    ]
   },
   {
-   "h": "Feminist",
-   "points": [
-    {
-     "b": "Liberal feminists",
-     "t": "Reform laws and open offices to women."
-    },
-    {
-     "b": "Radical feminists",
-     "t": "Catharine MacKinnon: the State treats women the way men see and treat women."
-    },
-    {
-     "b": "Pateman",
-     "t": "The social contract hides a sexual contract."
-    },
-    {
-     "b": "Welfare debate",
-     "t": "Dependence may shift from husband to State, yet welfare also gives women power."
-    }
+   "h": "Feminist theory",
+   "paras": [
+    "**Liberal feminists** believe that the State can be reformed through equal laws and offices. **Catharine MacKinnon**, a radical feminist, argues that it **treats women the way men see and treat women**. **Carole Pateman** finds a hidden **sexual contract** beneath the social contract. On welfare the view is mixed: dependence may shift from husband to State, but public support also gives women bargaining power."
    ]
   },
   {
    "h": "The Indian State",
-   "points": [
-    {
-     "b": "Pranab Bardhan",
-     "t": "Three dominant proprietary classes: industrialists, rich farmers and professionals in the public sector."
-    },
-    {
-     "b": "Rudolph and Rudolph",
-     "t": "A \"weak-strong State\": commanding in form, pulled by demand groups."
-    },
-    {
-     "b": "Atul Kohli",
-     "t": "From a crisis of governability to a pro-business State."
-    },
-    {
-     "b": "Kaviraj",
-     "t": "The State has disappointed people, but it still holds their imagination."
-    }
+   "paras": [
+    "**Pranab Bardhan** sees three **dominant proprietary classes** in balance: industrialists, rich farmers and public sector professionals. **Lloyd and Susanne Rudolph** call India a **\"weak-strong State\"**, commanding in form but pulled by demand groups. **Atul Kohli** traces a movement from a crisis of governability to a **pro-business State**. **Sudipta Kaviraj** observes that the State has disappointed people but still holds their imagination."
    ]
   },
   {
    "h": "Contemporary relevance",
-   "points": [
-    {
-     "b": "Return of the State",
-     "t": "The financial crisis of 2008, the pandemic and industrial policy brought public power back."
-    },
-    {
-     "b": "Digital State",
-     "t": "Digital identity and direct transfers extend State reach. Ask about capacity and also about privacy (Puttaswamy, 2017)."
-    },
-    {
-     "b": "Private power",
-     "t": "Large platforms set rules for speech and trade, a new test for pluralists and Marxists alike."
-    }
+   "paras": [
+    "The crisis of 2008, the pandemic and the return of industrial policy have shown that markets still need public power. In India, digital identity and direct transfers extend the reach of the State, but **Puttaswamy (2017)** reminds us that reach must respect **privacy**. Large technology platforms now set rules for speech and trade, which tests pluralists and Marxists alike."
    ]
   }
  ],

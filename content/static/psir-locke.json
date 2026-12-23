@@ -71,5 +71,32 @@
    "u": "https://plato.stanford.edu/entries/locke-political/"
   }
  ],
- "updated": "2026-12-23"
+ "updated": "2026-12-23",
+ "concepts": [
+  {
+   "h": "Locke's theory of property",
+   "q": "Critically examine Locke's theory of property.",
+   "paras": [
+    "Chapter V of the **Second Treatise** sets a puzzle. God gave the earth to mankind **in common**. How, then, can any part of it belong to one person, without the consent of everyone else? Locke's answer became the classic justification of private property.",
+    "His first step is **self-ownership**. Though the earth is common, **\"every man has a property in his own person\"**. The labour of his body and the work of his hands are his. When he takes something out of its natural state and **mixes his labour** with it, he joins to it something that is his own, and so makes it his property. The acorns belong to the one who gathered them. Labour also creates **value**: Locke guesses that nine-tenths, or even ninety-nine hundredths, of the usefulness of things comes from work.",
+    "Property is limited in the beginning. One may take only as much as one can use before it **spoils**, for God made nothing to be wasted. One must leave **\"enough, and as good\"** for others. And one may own only what one's labour can reach. These limits keep holdings small and roughly equal.",
+    "Then comes **money**. By a silent agreement people gave value to gold and silver, which do not decay. A man can now own more land than he needs, sell the surplus and store its value without spoiling anything. People have thus agreed to **unequal possession of the earth**. Locke adds that a cultivated acre serves mankind far better than waste land, so that even a day labourer in England lives better than a king in America. Government does not create property. It is created **to preserve it**.",
+    "The interpretations divide sharply. **C.B. Macpherson**, in **The Political Theory of Possessive Individualism (1962)**, argues that Locke removes his own limits one by one and ends by justifying **unlimited capitalist accumulation** and wage labour. **James Tully** disagrees. Property is held under natural law, which gives everyone a claim to subsistence and a duty of **charity**. **Robert Nozick** teases the central metaphor. If I pour my can of tomato juice into the sea, do I own the sea, or have I foolishly lost my juice?",
+    "A graver criticism concerns **empire**. Locke was secretary to the Lords Proprietors of Carolina and invested in the slave trade. By treating uncultivated land as waste, his theory made it easy to say that **Native Americans** had no title. **Barbara Arneil** and Tully have shown how it served colonial settlers.",
+    "The theory is still at work. **Intellectual property**, patents on seeds and claims over data all argue that labour creates ownership. In India the movement against displacement and the **Forest Rights Act, 2006** raise a Lockean claim from below: those who have worked and lived on the land have a right to it. The Constitution took a middle road when it removed property from the Fundamental Rights in 1978 and kept it as a legal right under Article 300A. Locke's real gift is the link between **property and labour**."
+   ]
+  },
+  {
+   "h": "Locke on consent, limited government and resistance",
+   "q": "\"Locke is the father of liberal constitutionalism.\" Discuss.",
+   "paras": [
+    "The **Two Treatises of Government** appeared in 1689, soon after the Revolution that removed James II. For long they were read as a defence of that event. **Peter Laslett** showed that most of the work was written some years earlier, when it was a dangerous call for resistance. The **First Treatise** destroys **Sir Robert Filmer's** claim that kings inherit the authority of Adam. The **Second** builds legitimate government from the beginning.",
+    "People are by nature free, equal and independent, so no one can be put under the political power of another **without his own consent**. They leave the state of nature because it lacks three things: a settled law, an impartial judge and power to carry out the sentence. The passage has two steps. First, individuals agree to form a **community**, which then acts by **majority**. Second, the community sets up a **government** as a **trust**. A trustee has duties and no rights against the beneficiary, so this is a very different thing from Hobbes's sovereign.",
+    "Government is limited in several ways. It must rule by **standing laws**, known to all, and not by sudden decrees. It cannot take property without consent, given by the people or their representatives. The legislature cannot hand over its power to others. Locke separates **legislative** from **executive** power, because it is too great a temptation for the same persons to make laws and carry them out. He adds a **federative** power for foreign affairs. He also allows **prerogative**, action for the public good without law in emergencies, judged in the end by the people.",
+    "If rulers break the trust, power returns to the community. **\"Wherever law ends, tyranny begins.\"** Will this not cause constant rebellion? No, he answers, for people are slow to move. They rise only after a **long train of abuses**. The real rebels are the rulers who bring back the state of war. **Toleration** completes the picture. The Church is a voluntary society, and force cannot produce belief.",
+    "The weak point is consent. Few people have ever given it openly. Locke relies on **tacit consent**: whoever owns land, lodges for a week or travels on the highway has agreed to obey. **David Hume** replied that this is like telling a man on a ship, carried aboard asleep, that he consents to the captain because he does not jump into the sea. **Carole Pateman** notes that wives are left under the natural authority of husbands.",
+    "Even so, the influence is immense. The American Declaration of Independence repeats his thought and almost his words. **Limited government, separation of powers, rule of law, representation, religious freedom** and the right to change rulers are the framework of modern constitutions, including India's. **Martin Luther King** and others extended to the excluded the promise that he had made to a few. The idea of public office as a **trust** is perhaps his most useful legacy. It tells every minister and officer that power belongs to them **only for the use of others**, and only for a time."
+   ]
+  }
+ ]
 }

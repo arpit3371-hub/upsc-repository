@@ -188,7 +188,11 @@
   "gs": "Paper I",
   "subject": "Indian political thought",
   "title": "Dharmashastra: duty, kingship and social order",
-  "summary": "Dharma above the king, danda, rajadharma, and the critique of varna."
+  "summary": "Dharma above the king, danda, rajadharma, and the critique of varna.",
+  "concepts": [
+   "Dharma, danda and rajadharma",
+   "Varna, gender and the critique of the Dharmashastra"
+  ]
  },
  {
   "id": "psir-kautilya",
@@ -197,7 +201,12 @@
   "gs": "Paper I",
   "subject": "Indian political thought",
   "title": "Kautilya: Arthashastra and the science of statecraft",
-  "summary": "Saptanga, mandala, shadgunya, welfare and realism."
+  "summary": "Saptanga, mandala, shadgunya, welfare and realism.",
+  "concepts": [
+   "The saptanga theory of the State",
+   "Mandala theory and foreign policy",
+   "Kautilya and Machiavelli"
+  ]
  },
  {
   "id": "psir-buddhist",
@@ -206,7 +215,11 @@
   "gs": "Paper I",
   "subject": "Indian political thought",
   "title": "Buddhist political thought: dhamma, consent and the righteous king",
-  "summary": "Aggañña Sutta, sangha, welfare as peace, and Ashoka."
+  "summary": "Aggañña Sutta, sangha, welfare as peace, and Ashoka.",
+  "concepts": [
+   "The Buddhist theory of kingship and the origin of the State",
+   "Dhamma, Ashoka and the ethical foundation of politics"
+  ]
  },
  {
   "id": "psir-sir-syed",
@@ -215,7 +228,11 @@
   "gs": "Paper I",
   "subject": "Indian political thought",
   "title": "Sir Syed Ahmed Khan: reform, education and minority politics",
-  "summary": "Religious rationalism, Aligarh, loyalism and the two-nation debate."
+  "summary": "Religious rationalism, Aligarh, loyalism and the two-nation debate.",
+  "concepts": [
+   "Sir Syed as a social and educational reformer",
+   "Sir Syed's political thought and the two-nation debate"
+  ]
  },
  {
   "id": "psir-aurobindo",
@@ -224,7 +241,11 @@
   "gs": "Paper I",
   "subject": "Indian political thought",
   "title": "Sri Aurobindo: swaraj, spiritual nationalism and human unity",
-  "summary": "Passive resistance, cultural nationalism, and the ideal of a world union."
+  "summary": "Passive resistance, cultural nationalism, and the ideal of a world union.",
+  "concepts": [
+   "Sri Aurobindo's nationalism and idea of swaraj",
+   "Passive resistance, the State and human unity"
+  ]
  },
  {
   "id": "psir-gandhi",
@@ -233,7 +254,12 @@
   "gs": "Paper I",
   "subject": "Indian political thought",
   "title": "Gandhi: satyagraha, swaraj and the non-violent State",
-  "summary": "Truth, means and ends, critique of modernity, trusteeship and village republics."
+  "summary": "Truth, means and ends, critique of modernity, trusteeship and village republics.",
+  "concepts": [
+   "Satyagraha",
+   "Swaraj and the critique of modern civilisation",
+   "Gandhi on the State, trusteeship and decentralisation"
+  ]
  },
  {
   "id": "psir-ambedkar",
@@ -242,7 +268,12 @@
   "gs": "Paper I",
   "subject": "Indian political thought",
   "title": "Ambedkar: caste, social democracy and constitutional morality",
-  "summary": "Annihilation of caste, democracy as fraternity, State socialism and Navayana Buddhism."
+  "summary": "Annihilation of caste, democracy as fraternity, State socialism and Navayana Buddhism.",
+  "concepts": [
+   "Ambedkar's theory of caste and its annihilation",
+   "Social democracy and constitutional morality",
+   "State socialism and Buddhism"
+  ]
  },
  {
   "id": "psir-mn-roy",
@@ -251,7 +282,11 @@
   "gs": "Paper I",
   "subject": "Indian political thought",
   "title": "M.N. Roy: from Marxism to radical humanism",
-  "summary": "The debate with Lenin, critique of communism and nationalism, and party-less democracy."
+  "summary": "The debate with Lenin, critique of communism and nationalism, and party-less democracy.",
+  "concepts": [
+   "M.N. Roy as a Marxist and his critique of Marxism",
+   "Radical humanism and radical democracy"
+  ]
  },
  {
   "id": "psir-plato",
@@ -260,7 +295,12 @@
   "gs": "Paper I",
   "subject": "Western political thought",
   "title": "Plato: justice and the philosopher-ruler",
-  "summary": "Justice as harmony, rule by knowledge, communism, and the charge of totalitarianism."
+  "summary": "Justice as harmony, rule by knowledge, communism, and the charge of totalitarianism.",
+  "concepts": [
+   "Plato's theory of justice",
+   "The philosopher-king and education",
+   "Plato's communism and the charge of totalitarianism"
+  ]
  },
  {
   "id": "psir-aristotle",
@@ -269,7 +309,12 @@
   "gs": "Paper I",
   "subject": "Western political thought",
   "title": "Aristotle: the polis, citizenship and constitutions",
-  "summary": "The natural State, distributive justice, six constitutions, polity and revolution."
+  "summary": "The natural State, distributive justice, six constitutions, polity and revolution.",
+  "concepts": [
+   "Aristotle on the State and citizenship",
+   "Aristotle's theory of justice",
+   "Aristotle on polity and revolution"
+  ]
  },
  {
   "id": "psir-machiavelli",
@@ -278,7 +323,11 @@
   "gs": "Paper I",
   "subject": "Western political thought",
   "title": "Machiavelli: power, virtù and the republic",
-  "summary": "The autonomy of politics, The Prince and the Discourses, and competing readings."
+  "summary": "The autonomy of politics, The Prince and the Discourses, and competing readings.",
+  "concepts": [
+   "Machiavelli on politics and ethics",
+   "Virtù, fortuna and republican liberty"
+  ]
  },
  {
   "id": "psir-hobbes",
@@ -287,7 +336,11 @@
   "gs": "Paper I",
   "subject": "Western political thought",
   "title": "Hobbes: fear, covenant and the sovereign",
-  "summary": "State of nature, laws of nature, absolute sovereignty and the individualist foundation."
+  "summary": "State of nature, laws of nature, absolute sovereignty and the individualist foundation.",
+  "concepts": [
+   "Hobbes on the state of nature and the social contract",
+   "Hobbes on sovereignty: absolutism and individualism"
+  ]
  },
  {
   "id": "psir-locke",
@@ -296,7 +349,11 @@
   "gs": "Paper I",
   "subject": "Western political thought",
   "title": "Locke: natural rights, property and limited government",
-  "summary": "Consent, trust, the right of resistance, and the debate on property and empire."
+  "summary": "Consent, trust, the right of resistance, and the debate on property and empire.",
+  "concepts": [
+   "Locke's theory of property",
+   "Locke on consent, limited government and resistance"
+  ]
  },
  {
   "id": "psir-mill",
@@ -305,7 +362,12 @@
   "gs": "Paper I",
   "subject": "Western political thought",
   "title": "J.S. Mill: liberty, representation and equality of women",
-  "summary": "The harm principle, higher pleasures, plural voting and the colonial limit."
+  "summary": "The harm principle, higher pleasures, plural voting and the colonial limit.",
+  "concepts": [
+   "Mill's theory of liberty",
+   "Mill on representative government",
+   "Mill on the equality of women and higher pleasures"
+  ]
  },
  {
   "id": "psir-marx",
@@ -314,7 +376,12 @@
   "gs": "Paper I",
   "subject": "Western political thought",
   "title": "Marx: alienation, history and class",
-  "summary": "Humanist and scientific Marx, theories of the State, and what survives."
+  "summary": "Humanist and scientific Marx, theories of the State, and what survives.",
+  "concepts": [
+   "Marx's theory of alienation",
+   "Historical materialism",
+   "Class struggle, surplus value and communism"
+  ]
  },
  {
   "id": "psir-gramsci",
@@ -323,7 +390,11 @@
   "gs": "Paper I",
   "subject": "Western political thought",
   "title": "Gramsci: hegemony and civil society",
-  "summary": "Consent and coercion, war of position, intellectuals and passive revolution."
+  "summary": "Consent and coercion, war of position, intellectuals and passive revolution.",
+  "concepts": [
+   "Gramsci's theory of hegemony and civil society",
+   "War of position, intellectuals and passive revolution"
+  ]
  },
  {
   "id": "psir-arendt",
@@ -332,7 +403,12 @@
   "gs": "Paper I",
   "subject": "Western political thought",
   "title": "Hannah Arendt: action, power and totalitarianism",
-  "summary": "Vita activa, public space, power against violence, and the banality of evil."
+  "summary": "Vita activa, public space, power against violence, and the banality of evil.",
+  "concepts": [
+   "Arendt on totalitarianism",
+   "The vita activa: labour, work and action",
+   "Power, violence and the banality of evil"
+  ]
  },
  {
   "id": "psir-federalism",

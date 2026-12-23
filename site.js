@@ -14,6 +14,22 @@ const okimg=i=>i&&/^img\/[\w-]+\.jpg$/.test(i.src||'');
 const pic=(i,c='')=>okimg(i.image)?`<img class="${c}" src="${i.image.src}" alt="${E(i.image.alt)}" loading="lazy" width="960" height="600">`:'';
 const tag=(m,link)=>!m?.author?'':link?`<small class="cr"><a href="${/^https:\/\//.test(m.page)?E(m.page):'#'}" target="_blank" rel="noopener">${E(m.author)}</a>, ${/^https:\/\//.test(m.licenceUrl||'')?`<a href="${E(m.licenceUrl)}" target="_blank" rel="noopener">${E(m.licence)}</a>`:E(m.licence)}</small>`:`<small class="cr">${E(m.author)}, ${E(m.licence)}</small>`;
 const keep=()=>{try{localStorage.setItem('aj-saved',JSON.stringify(saved))}catch{}};
+// Live countdown to 12 midnight India time at the start of each exam date
+const left=d=>new Date(d+'T00:00:00+05:30')-Date.now();
+let clockT=0;
+function examClock(){
+  const st=e=>{const l=left(e.date);return l>0?1:l>-864e5?0:-1},L=(idx.exam||[]).filter(e=>st(e)>=0);
+  $('exam').innerHTML=L.map(e=>`<div role="timer"><dt>${E(e.label)}<br>${E(fmt(e.date))}</dt><dd>${left(e.date)>0?['days','hours','min','sec'].map(u=>`<span><b data-u="${u}"></b><small>${u}</small></span>`).join(''):'<span><b>Today</b></span>'}</dd></div>`).join('');
+  const boxes=[...$('exam').children],was=L.map(st);
+  const tick=()=>{
+    if(L.some((e,i)=>st(e)!=was[i]))return examClock();
+    L.forEach((e,i)=>{const t=Math.floor(left(e.date)/1000);if(t<0)return;
+      const v=[Math.floor(t/86400),Math.floor(t/3600)%24,Math.floor(t/60)%60,t%60];
+      boxes[i].querySelectorAll('[data-u]').forEach((b,n)=>{const x=n?String(v[n]).padStart(2,'0'):String(v[n]);if(b.textContent!=x)b.textContent=x})});
+    clockT=setTimeout(tick,1000-Date.now()%1000+5);
+  };
+  clearTimeout(clockT);tick();
+}
 const day=d=>{const[y,m,x]=String(d).split('-').map(Number);return new Date(y,m-1,x)};
 const fmt=d=>day(d).toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'});
 const get=p=>fetch('content/'+p,{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(p);return r.json()});
@@ -56,7 +72,7 @@ function count(){if(calm)return;document.querySelectorAll('#figs b').forEach((b,
 function ticker(){const t=(idx.log||[]).slice(0,8).map(c=>/^[ibn]-[\w-]+$/.test(c.ref||'')?`<a href="#${c.ref}">${E(c.text)}</a>`:'').join('')+issues.slice(0,6).map(i=>`<a href="#i-${E(i.id)}">${E(i.title)}</a>`).join('');$('tick').innerHTML=`<div>${t}</div><div aria-hidden="true" inert>${t}</div>`}
 function today(){$('livehome').innerHTML=['case','committee'].map(newest).filter(Boolean).map(v=>`<a href="#l-${E(v.id)}"><em class="dot" aria-hidden="true"></em><span><small>${lk[v.kind]} of the day</small><b>${E(v.title)}</b><span>${E(v.line)}</span></span></a>`).join('');$('pn').textContent=`${pre.length} questions with full explanations`;$('mn').textContent=`${mains.length} model answers for GS1 to GS4 and essay`;spot();quizView();progress();
   const now=new Date();now.setHours(0,0,0,0);
-  $('exam').innerHTML=(idx.exam||[]).map(e=>[e,Math.round((day(e.date)-now)/864e5)]).filter(x=>x[1]>=0).map(([e,n])=>`<div><dt>days to ${E(e.label)}<br>${E(fmt(e.date))}</dt><dd>${n}</dd></div>`).join('');
+  examClock();
   $('arcade').innerHTML=PAPERS.map(([g,t,p])=>{const n=g?issues.filter(i=>i.gs.includes(g)).length:issues.length;return`<button data-gs="${g}" aria-pressed="${paper===g}"><img src="img/${p}.jpg" alt="" loading="lazy">${tag(issues.find(i=>i.id==p)?.image)}<b>${g||'All'}</b><span>${t}</span><span>${n} issue${n==1?'':'s'}</span></button>`}).join('');
   $('figs').innerHTML=nums.map(n=>`<a href="#n-${E(n.id)}"><b>${E(n.value)}${E(n.unit)}</b><span>${E(n.label)}</span><small>${E(n.asof)}</small></a>`).join('');
   const l=issues.filter(i=>!paper||i.gs.includes(paper));

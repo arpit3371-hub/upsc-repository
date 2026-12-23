@@ -1,0 +1,198 @@
+{
+ "id": "psir-democracy",
+ "opt": "psir",
+ "topic": "p1a6",
+ "gs": "Paper I",
+ "subject": "Political theory",
+ "title": "Democracy: theories and models",
+ "summary": "Classical and contemporary theories; representative, participatory and deliberative models; and democratic decline.",
+ "intro": "Democracy means rule by the people, but every word needs argument: who are the people, and how do they rule? The three models in the syllabus answer the second question differently.",
+ "sections": [
+  {
+   "h": "Classical and elite theories",
+   "points": [
+    {
+     "b": "Athens",
+     "t": "Direct rule by citizens, but women, slaves and foreigners were left out."
+    },
+    {
+     "b": "Protective",
+     "t": "Bentham and James Mill: votes protect people from rulers."
+    },
+    {
+     "b": "Developmental",
+     "t": "Rousseau and J.S. Mill: taking part improves citizens."
+    },
+    {
+     "b": "Schumpeter, 1942",
+     "t": "Democracy is a method in which leaders compete for votes. The people choose rulers, not policies."
+    },
+    {
+     "b": "Downs, 1957",
+     "t": "Parties seek votes, and voters have little reason to be well informed."
+    },
+    {
+     "b": "Dahl",
+     "t": "Polyarchy: contestation and participation. He later stressed the danger of economic inequality."
+    },
+    {
+     "b": "Macpherson",
+     "t": "\"Protective\", \"developmental\", \"equilibrium\" and \"participatory\" models; markets limit real democracy."
+    }
+   ]
+  },
+  {
+   "h": "Three models",
+   "table": {
+    "head": [
+     "Point",
+     "Representative",
+     "Participatory",
+     "Deliberative"
+    ],
+    "rows": [
+     [
+      "Core act",
+      "Voting",
+      "Taking part",
+      "Giving reasons"
+     ],
+     [
+      "Names",
+      "Mill, Burke, Schumpeter",
+      "Rousseau, Pateman, Barber",
+      "Habermas, Rawls, Cohen, Dryzek"
+     ],
+     [
+      "Strength",
+      "Works at large scale",
+      "Builds citizens",
+      "Improves quality of decisions"
+     ],
+     [
+      "Weakness",
+      "Distance and capture",
+      "Time and unequal voice",
+      "Hidden power of the well spoken"
+     ],
+     [
+      "Example",
+      "Parliament",
+      "Gram sabha, Porto Alegre budget",
+      "Citizens' assemblies in Ireland"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Debates",
+   "points": [
+    {
+     "b": "Delegate or trustee",
+     "t": "Burke told the electors of Bristol in 1774 that a member owes them judgment, not mere obedience."
+    },
+    {
+     "b": "Why democracy?",
+     "t": "Instrumental reasons: better laws and peace. Intrinsic reasons: equal respect."
+    },
+    {
+     "b": "Agonism",
+     "t": "Chantal Mouffe: conflict is part of politics. Turn enemies into adversaries."
+    },
+    {
+     "b": "Difference",
+     "t": "Iris Marion Young: groups that suffer oppression need specific representation. Greeting and storytelling also count as public reason."
+    },
+    {
+     "b": "Hélène Landemore",
+     "t": "Open democracy: ordinary citizens chosen by lot can reason well."
+    }
+   ]
+  },
+  {
+   "h": "Indian democracy",
+   "points": [
+    {
+     "b": "Ambedkar",
+     "t": "Democracy on Indian soil is a top-dressing unless society changes."
+    },
+    {
+     "b": "Rajni Kothari",
+     "t": "Democracy politicised caste and was itself changed by it."
+    },
+    {
+     "b": "Yogendra Yadav",
+     "t": "A \"second democratic upsurge\" in the 1990s brought in lower castes and the poor."
+    },
+    {
+     "b": "Ashutosh Varshney",
+     "t": "\"Battles half won\": strong in elections, weaker between them."
+    },
+    {
+     "b": "Christophe Jaffrelot",
+     "t": "A silent revolution of the lower castes, and later a majoritarian turn."
+    },
+    {
+     "b": "Amartya Sen",
+     "t": "Public reasoning has old roots in India. Free press and elections help prevent famine."
+    }
+   ]
+  },
+  {
+   "h": "Contemporary relevance",
+   "points": [
+    {
+     "b": "Global decline",
+     "t": "V-Dem's 2026 report counts 92 autocracies and 87 democracies at the end of 2025, with 74% of people living in autocracies."
+    },
+    {
+     "b": "Disputed measure",
+     "t": "V-Dem calls India an electoral autocracy. The Indian government rejects such ratings as subjective. Use the figure and the objection together."
+    },
+    {
+     "b": "How democracies weaken",
+     "t": "Levitsky and Ziblatt: elected leaders bend courts, media and rules of restraint."
+    },
+    {
+     "b": "Digital public sphere",
+     "t": "More voices, but also false information and closed circles."
+    },
+    {
+     "b": "Women",
+     "t": "One-third reservation in legislatures is in the Constitution since 2023, but it depends on a census and delimitation."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  "Deliberative democracy does not replace voting. It improves what comes before the vote.",
+  "Schumpeter describes and also recommends. Mention both.",
+  "Avoid treating any index as neutral truth."
+ ],
+ "q": {
+  "text": "Deliberative democracy is a supplement to representative democracy and not a substitute for it. Comment.",
+  "marks": 15,
+  "frame": [
+   "Introduction: legitimacy through reasons.",
+   "What it adds: quality, inclusion, trust.",
+   "Why it cannot replace votes: scale, equality, final decision.",
+   "Examples: gram sabha, pre-legislative consultation, Irish assemblies.",
+   "Critics: Mouffe, Young. Conclusion."
+  ]
+ },
+ "sources": [
+  {
+   "t": "Stanford Encyclopedia: Democracy",
+   "u": "https://plato.stanford.edu/entries/democracy/"
+  },
+  {
+   "t": "V-Dem Democracy Report 2026",
+   "u": "https://www.v-dem.net/documents/75/V-Dem_Institute_Democracy_Report_2026_lowres.pdf"
+  },
+  {
+   "t": "David Held, Models of Democracy",
+   "u": ""
+  }
+ ],
+ "updated": "2026-12-23"
+}

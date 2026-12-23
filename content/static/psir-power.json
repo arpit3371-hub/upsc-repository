@@ -1,0 +1,210 @@
+{
+ "id": "psir-power",
+ "opt": "psir",
+ "topic": "p1a7",
+ "gs": "Paper I",
+ "subject": "Political theory",
+ "title": "Power, hegemony, ideology and legitimacy",
+ "summary": "From Weber and Lukes to Foucault and Beetham, and how consent is made.",
+ "intro": "Force can make people obey for a day. Lasting rule needs ideas that make obedience seem natural or right. These four concepts explain how power becomes authority, and how it is challenged.",
+ "sections": [
+  {
+   "h": "Power",
+   "points": [
+    {
+     "b": "Weber",
+     "t": "The chance to carry out one's will even against resistance."
+    },
+    {
+     "b": "Power over and power to",
+     "t": "Domination or shared capacity. Arendt stresses the second."
+    },
+    {
+     "b": "Lukes, 1974",
+     "t": "Three dimensions, below."
+    },
+    {
+     "b": "Foucault",
+     "t": "Power is spread through society. It produces knowledge, norms and even subjects. Where there is power there is resistance."
+    },
+    {
+     "b": "Feminist view",
+     "t": "Patriarchy joins home, work and State. Intersectionality (Kimberlé Crenshaw) shows how forms of power combine."
+    }
+   ],
+   "table": {
+    "head": [
+     "Dimension",
+     "Question",
+     "Names"
+    ],
+    "rows": [
+     [
+      "First",
+      "Who wins open decisions?",
+      "Dahl"
+     ],
+     [
+      "Second",
+      "What is kept off the agenda?",
+      "Bachrach and Baratz"
+     ],
+     [
+      "Third",
+      "How are wants and beliefs shaped?",
+      "Lukes"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Hegemony",
+   "points": [
+    {
+     "b": "Gramsci",
+     "t": "Leadership through consent, protected by coercion."
+    },
+    {
+     "b": "In international relations",
+     "t": "Realists use it for the dominance of one State. Robert Cox uses Gramsci's wider sense."
+    },
+    {
+     "b": "Counter-hegemony",
+     "t": "Movements that change common sense, for instance on caste or gender."
+    }
+   ]
+  },
+  {
+   "h": "Ideology",
+   "points": [
+    {
+     "b": "Origin",
+     "t": "Destutt de Tracy meant a science of ideas."
+    },
+    {
+     "b": "Marx",
+     "t": "Ideas of the ruling class that hide real relations."
+    },
+    {
+     "b": "Mannheim",
+     "t": "All groups think from a position. Ideology keeps an order, utopia challenges it."
+    },
+    {
+     "b": "Althusser",
+     "t": "Ideological State apparatuses such as schools, family and media reproduce the order."
+    },
+    {
+     "b": "Neutral use",
+     "t": "A set of beliefs that guides action, such as liberalism."
+    },
+    {
+     "b": "End of ideology",
+     "t": "Bell (1960) and Fukuyama (1989) announced it. Populism, religion and identity politics showed that it had not ended."
+    }
+   ]
+  },
+  {
+   "h": "Legitimacy",
+   "points": [
+    {
+     "b": "Weber's types",
+     "t": "Traditional, charismatic and legal-rational authority."
+    },
+    {
+     "b": "Beetham",
+     "t": "Power is legitimate when it follows rules, when the rules rest on shared beliefs, and when there is evidence of consent."
+    },
+    {
+     "b": "Rawls",
+     "t": "Power is legitimate when used under a constitution that all could reasonably accept."
+    },
+    {
+     "b": "Habermas",
+     "t": "A legitimation crisis arises when a welfare State cannot meet the expectations it creates."
+    },
+    {
+     "b": "Easton",
+     "t": "Specific support for policies and diffuse support for the system."
+    }
+   ]
+  },
+  {
+   "h": "Links among the four",
+   "points": [
+    {
+     "b": "Chain",
+     "t": "Power needs legitimacy to last. Ideology supplies reasons. Hegemony makes those reasons common sense."
+    },
+    {
+     "b": "Break",
+     "t": "When rules, beliefs and consent part ways, authority turns back into bare force."
+    }
+   ]
+  },
+  {
+   "h": "Indian examples",
+   "points": [
+    {
+     "b": "Colonial rule",
+     "t": "Ranajit Guha: dominance without hegemony."
+    },
+    {
+     "b": "Caste",
+     "t": "Gopal Guru: humiliation as a form of power. M.N. Srinivas: the dominant caste."
+    },
+    {
+     "b": "Sources of legitimacy",
+     "t": "Elections, welfare delivery, leadership and nation. Charisma can weaken institutions, as Ambedkar warned."
+    }
+   ]
+  },
+  {
+   "h": "Contemporary relevance",
+   "points": [
+    {
+     "b": "Surveillance capitalism",
+     "t": "Shoshana Zuboff: prediction and shaping of behaviour for profit, a case of the third dimension."
+    },
+    {
+     "b": "Soft power",
+     "t": "Joseph Nye: attraction as power among States."
+    },
+    {
+     "b": "Performance legitimacy",
+     "t": "Some regimes rest on growth. A slowdown then becomes a political danger."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  "Power is not the same as authority. Authority is power accepted as right.",
+  "Foucault does not say that power is only bad. It also produces abilities and knowledge.",
+  "Lukes's third dimension faces one problem: who can say what another's real interests are?"
+ ],
+ "q": {
+  "text": "Legitimacy converts power into authority. Discuss with reference to Weber and Beetham.",
+  "marks": 15,
+  "frame": [
+   "Introduction: Rousseau's point that the strongest needs to turn strength into right.",
+   "Weber: three types, belief in legitimacy.",
+   "Beetham: rules, justification, consent.",
+   "Role of ideology and hegemony: Gramsci, Althusser.",
+   "Example: colonial rule, present democracies. Conclusion."
+  ]
+ },
+ "sources": [
+  {
+   "t": "Stanford Encyclopedia: Political Legitimacy",
+   "u": "https://plato.stanford.edu/entries/legitimacy/"
+  },
+  {
+   "t": "Stanford Encyclopedia: Ideology",
+   "u": "https://plato.stanford.edu/entries/ideology/"
+  },
+  {
+   "t": "Steven Lukes, Power: A Radical View, 1974; David Beetham, The Legitimation of Power, 1991",
+   "u": ""
+  }
+ ],
+ "updated": "2026-12-23"
+}

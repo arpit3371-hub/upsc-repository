@@ -1,0 +1,175 @@
+{
+ "id": "psir-locke",
+ "opt": "psir",
+ "topic": "p1a10",
+ "gs": "Paper I",
+ "subject": "Western political thought",
+ "title": "Locke: natural rights, property and limited government",
+ "summary": "Consent, trust, the right of resistance, and the debate on property and empire.",
+ "intro": "John Locke (1632 to 1704) published Two Treatises of Government in 1689, though most of it was written earlier, before the Revolution of 1688. The First Treatise attacks Filmer's divine right. The Second builds government on natural rights, consent and trust.",
+ "sections": [
+  {
+   "h": "State of nature and rights",
+   "points": [
+    {
+     "b": "State of nature",
+     "t": "A state of freedom and equality, governed by a law of nature known by reason. It is not a state of licence."
+    },
+    {
+     "b": "Rights",
+     "t": "Life, liberty and estate, which together he calls \"property\"."
+    },
+    {
+     "b": "Inconveniences",
+     "t": "No settled law, no impartial judge and no power to carry out judgment."
+    }
+   ]
+  },
+  {
+   "h": "Property",
+   "points": [
+    {
+     "b": "Labour",
+     "t": "A person owns their body, so mixing labour with nature creates a claim."
+    },
+    {
+     "b": "Limits",
+     "t": "No waste, and \"enough, and as good, left in common for others\"."
+    },
+    {
+     "b": "Money",
+     "t": "By agreeing to money, people accept unequal possessions that do not spoil."
+    }
+   ]
+  },
+  {
+   "h": "Government",
+   "points": [
+    {
+     "b": "Purpose",
+     "t": "\"The great and chief end\" of uniting into commonwealths is \"the preservation of their property\"."
+    },
+    {
+     "b": "Consent",
+     "t": "Express or tacit. Even using the highways counts as tacit consent, a much criticised claim."
+    },
+    {
+     "b": "Trust",
+     "t": "Government is a trustee. The legislature is supreme but not arbitrary; it cannot take property without consent."
+    },
+    {
+     "b": "Powers",
+     "t": "Legislative, executive and federative (foreign affairs)."
+    },
+    {
+     "b": "Resistance",
+     "t": "\"Wherever law ends, tyranny begins\". The people may resist after a long train of abuses."
+    },
+    {
+     "b": "Toleration",
+     "t": "The Letter Concerning Toleration (1689) separates Church and State, but excludes atheists and those loyal to a foreign power."
+    }
+   ]
+  },
+  {
+   "h": "Scholars' debate",
+   "table": {
+    "head": [
+     "Scholar",
+     "Reading"
+    ],
+    "rows": [
+     [
+      "C.B. Macpherson",
+      "Defends unlimited capitalist accumulation and a class-divided right to rule"
+     ],
+     [
+      "James Tully",
+      "Property is held under natural law with duties; also shows how the theory justified taking Native American land"
+     ],
+     [
+      "John Dunn",
+      "His politics cannot be understood without his theology"
+     ],
+     [
+      "Richard Ashcraft",
+      "A radical Whig pamphleteer, close to popular movements"
+     ],
+     [
+      "Jeremy Waldron",
+      "Religious belief gives a strong base for his idea of basic equality"
+     ],
+     [
+      "Robert Nozick",
+      "Uses the proviso for a theory of just acquisition"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Evaluation",
+   "points": [
+    {
+     "b": "Strength",
+     "t": "Limits on government, rule of law, consent and toleration became the grammar of constitutionalism."
+    },
+    {
+     "b": "Contradictions",
+     "t": "Universal rights sit beside his links with colonial Carolina and the slave trade."
+    },
+    {
+     "b": "Weakness",
+     "t": "Tacit consent proves too little, and there is no clear judge of when resistance is right, except the people."
+    }
+   ]
+  },
+  {
+   "h": "Contemporary relevance",
+   "points": [
+    {
+     "b": "Constitutional democracy",
+     "t": "Limited government, judicial review and rights bear his mark through the American and later constitutions."
+    },
+    {
+     "b": "Property debates",
+     "t": "Land acquisition, data ownership and intellectual property return to the question of labour, waste and what is left for others."
+    },
+    {
+     "b": "Climate",
+     "t": "\"Enough, and as good\" is used to argue for fair shares of the atmosphere."
+    },
+    {
+     "b": "India",
+     "t": "Rights here are guaranteed by a Constitution with social duties. The right to property was moved out of Fundamental Rights in 1978, a non-Lockean choice."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  "Locke's \"property\" often includes life and liberty. Say so before criticising him as a defender of the rich.",
+  "The contract creates society first; government is then set up as a trust. Dissolving government does not dissolve society.",
+  "He does not have Montesquieu's three-part separation of powers."
+ ],
+ "q": {
+  "text": "Locke is a theorist of liberty and a theorist of property. Are the two in conflict?",
+  "marks": 15,
+  "frame": [
+   "Introduction: \"life, liberty and estate\".",
+   "Liberty: consent, trust, toleration, resistance.",
+   "Property: labour, proviso, money and inequality.",
+   "Debate: Macpherson against Tully and Dunn; the colonial question.",
+   "Conclusion: the limits he set on property need to be recovered for his liberty to be general."
+  ]
+ },
+ "sources": [
+  {
+   "t": "Locke, Second Treatise of Government (Project Gutenberg)",
+   "u": "https://www.gutenberg.org/ebooks/7370"
+  },
+  {
+   "t": "Stanford Encyclopedia: Locke's Political Philosophy",
+   "u": "https://plato.stanford.edu/entries/locke-political/"
+  }
+ ],
+ "updated": "2026-12-23"
+}

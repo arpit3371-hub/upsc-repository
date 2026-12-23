@@ -1,0 +1,210 @@
+{
+ "id": "psir-marx",
+ "opt": "psir",
+ "topic": "p1a10",
+ "gs": "Paper I",
+ "subject": "Western political thought",
+ "title": "Marx: alienation, history and class",
+ "summary": "Humanist and scientific Marx, theories of the State, and what survives.",
+ "intro": "Karl Marx (1818 to 1883) joined German philosophy, French socialism and British political economy. He wanted to show how capitalism works, why it harms human beings, and how it creates the force that may end it.",
+ "sections": [
+  {
+   "h": "Alienation",
+   "points": [
+    {
+     "b": "Source",
+     "t": "Economic and Philosophic Manuscripts of 1844, published only in 1932."
+    },
+    {
+     "b": "Four forms",
+     "t": "Workers are separated from the product, from the act of work, from their human nature (species-being) and from one another."
+    },
+    {
+     "b": "Cause",
+     "t": "Private property and wage labour, not machines as such."
+    },
+    {
+     "b": "Fetishism",
+     "t": "In Capital, relations among people appear as relations among things."
+    }
+   ]
+  },
+  {
+   "h": "Historical materialism",
+   "points": [
+    {
+     "b": "Statement",
+     "t": "1859 Preface: social existence determines consciousness."
+    },
+    {
+     "b": "Base and superstructure",
+     "t": "Forces and relations of production form the base on which law, politics and ideas arise."
+    },
+    {
+     "b": "Change",
+     "t": "When relations of production hold back productive forces, an age of social revolution begins."
+    },
+    {
+     "b": "Agency",
+     "t": "\"Men make their own history, but they do not make it as they please\" (Eighteenth Brumaire)."
+    },
+    {
+     "b": "Ideology",
+     "t": "\"The ideas of the ruling class are in every epoch the ruling ideas.\""
+    }
+   ]
+  },
+  {
+   "h": "Class, exploitation and revolution",
+   "points": [
+    {
+     "b": "Class struggle",
+     "t": "The Communist Manifesto (1848) reads history as a history of class struggles."
+    },
+    {
+     "b": "Surplus value",
+     "t": "Workers produce more value than they receive as wages. The rest is profit."
+    },
+    {
+     "b": "Crisis",
+     "t": "Competition, concentration and falling profit rates create repeated crises."
+    },
+    {
+     "b": "Communism",
+     "t": "A lower stage that rewards labour, and a higher stage: \"from each according to his ability, to each according to his needs\"."
+    }
+   ]
+  },
+  {
+   "h": "The State",
+   "table": {
+    "head": [
+     "Model",
+     "Source",
+     "Idea"
+    ],
+    "rows": [
+     [
+      "Instrumental",
+      "Communist Manifesto",
+      "A committee for managing the common affairs of the bourgeoisie"
+     ],
+     [
+      "Relative autonomy",
+      "Eighteenth Brumaire",
+      "When classes are balanced, the State may gain independence, as under Louis Bonaparte"
+     ],
+     [
+      "Commune",
+      "The Civil War in France, 1871",
+      "Workers cannot simply take over the ready-made State"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Scholars' debate",
+   "table": {
+    "head": [
+     "Scholar",
+     "View"
+    ],
+    "rows": [
+     [
+      "Louis Althusser",
+      "A break separates the young humanist from the mature scientific Marx"
+     ],
+     [
+      "Shlomo Avineri and Erich Fromm",
+      "Alienation gives unity to all his work"
+     ],
+     [
+      "G.A. Cohen",
+      "Defends a functional, technological reading of history (1978)"
+     ],
+     [
+      "Miliband and Poulantzas",
+      "Debate whether the State serves capital through its personnel or its structure"
+     ],
+     [
+      "Karl Popper",
+      "Historicist predictions are not science"
+     ],
+     [
+      "Max Weber",
+      "Status, party and ideas matter beside class"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Evaluation",
+   "points": [
+    {
+     "b": "Strength",
+     "t": "Shows the power of economic structure, the hidden side of free contract and the link between ideas and interests."
+    },
+    {
+     "b": "Weakness",
+     "t": "Underrates nationalism, religion, caste and gender. The revolution came in less industrial countries, and States that used his name became authoritarian."
+    }
+   ]
+  },
+  {
+   "h": "Contemporary relevance",
+   "points": [
+    {
+     "b": "Gig work",
+     "t": "Platform workers controlled by algorithms bring back alienation and the question of who owns the means of production."
+    },
+    {
+     "b": "Inequality",
+     "t": "Thomas Piketty's work on wealth revives the concern, though not the theory."
+    },
+    {
+     "b": "Automation",
+     "t": "Machines could free time or throw workers out. Marx's point is that ownership decides."
+    },
+    {
+     "b": "India",
+     "t": "Ambedkar's Buddha or Karl Marx accepts the aim of ending exploitation but rejects violence and dictatorship. M.N. Roy moves beyond class to the individual. Caste shows that class alone is not enough."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  "\"Withering away of the State\" is Engels's phrase in Anti-Dühring. Marx speaks of the State's transformation.",
+  "Do not present Marx as a pure economic determinist. Cite the Eighteenth Brumaire.",
+  "Alienation is not simply unhappiness at work. It is an objective separation."
+ ],
+ "q": {
+  "text": "The theory of alienation is the thread that joins the young and the mature Marx. Comment.",
+  "marks": 15,
+  "frame": [
+   "Introduction: the 1844 Manuscripts and their late publication.",
+   "Four forms of alienation.",
+   "Continuity: fetishism and the Grundrisse.",
+   "Break thesis: Althusser. Reply: Avineri, Fromm.",
+   "Relevance: gig and data work. Conclusion: change of language, not of concern."
+  ]
+ },
+ "sources": [
+  {
+   "t": "Marx and Engels, Communist Manifesto (Project Gutenberg)",
+   "u": "https://www.gutenberg.org/ebooks/61"
+  },
+  {
+   "t": "Marx, Economic and Philosophic Manuscripts: Estranged Labour",
+   "u": "https://www.marxists.org/archive/marx/works/1844/manuscripts/labour.htm"
+  },
+  {
+   "t": "Marx, Preface of 1859",
+   "u": "https://www.marxists.org/archive/marx/works/1859/critique-pol-economy/preface.htm"
+  },
+  {
+   "t": "Stanford Encyclopedia: Karl Marx",
+   "u": "https://plato.stanford.edu/entries/marx/"
+  }
+ ],
+ "updated": "2026-12-23"
+}

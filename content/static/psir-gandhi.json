@@ -1,0 +1,200 @@
+{
+ "id": "psir-gandhi",
+ "opt": "psir",
+ "topic": "p1a9",
+ "gs": "Paper I",
+ "subject": "Indian political thought",
+ "title": "Gandhi: satyagraha, swaraj and the non-violent State",
+ "summary": "Truth, means and ends, critique of modernity, trusteeship and village republics.",
+ "intro": "M.K. Gandhi (1869 to 1948) called his life a series of experiments with truth. He did not build a system. Yet a clear idea joins his politics, economics and religion: means and ends are one, so a just society can be made only by just methods.",
+ "sections": [
+  {
+   "h": "Truth and non-violence",
+   "points": [
+    {
+     "b": "Truth",
+     "t": "He moved from \"God is Truth\" to \"Truth is God\". Since we know truth only in part, we have no right to force it on others."
+    },
+    {
+     "b": "Ahimsa",
+     "t": "Not weakness. It is active love and readiness to suffer without causing suffering."
+    },
+    {
+     "b": "Means and ends",
+     "t": "Hind Swaraj compares the means to a seed and the end to a tree."
+    }
+   ]
+  },
+  {
+   "h": "Satyagraha",
+   "points": [
+    {
+     "b": "Meaning",
+     "t": "Holding firmly to truth. Born in the Transvaal struggle of 1906."
+    },
+    {
+     "b": "Difference",
+     "t": "Passive resistance may be a weapon of the weak and may hate. Satyagraha respects the opponent and seeks conversion."
+    },
+    {
+     "b": "Forms",
+     "t": "Dialogue, non-cooperation, civil disobedience and fasting, with self-discipline and constructive work."
+    },
+    {
+     "b": "Theory of power",
+     "t": "Rule depends on the cooperation of the ruled. Withdraw it and rule ends."
+    }
+   ]
+  },
+  {
+   "h": "Swaraj and the critique of modernity",
+   "points": [
+    {
+     "b": "Swaraj",
+     "t": "Self-rule over oneself first, then of the nation. It has political, economic, social and moral sides."
+    },
+    {
+     "b": "Hind Swaraj, 1909",
+     "t": "Modern civilisation multiplies wants and dependence. To drive out the English and keep their system is to have \"English rule without the Englishman\"."
+    },
+    {
+     "b": "Village republics",
+     "t": "Harijan, 28 July 1946: life will be an oceanic circle, not a pyramid."
+    }
+   ]
+  },
+  {
+   "h": "State and economy",
+   "points": [
+    {
+     "b": "State",
+     "t": "\"The State represents violence in a concentrated and organized form.\" It is a soulless machine (interview with N.K. Bose, 1934)."
+    },
+    {
+     "b": "Ideal",
+     "t": "Enlightened anarchy, where each rules himself. In practice he accepts a State that governs least."
+    },
+    {
+     "b": "Trusteeship",
+     "t": "Owners hold wealth for society. He preferred it to State ownership, but accepted State action with minimum violence if owners fail."
+    },
+    {
+     "b": "Swadeshi and bread labour",
+     "t": "Local production, dignity of manual work, and machines that do not replace people."
+    },
+    {
+     "b": "Sarvodaya",
+     "t": "The good of all, against the greatest good of the greatest number."
+    }
+   ]
+  },
+  {
+   "h": "Scholars' debate",
+   "table": {
+    "head": [
+     "Scholar",
+     "View"
+    ],
+    "rows": [
+     [
+      "Bhikhu Parekh",
+      "A critical traditionalist who offers a non-Western theory of the State and modernity"
+     ],
+     [
+      "Raghavan Iyer",
+      "The Moral and Political Thought of Mahatma Gandhi (1973): unity of truth and non-violence"
+     ],
+     [
+      "Partha Chatterjee",
+      "His critique of civil society was used by a nationalism that led to a modern State"
+     ],
+     [
+      "Karuna Mantena",
+      "A \"realist\" who takes conflict seriously and designs action to reduce it"
+     ],
+     [
+      "B.R. Ambedkar",
+      "Change of heart cannot end caste; villages are not ideals for Dalits"
+     ],
+     [
+      "Gene Sharp",
+      "Draws a strategic theory of non-violent action from his practice"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Evaluation",
+   "points": [
+    {
+     "b": "Strength",
+     "t": "A method of resistance open to all and a warning against the pull of State power."
+    },
+    {
+     "b": "Weakness",
+     "t": "Limited against a ruthless opponent, soft on class and caste power, and hard to apply in a complex economy."
+    },
+    {
+     "b": "His growth",
+     "t": "His views on varna and inter-dining changed over time. By the 1940s he favoured inter-caste marriage."
+    }
+   ]
+  },
+  {
+   "h": "Contemporary relevance",
+   "points": [
+    {
+     "b": "Movements",
+     "t": "The American civil rights movement, Mandela in part, and environmental action. Chipko in India."
+    },
+    {
+     "b": "Climate",
+     "t": "His critique of endless wants speaks to sustainable consumption, as in Mission LiFE."
+    },
+    {
+     "b": "Decentralisation",
+     "t": "Article 40 and the 73rd Amendment. Weak funds and functions show the work left."
+    },
+    {
+     "b": "Corporate duty",
+     "t": "Section 135 of the Companies Act, 2013 on social responsibility is often linked with trusteeship, though it is a legal duty and far narrower."
+    },
+    {
+     "b": "Polarised politics",
+     "t": "His habit of seeking the partial truth in an opponent is a lesson for public debate."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  "Satyagraha is not passive resistance.",
+  "He was not against all machines, but against the craze for them and the loss of work.",
+  "Ramrajya in Gandhi means a moral order for all faiths, not a religious State."
+ ],
+ "q": {
+  "text": "Gandhi's critique of the modern State is the logical outcome of his theory of non-violence. Discuss.",
+  "marks": 20,
+  "frame": [
+   "Introduction: unity of means and ends.",
+   "State as organised violence; the Bose interview.",
+   "Alternatives: village republics, trusteeship, enlightened anarchy.",
+   "Realism: accepts a limited State.",
+   "Critics: Ambedkar, Nehru, Chatterjee. Conclusion with present relevance."
+  ]
+ },
+ "sources": [
+  {
+   "t": "Interview with Nirmal Kumar Bose, 1934",
+   "u": "https://www.mkgandhi.org/articles/gandhis-interview-with-nirmal-kumar-bose.php"
+  },
+  {
+   "t": "The Mind of Mahatma Gandhi",
+   "u": "https://www.mkgandhi.org/momgandhi/chap26.php"
+  },
+  {
+   "t": "M.K. Gandhi, Hind Swaraj, ed. Anthony Parel, 1997",
+   "u": ""
+  }
+ ],
+ "updated": "2026-12-23"
+}

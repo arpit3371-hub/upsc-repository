@@ -64,6 +64,24 @@
   "summary": "Models, uses, limits and a method for case studies."
  },
  {
+  "id": "psir-political-theory",
+  "opt": "psir",
+  "topic": "p1a1",
+  "gs": "Paper I",
+  "subject": "Political theory",
+  "title": "Political theory: meaning and approaches",
+  "summary": "Normative and empirical theory, the decline debate, and seven approaches compared."
+ },
+ {
+  "id": "psir-theories-of-state",
+  "opt": "psir",
+  "topic": "p1a2",
+  "gs": "Paper I",
+  "subject": "Political theory",
+  "title": "Theories of the State",
+  "summary": "Liberal, neo-liberal, Marxist, pluralist, post-colonial and feminist theories, applied to India."
+ },
+ {
   "id": "psir-justice-rawls",
   "opt": "psir",
   "topic": "p1a3",
@@ -71,6 +89,204 @@
   "subject": "Political theory",
   "title": "Justice: Rawls and his critics",
   "summary": "The original position, two principles, and the libertarian, communitarian, feminist and capability replies."
+ },
+ {
+  "id": "psir-equality",
+  "opt": "psir",
+  "topic": "p1a4",
+  "gs": "Paper I",
+  "subject": "Political theory",
+  "title": "Equality: meanings, liberty and affirmative action",
+  "summary": "Formal and substantive equality, equality of what, and reservation in law and theory."
+ },
+ {
+  "id": "psir-rights",
+  "opt": "psir",
+  "topic": "p1a5",
+  "gs": "Paper I",
+  "subject": "Political theory",
+  "title": "Rights: theories, kinds and human rights",
+  "summary": "Hohfeld, natural and legal rights, three generations, and the relativism debate."
+ },
+ {
+  "id": "psir-democracy",
+  "opt": "psir",
+  "topic": "p1a6",
+  "gs": "Paper I",
+  "subject": "Political theory",
+  "title": "Democracy: theories and models",
+  "summary": "Classical and contemporary theories; representative, participatory and deliberative models; and democratic decline."
+ },
+ {
+  "id": "psir-power",
+  "opt": "psir",
+  "topic": "p1a7",
+  "gs": "Paper I",
+  "subject": "Political theory",
+  "title": "Power, hegemony, ideology and legitimacy",
+  "summary": "From Weber and Lukes to Foucault and Beetham, and how consent is made."
+ },
+ {
+  "id": "psir-ideologies",
+  "opt": "psir",
+  "topic": "p1a8",
+  "gs": "Paper I",
+  "subject": "Political theory",
+  "title": "Political ideologies",
+  "summary": "Liberalism, Socialism, Marxism, Fascism, Gandhism and Feminism, compared and criticised."
+ },
+ {
+  "id": "psir-dharmashastra",
+  "opt": "psir",
+  "topic": "p1a9",
+  "gs": "Paper I",
+  "subject": "Indian political thought",
+  "title": "Dharmashastra: duty, kingship and social order",
+  "summary": "Dharma above the king, danda, rajadharma, and the critique of varna."
+ },
+ {
+  "id": "psir-kautilya",
+  "opt": "psir",
+  "topic": "p1a9",
+  "gs": "Paper I",
+  "subject": "Indian political thought",
+  "title": "Kautilya: Arthashastra and the science of statecraft",
+  "summary": "Saptanga, mandala, shadgunya, welfare and realism."
+ },
+ {
+  "id": "psir-buddhist",
+  "opt": "psir",
+  "topic": "p1a9",
+  "gs": "Paper I",
+  "subject": "Indian political thought",
+  "title": "Buddhist political thought: dhamma, consent and the righteous king",
+  "summary": "Aggañña Sutta, sangha, welfare as peace, and Ashoka."
+ },
+ {
+  "id": "psir-sir-syed",
+  "opt": "psir",
+  "topic": "p1a9",
+  "gs": "Paper I",
+  "subject": "Indian political thought",
+  "title": "Sir Syed Ahmed Khan: reform, education and minority politics",
+  "summary": "Religious rationalism, Aligarh, loyalism and the two-nation debate."
+ },
+ {
+  "id": "psir-aurobindo",
+  "opt": "psir",
+  "topic": "p1a9",
+  "gs": "Paper I",
+  "subject": "Indian political thought",
+  "title": "Sri Aurobindo: swaraj, spiritual nationalism and human unity",
+  "summary": "Passive resistance, cultural nationalism, and the ideal of a world union."
+ },
+ {
+  "id": "psir-gandhi",
+  "opt": "psir",
+  "topic": "p1a9",
+  "gs": "Paper I",
+  "subject": "Indian political thought",
+  "title": "Gandhi: satyagraha, swaraj and the non-violent State",
+  "summary": "Truth, means and ends, critique of modernity, trusteeship and village republics."
+ },
+ {
+  "id": "psir-ambedkar",
+  "opt": "psir",
+  "topic": "p1a9",
+  "gs": "Paper I",
+  "subject": "Indian political thought",
+  "title": "Ambedkar: caste, social democracy and constitutional morality",
+  "summary": "Annihilation of caste, democracy as fraternity, State socialism and Navayana Buddhism."
+ },
+ {
+  "id": "psir-mn-roy",
+  "opt": "psir",
+  "topic": "p1a9",
+  "gs": "Paper I",
+  "subject": "Indian political thought",
+  "title": "M.N. Roy: from Marxism to radical humanism",
+  "summary": "The debate with Lenin, critique of communism and nationalism, and party-less democracy."
+ },
+ {
+  "id": "psir-plato",
+  "opt": "psir",
+  "topic": "p1a10",
+  "gs": "Paper I",
+  "subject": "Western political thought",
+  "title": "Plato: justice and the philosopher-ruler",
+  "summary": "Justice as harmony, rule by knowledge, communism, and the charge of totalitarianism."
+ },
+ {
+  "id": "psir-aristotle",
+  "opt": "psir",
+  "topic": "p1a10",
+  "gs": "Paper I",
+  "subject": "Western political thought",
+  "title": "Aristotle: the polis, citizenship and constitutions",
+  "summary": "The natural State, distributive justice, six constitutions, polity and revolution."
+ },
+ {
+  "id": "psir-machiavelli",
+  "opt": "psir",
+  "topic": "p1a10",
+  "gs": "Paper I",
+  "subject": "Western political thought",
+  "title": "Machiavelli: power, virtù and the republic",
+  "summary": "The autonomy of politics, The Prince and the Discourses, and competing readings."
+ },
+ {
+  "id": "psir-hobbes",
+  "opt": "psir",
+  "topic": "p1a10",
+  "gs": "Paper I",
+  "subject": "Western political thought",
+  "title": "Hobbes: fear, covenant and the sovereign",
+  "summary": "State of nature, laws of nature, absolute sovereignty and the individualist foundation."
+ },
+ {
+  "id": "psir-locke",
+  "opt": "psir",
+  "topic": "p1a10",
+  "gs": "Paper I",
+  "subject": "Western political thought",
+  "title": "Locke: natural rights, property and limited government",
+  "summary": "Consent, trust, the right of resistance, and the debate on property and empire."
+ },
+ {
+  "id": "psir-mill",
+  "opt": "psir",
+  "topic": "p1a10",
+  "gs": "Paper I",
+  "subject": "Western political thought",
+  "title": "J.S. Mill: liberty, representation and equality of women",
+  "summary": "The harm principle, higher pleasures, plural voting and the colonial limit."
+ },
+ {
+  "id": "psir-marx",
+  "opt": "psir",
+  "topic": "p1a10",
+  "gs": "Paper I",
+  "subject": "Western political thought",
+  "title": "Marx: alienation, history and class",
+  "summary": "Humanist and scientific Marx, theories of the State, and what survives."
+ },
+ {
+  "id": "psir-gramsci",
+  "opt": "psir",
+  "topic": "p1a10",
+  "gs": "Paper I",
+  "subject": "Western political thought",
+  "title": "Gramsci: hegemony and civil society",
+  "summary": "Consent and coercion, war of position, intellectuals and passive revolution."
+ },
+ {
+  "id": "psir-arendt",
+  "opt": "psir",
+  "topic": "p1a10",
+  "gs": "Paper I",
+  "subject": "Western political thought",
+  "title": "Hannah Arendt: action, power and totalitarianism",
+  "summary": "Vita activa, public space, power against violence, and the banality of evil."
  },
  {
   "id": "psir-federalism",

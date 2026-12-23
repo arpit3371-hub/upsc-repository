@@ -1,0 +1,198 @@
+{
+ "id": "psir-aristotle",
+ "opt": "psir",
+ "topic": "p1a10",
+ "gs": "Paper I",
+ "subject": "Western political thought",
+ "title": "Aristotle: the polis, citizenship and constitutions",
+ "summary": "The natural State, distributive justice, six constitutions, polity and revolution.",
+ "intro": "Aristotle (384 to 322 BC) begins from observation. His school is said to have studied 158 constitutions. For him politics is a practical science whose aim is the good life, and the best workable State is one that avoids extremes.",
+ "sections": [
+  {
+   "h": "The State and its purpose",
+   "points": [
+    {
+     "b": "Natural growth",
+     "t": "Household, village, then polis. The State comes into being for life and continues for the good life."
+    },
+    {
+     "b": "Political animal",
+     "t": "Human beings are by nature political because they have speech and a sense of justice. One who lives outside the city is below or above humanity."
+    },
+    {
+     "b": "Teleology",
+     "t": "A thing's nature is its purpose. The polis is prior to the individual as a whole is to its part."
+    },
+    {
+     "b": "Citizen",
+     "t": "One who shares in deliberative and judicial office, ruling and being ruled in turn."
+    }
+   ]
+  },
+  {
+   "h": "Justice and equality",
+   "points": [
+    {
+     "b": "General justice",
+     "t": "Complete virtue in relation to others."
+    },
+    {
+     "b": "Distributive justice",
+     "t": "Offices and honours in proportion to merit and contribution. Equals should be treated equally, unequals unequally."
+    },
+    {
+     "b": "Corrective justice",
+     "t": "Restores balance in dealings, without regard to status."
+    },
+    {
+     "b": "Rule of law",
+     "t": "Law is free from passion, so it is safer than the rule of one man. Equity corrects law where it is too general."
+    }
+   ]
+  },
+  {
+   "h": "Constitutions",
+   "table": {
+    "head": [
+     "Rulers",
+     "For the common good",
+     "For private interest"
+    ],
+    "rows": [
+     [
+      "One",
+      "Kingship",
+      "Tyranny"
+     ],
+     [
+      "Few",
+      "Aristocracy",
+      "Oligarchy"
+     ],
+     [
+      "Many",
+      "Polity",
+      "Democracy"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Polity and revolution",
+   "points": [
+    {
+     "b": "Polity",
+     "t": "A blend of oligarchy and democracy, resting on a large middle class that neither envies nor despises."
+    },
+    {
+     "b": "Wisdom of the many",
+     "t": "Many ordinary people together may judge better than one expert, as at a feast to which all contribute."
+    },
+    {
+     "b": "Causes of revolution",
+     "t": "A feeling of injustice: some want equality, others want superiority. Triggers include insolence, fear, corruption and sudden change of balance."
+    },
+    {
+     "b": "Remedies",
+     "t": "Moderation, respect for law, education in the spirit of the constitution, and no profit from office."
+    }
+   ]
+  },
+  {
+   "h": "Limits",
+   "points": [
+    {
+     "b": "Slavery",
+     "t": "He defends natural slavery without evidence, though he criticises enslavement by mere conquest."
+    },
+    {
+     "b": "Women",
+     "t": "He denies them full deliberative authority."
+    },
+    {
+     "b": "Property",
+     "t": "Private in ownership and generous in use: \"each cares most for his own\"."
+    }
+   ]
+  },
+  {
+   "h": "Scholars' debate",
+   "table": {
+    "head": [
+     "Scholar",
+     "View"
+    ],
+    "rows": [
+     [
+      "Hannah Arendt",
+      "Recovers his difference between household and public life, and politics as action"
+     ],
+     [
+      "Alasdair MacIntyre",
+      "Returns to Aristotelian virtue and shared practice against liberal individualism"
+     ],
+     [
+      "Martha Nussbaum",
+      "Reads him for a social democratic politics of capabilities"
+     ],
+     [
+      "John Rawls",
+      "Uses the \"Aristotelian Principle\": people enjoy exercising developed abilities"
+     ],
+     [
+      "Susan Moller Okin",
+      "His teleology assigns women a function that serves male citizens"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Contemporary relevance",
+   "points": [
+    {
+     "b": "Middle class and stability",
+     "t": "Studies of democracy still link a broad middle class with moderation. Rising inequality makes his warning live."
+    },
+    {
+     "b": "Deliberation",
+     "t": "The wisdom of the many supports deliberative democracy, citizens' juries and gram sabhas."
+    },
+    {
+     "b": "Affirmative action",
+     "t": "Treating unequals unequally supports reasonable classification under Articles 14 to 16, but the standard of \"merit\" must itself be just."
+    },
+    {
+     "b": "Constitutional morality",
+     "t": "Laws last only if citizens are educated in their spirit."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  "For Aristotle democracy is a corrupt form because it means rule by the poor in their own interest. Polity is the good form of rule by many.",
+  "He is called the father of political science for his method, not because he was the first to write on politics.",
+  "Six constitutions is the starting scheme. He later classifies by wealth and by many sub-types."
+ ],
+ "q": {
+  "text": "Aristotle's polity is a theory of stability rather than of justice. Comment.",
+  "marks": 15,
+  "frame": [
+   "Introduction: polity as a mixture resting on the middle class.",
+   "Stability: causes of revolution and remedies.",
+   "Justice: distributive justice, rule for the common good.",
+   "Link: stability comes from a feeling of justice, so the two are not opposed.",
+   "Limits: exclusion of slaves and women. Conclusion with relevance to unequal democracies."
+  ]
+ },
+ "sources": [
+  {
+   "t": "Aristotle, Politics, tr. Ellis (Project Gutenberg)",
+   "u": "https://www.gutenberg.org/ebooks/6762"
+  },
+  {
+   "t": "Stanford Encyclopedia: Aristotle's Political Theory",
+   "u": "https://plato.stanford.edu/entries/aristotle-politics/"
+  }
+ ],
+ "updated": "2026-12-23"
+}

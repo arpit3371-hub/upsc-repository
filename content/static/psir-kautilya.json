@@ -1,0 +1,228 @@
+{
+ "id": "psir-kautilya",
+ "opt": "psir",
+ "topic": "p1a9",
+ "gs": "Paper I",
+ "subject": "Indian political thought",
+ "title": "Kautilya: Arthashastra and the science of statecraft",
+ "summary": "Saptanga, mandala, shadgunya, welfare and realism.",
+ "intro": "The Arthashastra is a manual on how to gain and protect a State. R. Shamasastry published the rediscovered text in 1909 and an English translation in 1915. It treats government as a human work to be done with reason, and is the strongest evidence of a realist tradition in India.",
+ "sections": [
+  {
+   "h": "Text and date",
+   "points": [
+    {
+     "b": "Traditional view",
+     "t": "Written by Kautilya, or Chanakya, minister of Chandragupta Maurya in the fourth century BCE."
+    },
+    {
+     "b": "Modern view",
+     "t": "Thomas Trautmann (1971) found more than one hand through statistical study. Patrick Olivelle dates the surviving text to the early centuries CE with older parts. State the debate, then use the ideas."
+    },
+    {
+     "b": "Structure",
+     "t": "15 books and 180 topics on government, law, foreign policy and war."
+    }
+   ]
+  },
+  {
+   "h": "State and king",
+   "points": [
+    {
+     "b": "Origin",
+     "t": "People suffering matsya nyaya, the law of the fishes, chose Manu as king and gave him a share of produce. The story is told by royal agents, so read it with care."
+    },
+    {
+     "b": "Saptanga",
+     "t": "King, ministers, territory with people, fort, treasury, army and ally. The health of each affects the rest."
+    },
+    {
+     "b": "Danda",
+     "t": "Too harsh terrifies, too mild brings contempt, just punishment wins respect."
+    },
+    {
+     "b": "Ruler's ideal",
+     "t": "\"In the happiness of his subjects lies the king's happiness.\" He must control his senses, follow a strict timetable and be accessible."
+    }
+   ]
+  },
+  {
+   "h": "Economy and administration",
+   "points": [
+    {
+     "b": "Artha first",
+     "t": "Wealth is the root of dharma and pleasure."
+    },
+    {
+     "b": "Active State",
+     "t": "Mines, forests, irrigation, trade rules, standard weights and famine relief."
+    },
+    {
+     "b": "Officials",
+     "t": "Departments under superintendents, secret tests of integrity and transfer of officers. He lists forty ways of embezzlement."
+    },
+    {
+     "b": "Fish in water",
+     "t": "Just as one cannot know when a fish drinks water, one cannot easily know when an official steals."
+    },
+    {
+     "b": "Law",
+     "t": "Four feet: dharma, evidence, custom and royal edict, with the later overriding the earlier."
+    }
+   ]
+  },
+  {
+   "h": "Foreign policy",
+   "points": [
+    {
+     "b": "Mandala",
+     "t": "The immediate neighbour is a likely enemy and the neighbour's neighbour a likely friend. Twelve kings form the circle."
+    },
+    {
+     "b": "Shadgunya",
+     "t": "Peace, war, waiting, preparing to march, seeking shelter and dual policy."
+    },
+    {
+     "b": "Upayas",
+     "t": "Conciliation, gifts, division and force."
+    },
+    {
+     "b": "Three powers",
+     "t": "Counsel ranks above material strength, and material strength above personal energy."
+    },
+    {
+     "b": "Conquest",
+     "t": "The righteous conqueror is content with submission. Conquered people's customs should be respected."
+    }
+   ]
+  },
+  {
+   "h": "Kautilya and Machiavelli",
+   "table": {
+    "head": [
+     "Point",
+     "Kautilya",
+     "Machiavelli"
+    ],
+    "rows": [
+     [
+      "Scope",
+      "Full system of economy, law and diplomacy",
+      "Mainly acquiring and keeping power"
+     ],
+     [
+      "Moral frame",
+      "Duty and welfare within a dharmic order",
+      "Politics freed from Christian ethics"
+     ],
+     [
+      "Form of State",
+      "Kingship",
+      "Prince, but prefers republics in the Discourses"
+     ],
+     [
+      "Shared",
+      "Realism, spies, prudence, distrust",
+      "Same"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Scholars' debate",
+   "table": {
+    "head": [
+     "Scholar",
+     "View"
+    ],
+    "rows": [
+     [
+      "Max Weber",
+      "Truly radical \"Machiavellianism\", beside which The Prince is harmless"
+     ],
+     [
+      "Roger Boesche",
+      "The First Great Political Realist (2002)"
+     ],
+     [
+      "R.P. Kangle",
+      "The aim is protection and welfare, not cruelty for its own sake"
+     ],
+     [
+      "Romila Thapar",
+      "Reads the core as evidence for Mauryan administration, with later additions"
+     ],
+     [
+      "George Modelski",
+      "Mandala as an early model of an international system (1964)"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Evaluation",
+   "points": [
+    {
+     "b": "Strength",
+     "t": "Links economy, administration and foreign policy, and asks for a disciplined ruler."
+    },
+    {
+     "b": "Weakness",
+     "t": "Heavy surveillance, unequal punishments by varna and little room for the citizen."
+    }
+   ]
+  },
+  {
+   "h": "Contemporary relevance",
+   "points": [
+    {
+     "b": "Neighbourhood policy",
+     "t": "Mandala helps explain rivalry among neighbours, but geography is not fate: trade and institutions can change it."
+    },
+    {
+     "b": "Comprehensive power",
+     "t": "Treasury before army is an early form of comprehensive national power."
+    },
+    {
+     "b": "Strategic autonomy",
+     "t": "Dual policy, peace with one and competition with another, resembles multi-alignment."
+    },
+    {
+     "b": "Anti-corruption",
+     "t": "Audit, rotation and informers remain standard tools."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  "\"Indian Machiavelli\" is a poor label. Kautilya is wider in scope and, by the traditional date, far earlier.",
+  "Welfare in the text is a duty of rule and also a source of power. Do not call it a modern welfare State.",
+  "Dvaidhibhava means peace with one and war with another at the same time, not simple duplicity."
+ ],
+ "q": {
+  "text": "Kautilya's State is a welfare State built on realist foundations. Critically examine.",
+  "marks": 20,
+  "frame": [
+   "Introduction: text, date debate and aim.",
+   "Realism: danda, spies, mandala, artha first.",
+   "Welfare: king's happiness, famine relief, regulation, care of the helpless.",
+   "Critique: surveillance, varna, no rights.",
+   "Compare Machiavelli and Weber's comment. Conclusion with present relevance."
+  ]
+ },
+ "sources": [
+  {
+   "t": "Patrick Olivelle, King, Governance, and Law in Ancient India, 2013",
+   "u": ""
+  },
+  {
+   "t": "R.P. Kangle, The Kautiliya Arthashastra",
+   "u": ""
+  },
+  {
+   "t": "Roger Boesche, article in The Journal of Military History, 2003",
+   "u": "https://muse.jhu.edu/article/40432"
+  }
+ ],
+ "updated": "2026-12-23"
+}

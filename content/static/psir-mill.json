@@ -1,0 +1,175 @@
+{
+ "id": "psir-mill",
+ "opt": "psir",
+ "topic": "p1a10",
+ "gs": "Paper I",
+ "subject": "Western political thought",
+ "title": "J.S. Mill: liberty, representation and equality of women",
+ "summary": "The harm principle, higher pleasures, plural voting and the colonial limit.",
+ "intro": "John Stuart Mill (1806 to 1873) inherited Bentham's utilitarianism and changed it from within. He values liberty because human beings are \"progressive\". On Liberty (1859), Considerations on Representative Government (1861), Utilitarianism (1861 to 1863) and The Subjection of Women (1869) form one project: the growth of individuals.",
+ "sections": [
+  {
+   "h": "Utility revised",
+   "points": [
+    {
+     "b": "Quality",
+     "t": "Pleasures differ in kind: \"better to be Socrates dissatisfied than a fool satisfied\"."
+    },
+    {
+     "b": "Utility in the largest sense",
+     "t": "Based on the permanent interests of man as a progressive being."
+    }
+   ]
+  },
+  {
+   "h": "Liberty",
+   "points": [
+    {
+     "b": "Harm principle",
+     "t": "\"The sole end for which mankind are warranted, individually or collectively, in interfering with the liberty of action of any of their number, is self-protection.\""
+    },
+    {
+     "b": "Speech",
+     "t": "A silenced opinion may be true, may hold part of the truth, or may keep the accepted truth alive by challenging it."
+    },
+    {
+     "b": "Individuality",
+     "t": "Experiments in living help both persons and society. Custom can be a despot."
+    },
+    {
+     "b": "Tyranny of the majority",
+     "t": "Social pressure can be worse than law. He learned this from Tocqueville."
+    },
+    {
+     "b": "Limit",
+     "t": "The principle is not applied to children or to what he calls \"backward states of society\"."
+    }
+   ]
+  },
+  {
+   "h": "Government and equality",
+   "points": [
+    {
+     "b": "Representative government",
+     "t": "The best form because it develops the active character of citizens."
+    },
+    {
+     "b": "Tensions",
+     "t": "He wants participation and also competence: plural votes for the educated, open ballot, proportional representation, skilled commission to draft laws."
+    },
+    {
+     "b": "Women",
+     "t": "\"The legal subordination of one sex to the other is wrong in itself.\" He argues for equality in marriage, work and the vote."
+    },
+    {
+     "b": "Economy",
+     "t": "Later editions of the Principles of Political Economy favour workers' cooperatives and limits on inheritance."
+    }
+   ]
+  },
+  {
+   "h": "Scholars' debate",
+   "table": {
+    "head": [
+     "Scholar",
+     "Reading"
+    ],
+    "rows": [
+     [
+      "Ernest Barker",
+      "\"The prophet of an empty liberty and an abstract individual\""
+     ],
+     [
+      "Isaiah Berlin",
+      "Defender of negative liberty and variety, in spite of his utilitarian language"
+     ],
+     [
+      "C.L. Ten and John Gray",
+      "Differ on whether liberty can really be derived from utility"
+     ],
+     [
+      "James Fitzjames Stephen",
+      "Morality and society need more restraint than Mill allows (1873)"
+     ],
+     [
+      "Bhikhu Parekh and Uday Mehta",
+      "His liberalism carries a colonial ranking of peoples"
+     ],
+     [
+      "Carole Pateman",
+      "Values his educative theory of participation"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Evaluation",
+   "points": [
+    {
+     "b": "Self-regarding acts",
+     "t": "The line between acts that affect oneself and others is hard to draw. Mill's reply: harm to interests that ought to count as rights, not mere dislike."
+    },
+    {
+     "b": "Empty liberty?",
+     "t": "The charge ignores his stress on education, cooperatives and women's equality."
+    },
+    {
+     "b": "Reluctant democrat",
+     "t": "Fair to a degree: he trusts democracy only with education and checks."
+    }
+   ]
+  },
+  {
+   "h": "Contemporary relevance",
+   "points": [
+    {
+     "b": "Free speech",
+     "t": "Hate speech and online falsehood test the harm principle. Mill allows punishing words that incite a mob, but not opinions merely because they offend."
+    },
+    {
+     "b": "India",
+     "t": "Shreya Singhal (2015) separated discussion and advocacy from incitement, a line close to Mill. Navtej Johar (2018) protected private choice against social morality."
+    },
+    {
+     "b": "Paternalism",
+     "t": "Laws on helmets, alcohol, online gaming and drugs raise his question about protecting people from themselves."
+    },
+    {
+     "b": "Representation",
+     "t": "The low share of women in legislatures keeps The Subjection of Women current."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  "The harm principle covers society's pressure as well as State law.",
+  "He is not a simple negative liberal. Self-development gives his liberty a positive content.",
+  "Mention the colonial exception. It is the most common omission."
+ ],
+ "q": {
+  "text": "\"Mill was the prophet of an empty liberty and an abstract individual.\" Critically examine.",
+  "marks": 15,
+  "frame": [
+   "Introduction: Barker's charge.",
+   "Support: self-regarding acts, laissez-faire presumption.",
+   "Reply: individuality, education, cooperatives, women's equality, participation.",
+   "Further limits: plural voting and empire.",
+   "Conclusion: liberty with a purpose, not fully extended to all."
+  ]
+ },
+ "sources": [
+  {
+   "t": "Mill, On Liberty (Project Gutenberg)",
+   "u": "https://www.gutenberg.org/ebooks/34901"
+  },
+  {
+   "t": "Mill, The Subjection of Women (Project Gutenberg)",
+   "u": "https://www.gutenberg.org/ebooks/27083"
+  },
+  {
+   "t": "Stanford Encyclopedia: Mill's Moral and Political Philosophy",
+   "u": "https://plato.stanford.edu/entries/mill-moral-political/"
+  }
+ ],
+ "updated": "2026-12-23"
+}

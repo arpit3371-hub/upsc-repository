@@ -1,0 +1,206 @@
+{
+ "id": "psir-arendt",
+ "opt": "psir",
+ "topic": "p1a10",
+ "gs": "Paper I",
+ "subject": "Western political thought",
+ "title": "Hannah Arendt: action, power and totalitarianism",
+ "summary": "Vita activa, public space, power against violence, and the banality of evil.",
+ "intro": "Hannah Arendt (1906 to 1975), a German Jewish thinker, escaped the Nazis and lived for years without a State. Her work asks what totalitarianism destroyed and how a shared public world can be recovered.",
+ "sections": [
+  {
+   "h": "Totalitarianism",
+   "points": [
+    {
+     "b": "Work",
+     "t": "The Origins of Totalitarianism (1951) studies antisemitism, imperialism and the Nazi and Stalinist systems."
+    },
+    {
+     "b": "New form",
+     "t": "Not ordinary tyranny. It rests on ideology and terror, isolates people and tries to remove spontaneity."
+    },
+    {
+     "b": "Ground",
+     "t": "Loneliness, superfluous masses and the decline of the nation-state."
+    },
+    {
+     "b": "Right to have rights",
+     "t": "Stateless people lose the very place where rights count. Human rights without membership prove weak."
+    }
+   ]
+  },
+  {
+   "h": "The Human Condition, 1958",
+   "table": {
+    "head": [
+     "Activity",
+     "Meaning",
+     "Condition"
+    ],
+    "rows": [
+     [
+      "Labour",
+      "Meets endless biological needs",
+      "Life"
+     ],
+     [
+      "Work",
+      "Makes a durable world of things",
+      "Worldliness"
+     ],
+     [
+      "Action",
+      "Speech and deeds among equals",
+      "Plurality"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Politics, freedom and power",
+   "points": [
+    {
+     "b": "Public realm",
+     "t": "A space of appearance where equals speak and act. The private is for necessity."
+    },
+    {
+     "b": "Rise of the social",
+     "t": "Housekeeping concerns enter politics; administration replaces action."
+    },
+    {
+     "b": "Natality",
+     "t": "Each birth is a new beginning, so human beings can start something new."
+    },
+    {
+     "b": "Freedom",
+     "t": "Found in acting with others, not in withdrawal from politics."
+    },
+    {
+     "b": "Power",
+     "t": "The human ability to act in concert. It belongs to a group and lasts while the group stays together."
+    },
+    {
+     "b": "Violence",
+     "t": "Instrumental. It can destroy power but never create it."
+    },
+    {
+     "b": "Promise and forgiveness",
+     "t": "Give stability to action, whose results cannot be predicted."
+    },
+    {
+     "b": "Councils",
+     "t": "On Revolution (1963) admires town meetings and workers' councils more than party rule."
+    }
+   ]
+  },
+  {
+   "h": "Eichmann and judgment",
+   "points": [
+    {
+     "b": "Banality of evil",
+     "t": "Eichmann in Jerusalem (1963) saw not a demon but a man who had stopped thinking."
+    },
+    {
+     "b": "Civil disobedience",
+     "t": "A collective, public act of citizens (Crises of the Republic, 1972)."
+    }
+   ]
+  },
+  {
+   "h": "Scholars' debate",
+   "table": {
+    "head": [
+     "Scholar",
+     "View"
+    ],
+    "rows": [
+     [
+      "Margaret Canovan",
+      "Her thought must be read from the experience of totalitarianism; she renews republicanism"
+     ],
+     [
+      "Jürgen Habermas",
+      "Takes up communicative power but finds the split between social and political too rigid"
+     ],
+     [
+      "Seyla Benhabib",
+      "A \"reluctant modernist\", useful for a feminist public sphere if revised"
+     ],
+     [
+      "Hanna Pitkin",
+      "Questions her fear of \"the social\": what do citizens talk about if not justice?"
+     ],
+     [
+      "Bettina Stangneth",
+      "New sources show Eichmann was a committed Nazi, which weakens her example, though not the general idea"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Evaluation",
+   "points": [
+    {
+     "b": "Strength",
+     "t": "Restores dignity to politics as speech, plurality and beginning."
+    },
+    {
+     "b": "Weakness",
+     "t": "Idealises the Greek polis, which depended on slaves and women's work, and leaves poverty outside politics."
+    }
+   ]
+  },
+  {
+   "h": "Contemporary relevance",
+   "points": [
+    {
+     "b": "Refugees",
+     "t": "Statelessness of the Rohingya and others shows the force of the right to have rights."
+    },
+    {
+     "b": "Post-truth",
+     "t": "\"Truth and Politics\" (1967) warns that when facts are treated as opinions, the common world breaks."
+    },
+    {
+     "b": "Protest",
+     "t": "Peaceful movements show power without office. The State's use of force may show loss of power."
+    },
+    {
+     "b": "Bureaucracy and AI",
+     "t": "Thoughtless obedience to systems renews the question of personal responsibility."
+    },
+    {
+     "b": "India",
+     "t": "Gandhi's satyagraha is a strong case of power as action in concert. In On Violence she notes that it would have met a different end against Hitler or Stalin."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  "Labour is not work. Labour leaves nothing lasting; work makes a world.",
+  "Banality of evil does not excuse Eichmann. She supported his punishment.",
+  "For Arendt authority, power, force, strength and violence are five different things."
+ ],
+ "q": {
+  "text": "Power and violence are opposites for Arendt. Explain and assess.",
+  "marks": 15,
+  "frame": [
+   "Introduction: contrast with Weber's view of the State as holder of legitimate violence.",
+   "Power as concert, violence as instrument.",
+   "Examples: satyagraha, the revolutions of 1989.",
+   "Criticism: structural power (Lukes, Foucault), unclear in practice.",
+   "Conclusion: a test of legitimacy for present democracies."
+  ]
+ },
+ "sources": [
+  {
+   "t": "Stanford Encyclopedia: Hannah Arendt",
+   "u": "https://plato.stanford.edu/entries/arendt/"
+  },
+  {
+   "t": "Hannah Arendt, The Human Condition, 1958; On Violence, 1970",
+   "u": ""
+  }
+ ],
+ "updated": "2026-12-23"
+}

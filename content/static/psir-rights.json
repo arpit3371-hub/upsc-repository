@@ -1,0 +1,207 @@
+{
+ "id": "psir-rights",
+ "opt": "psir",
+ "topic": "p1a5",
+ "gs": "Paper I",
+ "subject": "Political theory",
+ "title": "Rights: theories, kinds and human rights",
+ "summary": "Hohfeld, natural and legal rights, three generations, and the relativism debate.",
+ "intro": "A right is a justified claim that places a duty on others. Rights protect what is important in a person from the pressure of power and numbers. Theories differ on where they come from.",
+ "sections": [
+  {
+   "h": "What a right is",
+   "points": [
+    {
+     "b": "Hohfeld",
+     "t": "Four relations: claim, liberty, power and immunity. A claim-right always has someone else's duty on the other side."
+    },
+    {
+     "b": "Function",
+     "t": "Will theory (H.L.A. Hart): rights protect choice. Interest theory (Raz, MacCormick): rights protect interests."
+    },
+    {
+     "b": "Weight",
+     "t": "Dworkin: rights are trumps over general welfare. Nozick: rights are side constraints on what others may do."
+    }
+   ]
+  },
+  {
+   "h": "Theories",
+   "table": {
+    "head": [
+     "Theory",
+     "Source of rights",
+     "Names",
+     "Criticism"
+    ],
+    "rows": [
+     [
+      "Natural",
+      "Nature, God or reason",
+      "Locke, Paine",
+      "Bentham: \"nonsense upon stilts\""
+     ],
+     [
+      "Legal",
+      "State and law",
+      "Bentham, Austin",
+      "Unjust law gives no protection"
+     ],
+     [
+      "Historical",
+      "Custom and tradition",
+      "Burke",
+      "Custom may oppress"
+     ],
+     [
+      "Idealist",
+      "Conditions for moral growth",
+      "T.H. Green",
+      "May give too much to the State"
+     ],
+     [
+      "Social welfare",
+      "Social utility",
+      "Laski",
+      "Individual may be sacrificed"
+     ],
+     [
+      "Marxist",
+      "Class relations",
+      "Marx, On the Jewish Question",
+      "Undervalues civil liberty"
+     ],
+     [
+      "Feminist",
+      "Personal is political",
+      "Okin, Pateman",
+      "Rights language may miss structure"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Kinds of rights",
+   "points": [
+    {
+     "b": "Civil and political",
+     "t": "Life, speech, vote, fair trial."
+    },
+    {
+     "b": "Social and economic",
+     "t": "Work, health, education, social security."
+    },
+    {
+     "b": "Collective",
+     "t": "Culture, development, clean environment, self-determination."
+    },
+    {
+     "b": "Three generations",
+     "t": "Karel Vasak linked them with liberty, equality and fraternity. The idea is useful, but it should not suggest a ranking."
+    },
+    {
+     "b": "Group rights",
+     "t": "Kymlicka: self-government, special representation and polyethnic rights can support individual freedom, if groups do not oppress their own members."
+    }
+   ]
+  },
+  {
+   "h": "Human rights",
+   "points": [
+    {
+     "b": "Universal Declaration, 10 December 1948",
+     "t": "Followed by the two Covenants of 1966. All rights are called universal, indivisible and interdependent (Vienna, 1993)."
+    },
+    {
+     "b": "Grounds",
+     "t": "James Griffin: personhood. Charles Beitz: a practice that regulates how States treat people. Donnelly: a modern reply to modern threats."
+    },
+    {
+     "b": "Relativist critique",
+     "t": "\"Asian values\" and the charge of Western origin."
+    },
+    {
+     "b": "Reply",
+     "t": "Amartya Sen finds arguments for tolerance and freedom in many traditions, including Ashoka and Akbar. Hansa Mehta helped change \"all men\" to \"all human beings\" in the Declaration."
+    },
+    {
+     "b": "Makau Mutua",
+     "t": "Criticises the picture of savages, victims and saviours."
+    },
+    {
+     "b": "Arendt",
+     "t": "Those without a State lose the right to have rights."
+    }
+   ]
+  },
+  {
+   "h": "In India",
+   "points": [
+    {
+     "b": "Part III and Part IV",
+     "t": "Fundamental Rights are justiciable. Many social rights came through Article 21, such as education, food and livelihood."
+    },
+    {
+     "b": "Expansion",
+     "t": "Maneka Gandhi (1978), Puttaswamy (2017), Navtej Johar (2018)."
+    },
+    {
+     "b": "Climate",
+     "t": "M.K. Ranjitsinh (2024) recognised a right against the adverse effects of climate change."
+    },
+    {
+     "b": "Upendra Baxi",
+     "t": "\"Taking suffering seriously\": public interest litigation as a tool of the poor."
+    },
+    {
+     "b": "NHRC",
+     "t": "Advisory powers and limited reach over the armed forces weaken protection."
+    }
+   ]
+  },
+  {
+   "h": "Contemporary relevance",
+   "points": [
+    {
+     "b": "Privacy and data",
+     "t": "The Digital Personal Data Protection Act, 2023 gives rights, with wide exemptions for the State."
+    },
+    {
+     "b": "Refugees",
+     "t": "India is not a party to the 1951 Convention. Protection depends on policy and Article 21."
+    },
+    {
+     "b": "Selective use",
+     "t": "Powerful States apply human rights unevenly, which hurts the idea but does not disprove it."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  "Every right does not have the same kind of duty behind it. Use Hohfeld.",
+  "Do not present Marx as an enemy of all rights. He criticises rights that protect only the egoistic owner.",
+  "Universality is about the claim, not about where the text was first written."
+ ],
+ "q": {
+  "text": "Are human rights universal or culturally relative? Give reasons.",
+  "marks": 15,
+  "frame": [
+   "Introduction: 1948 Declaration.",
+   "Relativist case: Asian values, Mutua.",
+   "Universal case: Sen, Donnelly, Hansa Mehta's role.",
+   "Middle path: overlapping agreement on core rights, local forms of practice.",
+   "Indian example: Article 21. Conclusion."
+  ]
+ },
+ "sources": [
+  {
+   "t": "Stanford Encyclopedia: Rights",
+   "u": "https://plato.stanford.edu/entries/rights/"
+  },
+  {
+   "t": "Stanford Encyclopedia: Human Rights",
+   "u": "https://plato.stanford.edu/entries/rights-human/"
+  }
+ ],
+ "updated": "2026-12-23"
+}

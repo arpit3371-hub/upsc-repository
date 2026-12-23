@@ -1,0 +1,170 @@
+{
+ "id": "psir-machiavelli",
+ "opt": "psir",
+ "topic": "p1a10",
+ "gs": "Paper I",
+ "subject": "Western political thought",
+ "title": "Machiavelli: power, virtù and the republic",
+ "summary": "The autonomy of politics, The Prince and the Discourses, and competing readings.",
+ "intro": "Niccolò Machiavelli (1469 to 1527) served the Florentine republic, lost office when the Medici returned in 1512, and wrote The Prince in 1513. Italy was divided and invaded. He asks how States are won, kept and made free, and looks at how people do live, not how they ought to.",
+ "sections": [
+  {
+   "h": "Core ideas",
+   "points": [
+    {
+     "b": "Autonomy of politics",
+     "t": "Political action has its own standards. Private virtue in a ruler may ruin the State."
+    },
+    {
+     "b": "Human nature",
+     "t": "People are generally ungrateful, fickle and eager for gain, so a ruler must not depend on love alone."
+    },
+    {
+     "b": "Virtù",
+     "t": "Energy, skill, courage and adaptability. It is not Christian virtue."
+    },
+    {
+     "b": "Fortuna",
+     "t": "Fortune governs about half of our actions and leaves the rest to us. She is like a river: build banks in quiet times."
+    },
+    {
+     "b": "Lion and fox",
+     "t": "Force to frighten wolves, cunning to see traps."
+    },
+    {
+     "b": "Fear and love",
+     "t": "It is safer to be feared than loved if one must choose, but hatred must be avoided. \"The best possible fortress is not to be hated by the people.\""
+    },
+    {
+     "b": "Own arms",
+     "t": "Good laws need good arms. Mercenaries are useless and dangerous."
+    },
+    {
+     "b": "Religion",
+     "t": "Judged by its civic use. He praises Roman religion for producing discipline."
+    }
+   ]
+  },
+  {
+   "h": "The republican Machiavelli",
+   "points": [
+    {
+     "b": "Discourses on Livy",
+     "t": "Republics are greater and more lasting than princedoms because the common good is pursued there."
+    },
+    {
+     "b": "Conflict",
+     "t": "Quarrels between nobles and people in Rome produced laws that favoured liberty."
+    },
+    {
+     "b": "Corruption",
+     "t": "Liberty dies when citizens lose public spirit. Institutions and founders must renew it."
+    }
+   ]
+  },
+  {
+   "h": "Scholars' debate",
+   "table": {
+    "head": [
+     "Scholar",
+     "Reading"
+    ],
+    "rows": [
+     [
+      "Leo Strauss",
+      "A \"teacher of evil\" who broke with classical and Christian morality"
+     ],
+     [
+      "Jean-Jacques Rousseau",
+      "A republican who exposed princes to the people"
+     ],
+     [
+      "Benedetto Croce",
+      "Discovered that politics has its own logic, and knew the pain of it"
+     ],
+     [
+      "Isaiah Berlin",
+      "Showed two moralities, pagan and Christian, that cannot be combined"
+     ],
+     [
+      "Quentin Skinner",
+      "A theorist of republican liberty as freedom from dependence"
+     ],
+     [
+      "Antonio Gramsci",
+      "The \"modern prince\" is now the party that forms a collective will"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Evaluation",
+   "points": [
+    {
+     "b": "Not simply immoral",
+     "t": "Cruelty is justified only if brief and useful to the State. He condemns Agathocles as lacking glory."
+    },
+    {
+     "b": "Weakness",
+     "t": "He has little theory of institutions of justice, underrates economic forces and generalises about human nature from a time of crisis."
+    },
+    {
+     "b": "Child of his times",
+     "t": "True of his examples. His question about means and ends goes beyond them."
+    }
+   ]
+  },
+  {
+   "h": "Contemporary relevance",
+   "points": [
+    {
+     "b": "Dirty hands",
+     "t": "Michael Walzer's problem of 1973: can a good leader do wrong for the public good, and how should they answer for it?"
+    },
+    {
+     "b": "Realism",
+     "t": "Morgenthau and later realists share his separation of political and private ethics."
+    },
+    {
+     "b": "Image politics",
+     "t": "\"Everyone sees what you appear to be\": a line for the age of political branding."
+    },
+    {
+     "b": "India",
+     "t": "Compare Kautilya, who works within a wider science of government and duty, and Gandhi, who rejects any separation of means from ends."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  "\"The end justifies the means\" is not a sentence in Machiavelli. The Prince 18 speaks of judging by results. Discourses I.9 says a good end will excuse the deed.",
+  "Do not read only The Prince. The Discourses is needed for any balanced answer.",
+  "Virtù is not virtue."
+ ],
+ "q": {
+  "text": "Machiavelli separated politics from ethics, but he did not separate it from the public good. Examine.",
+  "marks": 15,
+  "frame": [
+   "Introduction: Italy's crisis and his two books.",
+   "Separation: Prince 15 to 18, lion and fox, reputation.",
+   "Public good: Discourses, liberty, condemnation of Agathocles.",
+   "Readings: Strauss against Skinner and Berlin.",
+   "Conclusion: a politics of responsibility, with real dangers when no institution checks the ruler."
+  ]
+ },
+ "sources": [
+  {
+   "t": "Machiavelli, The Prince, tr. Marriott (Project Gutenberg)",
+   "u": "https://www.gutenberg.org/ebooks/1232"
+  },
+  {
+   "t": "Machiavelli, Discourses on Livy, tr. Thomson (Project Gutenberg)",
+   "u": "https://www.gutenberg.org/ebooks/10827"
+  },
+  {
+   "t": "Stanford Encyclopedia: Niccolò Machiavelli",
+   "u": "https://plato.stanford.edu/entries/machiavelli/"
+  }
+ ],
+ "updated": "2026-12-23"
+}

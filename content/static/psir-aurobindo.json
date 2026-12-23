@@ -1,0 +1,215 @@
+{
+ "id": "psir-aurobindo",
+ "opt": "psir",
+ "topic": "p1a9",
+ "gs": "Paper I",
+ "subject": "Indian political thought",
+ "title": "Sri Aurobindo: swaraj, spiritual nationalism and human unity",
+ "summary": "Passive resistance, cultural nationalism, and the ideal of a world union.",
+ "intro": "Aurobindo Ghose (1872 to 1950) was educated in England, returned in 1893 and became a leading voice of the Extremists in Bengal. After his acquittal in the Alipore case he moved to Pondicherry in 1910. His thought goes from national freedom to the spiritual unity of humankind.",
+ "sections": [
+  {
+   "h": "Critique of the Moderates",
+   "points": [
+    {
+     "b": "New Lamps for Old, 1893-94",
+     "t": "The Congress spoke for a small middle class, asked for favours and copied England without understanding it."
+    },
+    {
+     "b": "Bande Mataram",
+     "t": "The paper made complete independence an open demand."
+    }
+   ]
+  },
+  {
+   "h": "Nationalism",
+   "points": [
+    {
+     "b": "Spiritual idea",
+     "t": "\"Nationalism is not a mere political programme; nationalism is a religion that has come from God\" (1908)."
+    },
+    {
+     "b": "Mother",
+     "t": "The nation is a living shakti made of the powers of all its people, not a piece of land."
+    },
+    {
+     "b": "Uttarpara speech, 30 May 1909",
+     "t": "Links nationalism with Sanatana Dharma, understood as eternal and wide."
+    },
+    {
+     "b": "Purpose",
+     "t": "India must be free so that it can give its spiritual knowledge to the world. Swaraj is a condition, not the final end."
+    },
+    {
+     "b": "Renaissance",
+     "t": "Recover the old spirit, give it new forms and deal with modern problems. Not imitation and not mere revival."
+    }
+   ]
+  },
+  {
+   "h": "Method",
+   "points": [
+    {
+     "b": "Doctrine of Passive Resistance, 1907",
+     "t": "Organised refusal: boycott of foreign goods, official schools, courts and administration, with national alternatives."
+    },
+    {
+     "b": "Violence",
+     "t": "The choice depends on circumstances. He does not reject force in principle, unlike Gandhi."
+    }
+   ]
+  },
+  {
+   "h": "Freedom, State and humanity",
+   "points": [
+    {
+     "b": "Freedom",
+     "t": "Spiritual freedom is the root; social and political freedom are its outer forms."
+    },
+    {
+     "b": "State",
+     "t": "A machine and a convenience. It becomes harmful when it swallows the individual and natural groups."
+    },
+    {
+     "b": "Democracy and socialism",
+     "t": "Democracy without fraternity leads to competition, and State socialism to a new machine."
+    },
+    {
+     "b": "Human unity",
+     "t": "The Ideal of Human Unity prefers a free world union of free nations to a uniform world State, resting on a \"religion of humanity\"."
+    },
+    {
+     "b": "Evolution",
+     "t": "Human beings are transitional. Spiritual change must support political change."
+    }
+   ]
+  },
+  {
+   "h": "Compared",
+   "table": {
+    "head": [
+     "Point",
+     "Aurobindo",
+     "Gandhi",
+     "Tagore"
+    ],
+    "rows": [
+     [
+      "Nation",
+      "Spiritual power",
+      "Moral community of villages",
+      "Danger of a machine"
+     ],
+     [
+      "Method",
+      "Passive resistance, force possible",
+      "Non-violence as creed",
+      "Creative education"
+     ],
+     [
+      "Final aim",
+      "Spiritual evolution",
+      "Swaraj and sarvodaya",
+      "Universal humanity"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Scholars' debate",
+   "table": {
+    "head": [
+     "Scholar",
+     "View"
+    ],
+    "rows": [
+     [
+      "Karan Singh",
+      "Prophet of Indian Nationalism: gave the movement a spiritual base and the goal of full freedom"
+     ],
+     [
+      "V.P. Varma",
+      "Joined Vedanta with modern political ideas"
+     ],
+     [
+      "Peter Heehs",
+      "Warns against both worship and simple charges of communalism; read him in context"
+     ],
+     [
+      "Sumit Sarkar",
+      "Religious symbols in Swadeshi politics made it harder to draw in Muslims and peasants"
+     ],
+     [
+      "Ashis Nandy",
+      "The Intimate Enemy: a response to colonial wounds of the self"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Evaluation",
+   "points": [
+    {
+     "b": "Strength",
+     "t": "Early and clear demand for independence, a theory of boycott that came before Gandhi, and a nationalism that looks beyond the nation."
+    },
+    {
+     "b": "Weakness",
+     "t": "Hindu idiom in a plural country, unclear steps from inner change to institutions, and early exit from politics."
+    }
+   ]
+  },
+  {
+   "h": "Contemporary relevance",
+   "points": [
+    {
+     "b": "Cultural nationalism",
+     "t": "His view can support pride without hostility, if read with his universalism. Selective use for exclusion misses this."
+    },
+    {
+     "b": "World order",
+     "t": "A union that keeps diversity speaks to debates on the EU, UN reform and a plural global order."
+    },
+    {
+     "b": "Education",
+     "t": "Integral education influences ideas of holistic learning in Indian policy."
+    },
+    {
+     "b": "Auroville",
+     "t": "Begun in 1968 by the Mother as an experiment in human unity."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  "His nationalism is not simply Hindu nationalism. Show the wide meaning he gives Sanatana Dharma, and also the criticism.",
+  "Passive resistance in Aurobindo is a political tactic. Satyagraha in Gandhi is a moral principle.",
+  "Do not stop at 1910. The later works are needed for freedom and human unity."
+ ],
+ "q": {
+  "text": "For Sri Aurobindo swaraj was the beginning and not the end of nationalism. Explain.",
+  "marks": 15,
+  "frame": [
+   "Introduction: from New Lamps for Old to Pondicherry.",
+   "Swaraj as complete independence and its method.",
+   "Swaraj as a condition for India's mission.",
+   "Beyond the nation: world union, religion of humanity.",
+   "Critique: idiom and practicality. Conclusion: relevance for an open nationalism."
+  ]
+ },
+ "sources": [
+  {
+   "t": "Sri Aurobindo, Bande Mataram; The Human Cycle; The Ideal of Human Unity",
+   "u": ""
+  },
+  {
+   "t": "Uttarpara Speech",
+   "u": "https://www.motherandsriaurobindo.in/Sri-Aurobindo/books/uttarpara-speech/"
+  },
+  {
+   "t": "Peter Heehs, The Lives of Sri Aurobindo, 2008",
+   "u": ""
+  }
+ ],
+ "updated": "2026-12-23"
+}

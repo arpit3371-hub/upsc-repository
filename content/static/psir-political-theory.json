@@ -1,0 +1,187 @@
+{
+ "id": "psir-political-theory",
+ "opt": "psir",
+ "topic": "p1a1",
+ "gs": "Paper I",
+ "subject": "Political theory",
+ "title": "Political theory: meaning and approaches",
+ "summary": "Normative and empirical theory, the decline debate, and seven approaches compared.",
+ "intro": "Political theory asks two kinds of question: how does political life work, and how should it work? Its history is an argument over whether these two can be separated.",
+ "sections": [
+  {
+   "h": "Meaning",
+   "points": [
+    {
+     "b": "Political theory",
+     "t": "Systematic thinking about the State, power, freedom, justice and obligation."
+    },
+    {
+     "b": "Three tasks",
+     "t": "Describe, explain and evaluate. A theory that only describes cannot guide; one that only prescribes may ignore facts."
+    },
+    {
+     "b": "Theory, philosophy, science, ideology",
+     "t": "Philosophy seeks first principles, science seeks tested regularities, ideology seeks action. Political theory draws on all three but must stay open to criticism."
+    }
+   ]
+  },
+  {
+   "h": "Approaches",
+   "table": {
+    "head": [
+     "Approach",
+     "Main idea",
+     "Names",
+     "Limit"
+    ],
+    "rows": [
+     [
+      "Normative",
+      "What ought to be",
+      "Plato, Rawls",
+      "Hard to test"
+     ],
+     [
+      "Historical",
+      "Ideas grow in time",
+      "George Sabine",
+      "Past may crowd out the present"
+     ],
+     [
+      "Institutional",
+      "Constitutions and formal bodies",
+      "Bryce, Dicey",
+      "Neglects behaviour"
+     ],
+     [
+      "Behavioural",
+      "Observable conduct, method and data",
+      "Merriam, Easton, Dahl",
+      "Avoids big questions"
+     ],
+     [
+      "Post-behavioural",
+      "Relevance and action",
+      "Easton, 1969",
+      "Can lose rigour"
+     ],
+     [
+      "Marxist",
+      "Class and material life",
+      "Marx, Gramsci",
+      "Risk of reduction"
+     ],
+     [
+      "Feminist and postcolonial",
+      "Whose experience counts?",
+      "Okin, Pateman, Chatterjee",
+      "Internal differences"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Decline and revival",
+   "points": [
+    {
+     "b": "Decline thesis",
+     "t": "David Easton blamed living off old ideas. Alfred Cobban saw loss of direction. Peter Laslett wrote in 1956 that \"for the moment, anyway, political philosophy is dead\"."
+    },
+    {
+     "b": "Causes",
+     "t": "Logical positivism, behaviouralism, and the belief that ideology had ended (Daniel Bell)."
+    },
+    {
+     "b": "Reply",
+     "t": "Isaiah Berlin: as long as people disagree about ends, political theory cannot die."
+    },
+    {
+     "b": "Revival",
+     "t": "Strauss, Oakeshott, Arendt and Voegelin kept it alive. Rawls (1971) brought normative theory back to the centre."
+    }
+   ]
+  },
+  {
+   "h": "Reading texts",
+   "points": [
+    {
+     "b": "Textual",
+     "t": "Strauss: great books speak to permanent questions."
+    },
+    {
+     "b": "Contextual",
+     "t": "Quentin Skinner and the Cambridge School: ask what the author was doing in that setting."
+    },
+    {
+     "b": "Conceptual",
+     "t": "W.B. Gallie: terms such as democracy are \"essentially contested\"."
+    }
+   ]
+  },
+  {
+   "h": "Theory from India",
+   "points": [
+    {
+     "b": "Swaraj in ideas",
+     "t": "K.C. Bhattacharya called for freedom from borrowed categories."
+    },
+    {
+     "b": "Bhikhu Parekh",
+     "t": "Asked why independent India produced little original political theory, and urged work on its own experience."
+    },
+    {
+     "b": "Comparative political theory",
+     "t": "Fred Dallmayr and others bring Indian, Islamic and Confucian ideas into a common conversation."
+    }
+   ]
+  },
+  {
+   "h": "Contemporary relevance",
+   "points": [
+    {
+     "b": "Artificial intelligence",
+     "t": "Who is responsible for a machine's decision? Facts alone cannot answer."
+    },
+    {
+     "b": "Climate",
+     "t": "Duties to future generations need normative theory."
+    },
+    {
+     "b": "Data and democracy",
+     "t": "Big data brings behavioural methods back, along with the old question: relevance for what?"
+    }
+   ]
+  }
+ ],
+ "traps": [
+  "Behaviouralism is about method. Behaviourism is a school of psychology.",
+  "Post-behaviouralism did not reject science. It asked for relevance as well.",
+  "Give an example for each approach instead of only a definition."
+ ],
+ "q": {
+  "text": "Is political theory still relevant in an age of empirical political science?",
+  "marks": 15,
+  "frame": [
+   "Introduction: \"is\" and \"ought\".",
+   "Decline thesis: Easton, Cobban, Laslett.",
+   "Revival: Berlin's defence, Rawls and after.",
+   "New questions: climate, AI, global justice.",
+   "Conclusion: facts without values are blind, values without facts are empty."
+  ]
+ },
+ "sources": [
+  {
+   "t": "Stanford Encyclopedia: Leo Strauss",
+   "u": "https://plato.stanford.edu/entries/strauss-leo/"
+  },
+  {
+   "t": "Rajeev Bhargava and Ashok Acharya (eds.), Political Theory: An Introduction, 2008",
+   "u": ""
+  },
+  {
+   "t": "Will Kymlicka, Contemporary Political Philosophy, 2002",
+   "u": ""
+  }
+ ],
+ "updated": "2026-12-23"
+}

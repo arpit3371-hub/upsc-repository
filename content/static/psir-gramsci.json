@@ -1,0 +1,215 @@
+{
+ "id": "psir-gramsci",
+ "opt": "psir",
+ "topic": "p1a10",
+ "gs": "Paper I",
+ "subject": "Western political thought",
+ "title": "Gramsci: hegemony and civil society",
+ "summary": "Consent and coercion, war of position, intellectuals and passive revolution.",
+ "intro": "Antonio Gramsci (1891 to 1937), a leader of the Italian Communist Party, was jailed by Mussolini's regime in 1926. In the Prison Notebooks he asks why revolution failed in the West although conditions seemed ready. His answer is hegemony: rule through consent as well as force.",
+ "sections": [
+  {
+   "h": "Hegemony",
+   "points": [
+    {
+     "b": "Meaning",
+     "t": "Intellectual and moral leadership by which a class makes its view of the world the common sense of society."
+    },
+    {
+     "b": "Not only ideas",
+     "t": "It needs real concessions to allied groups and a base in the economy."
+    },
+    {
+     "b": "Integral State",
+     "t": "The State is political society plus civil society: \"hegemony protected by the armour of coercion\"."
+    },
+    {
+     "b": "Common sense and good sense",
+     "t": "Common sense is a mixed, inherited view. Its healthy core, good sense, can be developed into criticism."
+    },
+    {
+     "b": "Counter-hegemony",
+     "t": "A new bloc must win leadership before it wins power."
+    }
+   ]
+  },
+  {
+   "h": "Strategy",
+   "points": [
+    {
+     "b": "War of manoeuvre",
+     "t": "Direct attack on the State, as in Russia in 1917, where civil society was weak."
+    },
+    {
+     "b": "War of position",
+     "t": "A slow struggle in schools, unions, press and culture, needed in the West."
+    },
+    {
+     "b": "Historic bloc",
+     "t": "Unity of economic structure with ideas and institutions."
+    },
+    {
+     "b": "Passive revolution",
+     "t": "Change led from above that absorbs opposition, as in Italian unification."
+    },
+    {
+     "b": "Modern prince",
+     "t": "The party as a collective educator, an idea taken from Machiavelli."
+    }
+   ]
+  },
+  {
+   "h": "Intellectuals",
+   "points": [
+    {
+     "b": "All are intellectuals",
+     "t": "But not all have that function in society."
+    },
+    {
+     "b": "Traditional",
+     "t": "Priests, scholars and teachers who feel independent of class."
+    },
+    {
+     "b": "Organic",
+     "t": "Those who grow with a class and give it self-awareness, such as managers, organisers and journalists."
+    },
+    {
+     "b": "Subaltern",
+     "t": "Groups under the leadership of others. The Southern Question joins peasants and workers."
+    }
+   ]
+  },
+  {
+   "h": "Compared with other Marxists",
+   "table": {
+    "head": [
+     "Theme",
+     "Marx and Lenin",
+     "Gramsci"
+    ],
+    "rows": [
+     [
+      "Rule",
+      "Mainly class power and coercion",
+      "Consent backed by coercion"
+     ],
+     [
+      "Civil society",
+      "Sphere of economic relations",
+      "Schools, church, press, unions"
+     ],
+     [
+      "Change",
+      "Capture of State power",
+      "Long struggle for leadership"
+     ],
+     [
+      "Ideas",
+      "Superstructure",
+      "A material force"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Scholars' debate",
+   "table": {
+    "head": [
+     "Scholar",
+     "View"
+    ],
+    "rows": [
+     [
+      "Norberto Bobbio",
+      "Gramsci moves civil society into the superstructure"
+     ],
+     [
+      "Perry Anderson",
+      "\"The Antinomies of Antonio Gramsci\" (1976) finds his terms shift and underrate coercion in the West"
+     ],
+     [
+      "Laclau and Mouffe",
+      "Hegemony and Socialist Strategy (1985) frees hegemony from class for a radical democracy"
+     ],
+     [
+      "Stuart Hall",
+      "Uses it to read Thatcherism as authoritarian populism"
+     ],
+     [
+      "Robert Cox",
+      "Extends it to world order"
+     ],
+     [
+      "Ranajit Guha",
+      "The colonial State in India was \"dominance without hegemony\""
+     ],
+     [
+      "Partha Chatterjee",
+      "Indian nationalism as passive revolution"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Evaluation",
+   "points": [
+    {
+     "b": "Strength",
+     "t": "Explains why people consent to unequal orders and why culture is political."
+    },
+    {
+     "b": "Weakness",
+     "t": "Fragmentary notes, written under censorship, allow opposite readings. How does one know when hegemony has been won?"
+    }
+   ]
+  },
+  {
+   "h": "Contemporary relevance",
+   "points": [
+    {
+     "b": "Media and platforms",
+     "t": "Agenda setting, influencers and algorithms shape common sense."
+    },
+    {
+     "b": "Populism",
+     "t": "Leaders of right and left compete to define \"the people\"."
+    },
+    {
+     "b": "Interregnum",
+     "t": "His line that the old is dying and the new cannot yet be born is widely used for the present world order."
+    },
+    {
+     "b": "India",
+     "t": "Bipan Chandra described the national movement as a Gramscian war of position. Anti-caste and farmers' movements build counter-hegemony."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  "Hegemony is not simply domination or propaganda. Consent is the key.",
+  "Civil society in Gramsci is part of the wider State, not a neutral space outside it.",
+  "War of position does not exclude a final contest for power."
+ ],
+ "q": {
+  "text": "Gramsci's concept of hegemony completes rather than replaces the Marxist theory of the State. Discuss.",
+  "marks": 15,
+  "frame": [
+   "Introduction: failure of revolution in the West.",
+   "What he adds: consent, civil society, intellectuals, war of position.",
+   "What he keeps: class, economy, coercion.",
+   "Debate: Anderson, Bobbio, Laclau and Mouffe.",
+   "Application: Indian national movement, media today. Conclusion."
+  ]
+ },
+ "sources": [
+  {
+   "t": "Stanford Encyclopedia: Antonio Gramsci",
+   "u": "https://plato.stanford.edu/entries/gramsci/"
+  },
+  {
+   "t": "Gramsci, Selections from the Prison Notebooks, ed. Hoare and Nowell Smith, 1971",
+   "u": ""
+  }
+ ],
+ "updated": "2026-12-23"
+}

@@ -1,0 +1,208 @@
+{
+ "id": "psir-dharmashastra",
+ "opt": "psir",
+ "topic": "p1a9",
+ "gs": "Paper I",
+ "subject": "Indian political thought",
+ "title": "Dharmashastra: duty, kingship and social order",
+ "summary": "Dharma above the king, danda, rajadharma, and the critique of varna.",
+ "intro": "The Dharmashastras are texts on right conduct, law and duty. Their political idea is that the king does not create dharma. He protects it. This limited royal will, but it also protected an unequal social order.",
+ "sections": [
+  {
+   "h": "Texts and sources",
+   "points": [
+    {
+     "b": "Texts",
+     "t": "Dharmasutras of Apastamba, Gautama, Baudhayana and Vasishtha come first; then the smritis of Manu, Yajnavalkya and Narada. Dates are approximate, broadly from the later centuries BCE to about the fifth century CE."
+    },
+    {
+     "b": "Sources of dharma",
+     "t": "Manu names the Veda, smriti, the conduct of the good and one's own satisfaction."
+    },
+    {
+     "b": "Custom",
+     "t": "Usages of regions, castes, guilds and families had legal force."
+    }
+   ]
+  },
+  {
+   "h": "Meaning of dharma",
+   "points": [
+    {
+     "b": "Root",
+     "t": "From dhri, to hold. It covers cosmic order, law, morality and duty, so \"religion\" is a poor translation."
+    },
+    {
+     "b": "Kinds",
+     "t": "Common duties for all, duties of varna and stage of life, one's own duty, the king's duty and duty in distress."
+    },
+    {
+     "b": "Purusharthas",
+     "t": "Dharma, artha, kama and moksha. Dharma should guide the pursuit of wealth and pleasure."
+    },
+    {
+     "b": "Above the king",
+     "t": "The Brihadaranyaka Upanishad (1.4.14) calls dharma the power above power, through which the weak can stand against the strong."
+    }
+   ]
+  },
+  {
+   "h": "The State and the king",
+   "points": [
+    {
+     "b": "Origin",
+     "t": "Manu says the Lord created the king to protect all when the world was without one and in fear. The king is made of particles of the gods."
+    },
+    {
+     "b": "Danda",
+     "t": "Punishment alone protects people while they sleep. It must be used with care; wrongly used, it destroys the king."
+    },
+    {
+     "b": "Rajadharma",
+     "t": "Protection, justice, moderate taxes, consultation with ministers, care for the helpless."
+    },
+    {
+     "b": "Saptanga",
+     "t": "Manu too lists seven limbs of the State."
+    },
+    {
+     "b": "Limits",
+     "t": "Dharma, custom, council, moral fear and, in the Mahabharata, even action against a wicked king."
+    }
+   ]
+  },
+  {
+   "h": "Dharmashastra and Arthashastra",
+   "table": {
+    "head": [
+     "Point",
+     "Dharmashastra",
+     "Arthashastra"
+    ],
+    "rows": [
+     [
+      "Main end",
+      "Dharma",
+      "Artha, the base of the other ends"
+     ],
+     [
+      "Law",
+      "King declares and protects it",
+      "Royal edict can override other sources"
+     ],
+     [
+      "State",
+      "Guardian of a moral order",
+      "Instrument of welfare and power"
+     ],
+     [
+      "War",
+      "Rules of righteous war",
+      "Open, secret and silent war"
+     ],
+     [
+      "Common ground",
+      "Protection, danda and seven limbs",
+      "Same"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Scholars' debate",
+   "table": {
+    "head": [
+     "Scholar",
+     "View"
+    ],
+    "rows": [
+     [
+      "P.V. Kane",
+      "History of Dharmashastra: a vast, changing legal tradition"
+     ],
+     [
+      "K.P. Jayaswal",
+      "Hindu Polity finds constitutional limits in ancient kingship"
+     ],
+     [
+      "Patrick Olivelle",
+      "Manu is a single-author work of an age when Brahmin privilege felt threatened"
+     ],
+     [
+      "Robert Lingat",
+      "Dharma gains force as law through custom and the king's decision"
+     ],
+     [
+      "B.R. Ambedkar",
+      "The texts give religious sanction to graded inequality; burned the Manusmriti at Mahad on 25 December 1927"
+     ],
+     [
+      "Uma Chakravarti",
+      "\"Brahmanical patriarchy\" joins control of caste with control of women"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Evaluation",
+   "points": [
+    {
+     "b": "Strength",
+     "t": "Power has duties, law is higher than the ruler, and local custom is respected."
+    },
+    {
+     "b": "Weakness",
+     "t": "Duties and punishments differ by varna and gender. There is no equal citizen and no institution to enforce dharma against the king."
+    }
+   ]
+  },
+  {
+   "h": "Contemporary relevance",
+   "points": [
+    {
+     "b": "Duties",
+     "t": "Often linked with Fundamental Duties in Article 51A. The Constitution asks the same duties of all citizens, which is a break with varna duties."
+    },
+    {
+     "b": "Rule of law",
+     "t": "The idea that rulers are under law has an Indian expression, useful in answers, if equality is added."
+    },
+    {
+     "b": "Constitutional morality",
+     "t": "In Sabarimala (2018) and Navtej Johar (2018) the Court placed constitutional morality above social morality. A nine-judge Bench heard the larger Sabarimala questions in 2026 and reserved its judgment in May, so check the latest position."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  "Do not translate dharma simply as religion.",
+  "Dharmashastra is not one book or one view. Texts disagree with one another.",
+  "Praise of rajadharma without the caste and gender critique will look one-sided."
+ ],
+ "q": {
+  "text": "Dharmashastra presents a duty-centred view of State and society. Critically examine.",
+  "marks": 15,
+  "frame": [
+   "Introduction: meaning of dharma.",
+   "Duty-centred order: rajadharma, danda, common duties.",
+   "Merits: limits on power, welfare, custom.",
+   "Critique: Ambedkar, Chakravarti, absence of equal rights.",
+   "Conclusion: keep the idea of responsible power, reject graded duty."
+  ]
+ },
+ "sources": [
+  {
+   "t": "P.V. Kane, History of Dharmashastra",
+   "u": ""
+  },
+  {
+   "t": "Patrick Olivelle, Manu's Code of Law, 2005",
+   "u": ""
+  },
+  {
+   "t": "Ambedkar, Annihilation of Caste (Columbia University edition)",
+   "u": "https://ccnmtl.columbia.edu/projects/mmt/ambedkar/web/section_20.html"
+  }
+ ],
+ "updated": "2026-12-23"
+}

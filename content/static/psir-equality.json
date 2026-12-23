@@ -1,0 +1,222 @@
+{
+ "id": "psir-equality",
+ "opt": "psir",
+ "topic": "p1a4",
+ "gs": "Paper I",
+ "subject": "Political theory",
+ "title": "Equality: meanings, liberty and affirmative action",
+ "summary": "Formal and substantive equality, equality of what, and reservation in law and theory.",
+ "intro": "Equality does not mean that people are the same. It means that differences such as birth, caste, sex or wealth should not decide a person's worth and chances. The hard question is Amartya Sen's: equality of what?",
+ "sections": [
+  {
+   "h": "Dimensions",
+   "points": [
+    {
+     "b": "Legal and political",
+     "t": "Equality before law, one person one vote."
+    },
+    {
+     "b": "Social",
+     "t": "No rank by birth, equal respect."
+    },
+    {
+     "b": "Economic",
+     "t": "Limits on inequality that turns wealth into power."
+    },
+    {
+     "b": "Formal and substantive",
+     "t": "Formal equality removes legal bars. Substantive equality asks whether people can really use the chance."
+    }
+   ]
+  },
+  {
+   "h": "Equality of what?",
+   "table": {
+    "head": [
+     "Answer",
+     "Thinker",
+     "Idea",
+     "Problem"
+    ],
+    "rows": [
+     [
+      "Welfare",
+      "Utilitarians",
+      "Equal satisfaction",
+      "Expensive tastes, adapted preferences"
+     ],
+     [
+      "Primary goods",
+      "Rawls",
+      "Fair opportunity and the difference principle",
+      "Same goods, unequal use"
+     ],
+     [
+      "Resources",
+      "Dworkin",
+      "Equal shares with insurance for bad luck",
+      "Hard to separate choice from chance"
+     ],
+     [
+      "Capabilities",
+      "Sen, Nussbaum",
+      "What people are able to do and be",
+      "Which list, and who decides?"
+     ],
+     [
+      "Complex equality",
+      "Walzer",
+      "No good should dominate other spheres",
+      "Depends on shared meanings"
+     ],
+     [
+      "Relations",
+      "Elizabeth Anderson",
+      "End oppression, stand as equals",
+      "Less exact on distribution"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Equality and liberty",
+   "points": [
+    {
+     "b": "Conflict view",
+     "t": "Tocqueville feared levelling. Hayek and Nozick: to keep a pattern of equality, the State must interfere all the time."
+    },
+    {
+     "b": "Harmony view",
+     "t": "R.H. Tawney: freedom for the pike is death for the minnows. Laski: liberty needs economic equality."
+    },
+    {
+     "b": "Synthesis",
+     "t": "Equal liberty is the aim. Equality is a condition for everyone's liberty, but the means must respect rights."
+    },
+    {
+     "b": "Levelling down",
+     "t": "Is it better if all are equally poor? Critics say no; some prefer priority to the worst off."
+    }
+   ]
+  },
+  {
+   "h": "Affirmative action",
+   "points": [
+    {
+     "b": "Backward-looking case",
+     "t": "Repair for past wrong."
+    },
+    {
+     "b": "Forward-looking case",
+     "t": "Fair opportunity, diversity, representation in power and role models."
+    },
+    {
+     "b": "Against",
+     "t": "Merit, creamy layer, stigma, group boxes that harden identity."
+    },
+    {
+     "b": "Reply",
+     "t": "Marc Galanter (Competing Equalities): merit reflects resources, inheritance and effort together. Michael Sandel questions the moral pride attached to merit."
+    }
+   ]
+  },
+  {
+   "h": "Indian path",
+   "points": [
+    {
+     "b": "Text",
+     "t": "Articles 14, 15, 16, 17 and 46."
+    },
+    {
+     "b": "N.M. Thomas, 1976",
+     "t": "Reservation is a part of equality, not an exception to it."
+    },
+    {
+     "b": "Indra Sawhney, 1992",
+     "t": "Upheld 27% for OBCs, excluded the creamy layer, general ceiling of 50%."
+    },
+    {
+     "b": "Janhit Abhiyan, 2022",
+     "t": "Upheld the 10% quota for economically weaker sections, 3 to 2. The dissent objected to leaving out the poor among SCs, STs and OBCs."
+    },
+    {
+     "b": "Davinder Singh, 1 August 2024",
+     "t": "By 6 to 1, States may sub-classify Scheduled Castes."
+    },
+    {
+     "b": "Comparison",
+     "t": "In June 2023 the US Supreme Court ended race-conscious admission in the Harvard case. The Indian Constitution expressly permits special provisions."
+    }
+   ]
+  },
+  {
+   "h": "Scholars on India",
+   "points": [
+    {
+     "b": "Ambedkar",
+     "t": "Graded inequality needs more than legal equality."
+    },
+    {
+     "b": "André Béteille",
+     "t": "Distinguishes equality as a right from equality as a policy, and warns against group rights in place of institutions."
+    },
+    {
+     "b": "Gopal Guru",
+     "t": "Equality must include dignity and an end to humiliation."
+    },
+    {
+     "b": "Satish Deshpande",
+     "t": "Upper-caste advantage appears as \"castelessness\" and merit."
+    }
+   ]
+  },
+  {
+   "h": "Contemporary relevance",
+   "points": [
+    {
+     "b": "Private sector and promotion",
+     "t": "Debates on extending representation to new fields."
+    },
+    {
+     "b": "Caste enumeration",
+     "t": "New data may reshape quotas and sub-quotas."
+    },
+    {
+     "b": "Digital divide",
+     "t": "Equal access to online education and AI tools is a new form of opportunity."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  "Equality of opportunity has a thin and a thick meaning. Say which one you use.",
+  "Indra Sawhney's 50% limit is a judicial rule, now tested by the EWS decision.",
+  "Do not reduce affirmative action to reservation. Scholarships, land and credit also count."
+ ],
+ "q": {
+  "text": "Equality and freedom are complementary and not contradictory. Discuss.",
+  "marks": 15,
+  "frame": [
+   "Introduction: Tawney's pike and minnows.",
+   "Contradiction: Nozick, Hayek.",
+   "Complementarity: Laski, Rawls, Sen.",
+   "Indian design: Parts III and IV, affirmative action.",
+   "Conclusion: equal freedom as the common aim."
+  ]
+ },
+ "sources": [
+  {
+   "t": "Stanford Encyclopedia: Equality",
+   "u": "https://plato.stanford.edu/entries/equality/"
+  },
+  {
+   "t": "Stanford Encyclopedia: Affirmative Action",
+   "u": "https://plato.stanford.edu/entries/affirmative-action/"
+  },
+  {
+   "t": "Supreme Court Observer: EWS Reservation; Sub-classification",
+   "u": "https://www.scobserver.in/cases/punjab-davinder-singh-validity-of-sub-classification-within-reserved-categories-case-background/"
+  }
+ ],
+ "updated": "2026-12-23"
+}

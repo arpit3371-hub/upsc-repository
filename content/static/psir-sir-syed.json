@@ -1,0 +1,210 @@
+{
+ "id": "psir-sir-syed",
+ "opt": "psir",
+ "topic": "p1a9",
+ "gs": "Paper I",
+ "subject": "Indian political thought",
+ "title": "Sir Syed Ahmed Khan: reform, education and minority politics",
+ "summary": "Religious rationalism, Aligarh, loyalism and the two-nation debate.",
+ "intro": "Sir Syed Ahmed Khan (1817 to 1898) faced a community that had lost power after 1857 and distrusted modern education. His programme joined reason in religion, English education and loyalty to British rule. His politics remains debated because it asked how a minority can be safe under majority rule.",
+ "sections": [
+  {
+   "h": "Life and work",
+   "points": [
+    {
+     "b": "1857",
+     "t": "A judicial officer at Bijnor who stayed loyal. In The Causes of the Indian Revolt he blamed the absence of Indians from the legislature and the government's ignorance of the people."
+    },
+    {
+     "b": "Scientific Society",
+     "t": "Begun in 1864 to translate modern works into Urdu."
+    },
+    {
+     "b": "Tahzib-ul-Akhlaq",
+     "t": "Journal of social reform from 1870."
+    },
+    {
+     "b": "Aligarh",
+     "t": "The Muhammadan Anglo-Oriental school opened in 1875 and the college followed. It became Aligarh Muslim University in 1920."
+    },
+    {
+     "b": "Educational Conference",
+     "t": "Founded in 1886 to spread modern education."
+    }
+   ]
+  },
+  {
+   "h": "Thought",
+   "points": [
+    {
+     "b": "Reason and faith",
+     "t": "The Word of God (scripture) and the Work of God (nature) cannot conflict. Where they seem to, reinterpret the reading."
+    },
+    {
+     "b": "Ijtihad",
+     "t": "Independent reasoning in place of blind imitation. Critics called his followers \"naturis\"."
+    },
+    {
+     "b": "Education before politics",
+     "t": "A backward community will lose in open political contest, so it must first learn."
+    },
+    {
+     "b": "Loyalism",
+     "t": "British rule was seen as a guarantee of peace and time for reform."
+    }
+   ]
+  },
+  {
+   "h": "Politics and representation",
+   "points": [
+    {
+     "b": "Early unity",
+     "t": "He compared Hindus and Muslims to the two eyes of a bride."
+    },
+    {
+     "b": "Turning points",
+     "t": "The Hindi-Urdu dispute from 1867 and the founding of the Congress in 1885."
+    },
+    {
+     "b": "Lucknow, 1887",
+     "t": "He opposed competitive examinations and elections. By population, he said, there would be four votes for the Hindu to every one for the Muslim."
+    },
+    {
+     "b": "Meerut, 1888",
+     "t": "He asked whether two \"nations\" could \"sit on the same throne and remain equal in power\", and answered no."
+    },
+    {
+     "b": "Meaning of qaum",
+     "t": "The Urdu word can mean community, people or nation, so the English \"nation\" needs care."
+    }
+   ]
+  },
+  {
+   "h": "Scholars' debate",
+   "table": {
+    "head": [
+     "Scholar",
+     "View"
+    ],
+    "rows": [
+     [
+      "David Lelyveld",
+      "Aligarh's First Generation: community solidarity among an elite, not a plan for a separate State"
+     ],
+     [
+      "Francis Robinson",
+      "Separatism grew from the interests of the Muslim elite of the United Provinces"
+     ],
+     [
+      "Aziz Ahmad",
+      "Founder of Islamic modernism in India"
+     ],
+     [
+      "Pakistani nationalist writing",
+      "Father of the two-nation theory"
+     ],
+     [
+      "Shan Muhammad",
+      "A reformer who feared majority rule, not an enemy of Hindus"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Evaluation",
+   "points": [
+    {
+     "b": "Strength",
+     "t": "Courage in religious reform and a lasting institution."
+    },
+    {
+     "b": "Weakness",
+     "t": "Focus on well-born men, caution on women's education, trust in colonial rule and distrust of representative government."
+    },
+    {
+     "b": "Balanced view",
+     "t": "He sought safeguards within a common country. Later politics gave his words a meaning he did not live to see."
+    }
+   ]
+  },
+  {
+   "h": "Compared",
+   "table": {
+    "head": [
+     "Point",
+     "Rammohan Roy",
+     "Sir Syed"
+    ],
+    "rows": [
+     [
+      "Religion",
+      "Rational monotheism",
+      "Rational reading of the Quran"
+     ],
+     [
+      "Education",
+      "Western science",
+      "Western science with religious teaching"
+     ],
+     [
+      "Politics",
+      "Press freedom and legal reform",
+      "Loyalty and nomination"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Contemporary relevance",
+   "points": [
+    {
+     "b": "Minority rights",
+     "t": "Articles 29 and 30 answer his fear through rights inside a democracy, not through avoidance of elections."
+    },
+    {
+     "b": "Educational gap",
+     "t": "The Sachar Committee (2006) found low educational and economic indicators among Muslims, which keeps his first concern alive."
+    },
+    {
+     "b": "AMU",
+     "t": "In November 2024 a seven-judge Bench overruled the reasoning of Azeez Basha (1967) and left the university's minority status to be decided by a regular Bench."
+    },
+    {
+     "b": "Reform from within",
+     "t": "His method of ijtihad informs debates on personal law and gender justice."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  "Do not credit him with the demand for Pakistan. That belongs to the 1940s.",
+  "Quote Lucknow and Meerut with date and context.",
+  "His loyalism was a strategy for a defeated community as well as a conviction."
+ ],
+ "q": {
+  "text": "Sir Syed was a moderniser in religion and a conservative in politics. Discuss.",
+  "marks": 15,
+  "frame": [
+   "Introduction: 1857 and its effect.",
+   "Moderniser: reason, ijtihad, science, Aligarh.",
+   "Conservative: loyalty, nomination, opposition to Congress, elite focus.",
+   "Debate: qaum and the two-nation reading; Lelyveld, Robinson.",
+   "Conclusion: his question about minority safety was answered better by constitutional rights."
+  ]
+ },
+ "sources": [
+  {
+   "t": "Sir Syed's speech at Meerut, 1888 (F. Pritchett's edition)",
+   "u": "https://franpritchett.com/00islamlinks/txt_sir_sayyid_meerut_1888.html"
+  },
+  {
+   "t": "Sir Syed's speech at Lucknow, 1887 (F. Pritchett's edition)",
+   "u": "https://franpritchett.com/00islamlinks/txt_sir_sayyid_lucknow_1887.html"
+  },
+  {
+   "t": "David Lelyveld, Aligarh's First Generation, 1978",
+   "u": ""
+  }
+ ],
+ "updated": "2026-12-23"
+}

@@ -289,3 +289,14 @@ main>section:not([hidden]),main>article:not([hidden]){animation:in3 .5s ease-out
 .cx details>p{max-width:78ch;margin:0 0 16px;font-size:18px;line-height:1.75}.cx details>p strong{color:#8a1538}.cx .cq{padding:12px 16px;border-radius:8px;background:var(--bg)}
 :root[data-theme=dark] .cx details>p strong{color:#ffc4a3}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .cx details>p strong{color:#ffc4a3}}
 .stn em{font-style:normal;font-weight:600;font-size:15px;color:var(--teal);margin-top:auto}@media(max-width:640px){.cx details{padding-inline:16px}.cx details>p{font-size:17px}.cxn{padding:16px}}
+
+.qd{margin:30px 0 0;padding:26px 34px 24px;border-radius:12px;background:var(--wash);border:1px solid var(--line);text-align:center}
+.qd figcaption{font-weight:700;font-size:16px;color:light-dark(#8a2549,#ffc4a3)}.qd figcaption span{font-weight:500;color:var(--soft);margin-left:8px;padding-left:10px;border-left:1px solid var(--line)}
+.qd blockquote{margin:12px auto 0;max-width:46ch;font:700 25px/1.6 Martel,serif;color:var(--ink);text-wrap:balance;overflow-wrap:anywhere}
+.qd.sh blockquote{font-size:26px;line-height:1.75}
+.qd p{margin:12px auto 0;max-width:62ch;font-size:18px;line-height:1.6;text-wrap:pretty}.qd cite{display:block;margin-top:12px;font-style:normal;font-size:16px;color:var(--soft)}.qd cite span::before{content:'· '}
+@media(max-width:640px){.qd{padding:20px 16px}.qd blockquote,.qd.sh blockquote{font-size:20px;line-height:1.65}.qd p{font-size:17px}}
+.trk{position:fixed;right:14px;bottom:14px;z-index:40;width:max-content;max-width:calc(100vw - 28px);border-radius:12px;background:#641330;color:#fff;box-shadow:0 6px 20px #1c040e80;font-size:15px}
+.trk summary{padding:10px 16px;cursor:pointer;font-weight:600}.trk summary b{margin-left:6px;font-size:18px;color:#ffd9bf;font-variant-numeric:tabular-nums}.trk>div{padding:4px 16px 14px;width:270px;max-width:100%;box-sizing:border-box}
+.trk ol{list-style:none;margin:0 0 10px;padding:0}.trk li{display:grid;grid-template-columns:76px 1fr auto;gap:10px;align-items:center;padding:4px 0}.trk i{height:8px;border-radius:4px;background:#ffffff26}.trk u{display:block;height:100%;border-radius:4px;background:#f0b99b}.trk a{color:#ffd9bf;display:block;margin-bottom:10px}.trk button{min-height:36px;padding:4px 12px;border:1px solid #ffffff70;border-radius:8px;background:none;color:#fff;font:inherit;cursor:pointer}
+@media print{.trk{display:none}}

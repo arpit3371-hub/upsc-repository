@@ -67,6 +67,37 @@ function quizView(){
   if(qn<0)qn=Math.floor(Date.now()/864e5)%quiz.length;const z=quiz[qn],done=picked>=0;
   $('quiz').innerHTML=`<h2>Quick quiz</h2>${qb(z)}${z.options.map((o,k)=>`<button data-opt="${k}" class="${done?(k==z.answer?'ok':k==picked?'no':''):''}" ${done?'disabled':''}><b>(${'abcd'[k]})</b> ${E(o)}${done&&k==z.answer?' (correct)':done&&k==picked?' (your answer)':''}</button>`).join('')}<div role="status">${done?`<p><strong>${picked==z.answer?'Correct.':'Not this time.'}</strong> ${E(z.why)} ${/^[ibn]-[\w-]+$/.test(z.ref||'')?`<a href="#${z.ref}">Read more</a>`:''}</p>`:''}</div><div class="qn"><span>${asked?`${score} of ${asked} right, ${(score*2-(asked-score)*2/3).toFixed(2)} marks`:'New question every day'}</span><button data-next>${done?'Next question':'Skip'}</button></div>`;
 }
+// One quotation or shloka a day, changing at 12 midnight India time
+let qs=[],qT=0;
+const LC={Sanskrit:'sa',Tamil:'ta',Awadhi:'awa',Pali:'pi',Latin:'la',German:'de',French:'fr','Ancient Greek':'grc','Classical Chinese':'lzh',Urdu:'ur-Deva'};
+const istDay=(ms=Date.now())=>Math.floor((ms+198e5)/864e5);
+function quoteDay(){
+  clearTimeout(qT);if(!qs.length)return;
+  const n=istDay(),q=qs[n%qs.length],s=q.k=='s',en=q.l=='English';
+  $('qday').innerHTML=`<figure class="qd${s?' sh':''}"><figcaption>${s?'Shloka':'Quote'} of the day <span>${E(q.t)}</span></figcaption><blockquote${LC[q.l]?` lang="${LC[q.l]}"`:''}>${E(q.o).replace(/\n/g,'<br>')}</blockquote>${en?'':`<p>${E(q.e)}</p>`}<cite>${q.a?`<b>${E(q.a)}</b>, `:''}${E(q.w)}${en?'':` <span>${E(q.l)}</span>`}</cite></figure>`;
+  qT=setTimeout(quoteDay,Math.min((n+1)*864e5-198e5-Date.now()+500,36e5));
+}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)quoteDay()});
+// Visitor tracker. GC is the GoatCounter code; the corner box shows only on the owner's own devices
+const GC='';
+const gcu=GC&&`https://${GC}.goatcounter.com`,store=(k,v)=>{try{return v===undefined?localStorage.getItem(k):v===null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch{return null}};
+const gcDay=n=>new Date(n*864e5).toISOString().slice(0,10);
+const gcGet=async(a,b)=>{const r=await fetch(`${gcu}/counter/TOTAL.json?start=${gcDay(a)}&end=${gcDay(b)}`,{cache:'no-store'});if(r.status==404)return 0;if(!r.ok)throw Error(r.status);return+String((await r.json()).count).replace(/\D/g,'')||0};
+function tracker(){
+  if(!gcu||location.hostname!='arpit3371-hub.github.io')return;
+  if(location.hash=='#owner'){store('aj-owner','1');history.replaceState(null,'',location.pathname)}
+  if(store('aj-owner')!='1'){if(!navigator.webdriver)new Image().src=`${gcu}/count?p=${encodeURIComponent('/')}&t=Mimansa&r=${encodeURIComponent(document.referrer)}&s=${innerWidth}&rnd=${Date.now()}`;return}
+  const b=document.createElement('details');b.className='trk';
+  b.innerHTML='<summary>Visitors today <b>…</b></summary><div></div>';document.body.append(b);
+  const n0=()=>istDay(),f=x=>x.toLocaleString('en-IN');
+  const now=()=>gcGet(n0(),n0()).then(v=>{b.querySelector('b').textContent=f(v)}).catch(()=>{b.querySelector('b').textContent='not available'});
+  now();setInterval(()=>{if(!document.hidden)now()},3e5);
+  b.addEventListener('toggle',async()=>{if(!b.open)return;const d=b.lastElementChild,n=n0();d.textContent='Loading…';
+    try{const v=await Promise.all([...Array(7)].map((_,i)=>gcGet(n-i,n-i))),m=Math.max(1,...v);
+      d.innerHTML=`<ol>${v.map((x,i)=>`<li><span>${i?i==1?'Yesterday':new Date((n-i)*864e5).toLocaleDateString('en-IN',{day:'numeric',month:'short',timeZone:'UTC'}):'Today'}</span><i><u style="width:${x/m*100}%"></u></i><b>${f(x)}</b></li>`).join('')}</ol><a href="${gcu}" target="_blank" rel="noopener">Open full report</a><button type="button">Hide on this device</button>`;
+      d.querySelector('button').onclick=()=>{store('aj-owner',null);b.remove()}
+    }catch{d.textContent='The numbers could not be loaded. Please try again later.'}});
+}
 function progress(){const n=issues.filter(i=>read.includes(i.id)).length;$('ptext').textContent=n?`You have read ${n} of ${issues.length} issues`:`${issues.length} issues to read`;$('pbar').style.width=(issues.length?n/issues.length*100:0)+'%'}
 function count(){if(calm)return;document.querySelectorAll('#figs b').forEach((b,k)=>{const n=nums[k],v=+n.value,d=(n.value.split('.')[1]||'').length,t0=performance.now();const f=t=>{const p=Math.min(1,(t-t0)/900);b.textContent=(v*(1-(1-p)**3)).toFixed(d)+n.unit;if(p<1)requestAnimationFrame(f);else b.textContent=n.value+n.unit};requestAnimationFrame(f)})}
 function ticker(){const t=(idx.log||[]).slice(0,8).map(c=>/^[ibn]-[\w-]+$/.test(c.ref||'')?`<a href="#${c.ref}">${E(c.text)}</a>`:'').join('')+issues.slice(0,6).map(i=>`<a href="#i-${E(i.id)}">${E(i.title)}</a>`).join('');$('tick').innerHTML=`<div>${t}</div><div aria-hidden="true" inert>${t}</div>`}
@@ -305,7 +336,7 @@ let lastK='';addEventListener('hashchange',()=>{const k=location.hash,same=/^#op
 (async()=>{
   try{
     [idx,bank,nums,syl]=await Promise.all([get('index.json'),get('bank.json'),get('numbers.json'),get('syllabus.json')]);
-    [stat,gsy,optl]=await Promise.all(['static/index.json','syllabus/gs.json','syllabus/optionals.json'].map(f=>get(f).catch(()=>[])));await more();prof=await get('profile.json').catch(()=>prof);ready=true;$('load').hidden=true;$('upd').textContent='Last updated '+fmt(idx.updated);ticker();route();count();play();
+    [stat,gsy,optl]=await Promise.all(['static/index.json','syllabus/gs.json','syllabus/optionals.json'].map(f=>get(f).catch(()=>[])));await more();get('quotes.json').then(d=>{qs=d.items||[];quoteDay()}).catch(()=>{});tracker();prof=await get('profile.json').catch(()=>prof);ready=true;$('load').hidden=true;$('upd').textContent='Last updated '+fmt(idx.updated);ticker();route();count();play();
   }catch{$('load').textContent='The issues did not load. Check your connection and reload the page.'}
 })();
 }

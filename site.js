@@ -1,7 +1,7 @@
 {
 const $=i=>document.getElementById(i), E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const TY={case:['Judgments','Judgment'],committee:['Committees','Committee'],study:['Case studies','Case study'],foreign:['Laws abroad','Law abroad'],report:['Reports and data','Report'],law:['Laws and treaties','Law or treaty'],thinker:['Thinkers and ideas','Thinker or idea']};
-const PAPERS=[['GS1','Society, history','heritage-ppp'],['GS2','Polity, world','delimitation-107'],['GS3','Economy, nature','women-work'],['GS4','Ethics','anti-doping'],['','Every issue','rashtrapati-bhavan']];
+const PAPERS=[['GS1','Society, history','heritage-ppp'],['GS2','Polity, world','delimitation-107'],['GS3','Economy, nature','women-work'],['GS4','Ethics','anti-doping'],['','Every issue','aravalli']];
 let syl=[],topic='',shown=36;
 let idx={days:[],log:[],exam:[]},issues=[],bank=[],nums=[],quiz=[],pre=[],lives=[],mains=[],mp='',loaded=0,paper='',type='',ready=false;
 const STEP=30;

@@ -79,7 +79,7 @@ function quoteDay(){
 }
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)quoteDay()});
 // Visitor tracker. GC is the GoatCounter code; the corner box shows only on the owner's own devices
-const GC='';
+const GC='mimansa';
 const gcu=GC&&`https://${GC}.goatcounter.com`,store=(k,v)=>{try{return v===undefined?localStorage.getItem(k):v===null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch{return null}};
 const gcDay=n=>new Date(n*864e5).toISOString().slice(0,10);
 const gcGet=async(a,b)=>{const r=await fetch(`${gcu}/counter/TOTAL.json?start=${gcDay(a)}&end=${gcDay(b)}`,{cache:'no-store'});if(r.status==404)return 0;if(!r.ok)throw Error(r.status);return+String((await r.json()).count).replace(/\D/g,'')||0};

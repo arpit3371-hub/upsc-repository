@@ -300,3 +300,4 @@ main>section:not([hidden]),main>article:not([hidden]){animation:in3 .5s ease-out
 .trk summary{padding:10px 16px;cursor:pointer;font-weight:600}.trk summary b{margin-left:6px;font-size:18px;color:#ffd9bf;font-variant-numeric:tabular-nums}.trk>div{padding:4px 16px 14px;width:270px;max-width:100%;box-sizing:border-box}
 .trk ol{list-style:none;margin:0 0 10px;padding:0}.trk li{display:grid;grid-template-columns:76px 1fr auto;gap:10px;align-items:center;padding:4px 0}.trk i{height:8px;border-radius:4px;background:#ffffff26}.trk u{display:block;height:100%;border-radius:4px;background:#f0b99b}.trk a{color:#ffd9bf;display:block;margin-bottom:10px}.trk button{min-height:36px;padding:4px 12px;border:1px solid #ffffff70;border-radius:8px;background:none;color:#fff;font:inherit;cursor:pointer}
 @media print{.trk{display:none}}
+.trk p{margin:0 0 8px;font-size:14px;line-height:1.45;color:#f6cdb9}

@@ -82,19 +82,21 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)quoteDay()
 const GC='mimansa';
 const gcu=GC&&`https://${GC}.goatcounter.com`,store=(k,v)=>{try{return v===undefined?localStorage.getItem(k):v===null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch{return null}};
 const gcDay=n=>new Date(n*864e5).toISOString().slice(0,10);
-const gcGet=async(a,b)=>{const r=await fetch(`${gcu}/counter/TOTAL.json?start=${gcDay(a)}&end=${gcDay(b+1)}`,{cache:'no-store'});if(r.status==404)return 0;if(!r.ok)throw Error(r.status);return+String((await r.json()).count).replace(/\D/g,'')||0};
+// Each visit is filed under its India-time date, because the service itself splits days at 5:30 AM India time
+const gcPath=n=>'/day/'+gcDay(n);
+const gcGet=async n=>{const r=await fetch(`${gcu}/counter/${encodeURIComponent(gcPath(n))}.json`);if(r.status==404)return 0;if(!r.ok)throw Error(r.status);return+String((await r.json()).count).replace(/\D/g,'')||0};
 function tracker(){
   if(!gcu||location.hostname!='arpit3371-hub.github.io')return;
   if(location.hash=='#owner'){store('aj-owner','1');history.replaceState(null,'',location.pathname)}
-  if(store('aj-owner')!='1'){if(!navigator.webdriver)new Image().src=`${gcu}/count?p=${encodeURIComponent('/')}&t=Mimansa&r=${encodeURIComponent(document.referrer)}&s=${innerWidth}&rnd=${Date.now()}`;return}
+  if(store('aj-owner')!='1'){if(!navigator.webdriver)new Image().src=`${gcu}/count?p=${encodeURIComponent(gcPath(istDay()))}&t=${encodeURIComponent('Visitors on '+gcDay(istDay()))}&r=${encodeURIComponent(document.referrer)}&s=${innerWidth}&rnd=${Date.now()}`;return}
   const b=document.createElement('details');b.className='trk';
   b.innerHTML='<summary>Visitors today <b>…</b></summary><div></div>';document.body.append(b);
   const n0=()=>istDay(),f=x=>x.toLocaleString('en-IN');
-  const now=()=>gcGet(n0(),n0()).then(v=>{b.querySelector('b').textContent=f(v)}).catch(()=>{b.querySelector('b').textContent='not available'});
+  const now=()=>gcGet(n0()).then(v=>{b.querySelector('b').textContent=f(v)}).catch(()=>{b.querySelector('b').textContent='not available'});
   now();setInterval(()=>{if(!document.hidden)now()},3e5);
   b.addEventListener('toggle',async()=>{if(!b.open)return;const d=b.lastElementChild,n=n0();d.textContent='Loading…';
-    try{const v=await Promise.all([...Array(7)].map((_,i)=>gcGet(n-i,n-i))),m=Math.max(1,...v);
-      d.innerHTML=`<ol>${v.map((x,i)=>`<li><span>${i?i==1?'Yesterday':new Date((n-i)*864e5).toLocaleDateString('en-IN',{day:'numeric',month:'short',timeZone:'UTC'}):'Today'}</span><i><u style="width:${x/m*100}%"></u></i><b>${f(x)}</b></li>`).join('')}</ol><a href="${gcu}" target="_blank" rel="noopener">Open full report</a><button type="button">Hide on this device</button>`;
+    try{const v=await Promise.all([...Array(7)].map((_,i)=>gcGet(n-i))),m=Math.max(1,...v);
+      d.innerHTML=`<ol>${v.map((x,i)=>`<li><span>${i?i==1?'Yesterday':new Date((n-i)*864e5).toLocaleDateString('en-IN',{day:'numeric',month:'short',timeZone:'UTC'}):'Today'}</span><i><u style="width:${x/m*100}%"></u></i><b>${f(x)}</b></li>`).join('')}</ol><p>These numbers can be up to 4 hours old. The full report is always current.</p><a href="${gcu}" target="_blank" rel="noopener">Open full report</a><button type="button">Hide on this device</button>`;
       d.querySelector('button').onclick=()=>{store('aj-owner',null);b.remove()}
     }catch{d.textContent='The numbers could not be loaded. Please try again later.'}});
 }

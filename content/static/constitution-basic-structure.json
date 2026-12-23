@@ -1,0 +1,186 @@
+{
+ "id": "constitution-basic-structure",
+ "topic": "b01",
+ "gs": "GS2",
+ "subject": "Polity",
+ "title": "Making of the Constitution, amendment and basic structure",
+ "summary": "Where the Constitution came from, how it changes, and what can never be destroyed.",
+ "intro": "The Constitution is meant to be a living document: flexible enough to change, but not so flexible that a temporary majority can destroy its identity. The basic structure doctrine marks that line.",
+ "sections": [
+  {
+   "h": "Making of the Constitution",
+   "points": [
+    {
+     "b": "Constituent Assembly",
+     "t": "Formed under the Cabinet Mission Plan of 1946 and first met on 9 December 1946. Members were elected indirectly by provincial assemblies or came from the princely states."
+    },
+    {
+     "b": "Objectives Resolution",
+     "t": "Moved by Nehru on 13 December 1946 and adopted on 22 January 1947. It later shaped the Preamble."
+    },
+    {
+     "b": "Drafting Committee",
+     "t": "Set up on 29 August 1947 with B.R. Ambedkar as chairman. B.N. Rau was the constitutional adviser."
+    },
+    {
+     "b": "Adoption",
+     "t": "Adopted on 26 November 1949; in full force from 26 January 1950."
+    },
+    {
+     "b": "Size",
+     "t": "Originally 395 articles, 22 parts and 8 schedules. There are now 12 schedules."
+    }
+   ]
+  },
+  {
+   "h": "Borrowed ideas, adapted to India",
+   "table": {
+    "head": [
+     "Source",
+     "Feature"
+    ],
+    "rows": [
+     [
+      "Government of India Act, 1935",
+      "Federal scheme, office of Governor, administrative detail"
+     ],
+     [
+      "United Kingdom",
+      "Parliamentary government, rule of law, single citizenship"
+     ],
+     [
+      "United States",
+      "Fundamental Rights, judicial review"
+     ],
+     [
+      "Ireland",
+      "Directive Principles, method of electing the President"
+     ],
+     [
+      "Canada",
+      "Strong Centre, residuary powers with the Union"
+     ],
+     [
+      "Australia",
+      "Concurrent List, joint sitting"
+     ],
+     [
+      "Germany (Weimar)",
+      "Suspension of rights during Emergency"
+     ],
+     [
+      "South Africa",
+      "Amendment procedure"
+     ],
+     [
+      "Soviet Union",
+      "Fundamental Duties"
+     ],
+     [
+      "Japan",
+      "Procedure established by law"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Three ways to amend",
+   "points": [
+    {
+     "b": "Simple majority",
+     "t": "For example, forming new States or creating a Legislative Council. These are not treated as amendments under Article 368."
+    },
+    {
+     "b": "Special majority",
+     "t": "A majority of the total membership and two-thirds of members present and voting, in each House. Used for Fundamental Rights and Directive Principles."
+    },
+    {
+     "b": "Special majority with ratification",
+     "t": "At least half the State legislatures must also agree, for federal matters such as the Seventh Schedule, the election of the President and Article 368 itself."
+    }
+   ]
+  },
+  {
+   "h": "Road to the basic structure",
+   "points": [
+    {
+     "b": "Shankari Prasad, 1951, and Sajjan Singh, 1965",
+     "t": "Parliament can amend any part, including Fundamental Rights."
+    },
+    {
+     "b": "Golaknath, 1967",
+     "t": "Parliament cannot take away Fundamental Rights."
+    },
+    {
+     "b": "24th Amendment, 1971",
+     "t": "Restored Parliament's power to amend every part."
+    },
+    {
+     "b": "Kesavananda Bharati, 1973",
+     "t": "By 7 to 6: every part can be amended, but the basic structure cannot be destroyed."
+    },
+    {
+     "b": "Minerva Mills, 1980",
+     "t": "Limited amending power is itself basic; harmony between Fundamental Rights and Directive Principles is basic."
+    },
+    {
+     "b": "I.R. Coelho, 2007",
+     "t": "Laws placed in the Ninth Schedule after 24 April 1973 can be tested against the basic structure."
+    },
+    {
+     "b": "NJAC case, 2015",
+     "t": "Struck down the 99th Amendment to protect judicial independence."
+    }
+   ]
+  },
+  {
+   "h": "Both sides of the doctrine",
+   "points": [
+    {
+     "b": "For",
+     "t": "It protects democracy, secularism, federalism and judicial review from a passing majority."
+    },
+    {
+     "b": "Against",
+     "t": "The phrase is not in the text, the list is open-ended and unelected judges decide it."
+    },
+    {
+     "b": "Balanced view",
+     "t": "The Court has used it rarely against amendments. Its real force is as a warning, and clearer reasoning would strengthen it."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  "No joint sitting is possible for a Constitution Amendment Bill, and the President must give assent (24th Amendment).",
+  "In the Berubari opinion of 1960 the Preamble was held not to be a part of the Constitution; Kesavananda Bharati reversed this.",
+  "The 42nd Amendment, 1976, added \"Socialist\", \"Secular\" and \"Integrity\" to the Preamble.",
+  "The right to property has been a constitutional right under Article 300A, not a Fundamental Right, since the 44th Amendment, 1978."
+ ],
+ "q": {
+  "text": "The basic structure doctrine limits the majority in order to protect democracy. Critically examine.",
+  "marks": 15,
+  "frame": [
+   "Introduction: Article 368 and the 1973 judgment.",
+   "How it protects: Indira Gandhi v. Raj Narain, Minerva Mills, S.R. Bommai, NJAC.",
+   "Criticism: no textual basis, uncertainty, judicial supremacy.",
+   "Compare: Germany's eternity clause in Article 79(3) writes such limits into the text.",
+   "Conclusion: restraint by both Parliament and the Court keeps the balance."
+  ]
+ },
+ "sources": [
+  {
+   "t": "The Constitution of India, legislative.gov.in",
+   "u": "https://legislative.gov.in/constitution-of-india/"
+  },
+  {
+   "t": "NCERT: Indian Constitution at Work (Class XI)",
+   "u": "https://ncert.nic.in/textbook.php"
+  },
+  {
+   "t": "Granville Austin, The Indian Constitution: Cornerstone of a Nation",
+   "u": ""
+  }
+ ],
+ "updated": "2026-12-23"
+}

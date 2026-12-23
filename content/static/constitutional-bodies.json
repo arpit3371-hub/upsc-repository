@@ -1,0 +1,183 @@
+{
+ "id": "constitutional-bodies",
+ "topic": "b08",
+ "gs": "GS2",
+ "subject": "Polity",
+ "title": "Constitutional bodies",
+ "summary": "Articles, appointment, removal and the real test of independence, in one table.",
+ "intro": "A constitutional body draws its existence from the Constitution, so an ordinary law cannot abolish it. Its independence depends on four things: how members are appointed, how long they serve, how they are removed and who controls their money and staff.",
+ "sections": [
+  {
+   "h": "Know them by article",
+   "table": {
+    "head": [
+     "Body",
+     "Article",
+     "Key point"
+    ],
+    "rows": [
+     [
+      "Attorney General",
+      "76",
+      "Highest law officer; holds office at the pleasure of the President"
+     ],
+     [
+      "Comptroller and Auditor General",
+      "148 to 151",
+      "Audits Union and State accounts"
+     ],
+     [
+      "Advocate General",
+      "165",
+      "State counterpart of the Attorney General"
+     ],
+     [
+      "State Finance Commission",
+      "243I",
+      "Every five years; local body finances"
+     ],
+     [
+      "State Election Commission",
+      "243K, 243ZA",
+      "Panchayat and municipal elections"
+     ],
+     [
+      "GST Council",
+      "279A",
+      "Added by the 101st Amendment, 2016"
+     ],
+     [
+      "Finance Commission",
+      "280",
+      "Every fifth year or earlier"
+     ],
+     [
+      "UPSC and State PSCs",
+      "315 to 323",
+      "Recruitment and advice on service matters"
+     ],
+     [
+      "Election Commission",
+      "324",
+      "Parliament, State legislatures, President, Vice-President"
+     ],
+     [
+      "National Commission for SCs",
+      "338",
+      "Safeguards for Scheduled Castes"
+     ],
+     [
+      "National Commission for STs",
+      "338A",
+      "Separated by the 89th Amendment, 2003"
+     ],
+     [
+      "National Commission for Backward Classes",
+      "338B",
+      "Constitutional status by the 102nd Amendment, 2018"
+     ],
+     [
+      "Officer for linguistic minorities",
+      "350B",
+      "Added by the 7th Amendment, 1956"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "How independence is protected",
+   "points": [
+    {
+     "b": "CAG",
+     "t": "Removed only like a Supreme Court judge; cannot hold further government office; expenses are charged on the Consolidated Fund."
+    },
+    {
+     "b": "Chief Election Commissioner",
+     "t": "Removed only like a Supreme Court judge. Other Election Commissioners can be removed on the CEC's recommendation."
+    },
+    {
+     "b": "UPSC members",
+     "t": "The President can remove a member for misbehaviour only after a Supreme Court inquiry. The Chairman cannot take any further government job."
+    },
+    {
+     "b": "Finance Commission",
+     "t": "Its advice is not binding, but an explanatory memorandum must go to Parliament."
+    }
+   ]
+  },
+  {
+   "h": "Where they fall short",
+   "points": [
+    {
+     "b": "Appointments",
+     "t": "The executive has a large say. The law on Election Commissioners passed in 2023 is debated for this reason."
+    },
+    {
+     "b": "Advice without teeth",
+     "t": "Reports of the SC and ST Commissions are often tabled late and discussed little."
+    },
+    {
+     "b": "Post-audit",
+     "t": "The CAG examines spending after it happens and does not control the release of money, unlike the office in Britain."
+    },
+    {
+     "b": "State bodies",
+     "t": "Many States delay State Finance Commissions and weaken State Election Commissions."
+    }
+   ]
+  },
+  {
+   "h": "Reforms to quote",
+   "points": [
+    {
+     "b": "Broad selection panel",
+     "t": "The Dinesh Goswami Committee and the 255th Law Commission report support wider consultation for the Election Commission."
+    },
+    {
+     "b": "Equal protection",
+     "t": "Give all Election Commissioners the same security of tenure as the CEC."
+    },
+    {
+     "b": "Time limits",
+     "t": "Fix a period for tabling reports with an action-taken note."
+    },
+    {
+     "b": "Own secretariat and budget",
+     "t": "Reduce dependence on the ministry being examined."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  "NITI Aayog, NHRC, CIC, CVC and Lokpal are not constitutional bodies. NITI Aayog was created by a Cabinet resolution; the other four are statutory.",
+  "The Election Commission does not conduct panchayat and municipal elections.",
+  "The Attorney General can speak in both Houses but cannot vote, and is not a full-time government servant.",
+  "A State PSC member is appointed by the Governor but removed by the President."
+ ],
+ "q": {
+  "text": "Constitutional status is necessary but not sufficient for institutional independence. Discuss with examples.",
+  "marks": 15,
+  "frame": [
+   "Introduction: what constitutional status gives, namely permanence and defined powers.",
+   "Safeguards that work: CAG, CEC, UPSC.",
+   "Gaps: appointment, late reports, staff and funds, weak State bodies.",
+   "Case: Anoop Baranwal (2023) and the law that followed.",
+   "Conclusion: independence rests on design, resources and political restraint together."
+  ]
+ },
+ "sources": [
+  {
+   "t": "The Constitution of India, legislative.gov.in",
+   "u": "https://legislative.gov.in/constitution-of-india/"
+  },
+  {
+   "t": "Election Commission of India",
+   "u": "https://www.eci.gov.in/"
+  },
+  {
+   "t": "Comptroller and Auditor General of India",
+   "u": "https://cag.gov.in/"
+  }
+ ],
+ "updated": "2026-12-23"
+}

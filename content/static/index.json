@@ -1,0 +1,66 @@
+[
+ {
+  "id": "freedom-struggle",
+  "topic": "a03",
+  "gs": "GS1",
+  "subject": "Modern history",
+  "title": "The freedom struggle, 1885 to 1947",
+  "summary": "Stages, methods, social groups and debates of the national movement, with a timeline."
+ },
+ {
+  "id": "plates-and-monsoon",
+  "topic": "a13",
+  "gs": "GS1",
+  "subject": "Physical geography",
+  "title": "Plate tectonics and the Indian monsoon",
+  "summary": "Two ideas that explain most of India's relief, earthquakes, rainfall and farming."
+ },
+ {
+  "id": "constitution-basic-structure",
+  "topic": "b01",
+  "gs": "GS2",
+  "subject": "Polity",
+  "title": "Making of the Constitution, amendment and basic structure",
+  "summary": "Where the Constitution came from, how it changes, and what can never be destroyed."
+ },
+ {
+  "id": "constitutional-bodies",
+  "topic": "b08",
+  "gs": "GS2",
+  "subject": "Polity",
+  "title": "Constitutional bodies",
+  "summary": "Articles, appointment, removal and the real test of independence, in one table."
+ },
+ {
+  "id": "government-budgeting",
+  "topic": "c03",
+  "gs": "GS3",
+  "subject": "Economy",
+  "title": "Government budgeting",
+  "summary": "The budget cycle, funds, deficits, FRBM and how Parliament controls money."
+ },
+ {
+  "id": "disaster-management",
+  "topic": "c15",
+  "gs": "GS3",
+  "subject": "Disaster management",
+  "title": "Disaster management",
+  "summary": "Risk, institutions, the Sendai Framework and what works on the ground."
+ },
+ {
+  "id": "foundational-values",
+  "topic": "d03",
+  "gs": "GS4",
+  "subject": "Ethics",
+  "title": "Aptitude and foundational values of civil services",
+  "summary": "Integrity, impartiality, objectivity, dedication and compassion, each with a test and an example."
+ },
+ {
+  "id": "emotional-intelligence",
+  "topic": "d04",
+  "gs": "GS4",
+  "subject": "Ethics",
+  "title": "Emotional intelligence in administration",
+  "summary": "Models, uses, limits and a method for case studies."
+ }
+]

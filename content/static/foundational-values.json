@@ -1,0 +1,182 @@
+{
+ "id": "foundational-values",
+ "topic": "d03",
+ "gs": "GS4",
+ "subject": "Ethics",
+ "title": "Aptitude and foundational values of civil services",
+ "summary": "Integrity, impartiality, objectivity, dedication and compassion, each with a test and an example.",
+ "intro": "Aptitude is the potential to do a job well. Foundational values decide what that ability is used for. A skilled officer without values is dangerous; a well-meaning officer without skill is ineffective.",
+ "sections": [
+  {
+   "h": "The values, with a simple test",
+   "table": {
+    "head": [
+     "Value",
+     "Meaning",
+     "Ask yourself"
+    ],
+    "rows": [
+     [
+      "Integrity",
+      "Thought, word and action agree, even when nobody watches",
+      "Would I defend this in public?"
+     ],
+     [
+      "Impartiality",
+      "Same treatment for the same case",
+      "Would I do this for a stranger?"
+     ],
+     [
+      "Non-partisanship",
+      "Loyal service to any elected government, without party preference",
+      "Would my advice change with the ruling party?"
+     ],
+     [
+      "Objectivity",
+      "Decisions on evidence and rules, not feeling",
+      "What are the facts on file?"
+     ],
+     [
+      "Dedication",
+      "Commitment to duty beyond minimum effort",
+      "Did the work reach the last person?"
+     ],
+     [
+      "Empathy",
+      "Understanding another person's situation",
+      "What does this feel like from the other side of the desk?"
+     ],
+     [
+      "Tolerance",
+      "Respect for views and ways of life one does not share",
+      "Have I heard the other view?"
+     ],
+     [
+      "Compassion",
+      "Empathy that leads to action",
+      "What can I lawfully do to reduce this suffering?"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Pairs that confuse",
+   "points": [
+    {
+     "b": "Integrity and honesty",
+     "t": "Honesty is telling the truth. Integrity is wider: consistent moral conduct even at a cost."
+    },
+    {
+     "b": "Impartiality and non-partisanship",
+     "t": "Impartiality is about citizens. Non-partisanship is about politics."
+    },
+    {
+     "b": "Neutrality, passive and active",
+     "t": "Passive neutrality only follows orders. Active neutrality gives frank advice on law and the public interest, then carries out lawful decisions."
+    },
+    {
+     "b": "Empathy, sympathy and compassion",
+     "t": "Sympathy feels for a person, empathy understands from within, compassion acts."
+    },
+    {
+     "b": "Aptitude and attitude",
+     "t": "Aptitude is capacity. Attitude is a settled leaning for or against something."
+    }
+   ]
+  },
+  {
+   "h": "Where they come from",
+   "points": [
+    {
+     "b": "Constitution",
+     "t": "Equality in Article 14, and the Preamble's justice, liberty, equality and fraternity."
+    },
+    {
+     "b": "Conduct rules",
+     "t": "The All India Services (Conduct) Rules, 1968, ask for integrity, political neutrality and courtesy to the public."
+    },
+    {
+     "b": "Second Administrative Reforms Commission",
+     "t": "Its fourth report, Ethics in Governance (2007), asked for stronger codes and action against corruption."
+    },
+    {
+     "b": "Nolan Committee, United Kingdom, 1995",
+     "t": "Selflessness, integrity, objectivity, accountability, openness, honesty and leadership."
+    },
+    {
+     "b": "Indian thought",
+     "t": "Nishkama karma from the Gita: do your duty without attachment to reward."
+    }
+   ]
+  },
+  {
+   "h": "When values clash",
+   "points": [
+    {
+     "b": "Rules or compassion",
+     "t": "Use the discretion the rule allows, record reasons and suggest a change in the rule if it causes injustice."
+    },
+    {
+     "b": "Loyalty or integrity",
+     "t": "Loyalty is owed to the Constitution, not to a person."
+    },
+    {
+     "b": "Transparency or confidentiality",
+     "t": "Disclose by default; withhold only for a reason the law recognises."
+    },
+    {
+     "b": "Speed or fairness",
+     "t": "An emergency may shorten procedure but should not remove accountability."
+    }
+   ]
+  },
+  {
+   "h": "Examples to use",
+   "points": [
+    {
+     "b": "T.N. Seshan",
+     "t": "Enforced the election code using existing powers."
+    },
+    {
+     "b": "Armstrong Pame",
+     "t": "Mobilised citizens to build a road in Manipur."
+    },
+    {
+     "b": "Sardar Patel",
+     "t": "Defended a civil service that could speak its mind."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  "Do not define a value and stop. Add an example and a dilemma in which it is tested.",
+  "Do not write that compassion means breaking rules. Show lawful discretion.",
+  "Do not treat neutrality as silence."
+ ],
+ "q": {
+  "text": "Impartiality without compassion can become injustice. Explain with an example from administration.",
+  "marks": 10,
+  "frame": [
+   "Introduction: define both values in one line each.",
+   "Example: an elderly woman denied a pension because her fingerprint does not match.",
+   "Impartial and compassionate response: use the exception procedure for all such cases, not for her alone.",
+   "Principle: treat unequal situations with fairness, as Article 14 permits reasonable classification.",
+   "Conclusion: compassion guides discretion and impartiality keeps it fair."
+  ]
+ },
+ "sources": [
+  {
+   "t": "Second Administrative Reforms Commission, Fourth Report: Ethics in Governance",
+   "u": "https://darpg.gov.in/arc-reports"
+  },
+  {
+   "t": "The Seven Principles of Public Life, UK Government",
+   "u": "https://www.gov.uk/government/publications/the-7-principles-of-public-life"
+  },
+  {
+   "t": "The Constitution of India, legislative.gov.in",
+   "u": "https://legislative.gov.in/constitution-of-india/"
+  }
+ ],
+ "updated": "2026-12-23"
+}

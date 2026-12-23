@@ -2,7 +2,7 @@
 const $=i=>document.getElementById(i), E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const TY={case:['Judgments','Judgment'],committee:['Committees','Committee'],study:['Case studies','Case study'],foreign:['Laws abroad','Law abroad'],report:['Reports and data','Report'],law:['Laws and treaties','Law or treaty'],thinker:['Thinkers and ideas','Thinker or idea']};
 const PAPERS=[['GS1','Society, history','heritage-ppp'],['GS2','Polity, world','delimitation-107'],['GS3','Economy, nature','women-work'],['GS4','Ethics','anti-doping'],['','Every issue','aravalli']];
-let syl=[],topic='',shown=36;
+let stat=[],sp='',syl=[],topic='',shown=36;
 let idx={days:[],log:[],exam:[]},issues=[],bank=[],nums=[],quiz=[],pre=[],lives=[],mains=[],mp='',loaded=0,paper='',type='',ready=false;
 const STEP=30;
 let saved=[];try{saved=JSON.parse(localStorage.getItem('aj-saved')||'[]')}catch{}
@@ -70,7 +70,7 @@ function quizView(){
 function progress(){const n=issues.filter(i=>read.includes(i.id)).length;$('ptext').textContent=n?`You have read ${n} of ${issues.length} issues`:`${issues.length} issues to read`;$('pbar').style.width=(issues.length?n/issues.length*100:0)+'%'}
 function count(){if(calm)return;document.querySelectorAll('#figs b').forEach((b,k)=>{const n=nums[k],v=+n.value,d=(n.value.split('.')[1]||'').length,t0=performance.now();const f=t=>{const p=Math.min(1,(t-t0)/900);b.textContent=(v*(1-(1-p)**3)).toFixed(d)+n.unit;if(p<1)requestAnimationFrame(f);else b.textContent=n.value+n.unit};requestAnimationFrame(f)})}
 function ticker(){const t=(idx.log||[]).slice(0,8).map(c=>/^[ibn]-[\w-]+$/.test(c.ref||'')?`<a href="#${c.ref}">${E(c.text)}</a>`:'').join('')+issues.slice(0,6).map(i=>`<a href="#i-${E(i.id)}">${E(i.title)}</a>`).join('');$('tick').innerHTML=`<div>${t}</div><div aria-hidden="true" inert>${t}</div>`}
-function today(){$('livehome').innerHTML=['case','committee'].map(newest).filter(Boolean).map(v=>`<a href="#l-${E(v.id)}"><em class="dot" aria-hidden="true"></em><span><small>${lk[v.kind]} of the day</small><b>${E(v.title)}</b><span>${E(v.line)}</span></span></a>`).join('');$('pn').textContent=`${pre.length} questions with full explanations`;$('mn').textContent=`${mains.length} model answers for GS1 to GS4 and essay`;spot();quizView();progress();
+function today(){$('livehome').innerHTML=['case','committee'].map(newest).filter(Boolean).map(v=>`<a href="#l-${E(v.id)}"><em class="dot" aria-hidden="true"></em><span><small>${lk[v.kind]} of the day</small><b>${E(v.title)}</b><span>${E(v.line)}</span></span></a>`).join('');$('sn').textContent=`${stat.length} complete notes for GS1 to GS4`;$('pn').textContent=`${pre.length} questions with full explanations`;$('mn').textContent=`${mains.length} model answers for GS1 to GS4 and essay`;spot();quizView();progress();
   const now=new Date();now.setHours(0,0,0,0);
   examClock();
   $('arcade').innerHTML=PAPERS.map(([g,t,p])=>{const n=g?issues.filter(i=>i.gs.includes(g)).length:issues.length;return`<button data-gs="${g}" aria-pressed="${paper===g}"><img src="img/${p}.jpg" alt="" loading="lazy">${tag(issues.find(i=>i.id==p)?.image)}<b>${g||'All'}</b><span>${t}</span><span>${n} issue${n==1?'':'s'}</span></button>`}).join('');
@@ -99,17 +99,41 @@ function bankView(){
   $('blist').innerHTML=l.slice(0,shown).map(card).join('');$('bmore').hidden=l.length<=shown;
 }
 const numbersView=()=>$('nlist').innerHTML=nums.map(n=>`<a href="#n-${E(n.id)}"><h3>${E(n.label)}</h3><div class="big">${E(n.value)}${E(n.unit)}</div><p>${E(n.asof)}</p>${bars(n)}</a>`).join('');
-const find=k=>({i:issues,b:bank,n:nums,m:mains,l:lives})[k[0]]?.find(x=>x.id==k.slice(2));
+const find=k=>({s:stat,i:issues,b:bank,n:nums,m:mains,l:lives})[k[0]]?.find(x=>x.id==k.slice(2));
 function savedView(){
   const l=saved.map(k=>[k,find(k)]).filter(x=>x[1]);
   $('slist').innerHTML=l.map(([k,x])=>k[0]=='b'?card(x):`<div class="card"><h3><a href="#${E(k)}">${E(x.title||x.label||x.q)}</a></h3><p>${E(x.summary||x.why||x.line||x.paper+', '+x.marks+' marks')}</p>${save(k)}</div>`).join('')||'<p>Nothing saved yet. Use “Save to my notes” on any issue or value addition.</p>';
   $('copyall').disabled=$('clear').disabled=!l.length;
 }
-const note=(k,x)=>k[0]=='l'?[x.title+' ('+x.meta+')',x.background,x.pointsTitle+':',...x.points.map((p,n)=>(n+1)+'. '+p),'Value: '+x.value,'Limits: '+x.limit,'Line: '+x.line].join('\n'):k[0]=='m'?[x.q,...(x.case?[x.case]:[]),'Approach:',...x.approach.map(a=>'- '+a),...(x.essay||['Introduction: '+x.intro,...x.parts.flatMap(p=>[p.h,...p.points.map((t,n)=>(n+1)+'. '+t.b+': '+t.t)]),'Conclusion: '+x.close])].join('\n'):k[0]=='i'?[x.title,x.summary,'Facts:',...x.facts.map(f=>'- '+f),'Thesis: '+x.thesis,'Antithesis: '+x.antithesis,'Synthesis: '+x.synthesis,...x.cross.map(c=>c.lens+': '+c.view),'Question: '+x.q.text].join('\n'):k[0]=='b'?[x.title+' ('+x.meta+')',x.gist,'Use for: '+x.use,'Line: '+x.line].join('\n'):[x.label+': '+x.value+x.unit+' ('+x.asof+')',x.synthesis].join('\n');
+const note=(k,x)=>k[0]=='s'?[x.title,x.intro||x.summary,...(x.sections||[]).flatMap(c=>['',c.h,...(c.points||[]).map(p=>'- '+p.b+': '+p.t),...(c.table?[c.table.head.join(' | '),...c.table.rows.map(r=>r.join(' | '))]:[])]),...(x.timeline?['','Timeline',...x.timeline.map(t=>t.join(': '))]:[]),...(x.traps?['','Prelims traps',...x.traps.map(t=>'- '+t)]:[]),...(x.q?['','Mains: '+x.q.text,...x.q.frame.map(t=>'- '+t)]:[])].join('\n'):k[0]=='l'?[x.title+' ('+x.meta+')',x.background,x.pointsTitle+':',...x.points.map((p,n)=>(n+1)+'. '+p),'Value: '+x.value,'Limits: '+x.limit,'Line: '+x.line].join('\n'):k[0]=='m'?[x.q,...(x.case?[x.case]:[]),'Approach:',...x.approach.map(a=>'- '+a),...(x.essay||['Introduction: '+x.intro,...x.parts.flatMap(p=>[p.h,...p.points.map((t,n)=>(n+1)+'. '+t.b+': '+t.t)]),'Conclusion: '+x.close])].join('\n'):k[0]=='i'?[x.title,x.summary,'Facts:',...x.facts.map(f=>'- '+f),'Thesis: '+x.thesis,'Antithesis: '+x.antithesis,'Synthesis: '+x.synthesis,...x.cross.map(c=>c.lens+': '+c.view),'Question: '+x.q.text].join('\n'):k[0]=='b'?[x.title+' ('+x.meta+')',x.gist,'Use for: '+x.use,'Line: '+x.line].join('\n'):[x.label+': '+x.value+x.unit+' ('+x.asof+')',x.synthesis].join('\n');
+// Static notes: content/static/index.json lists them, content/static/<id>.json holds each full note
+async function loadNote(id){const n=stat.find(x=>x.id==id);if(n&&!n.sections)Object.assign(n,await get(`static/${id}.json`).catch(()=>({})));return n}
+const SN={GS1:'History, society, geography',GS2:'Polity, governance, world',GS3:'Economy, environment, security',GS4:'Ethics'};
+function staticView(){
+  const ps=[...new Set(['GS1','GS2','GS3','GS4',...stat.map(n=>n.gs)])],q=$('q-static').value.trim();
+  $('stp').innerHTML=[['','All papers'],...ps.map(p=>[p,p])].map(([k,t])=>`<button data-sp="${E(k)}" aria-pressed="${sp===k}">${E(t)}</button>`).join('');
+  const l=stat.filter(n=>(!sp||n.gs==sp)&&(!q||has([n,syl.find(t=>t.id==n.topic)?.name],q)));
+  $('stc').textContent=l.length?`${l.length} note${l.length==1?'':'s'}`:'No note on this yet. Try a shorter word or another paper.';
+  $('stl').innerHTML=ps.filter(p=>!sp||p==sp).map(p=>{const a=l.filter(n=>n.gs==p),rest=q?[]:syl.filter(t=>t.gs==p&&!stat.some(n=>n.topic==t.id));return a.length||rest.length?`<section class="stg"><h2>${E(p)}${SN[p]?`: ${SN[p]}`:''}</h2><div class="stgrid">${a.map(n=>`<a class="stn" href="#s-${E(n.id)}"><small>${E(n.subject)}</small><b>${E(n.title)}</b><span>${E(n.summary)}</span></a>`).join('')}</div>${rest.length?`<details class="soon"><summary>Topics to be added (${rest.length})</summary><ul>${rest.map(t=>`<li>${E(t.name)}</li>`).join('')}</ul></details>`:''}</section>`:''}).join('');
+}
+const stTable=t=>`<div class="scroll"><table class="stt"><thead><tr>${t.head.map(h=>`<th scope="col">${E(h)}</th>`).join('')}</tr></thead><tbody>${t.rows.map(r=>`<tr>${r.map((c,i)=>i?`<td data-h="${E(t.head[i])}">${E(c)}</td>`:`<th scope="row">${E(c)}</th>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+function noteBody(x){
+  if(!x.sections)return'<h1>This note did not load</h1><p>Check your connection and reload the page. <a href="#static">Go to all static notes</a></p>';
+  const vs=bank.filter(b=>(b.topics||[]).includes(x.topic)),nx=stat.filter(n=>n.gs==x.gs&&n.id!=x.id).slice(0,3),t=syl.find(s=>s.id==x.topic);
+  return`<a class="back" href="#static">All static notes</a><div class="m"><b>${E(x.gs)}</b><span>${E(x.subject)}</span></div><h1>${E(x.title)}</h1><p class="lead">${E(x.intro)}</p>${t?`<p><strong>Syllabus:</strong> ${E(t.name)}</p>`:''}<div class="row">${save('s-'+x.id)}<button class="quiet" data-copy="s-${E(x.id)}">Copy as notes</button></div>
+  <div class="stb">${x.sections.map(c=>`<section><h2>${E(c.h)}</h2>${c.points?`<dl class="stp">${c.points.map(p=>`<div><dt>${E(p.b)}</dt><dd>${E(p.t)}</dd></div>`).join('')}</dl>`:''}${c.table?stTable(c.table):''}</section>`).join('')}
+  ${x.timeline?`<section><h2>Timeline</h2><ol class="tml">${x.timeline.map(([y,e])=>`<li><b>${E(y)}</b><span>${E(e)}</span></li>`).join('')}</ol></section>`:''}
+  <section class="trap"><h2>${x.gs=='GS4'?'Common mistakes':'Prelims traps'}</h2>${list(x.traps)}</section>
+  <section class="ans"><h2>Write this answer</h2><p class="qt">${E(x.q.text)} (${E(x.q.marks)} marks)</p><ol>${x.q.frame.map(f=>`<li>${E(f)}</li>`).join('')}</ol></section>
+  ${vs.length?`<section><h2>Value addition for this topic</h2><div class="stgrid">${vs.slice(0,6).map(b=>`<a class="stn" href="#b-${E(b.id)}"><small>${E(TY[b.type]?.[1])}</small><b>${E(b.title)}</b><span>${E(b.line)}</span></a>`).join('')}</div></section>`:''}
+  ${nx.length?`<section><h2>More ${E(x.gs)} notes</h2><div class="stgrid">${nx.map(n=>`<a class="stn" href="#s-${E(n.id)}"><small>${E(n.subject)}</small><b>${E(n.title)}</b><span>${E(n.summary)}</span></a>`).join('')}</div></section>`:''}
+  <section><h2>Read further</h2>${srcs(x.sources)}</section></div>`;
+}
 function itemView(k){
   const x=find(k),el=$('v-item');
   if(!x){el.innerHTML='<h1>This entry is not here</h1><p>It may be in an older day that has not loaded, or it may have moved. <a href="#issues">Go to all issues</a></p>';return}
-  if(k[0]=='l')el.innerHTML=`<a class="back" href="#live">Live</a><div class="lvs one">${lcard(x)}</div>`;
+  if(k[0]=='s')el.innerHTML=noteBody(x);
+  else if(k[0]=='l')el.innerHTML=`<a class="back" href="#live">Live</a><div class="lvs one">${lcard(x)}</div>`;
   else if(k[0]=='m')el.innerHTML=mbody(x);
   else if(k[0]=='i'){
     if(!read.includes(x.id)){read.push(x.id);try{localStorage.setItem('aj-read',JSON.stringify(read))}catch{}}
@@ -166,7 +190,7 @@ function pracView(){
 const mbody=x=>`<a class="back" href="#mains">All Mains questions</a><div class="m"><b>${E(x.paper)}</b><span>${E(x.topic)}</span><span>${E(x.marks)} marks</span><span>${E(x.words)} words</span></div><h1 class="mq">${E(x.q)}</h1>${x.case?`<div class="ans"><h2>The case</h2><p>${E(x.case)}</p></div>`:''}<div class="row">${save('m-'+x.id)}<button class="quiet" data-copy="m-${E(x.id)}">Copy answer</button></div><div class="ans"><h2>Approach</h2>${list(x.approach)}</div><h2>Model answer</h2>${x.essay?`<div class="essay">${x.essay.map(p=>`<p>${E(p)}</p>`).join('')}</div>`:`<p><strong>Introduction.</strong> ${E(x.intro)}</p>${x.parts.map(p=>`<section><h2>${E(p.h)}</h2><ol class="pts">${p.points.map(t=>`<li><strong>${E(t.b)}.</strong> ${E(t.t)}</li>`).join('')}</ol></section>`).join('')}<p><strong>Conclusion.</strong> ${E(x.close)}</p>`}${issueLink(x)}<h2>Sources</h2>${srcs(x.sources)}`;
 let prof={name:'Arpit Jain',role:'Founder of Mimansa, researcher and PhD scholar',sections:[]};
 // content/profile.json: about = text; sections = [{title, items:[text or {t,u}]}]
-const aboutView=()=>{const ss=(prof.sections||[]).filter(s=>s.items?.length);$('v-about').innerHTML=`<div class="who"><div class="mono" aria-hidden="true"><img src="img/logo-seal.svg" alt=""></div><div><h1>${E(prof.name)}</h1><p class="lead">${E(prof.role)}</p><p>${prof.about?E(prof.about):'Profile details will be added soon.'}</p><a class="tg" href="https://t.me/upsccontentnotes" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 4 2.500 11.300l5.700 1.900L18 7l-7.500 7.700-.3 4.800 3-3 4 3z"/></svg>Join our Telegram</a></div></div>${ss.map(s=>`<section class="card"><h2>${E(s.title)}</h2><ul>${s.items.map(i=>i.u&&/^https:\/\//.test(i.u)?`<li><a href="${E(i.u)}" target="_blank" rel="noopener">${E(i.t)}</a></li>`:`<li>${E(i.t||i)}</li>`).join('')}</ul></section>`).join('')}<h2>Mimansa: The Well of Analysis</h2><p>Mimansa means deep inquiry. It is also the name of one of the six classical schools of Indian philosophy. Each issue here is studied in the same spirit: facts first, then thesis, antithesis and synthesis.</p><h2>Explore Mimansa</h2><div class="explore">${[['issues',issues.length,'issues in depth'],['prelims',pre.length,'Prelims questions'],['mains',mains.length,'Mains answers'],['bank',bank.length,'value additions']].map(([k,n,t])=>`<a href="#${k}"><b>${n}</b>${t}</a>`).join('')}</div>`};
+const aboutView=()=>{const ss=(prof.sections||[]).filter(s=>s.items?.length);$('v-about').innerHTML=`<div class="who"><div class="mono" aria-hidden="true"><img src="img/logo-seal.svg" alt=""></div><div><h1>${E(prof.name)}</h1><p class="lead">${E(prof.role)}</p><p>${prof.about?E(prof.about):'Profile details will be added soon.'}</p><a class="tg" href="https://t.me/upsccontentnotes" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 4 2.500 11.300l5.700 1.900L18 7l-7.500 7.700-.3 4.800 3-3 4 3z"/></svg>Join our Telegram</a></div></div>${ss.map(s=>`<section class="card"><h2>${E(s.title)}</h2><ul>${s.items.map(i=>i.u&&/^https:\/\//.test(i.u)?`<li><a href="${E(i.u)}" target="_blank" rel="noopener">${E(i.t)}</a></li>`:`<li>${E(i.t||i)}</li>`).join('')}</ul></section>`).join('')}<h2>Mimansa: The Well of Analysis</h2><p>Mimansa means deep inquiry. It is also the name of one of the six classical schools of Indian philosophy. Each issue here is studied in the same spirit: facts first, then thesis, antithesis and synthesis.</p><h2>Explore Mimansa</h2><div class="explore">${[['static',stat.length,'static notes'],['issues',issues.length,'issues in depth'],['prelims',pre.length,'Prelims questions'],['mains',mains.length,'Mains answers'],['bank',bank.length,'value additions']].map(([k,n,t])=>`<a href="#${k}"><b>${n}</b>${t}</a>`).join('')}</div>`};
 // Monthly news: content/months/YYYY-MM.json plus every full issue dated in that month
 let mon='',briefs={},mrows=[];
 const mname=m=>day(m+'-01').toLocaleDateString('en-IN',{month:'long',year:'numeric'});
@@ -186,15 +210,16 @@ function monthView(){
   $('mocopy').hidden=!mrows.length;
   $('molist').innerHTML=[...new Set(mrows.map(x=>x.subject))].sort().map(s=>`<section class="mo"><h2>${E(s)}</h2><ul>${mrows.filter(x=>x.subject==s).map(x=>`<li><time datetime="${E(x.date)}">${E(x.date.length>7?day(x.date).toLocaleDateString('en-IN',{day:'numeric',month:'short'}):day(x.date+'-01').toLocaleDateString('en-IN',{month:'short'}))}</time><div><h3>${x.full?`<a href="#i-${E(x.id)}">${E(x.title)}</a>`:E(x.title)}</h3><p>${E(x.text)}</p><div class="m">${gs(x.gs)}${x.full?`<a href="#i-${E(x.id)}">Read the full analysis</a>`:`${['Newspaper','Article','PPT'].includes(x.from)?`<span>${E(x.from)}</span>`:''}${(x.src||[]).map(r=>/^https:\/\//.test(r.u||'')?`<a href="${E(r.u)}" target="_blank" rel="noopener">${E(r.t)}</a>`:`<span>${E(r.t)}</span>`).join('')}`}</div></div></li>`).join('')}</ul></section>`).join('');
 }
-const V={month:monthView,live:liveView,about:aboutView,prelims:prelimsView,mains:mainsView,today,issues:issuesView,bank:bankView,numbers:numbersView,saved:savedView};
+const V={static:staticView,month:monthView,live:liveView,about:aboutView,prelims:prelimsView,mains:mainsView,today,issues:issuesView,bank:bankView,numbers:numbersView,saved:savedView};
 async function route(move){
   if(!ready)return;
   let k=location.hash.slice(1);const mm=/^month(?:-(\d{4}-\d\d))?$/.exec(k);if(mm){if(mm[1]&&(idx.months||[]).includes(mm[1]))mon=mm[1];k='month';await loadMonth(mkey())}
-  const isItem=/^[ibnml]-/.test(k),v=isItem?'item':V[k]?k:'today';
-  while(isItem&&!find(k)&&loaded<idx.days.length)await more();
-  for(const s of['today','month','live','about','prelims','mains','issues','bank','numbers','saved','item'])$('v-'+s).hidden=s!=v;
+  const isItem=/^[sibnml]-/.test(k),v=isItem?'item':V[k]?k:'today';
+  if(k[0]=='s'&&isItem)await loadNote(k.slice(2));
+  while(isItem&&k[0]!='s'&&!find(k)&&loaded<idx.days.length)await more();
+  for(const s of['static','today','month','live','about','prelims','mains','issues','bank','numbers','saved','item'])$('v-'+s).hidden=s!=v;
   isItem?itemView(k):V[v]();
-  const cur=isItem?{i:'issues',b:'bank',n:'numbers',m:'mains',l:'live'}[k[0]]:v;
+  const cur=isItem?{s:'static',i:'issues',b:'bank',n:'numbers',m:'mains',l:'live'}[k[0]]:v;
   document.querySelectorAll('nav a,.name').forEach(a=>a.getAttribute('href')=='#'+cur?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
   document.body.dataset.v=cur;badge();if(move)scrollTo(0,0);
 }
@@ -225,6 +250,7 @@ addEventListener('click',e=>{
   else if(b.id=='mocopy')copy($('mth').textContent+'\n\n'+mrows.map(x=>`${x.date.length>7?fmt(x.date):mname(x.date)} | ${x.subject} | ${x.gs.join(', ')}\n${x.title}\n${x.text}`).join('\n\n'),t=>{b.textContent=t;setTimeout(()=>b.textContent='Copy this list',2500)});
   else if('pk'in d){pk=d.pk;pn=20;pracView();$('prch').querySelector(`[data-pk="${pk}"]`).focus()}
   else if(b.id=='prmore'){pn+=20;pracView()}
+  else if('sp'in d){sp=d.sp;staticView();$('stp').querySelector(`[data-sp="${sp}"]`).focus()}
   else if('mp'in d){mp=d.mp;pn=20;mainsView();$('mpapers').querySelector(`[data-mp="${mp}"]`).focus()}
   else if(b.id=='preset'){pans={};try{localStorage.removeItem('aj-prelims')}catch{};prelimsView()}
   else if('go'in d){at+=+d.go;flip=0;spot();$('spot').querySelector(`[data-go="${d.go}"]`).focus()}
@@ -235,19 +261,20 @@ addEventListener('click',e=>{
   else if(b.id=='tstop'){const p=$('tick').classList.toggle('off');document.documentElement.classList.toggle('still',p);b.setAttribute('aria-pressed',p);b.textContent=p?'Play':'Pause'}
   else if(d.save){const on=saved.includes(d.save);saved=on?saved.filter(x=>x!=d.save):[...saved,d.save];keep();badge();if(!$('v-saved').hidden)savedView();else{b.textContent=on?'Save to my notes':'Saved';b.setAttribute('aria-pressed',!on)}}
   else if(d.copy)copy(note(d.copy,find(d.copy)),m=>{b.textContent=m;setTimeout(()=>b.textContent='Copy as notes',2500)});
-  else if(b.id=='copyall')copy(saved.map(k=>[k,find(k)]).filter(x=>x[1]).map(x=>note(...x)).join('\n\n'),m=>$('copied').textContent=m);
+  else if(b.id=='copyall')Promise.all(saved.filter(k=>k[0]=='s').map(k=>loadNote(k.slice(2)))).then(()=>copy(saved.map(k=>[k,find(k)]).filter(x=>x[1]).map(x=>note(...x)).join('\n\n'),m=>$('copied').textContent=m));
   else if(b.id=='clear'){if(b.dataset.ok){saved=[];keep();badge();savedView();delete b.dataset.ok;b.textContent='Clear notes'}else{b.dataset.ok=1;b.textContent='Tap again to clear';setTimeout(()=>{delete b.dataset.ok;b.textContent='Clear notes'},4000)}}
   else if(b.id=='older')more().then(issuesView);
 });
 for(const i of['q-issue','f-gs','f-sub'])$(i).addEventListener('input',()=>ready&&issuesView());
 for(const i of['q-month','mo-gs','mo-sub'])$(i).addEventListener('input',()=>ready&&monthView());
+$('q-static').addEventListener('input',()=>ready&&staticView());
 for(const i of['p-sub','p-fmt'])$(i).addEventListener('input',()=>ready&&prelimsView());
 for(const i of['q-bank','b-gs'])$(i).addEventListener('input',()=>ready&&bankView());
 addEventListener('hashchange',()=>route(true));
 (async()=>{
   try{
     [idx,bank,nums,syl]=await Promise.all([get('index.json'),get('bank.json'),get('numbers.json'),get('syllabus.json')]);
-    await more();prof=await get('profile.json').catch(()=>prof);ready=true;$('load').hidden=true;$('upd').textContent='Last updated '+fmt(idx.updated);ticker();route();count();play();
+    stat=await get('static/index.json').catch(()=>[]);await more();prof=await get('profile.json').catch(()=>prof);ready=true;$('load').hidden=true;$('upd').textContent='Last updated '+fmt(idx.updated);ticker();route();count();play();
   }catch{$('load').textContent='The issues did not load. Check your connection and reload the page.'}
 })();
 }

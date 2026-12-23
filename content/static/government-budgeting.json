@@ -1,0 +1,200 @@
+{
+ "id": "government-budgeting",
+ "topic": "c03",
+ "gs": "GS3",
+ "subject": "Economy",
+ "title": "Government budgeting",
+ "summary": "The budget cycle, funds, deficits, FRBM and how Parliament controls money.",
+ "intro": "The Constitution does not use the word \"budget\". Article 112 asks for an Annual Financial Statement. Behind it stands one democratic rule: no tax without law, and no spending without the consent of the legislature.",
+ "sections": [
+  {
+   "h": "Constitutional basis",
+   "points": [
+    {
+     "b": "Article 112",
+     "t": "Annual Financial Statement of estimated receipts and spending."
+    },
+    {
+     "b": "Article 265",
+     "t": "No tax except by authority of law."
+    },
+    {
+     "b": "Article 266",
+     "t": "Consolidated Fund and Public Account. Money leaves the Consolidated Fund only by law."
+    },
+    {
+     "b": "Article 267",
+     "t": "Contingency Fund, held for the President to meet unforeseen needs. Its corpus was raised from ₹500 crore to ₹30,000 crore in 2021."
+    },
+    {
+     "b": "Articles 113 to 116",
+     "t": "Demands for grants, Appropriation Bill, supplementary grants, and vote on account."
+    }
+   ]
+  },
+  {
+   "h": "Stages in Parliament",
+   "points": [
+    {
+     "b": "1. Presentation",
+     "t": "On 1 February since 2017, so that spending can start with the new financial year."
+    },
+    {
+     "b": "2. General discussion",
+     "t": "No vote is taken."
+    },
+    {
+     "b": "3. Scrutiny by standing committees",
+     "t": "Departmental committees examine the demands."
+    },
+    {
+     "b": "4. Voting on demands",
+     "t": "Only the Lok Sabha votes. Demands not discussed in time are passed together by the guillotine."
+    },
+    {
+     "b": "5. Appropriation Bill",
+     "t": "Allows withdrawal from the Consolidated Fund."
+    },
+    {
+     "b": "6. Finance Bill",
+     "t": "Gives effect to the tax proposals."
+    }
+   ]
+  },
+  {
+   "h": "Deficits in one table",
+   "table": {
+    "head": [
+     "Measure",
+     "Formula",
+     "What it tells"
+    ],
+    "rows": [
+     [
+      "Revenue deficit",
+      "Revenue expenditure minus revenue receipts",
+      "Borrowing for day-to-day needs"
+     ],
+     [
+      "Effective revenue deficit",
+      "Revenue deficit minus grants for creating capital assets",
+      "Truer picture of consumption"
+     ],
+     [
+      "Fiscal deficit",
+      "Total expenditure minus revenue receipts and non-debt capital receipts",
+      "Total borrowing need"
+     ],
+     [
+      "Primary deficit",
+      "Fiscal deficit minus interest payments",
+      "Effect of this year's policy, without past debt"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Fiscal responsibility",
+   "points": [
+    {
+     "b": "FRBM Act, 2003",
+     "t": "Set targets for cutting deficits and asked for policy statements with the budget."
+    },
+    {
+     "b": "N.K. Singh Committee, 2017",
+     "t": "Suggested debt as the main anchor: 60% of GDP in all, 40% for the Centre and 20% for the States, with a fiscal council."
+    },
+    {
+     "b": "The debate",
+     "t": "Strict rules build trust and hold down interest costs. Rules without flexibility can force cuts in capital spending during a slowdown."
+    },
+    {
+     "b": "Quality matters",
+     "t": "Borrowing for assets that raise growth differs from borrowing for routine spending."
+    }
+   ]
+  },
+  {
+   "h": "Control by Parliament",
+   "points": [
+    {
+     "b": "Policy cut",
+     "t": "Reduces the demand to ₹1, to reject the policy itself."
+    },
+    {
+     "b": "Economy cut",
+     "t": "Reduces it by a stated amount."
+    },
+    {
+     "b": "Token cut",
+     "t": "Reduces it by ₹100, to raise a specific grievance."
+    },
+    {
+     "b": "Public Accounts Committee",
+     "t": "22 members: 15 from the Lok Sabha and 7 from the Rajya Sabha. It examines the CAG's reports."
+    },
+    {
+     "b": "Estimates Committee",
+     "t": "30 members, all from the Lok Sabha."
+    },
+    {
+     "b": "Committee on Public Undertakings",
+     "t": "22 members: 15 and 7."
+    }
+   ]
+  },
+  {
+   "h": "Ways of budgeting",
+   "points": [
+    {
+     "b": "Zero-based",
+     "t": "Every programme must justify itself afresh each cycle."
+    },
+    {
+     "b": "Outcome",
+     "t": "Links money to measurable results."
+    },
+    {
+     "b": "Gender",
+     "t": "Shows how spending reaches women. A gender budget statement has been presented since 2005-06."
+    },
+    {
+     "b": "Recent reform",
+     "t": "The Railway Budget was merged, and the plan and non-plan labels were dropped, from 2017-18."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  "The Rajya Sabha can discuss the budget but cannot vote on demands for grants.",
+  "Recovery of loans and disinvestment are non-debt capital receipts, so they lower the fiscal deficit.",
+  "Interest payments are revenue expenditure. Repayment of a loan is capital expenditure.",
+  "A vote on account covers only expenditure. An interim budget covers both receipts and expenditure."
+ ],
+ "q": {
+  "text": "The quality of public spending matters more than the size of the deficit. Examine.",
+  "marks": 15,
+  "frame": [
+   "Introduction: define fiscal and revenue deficit.",
+   "Why quality matters: capital spending has a stronger effect on growth; revenue deficits burden the future.",
+   "Why size also matters: interest costs, inflation, less room for private borrowing.",
+   "Reforms: outcome budgets, fiscal council, better State finances, timely audit.",
+   "Conclusion: a credible debt path with protected capital spending."
+  ]
+ },
+ "sources": [
+  {
+   "t": "Union Budget documents",
+   "u": "https://www.indiabudget.gov.in/"
+  },
+  {
+   "t": "PRS Legislative Research, committee report summaries",
+   "u": "https://prsindia.org/"
+  },
+  {
+   "t": "The Constitution of India, legislative.gov.in",
+   "u": "https://legislative.gov.in/constitution-of-india/"
+  }
+ ],
+ "updated": "2026-12-23"
+}

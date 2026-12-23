@@ -1,0 +1,176 @@
+{
+ "id": "plates-and-monsoon",
+ "topic": "a13",
+ "gs": "GS1",
+ "subject": "Physical geography",
+ "title": "Plate tectonics and the Indian monsoon",
+ "summary": "Two ideas that explain most of India's relief, earthquakes, rainfall and farming.",
+ "intro": "The movement of plates built India's mountains and still causes its earthquakes. The monsoon, partly shaped by those mountains, decides its rivers, crops and droughts. Learn the two together.",
+ "sections": [
+  {
+   "h": "From drifting continents to moving plates",
+   "points": [
+    {
+     "b": "Continental drift",
+     "t": "Alfred Wegener, 1912: continents were once joined as Pangaea. Evidence came from matching coasts, rocks, fossils and old glacial deposits. He could not explain the force."
+    },
+    {
+     "b": "Sea-floor spreading",
+     "t": "Harry Hess, early 1960s: new crust forms at mid-ocean ridges and moves outward. Matching magnetic stripes on both sides support it."
+    },
+    {
+     "b": "Plate tectonics",
+     "t": "The lithosphere is broken into plates that move over the weaker asthenosphere. Mantle convection, ridge push and slab pull are the main driving forces."
+    }
+   ]
+  },
+  {
+   "h": "Plate boundaries",
+   "table": {
+    "head": [
+     "Boundary",
+     "What happens",
+     "Example"
+    ],
+    "rows": [
+     [
+      "Divergent",
+      "New crust forms; ridges and rift valleys",
+      "Mid-Atlantic Ridge, East African Rift"
+     ],
+     [
+      "Ocean-continent convergent",
+      "Subduction; trench, volcanoes, fold mountains",
+      "Andes"
+     ],
+     [
+      "Ocean-ocean convergent",
+      "Subduction; trench and island arc",
+      "Japan, Mariana"
+     ],
+     [
+      "Continent-continent convergent",
+      "Crust thickens; high fold mountains, strong earthquakes, few volcanoes",
+      "Himalaya"
+     ],
+     [
+      "Transform",
+      "Plates slide past; shallow earthquakes",
+      "San Andreas Fault"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "What this means for India",
+   "points": [
+    {
+     "b": "Himalaya",
+     "t": "Formed by the collision of the Indian and Eurasian plates. The Indian plate still pushes north, so strain keeps building."
+    },
+    {
+     "b": "Andaman and Nicobar",
+     "t": "Lies near a subduction zone, which explains the 2004 earthquake and tsunami and the volcano on Barren Island."
+    },
+    {
+     "b": "Peninsula",
+     "t": "Old and stable, but not free of earthquakes: Latur 1993 and Bhuj 2001 are reminders."
+    },
+    {
+     "b": "Deccan Traps",
+     "t": "Vast basalt flows about 66 million years old; they weather into black cotton soil."
+    }
+   ]
+  },
+  {
+   "h": "How the monsoon works",
+   "points": [
+    {
+     "b": "Differential heating",
+     "t": "Land heats faster than sea, creating low pressure over north-west India. This explains the start, not the whole system."
+    },
+    {
+     "b": "Shift of the ITCZ",
+     "t": "In summer the belt of converging winds moves north over the Ganga plain as the monsoon trough. South-east trade winds cross the Equator and turn into south-westerlies."
+    },
+    {
+     "b": "Tibetan Plateau and jets",
+     "t": "The heated plateau helps form the upper-air high and the tropical easterly jet. The westerly jet moves north of the Himalaya before the onset."
+    },
+    {
+     "b": "Somali jet",
+     "t": "A strong low-level wind that carries moisture across the Arabian Sea."
+    },
+    {
+     "b": "Two branches",
+     "t": "The Arabian Sea branch strikes the Western Ghats. The Bay of Bengal branch reaches the north-east and turns up the Ganga plain."
+    },
+    {
+     "b": "Normal dates",
+     "t": "Onset over Kerala on 1 June; withdrawal from north-west India starts around 17 September."
+    },
+    {
+     "b": "Normal rain",
+     "t": "The June to September average is about 87 cm, roughly three-quarters of the year's rain."
+    }
+   ]
+  },
+  {
+   "h": "Why it varies",
+   "points": [
+    {
+     "b": "El Niño",
+     "t": "Warmer central and eastern Pacific waters often weaken the monsoon, but not every El Niño year is a drought year."
+    },
+    {
+     "b": "La Niña",
+     "t": "Often linked with good rain."
+    },
+    {
+     "b": "Indian Ocean Dipole",
+     "t": "A positive phase, with a warmer western Indian Ocean, can support the monsoon and offset El Niño."
+    },
+    {
+     "b": "Breaks",
+     "t": "When the trough shifts to the Himalayan foothills, the plains turn dry while the foothills get heavy rain."
+    },
+    {
+     "b": "Winter rain",
+     "t": "North-west India gets it from western disturbances; coastal Tamil Nadu from the north-east monsoon."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  "The asthenosphere is part of the upper mantle. The lithosphere is the crust plus the uppermost solid mantle.",
+  "The Himalaya has strong earthquakes but no major active volcano, because continental crust does not subduct easily.",
+  "Tamil Nadu's coast stays fairly dry in the south-west monsoon because it lies in the rain shadow and parallel to the Bay branch.",
+  "A positive Indian Ocean Dipole means a warmer western, not eastern, Indian Ocean."
+ ],
+ "q": {
+  "text": "The Indian monsoon is far more than a large sea breeze. Explain.",
+  "marks": 10,
+  "frame": [
+   "Introduction: the classical theory of land and sea heating.",
+   "What it leaves out: sudden onset, breaks, year-to-year change.",
+   "Modern view: ITCZ shift, jet streams, Tibetan Plateau, Somali jet, ocean links such as ENSO and the Dipole.",
+   "Draw one map showing the two branches and the monsoon trough.",
+   "Conclusion: better forecasting needs ocean and upper-air observation, which matters for farmers."
+  ]
+ },
+ "sources": [
+  {
+   "t": "NCERT: Fundamentals of Physical Geography (Class XI)",
+   "u": "https://ncert.nic.in/textbook.php"
+  },
+  {
+   "t": "NCERT: India: Physical Environment (Class XI)",
+   "u": "https://ncert.nic.in/textbook.php"
+  },
+  {
+   "t": "India Meteorological Department, monsoon reports",
+   "u": "https://mausam.imd.gov.in/"
+  }
+ ],
+ "updated": "2026-12-23"
+}

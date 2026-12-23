@@ -1,0 +1,213 @@
+{
+ "id": "freedom-struggle",
+ "topic": "a03",
+ "gs": "GS1",
+ "subject": "Modern history",
+ "title": "The freedom struggle, 1885 to 1947",
+ "summary": "Stages, methods, social groups and debates of the national movement, with a timeline.",
+ "intro": "The national movement grew from petitions by a small educated group into a mass movement of peasants, workers, women, students and tribal communities. The best way to remember it is in stages: each stage changed the demand, the method and the social base.",
+ "sections": [
+  {
+   "h": "Four stages",
+   "points": [
+    {
+     "b": "Moderates, 1885 to 1905",
+     "t": "Prayer, petition and protest. Their lasting gift was the economic critique of British rule, led by Dadabhai Naoroji's drain theory."
+    },
+    {
+     "b": "Extremists, 1905 to 1918",
+     "t": "Swadeshi, boycott and national education after the partition of Bengal. Tilak, Lajpat Rai, Bipin Chandra Pal and Aurobindo Ghose widened the base."
+    },
+    {
+     "b": "Gandhian mass movements, 1919 to 1942",
+     "t": "Non-Cooperation, Civil Disobedience and Quit India, with constructive work between them."
+    },
+    {
+     "b": "Final phase, 1942 to 1947",
+     "t": "Quit India, the Indian National Army trials, the naval revolt of 1946, the Cabinet Mission and partition."
+    }
+   ]
+  },
+  {
+   "h": "The three great movements compared",
+   "table": {
+    "head": [
+     "Point",
+     "Non-Cooperation 1920-22",
+     "Civil Disobedience 1930-34",
+     "Quit India 1942"
+    ],
+    "rows": [
+     [
+      "Trigger",
+      "Rowlatt Act, Jallianwala Bagh, Khilafat",
+      "Purna Swaraj resolution, salt law",
+      "Failure of the Cripps Mission, war"
+     ],
+     [
+      "Method",
+      "Withdraw cooperation",
+      "Break laws openly",
+      "\"Do or Die\", often without leaders"
+     ],
+     [
+      "Strong groups",
+      "Students, peasants, Khilafat supporters",
+      "Women, merchants, peasants",
+      "Youth, peasants, underground networks"
+     ],
+     [
+      "How it ended",
+      "Withdrawn after Chauri Chaura",
+      "Paused in 1931, withdrawn in 1934",
+      "Suppressed, but British exit became a question of time"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Other streams",
+   "points": [
+    {
+     "b": "Revolutionaries",
+     "t": "Ghadar movement abroad, the Hindustan Socialist Republican Association, Bhagat Singh and Surya Sen. They later linked freedom with socialism."
+    },
+    {
+     "b": "Peasants and workers",
+     "t": "Champaran 1917, Kheda and Ahmedabad 1918, Bardoli 1928, Tebhaga 1946. The All India Trade Union Congress began in 1920 and the All India Kisan Sabha in 1936."
+    },
+    {
+     "b": "Tribal resistance",
+     "t": "Birsa Munda's Ulgulan of 1899-1900 and Alluri Sitarama Raju's Rampa rebellion of 1922-24 defended land and forest rights."
+    },
+    {
+     "b": "Women",
+     "t": "Sarojini Naidu, Aruna Asaf Ali, Usha Mehta, Rani Gaidinliu and thousands of local volunteers."
+    },
+    {
+     "b": "Social reform",
+     "t": "Ambedkar's Mahad Satyagraha of 1927 asked that freedom also mean equality within society."
+    }
+   ]
+  },
+  {
+   "h": "How historians disagree",
+   "points": [
+    {
+     "b": "Imperialist or Cambridge view",
+     "t": "Politics was competition among elites for power and office."
+    },
+    {
+     "b": "Nationalist view",
+     "t": "Colonial exploitation united a people behind a common idea of freedom."
+    },
+    {
+     "b": "Marxist view",
+     "t": "Class interests shaped both the reach and the limits of the movement."
+    },
+    {
+     "b": "Subaltern view",
+     "t": "Peasants, tribal people and workers acted on their own ideas, not only on orders from leaders."
+    }
+   ]
+  }
+ ],
+ "timeline": [
+  [
+   "1885",
+   "Indian National Congress founded"
+  ],
+  [
+   "1905",
+   "Partition of Bengal; Swadeshi movement"
+  ],
+  [
+   "1907",
+   "Congress splits at Surat"
+  ],
+  [
+   "1916",
+   "Lucknow Pact; Home Rule Leagues"
+  ],
+  [
+   "1917",
+   "Champaran Satyagraha"
+  ],
+  [
+   "1919",
+   "Rowlatt Act; Jallianwala Bagh, 13 April"
+  ],
+  [
+   "1920",
+   "Non-Cooperation begins"
+  ],
+  [
+   "1922",
+   "Chauri Chaura; movement withdrawn"
+  ],
+  [
+   "1929",
+   "Lahore session: Purna Swaraj"
+  ],
+  [
+   "1930",
+   "Dandi March, 12 March to 6 April"
+  ],
+  [
+   "1931",
+   "Gandhi-Irwin Pact"
+  ],
+  [
+   "1932",
+   "Poona Pact"
+  ],
+  [
+   "1935",
+   "Government of India Act"
+  ],
+  [
+   "1942",
+   "Cripps Mission; Quit India resolution, 8 August"
+  ],
+  [
+   "1946",
+   "Naval revolt; Cabinet Mission; Constituent Assembly meets"
+  ],
+  [
+   "1947",
+   "Independence and partition"
+  ]
+ ],
+ "traps": [
+  "The Lucknow Pact of 1916 accepted separate electorates. The Poona Pact of 1932 gave reserved seats within joint electorates.",
+  "Champaran 1917 was Gandhi's first civil disobedience in India, Ahmedabad 1918 his first hunger strike there and Kheda 1918 his first non-cooperation.",
+  "Congress did not attend the First Round Table Conference. Gandhi attended the Second, in 1931.",
+  "Purna Swaraj was adopted at Lahore in December 1929. 26 January 1930 was observed as Independence Day."
+ ],
+ "q": {
+  "text": "The strength of the national movement lay in its ability to change its methods without losing its aim. Discuss.",
+  "marks": 15,
+  "frame": [
+   "Introduction: a movement of six decades that moved from petition to mass action.",
+   "Show adaptation: petition, boycott, satyagraha, council entry, constructive work, underground action.",
+   "Show the constant aim: ending colonial rule, with growing social and economic content.",
+   "Show limits: communal division, uneven support across classes and regions, partition.",
+   "Conclusion: the habit of argument, mass participation and restraint shaped the democracy that followed."
+  ]
+ },
+ "sources": [
+  {
+   "t": "NCERT: Themes in Indian History, Part III (Class XII)",
+   "u": "https://ncert.nic.in/textbook.php"
+  },
+  {
+   "t": "Bipan Chandra and others, India's Struggle for Independence",
+   "u": ""
+  },
+  {
+   "t": "Sekhar Bandyopadhyay, From Plassey to Partition",
+   "u": ""
+  }
+ ],
+ "updated": "2026-12-23"
+}

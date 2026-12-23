@@ -70,7 +70,11 @@
   "gs": "Paper I",
   "subject": "Political theory",
   "title": "Political theory: meaning and approaches",
-  "summary": "Normative and empirical theory, the decline debate, and seven approaches compared."
+  "summary": "Normative and empirical theory, the decline debate, and seven approaches compared.",
+  "concepts": [
+   "Decline and resurgence of political theory",
+   "Behaviouralism and post-behaviouralism"
+  ]
  },
  {
   "id": "psir-theories-of-state",
@@ -79,7 +83,15 @@
   "gs": "Paper I",
   "subject": "Political theory",
   "title": "Theories of the State",
-  "summary": "Liberal, neo-liberal, Marxist, pluralist, post-colonial and feminist theories, applied to India."
+  "summary": "Liberal, neo-liberal, Marxist, pluralist, post-colonial and feminist theories, applied to India.",
+  "concepts": [
+   "Liberal theory of the State",
+   "Neo-liberal theory of the State",
+   "Marxist theory of the State",
+   "Pluralist theory of the State",
+   "Post-colonial theory of the State",
+   "Feminist theory of the State"
+  ]
  },
  {
   "id": "psir-justice-rawls",
@@ -88,7 +100,13 @@
   "gs": "Paper I",
   "subject": "Political theory",
   "title": "Justice: Rawls and his critics",
-  "summary": "The original position, two principles, and the libertarian, communitarian, feminist and capability replies."
+  "summary": "The original position, two principles, and the libertarian, communitarian, feminist and capability replies.",
+  "concepts": [
+   "Rawls's theory of justice as fairness",
+   "The communitarian critique of Rawls",
+   "Nozick's entitlement theory",
+   "Sen's idea of justice and the capability approach"
+  ]
  },
  {
   "id": "psir-equality",
@@ -97,7 +115,12 @@
   "gs": "Paper I",
   "subject": "Political theory",
   "title": "Equality: meanings, liberty and affirmative action",
-  "summary": "Formal and substantive equality, equality of what, and reservation in law and theory."
+  "summary": "Formal and substantive equality, equality of what, and reservation in law and theory.",
+  "concepts": [
+   "Equality and liberty",
+   "Equality of what: welfare, resources and capabilities",
+   "Affirmative action"
+  ]
  },
  {
   "id": "psir-rights",
@@ -106,7 +129,12 @@
   "gs": "Paper I",
   "subject": "Political theory",
   "title": "Rights: theories, kinds and human rights",
-  "summary": "Hohfeld, natural and legal rights, three generations, and the relativism debate."
+  "summary": "Hohfeld, natural and legal rights, three generations, and the relativism debate.",
+  "concepts": [
+   "Theory of natural rights",
+   "Multicultural and group rights",
+   "Human rights: universalism and cultural relativism"
+  ]
  },
  {
   "id": "psir-democracy",
@@ -115,7 +143,12 @@
   "gs": "Paper I",
   "subject": "Political theory",
   "title": "Democracy: theories and models",
-  "summary": "Classical and contemporary theories; representative, participatory and deliberative models; and democratic decline."
+  "summary": "Classical and contemporary theories; representative, participatory and deliberative models; and democratic decline.",
+  "concepts": [
+   "Representative democracy and elite theory",
+   "Participatory democracy",
+   "Deliberative democracy"
+  ]
  },
  {
   "id": "psir-power",
@@ -124,7 +157,12 @@
   "gs": "Paper I",
   "subject": "Political theory",
   "title": "Power, hegemony, ideology and legitimacy",
-  "summary": "From Weber and Lukes to Foucault and Beetham, and how consent is made."
+  "summary": "From Weber and Lukes to Foucault and Beetham, and how consent is made.",
+  "concepts": [
+   "Three dimensions of power and Foucault",
+   "Ideology and the end of ideology debate",
+   "Legitimacy and legitimation crisis"
+  ]
  },
  {
   "id": "psir-ideologies",
@@ -133,7 +171,15 @@
   "gs": "Paper I",
   "subject": "Political theory",
   "title": "Political ideologies",
-  "summary": "Liberalism, Socialism, Marxism, Fascism, Gandhism and Feminism, compared and criticised."
+  "summary": "Liberalism, Socialism, Marxism, Fascism, Gandhism and Feminism, compared and criticised.",
+  "concepts": [
+   "Liberalism",
+   "Socialism",
+   "Marxism after Marx: neo-Marxism and critical theory",
+   "Fascism",
+   "Gandhism as an ideology",
+   "Feminism"
+  ]
  },
  {
   "id": "psir-dharmashastra",

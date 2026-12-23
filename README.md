@@ -1,6 +1,6 @@
-# UPSC repository
+# Mimansa
 
-The website of Arpit Jain, Researcher and PhD scholar: UPSC current affairs with analysis, Prelims and Mains practice, and value additions for every General Studies topic.
+Mimansa, founded by Arpit Jain, researcher and PhD scholar: UPSC current affairs with analysis, Prelims and Mains practice, and value additions for every General Studies topic.
 
 Website: https://arpit3371-hub.github.io/upsc-repository/
 

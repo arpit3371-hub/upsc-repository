@@ -1,0 +1,322 @@
+[
+ {
+  "gs": "GS1",
+  "id": "a01",
+  "name": "Art forms, literature and architecture"
+ },
+ {
+  "gs": "GS1",
+  "id": "a02",
+  "name": "Modern Indian history"
+ },
+ {
+  "gs": "GS1",
+  "id": "a03",
+  "name": "The freedom struggle"
+ },
+ {
+  "gs": "GS1",
+  "id": "a04",
+  "name": "Consolidation after independence"
+ },
+ {
+  "gs": "GS1",
+  "id": "a05",
+  "name": "World history"
+ },
+ {
+  "gs": "GS1",
+  "id": "a06",
+  "name": "Indian society and diversity"
+ },
+ {
+  "gs": "GS1",
+  "id": "a07",
+  "name": "Women and women's organisations"
+ },
+ {
+  "gs": "GS1",
+  "id": "a08",
+  "name": "Population issues"
+ },
+ {
+  "gs": "GS1",
+  "id": "a09",
+  "name": "Poverty and development"
+ },
+ {
+  "gs": "GS1",
+  "id": "a10",
+  "name": "Urbanisation"
+ },
+ {
+  "gs": "GS1",
+  "id": "a11",
+  "name": "Globalisation and society"
+ },
+ {
+  "gs": "GS1",
+  "id": "a12",
+  "name": "Social empowerment, communalism, regionalism, secularism"
+ },
+ {
+  "gs": "GS1",
+  "id": "a13",
+  "name": "Physical geography"
+ },
+ {
+  "gs": "GS1",
+  "id": "a14",
+  "name": "Natural resources and location of industry"
+ },
+ {
+  "gs": "GS1",
+  "id": "a15",
+  "name": "Geophysical events, water bodies and ice caps"
+ },
+ {
+  "gs": "GS2",
+  "id": "b01",
+  "name": "Constitution and basic structure"
+ },
+ {
+  "gs": "GS2",
+  "id": "b02",
+  "name": "Federalism and local government"
+ },
+ {
+  "gs": "GS2",
+  "id": "b03",
+  "name": "Separation of powers and dispute redressal"
+ },
+ {
+  "gs": "GS2",
+  "id": "b04",
+  "name": "Comparison with other constitutions"
+ },
+ {
+  "gs": "GS2",
+  "id": "b05",
+  "name": "Parliament and State legislatures"
+ },
+ {
+  "gs": "GS2",
+  "id": "b06",
+  "name": "Executive, judiciary and pressure groups"
+ },
+ {
+  "gs": "GS2",
+  "id": "b07",
+  "name": "Representation of the People Act and elections"
+ },
+ {
+  "gs": "GS2",
+  "id": "b08",
+  "name": "Constitutional bodies"
+ },
+ {
+  "gs": "GS2",
+  "id": "b09",
+  "name": "Statutory, regulatory and quasi-judicial bodies"
+ },
+ {
+  "gs": "GS2",
+  "id": "b10",
+  "name": "Government policies and interventions"
+ },
+ {
+  "gs": "GS2",
+  "id": "b11",
+  "name": "NGOs, self-help groups and civil society"
+ },
+ {
+  "gs": "GS2",
+  "id": "b12",
+  "name": "Welfare of vulnerable sections"
+ },
+ {
+  "gs": "GS2",
+  "id": "b13",
+  "name": "Health"
+ },
+ {
+  "gs": "GS2",
+  "id": "b14",
+  "name": "Education and human resources"
+ },
+ {
+  "gs": "GS2",
+  "id": "b15",
+  "name": "Poverty and hunger"
+ },
+ {
+  "gs": "GS2",
+  "id": "b16",
+  "name": "Transparency, accountability and e-governance"
+ },
+ {
+  "gs": "GS2",
+  "id": "b17",
+  "name": "Role of civil services"
+ },
+ {
+  "gs": "GS2",
+  "id": "b18",
+  "name": "India and its neighbours"
+ },
+ {
+  "gs": "GS2",
+  "id": "b19",
+  "name": "Bilateral, regional and global groupings"
+ },
+ {
+  "gs": "GS2",
+  "id": "b20",
+  "name": "Effect of other countries' policies; diaspora"
+ },
+ {
+  "gs": "GS2",
+  "id": "b21",
+  "name": "International institutions"
+ },
+ {
+  "gs": "GS3",
+  "id": "c01",
+  "name": "Growth, resources and employment"
+ },
+ {
+  "gs": "GS3",
+  "id": "c02",
+  "name": "Inclusive growth"
+ },
+ {
+  "gs": "GS3",
+  "id": "c03",
+  "name": "Government budgeting"
+ },
+ {
+  "gs": "GS3",
+  "id": "c04",
+  "name": "Crops, irrigation, storage and marketing"
+ },
+ {
+  "gs": "GS3",
+  "id": "c05",
+  "name": "Subsidies, MSP, PDS and food security"
+ },
+ {
+  "gs": "GS3",
+  "id": "c06",
+  "name": "Food processing"
+ },
+ {
+  "gs": "GS3",
+  "id": "c07",
+  "name": "Land reforms"
+ },
+ {
+  "gs": "GS3",
+  "id": "c08",
+  "name": "Liberalisation and industrial policy"
+ },
+ {
+  "gs": "GS3",
+  "id": "c09",
+  "name": "Infrastructure"
+ },
+ {
+  "gs": "GS3",
+  "id": "c10",
+  "name": "Investment models"
+ },
+ {
+  "gs": "GS3",
+  "id": "c11",
+  "name": "Science and technology in daily life"
+ },
+ {
+  "gs": "GS3",
+  "id": "c12",
+  "name": "Indigenous technology and Indian achievements"
+ },
+ {
+  "gs": "GS3",
+  "id": "c13",
+  "name": "IT, space, biotechnology and intellectual property"
+ },
+ {
+  "gs": "GS3",
+  "id": "c14",
+  "name": "Conservation, pollution and impact assessment"
+ },
+ {
+  "gs": "GS3",
+  "id": "c15",
+  "name": "Disaster management"
+ },
+ {
+  "gs": "GS3",
+  "id": "c16",
+  "name": "Development and extremism"
+ },
+ {
+  "gs": "GS3",
+  "id": "c17",
+  "name": "External state and non-state threats"
+ },
+ {
+  "gs": "GS3",
+  "id": "c18",
+  "name": "Cyber security, media and money laundering"
+ },
+ {
+  "gs": "GS3",
+  "id": "c19",
+  "name": "Border management and organised crime"
+ },
+ {
+  "gs": "GS3",
+  "id": "c20",
+  "name": "Security forces and agencies"
+ },
+ {
+  "gs": "GS4",
+  "id": "d01",
+  "name": "Ethics and human interface"
+ },
+ {
+  "gs": "GS4",
+  "id": "d02",
+  "name": "Attitude and persuasion"
+ },
+ {
+  "gs": "GS4",
+  "id": "d03",
+  "name": "Aptitude and foundational values"
+ },
+ {
+  "gs": "GS4",
+  "id": "d04",
+  "name": "Emotional intelligence"
+ },
+ {
+  "gs": "GS4",
+  "id": "d05",
+  "name": "Moral thinkers and philosophers"
+ },
+ {
+  "gs": "GS4",
+  "id": "d06",
+  "name": "Values and ethics in public administration"
+ },
+ {
+  "gs": "GS4",
+  "id": "d07",
+  "name": "Probity in governance"
+ },
+ {
+  "gs": "GS4",
+  "id": "d08",
+  "name": "Corporate governance and international ethics"
+ }
+]

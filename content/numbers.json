@@ -1,0 +1,220 @@
+[
+ {
+  "id": "gdp",
+  "label": "Real GDP growth",
+  "value": "7.9",
+  "unit": "%",
+  "asof": "July to September 2026",
+  "series": [
+   {
+    "p": "Q2 2025-26",
+    "v": 8.1
+   },
+   {
+    "p": "Q1 2026-27",
+    "v": 7.8
+   },
+   {
+    "p": "Q2 2026-27",
+    "v": 7.9
+   }
+  ],
+  "max": 10,
+  "gs": [
+   "GS3"
+  ],
+  "what": "Growth in output over the same quarter a year earlier, at constant 2022-23 prices.",
+  "reading": "Broad strength in industry (9.6%) and services (8.8%) shows an economy growing well despite trade tension.",
+  "counter": "The primary sector grew only 1.2%, and a very large share of workers depends on it. High growth can pass them by.",
+  "synthesis": "Use the headline to show momentum and the sector split to show who shares in it.",
+  "line": "The economy grew 7.9%, but the primary sector grew 1.2%: growth is fast and uneven.",
+  "sources": [
+   {
+    "t": "MoSPI GDP press note, 30 November 2026",
+    "u": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1796034726977_7aa38d5e-44ef-4eda-9a1c-43e6f4666502_Press_Note_on_GDP_Estimates_for_Q2_2026-27.pdf"
+   }
+  ]
+ },
+ {
+  "id": "cpi",
+  "label": "Retail inflation",
+  "value": "6.17",
+  "unit": "%",
+  "asof": "November 2026, provisional",
+  "series": [
+   {
+    "p": "October 2026",
+    "v": 6.09
+   },
+   {
+    "p": "November 2026",
+    "v": 6.17
+   }
+  ],
+  "max": 10,
+  "gs": [
+   "GS3"
+  ],
+  "what": "Change in consumer prices over a year, on the new 2024 base.",
+  "reading": "Above the RBI's 6% upper limit for a second month, which justifies tighter policy.",
+  "counter": "The pressure is mostly food. Rates act slowly on it, if at all.",
+  "synthesis": "Credible policy needs both an anchored RBI and early supply action.",
+  "line": "Rural inflation, at 6.74%, is higher than urban, at 5.46%.",
+  "sources": [
+   {
+    "t": "MoSPI CPI press release, 14 December 2026",
+    "u": "https://mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf"
+   }
+  ]
+ },
+ {
+  "id": "food",
+  "label": "Food inflation",
+  "value": "9.04",
+  "unit": "%",
+  "asof": "November 2026, provisional",
+  "series": [
+   {
+    "p": "October 2026",
+    "v": 8.94
+   },
+   {
+    "p": "November 2026",
+    "v": 9.04
+   }
+  ],
+  "max": 10,
+  "gs": [
+   "GS3"
+  ],
+  "what": "Change in the Consumer Food Price Index over a year.",
+  "reading": "The poor spend more of their income on food, so this is the number that hurts most.",
+  "counter": "Farmers may not gain, since middlemen and transport take much of the final price.",
+  "synthesis": "Treat food prices as a storage and market problem as well as a price problem.",
+  "line": "Food inflation of 9.04% works as a tax on the poor that no legislature voted for.",
+  "sources": [
+   {
+    "t": "MoSPI CPI press release, 14 December 2026",
+    "u": "https://mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf"
+   }
+  ]
+ },
+ {
+  "id": "repo",
+  "label": "Repo rate",
+  "value": "6.00",
+  "unit": "%",
+  "asof": "4 December 2026",
+  "series": [
+   {
+    "p": "October 2026",
+    "v": 5.5
+   },
+   {
+    "p": "December 2026",
+    "v": 6.0
+   }
+  ],
+  "max": 10,
+  "gs": [
+   "GS3"
+  ],
+  "what": "The rate at which the RBI lends to banks against securities.",
+  "reading": "A unanimous 50 basis point rise shows that the RBI is serious about its target.",
+  "counter": "Costlier credit reaches small firms and home buyers before it reaches the vegetable market.",
+  "synthesis": "Rate rises buy time for supply reform; they do not replace it.",
+  "line": "The RBI's projection for 2026-27 growth was raised from 7.1% to 7.5% at the same meeting.",
+  "sources": [
+   {
+    "t": "The Statesman on the December policy",
+    "u": "https://www.thestatesman.com/business/rbi-monetary-policy-december-2026-repo-rate-raised-by-50-bps-to-6-gdp-forecast-upgraded-1503670520.html"
+   }
+  ]
+ },
+ {
+  "id": "ur",
+  "label": "Unemployment",
+  "value": "4.7",
+  "unit": "%",
+  "asof": "November 2026, age 15 and above",
+  "series": [
+   {
+    "p": "October 2026",
+    "v": 4.9
+   },
+   {
+    "p": "November 2026",
+    "v": 4.7
+   }
+  ],
+  "max": 10,
+  "gs": [
+   "GS3",
+   "GS1"
+  ],
+  "what": "Share of the labour force that is looking for work and has none, by current weekly status.",
+  "reading": "The rate fell while participation rose to 56.3%, which is a healthy combination.",
+  "counter": "A person who works one hour in the week counts as employed. Low unemployment can hide poor work.",
+  "synthesis": "Always read unemployment along with the quality of jobs.",
+  "line": "India's challenge is less the absence of work than the absence of good work.",
+  "sources": [
+   {
+    "t": "PIB press note on PLFS, November 2026",
+    "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349810&reg=3&lang=1"
+   },
+   {
+    "t": "DD India on the PLFS bulletin",
+    "u": "https://ddindia.co.in/2026/12/female-labour-force-participation-rises-to-36-1-overall-unemployment-falls-to-4-7-in-november/"
+   },
+   {
+    "t": "People Matters",
+    "u": "https://www.peoplematters.in/news/recruiting-and-onboarding/indias-unemployment-rate-eases-to-47-pc-in-nov-govt-data-53972"
+   }
+  ]
+ },
+ {
+  "id": "flfpr",
+  "label": "Women in the labour force",
+  "value": "36.1",
+  "unit": "%",
+  "asof": "November 2026, age 15 and above",
+  "series": [
+   {
+    "p": "November 2025",
+    "v": 35.1
+   },
+   {
+    "p": "October 2026",
+    "v": 35.0
+   },
+   {
+    "p": "November 2026",
+    "v": 36.1
+   }
+  ],
+  "max": 100,
+  "gs": [
+   "GS1",
+   "GS3"
+  ],
+  "what": "Share of women aged 15 and above who are working or seeking work.",
+  "reading": "A one-year high, led by rural women at 40.8%.",
+  "counter": "Urban women stand at 26.4%, and much rural work is unpaid or self-employed.",
+  "synthesis": "Count the quality of work, control over income and hours of care as well as the rate.",
+  "line": "Rural women take part at 40.8% and urban women at 26.4%: education alone does not open jobs.",
+  "sources": [
+   {
+    "t": "PIB press note on PLFS, November 2026",
+    "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349810&reg=3&lang=1"
+   },
+   {
+    "t": "DD India on the PLFS bulletin",
+    "u": "https://ddindia.co.in/2026/12/female-labour-force-participation-rises-to-36-1-overall-unemployment-falls-to-4-7-in-november/"
+   },
+   {
+    "t": "People Matters",
+    "u": "https://www.peoplematters.in/news/recruiting-and-onboarding/indias-unemployment-rate-eases-to-47-pc-in-nov-govt-data-53972"
+   }
+  ]
+ }
+]

@@ -1,0 +1,3911 @@
+[
+ {
+  "id": "kesavananda",
+  "type": "case",
+  "title": "Kesavananda Bharati v. State of Kerala",
+  "meta": "Supreme Court, 13 judges, 1973",
+  "gs": [
+   "GS2"
+  ],
+  "gist": "Parliament can amend any part of the Constitution but cannot damage its basic structure. Decided 7:6.",
+  "use": "Limits on amendments, judicial review, separation of powers.",
+  "line": "The basic structure doctrine lets the Constitution change without losing its identity.",
+  "src": "(1973) 4 SCC 225",
+  "link": {
+   "t": "Case summary",
+   "u": "https://en.wikipedia.org/wiki/Kesavananda_Bharati_v._State_of_Kerala"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "b01"
+  ]
+ },
+ {
+  "id": "maneka",
+  "type": "case",
+  "title": "Maneka Gandhi v. Union of India",
+  "meta": "Supreme Court, 7 judges, 1978",
+  "gs": [
+   "GS2"
+  ],
+  "gist": "A procedure that takes away liberty must be fair, just and reasonable. Articles 14, 19 and 21 are to be read together.",
+  "use": "Personal liberty, due process, passports and travel, police powers.",
+  "line": "After Maneka Gandhi, a law must be fair and not merely valid.",
+  "src": "(1978) 1 SCC 248",
+  "link": {
+   "t": "Supreme Court Reports text",
+   "u": "https://webapi.sci.gov.in/jonew/judis/5154.pdf"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "b01"
+  ]
+ },
+ {
+  "id": "bommai",
+  "type": "case",
+  "title": "S.R. Bommai v. Union of India",
+  "meta": "Supreme Court, 9 judges, 1994",
+  "gs": [
+   "GS2"
+  ],
+  "gist": "President's Rule under Article 356 is open to judicial review, and majority must be tested on the floor of the House. Secularism and federalism are basic features.",
+  "use": "Governor's role, federalism, misuse of Article 356.",
+  "line": "Bommai moved the test of majority from Raj Bhavan to the floor of the House.",
+  "src": "(1994) 3 SCC 1",
+  "link": {
+   "t": "Case summary",
+   "u": "https://en.wikipedia.org/wiki/S._R._Bommai_v._Union_of_India"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "b02",
+   "a12"
+  ]
+ },
+ {
+  "id": "puttaswamy",
+  "type": "case",
+  "title": "K.S. Puttaswamy v. Union of India",
+  "meta": "Supreme Court, 9 judges, 2017",
+  "gs": [
+   "GS2",
+   "GS3"
+  ],
+  "gist": "Privacy is a fundamental right under Article 21. State intrusion must meet legality, legitimate aim and proportionality.",
+  "use": "Data protection, surveillance, Aadhaar, artificial intelligence.",
+  "line": "Any surveillance measure must meet the Puttaswamy test of legality, need and proportionality.",
+  "src": "(2017) 10 SCC 1",
+  "link": {
+   "t": "Columbia Global Freedom of Expression",
+   "u": "https://globalfreedomofexpression.columbia.edu/cases/puttaswamy-v-india"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "b01",
+   "c18"
+  ]
+ },
+ {
+  "id": "anoop-baranwal",
+  "type": "case",
+  "title": "Anoop Baranwal v. Union of India",
+  "meta": "Supreme Court, 5 judges, 2023",
+  "gs": [
+   "GS2"
+  ],
+  "gist": "Election Commissioners were to be appointed on the advice of the Prime Minister, Leader of Opposition and Chief Justice until Parliament made a law.",
+  "use": "Independence of constitutional bodies, electoral reform.",
+  "line": "The Court filled a constitutional silence that Parliament had left open since 1950.",
+  "src": "2 March 2023",
+  "link": {
+   "t": "Supreme Court judgment",
+   "u": "https://api.sci.gov.in/supremecourt/2015/1458/1458_2015_3_1501_42634_Judgement_02-Mar-2023.pdf"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "b08",
+   "b07"
+  ]
+ },
+ {
+  "id": "adr-bonds",
+  "type": "case",
+  "title": "Association for Democratic Reforms v. Union of India",
+  "meta": "Supreme Court, 5 judges, 2024",
+  "gs": [
+   "GS2",
+   "GS4"
+  ],
+  "gist": "The Electoral Bond Scheme was struck down unanimously for violating the voter's right to information under Article 19(1)(a).",
+  "use": "Political finance, transparency, right to information.",
+  "line": "A voter's choice is free only when it is informed.",
+  "src": "15 February 2024",
+  "link": {
+   "t": "Supreme Court judgment",
+   "u": "https://api.sci.gov.in/supremecourt/2017/27935/27935_2017_1_1501_50573_Judgement_15-Feb-2024.pdf"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "b07",
+   "b16",
+   "d07"
+  ]
+ },
+ {
+  "id": "davinder",
+  "type": "case",
+  "title": "State of Punjab v. Davinder Singh",
+  "meta": "Supreme Court, 7 judges, 2024",
+  "gs": [
+   "GS2",
+   "GS1"
+  ],
+  "gist": "States may sub-classify Scheduled Castes so that the most backward among them receive reservation. Decided 6:1.",
+  "use": "Affirmative action, substantive equality, social justice.",
+  "line": "Equality requires seeing inequality within groups as well as between them.",
+  "src": "1 August 2024",
+  "link": {
+   "t": "Supreme Court Observer",
+   "u": "https://www.scobserver.in/reports/sub-classification-within-reserved-categories-judgement-summary/amp/"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "b12",
+   "a06"
+  ]
+ },
+ {
+  "id": "mineral",
+  "type": "case",
+  "title": "Mineral Area Development Authority v. Steel Authority of India",
+  "meta": "Supreme Court, 9 judges, 2024",
+  "gs": [
+   "GS2",
+   "GS3"
+  ],
+  "gist": "Royalty is not a tax, and States have power to tax mineral rights and mineral-bearing land. Decided 8:1.",
+  "use": "Fiscal federalism, natural resources, State finances.",
+  "line": "The ruling restored fiscal space to mineral-rich States.",
+  "src": "25 July 2024",
+  "link": {
+   "t": "Supreme Court Observer",
+   "u": "https://www.scobserver.in/reports/states-power-to-tax-mines-and-minerals-judgement-summary/amp/"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "b02",
+   "a14"
+  ]
+ },
+ {
+  "id": "ranjitsinh",
+  "type": "case",
+  "title": "M.K. Ranjitsinh v. Union of India",
+  "meta": "Supreme Court, 3 judges, 2024",
+  "gs": [
+   "GS3",
+   "GS2"
+  ],
+  "gist": "Recognised a right against the adverse effects of climate change under Articles 14 and 21, in a case on the Great Indian Bustard and power lines.",
+  "use": "Climate rights, conservation against renewable energy.",
+  "line": "Climate protection is now part of the right to life.",
+  "src": "21 March 2024",
+  "link": {
+   "t": "Oxford Human Rights Hub",
+   "u": "https://ohrh.law.ox.ac.uk/constitutionalising-climate-action-indias-supreme-court-decision-on-the-protection-against-climate-change/"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "c14"
+  ]
+ },
+ {
+  "id": "vellore",
+  "type": "case",
+  "title": "Vellore Citizens' Welfare Forum v. Union of India",
+  "meta": "Supreme Court, 1996",
+  "gs": [
+   "GS3"
+  ],
+  "gist": "Made the precautionary principle and the polluter pays principle part of Indian environmental law.",
+  "use": "Pollution, sustainable development, mining.",
+  "line": "Where harm is serious, scientific doubt is no reason to delay action.",
+  "src": "(1996) 5 SCC 647",
+  "link": {
+   "t": "Asian Development Bank law library",
+   "u": "https://lpr.adb.org/resource/vellore-citizen-welfare-forum-vs-union-india-air-1996-sc-2715"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "c14"
+  ]
+ },
+ {
+  "id": "godavarman",
+  "type": "case",
+  "title": "T.N. Godavarman Thirumulpad v. Union of India",
+  "meta": "Supreme Court, 1996 onwards",
+  "gs": [
+   "GS3"
+  ],
+  "gist": "'Forest' takes its dictionary meaning, whoever owns the land. The case continues as a continuing mandamus.",
+  "use": "Forest law, judicial activism, Aravalli and mining issues.",
+  "line": "Godavarman protected forests by what they are, not by what records call them.",
+  "src": "Order of 12 December 1996",
+  "link": {
+   "t": "UNEP law library",
+   "u": "https://leap.unep.org/en/countries/in/national-case-law/tn-godavarman-thirumulkpad-vs-union-india-ors"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "c14",
+   "a14"
+  ]
+ },
+ {
+  "id": "shirur-mutt",
+  "type": "case",
+  "title": "Commissioner, HRE Madras v. Shirur Mutt",
+  "meta": "Supreme Court, 7 judges, 1954",
+  "gs": [
+   "GS2"
+  ],
+  "gist": "What is essential to a religion is to be found from its own doctrines. The judgment also separated a tax from a fee.",
+  "use": "Religious freedom, essential practices, tolls and user charges.",
+  "line": "A fee carries a return; a tax carries only an obligation.",
+  "src": "AIR 1954 SC 282",
+  "link": {
+   "t": "Supreme Court Digital Reports",
+   "u": "https://digiscr.sci.gov.in/view_judgment?id=OTIw"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "a12",
+   "b01"
+  ]
+ },
+ {
+  "id": "vishaka",
+  "type": "case",
+  "title": "Vishaka v. State of Rajasthan",
+  "meta": "Supreme Court, 1997",
+  "gs": [
+   "GS1",
+   "GS2"
+  ],
+  "gist": "Laid down binding guidelines on sexual harassment at work using CEDAW, until the law of 2013.",
+  "use": "Women's safety, international law in Indian courts.",
+  "line": "Vishaka used international law to fill a gap in domestic law.",
+  "src": "(1997) 6 SCC 241",
+  "link": {
+   "t": "London School of Economics",
+   "u": "https://blogs.lse.ac.uk/vaw/landmark-cases/vishaka-v-state-of-rajasthan"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "a07",
+   "b06"
+  ]
+ },
+ {
+  "id": "olga-tellis",
+  "type": "case",
+  "title": "Olga Tellis v. Bombay Municipal Corporation",
+  "meta": "Supreme Court, 5 judges, 1985",
+  "gs": [
+   "GS2",
+   "GS1"
+  ],
+  "gist": "The right to livelihood is part of the right to life. The Court still upheld the power to clear pavements, but said it must be used fairly, with notice and a hearing as the normal rule.",
+  "use": "Urban poverty, evictions, street vendors.",
+  "line": "No person can live without the means of living, so eviction must follow a fair procedure.",
+  "src": "(1985) 3 SCC 545",
+  "link": {
+   "t": "Asian Development Bank law library",
+   "u": "https://lpr.adb.org/resource/olga-tellis-vs-bombay-municipal-corporation-1985-3-scc-545-india"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "a10",
+   "b12"
+  ]
+ },
+ {
+  "id": "lily-thomas",
+  "type": "case",
+  "title": "Lily Thomas v. Union of India",
+  "meta": "Supreme Court, 2013",
+  "gs": [
+   "GS2",
+   "GS4"
+  ],
+  "gist": "Legislators convicted and sentenced to two years or more lose their seat at once; the three-month protection was struck down.",
+  "use": "Criminalisation of politics, probity in public life.",
+  "line": "Lawmakers cannot enjoy a protection that ordinary candidates lack.",
+  "src": "(2013) 7 SCC 653",
+  "link": {
+   "t": "PRS on the case",
+   "u": "https://prsindia.org/articles-by-prs-team/the-dead-ordinance"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "b07",
+   "d07"
+  ]
+ },
+ {
+  "id": "nhai-sawhney",
+  "type": "case",
+  "title": "NHAI v. Sugandha Sawhney",
+  "meta": "Supreme Court, 2 judges, 2026",
+  "gs": [
+   "GS2",
+   "GS3"
+  ],
+  "gist": "Full toll cannot be charged on an incomplete or badly maintained highway. It must be suspended or reduced in proportion.",
+  "use": "Accountability, infrastructure, user charges.",
+  "line": "A public authority may charge only for what it delivers.",
+  "src": "2026 INSC 1397, 18 December 2026",
+  "link": {
+   "t": "Verdictum report",
+   "u": "https://www.verdictum.in/supreme-court/national-highways-authority-of-india-v-sugandha-sawhney-toll-on-highway-under-construction-1628079"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "c09",
+   "b16"
+  ]
+ },
+ {
+  "id": "sarkaria",
+  "type": "committee",
+  "title": "Sarkaria Commission",
+  "meta": "Centre-State relations, set up 1983, report 1987-88",
+  "gs": [
+   "GS2"
+  ],
+  "gist": "Use Article 356 only as a last resort, set up a permanent Inter-State Council, and consult States on Concurrent subjects.",
+  "use": "Governors, federalism, Concurrent List.",
+  "line": "Sarkaria saw consultation as the working principle of Indian federalism.",
+  "src": "Report, 1988",
+  "link": {
+   "t": "Commission summary",
+   "u": "https://en.wikipedia.org/wiki/Sarkaria_Commission"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "b02"
+  ]
+ },
+ {
+  "id": "punchhi",
+  "type": "committee",
+  "title": "Punchhi Commission",
+  "meta": "Centre-State relations, set up 2007, report 2010",
+  "gs": [
+   "GS2"
+  ],
+  "gist": "Limit emergency action to a troubled district where possible, let only the State legislature remove a Governor, and involve States more in treaties on State subjects.",
+  "use": "Governor reforms, treaties, internal security.",
+  "line": "Punchhi called for States to have a voice in treaties that bind their people.",
+  "src": "Report, 2010",
+  "link": {
+   "t": "Drishti IAS summary",
+   "u": "https://www.drishtiias.com/daily-updates/daily-news-analysis/punchhi-commission-s-report"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "b02",
+   "b19"
+  ]
+ },
+ {
+  "id": "arc-ethics",
+  "type": "committee",
+  "title": "Second ARC: Ethics in Governance",
+  "meta": "Fourth report, 2007",
+  "gs": [
+   "GS4",
+   "GS2"
+  ],
+  "gist": "Codes of ethics and conduct for ministers and civil servants, a code for judges, a constitutional ombudsman, and a law to protect whistleblowers.",
+  "use": "Probity, conflict of interest, codes of conduct.",
+  "line": "Rules can punish wrongdoing; only values prevent it.",
+  "src": "Second Administrative Reforms Commission, 4th Report",
+  "link": {
+   "t": "Full report",
+   "u": "https://delhihighcourt.nic.in/web/sites/default/files/reports/ethics4.pdf"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "d07",
+   "b17",
+   "d06"
+  ]
+ },
+ {
+  "id": "swaminathan",
+  "type": "committee",
+  "title": "National Commission on Farmers",
+  "meta": "Chair M.S. Swaminathan, 2004 to 2006",
+  "gs": [
+   "GS3"
+  ],
+  "gist": "Support price at least 50% above weighted average cost, faster land reform, and agriculture on the Concurrent List.",
+  "use": "MSP, farm distress, federal debate on agriculture.",
+  "line": "The Commission measured farm progress by farmers' income and not by output alone.",
+  "src": "Five reports, 2004 to 2006",
+  "link": {
+   "t": "PIB on the Commission",
+   "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=1658115"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "c05",
+   "c04"
+  ]
+ },
+ {
+  "id": "dalwai",
+  "type": "committee",
+  "title": "Committee on Doubling Farmers' Income",
+  "meta": "Chair Ashok Dalwai, April 2016 to September 2018",
+  "gs": [
+   "GS3"
+  ],
+  "gist": "Move from production to income: markets, storage, allied activities and risk management.",
+  "use": "Farm income, post-harvest loss, allied sectors.",
+  "line": "A farmer is an entrepreneur and needs a market as much as a monsoon.",
+  "src": "14-volume report",
+  "link": {
+   "t": "PIB on the Committee",
+   "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=1842783"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "c04",
+   "c06"
+  ]
+ },
+ {
+  "id": "urjit-patel",
+  "type": "committee",
+  "title": "Urjit Patel Committee",
+  "meta": "Monetary policy framework, 2014",
+  "gs": [
+   "GS3"
+  ],
+  "gist": "Target CPI inflation at 4% with a band of 2 points either side, set by a committee.",
+  "use": "Inflation targeting, central bank autonomy.",
+  "line": "A clear target turned monetary policy from judgement to accountability.",
+  "src": "RBI Expert Committee report, January 2014",
+  "link": {
+   "t": "RBI, full report",
+   "u": "https://rbi.org.in/scripts/PublicationReportDetails.aspx?ID=750"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "c01"
+  ]
+ },
+ {
+  "id": "kelkar",
+  "type": "committee",
+  "title": "Kelkar Committee on PPP",
+  "meta": "Chair Vijay Kelkar, 2015",
+  "gs": [
+   "GS3"
+  ],
+  "gist": "Fair risk sharing, independent regulators, renegotiation rules, and an institution to build PPP capacity.",
+  "use": "Infrastructure finance, highway and heritage partnerships.",
+  "line": "A partnership fails when risk sits with the party least able to manage it.",
+  "src": "Report on Revisiting and Revitalising PPP, 2015",
+  "link": {
+   "t": "PRS summary",
+   "u": "https://prsindia.org/files/policy/policy_committee_reports/1451885505_Report%20Summary%20-%20Kelkar%20Committee%20PPP.pdf"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "c10",
+   "c09"
+  ]
+ },
+ {
+  "id": "verma",
+  "type": "committee",
+  "title": "Justice J.S. Verma Committee",
+  "meta": "Criminal law, 2013",
+  "gs": [
+   "GS1",
+   "GS2"
+  ],
+  "gist": "Wider definition of sexual offences, police reform and gender education. It blamed the failure of good governance more than a lack of laws. The Criminal Law (Amendment) Act, 2013 followed.",
+  "use": "Women's safety, police reform, legal change.",
+  "line": "Verma traced women's insecurity to failed governance and not to a shortage of laws.",
+  "src": "Report, January 2013",
+  "link": {
+   "t": "PRS summary",
+   "u": "https://prsindia.org/policy/report-summaries/justice-verma-committee-report-summary"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "a07",
+   "b12"
+  ]
+ },
+ {
+  "id": "goswami",
+  "type": "committee",
+  "title": "Dinesh Goswami Committee",
+  "meta": "Electoral reforms, 1990",
+  "gs": [
+   "GS2"
+  ],
+  "gist": "State funding in kind, and consultation with the Chief Justice and Leader of Opposition in choosing the CEC.",
+  "use": "Electoral reform, Election Commission independence.",
+  "line": "Broad-based selection of the CEC was proposed as early as 1990.",
+  "src": "Report, May 1990",
+  "link": {
+   "t": "Lok Sabha reply, May 1990",
+   "u": "https://eparlib.sansad.in/bitstream/123456789/847100/1/09_II_25-05-1990_p85_p85_u10471.pdf"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "b07",
+   "b08"
+  ]
+ },
+ {
+  "id": "law-255",
+  "type": "committee",
+  "title": "Law Commission, 255th Report",
+  "meta": "Electoral reforms, 2015",
+  "gs": [
+   "GS2"
+  ],
+  "gist": "A collegium for appointing commissioners, equal protection from removal and a separate secretariat.",
+  "use": "Election Commission, political finance.",
+  "line": "Independence needs security of tenure for every commissioner, not only the chief.",
+  "src": "March 2015",
+  "link": {
+   "t": "Law Commission, full report",
+   "u": "https://www.delhihighcourt.nic.in/files/reports/255.pdf"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "b08",
+   "b07"
+  ]
+ },
+ {
+  "id": "gadgil",
+  "type": "committee",
+  "title": "Gadgil and Kasturirangan panels",
+  "meta": "Western Ghats, 2011 and 2013",
+  "gs": [
+   "GS3",
+   "GS1"
+  ],
+  "gist": "Gadgil proposed graded sensitive zones over about 64% of the Ghats, to be discussed in every gram sabha. Kasturirangan reduced the protected area to about 37%.",
+  "use": "Conservation against development, local consent.",
+  "line": "The debate is about who decides as much as how much is protected.",
+  "src": "WGEEP report 2011; HLWG report 2013",
+  "link": {
+   "t": "Environment Ministry, HLWG report",
+   "u": "https://moef.gov.in/uploads/2021/08/1-HLWG-Report-Part-1_0.pdf"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "c14",
+   "a13"
+  ]
+ },
+ {
+  "id": "nayak",
+  "type": "committee",
+  "title": "P.J. Nayak Committee",
+  "meta": "Governance of bank boards, 2014",
+  "gs": [
+   "GS3"
+  ],
+  "gist": "Cut the government's stake in public banks below 50%, move it to a Bank Investment Company, and leave top appointments to a bureau of senior bankers.",
+  "use": "Public sector banks, corporate governance.",
+  "line": "Ownership need not mean day-to-day control.",
+  "src": "RBI committee report, May 2014",
+  "link": {
+   "t": "RBI press release",
+   "u": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=31191"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "b09",
+   "c08"
+  ]
+ },
+ {
+  "id": "nolan",
+  "type": "committee",
+  "title": "Nolan Committee",
+  "meta": "United Kingdom, 1995",
+  "gs": [
+   "GS4"
+  ],
+  "gist": "Seven principles of public life: selflessness, integrity, objectivity, accountability, openness, honesty and leadership.",
+  "use": "Ethics answers, public appointments, conflict of interest.",
+  "line": "Nolan's principles describe the character that rules assume.",
+  "src": "First Report on Standards in Public Life, 1995",
+  "link": {
+   "t": "UK Government",
+   "u": "https://www.gov.uk/government/publications/the-7-principles-of-public-life"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "d07",
+   "d03"
+  ]
+ },
+ {
+  "id": "kudumbashree",
+  "type": "study",
+  "title": "Kudumbashree",
+  "meta": "Kerala, since 1998",
+  "gs": [
+   "GS1",
+   "GS2",
+   "GS3"
+  ],
+  "gist": "A network of 48.08 lakh women in 3.17 lakh neighbourhood groups, working with local government on credit, enterprise and social support.",
+  "use": "Women's empowerment, self-help groups, local government.",
+  "line": "Kudumbashree shows that credit works best when tied to local democracy.",
+  "src": "Government of Kerala",
+  "link": {
+   "t": "Kudumbashree Mission",
+   "u": "https://www.kudumbashree.org/pages/292"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "a07",
+   "b11",
+   "c02"
+  ]
+ },
+ {
+  "id": "amul",
+  "type": "study",
+  "title": "Amul and the Anand model",
+  "meta": "Gujarat, since 1946",
+  "gs": [
+   "GS3"
+  ],
+  "gist": "Milk producers own a three-tier cooperative that collects, processes and sells, which gives them a large share of the consumer's price.",
+  "use": "Farm income, cooperatives, food processing.",
+  "line": "Amul raised income by giving farmers ownership of the value chain.",
+  "src": "GCMMF; NDDB",
+  "link": {
+   "t": "Amul, history and structure",
+   "u": "https://en.wikipedia.org/wiki/Amul"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "c06",
+   "c05",
+   "b11"
+  ]
+ },
+ {
+  "id": "sikkim",
+  "type": "study",
+  "title": "Sikkim's organic transition",
+  "meta": "Sikkim, declared organic in 2016",
+  "gs": [
+   "GS3"
+  ],
+  "gist": "India's first fully organic State, declared in January 2016. Rice yields fell in the early years, and weak markets remain the main problem.",
+  "use": "Sustainable farming, hill States, policy trade-offs.",
+  "line": "A green transition needs a market as well as a mandate.",
+  "src": "Government of Sikkim",
+  "link": {
+   "t": "Down To Earth",
+   "u": "https://www.downtoearth.org.in/agriculture/organic-trial-57517"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "c04",
+   "c14"
+  ]
+ },
+ {
+  "id": "hiware-bazar",
+  "type": "study",
+  "title": "Hiware Bazar",
+  "meta": "Ahilyanagar district, Maharashtra",
+  "gs": [
+   "GS1",
+   "GS3"
+  ],
+  "gist": "Watershed work, a village ban on borewells for irrigation and yearly water budgeting since 2002 turned a drought-prone village around.",
+  "use": "Water management, Panchayati Raj, community action.",
+  "line": "The village budgets water before it sows.",
+  "src": "Village watershed programme since the 1990s",
+  "link": {
+   "t": "Down To Earth",
+   "u": "https://www.downtoearth.org.in/water/untouched-by-drought-57666"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "a14",
+   "c04",
+   "a13"
+  ]
+ },
+ {
+  "id": "odisha-cyclone",
+  "type": "study",
+  "title": "Odisha's cyclone preparedness",
+  "meta": "Cyclone Fani, May 2019",
+  "gs": [
+   "GS3"
+  ],
+  "gist": "Learning from the 1999 super cyclone, the State moved over 1.2 million people before landfall using shelters, volunteers and last-mile warnings.",
+  "use": "Disaster management, early warning, State capacity.",
+  "line": "Between 1999 and 2019 Odisha changed a disaster from fate to logistics.",
+  "src": "State and UN accounts, 2019",
+  "link": {
+   "t": "World Meteorological Organization",
+   "u": "https://wmo.int/media/news/disaster-preparedness-limits-toll-from-cyclone-fani"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "c15",
+   "a15"
+  ]
+ },
+ {
+  "id": "aspirational",
+  "type": "study",
+  "title": "Aspirational Districts Programme",
+  "meta": "112 districts, since 2018",
+  "gs": [
+   "GS2"
+  ],
+  "gist": "Convergence, collaboration and competition: districts are ranked every month on health, education, farming, finance and infrastructure.",
+  "use": "Regional inequality, data-based governance, cooperative federalism.",
+  "line": "Ranking districts on progress rewards effort and not only a good start.",
+  "src": "NITI Aayog",
+  "link": {
+   "t": "NITI Aayog",
+   "u": "https://niti.gov.in/aspirational-districts-programme"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "b10",
+   "c02",
+   "a09"
+  ]
+ },
+ {
+  "id": "indore",
+  "type": "study",
+  "title": "Indore's waste segregation",
+  "meta": "Madhya Pradesh",
+  "gs": [
+   "GS2",
+   "GS3"
+  ],
+  "gist": "Door-to-door collection with separation at source, a bin-free city and a bio-CNG plant for 550 tonnes of wet waste a day.",
+  "use": "Urban governance, circular economy, behaviour change.",
+  "line": "Indore changed habits first and machines second.",
+  "src": "Swachh Survekshan reports",
+  "link": {
+   "t": "PPP in India, Government of India",
+   "u": "https://www.pppinindia.gov.in/bestpractices/best-practice-detail/gobardhan-bio-cng-plant"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "a10",
+   "c14"
+  ]
+ },
+ {
+  "id": "dubey",
+  "type": "study",
+  "title": "Satyendra Dubey",
+  "meta": "Engineer, highway project, killed 2003",
+  "gs": [
+   "GS4"
+  ],
+  "gist": "Wrote to the Prime Minister's Office about corruption on the Golden Quadrilateral and asked that his name be kept secret. He was murdered in Gaya.",
+  "use": "Courage, whistleblower protection, institutional failure.",
+  "line": "His letter tested the integrity of the system as much as his own.",
+  "src": "Public record; led to whistleblower reforms",
+  "link": {
+   "t": "Summary of the record",
+   "u": "https://en.wikipedia.org/wiki/Satyendra_Dubey"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "d06",
+   "d07"
+  ]
+ },
+ {
+  "id": "pame",
+  "type": "study",
+  "title": "Armstrong Pame and the People's Road",
+  "meta": "Manipur, 2012 to 2013",
+  "gs": [
+   "GS4",
+   "GS2"
+  ],
+  "gist": "A young IAS officer led the building of a road of about 100 km linking remote villages, with donations of about ₹40 lakh and volunteer labour. Later reports say it fell into disrepair, a reminder that public roads need public upkeep.",
+  "use": "Compassion, leadership, social capital.",
+  "line": "He treated a shortage of funds as a problem of trust that the public could solve.",
+  "src": "Press reports, 2012 to 2013",
+  "link": {
+   "t": "Harvard Mittal Institute",
+   "u": "https://mittalsouthasiainstitute.harvard.edu/2018/06/peoples-road-connecting-rural-populations/"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "d03",
+   "b17",
+   "d06"
+  ]
+ },
+ {
+  "id": "whanganui",
+  "type": "foreign",
+  "title": "Te Awa Tupua Act",
+  "meta": "New Zealand, 2017",
+  "gs": [
+   "GS3",
+   "GS4"
+  ],
+  "gist": "The Whanganui River is a legal person, with guardians from the Māori community and the Crown to speak for it.",
+  "use": "Rights of nature, indigenous rights, river law.",
+  "line": "New Zealand gave a river a voice; Indian courts have debated the same for the Ganga.",
+  "src": "Te Awa Tupua (Whanganui River Claims Settlement) Act 2017",
+  "link": {
+   "t": "New Zealand legislation",
+   "u": "https://www.legislation.govt.nz/act/public/2017/7/en/latest/"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "b04",
+   "c14"
+  ]
+ },
+ {
+  "id": "eu-ai",
+  "type": "foreign",
+  "title": "EU Artificial Intelligence Act",
+  "meta": "European Union, 2024, amended 2026",
+  "gs": [
+   "GS3",
+   "GS2"
+  ],
+  "gist": "Rules rise with risk: some uses are banned and high-risk systems face strict duties. In July 2026 the EU postponed the high-risk duties to December 2027, and to August 2028 for AI inside regulated products.",
+  "use": "AI regulation, facial recognition, digital rights.",
+  "line": "Regulate the use and its risk, not the technology itself.",
+  "src": "Regulation (EU) 2024/1689",
+  "link": {
+   "t": "Gibson Dunn on the 2026 changes",
+   "u": "https://www.gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes/"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "c13",
+   "b04"
+  ]
+ },
+ {
+  "id": "gdpr",
+  "type": "foreign",
+  "title": "General Data Protection Regulation",
+  "meta": "European Union, in force 2018",
+  "gs": [
+   "GS2",
+   "GS3"
+  ],
+  "gist": "Consent, purpose limits, data portability and a right to erasure, with fines up to 4% of worldwide turnover.",
+  "use": "Compare with India's Digital Personal Data Protection Act, 2023.",
+  "line": "The GDPR treats personal data as an extension of the person.",
+  "src": "Regulation (EU) 2016/679",
+  "link": {
+   "t": "Council of the European Union",
+   "u": "https://www.consilium.europa.eu/en/policies/data-protection-regulation/"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "c18",
+   "b04"
+  ]
+ },
+ {
+  "id": "sa-iec",
+  "type": "foreign",
+  "title": "Choosing election commissioners",
+  "meta": "South Africa, section 193 of the Constitution",
+  "gs": [
+   "GS2"
+  ],
+  "gist": "A committee of all parties in the National Assembly nominates, and a majority of the Assembly must approve.",
+  "use": "Independence of the Election Commission.",
+  "line": "South Africa makes the umpire acceptable to all teams.",
+  "src": "Constitution of South Africa, 1996",
+  "link": {
+   "t": "Constitution of South Africa, Chapter 9",
+   "u": "https://www.gov.za/documents/constitution/constitution-republic-south-africa-1996-chapter-9-state-institutions"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "b04",
+   "b08"
+  ]
+ },
+ {
+  "id": "us-reapportion",
+  "type": "foreign",
+  "title": "Reapportionment of the House",
+  "meta": "United States",
+  "gs": [
+   "GS2"
+  ],
+  "gist": "The House is capped at 435 seats, and they are shared again among the States after every ten-year census.",
+  "use": "Delimitation, representation, federalism.",
+  "line": "In the US the House follows population while the Senate protects the States.",
+  "src": "US Constitution, Article I; 1929 Act",
+  "link": {
+   "t": "US Census Bureau",
+   "u": "https://www.census.gov/about/history/historical-censuses-and-surveys/census-programs-surveys/decennial-census/legislation-1890-present.html"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "b04",
+   "b05"
+  ]
+ },
+ {
+  "id": "eu-degressive",
+  "type": "foreign",
+  "title": "Degressive proportionality",
+  "meta": "European Parliament",
+  "gs": [
+   "GS2"
+  ],
+  "gist": "Larger states have more seats, but fewer per person. No state has fewer than 6 or more than 96.",
+  "use": "A middle path on delimitation.",
+  "line": "Unequal votes can be a deliberate federal bargain if openly agreed.",
+  "src": "Treaty on European Union, Article 14",
+  "link": {
+   "t": "EU law, 2023 decision",
+   "u": "https://eur-lex.europa.eu/eli/dec/2023/2061/oj"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "b04",
+   "b05"
+  ]
+ },
+ {
+  "id": "rwanda-quota",
+  "type": "foreign",
+  "title": "Women in Parliament",
+  "meta": "Rwanda, Constitution of 2003",
+  "gs": [
+   "GS1",
+   "GS2"
+  ],
+  "gist": "At least 30% of decision-making posts are for women. After the 2024 election women hold 63.75% of seats in the lower house (51 of 80).",
+  "use": "Women's reservation, political empowerment.",
+  "line": "A quota set a floor, and politics then went beyond it.",
+  "src": "Constitution of Rwanda; IPU data",
+  "link": {
+   "t": "Inter-Parliamentary Union",
+   "u": "https://data.ipu.org/parliament/RW/RW-LC01/data-on-women"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "a07",
+   "b04"
+  ]
+ },
+ {
+  "id": "norway-quota",
+  "type": "foreign",
+  "title": "Women on company boards",
+  "meta": "Norway, law of 2003",
+  "gs": [
+   "GS1",
+   "GS3"
+  ],
+  "gist": "Public limited companies must have about 40% of each sex on their boards. The rule bound all such companies from 2008, with dissolution as the final penalty.",
+  "use": "Women in leadership, corporate governance.",
+  "line": "Targets worked in Norway once they carried consequences.",
+  "src": "Public Limited Liability Companies Act",
+  "link": {
+   "t": "Government of Norway",
+   "u": "https://regjeringen.no/en/historical-archive/Bondeviks-2nd-Government/bfd/Nyheter-og-pressemeldinger/2003/two-year_deadline_to_increase_female/id249787"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "a07",
+   "d08"
+  ]
+ },
+ {
+  "id": "iceland-pay",
+  "type": "foreign",
+  "title": "Proof of equal pay",
+  "meta": "Iceland, 2018, replaced 2026",
+  "gs": [
+   "GS1",
+   "GS3"
+  ],
+  "gist": "From 2018 employers with 25 or more staff had to obtain equal pay certification. A 2026 law ended certification from 1 September. Employers with 50 or more staff must now report pay data every three years and correct unexplained gaps.",
+  "use": "Gender pay gap, labour reform.",
+  "line": "Iceland still asks the employer to show equality, but has moved from certificates to regular pay data.",
+  "src": "Law No. 53/2026, amending Act No. 150/2020",
+  "link": {
+   "t": "Directorate of Equality, Iceland",
+   "u": "https://island.is/en/o/directorate-of-equality/news/new-requirements-for-reporting-on-the-gender-pay-gap"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "a07",
+   "c01"
+  ]
+ },
+ {
+  "id": "uk-climate",
+  "type": "foreign",
+  "title": "Climate Change Act",
+  "meta": "United Kingdom, 2008",
+  "gs": [
+   "GS3"
+  ],
+  "gist": "Legally binding carbon budgets for five-year periods and an independent committee that advises Parliament. The Act remains in force, though the opposition has proposed its repeal.",
+  "use": "Case for a climate law in India.",
+  "line": "A climate law gives long-term direction, but it still needs political support to last.",
+  "src": "Climate Change Act 2008",
+  "link": {
+   "t": "UK Parliament briefing, December 2026",
+   "u": "https://researchbriefings.files.parliament.uk/documents/CBP-9888/CBP-9888.pdf"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "c14",
+   "b04"
+  ]
+ },
+ {
+  "id": "aus-social",
+  "type": "foreign",
+  "title": "Minimum age for social media",
+  "meta": "Australia, in effect December 2025",
+  "gs": [
+   "GS2",
+   "GS1"
+  ],
+  "gist": "Platforms must take reasonable steps to keep people under 16 from holding accounts. The duty and the fine fall on the company. A challenge was heard by the High Court in November 2026; no judgment had been found by 23 December.",
+  "use": "Children online, platform responsibility, privacy.",
+  "line": "Australia placed the duty of care on the platform and not the child.",
+  "src": "Online Safety Amendment (Social Media Minimum Age) Act 2024",
+  "link": {
+   "t": "ABC News, November 2026",
+   "u": "https://www.abc.net.au/news/2026-11-03/high-court-challenge-to-under-16s-social-media-ban/107336886"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "c18",
+   "a11",
+   "b10"
+  ]
+ },
+ {
+  "id": "hdr-2026",
+  "type": "report",
+  "title": "Human Development Report 2026",
+  "meta": "UNDP: India 127 of 193, HDI 0.700",
+  "gs": [
+   "GS1",
+   "GS2"
+  ],
+  "gist": "India enters the 'high human development' group for the first time. Adjusted for inequality, the value falls to 0.490.",
+  "use": "Growth and welfare, inequality.",
+  "line": "Inequality takes away about 30% of India's human development value.",
+  "src": "Released 1 December 2026; press reports",
+  "link": {
+   "t": "The Pioneer",
+   "u": "https://dailypioneer.com/india/india-enters-high-human-development-category-of-undp-for-first-time"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "a09",
+   "b14"
+  ]
+ },
+ {
+  "id": "ghi-2026",
+  "type": "report",
+  "title": "Global Hunger Index 2026",
+  "meta": "India 100 of 122, score 24.1",
+  "gs": [
+   "GS2",
+   "GS3"
+  ],
+  "gist": "Placed in the 'serious' category. Undernourishment is 9.8% and child stunting 29.3%. The government has questioned the method in past years, so mention both.",
+  "use": "Nutrition, food security, data debates.",
+  "line": "Food surplus and hunger exist together because access is not the same as production.",
+  "src": "Global Hunger Index 2026, press reports",
+  "link": {
+   "t": "The Wire",
+   "u": "https://m.thewire.in/article/health/india-ranks-100th-among-122-countries-in-global-hunger-index"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "b15",
+   "c05"
+  ]
+ },
+ {
+  "id": "gii-2026",
+  "type": "report",
+  "title": "Global Innovation Index 2026",
+  "meta": "India 38 of 139",
+  "gs": [
+   "GS3"
+  ],
+  "gist": "Compiled by the World Intellectual Property Organization. India ranks 25th on outputs and 49th on inputs.",
+  "use": "Research spending, start-ups, patents.",
+  "line": "India ranks 25th on innovation outputs and 49th on inputs: it does more with less.",
+  "src": "WIPO, 29 September 2026",
+  "link": {
+   "t": "WIPO results",
+   "u": "https://www.wipo.int/web-publications/global-innovation-index-2026/en/gii-2026-results.html"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "c12",
+   "c11"
+  ]
+ },
+ {
+  "id": "cpi-ti",
+  "type": "report",
+  "title": "Corruption Perceptions Index 2025",
+  "meta": "India 91 of 182, score 39 of 100",
+  "gs": [
+   "GS2",
+   "GS4"
+  ],
+  "gist": "Transparency International's index measures perception among experts and business people, not actual cases.",
+  "use": "Probity, governance reform.",
+  "line": "Perception matters, because trust is what corruption destroys first.",
+  "src": "Transparency International, February 2026, press reports",
+  "link": {
+   "t": "Business Standard",
+   "u": "https://www.business-standard.com/world-news/corruption-perception-index-india-ranks-91st-among-182-nations-scores-39-126021001355_1.html"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "b16",
+   "d07"
+  ]
+ },
+ {
+  "id": "press-2026",
+  "type": "report",
+  "title": "World Press Freedom Index 2026",
+  "meta": "India 157 of 180",
+  "gs": [
+   "GS2"
+  ],
+  "gist": "Published by Reporters Without Borders. India was 151 in 2025.",
+  "use": "Freedom of expression, media ownership.",
+  "line": "A free press is how a democracy hears its own mistakes.",
+  "src": "Reporters Without Borders, 30 April 2026, press reports",
+  "link": {
+   "t": "The Wire",
+   "u": "https://thewire.in/media/india-is-157th-out-of-180-countries-on-rsfs-2026-world-press-freedom-index"
+  },
+  "checked": "2026-12-23",
+  "topics": [
+   "b16",
+   "b06"
+  ]
+ },
+ {
+  "id": "unesco-india",
+  "type": "report",
+  "title": "India's UNESCO heritage list",
+  "meta": "45 World Heritage Sites and 17 intangible heritage elements, December 2026",
+  "topics": [
+   "a01"
+  ],
+  "gist": "The latest intangible entry is a shared multinational listing of henna. Only 144 of more than 3,600 centrally protected monuments are ticketed.",
+  "use": "Art and culture, soft power, tourism.",
+  "line": "India's heritage is wide; its visitor care is still narrow.",
+  "src": "PIB, December 2026",
+  "link": {
+   "t": "PIB on the heritage policy",
+   "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347434&reg=3&lang=1"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS1"
+  ]
+ },
+ {
+  "id": "raghurajpur",
+  "type": "study",
+  "title": "Raghurajpur heritage craft village",
+  "meta": "Puri district, Odisha",
+  "topics": [
+   "a01",
+   "a11"
+  ],
+  "gist": "A village where nearly every family practises Pattachitra painting or another craft. INTACH chose it in 2000 and developed it as Odisha's first heritage village.",
+  "use": "Living heritage, rural tourism, artisans' income.",
+  "line": "Heritage survives best where it still earns a living.",
+  "src": "INTACH; Odisha Tourism",
+  "link": {
+   "t": "Incredible India",
+   "u": "https://www.incredibleindia.gov.in/en/rural-tourism/raghurajpur"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS1"
+  ]
+ },
+ {
+  "id": "darjeeling-gi",
+  "type": "law",
+  "title": "Geographical Indications Act",
+  "meta": "India, 1999; Darjeeling tea was the first registered product",
+  "topics": [
+   "a01",
+   "a11",
+   "c13"
+  ],
+  "gist": "Protects names linked with a place and its skill. The official register had 822 entries on 31 March 2026, including some foreign products.",
+  "use": "Culture and livelihoods, intellectual property, global markets.",
+  "line": "A GI tag turns a tradition into a legal asset.",
+  "src": "GI of Goods Act, 1999; GI Registry",
+  "link": {
+   "t": "GI tags in India",
+   "u": "https://en.wikipedia.org/wiki/Geographical_indications_in_India"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS1",
+   "GS3"
+  ]
+ },
+ {
+  "id": "nehru-report",
+  "type": "committee",
+  "title": "Nehru Report",
+  "meta": "Chair Motilal Nehru, 1928",
+  "topics": [
+   "a02",
+   "b01"
+  ],
+  "gist": "An Indian draft of a constitution: dominion status, fundamental rights and joint electorates with reserved seats. It rejected separate electorates.",
+  "use": "Constitutional development, communal question, origins of fundamental rights.",
+  "line": "Indians were drafting rights two decades before they won the power to grant them.",
+  "src": "All Parties Conference, 1928",
+  "link": {
+   "t": "Nehru Report",
+   "u": "https://en.wikipedia.org/wiki/Nehru_Report"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS1",
+   "GS2"
+  ]
+ },
+ {
+  "id": "goi-1935",
+  "type": "law",
+  "title": "Government of India Act",
+  "meta": "British Parliament, 1935",
+  "topics": [
+   "a02",
+   "b01",
+   "b02"
+  ],
+  "gist": "Provincial autonomy, three legislative lists and a proposed federation that never came into being, because the princely states did not join. Many administrative details of the Constitution draw on it.",
+  "use": "Evolution of the Constitution, federal design.",
+  "line": "The Constitution borrowed the machinery of 1935 and gave it a democratic purpose.",
+  "src": "Government of India Act, 1935",
+  "link": {
+   "t": "Government of India Act, 1935",
+   "u": "https://en.wikipedia.org/wiki/Government_of_India_Act_1935"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS1",
+   "GS2"
+  ]
+ },
+ {
+  "id": "champaran",
+  "type": "study",
+  "title": "Champaran Satyagraha",
+  "meta": "Bihar, 1917",
+  "topics": [
+   "a03",
+   "d05"
+  ],
+  "gist": "Gandhi's first satyagraha in India. He and his co-workers recorded over 8,000 peasant statements against forced indigo farming. The Champaran Agrarian Act of 1918 ended the tinkathia system.",
+  "use": "Freedom struggle, evidence-based advocacy, peaceful protest.",
+  "line": "At Champaran Gandhi collected facts before he led a protest.",
+  "src": "Champaran Agrarian Act, 1918",
+  "link": {
+   "t": "Satyagraha in Champaran, mkgandhi.org",
+   "u": "https://www.mkgandhi.org/ebks/satyagraha-in-champaran.pdf"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS1",
+   "GS4"
+  ]
+ },
+ {
+  "id": "women-freedom",
+  "type": "study",
+  "title": "Women in the freedom struggle",
+  "meta": "Usha Mehta's Congress Radio, 1942",
+  "topics": [
+   "a03",
+   "a07"
+  ],
+  "gist": "During the Quit India Movement, Usha Mehta and her colleagues ran a secret radio station from Bombay after leaders were jailed. They moved it almost daily until their arrest in November 1942.",
+  "use": "Women's role, media and mass movements.",
+  "line": "When leaders were silenced, a young woman kept the movement on air.",
+  "src": "Records of the Quit India Movement",
+  "link": {
+   "t": "Usha Mehta and Congress Radio, mkgandhi.org",
+   "u": "https://mkgandhi.org/articles/Usha-Mehta-and-Congress-radio.php"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS1"
+  ]
+ },
+ {
+  "id": "sardar-integration",
+  "type": "study",
+  "title": "Integration of the princely states",
+  "meta": "Sardar Patel and V.P. Menon, 1947 to 1949",
+  "topics": [
+   "a04",
+   "d04"
+  ],
+  "gist": "Over 560 states joined through persuasion, instruments of accession and privy purses, with force used in only a few cases.",
+  "use": "National integration, negotiation, leadership.",
+  "line": "Patel united a map by first understanding the fears of those who ruled it.",
+  "src": "Ministry of States records",
+  "link": {
+   "t": "Integration of the princely states, Drishti IAS",
+   "u": "https://drishtiias.com/pdf/1597701773-integration-of-princely-states-after-independence.pdf"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS1",
+   "GS4"
+  ]
+ },
+ {
+  "id": "src-1955",
+  "type": "committee",
+  "title": "States Reorganisation Commission",
+  "meta": "Chair Fazl Ali, 1953 to 1955",
+  "topics": [
+   "a04",
+   "a12",
+   "b02"
+  ],
+  "gist": "Accepted language as a basis for States but placed unity, administration and finance beside it. Proposed 16 States and 3 centrally run areas; the 1956 Act created 14 States and 6 Union Territories.",
+  "use": "Regionalism, new State demands, federal history.",
+  "line": "The Commission accepted language as one basis of a State, never the only one.",
+  "src": "Report, 30 September 1955",
+  "link": {
+   "t": "States Reorganisation Commission",
+   "u": "https://en.wikipedia.org/wiki/States_Reorganisation_Commission"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS1",
+   "GS2"
+  ]
+ },
+ {
+  "id": "versailles",
+  "type": "law",
+  "title": "Treaty of Versailles",
+  "meta": "1919",
+  "topics": [
+   "a05",
+   "b21"
+  ],
+  "gist": "Article 231 placed responsibility for the war on Germany and its allies. Historians see it mainly as a legal basis for reparations, but Germans read it as national guilt, and extremist parties used that anger.",
+  "use": "World wars, peace-making, lessons for conflict settlement.",
+  "line": "A peace that humiliates one side can prepare the next war.",
+  "src": "Treaty of Versailles, 1919",
+  "link": {
+   "t": "United States Holocaust Memorial Museum",
+   "u": "https://encyclopedia.ushmm.org/content/en/article/treaty-of-versailles"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS1",
+   "GS2"
+  ]
+ },
+ {
+  "id": "marshall-plan",
+  "type": "foreign",
+  "title": "Marshall Plan",
+  "meta": "United States, 1948 to 1952",
+  "topics": [
+   "a05",
+   "b20"
+  ],
+  "gist": "About $13.3 billion in aid helped 16 countries of Western Europe to rebuild, linked recovery with cooperation, and deepened the Cold War divide.",
+  "use": "Post-war reconstruction, aid as foreign policy.",
+  "line": "After 1945 rebuilding a rival proved wiser than punishing it.",
+  "src": "Economic Cooperation Act, 1948",
+  "link": {
+   "t": "US National Archives",
+   "u": "https://www.archives.gov/milestone-documents/marshall-plan"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS1",
+   "GS2"
+  ]
+ },
+ {
+  "id": "navtej",
+  "type": "case",
+  "title": "Navtej Singh Johar v. Union of India",
+  "meta": "Supreme Court, 5 judges, 2018",
+  "topics": [
+   "a06",
+   "a12",
+   "b12",
+   "d01"
+  ],
+  "gist": "Struck down Section 377 as it applied to consenting adults. Constitutional morality must prevail over social morality.",
+  "use": "Diversity, dignity, social change through law.",
+  "line": "Constitutional morality protects those whom popular morality leaves out.",
+  "src": "(2018) 10 SCC 1",
+  "link": {
+   "t": "Columbia Global Freedom of Expression",
+   "u": "https://globalfreedomofexpression.columbia.edu/cases/navtej-singh-johar-v-union-india/"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS1",
+   "GS2",
+   "GS4"
+  ]
+ },
+ {
+  "id": "indra-sawhney",
+  "type": "case",
+  "title": "Indra Sawhney v. Union of India",
+  "meta": "Supreme Court, 9 judges, 1992",
+  "topics": [
+   "a06",
+   "b12",
+   "b01"
+  ],
+  "gist": "Upheld 27% reservation for Other Backward Classes by 6:3, excluded the creamy layer and set a general ceiling of 50%, open to exception only in extraordinary situations.",
+  "use": "Social justice, affirmative action, equality.",
+  "line": "Reservation must reach the backward and not stop at the best-off among them.",
+  "src": "1992 Supp (3) SCC 217",
+  "link": {
+   "t": "Indra Sawhney v. Union of India",
+   "u": "https://en.wikipedia.org/wiki/Indra_Sawhney_and_Others_v._Union_of_India"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS1",
+   "GS2"
+  ]
+ },
+ {
+  "id": "shayara-bano",
+  "type": "case",
+  "title": "Shayara Bano v. Union of India",
+  "meta": "Supreme Court, 5 judges, 2017",
+  "topics": [
+   "a07",
+   "a12"
+  ],
+  "gist": "Instant triple talaq was set aside by a 3:2 majority. The law of 2019 made it an offence; a challenge to that law is pending.",
+  "use": "Gender justice, personal law, secularism.",
+  "line": "Faith is protected; arbitrary power over a wife is not.",
+  "src": "(2017) 9 SCC 1",
+  "link": {
+   "t": "Bar and Bench",
+   "u": "https://barandbench.com/unconstitutional-triple-talaq-supreme-court/"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS1"
+  ]
+ },
+ {
+  "id": "sewa",
+  "type": "study",
+  "title": "Self Employed Women's Association",
+  "meta": "Founded by Ela Bhatt, Ahmedabad, 1972",
+  "topics": [
+   "a07",
+   "b11",
+   "c02"
+  ],
+  "gist": "A union of women in informal work that joined organising with a cooperative bank, insurance and childcare.",
+  "use": "Informal labour, women's organisations, social security.",
+  "line": "SEWA gave informal women workers a name, a union and a bank.",
+  "src": "SEWA",
+  "link": {
+   "t": "Harvard, Mittal Institute",
+   "u": "https://mittalsouthasiainstitute.harvard.edu/2022/11/ela-bhatt/"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS1",
+   "GS2",
+   "GS3"
+  ]
+ },
+ {
+  "id": "nfhs-tfr",
+  "type": "report",
+  "title": "India's falling fertility",
+  "meta": "Total fertility rate 1.9 in 2024, Sample Registration System",
+  "topics": [
+   "a08"
+  ],
+  "gist": "Fertility is below the replacement level of 2.1; the National Family Health Survey of 2019 to 2021 had put it at 2.0. Six northern States are still above replacement, while Delhi is at 1.2.",
+  "use": "Demographic dividend, regional variation, delimitation debate.",
+  "line": "India's population question is now less about how many and more about how old and how skilled.",
+  "src": "SRS Statistical Report 2024; NFHS-5",
+  "link": {
+   "t": "SRS 2024 report, The Wire",
+   "u": "https://m.thewire.in/article/health/all-the-states-except-six-in-north-india-are-below-replacement-fertility-levels-govt-report-suggests"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS1"
+  ]
+ },
+ {
+  "id": "japan-care",
+  "type": "foreign",
+  "title": "Long-term care insurance",
+  "meta": "Japan, since April 2000",
+  "topics": [
+   "a08",
+   "b12",
+   "b13"
+  ],
+  "gist": "Everyone aged 40 and above joins. Costs are shared half by premiums and half by public funds. Care depends on certified need, not income.",
+  "use": "Ageing, care economy, social security.",
+  "line": "Japan made care in old age a shared insurance and not a private burden.",
+  "src": "Long-Term Care Insurance Act",
+  "link": {
+   "t": "ILO care portal",
+   "u": "https://webapps.ilo.org/globalcare/south-4-care/24"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS1",
+   "GS2"
+  ]
+ },
+ {
+  "id": "poverty-lines",
+  "type": "committee",
+  "title": "Tendulkar and Rangarajan Committees",
+  "meta": "2009 and 2014",
+  "topics": [
+   "a09",
+   "c02",
+   "b15"
+  ],
+  "gist": "For 2011-12, Tendulkar's method gave 21.9% poverty and Rangarajan's gave 29.5%. The difference lies in the basket of needs.",
+  "use": "Poverty measurement, targeting of schemes.",
+  "line": "Where we draw the line decides who is seen as poor.",
+  "src": "Planning Commission",
+  "link": {
+   "t": "Government press note",
+   "u": "https://www.niti.gov.in/sites/default/files/2020-05/press-note-poverty-2011-12-23-08-16.pdf"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS1",
+   "GS2",
+   "GS3"
+  ]
+ },
+ {
+  "id": "mpi-india",
+  "type": "report",
+  "title": "Multidimensional poverty in India",
+  "meta": "NITI Aayog, January 2024",
+  "topics": [
+   "a09",
+   "b15",
+   "c02"
+  ],
+  "gist": "Fell from 29.17% in 2013-14 to 11.28% in 2022-23, with 24.82 crore people moving out. Both end-points are projections and not direct survey results.",
+  "use": "Poverty beyond income, evaluation of welfare schemes.",
+  "line": "Poverty is not only an empty purse but also an empty tap and an empty classroom.",
+  "src": "NITI Aayog discussion paper",
+  "link": {
+   "t": "PIB",
+   "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=1996271"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS1",
+   "GS2",
+   "GS3"
+  ]
+ },
+ {
+  "id": "hpec-urban",
+  "type": "committee",
+  "title": "High Powered Expert Committee on Urban Infrastructure",
+  "meta": "Chair Isher Judge Ahluwalia, 2011",
+  "topics": [
+   "a10",
+   "c09",
+   "b02"
+  ],
+  "gist": "Estimated a need of ₹39.2 lakh crore over 20 years at 2009-10 prices, and stressed stronger city finances and capacity.",
+  "use": "Urban finance, city governance, infrastructure.",
+  "line": "Indian cities lack money, but they lack power over money even more.",
+  "src": "Report, March 2011",
+  "link": {
+   "t": "Ministry of Housing and Urban Affairs",
+   "u": "https://mohua.gov.in/cms/urban-infrastructure.php"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS1",
+   "GS2",
+   "GS3"
+  ]
+ },
+ {
+  "id": "singapore-hdb",
+  "type": "foreign",
+  "title": "Public housing in Singapore",
+  "meta": "Housing and Development Board, since 1960",
+  "topics": [
+   "a10",
+   "b12"
+  ],
+  "gist": "Nearly four in five residents live in public flats, and most own them. Homes are planned with transport, schools and markets.",
+  "use": "Affordable housing, slum policy, planned cities.",
+  "line": "Singapore treated housing as national infrastructure and not as charity.",
+  "src": "HDB; Singapore Department of Statistics",
+  "link": {
+   "t": "National Library Board, Singapore",
+   "u": "https://eresources.nlb.gov.sg/infopedia/articles/SIP_1585_2009-10-26.html"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS1",
+   "GS2"
+  ]
+ },
+ {
+  "id": "amendment-74",
+  "type": "law",
+  "title": "74th Constitutional Amendment",
+  "meta": "1992, Part IXA and the Twelfth Schedule",
+  "topics": [
+   "a10",
+   "b02"
+  ],
+  "gist": "Gave cities elected councils, at least one-third seats for women and a list of 18 functions. The transfer of these functions was left to the States, so practice is uneven.",
+  "use": "Urban local bodies, decentralisation.",
+  "line": "The 74th Amendment gave cities a schedule, but not yet a full share of power.",
+  "src": "Constitution of India, Part IXA",
+  "link": {
+   "t": "Ministry of Housing and Urban Affairs",
+   "u": "https://mohua.gov.in/cms/The-Constitution.php"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS1",
+   "GS2"
+  ]
+ },
+ {
+  "id": "western-ghats-monsoon",
+  "type": "study",
+  "title": "Cherrapunji (Sohra), the wet desert",
+  "meta": "Meghalaya",
+  "topics": [
+   "a13",
+   "a14"
+  ],
+  "gist": "One of the wettest places on Earth faces water shortage from about November to April, because rain runs off steep, rocky and deforested slopes.",
+  "use": "Orographic rain, water storage, land use.",
+  "line": "Rain is a gift of nature; water security is a work of management.",
+  "src": "India Water Portal; Down To Earth",
+  "link": {
+   "t": "India Water Portal",
+   "u": "https://www.indiawaterportal.org/climate-change/why-the-wettest-hills-of-india-are-running-dry-the-changing-water-story-of-meghalaya"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS1"
+  ]
+ },
+ {
+  "id": "critical-minerals",
+  "type": "law",
+  "title": "Critical minerals reform",
+  "meta": "Mines and Minerals Amendment Act, 2023, and National Critical Mineral Mission, 2025",
+  "topics": [
+   "a14",
+   "c08",
+   "c17"
+  ],
+  "gist": "The Centre alone auctions listed critical minerals, while revenue goes to the States. The Mission has an outlay of ₹16,300 crore across the value chain.",
+  "use": "Resource security, energy transition, supply chains.",
+  "line": "The clean energy race will be won in mines and refineries as well as in laboratories.",
+  "src": "Act of 2023; Cabinet decision, 2025",
+  "link": {
+   "t": "PIB, Ministry of Mines",
+   "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1945102"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS1",
+   "GS3"
+  ]
+ },
+ {
+  "id": "glacial-lakes",
+  "type": "report",
+  "title": "Expanding Himalayan glacial lakes",
+  "meta": "ISRO, April 2024",
+  "topics": [
+   "a15",
+   "c15",
+   "a13"
+  ],
+  "gist": "Of 2,431 lakes larger than 10 hectares, 676 have grown since 1984, and 130 of these are in India.",
+  "use": "Cryosphere, floods from glacial lakes, dam safety.",
+  "line": "A melting glacier stores its danger in a lake.",
+  "src": "ISRO satellite study, 1984 to 2023",
+  "link": {
+   "t": "The Hindu report",
+   "u": "https://www.pressreader.com/india/the-hindu-erode-9WW6/20240424/281822878857306"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS1",
+   "GS3"
+  ]
+ },
+ {
+  "id": "joshimath",
+  "type": "committee",
+  "title": "Mishra Committee on Joshimath",
+  "meta": "Uttarakhand, 1976",
+  "topics": [
+   "a15",
+   "c15",
+   "c14"
+  ],
+  "gist": "Warned that the town stands on old landslide material and advised limits on heavy construction and tree-felling. Rapid sinking followed in January 2023.",
+  "use": "Himalayan development, carrying capacity, neglected warnings.",
+  "line": "Joshimath was not surprised by nature; it was let down by forgotten files.",
+  "src": "Committee report, 1976",
+  "link": {
+   "t": "Mongabay India",
+   "u": "https://india.mongabay.com/2023/01/46-years-on-there-is-mountain-of-studies-but-joshimath-is-still-sinking/"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS1",
+   "GS3"
+  ]
+ },
+ {
+  "id": "fc-16",
+  "type": "committee",
+  "title": "Sixteenth Finance Commission",
+  "meta": "Chair Arvind Panagariya, award for 2026 to 2031",
+  "topics": [
+   "b02",
+   "b08",
+   "c03"
+  ],
+  "gist": "Keeps the States' share of central taxes at 41%. The formula now gives weight to a State's contribution to GDP, reported at 10%.",
+  "use": "Fiscal federalism, equity against efficiency.",
+  "line": "Devolution must reward effort without punishing need.",
+  "src": "Report, accepted by the Union in 2026",
+  "link": {
+   "t": "Drishti IAS summary",
+   "u": "https://www.drishtiias.com/daily-updates/daily-news-analysis/16th-finance-commission-report"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2",
+   "GS3"
+  ]
+ },
+ {
+  "id": "panchayat-committees",
+  "type": "committee",
+  "title": "Balwant Rai Mehta and Ashok Mehta Committees",
+  "meta": "1957 and 1978",
+  "topics": [
+   "b02",
+   "b10"
+  ],
+  "gist": "The first proposed three-tier panchayats and democratic decentralisation; the second proposed two tiers and a role for parties. The 73rd Amendment followed in 1992.",
+  "use": "Panchayati Raj, local democracy.",
+  "line": "Two committees gave villages a structure; the 73rd Amendment gave it a constitutional home.",
+  "src": "Committee reports, 1957 and 1978",
+  "link": {
+   "t": "Indian Economic Service, Arthapedia",
+   "u": "https://ies.gov.in/arthapedia/concept/local-governance-system-rural-india-panchayati-raj-and-73rd-amendment"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2"
+  ]
+ },
+ {
+  "id": "njac",
+  "type": "case",
+  "title": "Supreme Court Advocates-on-Record Association v. Union of India",
+  "meta": "Supreme Court, 5 judges, 2015",
+  "topics": [
+   "b03",
+   "b06",
+   "b01"
+  ],
+  "gist": "Struck down the National Judicial Appointments Commission by 4:1, holding judicial independence to be part of the basic structure. It also accepted that the collegium needs reform.",
+  "use": "Judicial appointments, separation of powers.",
+  "line": "Independence of judges needs protection from the executive, and also from secrecy within.",
+  "src": "(2016) 5 SCC 1",
+  "link": {
+   "t": "PRS on collegium and commission",
+   "u": "https://prsindia.org/theprsblog/rethinking-judicial-appointments-collegium-vs-commission"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2"
+  ]
+ },
+ {
+  "id": "uk-jac",
+  "type": "foreign",
+  "title": "Judicial Appointments Commission",
+  "meta": "England and Wales, Constitutional Reform Act, 2005",
+  "topics": [
+   "b03",
+   "b04",
+   "b06"
+  ],
+  "gist": "An independent commission with a lay chair and lay members selects candidates on merit through fair and open competition.",
+  "use": "Collegium reform, transparency in appointments.",
+  "line": "Britain opened the door of judicial selection without handing the key to ministers.",
+  "src": "Constitutional Reform Act 2005",
+  "link": {
+   "t": "Judiciary of England and Wales",
+   "u": "https://www.judiciary.uk/judicial-appointments-commission/"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2"
+  ]
+ },
+ {
+  "id": "mediation-act",
+  "type": "law",
+  "title": "Mediation Act",
+  "meta": "India, 2023",
+  "topics": [
+   "b03",
+   "b09"
+  ],
+  "gist": "Meant to give legal force to mediated settlements and to encourage mediation before court. Only part is in force: reports say the sections on mediation before a suit and on enforcement still await commencement.",
+  "use": "Pendency of cases, alternative dispute redressal.",
+  "line": "Not every dispute needs a winner; many only need a settlement.",
+  "src": "Act 32 of 2023",
+  "link": {
+   "t": "Mediation Act, 2023",
+   "u": "https://en.wikipedia.org/wiki/Mediation_Act,_2023"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2"
+  ]
+ },
+ {
+  "id": "tribunals-chandra",
+  "type": "case",
+  "title": "L. Chandra Kumar v. Union of India",
+  "meta": "Supreme Court, 7 judges, 1997",
+  "topics": [
+   "b09",
+   "b03",
+   "b01"
+  ],
+  "gist": "Tribunals can supplement High Courts but cannot replace them. Judicial review under Articles 226, 227 and 32 is part of the basic structure.",
+  "use": "Tribunal reform, quasi-judicial bodies.",
+  "line": "A tribunal may share the work of a High Court, never its place.",
+  "src": "(1997) 3 SCC 261",
+  "link": {
+   "t": "Judgment, Supreme Court Reports",
+   "u": "https://digiscr.sci.gov.in/admin/judgement_file/judgement_pdf/1997/volume%202/Part%20I/1997_2_1186-1250_1702203566.pdf"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2"
+  ]
+ },
+ {
+  "id": "sita-soren",
+  "type": "case",
+  "title": "Sita Soren v. Union of India",
+  "meta": "Supreme Court, 7 judges, 2024",
+  "topics": [
+   "b05",
+   "d07"
+  ],
+  "gist": "Legislators have no immunity for taking bribes linked to a vote or speech. A unanimous bench overruled the 1998 Narasimha Rao ruling.",
+  "use": "Parliamentary privilege, probity, corruption.",
+  "line": "Privilege protects free speech in the House, not its sale.",
+  "src": "2024 INSC 161",
+  "link": {
+   "t": "Supreme Court Observer",
+   "u": "https://www.scobserver.in/reports/mlas-bribery-judgment-summary-sita-soren/"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2",
+   "GS4"
+  ]
+ },
+ {
+  "id": "ncrwc",
+  "type": "committee",
+  "title": "National Commission to Review the Working of the Constitution",
+  "meta": "Chair M.N. Venkatachaliah, 2002",
+  "topics": [
+   "b05",
+   "b01"
+  ],
+  "gist": "Recommended at least 120 sittings a year for the Lok Sabha and 100 for the Rajya Sabha, among many reforms.",
+  "use": "Decline of Parliament, legislative reform.",
+  "line": "A Parliament that meets less can question less.",
+  "src": "Report, 2002",
+  "link": {
+   "t": "PRS",
+   "u": "https://prsindia.org/files/parliament/discussion_papers/1370586468_Strengthening%20Parliamentary%20Committees.pdf"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2"
+  ]
+ },
+ {
+  "id": "kihoto",
+  "type": "case",
+  "title": "Kihoto Hollohan v. Zachillhu",
+  "meta": "Supreme Court, 5 judges, 1992",
+  "topics": [
+   "b05",
+   "b07"
+  ],
+  "gist": "Upheld the Tenth Schedule by 3:2 but struck down paragraph 7, which shut out the courts, because the States had not ratified it. The Speaker acts as a tribunal, and the final decision is open to limited judicial review.",
+  "use": "Anti-defection law, role of the Speaker.",
+  "line": "When a Speaker sits as a judge, the decision can be judged.",
+  "src": "1992 Supp (2) SCC 651",
+  "link": {
+   "t": "Judgment, Casemine",
+   "u": "https://www.casemine.com/judgement/in/5609ac6ae4b014971140ecdf"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2"
+  ]
+ },
+ {
+  "id": "vineet-narain",
+  "type": "case",
+  "title": "Vineet Narain v. Union of India",
+  "meta": "Supreme Court, 1997",
+  "topics": [
+   "b09",
+   "c20",
+   "d07"
+  ],
+  "gist": "Gave directions to protect the CBI, including a minimum two-year tenure for its Director, and to give the Central Vigilance Commission statutory status, which came in 2003.",
+  "use": "Autonomy of agencies, continuing mandamus.",
+  "line": "An investigator who can be transferred at will cannot investigate at will.",
+  "src": "(1998) 1 SCC 226",
+  "link": {
+   "t": "The Wire on the independence of agencies",
+   "u": "https://thewire.in/law/centres-move-to-subvert-cbi-and-ed-undoes-years-of-effort-to-secure-their-independence"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2",
+   "GS3",
+   "GS4"
+  ]
+ },
+ {
+  "id": "pressure-mkss",
+  "type": "study",
+  "title": "Mazdoor Kisan Shakti Sangathan",
+  "meta": "Rajasthan, 1990s",
+  "topics": [
+   "b06",
+   "b11",
+   "b16",
+   "d07"
+  ],
+  "gist": "Villagers read out public works records in open hearings, called jan sunwai. The movement helped to bring about the Right to Information Act.",
+  "use": "Pressure groups, social audit, transparency.",
+  "line": "The right to information began with villagers asking to see a muster roll.",
+  "src": "MKSS; RTI Act, 2005",
+  "link": {
+   "t": "Mazdoor Kisan Shakti Sangathan",
+   "u": "https://mkssindia.org/"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2",
+   "GS4"
+  ]
+ },
+ {
+  "id": "rti-act",
+  "type": "law",
+  "title": "Right to Information Act",
+  "meta": "India, 2005",
+  "topics": [
+   "b16",
+   "d07",
+   "b09"
+  ],
+  "gist": "Citizens can seek records, normally within 30 days. About 3.85 lakh cases were pending before 28 commissions in June 2026. Since November 2025 the data protection law has widened the exemption for personal information; a challenge is before the Supreme Court.",
+  "use": "Accountability, citizen's charter, probity.",
+  "line": "Secrecy needs a reason; openness should not.",
+  "src": "Act 22 of 2005",
+  "link": {
+   "t": "RTI at 21, Daily Excelsior",
+   "u": "https://www.dailyexcelsior.com/rti-at-21-3-85-lakh-cases-pending-procedural-hurdles-flagged-in-returned-appeals/"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2",
+   "GS4"
+  ]
+ },
+ {
+  "id": "noel-harper",
+  "type": "case",
+  "title": "Noel Harper v. Union of India",
+  "meta": "Supreme Court, 3 judges, 2022",
+  "topics": [
+   "b11"
+  ],
+  "gist": "Upheld the 2020 changes to the foreign contribution law. There is no absolute right to receive foreign funds. Critics fear harm to small groups.",
+  "use": "Regulation of NGOs, civil society space.",
+  "line": "Civil society needs both freedom to work and duty to account.",
+  "src": "8 April 2022",
+  "link": {
+   "t": "Supreme Court Observer",
+   "u": "https://www.scobserver.in/cases/noel-harper-union-of-india-fcra-amendment-foreign-contribution-regulation-case-background/"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2"
+  ]
+ },
+ {
+  "id": "nalsa",
+  "type": "case",
+  "title": "NALSA v. Union of India",
+  "meta": "Supreme Court, 2014",
+  "topics": [
+   "b12",
+   "a06",
+   "a12"
+  ],
+  "gist": "Recognised transgender persons as a third gender with the right to decide their own identity. The Amendment Act of 2026 removed self-perceived identity from the statute and requires a medical board's view; challenges are pending in the Supreme Court.",
+  "use": "Vulnerable groups, dignity, inclusion.",
+  "line": "NALSA placed identity in the person's own hands; the 2026 law has reopened that question.",
+  "src": "(2014) 5 SCC 438",
+  "link": {
+   "t": "Supreme Court Observer on the 2026 law",
+   "u": "https://www.scobserver.in/reports/challenge-to-transgender-amendment-act-2026-supreme-court-issues-notice-declines-interim-stay/"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS1",
+   "GS2"
+  ]
+ },
+ {
+  "id": "balram-singh",
+  "type": "case",
+  "title": "Balram Singh v. Union of India",
+  "meta": "Supreme Court, 2023",
+  "topics": [
+   "b12",
+   "a12",
+   "d06"
+  ],
+  "gist": "Raised compensation for sewer deaths to ₹30 lakh and gave 14 directions to end manual scavenging.",
+  "use": "Dignity of labour, caste, urban sanitation.",
+  "line": "A clean city is not clean if a person must enter its sewers.",
+  "src": "2023 INSC 950",
+  "link": {
+   "t": "LiveLaw",
+   "u": "https://www.livelaw.in/supreme-court/completely-eradicate-manual-scavenging-supreme-court-directs-union-states-increases-compensation-for-sewer-deaths-to-rs-30-lakh-240650"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS1",
+   "GS2",
+   "GS4"
+  ]
+ },
+ {
+  "id": "xaxa",
+  "type": "committee",
+  "title": "Xaxa Committee",
+  "meta": "Tribal communities, 2014",
+  "topics": [
+   "b12",
+   "a12",
+   "c16"
+  ],
+  "gist": "Recommended gram sabha consent before any tribal land is taken, penalties for forged consent and restoration of alienated land.",
+  "use": "Tribal rights, displacement, Fifth Schedule areas.",
+  "line": "For tribal communities land is not only property but also identity.",
+  "src": "High Level Committee, May 2014",
+  "link": {
+   "t": "Down To Earth",
+   "u": "https://www.downtoearth.org.in/environment/report-on-indias-tribal-population-kept-under-wraps-48006"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS1",
+   "GS2",
+   "GS3"
+  ]
+ },
+ {
+  "id": "rpwd",
+  "type": "law",
+  "title": "Rights of Persons with Disabilities Act",
+  "meta": "India, 2016",
+  "topics": [
+   "b12",
+   "b10"
+  ],
+  "gist": "Recognises 21 disabilities, requires accessibility and reserves at least 4% of government vacancies for persons with benchmark disabilities, meaning 40% or more.",
+  "use": "Inclusion, accessible infrastructure.",
+  "line": "A ramp is not a favour but a right in concrete.",
+  "src": "Act 49 of 2016",
+  "link": {
+   "t": "Act, India Code",
+   "u": "https://indiacode.nic.in/bitstream/123456789/15939/1/the_rights_of_persons_with_disabilities_act%2C_2016.pdf"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2"
+  ]
+ },
+ {
+  "id": "hleg-health",
+  "type": "committee",
+  "title": "High Level Expert Group on Universal Health Coverage",
+  "meta": "Chair K. Srinath Reddy, 2011",
+  "topics": [
+   "b13",
+   "b10"
+  ],
+  "gist": "Asked for public health spending of 2.5% of GDP in the Twelfth Plan and 3% by 2022, free essential medicines and strong primary care.",
+  "use": "Health financing, primary care.",
+  "line": "Health insurance helps after illness; primary care prevents it.",
+  "src": "Planning Commission",
+  "link": {
+   "t": "Full report",
+   "u": "https://nhm.gov.in/images/pdf/publication/Planning_Commission/rep_uhc0812.pdf"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2"
+  ]
+ },
+ {
+  "id": "thailand-uhc",
+  "type": "foreign",
+  "title": "Universal Coverage Scheme",
+  "meta": "Thailand, 2002",
+  "topics": [
+   "b13",
+   "b04"
+  ],
+  "gist": "A tax-funded scheme that took in the uninsured, about 30% of the population, and people outside formal jobs. It began with a fee of 30 baht a visit and works mainly through public providers.",
+  "use": "Universal health coverage at modest income.",
+  "line": "Thailand did not wait to be rich before it made care universal.",
+  "src": "National Health Security Act, 2002",
+  "link": {
+   "t": "Universal Coverage in Thailand",
+   "u": "https://en.wikipedia.org/wiki/Universal_Coverage_(Thailand)"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2"
+  ]
+ },
+ {
+  "id": "pbkm",
+  "type": "case",
+  "title": "Paschim Banga Khet Mazdoor Samity v. State of West Bengal",
+  "meta": "Supreme Court, 1996",
+  "topics": [
+   "b13",
+   "b12"
+  ],
+  "gist": "Denial of emergency treatment in a public hospital violates Article 21. Lack of money is no excuse for the State.",
+  "use": "Right to health, hospital accountability.",
+  "line": "An emergency ward cannot turn away the Constitution.",
+  "src": "(1996) 4 SCC 37",
+  "link": {
+   "t": "ESCR-Net case summary",
+   "u": "https://www.escr-net.org/caselaw/2006/paschim-banga-khet-mazdoor-samity-ors-v-state-west-bengal-anor-cited-1996-air-sc-2426"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2"
+  ]
+ },
+ {
+  "id": "kothari",
+  "type": "committee",
+  "title": "Kothari Commission",
+  "meta": "Education, 1964 to 1966",
+  "topics": [
+   "b14"
+  ],
+  "gist": "Proposed a common school system, the 10+2+3 pattern and public spending of 6% of national income on education.",
+  "use": "Education policy, equity in schooling.",
+  "line": "India set the target of 6% in the 1960s and is still walking towards it.",
+  "src": "Report of the Education Commission, 1966",
+  "link": {
+   "t": "Commission report",
+   "u": "https://cprindia.org/wp-content/uploads/2023/04/Kothari-Commission-Report-Education-and-National-Development-Report-of-the-education-Commission-1964-66.pdf"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2"
+  ]
+ },
+ {
+  "id": "nep-2020",
+  "type": "law",
+  "title": "National Education Policy",
+  "meta": "India, 2020",
+  "topics": [
+   "b14",
+   "b10"
+  ],
+  "gist": "Basic reading and number skills for all, flexible degrees, and a gross enrolment ratio of 50% in higher education by 2035.",
+  "use": "Human resources, skills, federal role in education.",
+  "line": "Access brings a child to school; foundational learning keeps the promise.",
+  "src": "NEP 2020",
+  "link": {
+   "t": "PRS on the policy",
+   "u": "https://prsindia.org/articles-by-prs-team/the-national-education-policy-2020-recommendations-and-the-current-situation"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2"
+  ]
+ },
+ {
+  "id": "finland-teachers",
+  "type": "foreign",
+  "title": "Teacher education in Finland",
+  "meta": "Finland",
+  "topics": [
+   "b14",
+   "b04"
+  ],
+  "gist": "Teaching needs a research-based master's degree. Basic education has no national examinations; pupils are assessed by their teachers.",
+  "use": "Teacher quality, learning outcomes.",
+  "line": "Finland trusts its schools because it first invested in its teachers.",
+  "src": "Eurydice",
+  "link": {
+   "t": "Eurydice, European Commission",
+   "u": "https://eurydice.eacea.ec.europa.eu/eurypedia/finland/teachers-and-education-staff"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2"
+  ]
+ },
+ {
+  "id": "pucl-food",
+  "type": "case",
+  "title": "PUCL v. Union of India",
+  "meta": "Supreme Court, orders from 2001",
+  "topics": [
+   "b15",
+   "c05"
+  ],
+  "gist": "Treated food schemes as entitlements. The order of 28 November 2001 told States to serve a cooked mid-day meal in government and aided primary schools. The food security law followed in 2013.",
+  "use": "Right to food, judicial activism, nutrition.",
+  "line": "The Court asked why granaries were full and stomachs empty.",
+  "src": "Writ Petition (Civil) 196 of 2001",
+  "link": {
+   "t": "Human Rights Law Network",
+   "u": "https://www.hrln.org/litigation/2001-pucl-vs-union-of-india-and-others-civil-writ-petition-196-of-2001"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2",
+   "GS3"
+  ]
+ },
+ {
+  "id": "brazil-hunger",
+  "type": "foreign",
+  "title": "Brazil's fight against hunger",
+  "meta": "Off the UN hunger map in July 2025",
+  "topics": [
+   "b15",
+   "b04",
+   "c05"
+  ],
+  "gist": "Undernourishment fell below 2.5% after support for incomes, family farming and school meals was renewed. Brazil had returned to the map a few years earlier.",
+  "use": "Nutrition, cash support, farm-school links.",
+  "line": "Hunger can fall by policy and return by neglect.",
+  "src": "FAO, SOFI 2025",
+  "link": {
+   "t": "MercoPress",
+   "u": "https://en.mercopress.com/2025/07/28/brazil-out-of-fao-s-hunger-map"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2",
+   "GS3"
+  ]
+ },
+ {
+  "id": "estonia",
+  "type": "foreign",
+  "title": "Digital government in Estonia",
+  "meta": "Estonia",
+  "topics": [
+   "b16",
+   "b04",
+   "c11"
+  ],
+  "gist": "About 99% of public services are online, joined by the X-Road data exchange. Citizens can see who has looked at their records.",
+  "use": "E-governance, data trust, interoperability.",
+  "line": "Estonia made the State ask for data once and answer for every look.",
+  "src": "OECD",
+  "link": {
+   "t": "e-Estonia summary",
+   "u": "https://en.wikipedia.org/wiki/E-Estonia"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2",
+   "GS3"
+  ]
+ },
+ {
+  "id": "hota",
+  "type": "committee",
+  "title": "Hota Committee",
+  "meta": "Civil service reform, 2004",
+  "topics": [
+   "b17",
+   "d06"
+  ],
+  "gist": "Lower entry age, assessment against agreed work plans, specialised domains for officers and protection of honest officers from malicious cases.",
+  "use": "Civil service reform, performance, integrity.",
+  "line": "Reform must guard the honest officer as firmly as it punishes the corrupt.",
+  "src": "Report, 2004",
+  "link": {
+   "t": "Summary by the Centre for Good Governance",
+   "u": "https://cgg.gov.in/wp-content/uploads/2017/07/CivilServicesReform.pdf"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2",
+   "GS4"
+  ]
+ },
+ {
+  "id": "tsr",
+  "type": "case",
+  "title": "T.S.R. Subramanian v. Union of India",
+  "meta": "Supreme Court, 2013",
+  "topics": [
+   "b17",
+   "d06"
+  ],
+  "gist": "Asked for civil services boards, minimum tenure and written orders in place of oral instructions.",
+  "use": "Political neutrality, transfers, accountability.",
+  "line": "An oral order leaves no record and no responsibility.",
+  "src": "[2013] 11 SCR 991",
+  "link": {
+   "t": "Judgment summary",
+   "u": "https://en.wikipedia.org/wiki/T._S._R._Subramanian_v._Union_of_India"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2",
+   "GS4"
+  ]
+ },
+ {
+  "id": "lba-2015",
+  "type": "law",
+  "title": "India-Bangladesh Land Boundary Agreement",
+  "meta": "2015, 100th Constitutional Amendment",
+  "topics": [
+   "b18",
+   "c19"
+  ],
+  "gist": "111 Indian enclaves went to Bangladesh and 51 came to India. Residents could choose their citizenship.",
+  "use": "Neighbourhood policy, border management, treaty-making.",
+  "line": "A line drawn with consent is stronger than a fence.",
+  "src": "Constitution (100th Amendment) Act, 2015",
+  "link": {
+   "t": "One Hundredth Amendment",
+   "u": "https://en.wikipedia.org/wiki/One_Hundredth_Amendment_of_the_Constitution_of_India"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2",
+   "GS3"
+  ]
+ },
+ {
+  "id": "indus-treaty",
+  "type": "law",
+  "title": "Indus Waters Treaty",
+  "meta": "1960, held in abeyance by India since April 2025",
+  "topics": [
+   "b18",
+   "a14",
+   "c17"
+  ],
+  "gist": "India links its return to an end to cross-border terrorism. In August 2026 a Court of Arbitration held that the treaty remains in force; India rejects the court's authority.",
+  "use": "Water diplomacy, Pakistan policy, international law.",
+  "line": "When trust runs dry, even a treaty on water can stop flowing.",
+  "src": "Treaty of 1960; award of 31 August 2026",
+  "link": {
+   "t": "Award, Jus Mundi",
+   "u": "https://jusmundi.com/en/document/decision/en-indus-waters-western-rivers-arbitration-pakistan-v-india-award-on-the-status-of-the-indus-waters-treaty-in-respect-of-india-s-decision-on-abeyance-monday-31st-august-2026"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS1",
+   "GS2",
+   "GS3"
+  ]
+ },
+ {
+  "id": "gujral",
+  "type": "thinker",
+  "title": "Gujral Doctrine",
+  "meta": "I.K. Gujral, Chatham House, London, September 1996",
+  "topics": [
+   "b18"
+  ],
+  "gist": "With smaller neighbours, India should give in good faith without asking for equal return, while expecting respect for its security.",
+  "use": "Neighbourhood First, regional leadership.",
+  "line": "A large neighbour earns trust by giving first.",
+  "src": "Speeches of 1996 and 1997",
+  "link": {
+   "t": "Stimson Center, text",
+   "u": "https://www.stimson.org/1997/the-gujral-doctrine/"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2"
+  ]
+ },
+ {
+  "id": "g20-au",
+  "type": "study",
+  "title": "African Union in the G20",
+  "meta": "New Delhi Summit, September 2023",
+  "topics": [
+   "b19",
+   "b20",
+   "b21"
+  ],
+  "gist": "Under India's presidency the African Union became a permanent member, which strengthened India's claim to speak for the Global South.",
+  "use": "Multilateral reform, Africa policy.",
+  "line": "India used its chair to add a seat for others.",
+  "src": "G20 New Delhi Leaders' Declaration",
+  "link": {
+   "t": "All India Radio News",
+   "u": "https://newsonair.gov.in/african-union-inducted-as-permanent-member-of-g20-on-indian-proposal"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2"
+  ]
+ },
+ {
+  "id": "diaspora",
+  "type": "report",
+  "title": "Remittances and the Indian diaspora",
+  "meta": "Record $135.46 billion in 2024-25",
+  "topics": [
+   "b20",
+   "c01"
+  ],
+  "gist": "The largest such inflow in the world. The foreign ministry counts about 3.7 crore people of Indian origin and citizens abroad. Later-year figures vary with the measure used.",
+  "use": "Diaspora policy, balance of payments, migration.",
+  "line": "The diaspora sends home money, skills and influence.",
+  "src": "RBI; Ministry of External Affairs",
+  "link": {
+   "t": "All India Radio News",
+   "u": "https://www.newsonair.gov.in/remittances-by-indians-working-abroad-scale-record-high-of-135-billion-in-fy25/"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2",
+   "GS3"
+  ]
+ },
+ {
+  "id": "cbam",
+  "type": "foreign",
+  "title": "Carbon Border Adjustment Mechanism",
+  "meta": "European Union, payment stage since 1 January 2026",
+  "topics": [
+   "b20",
+   "c14",
+   "c08"
+  ],
+  "gist": "A charge on the carbon in imports such as steel and aluminium. India calls it discriminatory, and the India-EU trade deal gives no exemption from it.",
+  "use": "Trade and climate, effect of rich countries' policies.",
+  "line": "A carbon border can protect the climate and also the domestic market.",
+  "src": "Regulation (EU) 2023/956",
+  "link": {
+   "t": "Outlook on the India-EU trade deal",
+   "u": "https://www.outlookindia.com/international/india-eu-fta-steel-quota-cbam-jobs-europe-generic-drugs"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2",
+   "GS3"
+  ]
+ },
+ {
+  "id": "wto-ab",
+  "type": "law",
+  "title": "WTO's missing appeal court",
+  "meta": "Appellate Body, not working since December 2019",
+  "topics": [
+   "b21",
+   "b20"
+  ],
+  "gist": "The United States blocks new appointments. The ministerial meeting at Yaoundé in March 2026 ended without agreement on reform.",
+  "use": "Reform of global institutions, trade disputes.",
+  "line": "A rule without a judge is only a request.",
+  "src": "WTO",
+  "link": {
+   "t": "World Economic Forum on MC14",
+   "u": "https://weforum.org/stories/2026/04/mc14-yaounde-wto-trade"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2"
+  ]
+ },
+ {
+  "id": "unclos-scs",
+  "type": "case",
+  "title": "South China Sea Arbitration",
+  "meta": "Tribunal under UNCLOS, 2016",
+  "topics": [
+   "b21",
+   "c17"
+  ],
+  "gist": "Found no legal basis for China's claim to historic rights within the nine-dash line. China took no part and does not accept the award.",
+  "use": "Law of the sea, Indo-Pacific, limits of international law.",
+  "line": "International law can declare a right long before anyone enforces it.",
+  "src": "PCA Case No. 2013-19",
+  "link": {
+   "t": "Tribunal's press release",
+   "u": "https://cil.nus.edu.sg/wp-content/uploads/2016/12/Eleventh-Press-Release-12072016-English.pdf"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2",
+   "GS3"
+  ]
+ },
+ {
+  "id": "mor-committee",
+  "type": "committee",
+  "title": "Nachiket Mor Committee",
+  "meta": "Financial services for small businesses and low-income households, 2014",
+  "topics": [
+   "c02",
+   "c01"
+  ],
+  "gist": "Proposed a bank account for every adult and payments banks to widen access.",
+  "use": "Financial inclusion, digital payments.",
+  "line": "An account is the first door; credit and insurance are the rooms behind it.",
+  "src": "RBI, January 2014",
+  "link": {
+   "t": "RBI press release",
+   "u": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=30353"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS3"
+  ]
+ },
+ {
+  "id": "upi",
+  "type": "study",
+  "title": "Unified Payments Interface",
+  "meta": "India, launched 2016",
+  "topics": [
+   "c11",
+   "c02",
+   "c12"
+  ],
+  "gist": "An open system that lets any bank or app send money instantly. Indian travellers can use it in at least nine countries, including the UAE, France and Singapore.",
+  "use": "Digital public infrastructure, fintech, soft power.",
+  "line": "UPI made the payment system a public road on which private vehicles run.",
+  "src": "National Payments Corporation of India",
+  "link": {
+   "t": "Business Today, July 2026",
+   "u": "https://www.businesstoday.in/amp/india/story/upi-goes-global-indians-can-now-pay-seamlessly-in-9-countries-see-the-full-list-here-544216-2026-07-21"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS3"
+  ]
+ },
+ {
+  "id": "nk-singh",
+  "type": "committee",
+  "title": "N.K. Singh Committee on fiscal responsibility",
+  "meta": "2017",
+  "topics": [
+   "c03",
+   "b02"
+  ],
+  "gist": "Combined debt ceiling of 60% of GDP, with 40% for the Centre and 20% for the States, and an independent fiscal council.",
+  "use": "Fiscal deficit, debt sustainability.",
+  "line": "Today's deficit is tomorrow's tax on those who cannot yet vote.",
+  "src": "FRBM Review Committee",
+  "link": {
+   "t": "PRS summary",
+   "u": "https://prsindia.org/files/policy/policy_committee_reports/1493207354_FRBM%20Review%20Committee%20Report%20Summary.pdf"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2",
+   "GS3"
+  ]
+ },
+ {
+  "id": "shanta-kumar",
+  "type": "committee",
+  "title": "Shanta Kumar Committee",
+  "meta": "Restructuring the Food Corporation, 2015",
+  "topics": [
+   "c05",
+   "c04"
+  ],
+  "gist": "Found that only 6% of farmers sell at the support price. Proposed cutting food law coverage from 67% to 40%, and cash transfers. Critics question both.",
+  "use": "MSP, public distribution, food subsidy.",
+  "line": "A support price that reaches few is a promise that needs repair.",
+  "src": "High Level Committee, January 2015",
+  "link": {
+   "t": "Down To Earth",
+   "u": "https://www.downtoearth.org.in/environment/reduce-food-security-benefits-from-67-to-40-population-says-panel-on-restructuring-fci--48344"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS3"
+  ]
+ },
+ {
+  "id": "israel-drip",
+  "type": "foreign",
+  "title": "Water-saving farming in Israel",
+  "meta": "Israel",
+  "topics": [
+   "c04",
+   "a14"
+  ],
+  "gist": "Nearly 90% of treated waste water is reused, mainly on farms, where it supplies about half of all irrigation. Drip irrigation cuts the use of fresh water.",
+  "use": "Irrigation efficiency, water reuse.",
+  "line": "Israel measures farming by the drop as well as by the acre.",
+  "src": "US EPA; OECD",
+  "link": {
+   "t": "US Environmental Protection Agency",
+   "u": "https://www.epa.gov/system/files/documents/2023-03/From%20Water%20Stressed%20to%20Water%20Secure%20-%20Lessons%20from%20Israel's%20Water%20Reuse%20Approach.pdf"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS1",
+   "GS3"
+  ]
+ },
+ {
+  "id": "ap-natural",
+  "type": "study",
+  "title": "Community Managed Natural Farming",
+  "meta": "Andhra Pradesh",
+  "topics": [
+   "c04",
+   "c14",
+   "b11"
+  ],
+  "gist": "The State reports about 17.7 lakh farmers. It shared the Gulbenkian Prize in 2024. Evidence on yield and actual use is mixed, so quote the scale with care.",
+  "use": "Sustainable farming, women's groups, evidence-based policy.",
+  "line": "A good idea at scale still needs an honest audit.",
+  "src": "Programme data, 2026",
+  "link": {
+   "t": "PMC, evaluation protocol",
+   "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9980745/"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2",
+   "GS3"
+  ]
+ },
+ {
+  "id": "sahyadri",
+  "type": "study",
+  "title": "Sahyadri Farms",
+  "meta": "Nashik, Maharashtra",
+  "topics": [
+   "c06",
+   "c04",
+   "b11"
+  ],
+  "gist": "A producer company started by about 100 grape growers. It reported turnover of about ₹1,549 crore in 2023-24 from fresh and processed produce.",
+  "use": "Farmer producer organisations, food processing, exports.",
+  "line": "When farmers own the factory gate, they keep the value beyond the farm gate.",
+  "src": "Company reports",
+  "link": {
+   "t": "AgroSpectrum",
+   "u": "https://agrospectrumindia.com/index.php/news/24/30863/sahyadri-farms-achieves-the-turnover-of-rs-15489-mn-in-fy-2023-24.html"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2",
+   "GS3"
+  ]
+ },
+ {
+  "id": "operation-barga",
+  "type": "study",
+  "title": "Operation Barga",
+  "meta": "West Bengal, 1978",
+  "topics": [
+   "c07",
+   "a09",
+   "c02"
+  ],
+  "gist": "Recorded sharecroppers and protected them from eviction. A well-known study found gains in rice yield, though later work disputes their size.",
+  "use": "Land reform, tenancy, rural poverty.",
+  "line": "Security on the land can be as productive as fertiliser.",
+  "src": "Banerjee, Gertler and Ghatak, 2002",
+  "link": {
+   "t": "London School of Economics",
+   "u": "https://econ.lse.ac.uk/staff/mghatak/My%20Papers/JPE.pdf"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS1",
+   "GS3"
+  ]
+ },
+ {
+  "id": "haque",
+  "type": "committee",
+  "title": "Haque Committee on land leasing",
+  "meta": "NITI Aayog, 2016",
+  "topics": [
+   "c07",
+   "c04"
+  ],
+  "gist": "A model law to make leasing legal, protect the owner's title, and give tenants credit, insurance and disaster relief.",
+  "use": "Tenant farmers, land records.",
+  "line": "A tenant without papers is a farmer without a safety net.",
+  "src": "Model Agricultural Land Leasing Act, 2016",
+  "link": {
+   "t": "NITI Aayog report",
+   "u": "https://www.niti.gov.in/sites/default/files/2023-02/Report-of-the-Expert-Committee-and-Model-Law-on-Agricultural-Land-Leasing.pdf"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS3"
+  ]
+ },
+ {
+  "id": "narasimham",
+  "type": "committee",
+  "title": "Narasimham Committees",
+  "meta": "Banking reform, 1991 and 1998",
+  "topics": [
+   "c08",
+   "c01"
+  ],
+  "gist": "Lower statutory reserves, prudential norms, new private banks and tribunals to recover debts.",
+  "use": "Financial sector reform, liberalisation.",
+  "line": "The reforms of 1991 changed banks from tools of allocation to judges of risk.",
+  "src": "Reports, 1991 and 1998",
+  "link": {
+   "t": "Narasimham Committee",
+   "u": "https://en.wikipedia.org/wiki/Narasimham_Committee"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS3"
+  ]
+ },
+ {
+  "id": "delhi-metro",
+  "type": "study",
+  "title": "Delhi Metro and E. Sreedharan",
+  "meta": "Delhi, from 1998",
+  "topics": [
+   "c09",
+   "a10",
+   "d06"
+  ],
+  "gist": "Built with professional autonomy, quick decisions and equal partnership between the Centre and Delhi.",
+  "use": "Infrastructure delivery, work ethics, urban transport.",
+  "line": "The Metro proved that public work can be both honest and on time.",
+  "src": "Delhi Metro Rail Corporation",
+  "link": {
+   "t": "Japan International Cooperation Agency",
+   "u": "https://www.jica.go.jp/english/publications/j-world/c8h0vm0000e2ebnn-att/1901_04.pdf"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS1",
+   "GS3",
+   "GS4"
+  ]
+ },
+ {
+  "id": "chandrayaan",
+  "type": "study",
+  "title": "Chandrayaan-3",
+  "meta": "ISRO, 23 August 2023",
+  "topics": [
+   "c12",
+   "c13",
+   "d03"
+  ],
+  "gist": "The first soft landing near the Moon's south polar region, four years after an earlier attempt failed.",
+  "use": "Space programme, low-cost innovation, learning from failure.",
+  "line": "India reached the Moon by studying its own mistake.",
+  "src": "ISRO",
+  "link": {
+   "t": "The Planetary Society",
+   "u": "https://planetary.org/space-missions/chandrayaan-3"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS3",
+   "GS4"
+  ]
+ },
+ {
+  "id": "novartis",
+  "type": "case",
+  "title": "Novartis v. Union of India",
+  "meta": "Supreme Court, 1 April 2013",
+  "topics": [
+   "c13",
+   "b13"
+  ],
+  "gist": "Refused a patent for a new form of a cancer drug under Section 3(d), which asks for better efficacy.",
+  "use": "Patents, access to medicine, public interest.",
+  "line": "A patent should reward a new cure, not a new coat.",
+  "src": "(2013) 6 SCC 1",
+  "link": {
+   "t": "UNCTAD case summary",
+   "u": "https://unctad.org/ippcaselaw/novartis-ag-v-union-india-others-supreme-court-india-1-april-2013"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2",
+   "GS3"
+  ]
+ },
+ {
+  "id": "dpdp",
+  "type": "law",
+  "title": "Digital Personal Data Protection Act",
+  "meta": "India, 2023; Rules notified November 2025",
+  "topics": [
+   "c13",
+   "c18",
+   "b10"
+  ],
+  "gist": "Consent, duties for those who hold data and a Data Protection Board. It is coming into force in steps, with most duties due from May 2027.",
+  "use": "Privacy, digital economy, State exemptions.",
+  "line": "Data protection begins with consent and is tested by exemptions.",
+  "src": "Act 22 of 2023",
+  "link": {
+   "t": "Rules, summary",
+   "u": "https://en.wikipedia.org/wiki/Digital_Personal_Data_Protection_Rules,_2025"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2",
+   "GS3"
+  ]
+ },
+ {
+  "id": "chipko",
+  "type": "study",
+  "title": "Chipko Movement",
+  "meta": "Uttarakhand, Mandal 1973 and Reni 1974",
+  "topics": [
+   "c14",
+   "a07",
+   "b11"
+  ],
+  "gist": "Villagers stopped tree-felling by standing with the trees. At Reni, Gaura Devi led the women while the men were away. The movement linked forests with water, fuel and fodder.",
+  "use": "People's movements, ecofeminism, forests.",
+  "line": "The women of Chipko saw in a tree what the contractor's list left out.",
+  "src": "Movement records",
+  "link": {
+   "t": "Chipko movement",
+   "u": "https://en.wikipedia.org/wiki/Chipko_movement"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS1",
+   "GS2",
+   "GS3"
+  ]
+ },
+ {
+  "id": "niyamgiri",
+  "type": "case",
+  "title": "Orissa Mining Corporation v. Ministry of Environment",
+  "meta": "Supreme Court, 2013",
+  "topics": [
+   "c14",
+   "b12",
+   "c16"
+  ],
+  "gist": "Asked gram sabhas to decide claims about the religious and community rights of the Dongria Kondh. All twelve village meetings said no, and the mine was refused clearance in January 2014.",
+  "use": "Forest Rights Act, tribal consent, mining.",
+  "line": "At Niyamgiri the smallest assembly had the final word.",
+  "src": "2013 INSC 267; [2013] 6 SCR 881",
+  "link": {
+   "t": "Down To Earth, ten years on",
+   "u": "https://www.downtoearth.org.in/amp/story/governance/niyamgiri-10-years-since-india-s-first-environmental-referendum-88850"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2",
+   "GS3"
+  ]
+ },
+ {
+  "id": "eia",
+  "type": "law",
+  "title": "Environmental impact assessment",
+  "meta": "India, notification of 2006",
+  "topics": [
+   "c14",
+   "b09"
+  ],
+  "gist": "Screening, scoping, public consultation and appraisal come before a project begins. In May 2025 the Supreme Court barred clearance after the event (Vanashakti); in November 2025 it recalled that ruling by 2:1 for a fresh hearing.",
+  "use": "Project clearance, public participation.",
+  "line": "An assessment after construction is only an apology.",
+  "src": "EIA Notification, 2006",
+  "link": {
+   "t": "Supreme Court Observer on late clearance",
+   "u": "https://www.scobserver.in/journal/vanashakti-review-demoting-the-law-to-a-suggestion/"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2",
+   "GS3"
+  ]
+ },
+ {
+  "id": "sendai",
+  "type": "law",
+  "title": "Sendai Framework",
+  "meta": "United Nations, 2015 to 2030",
+  "topics": [
+   "c15",
+   "b21"
+  ],
+  "gist": "Seven global targets and four priorities: understand risk, strengthen governance, invest in resilience, and prepare to respond and build back better.",
+  "use": "Disaster risk reduction, early warning.",
+  "line": "Sendai moves the question from relief after a disaster to risk before it.",
+  "src": "UN Office for Disaster Risk Reduction",
+  "link": {
+   "t": "UN Office for Disaster Risk Reduction",
+   "u": "https://www.undrr.org/implementing-sendai-framework/what-sf"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2",
+   "GS3"
+  ]
+ },
+ {
+  "id": "dm-act",
+  "type": "law",
+  "title": "Disaster Management Act",
+  "meta": "India, 2005, amended 2025",
+  "topics": [
+   "c15",
+   "b02"
+  ],
+  "gist": "Created national, State and district authorities. The 2025 amendment adds a national disaster database and legal status for key committees.",
+  "use": "Institutional response, cooperative federalism.",
+  "line": "A disaster law works when the district is as ready as Delhi.",
+  "src": "Act 53 of 2005; Act 10 of 2025",
+  "link": {
+   "t": "Amendment Act, 2025",
+   "u": "https://indiaenvironmentportal.org.in/reports-and-documents/the-disaster-management-amendment-act-2025"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2",
+   "GS3"
+  ]
+ },
+ {
+  "id": "lwe-expert",
+  "type": "committee",
+  "title": "Expert Group on extremist affected areas",
+  "meta": "Planning Commission, 2008",
+  "topics": [
+   "c16",
+   "b12"
+  ],
+  "gist": "Linked unrest with land alienation, displacement and weak panchayats, and criticised vigilante groups.",
+  "use": "Left-wing extremism, development deficit.",
+  "line": "Security can clear an area; only justice can hold it.",
+  "src": "Report, April 2008",
+  "link": {
+   "t": "Rural India Online",
+   "u": "https://ruralindiaonline.org/en/library/resource/development-challenges-in-extremist-affected-areas-report-of-an-expert-group-to-planning-commission/"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2",
+   "GS3"
+  ]
+ },
+ {
+  "id": "lwe-status",
+  "type": "report",
+  "title": "Decline of left-wing extremism",
+  "meta": "Home Ministry review, after March 2026",
+  "topics": [
+   "c16",
+   "c20"
+  ],
+  "gist": "Affected districts fell from 126 in 2014 to two in March 2026. The Ministry has since said that none remains in the category.",
+  "use": "Internal security, development with security.",
+  "line": "The harder task after an insurgency is to remove the reasons it began.",
+  "src": "Ministry of Home Affairs, 2026",
+  "link": {
+   "t": "Deccan Herald",
+   "u": "https://www.deccanherald.com/india/no-naxal-violence-hit-districts-in-india-anymore-home-ministry-to-state-govts-3968885"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS3"
+  ]
+ },
+ {
+  "id": "kargil",
+  "type": "committee",
+  "title": "Kargil Review Committee",
+  "meta": "Chair K. Subrahmanyam, 1999",
+  "topics": [
+   "c17",
+   "c20"
+  ],
+  "gist": "Found gaps in intelligence and coordination. Its ideas led to a Group of Ministers' review in 2001 and, in time, to the post of Chief of Defence Staff.",
+  "use": "Intelligence reform, jointness, border surveillance.",
+  "line": "Kargil taught that a gap in information can be wider than a gap in the border.",
+  "src": "Report, submitted January 2000",
+  "link": {
+   "t": "Kargil Review Committee",
+   "u": "https://en.wikipedia.org/wiki/Kargil_Review_Committee"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS3"
+  ]
+ },
+ {
+  "id": "shreya-singhal",
+  "type": "case",
+  "title": "Shreya Singhal v. Union of India",
+  "meta": "Supreme Court, 2015",
+  "topics": [
+   "c18",
+   "b01",
+   "a11"
+  ],
+  "gist": "Struck down Section 66A of the IT Act as vague and too broad, and separated discussion and advocacy from incitement.",
+  "use": "Free speech online, regulation of social media.",
+  "line": "Annoyance is not a crime in a free society.",
+  "src": "(2015) 5 SCC 1",
+  "link": {
+   "t": "Columbia Global Freedom of Expression",
+   "u": "https://globalfreedomofexpression.columbia.edu/cases/singhal-v-union-of-india/"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS1",
+   "GS2",
+   "GS3"
+  ]
+ },
+ {
+  "id": "cyber-conv",
+  "type": "law",
+  "title": "Global rules on cybercrime",
+  "meta": "Budapest Convention, 2001, and UN Convention, 2024",
+  "topics": [
+   "c18",
+   "b21"
+  ],
+  "gist": "India has stayed out of the Budapest Convention. The UN treaty opened for signature at Hanoi in October 2025. Check India's latest status on the UN treaty list, as reports differ.",
+  "use": "Cyber security, data sovereignty, cooperation.",
+  "line": "Cybercrime has no border, but evidence still needs a passport.",
+  "src": "Council of Europe; United Nations",
+  "link": {
+   "t": "India's treaty position",
+   "u": "https://veritect.ai/digital-data-ai-law/budapest-un-cybercrime-conventions-india-posture"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2",
+   "GS3"
+  ]
+ },
+ {
+  "id": "pmla-case",
+  "type": "case",
+  "title": "Vijay Madanlal Choudhary v. Union of India",
+  "meta": "Supreme Court, 3 judges, 2022",
+  "topics": [
+   "c18",
+   "b09",
+   "b01"
+  ],
+  "gist": "Upheld wide powers of arrest, attachment and strict bail under the money-laundering law. Review petitions are before a new bench formed in August 2026.",
+  "use": "Money laundering, due process, agency powers.",
+  "line": "A strong law against dirty money still needs clean procedure.",
+  "src": "27 July 2022",
+  "link": {
+   "t": "Bar and Bench on the review",
+   "u": "https://www.barandbench.com/news/pmla-verdict-review-petitions-to-be-heard-by-new-bench-of-supreme-court"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2",
+   "GS3"
+  ]
+ },
+ {
+  "id": "madhukar-gupta",
+  "type": "committee",
+  "title": "Madhukar Gupta Committee",
+  "meta": "Border protection, 2016",
+  "topics": [
+   "c19"
+  ],
+  "gist": "Found gaps in fencing and asked for technology and closer watch on riverine stretches of the western border, with separate plans for four States.",
+  "use": "Border management, smart fencing.",
+  "line": "A border is held by sensors, roads and people as well as by fences.",
+  "src": "Ministry of Home Affairs",
+  "link": {
+   "t": "IDSA on border technology",
+   "u": "https://idsa.in/publisher/issuebrief/comprehensive-integrated-border-management-system-issues-and-challenges"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS3"
+  ]
+ },
+ {
+  "id": "shekatkar",
+  "type": "committee",
+  "title": "Shekatkar Committee",
+  "meta": "Combat capability and defence spending, 2016",
+  "topics": [
+   "c20",
+   "c03",
+   "c12"
+  ],
+  "gist": "Asked for a better balance between fighting units and support, and a review of non-combat bodies.",
+  "use": "Defence reform, military spending.",
+  "line": "A modern army needs sharper teeth and a shorter tail.",
+  "src": "Report, December 2016",
+  "link": {
+   "t": "PIB release",
+   "u": "https://business-standard.com/article/government-press-release/reducing-defence-spending-117020300860_1.html"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS3"
+  ]
+ },
+ {
+  "id": "prakash-singh",
+  "type": "case",
+  "title": "Prakash Singh v. Union of India",
+  "meta": "Supreme Court, 2006",
+  "topics": [
+   "c20",
+   "b09",
+   "d06"
+  ],
+  "gist": "Seven directions on police reform, including State Security Commissions, fixed tenure, and separation of investigation from law and order.",
+  "use": "Police reform, internal security, rule of law.",
+  "line": "A police force free from pressure is the first protection of the poor.",
+  "src": "(2006) 8 SCC 1",
+  "link": {
+   "t": "Commonwealth Human Rights Initiative",
+   "u": "https://www.humanrightsinitiative.org/publication/police-accountability-too-important-to-neglect-too-urgent-to-delay-supreme-court-directives-on-police-reforms"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2",
+   "GS3",
+   "GS4"
+  ]
+ },
+ {
+  "id": "kant",
+  "type": "thinker",
+  "title": "Immanuel Kant",
+  "meta": "Germany, 1724 to 1804",
+  "topics": [
+   "d05",
+   "d01"
+  ],
+  "gist": "Act only on a rule you could wish everyone to follow, and treat people as ends and never merely as means.",
+  "use": "Duty, honesty, dignity in case studies.",
+  "line": "If a rule fails when everyone follows it, the rule is wrong.",
+  "src": "Groundwork of the Metaphysics of Morals, 1785",
+  "link": {
+   "t": "Stanford Encyclopedia of Philosophy",
+   "u": "https://plato.stanford.edu/entries/kant-moral/"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS4"
+  ]
+ },
+ {
+  "id": "utilitarian",
+  "type": "thinker",
+  "title": "Bentham and Mill",
+  "meta": "England, 18th and 19th centuries",
+  "topics": [
+   "d05",
+   "d01"
+  ],
+  "gist": "Judge an act by its results for the greatest number. Mill added that some pleasures are higher and that liberty deserves protection.",
+  "use": "Policy trade-offs, cost and benefit, limits of majority interest.",
+  "line": "The greatest good must still count the smallest person.",
+  "src": "Utilitarianism, 1861",
+  "link": {
+   "t": "Stanford Encyclopedia of Philosophy",
+   "u": "https://plato.stanford.edu/entries/mill-moral-political/"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS4"
+  ]
+ },
+ {
+  "id": "aristotle",
+  "type": "thinker",
+  "title": "Aristotle",
+  "meta": "Greece, 384 to 322 BCE",
+  "topics": [
+   "d05",
+   "d03"
+  ],
+  "gist": "Virtue is a habit formed by practice and lies between two extremes: courage stands between fear and rashness.",
+  "use": "Character, balance in decision-making.",
+  "line": "We become just by doing just acts.",
+  "src": "Nicomachean Ethics",
+  "link": {
+   "t": "Internet Encyclopedia of Philosophy",
+   "u": "https://iep.utm.edu/aristotle-ethics/"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS4"
+  ]
+ },
+ {
+  "id": "rawls",
+  "type": "thinker",
+  "title": "John Rawls",
+  "meta": "United States, 1971",
+  "topics": [
+   "d05",
+   "b12"
+  ],
+  "gist": "Choose rules from behind a veil of ignorance, not knowing your own place. Inequality is fair only if it helps the worst-off.",
+  "use": "Social justice, welfare, reservation.",
+  "line": "A fair rule is one you would accept without knowing who you will be.",
+  "src": "A Theory of Justice, 1971",
+  "link": {
+   "t": "Stanford Encyclopedia of Philosophy",
+   "u": "https://plato.stanford.edu/entries/original-position/"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2",
+   "GS4"
+  ]
+ },
+ {
+  "id": "gandhi-sins",
+  "type": "thinker",
+  "title": "The seven social sins",
+  "meta": "Published by Mahatma Gandhi in Young India, 22 October 1925",
+  "topics": [
+   "d05",
+   "d07",
+   "d01"
+  ],
+  "gist": "Among them: politics without principle, wealth without work and commerce without morality. Gandhi printed the list but did not write it; it is traced to a sermon by the English priest Frederick Lewis Donaldson.",
+  "use": "Probity, public life, business ethics.",
+  "line": "The list Gandhi chose to print still reads like a checklist for public life.",
+  "src": "Young India, 1925",
+  "link": {
+   "t": "Seven Social Sins",
+   "u": "https://en.wikipedia.org/wiki/Seven_Social_Sins"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS4"
+  ]
+ },
+ {
+  "id": "kautilya",
+  "type": "thinker",
+  "title": "Kautilya",
+  "meta": "Arthashastra",
+  "topics": [
+   "d05",
+   "b17",
+   "d07"
+  ],
+  "gist": "The ruler's happiness lies in the happiness of the people. The text also lists forty ways in which officials embezzle funds.",
+  "use": "Welfare State, corruption, administration.",
+  "line": "India's oldest manual of power puts the people's welfare first.",
+  "src": "Arthashastra",
+  "link": {
+   "t": "INFLIBNET on the Arthashastra",
+   "u": "https://ebooks.inflibnet.ac.in/icp05/chapter/arthasastra"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2",
+   "GS4"
+  ]
+ },
+ {
+  "id": "thiruvalluvar",
+  "type": "thinker",
+  "title": "Thiruvalluvar",
+  "meta": "Tirukkural",
+  "topics": [
+   "d05",
+   "a01"
+  ],
+  "gist": "1,330 couplets in 133 chapters on virtue, wealth and love that praise truth, restraint and just rule.",
+  "use": "Ethics from Indian literature, universal values.",
+  "line": "The Kural fits a philosophy of life into two lines.",
+  "src": "Tirukkural",
+  "link": {
+   "t": "Sahitya Akademi",
+   "u": "https://sahitya-akademi.gov.in/pdf/Tiruvalluvar.pdf"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS1",
+   "GS4"
+  ]
+ },
+ {
+  "id": "vivekananda",
+  "type": "thinker",
+  "title": "Swami Vivekananda",
+  "meta": "1863 to 1902",
+  "topics": [
+   "d05",
+   "a02",
+   "d03"
+  ],
+  "gist": "Serve the poor as a form of worship, and build strength of character through education.",
+  "use": "Compassion, service, youth.",
+  "line": "Service becomes worship when the poor are seen with respect.",
+  "src": "Collected lectures and letters",
+  "link": {
+   "t": "Vivekananda International Foundation",
+   "u": "https://vifindia.org/2019/january/17/swami-vivekananda-s-idea-of-service"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS1",
+   "GS4"
+  ]
+ },
+ {
+  "id": "buddha",
+  "type": "thinker",
+  "title": "Gautama Buddha",
+  "meta": "The Middle Path",
+  "topics": [
+   "d05",
+   "a01",
+   "d04"
+  ],
+  "gist": "Avoid both indulgence and self-denial. Right speech, right action and right livelihood form part of the eightfold path.",
+  "use": "Moderation, compassion, calm decisions.",
+  "line": "The middle path is not weakness but balance.",
+  "src": "Early Buddhist texts",
+  "link": {
+   "t": "First sermon, Access to Insight",
+   "u": "https://accesstoinsight.org/tipitaka/sn/sn56/sn56.011.nymo.html"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS1",
+   "GS4"
+  ]
+ },
+ {
+  "id": "ambedkar",
+  "type": "thinker",
+  "title": "Dr B.R. Ambedkar",
+  "meta": "Social democracy, 1949",
+  "topics": [
+   "d05",
+   "a12",
+   "b01"
+  ],
+  "gist": "Political democracy cannot last without liberty, equality and fraternity in social life.",
+  "use": "Social justice, constitutional morality.",
+  "line": "A vote gives equality for a day; fraternity must give it for the rest.",
+  "src": "Constituent Assembly speech, 25 November 1949",
+  "link": {
+   "t": "Bar and Bench, text of the speech",
+   "u": "https://www.barandbench.com/columns/dr-ambedkar-1949-constituent-assembly-speech"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS1",
+   "GS2",
+   "GS4"
+  ]
+ },
+ {
+  "id": "gilligan",
+  "type": "thinker",
+  "title": "Carol Gilligan",
+  "meta": "Ethics of care, 1982",
+  "topics": [
+   "d05",
+   "d01",
+   "d04"
+  ],
+  "gist": "Moral choices also rest on care and relationships, not only on abstract rules.",
+  "use": "Family values, compassion in administration.",
+  "line": "Justice asks what is fair; care asks who is hurt.",
+  "src": "In a Different Voice, 1982",
+  "link": {
+   "t": "In a Different Voice",
+   "u": "https://en.wikipedia.org/wiki/In_a_Different_Voice"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS4"
+  ]
+ },
+ {
+  "id": "milgram",
+  "type": "study",
+  "title": "Milgram's obedience experiments",
+  "meta": "Yale University, 1961 to 1962",
+  "topics": [
+   "d02",
+   "d06"
+  ],
+  "gist": "In the best-known version, 26 of 40 people (65%) went up to the highest shock because an authority told them to. In other versions many more refused, and some may have doubted that the shocks were real.",
+  "use": "Obedience, conscience, illegal orders.",
+  "line": "The most dangerous words in an office may be: I was only following orders.",
+  "src": "Milgram, 1963",
+  "link": {
+   "t": "Simply Psychology",
+   "u": "https://www.simplypsychology.org/milgram.html"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS4"
+  ]
+ },
+ {
+  "id": "dissonance",
+  "type": "thinker",
+  "title": "Cognitive dissonance",
+  "meta": "Leon Festinger, 1957",
+  "topics": [
+   "d02"
+  ],
+  "gist": "People feel discomfort when action and belief clash, and often change the belief to excuse the action.",
+  "use": "Attitude change, rationalising corruption, public campaigns.",
+  "line": "The first bribe troubles the conscience; the tenth has an explanation.",
+  "src": "A Theory of Cognitive Dissonance, 1957",
+  "link": {
+   "t": "Simply Psychology",
+   "u": "https://www.simplypsychology.org/cognitive-dissonance.html"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS4"
+  ]
+ },
+ {
+  "id": "nudge",
+  "type": "study",
+  "title": "Changing habits for a clean India",
+  "meta": "Swachh Bharat Mission, from 2014",
+  "topics": [
+   "d02",
+   "b10",
+   "a10"
+  ],
+  "gist": "Trained village motivators, called Swachhagrahis, joined toilet building with community meetings. Independent reviews found that a rush to build, and shaming, sometimes crowded out real change in habits.",
+  "use": "Persuasion, social influence, behaviour change.",
+  "line": "A toilet is built in a week; a habit takes a community.",
+  "src": "Government factsheet; independent reviews",
+  "link": {
+   "t": "PIB factsheet",
+   "u": "https://pib.gov.in/FactsheetDetails.aspx?Id=148579"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS1",
+   "GS2",
+   "GS4"
+  ]
+ },
+ {
+  "id": "patel-services",
+  "type": "thinker",
+  "title": "Sardar Patel on the civil services",
+  "meta": "Address to officers, 21 April 1947",
+  "topics": [
+   "d03",
+   "b17"
+  ],
+  "gist": "Asked officers to maintain the impartiality and incorruptibility of administration and to stay out of politics. The day is now marked as Civil Services Day.",
+  "use": "Foundational values, neutrality, service.",
+  "line": "Patel asked for a service that would speak frankly and serve fairly.",
+  "src": "Speech at Metcalfe House, Delhi",
+  "link": {
+   "t": "The Better India, on the speech",
+   "u": "https://thebetterindia.com/163360/ias-hero-sardar-patel-first-speech-india-news"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2",
+   "GS4"
+  ]
+ },
+ {
+  "id": "seshan",
+  "type": "study",
+  "title": "T.N. Seshan",
+  "meta": "Chief Election Commissioner, 1990 to 1996",
+  "topics": [
+   "d03",
+   "d06",
+   "b07"
+  ],
+  "gist": "Enforced the model code firmly and pushed for voter identity cards, using powers that already existed.",
+  "use": "Courage, objectivity, institutional leadership.",
+  "line": "Seshan changed elections by using the law, not by asking for a new one.",
+  "src": "Election Commission of India",
+  "link": {
+   "t": "Election Commission of India, Leap of Faith",
+   "u": "https://www.eci.gov.in/EBooks/Leap_of_faith_Second_Edition/files/basic-html/page102.html"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2",
+   "GS4"
+  ]
+ },
+ {
+  "id": "goleman",
+  "type": "thinker",
+  "title": "Emotional intelligence",
+  "meta": "Daniel Goleman, 1995",
+  "topics": [
+   "d04",
+   "d03"
+  ],
+  "gist": "Self-awareness, self-regulation, motivation, empathy and social skill. The term came earlier, from Peter Salovey and John Mayer in 1990.",
+  "use": "Crisis management, teamwork, public dealing.",
+  "line": "Intelligence finds an answer; emotional intelligence helps people accept it.",
+  "src": "Emotional Intelligence, 1995",
+  "link": {
+   "t": "BusinessBalls on Goleman's model",
+   "u": "https://businessballs.com/emotional-intelligence/goleman-s-5-elements-of-eq1"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS4"
+  ]
+ },
+ {
+  "id": "mandela",
+  "type": "study",
+  "title": "Truth and Reconciliation Commission",
+  "meta": "South Africa, from 1996",
+  "topics": [
+   "d04",
+   "a05",
+   "d05"
+  ],
+  "gist": "Desmond Tutu chaired public hearings in which victims were heard, and amnesty needed full disclosure: 849 of 7,112 applicants received it. Critics point to weak follow-up on prosecutions and reparations.",
+  "use": "Forgiveness, leadership, healing divided societies.",
+  "line": "South Africa chose truth before punishment so that a nation could stay whole.",
+  "src": "Promotion of National Unity and Reconciliation Act, 1995",
+  "link": {
+   "t": "Cornell Legal Information Institute",
+   "u": "https://law.cornell.edu/wex/south_african_truth_commission"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS1",
+   "GS4"
+  ]
+ },
+ {
+  "id": "conflict-interest",
+  "type": "law",
+  "title": "Conduct rules for civil servants",
+  "meta": "Central Civil Services (Conduct) Rules, 1964",
+  "topics": [
+   "d06",
+   "d07",
+   "b17"
+  ],
+  "gist": "Officers must maintain integrity, devotion to duty and political neutrality, and report gifts and interests.",
+  "use": "Conflict of interest, gifts, neutrality.",
+  "line": "Declare an interest before it becomes a suspicion.",
+  "src": "CCS (Conduct) Rules, 1964",
+  "link": {
+   "t": "Institute of Secretariat Training and Management",
+   "u": "https://www.istm.gov.in/home/css_conduct_rules"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2",
+   "GS4"
+  ]
+ },
+ {
+  "id": "sevottam",
+  "type": "committee",
+  "title": "Sevottam and citizens' charters",
+  "meta": "Second Administrative Reforms Commission",
+  "topics": [
+   "b16",
+   "d06",
+   "b17"
+  ],
+  "gist": "Sevottam has three parts: a citizen's charter, a grievance system and the capacity to deliver. The Commission's 2009 report turned this into seven steps.",
+  "use": "Service delivery, grievance redress.",
+  "line": "A charter without a remedy is only a poster.",
+  "src": "Second ARC, 12th Report, 2009",
+  "link": {
+   "t": "Second ARC summary, PIB on Sevottam",
+   "u": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=65429"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2",
+   "GS4"
+  ]
+ },
+ {
+  "id": "uncac",
+  "type": "law",
+  "title": "UN Convention against Corruption",
+  "meta": "Ratified by India on 9 May 2011",
+  "topics": [
+   "d07",
+   "d08",
+   "b21"
+  ],
+  "gist": "Covers prevention, crimes, cooperation between countries and the return of stolen assets.",
+  "use": "Corruption, black money, global ethics.",
+  "line": "Stolen public money should find no safe address.",
+  "src": "United Nations, 2003",
+  "link": {
+   "t": "UNODC South Asia",
+   "u": "https://unodc.org/southasia/frontpage/2011/may/indian-govt-ratifies-two-un-conventions.html"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2",
+   "GS4"
+  ]
+ },
+ {
+  "id": "kotak",
+  "type": "committee",
+  "title": "Uday Kotak Committee",
+  "meta": "Corporate governance, SEBI, 2017",
+  "topics": [
+   "d08",
+   "c08",
+   "b09"
+  ],
+  "gist": "At least half the board independent, more disclosure and better oversight of related-party deals. SEBI accepted many proposals in 2018.",
+  "use": "Corporate governance, investor trust.",
+  "line": "A board of friends cannot guard the interest of strangers.",
+  "src": "Report, 5 October 2017",
+  "link": {
+   "t": "KPMG on SEBI's decisions",
+   "u": "https://assets.kpmg.com/content/dam/kpmg/in/pdf/2018/04/SEBI-accepts-majority-Kotak-committee-recommendations.pdf"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2",
+   "GS3",
+   "GS4"
+  ]
+ },
+ {
+  "id": "satyam",
+  "type": "study",
+  "title": "Satyam accounting fraud",
+  "meta": "India, 2009",
+  "topics": [
+   "d08",
+   "d07"
+  ],
+  "gist": "The chairman wrote in January 2009 that accounts had been falsified for years; he later disowned the letter. He and nine others were convicted in 2015. Auditors and directors had missed or ignored the signs.",
+  "use": "Corporate ethics, audit failure, whistleblowers.",
+  "line": "Satyam showed that a company can fail its own name, which means truth.",
+  "src": "SEBI and court records",
+  "link": {
+   "t": "Conviction of 2015, Phys.org",
+   "u": "https://phys.org/news/2015-04-india-court-convicts-ex-satyam-chief.pdf"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS4"
+  ]
+ },
+ {
+  "id": "climate-ethics",
+  "type": "law",
+  "title": "Common but differentiated responsibilities",
+  "meta": "UN climate convention, 1992",
+  "topics": [
+   "d08",
+   "c14",
+   "b21"
+  ],
+  "gist": "All countries must act on climate, but those who caused more and can afford more should do more.",
+  "use": "International ethics, climate justice, equity.",
+  "line": "Equal duty from unequal nations is not equity.",
+  "src": "UNFCCC, Article 3",
+  "link": {
+   "t": "Text of Article 3, UN climate convention",
+   "u": "https://unfccc.int/resource/ccsites/zimbab/conven/text/art03.htm"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS2",
+   "GS3",
+   "GS4"
+  ]
+ },
+ {
+  "id": "ham",
+  "type": "study",
+  "title": "Hybrid Annuity Model",
+  "meta": "National highways, India, since 2016",
+  "topics": [
+   "c10",
+   "c09"
+  ],
+  "gist": "The government pays 40% of the cost during construction and the rest with interest over 15 years of operation. It collects the toll, so the builder does not carry the traffic risk.",
+  "use": "Investment models, risk sharing, highway finance.",
+  "line": "Give each risk to the side that can carry it.",
+  "src": "Ministry of Road Transport and Highways",
+  "link": {
+   "t": "Asian Development Bank study",
+   "u": "https://www.adb.org/sites/default/files/publication/546641/swp-068-hybrid-annuity-contracts-india-road-projects.pdf"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS3"
+  ]
+ },
+ {
+  "id": "invit",
+  "type": "study",
+  "title": "Infrastructure investment trusts and asset monetisation",
+  "meta": "National Monetisation Pipeline, 2021 and 2026",
+  "topics": [
+   "c10",
+   "c09",
+   "c03"
+  ],
+  "gist": "Finished public assets are leased or placed in trusts to raise money for new ones. The first pipeline raised about ₹5.3 lakh crore against a target of ₹6 lakh crore. The second, of February 2026, puts the potential at ₹16.72 lakh crore by 2030.",
+  "use": "Financing without new debt, public assets.",
+  "line": "Old roads can pay for new ones if the terms are fair and open.",
+  "src": "NITI Aayog",
+  "link": {
+   "t": "NMP 2.0, Mondaq",
+   "u": "https://www.mondaq.com/india/government-contracts-procurement-ppp/1764234/asset-monetisation-government-of-india-and-niti-aayog-announce-the-national-monetisation-pipeline-20"
+  },
+  "checked": "2026-12-23",
+  "gs": [
+   "GS3"
+  ]
+ }
+]

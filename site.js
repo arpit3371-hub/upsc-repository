@@ -1,0 +1,198 @@
+{
+const $=i=>document.getElementById(i), E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const TY={case:['Judgments','Judgment'],committee:['Committees','Committee'],study:['Case studies','Case study'],foreign:['Laws abroad','Law abroad'],report:['Reports and data','Report'],law:['Laws and treaties','Law or treaty'],thinker:['Thinkers and ideas','Thinker or idea']};
+const PAPERS=[['GS1','Society, history','heritage-ppp'],['GS2','Polity, world','delimitation-107'],['GS3','Economy, nature','women-work'],['GS4','Ethics','anti-doping'],['','Every issue','rashtrapati-bhavan']];
+let syl=[],topic='',shown=36;
+let idx={days:[],log:[],exam:[]},issues=[],bank=[],nums=[],quiz=[],pre=[],lives=[],mains=[],mp='',loaded=0,paper='',type='',ready=false;
+const STEP=30;
+let saved=[];try{saved=JSON.parse(localStorage.getItem('aj-saved')||'[]')}catch{}
+if(!Array.isArray(saved))saved=[];
+let read=[];try{read=JSON.parse(localStorage.getItem('aj-read')||'[]')}catch{}
+if(!Array.isArray(read))read=[];
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const okimg=i=>i&&/^img\/[\w-]+\.jpg$/.test(i.src||'');
+const pic=(i,c='')=>okimg(i.image)?`<img class="${c}" src="${i.image.src}" alt="${E(i.image.alt)}" loading="lazy" width="960" height="600">`:'';
+const tag=(m,link)=>!m?.author?'':link?`<small class="cr"><a href="${/^https:\/\//.test(m.page)?E(m.page):'#'}" target="_blank" rel="noopener">${E(m.author)}</a>, ${/^https:\/\//.test(m.licenceUrl||'')?`<a href="${E(m.licenceUrl)}" target="_blank" rel="noopener">${E(m.licence)}</a>`:E(m.licence)}</small>`:`<small class="cr">${E(m.author)}, ${E(m.licence)}</small>`;
+const keep=()=>{try{localStorage.setItem('aj-saved',JSON.stringify(saved))}catch{}};
+const day=d=>{const[y,m,x]=String(d).split('-').map(Number);return new Date(y,m-1,x)};
+const fmt=d=>day(d).toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'});
+const get=p=>fetch('content/'+p,{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(p);return r.json()});
+const has=(o,q)=>{const t=JSON.stringify(o).toLowerCase();return q.toLowerCase().split(/\s+/).every(w=>t.includes(w))};
+const gs=a=>(a||[]).map(g=>`<b>${E(g)}</b>`).join('');
+const item=i=>`<a class="item" href="#i-${E(i.id)}">${pic(i)?`<span class="ph">${pic(i)}${tag(i.image)}</span>`:''}<div><div class="m">${gs(i.gs)}<span>${E(i.subject)}</span><span>${E(fmt(i.date))}</span>${read.includes(i.id)?'<span class="done">Read</span>':''}</div><h3>${E(i.title)}</h3><p>${E(i.summary)}</p></div></a>`;
+const save=k=>{const on=saved.includes(k);return`<button class="save" data-save="${E(k)}" aria-pressed="${on}">${on?'Saved':'Save to my notes'}</button>`};
+const card=b=>`<div class="card"><div class="m">${gs(b.gs)}<span>${E(TY[b.type]?.[1])}</span></div><h3><a href="#b-${E(b.id)}">${E(b.title)}</a></h3><p class="meta">${E(b.meta)}</p><p>${E(b.gist)}</p><p class="line">${E(b.line)}</p>${save('b-'+b.id)}</div>`;
+const bars=n=>`<div class="bars">${n.series.map((s,k)=>`<span>${E(s.p)}</span><i class="${k==n.series.length-1?'now':''}" style="width:${Math.max(1,Math.min(100,+s.v/+n.max*100))||1}%"></i><b>${E((+s.v).toFixed(n.id=='flfpr'||n.id=='gdp'||n.id=='ur'?1:2))}${E(n.unit)}</b>`).join('')}</div>`;
+const links=a=>`<ul class="src">${(a||[]).filter(s=>/^https:\/\//.test(s.u)).map(s=>`<li><a href="${E(s.u)}" target="_blank" rel="noopener">${E(s.t)}</a></li>`).join('')}</ul>`;
+const srcs=a=>`<ul class="src">${(a||[]).map(s=>/^https:\/\//.test(s.u)?`<li><a href="${E(s.u)}" target="_blank" rel="noopener">${E(s.t)}</a></li>`:`<li>${E(s.t)}</li>`).join('')}</ul>`;
+const list=a=>`<ul>${(a||[]).map(x=>`<li>${E(x)}</li>`).join('')}</ul>`;
+const dia=(a,b,c,la='Thesis',lb='Antithesis')=>`<div class="dia"><div><h2>${la}</h2><p>${E(a)}</p></div><div><h2>${lb}</h2><p>${E(b)}</p></div><div><h2>Synthesis</h2><p>${E(c)}</p></div></div>`;
+
+// Photograph behind the tabs drifts slowly (CSS) and follows the pointer
+{
+  const im=$('hall');
+  const top=document.querySelector('.top');
+  top.addEventListener('pointermove',e=>{const r=top.getBoundingClientRect();if(calm)return;im.parentElement.style.transform=`translate(${(.5-(e.clientX-r.left)/r.width)*34}px,${(.5-(e.clientY-r.top)/r.height)*16}px)`});
+  top.addEventListener('pointerleave',()=>{im.parentElement.style.transform=''});
+  for(const a of document.querySelectorAll('nav a,.name')){
+    a.addEventListener('pointermove',e=>{if(calm||e.pointerType=='touch')return;const r=a.getBoundingClientRect();a.style.setProperty('--ry',((e.clientX-r.left)/r.width-.5)*26+'deg');a.style.setProperty('--rx',(.5-(e.clientY-r.top)/r.height)*22+'deg')});
+    a.addEventListener('pointerleave',()=>{a.style.removeProperty('--ry');a.style.removeProperty('--rx')});
+  }
+}
+let at=0,flip=0,held=calm,timer;
+function spot(){
+  const l=issues.slice(0,6);if(!l.length)return;at=(at+l.length)%l.length;const i=l[at];
+  $('spot').innerHTML=`${pic(i,'bg')}${tag(i.image,1)}<div class="sb"><div class="m">${gs(i.gs)}<span>${E(i.subject)}</span></div><h2><a href="#i-${E(i.id)}">${E(i.title)}</a></h2><div class="sides"><button data-side="0" aria-pressed="${!flip}">For</button><button data-side="1" aria-pressed="${!!flip}">Against</button></div><p>${E((flip?i.antithesis:i.thesis).split(/(?<=[.?!])\s/).slice(0,2).join(' '))}</p><div class="sn"><button data-go="-1" aria-label="Previous issue">Back</button><span>${at+1} of ${l.length}</span><button data-go="1" aria-label="Next issue">Next</button><button data-hold aria-pressed="${held}">${held?'Play':'Pause'}</button></div></div>`;
+}
+function play(){clearInterval(timer);if(!held)timer=setInterval(()=>{if(document.hidden||$('v-today').hidden||$('spot').matches(':hover,:focus-within'))return;at++;flip=0;spot()},7000)}
+let qn=-1,picked=-1,score=0,asked=0;
+function quizView(){
+  if(!quiz.length){$('quiz').hidden=true;return}
+  if(qn<0)qn=Math.floor(Date.now()/864e5)%quiz.length;const z=quiz[qn],done=picked>=0;
+  $('quiz').innerHTML=`<h2>Quick quiz</h2>${qb(z)}${z.options.map((o,k)=>`<button data-opt="${k}" class="${done?(k==z.answer?'ok':k==picked?'no':''):''}" ${done?'disabled':''}><b>(${'abcd'[k]})</b> ${E(o)}${done&&k==z.answer?' (correct)':done&&k==picked?' (your answer)':''}</button>`).join('')}<div role="status">${done?`<p><strong>${picked==z.answer?'Correct.':'Not this time.'}</strong> ${E(z.why)} ${/^[ibn]-[\w-]+$/.test(z.ref||'')?`<a href="#${z.ref}">Read more</a>`:''}</p>`:''}</div><div class="qn"><span>${asked?`${score} of ${asked} right, ${(score*2-(asked-score)*2/3).toFixed(2)} marks`:'New question every day'}</span><button data-next>${done?'Next question':'Skip'}</button></div>`;
+}
+function progress(){const n=issues.filter(i=>read.includes(i.id)).length;$('ptext').textContent=n?`You have read ${n} of ${issues.length} issues`:`${issues.length} issues to read`;$('pbar').style.width=(issues.length?n/issues.length*100:0)+'%'}
+function count(){if(calm)return;document.querySelectorAll('#figs b').forEach((b,k)=>{const n=nums[k],v=+n.value,d=(n.value.split('.')[1]||'').length,t0=performance.now();const f=t=>{const p=Math.min(1,(t-t0)/900);b.textContent=(v*(1-(1-p)**3)).toFixed(d)+n.unit;if(p<1)requestAnimationFrame(f);else b.textContent=n.value+n.unit};requestAnimationFrame(f)})}
+function ticker(){const t=(idx.log||[]).slice(0,8).map(c=>/^[ibn]-[\w-]+$/.test(c.ref||'')?`<a href="#${c.ref}">${E(c.text)}</a>`:'').join('')+issues.slice(0,6).map(i=>`<a href="#i-${E(i.id)}">${E(i.title)}</a>`).join('');$('tick').innerHTML=`<div>${t}</div><div aria-hidden="true" inert>${t}</div>`}
+function today(){$('livehome').innerHTML=['case','committee'].map(newest).filter(Boolean).map(v=>`<a href="#l-${E(v.id)}"><em class="dot" aria-hidden="true"></em><span><small>${lk[v.kind]} of the day</small><b>${E(v.title)}</b><span>${E(v.line)}</span></span></a>`).join('');$('pn').textContent=`${pre.length} questions with full explanations`;$('mn').textContent=`${mains.length} model answers for GS1 to GS4 and essay`;spot();quizView();progress();
+  const now=new Date();now.setHours(0,0,0,0);
+  $('exam').innerHTML=(idx.exam||[]).map(e=>[e,Math.round((day(e.date)-now)/864e5)]).filter(x=>x[1]>=0).map(([e,n])=>`<div><dt>days to ${E(e.label)}<br>${E(fmt(e.date))}</dt><dd>${n}</dd></div>`).join('');
+  $('arcade').innerHTML=PAPERS.map(([g,t,p])=>{const n=g?issues.filter(i=>i.gs.includes(g)).length:issues.length;return`<button data-gs="${g}" aria-pressed="${paper===g}"><img src="img/${p}.jpg" alt="" loading="lazy">${tag(issues.find(i=>i.id==p)?.image)}<b>${g||'All'}</b><span>${t}</span><span>${n} issue${n==1?'':'s'}</span></button>`}).join('');
+  $('figs').innerHTML=nums.map(n=>`<a href="#n-${E(n.id)}"><b>${E(n.value)}${E(n.unit)}</b><span>${E(n.label)}</span><small>${E(n.asof)}</small></a>`).join('');
+  const l=issues.filter(i=>!paper||i.gs.includes(paper));
+  $('listh').textContent=paper?`In the news for ${paper}`:'In the news';
+  $('tlist').innerHTML=l.slice(0,12).map(item).join('')||'<p>No issues for this paper yet.</p>';
+  const pool=bank.filter(b=>b.type!='report'&&(!paper||b.gs.includes(paper)));
+  const seed=Math.floor((now-new Date(2026,0,1))/864e5);
+  $('pick').innerHTML=pool.length?card(pool[seed*7%pool.length]):'';
+  $('log').innerHTML=(idx.log||[]).slice(0,8).map(c=>`<li><time>${E(fmt(c.date))}</time>${/^[ibn]-[\w-]+$/.test(c.ref||'')?`<a href="#${c.ref}">${E(c.text)}</a>`:E(c.text)}</li>`).join('');
+}
+function issuesView(){
+  const s=$('f-sub'),v=s.value,subs=[...new Set(issues.map(i=>i.subject))].sort();
+  s.innerHTML='<option value="">All subjects</option>'+subs.map(x=>`<option>${E(x)}</option>`).join('');s.value=subs.includes(v)?v:'';
+  const q=$('q-issue').value.trim(),l=issues.filter(i=>(!$('f-gs').value||i.gs.includes($('f-gs').value))&&(!s.value||i.subject==s.value)&&(!q||has(i,q)));
+  $('icount').textContent=l.length?`${l.length} issue${l.length==1?'':'s'}`:'Nothing matches. Try a shorter word or clear a filter.';
+  $('ilist').innerHTML=l.map(item).join('');$('older').hidden=loaded>=idx.days.length;
+}
+function bankView(){
+  const PN={GS1:'Society, history, geography',GS2:'Polity, governance, world',GS3:'Economy, environment, security',GS4:'Ethics'},open=[...document.querySelectorAll('#syl details[open]')].map(d=>d.dataset.g),cur=syl.find(t=>t.id==topic);
+  $('syl').innerHTML=Object.keys(PN).map(g=>`<details data-g="${g}" ${open.includes(g)||cur?.gs==g?'open':''}><summary><b>${g}</b> ${PN[g]}</summary><div>${syl.filter(t=>t.gs==g).map(t=>`<button data-topic="${E(t.id)}" aria-pressed="${topic===t.id}">${E(t.name)} <i>${bank.filter(b=>(b.topics||[]).includes(t.id)).length}</i></button>`).join('')}</div></details>`).join('');
+  $('types').innerHTML=[['','All'],...Object.entries(TY).map(([k,v])=>[k,v[0]])].map(([k,t])=>`<button data-type="${k}" aria-pressed="${type===k}">${t}</button>`).join('');
+  const q=$('q-bank').value.trim(),g=$('b-gs').value,l=bank.filter(b=>(!topic||(b.topics||[]).includes(topic))&&(!type||b.type==type)&&(!g||b.gs.includes(g))&&(!q||has(b,q)));
+  $('bcount').innerHTML=(cur?`<strong>${E(cur.gs)}: ${E(cur.name)}</strong> <button class="link" data-topic="">Show the whole syllabus</button><br>`:'')+(l.length?`${l.length} entr${l.length==1?'y':'ies'}`:'Nothing matches. Try a shorter word or clear a filter.');
+  $('blist').innerHTML=l.slice(0,shown).map(card).join('');$('bmore').hidden=l.length<=shown;
+}
+const numbersView=()=>$('nlist').innerHTML=nums.map(n=>`<a href="#n-${E(n.id)}"><h3>${E(n.label)}</h3><div class="big">${E(n.value)}${E(n.unit)}</div><p>${E(n.asof)}</p>${bars(n)}</a>`).join('');
+const find=k=>({i:issues,b:bank,n:nums,m:mains,l:lives})[k[0]]?.find(x=>x.id==k.slice(2));
+function savedView(){
+  const l=saved.map(k=>[k,find(k)]).filter(x=>x[1]);
+  $('slist').innerHTML=l.map(([k,x])=>k[0]=='b'?card(x):`<div class="card"><h3><a href="#${E(k)}">${E(x.title||x.label||x.q)}</a></h3><p>${E(x.summary||x.why||x.line||x.paper+', '+x.marks+' marks')}</p>${save(k)}</div>`).join('')||'<p>Nothing saved yet. Use “Save to my notes” on any issue or value addition.</p>';
+  $('copyall').disabled=$('clear').disabled=!l.length;
+}
+const note=(k,x)=>k[0]=='l'?[x.title+' ('+x.meta+')',x.background,x.pointsTitle+':',...x.points.map((p,n)=>(n+1)+'. '+p),'Value: '+x.value,'Limits: '+x.limit,'Line: '+x.line].join('\n'):k[0]=='m'?[x.q,...(x.case?[x.case]:[]),'Approach:',...x.approach.map(a=>'- '+a),...(x.essay||['Introduction: '+x.intro,...x.parts.flatMap(p=>[p.h,...p.points.map((t,n)=>(n+1)+'. '+t.b+': '+t.t)]),'Conclusion: '+x.close])].join('\n'):k[0]=='i'?[x.title,x.summary,'Facts:',...x.facts.map(f=>'- '+f),'Thesis: '+x.thesis,'Antithesis: '+x.antithesis,'Synthesis: '+x.synthesis,...x.cross.map(c=>c.lens+': '+c.view),'Question: '+x.q.text].join('\n'):k[0]=='b'?[x.title+' ('+x.meta+')',x.gist,'Use for: '+x.use,'Line: '+x.line].join('\n'):[x.label+': '+x.value+x.unit+' ('+x.asof+')',x.synthesis].join('\n');
+function itemView(k){
+  const x=find(k),el=$('v-item');
+  if(!x){el.innerHTML='<h1>This entry is not here</h1><p>It may be in an older day that has not loaded, or it may have moved. <a href="#issues">Go to all issues</a></p>';return}
+  if(k[0]=='l')el.innerHTML=`<a class="back" href="#live">Live</a><div class="lvs one">${lcard(x)}</div>`;
+  else if(k[0]=='m')el.innerHTML=mbody(x);
+  else if(k[0]=='i'){
+    if(!read.includes(x.id)){read.push(x.id);try{localStorage.setItem('aj-read',JSON.stringify(read))}catch{}}
+    const vs=x.bank.map(b=>bank.find(y=>y.id==b)).filter(Boolean);
+    el.innerHTML=`<a class="back" href="#issues">All issues</a><div class="m">${gs(x.gs)}<span>${E(x.subject)}</span><span>${E(fmt(x.date))}</span></div><h1>${E(x.title)}</h1>${okimg(x.image)?`<figure>${pic(x)}${tag(x.image,1)}</figure>`:''}<p class="lead">${E(x.summary)}</p><p><strong>Syllabus:</strong> ${E(x.syllabus)}</p><div class="row">${save(k)}<button class="quiet" data-copy="${E(k)}">Copy as notes</button></div>
+    <section><h2>Facts to quote</h2>${list(x.facts)}</section>${dia(x.thesis,x.antithesis,x.synthesis)}
+    <div class="read"><div><section><h2>Cross-analytical views</h2><dl class="cross">${x.cross.map(c=>`<div><dt>${E(c.lens)}</dt><dd>${E(c.view)}</dd></div>`).join('')}</dl></section>
+    <section class="ans"><h2>Write this answer</h2><p class="qt">${E(x.q.text)} (${E(x.q.marks)} marks)</p><p><strong>Introduction:</strong> ${E(x.q.intro)}</p><p><strong>Body</strong></p>${list(x.q.body)}<p><strong>Conclusion:</strong> ${E(x.q.close)}</p></section></div>
+    <div class="side">${vs.length?`<section><h2>Value addition</h2>${vs.map(b=>`<a class="v" href="#b-${E(b.id)}"><b>${E(b.title)}</b><span>${E(b.line)}</span></a>`).join('')}</section>`:''}<section><h2>For Prelims</h2>${list(x.prelims)}</section>${pre.some(p=>p.issue==x.id)||mains.some(m=>m.issue==x.id)?`<section><h2>Practise this</h2>${mains.filter(m=>m.issue==x.id).map(m=>`<a class="v" href="#m-${E(m.id)}"><b>Mains: ${E(m.paper)}, ${E(m.marks)} marks</b><span>${E(m.q)}</span></a>`).join('')}${pre.some(p=>p.issue==x.id)?'<a class="v" href="#prelims"><b>Prelims Bow and Arrow</b><span>A question on this issue is waiting</span></a>':''}</section>`:''}<section><h2>Sources</h2>${links(x.sources)}</section></div></div>`;
+  }else if(k[0]=='b'){
+    const us=issues.filter(i=>i.bank.includes(x.id));
+    el.innerHTML=`<a class="back" href="#bank">All value additions</a><div class="m">${gs(x.gs)}<span>${E(TY[x.type]?.[1])}</span></div><h1>${E(x.title)}</h1><p>${E(x.meta)}</p><p class="lead">${E(x.gist)}</p><div class="ans"><h2>Line for your answer</h2><p class="line">${E(x.line)}</p></div><p><strong>Use it for:</strong> ${E(x.use)}</p>${(x.topics||[]).length?`<p><strong>Syllabus:</strong> ${x.topics.map(t=>syl.find(s=>s.id==t)).filter(Boolean).map(t=>`<button class="link" data-go-topic="${E(t.id)}">${E(t.gs)}, ${E(t.name)}</button>`).join('; ')}</p>`:''}<p><strong>Reference:</strong> ${E(x.src)}</p>${x.link&&/^https:\/\//.test(x.link.u)?`<p><strong>Read more:</strong> <a href="${E(x.link.u)}" target="_blank" rel="noopener">${E(x.link.t)}</a>${x.checked?`. Entry reviewed ${E(fmt(x.checked))}`:''}</p>`:''}<div class="row">${save(k)}<button class="quiet" data-copy="${E(k)}">Copy as notes</button></div>${us.length?`<h2>Issues where it fits</h2><div class="list wide">${us.map(item).join('')}</div>`:''}`;
+  }else{
+    el.innerHTML=`<a class="back" href="#numbers">All key figures</a><h1>${E(x.label)}: ${E(x.value)}${E(x.unit)}</h1><p>${E(x.asof)}</p><p class="lead">${E(x.what)}</p>${bars(x)}${dia(x.reading,x.counter,x.synthesis,'One reading','The other reading')}<div class="ans"><h2>Line for your answer</h2><p class="line">${E(x.line)}</p></div><div class="row">${save(k)}<button class="quiet" data-copy="${E(k)}">Copy as notes</button></div><h2>Sources</h2>${links(x.sources)}`;
+  }
+}
+// one question body for the quiz and the Prelims page, following the 2026 paper's formats
+const qb=z=>`${z.q?`<p class="pqq">${E(z.q)}</p>`:''}${z.passage?`<p class="pass">${E(z.passage)}</p>`:''}${z.premises?`<ol class="stm rom">${z.premises.map(s=>`<li>${E(s)}</li>`).join('')}</ol>`:''}${z.mid?`<p class="pqq">${E(z.mid)}</p>`:''}${z.statements?`<ol class="stm">${z.statements.map(s=>`<li>${E(s)}</li>`).join('')}</ol>`:''}${z.table?`<div class="scroll"><table class="qt"><tr>${z.table.head.map(x=>`<th>${E(x)}</th>`).join('')}</tr>${z.table.rows.map(r=>`<tr>${r.map(x=>`<td>${E(x)}</td>`).join('')}</tr>`).join('')}</table></div>`:''}${z.lists?`<div class="lst"><div><strong>${E(z.lists.ha)}</strong><ol type="A">${z.lists.a.map(x=>`<li>${E(x)}</li>`).join('')}</ol></div><div><strong>${E(z.lists.hb)}</strong><ol>${z.lists.b.map(x=>`<li>${E(x)}</li>`).join('')}</ol></div></div>`:''}${z.ask?`<p class="pqq">${E(z.ask)}</p>`:''}`;
+let pans={};try{pans=JSON.parse(localStorage.getItem('aj-prelims')||'{}')||{}}catch{}
+const opts=(id,a,all)=>{const s=$(id),v=s.value;s.innerHTML=`<option value="">${all}</option>`+[...new Set(a)].sort().map(x=>`<option>${E(x)}</option>`).join('');s.value=a.includes(v)?v:''};
+const issueLink=x=>{const i=issues.find(i=>i.id==x.issue);return i?`<p>From the news: <a href="#i-${E(i.id)}">${E(i.title)}</a></p>`:''};
+function pq(p){const k=pans[p.id],done=Number.isInteger(k);return`<li id="q-${E(p.id)}"><div class="m"><b>Prelims</b><span>${E(p.subject)}</span><span>${E(p.format)}</span><span>${E(fmt(p.date))}</span></div>${qb(p)}<div class="po">${p.options.map((o,n)=>`<button data-pq="${E(p.id)}" data-n="${n}" ${done?'disabled':''} class="${done?(n==p.answer?'ok':n==k?'no':''):''}"><b>(${'abcd'[n]})</b> <span>${E(o)}${done&&n==p.answer?' (correct)':done&&n==k?' (your answer)':''}</span></button>`).join('')}</div>${done?`<div class="why"><h3>${k==p.answer?'On target':'Missed'}: the answer is (${'abcd'[p.answer]})</h3><p>${E(p.why)}</p>${issueLink(p)}<p><strong>Sources</strong></p>${srcs(p.sources)}</div>`:''}</li>`}
+function prelimsView(){
+  opts('p-sub',pre.map(p=>p.subject),'All subjects');opts('p-fmt',pre.map(p=>p.format),'All types');
+  const l=pre.filter(p=>(!$('p-sub').value||p.subject==$('p-sub').value)&&(!$('p-fmt').value||p.format==$('p-fmt').value));
+  const d=pre.filter(p=>Number.isInteger(pans[p.id])),c=d.filter(p=>pans[p.id]==p.answer).length;
+  $('pscore').textContent=d.length?`${c} right, ${d.length-c} wrong of ${pre.length}. Score with one-third negative marking: ${(c*2-(d.length-c)*2/3).toFixed(2)} marks`:`${pre.length} questions, 2 marks each`;$('preset').hidden=!d.length;
+  $('plist').innerHTML=l.map(pq).join('')||'<li>No question matches both filters.</li>';
+}
+const lk={case:'Case law',committee:'Committee recommendation'};
+const lcard=v=>`<article class="lv"><div class="m"><b>${lk[v.kind]}</b>${gs(v.gs)}<span>${E(fmt(v.date))}</span></div><h2>${E(v.title)}</h2><p class="meta">${E(v.meta)}</p><p><strong>Why it matters now:</strong> ${E(v.why)}</p><p><strong>Background:</strong> ${E(v.background)}</p><h3>${E(v.pointsTitle)}</h3><ol class="pts">${v.points.map(p=>`<li>${E(p)}</li>`).join('')}</ol><p><strong>Value for Mains:</strong> ${E(v.value)}</p><p><strong>Limits:</strong> ${E(v.limit)}</p><div class="ans"><p class="line">${E(v.line)}</p></div>${issueLink(v)}<div class="ver"><strong>Verified against</strong>${srcs(v.sources)}<p>${E(v.verified)}</p></div><div class="row">${save('l-'+v.id)}<button class="quiet" data-copy="l-${E(v.id)}">Copy as notes</button></div></article>`;
+const newest=k=>lives.filter(v=>v.kind==k)[0];
+function liveView(){const n=[newest('case'),newest('committee')].filter(Boolean),old=lives.filter(v=>!n.includes(v));$('lvtoday').innerHTML=`<div class="lvs">${n.map(lcard).join('')}</div>`;$('lvh').hidden=!old.length;$('lvold').innerHTML=old.map(v=>`<div class="card"><div class="m"><b>${lk[v.kind]}</b><span>${E(fmt(v.date))}</span></div><h3><a href="#l-${E(v.id)}">${E(v.title)}</a></h3><p>${E(v.why)}</p><p class="line">${E(v.line)}</p></div>`).join('')}
+const mitem=m=>`<a class="item" href="#m-${E(m.id)}"><div><div class="m"><b>${E(m.paper)}</b><span>${E(m.topic)}</span><span>${E(m.marks)} marks</span><span>${E(m.words)} words</span></div><h3>${E(m.q)}</h3>${m.case?`<p>${E(m.case.split(/(?<=\.)\s/).slice(0,2).join(' '))}</p>`:''}</div></a>`;
+function mainsView(){
+  const ps=['','GS1','GS2','GS3','GS4','Essay'];$('mpapers').innerHTML=ps.map(p=>`<button data-mp="${p}" aria-pressed="${mp===p}">${p||'All papers'}</button>`).join('');
+  const l=mains.filter(m=>!mp||m.paper==mp).sort((a,b)=>ps.indexOf(a.paper)-ps.indexOf(b.paper)||a.marks-b.marks);
+  $('mcount').textContent=`${l.length} question${l.length==1?'':'s'} with approach and model answer`;$('mlist').innerHTML=l.map(mitem).join('');
+}
+const mbody=x=>`<a class="back" href="#mains">All Mains questions</a><div class="m"><b>${E(x.paper)}</b><span>${E(x.topic)}</span><span>${E(x.marks)} marks</span><span>${E(x.words)} words</span></div><h1 class="mq">${E(x.q)}</h1>${x.case?`<div class="ans"><h2>The case</h2><p>${E(x.case)}</p></div>`:''}<div class="row">${save('m-'+x.id)}<button class="quiet" data-copy="m-${E(x.id)}">Copy answer</button></div><div class="ans"><h2>Approach</h2>${list(x.approach)}</div><h2>Model answer</h2>${x.essay?`<div class="essay">${x.essay.map(p=>`<p>${E(p)}</p>`).join('')}</div>`:`<p><strong>Introduction.</strong> ${E(x.intro)}</p>${x.parts.map(p=>`<section><h2>${E(p.h)}</h2><ol class="pts">${p.points.map(t=>`<li><strong>${E(t.b)}.</strong> ${E(t.t)}</li>`).join('')}</ol></section>`).join('')}<p><strong>Conclusion.</strong> ${E(x.close)}</p>`}${issueLink(x)}<h2>Sources</h2>${srcs(x.sources)}`;
+let prof={name:'Arpit Jain',role:'Researcher and PhD scholar',sections:[]};
+// content/profile.json: about = text; sections = [{title, items:[text or {t,u}]}]
+const aboutView=()=>{const ss=(prof.sections||[]).filter(s=>s.items?.length);$('v-about').innerHTML=`<div class="who"><div class="mono" aria-hidden="true"><img src="img/logo-seal.svg" alt=""></div><div><h1>${E(prof.name)}</h1><p class="lead">${E(prof.role)}</p><p>${prof.about?E(prof.about):'Profile details will be added soon.'}</p></div></div>${ss.map(s=>`<section class="card"><h2>${E(s.title)}</h2><ul>${s.items.map(i=>i.u&&/^https:\/\//.test(i.u)?`<li><a href="${E(i.u)}" target="_blank" rel="noopener">${E(i.t)}</a></li>`:`<li>${E(i.t||i)}</li>`).join('')}</ul></section>`).join('')}<h2>Explore the desk</h2><div class="explore">${[['issues',issues.length,'issues, argued from both sides'],['prelims',pre.length,'Prelims questions'],['mains',mains.length,'Mains answers'],['bank',bank.length,'value additions']].map(([k,n,t])=>`<a href="#${k}"><b>${n}</b>${t}</a>`).join('')}</div>`};
+const V={live:liveView,about:aboutView,prelims:prelimsView,mains:mainsView,today,issues:issuesView,bank:bankView,numbers:numbersView,saved:savedView};
+async function route(move){
+  if(!ready)return;
+  const k=location.hash.slice(1),isItem=/^[ibnml]-/.test(k),v=isItem?'item':V[k]?k:'today';
+  while(isItem&&!find(k)&&loaded<idx.days.length)await more();
+  for(const s of['today','live','about','prelims','mains','issues','bank','numbers','saved','item'])$('v-'+s).hidden=s!=v;
+  isItem?itemView(k):V[v]();
+  const cur=isItem?{i:'issues',b:'bank',n:'numbers',m:'mains',l:'live'}[k[0]]:v;
+  document.querySelectorAll('nav a,.name').forEach(a=>a.getAttribute('href')=='#'+cur?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  const cn=document.querySelector('nav a[aria-current]');badge();if(move)scrollTo(0,0);
+}
+const badge=()=>$('nsaved').textContent=saved.length||'';
+async function more(){
+  const ds=idx.days.slice(loaded,loaded+STEP);loaded+=ds.length;
+  for(const r of await Promise.allSettled(ds.map(d=>get(`days/${d}.json`))))if(r.status=='fulfilled'){
+    for(const i of r.value.issues||[])if(!issues.some(x=>x.id==i.id))issues.push(i);
+    for(const b of r.value.bank||[])if(!bank.some(x=>x.id==b.id))bank.push(b);
+    quiz.push(...(r.value.quiz||[]).filter(z=>z&&Array.isArray(z.options)&&z.options[z.answer]!=null));
+    for(const p of r.value.prelims||[])if(!pre.some(x=>x.id==p.id))pre.push(p);
+    for(const v of Object.values(r.value.live||{}))if(v?.id&&!lives.some(x=>x.id==v.id))lives.push(v);
+    for(const m of r.value.mains||[])if(!mains.some(x=>x.id==m.id))mains.push(m);
+  }
+  lives.sort((a,b)=>a.date<b.date?1:a.date>b.date?-1:0);
+  issues.sort((a,b)=>a.date<b.date?1:a.date>b.date?-1:0);
+}
+async function copy(t,done){try{await navigator.clipboard.writeText(t);done('Copied')}catch{done('Copy was blocked. Select the text and copy it.')}}
+addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+  if('gs'in d){paper=d.gs;today();$('arcade').querySelector(`[data-gs="${paper}"]`).focus({preventScroll:true})}
+  else if(d.goTopic){topic=d.goTopic;type='';$('b-gs').value='';$('q-bank').value='';location.hash='bank'}
+  else if('topic'in d){topic=d.topic===topic?'':d.topic;type='';shown=36;$('b-gs').value='';$('q-bank').value='';bankView();$('bcount').scrollIntoView({block:'center',behavior:calm?'auto':'smooth'})}
+  else if(b.id=='bmore'){shown+=36;bankView()}
+  else if('type'in d){type=d.type;shown=36;bankView();$('types').querySelector(`[data-type="${type}"]`).focus()}
+  else if(d.pq){pans[d.pq]=+d.n;try{localStorage.setItem('aj-prelims',JSON.stringify(pans))}catch{};const p=pre.find(x=>x.id==d.pq);prelimsView();const w=$('q-'+p.id);if(w){w.tabIndex=-1;w.focus({preventScroll:true})}}
+  else if('mp'in d){mp=d.mp;mainsView();$('mpapers').querySelector(`[data-mp="${mp}"]`).focus()}
+  else if(b.id=='preset'){pans={};try{localStorage.removeItem('aj-prelims')}catch{};prelimsView()}
+  else if('go'in d){at+=+d.go;flip=0;spot();$('spot').querySelector(`[data-go="${d.go}"]`).focus()}
+  else if('side'in d){flip=+d.side;held=true;play();spot();$('spot').querySelector(`[data-side="${flip}"]`).focus()}
+  else if('hold'in d){held=!held;play();spot();$('spot').querySelector('[data-hold]').focus()}
+  else if('opt'in d){picked=+d.opt;asked++;if(picked==quiz[qn].answer)score++;quizView();$('quiz').querySelector('[data-next]').focus()}
+  else if('next'in d){qn=(qn+1)%quiz.length;picked=-1;quizView();$('quiz').querySelector('[data-opt]').focus()}
+  else if(b.id=='tstop'){const p=$('tick').classList.toggle('off');document.documentElement.classList.toggle('still',p);b.setAttribute('aria-pressed',p);b.textContent=p?'Play':'Pause'}
+  else if(d.save){const on=saved.includes(d.save);saved=on?saved.filter(x=>x!=d.save):[...saved,d.save];keep();badge();if(!$('v-saved').hidden)savedView();else{b.textContent=on?'Save to my notes':'Saved';b.setAttribute('aria-pressed',!on)}}
+  else if(d.copy)copy(note(d.copy,find(d.copy)),m=>{b.textContent=m;setTimeout(()=>b.textContent='Copy as notes',2500)});
+  else if(b.id=='copyall')copy(saved.map(k=>[k,find(k)]).filter(x=>x[1]).map(x=>note(...x)).join('\n\n'),m=>$('copied').textContent=m);
+  else if(b.id=='clear'){if(b.dataset.ok){saved=[];keep();badge();savedView();delete b.dataset.ok;b.textContent='Clear notes'}else{b.dataset.ok=1;b.textContent='Tap again to clear';setTimeout(()=>{delete b.dataset.ok;b.textContent='Clear notes'},4000)}}
+  else if(b.id=='older')more().then(issuesView);
+});
+for(const i of['q-issue','f-gs','f-sub'])$(i).addEventListener('input',()=>ready&&issuesView());
+for(const i of['p-sub','p-fmt'])$(i).addEventListener('input',()=>ready&&prelimsView());
+for(const i of['q-bank','b-gs'])$(i).addEventListener('input',()=>ready&&bankView());
+addEventListener('hashchange',()=>route(true));
+(async()=>{
+  try{
+    [idx,bank,nums,syl]=await Promise.all([get('index.json'),get('bank.json'),get('numbers.json'),get('syllabus.json')]);
+    await more();prof=await get('profile.json').catch(()=>prof);ready=true;$('load').hidden=true;$('upd').textContent='Last updated '+fmt(idx.updated);ticker();route();count();play();
+  }catch{$('load').textContent='The issues did not load. Check your connection and reload the page.'}
+})();
+}

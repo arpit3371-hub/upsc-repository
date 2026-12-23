@@ -1,0 +1,63 @@
+{
+ "title": "Arpit Jain's UPSC desk",
+ "updated": "2026-12-23",
+ "exam": [
+  {
+   "label": "Prelims 2027",
+   "date": "2027-05-23"
+  },
+  {
+   "label": "Mains 2027",
+   "date": "2027-08-20"
+  }
+ ],
+ "days": [
+  "2026-12-23"
+ ],
+ "log": [
+  {
+   "date": "2026-12-23",
+   "text": "Site opened with 12 issues, 170 value additions, 16 Prelims questions and 9 Mains answers."
+  },
+  {
+   "date": "2026-12-23",
+   "text": "NALSA entry updated for the transgender law of 2026.",
+   "ref": "b-nalsa"
+  },
+  {
+   "date": "2026-12-23",
+   "text": "Fertility entry updated: 1.9 children per woman in 2024.",
+   "ref": "b-nfhs-tfr"
+  },
+  {
+   "date": "2026-12-23",
+   "text": "Value addition now covers every topic of the GS syllabus.",
+   "ref": ""
+  },
+  {
+   "date": "2026-12-23",
+   "text": "Live: one verified case law and one committee, every day.",
+   "ref": ""
+  },
+  {
+   "date": "2026-12-23",
+   "text": "Iceland has replaced equal pay certification with pay reporting.",
+   "ref": "b-iceland-pay"
+  },
+  {
+   "date": "2026-12-18",
+   "text": "Supreme Court limits toll on unfinished highways.",
+   "ref": "i-toll-fee"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "Retail inflation for November: 6.17%, up from 6.09%.",
+   "ref": "n-cpi"
+  },
+  {
+   "date": "2026-12-12",
+   "text": "107th Amendment receives the President's assent.",
+   "ref": "i-delimitation-107"
+  }
+ ]
+}

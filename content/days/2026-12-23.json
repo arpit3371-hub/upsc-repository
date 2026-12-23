@@ -1,0 +1,2826 @@
+{
+ "date": "2026-12-23",
+ "issues": [
+  {
+   "id": "delimitation-107",
+   "title": "The Lok Sabha will grow by half, but each State's share stays frozen until 2051",
+   "gs": [
+    "GS2"
+   ],
+   "subject": "Polity",
+   "date": "2026-12-12",
+   "summary": "The Constitution (107th Amendment) Act, 2026 raises every State's Lok Sabha and Assembly seats by 50%, keeps inter-State shares tied to the 1971 Census until 2051, and lets one-third reservation for women begin with the next delimitation instead of waiting for the 2027 Census.",
+   "syllabus": "Constitution: amendments, significant provisions; representation of the people; federal structure",
+   "facts": [
+    "Introduced as the 132nd Amendment Bill on 30 November 2026; the President assented on 12 December 2026 after ratification by at least half the States.",
+    "The ceiling on Lok Sabha membership rises from 550 to 850: up to 815 from States and 35 from Union Territories. A 50% rise on 543 gives about 824 seats (PRS).",
+    "The Assembly ceiling rises from 500 to 650. Constituencies inside each State are redrawn on the latest published census at commencement, which is 2011.",
+    "The Delimitation Commission has a chairperson who is or was a Supreme Court judge, the CEC or a nominated EC, and the State Election Commissioner.",
+    "An earlier version, the 131st Amendment Bill, was defeated in the Lok Sabha in April 2026."
+   ],
+   "thesis": "The Act settles a three-way deadlock. Women's reservation can begin without waiting for another census. States that stabilised their population, mostly in the south, are not punished with a smaller share. MPs, who represent far more people than in 1971, get smaller constituencies. A uniform 50% rise is a simple rule that no State can call discriminatory.",
+   "antithesis": "The rule protects shares by suspending equality of votes for another 25 years. PRS estimates that Uttar Pradesh gets 120 seats against 137 on projected 2027 population, and Bihar 60 against 75, while Tamil Nadu gets 59 against 43. Tamil Nadu would be about 32% over-represented and Bihar 22% under-represented. The Rajya Sabha is unchanged, so its weight falls in joint sittings and in presidential elections.",
+   "synthesis": "Two constitutional values collide here: one person, one vote, one value, and a federal promise not to penalise States for good demographic policy. The Act chooses the second for the Lower House. A stable settlement would use the time to 2051 to correct the balance elsewhere: a stronger federal role for the Rajya Sabha, Finance Commission transfers that recognise population need, and a published timetable for returning to population-based shares.",
+   "cross": [
+    {
+     "lens": "Federal",
+     "view": "Losing seat share is a permanent loss of voice, so southern States read delimitation as a federal question and not an arithmetical one."
+    },
+    {
+     "lens": "Gender",
+     "view": "Reservation reaches the Lower House and Assemblies, not the Rajya Sabha or Legislative Councils. Rotation may weaken an MP's incentive to nurse a constituency."
+    },
+    {
+     "lens": "Parliamentary",
+     "view": "A larger House means less speaking time for each MP. The 15% cap on ministers under Article 75 now allows about 123 ministers, up from 81."
+    },
+    {
+     "lens": "Comparative",
+     "view": "The United States reapportions a fixed House after every census. The European Parliament openly accepts degressive proportionality, giving smaller states more seats per person."
+    }
+   ],
+   "bank": [
+    "kesavananda",
+    "sarkaria",
+    "punchhi",
+    "us-reapportion",
+    "eu-degressive",
+    "rwanda-quota"
+   ],
+   "prelims": [
+    "Articles 81, 82, 170 and 330 deal with Lok Sabha and Assembly seats; the 106th Amendment (2023) brought women's reservation.",
+    "42nd Amendment (1976) froze seats on the 1971 Census; the 84th (2001) extended the freeze; the 87th (2003) used 2001 data for internal boundaries.",
+    "Orders of the Delimitation Commission have the force of law and cannot be questioned in court (Article 329)."
+   ],
+   "q": {
+    "text": "A uniform increase in Lok Sabha seats protects federal balance at the cost of political equality. Critically examine with reference to the 107th Constitutional Amendment.",
+    "marks": 15,
+    "intro": "Open with the clash between Article 81's population principle and the freeze first made in 1976.",
+    "body": [
+     "What the Act does: 50% rise, 1971 shares to 2051, 2011 census for boundaries, women's reservation advanced.",
+     "Case for: protects States that controlled population, unlocks reservation, smaller constituencies.",
+     "Case against: unequal vote value (UP 120 v 137, Tamil Nadu 59 v 43), weaker Rajya Sabha, larger ministries.",
+     "Comparative: US reapportionment and EU degressive proportionality."
+    ],
+    "close": "Close on using the period to 2051 to strengthen the Rajya Sabha and agree a glide path."
+   },
+   "sources": [
+    {
+     "t": "PIB explainer on the three Acts",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348833&reg=3&lang=1"
+    },
+    {
+     "t": "PRS Legislative Research, 132nd Amendment Bill",
+     "u": "https://prsindia.org/billtrack/the-constitution-132nd-amendment-bill-2026"
+    }
+   ],
+   "image": {
+    "src": "img/delimitation-107.jpg",
+    "alt": "The new Parliament building in New Delhi",
+    "author": "Ministry of Parliamentary Affairs",
+    "licence": "GODL-India",
+    "licenceUrl": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Glimpse_of_the_new_Parliament_Building%2C_in_New_Delhi.jpg"
+   }
+  },
+  {
+   "id": "cec-appointments",
+   "title": "A Constitution Bench will decide who may choose the Election Commission",
+   "gs": [
+    "GS2"
+   ],
+   "subject": "Polity",
+   "date": "2026-12-08",
+   "summary": "The Supreme Court has refused to recall its order sending the challenge to the 2023 law on appointing Election Commissioners to a Constitution Bench. The merits are listed for 19 January 2027. The Court has neither upheld nor struck down the law.",
+   "syllabus": "Appointment to constitutional posts; powers and functions of constitutional bodies",
+   "facts": [
+    "A two-judge bench split 1:1 on 23 September 2026 on whether a larger bench was needed. Justice S.C. Sharma favoured the reference; Justice Dipankar Datta did not.",
+    "In Anoop Baranwal (2023) the Court created an interim committee of the Prime Minister, the Leader of Opposition and the Chief Justice of India until Parliament made a law.",
+    "Section 7 of the 2023 Act replaced the Chief Justice with a Union Minister nominated by the Prime Minister.",
+    "The five-judge bench rejected pleas to recall the reference on 8 December 2026."
+   ],
+   "thesis": "The Commission is the umpire, so one team should not hold two of three votes in choosing it. Free and fair elections are part of the basic structure. A committee that the executive can always outvote the opposition on gives the appearance of consultation without its substance.",
+   "antithesis": "Article 324(2) leaves appointments to a law made by Parliament. The 2023 panel was expressly a stop-gap for a legislative vacuum that has now been filled. Placing the Chief Justice on an executive selection panel raises its own separation-of-powers problem, and commissioners chosen by the executive alone before 2023 often acted independently.",
+   "synthesis": "The real test is structural independence, not the presence of a particular judge. A sound design could keep Parliament's primacy but remove the built-in executive majority: a neutral third member, a duty to act by consensus or give written reasons, published shortlists, and equal protection from removal for all three commissioners.",
+   "cross": [
+    {
+     "lens": "Constitutional",
+     "view": "The Court must decide how far the basic structure limits an ordinary statute that fills a space the Constitution left to Parliament."
+    },
+    {
+     "lens": "Institutional",
+     "view": "Appointment is only one part of independence. Removal, budget and a separate secretariat matter as much."
+    },
+    {
+     "lens": "Ethical",
+     "view": "Justice must be seen to be done: public trust depends on the perceived neutrality of the umpire."
+    },
+    {
+     "lens": "Comparative",
+     "view": "South Africa uses a multi-party parliamentary committee and a majority vote of the Assembly."
+    }
+   ],
+   "bank": [
+    "anoop-baranwal",
+    "goswami",
+    "law-255",
+    "arc-ethics",
+    "sa-iec",
+    "kesavananda"
+   ],
+   "prelims": [
+    "Article 324(5): the CEC is removed in the same manner as a Supreme Court judge; other commissioners on the CEC's recommendation.",
+    "The 2023 Act provides for a search committee and a selection committee."
+   ],
+   "q": {
+    "text": "The independence of the Election Commission depends less on who sits on the selection panel than on how the panel decides. Discuss.",
+    "marks": 15,
+    "intro": "Begin with Article 324(2) and the 2023 judgment that filled the vacuum.",
+    "body": [
+     "The change from Chief Justice to Union Minister and why it matters.",
+     "Arguments on parliamentary primacy and separation of powers.",
+     "Other safeguards: removal, budget, secretariat.",
+     "South African model and the Goswami Committee."
+    ],
+    "close": "Close with consensus, written reasons and equal removal protection."
+   },
+   "sources": [
+    {
+     "t": "The Week, 23 September 2026",
+     "u": "https://www.theweek.in/news/india/2026/09/23/supreme-court-refers-cec-appointment-law-to-constitution-bench-after-1-1-split-justice-datta-flags-concerns-over-executive-dominance.html"
+    },
+    {
+     "t": "Organiser, 10 December 2026",
+     "u": "https://organiser.org/2026/12/10/431760/bharat/delhi/let-us-move-on-decide-the-larger-issue-sc-rejects-pleas-to-recall-order-referring-cec-case-to-constitutional-bench/"
+    }
+   ],
+   "image": {
+    "src": "img/cec-appointments.jpg",
+    "alt": "The Supreme Court of India, New Delhi",
+    "author": "Pinakpani",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Building_of_The_Supreme_Court_of_India.jpg"
+   }
+  },
+  {
+   "id": "rbi-food-inflation",
+   "title": "The RBI has raised rates to fight inflation that is mostly about food",
+   "gs": [
+    "GS3"
+   ],
+   "subject": "Economy",
+   "date": "2026-12-14",
+   "summary": "Retail inflation reached 6.17% in November 2026, above the 6% upper limit for a second month, with food inflation at 9.04%. The RBI had raised the repo rate by 50 basis points to 6% on 4 December.",
+   "syllabus": "Indian economy: growth, mobilisation of resources; food security; inflation management",
+   "facts": [
+    "CPI inflation: 6.17% in November (provisional) against 6.09% in October. Rural 6.74%, urban 5.46%.",
+    "Food inflation (CFPI): 9.04% against 8.94% in October.",
+    "Repo rate: 6% after a unanimous 50 basis point rise; the October rise was 25 basis points.",
+    "Real GDP grew 7.9% in July to September 2026, but the primary sector grew only 1.2%.",
+    "The CPI series now uses 2024 as its base year."
+   ],
+   "thesis": "A central bank that ignores food inflation loses control of expectations. Food takes a large part of household budgets, so people judge prices by the vegetable market. Persistent food shocks spread into wages and services. With growth at 7.9%, the economy can bear tighter money.",
+   "antithesis": "Interest rates do not grow onions. Higher rates raise the cost of credit for small firms and home buyers while the cause lies in weather, storage and trade policy. The primary sector is already weak at 1.2%, and costlier credit may hold back the farm investment that would ease supply.",
+   "synthesis": "Monetary policy can stop a food shock from spreading; only supply policy can end it. The two need a division of labour: the RBI anchors expectations, while governments act early on buffer stocks, cold storage, crop forecasting and predictable trade rules. Judging the RBI on headline inflation while leaving supply uncoordinated asks one tool to do two jobs.",
+   "cross": [
+    {
+     "lens": "Distribution",
+     "view": "Inflation acts like a regressive tax. Rural inflation at 6.74% exceeds urban at 5.46%, so the poorer half is squeezed more."
+    },
+    {
+     "lens": "Federal",
+     "view": "Markets and storage are largely State subjects, while inflation targeting is a Union and RBI matter."
+    },
+    {
+     "lens": "Climate",
+     "view": "Repeated weather shocks make 'temporary' food inflation a regular event."
+    },
+    {
+     "lens": "Farmer",
+     "view": "High retail prices rarely reach the farm gate, so consumers and growers can lose together."
+    }
+   ],
+   "bank": [
+    "urjit-patel",
+    "dalwai",
+    "swaminathan",
+    "amul",
+    "ghi-2026"
+   ],
+   "prelims": [
+    "Flexible inflation targeting: 4% with a band of 2 percentage points either side, under the RBI Act as amended in 2016.",
+    "The Monetary Policy Committee has six members; the Governor has a casting vote.",
+    "If inflation stays outside the band for three straight quarters, the RBI must report to the government."
+   ],
+   "q": {
+    "text": "Can monetary policy tame inflation that is driven by food supply? Discuss in the light of India's inflation-targeting framework.",
+    "marks": 15,
+    "intro": "Start with November 2026: headline 6.17%, food 9.04%.",
+    "body": [
+     "Why the RBI must respond: expectations and second-round effects.",
+     "Limits of the repo rate against supply shocks.",
+     "Supply measures: storage, buffers, stable trade policy.",
+     "Costs: credit to small firms, weak primary sector."
+    ],
+    "close": "Close with a clear split of roles between the RBI and governments."
+   },
+   "sources": [
+    {
+     "t": "MoSPI CPI press release, 14 December 2026",
+     "u": "https://mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf"
+    },
+    {
+     "t": "The Statesman on the December policy",
+     "u": "https://www.thestatesman.com/business/rbi-monetary-policy-december-2026-repo-rate-raised-by-50-bps-to-6-gdp-forecast-upgraded-1503670520.html"
+    },
+    {
+     "t": "MoSPI GDP press note, 30 November 2026",
+     "u": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1796034726977_7aa38d5e-44ef-4eda-9a1c-43e6f4666502_Press_Note_on_GDP_Estimates_for_Q2_2026-27.pdf"
+    }
+   ],
+   "image": {
+    "src": "img/rbi-food-inflation.jpg",
+    "alt": "A vegetable seller in an Indian market",
+    "author": "amanjeev",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Street_vegetable_vendor_in_India.jpg"
+   }
+  },
+  {
+   "id": "india-us-trade",
+   "title": "The interim trade deal with the United States is agreed but not yet settled",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "subject": "International relations",
+   "date": "2026-12-15",
+   "summary": "India and the United States announced the 'substantial conclusion' of an Interim Bilateral Trade Agreement in mid-December 2026. It takes effect only after the final text is signed and each side completes its legal procedures.",
+   "syllabus": "Bilateral agreements affecting India's interests; effects of liberalisation; agriculture and trade",
+   "facts": [
+    "Limited quantities of some US farm products, including apples, soybean oil and animal feed, get lower Indian tariffs.",
+    "The government says dairy, meat, poultry, genetically modified foods, maize, cereals, millets, fuel ethanol and tobacco are safeguarded.",
+    "Bilateral goods trade was $149 billion in 2025; the aim is $500 billion in trade by 2030. India also intends to buy US products worth $500 billion over five years.",
+    "Either side may rebalance if the other changes its tariffs.",
+    "The Diplomat cites a 17% additional US tariff on Indian goods. The Associated Press reported that neither side disclosed the rate, so quote it with care.",
+    "Fresh US action under Section 301 remains possible, according to The Diplomat."
+   ],
+   "thesis": "An imperfect deal is better than an open tariff war with a leading export market. It gives labour-intensive exporters some certainty, uses quotas to limit farm exposure, and creates a base for a full agreement.",
+   "antithesis": "The deal is unequal if Indian exports still face a high additional tariff while India lowers its own. It leaves the United States free to raise duties again. Quotas can expand over time, and apple and oilseed growers bear the cost for exporters elsewhere.",
+   "synthesis": "Its worth depends on what the interim stage is used for. India gains if it treats the deal as time bought: to diversify markets, make the rebalancing provision work in practice against unilateral tariffs, and fund adjustment for exposed growers. Without these, an interim deal can become a permanent concession.",
+   "cross": [
+    {
+     "lens": "Strategic autonomy",
+     "view": "Trade is now used as leverage. A spread of partners is India's best insurance."
+    },
+    {
+     "lens": "Multilateral",
+     "view": "Bilateral quotas sit uneasily with the most-favoured-nation principle and a weakened WTO dispute system."
+    },
+    {
+     "lens": "Regional",
+     "view": "Apple growers in Himachal Pradesh and Jammu and Kashmir face the cost, while export hubs elsewhere gain."
+    },
+    {
+     "lens": "Parliamentary",
+     "view": "Treaties need no prior approval by Parliament in India, so public scrutiny usually comes after signature."
+    }
+   ],
+   "bank": [
+    "punchhi",
+    "swaminathan",
+    "amul"
+   ],
+   "prelims": [
+    "Section 301 belongs to the US Trade Act of 1974.",
+    "Article 253 lets Parliament make law for any treaty, even on State subjects.",
+    "A tariff-rate quota applies a lower duty up to a set quantity and a higher one beyond it."
+   ],
+   "q": {
+    "text": "Interim trade agreements offer certainty to exporters but may lock in unequal concessions. Examine with reference to India's trade ties with the United States.",
+    "marks": 15,
+    "intro": "Open with the December 2026 agreement and its interim nature.",
+    "body": [
+     "Gains: certainty, export jobs, quota-based protection.",
+     "Risks: residual tariffs, Section 301, farm exposure.",
+     "Domestic side: State interests, parliamentary scrutiny."
+    ],
+    "close": "Close on diversification, the rebalancing provision and adjustment support."
+   },
+   "sources": [
+    {
+     "t": "PIB on the interim agreement",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349658&reg=3&lang=1"
+    },
+    {
+     "t": "The Diplomat analysis",
+     "u": "https://thediplomat.com/2026/12/agreed-not-settled-decoding-the-india-us-interim-bilateral-trade-agreement/"
+    },
+    {
+     "t": "Associated Press via WTOP",
+     "u": "https://wtop.com/world/2026/12/india-and-the-us-ink-an-interim-trade-deal-in-a-bid-to-repair-ties-strained-by-trumps-tariffs"
+    }
+   ],
+   "image": {
+    "src": "img/india-us-trade.jpg",
+    "alt": "The port of Mundra, Gujarat",
+    "author": "Felix Dance",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:The_port_of_Mundra_in_Gujarat.jpg"
+   }
+  },
+  {
+   "id": "un-sg-deadlock",
+   "title": "The United Nations will start 2027 under a caretaker",
+   "gs": [
+    "GS2"
+   ],
+   "subject": "International relations",
+   "date": "2026-12-21",
+   "summary": "The Security Council could not agree on a successor to António Guterres. On 21 December 2026 it recommended Catherine Pollard as caretaker Secretary-General for 1 January to 28 February 2027, subject to the General Assembly.",
+   "syllabus": "Important international institutions, agencies and fora: their structure and mandate",
+   "facts": [
+    "The Council's recommendation is in Resolution 2864.",
+    "None of the seven final candidates secured the support of all five permanent members; reports count eleven failed straw polls.",
+    "Pollard will not be considered for the permanent post.",
+    "Under Article 97 of the Charter the General Assembly appoints on the Council's recommendation."
+   ],
+   "thesis": "The deadlock proves the case for reform. One permanent member can block the choice of 193 states, and the search is decided in private straw polls. The office that is supposed to act for all members begins with a vacancy.",
+   "antithesis": "The veto over this post has a purpose: a Secretary-General opposed by a major power could not mediate or raise funds. The caretaker choice, reported as unanimous, shows that the system can still keep itself running. The fault is in great-power rivalry, not procedure.",
+   "synthesis": "Procedure cannot create trust, but it can reduce the cost of distrust. Practical steps need no Charter change: a fixed deadline, more than one name sent to the Assembly, a single longer term, and an agreed rule for vacancies. India can support these while pressing for its wider claim to Council reform.",
+   "cross": [
+    {
+     "lens": "India",
+     "view": "Supports the argument that a Council built for 1945 no longer reflects the world."
+    },
+    {
+     "lens": "Global South",
+     "view": "A paralysed Secretariat hurts peacekeeping and humanitarian work in poorer states first."
+    },
+    {
+     "lens": "Realist",
+     "view": "Institutions reflect power. Deadlock is what the design produces when major powers disagree."
+    },
+    {
+     "lens": "Gender",
+     "view": "No woman has held the permanent post, and a caretaker term does not settle that question."
+    }
+   ],
+   "bank": [
+    "nolan"
+   ],
+   "prelims": [
+    "Article 97: appointed by the General Assembly on the recommendation of the Security Council.",
+    "Article 99: the Secretary-General may bring threats to peace to the Council's attention."
+   ],
+   "q": {
+    "text": "The process of selecting the UN Secretary-General reveals both the necessity and the limits of great-power consensus. Discuss.",
+    "marks": 10,
+    "intro": "Open with the caretaker recommendation of December 2026.",
+    "body": [
+     "Charter process and the role of the veto.",
+     "What deadlock costs.",
+     "Reforms possible without amending the Charter."
+    ],
+    "close": "Close with India's interest in a representative Council."
+   },
+   "sources": [
+    {
+     "t": "Premium Times",
+     "u": "https://premiumtimesng.com/foreign/934117-un-security-council-recommends-interim-secretary-general-amid-deadlock-over-guterres-successor.html"
+    },
+    {
+     "t": "The Africa Report",
+     "u": "https://www.theafricareport.com/440256/catherine-pollard-tapped-as-caretaker-amid-un-leadership-deadlock/"
+    }
+   ],
+   "image": {
+    "src": "img/un-sg-deadlock.jpg",
+    "alt": "The UN Security Council chamber, New York",
+    "author": "Neptuul",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:UN-Sicherheitsrat_-_UN_Security_Council_-_New_York_City_-_2014_01_06.jpg"
+   }
+  },
+  {
+   "id": "agri-concurrent",
+   "title": "Should agriculture move to the Concurrent List?",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "subject": "Polity",
+   "date": "2026-12-22",
+   "summary": "An opinion article in The Hindu on 22 December 2026 argues for moving agriculture from the State List to the Concurrent List. It is a proposal in public debate. No Bill has been introduced.",
+   "syllabus": "Federal structure and devolution; agriculture: marketing, food security",
+   "facts": [
+    "Agriculture is Entry 14 of the State List; markets and fairs are Entry 28.",
+    "The 42nd Amendment (1976) moved education and forests, among other subjects, to the Concurrent List.",
+    "The National Commission on Farmers chaired by M.S. Swaminathan recommended the shift.",
+    "The three farm laws of 2020 were repealed in 2021 after long protests. The Union had relied on Entry 33 of the Concurrent List."
+   ],
+   "thesis": "Food security, exports, climate risk and price stability cross State borders, yet the Union acts through conditional schemes and trade powers without clear legislative responsibility. A Concurrent entry would allow national floor standards and make the Union answerable.",
+   "antithesis": "Soil, water and crops differ by district, so policy should sit close to the farmer. Under Article 254 a Union law generally prevails on a Concurrent subject, so sharing can become central control. The 2020 experience shows that speed without consultation destroys trust.",
+   "synthesis": "The gap is one of coordination more than of power. An Inter-State Council committee or a GST Council style body for agriculture could agree common market and climate rules while States keep the subject. If that fails after an honest trial, a narrow Concurrent entry limited to inter-State trade is easier to defend than a wholesale transfer.",
+   "cross": [
+    {
+     "lens": "Federal",
+     "view": "The amendment would need ratification by half the States under Article 368(2), so consent is unavoidable."
+    },
+    {
+     "lens": "Economic",
+     "view": "A national market helps growers in surplus States only if storage and transport exist."
+    },
+    {
+     "lens": "Political",
+     "view": "States raise fees from mandis and answer to farmers at elections; both would be affected."
+    },
+    {
+     "lens": "Historical",
+     "view": "Subjects have moved to the Concurrent List before, but rarely back."
+    }
+   ],
+   "bank": [
+    "swaminathan",
+    "sarkaria",
+    "punchhi",
+    "dalwai",
+    "bommai"
+   ],
+   "prelims": [
+    "Entry 14, List II: agriculture. Entry 33, List III: trade in foodstuffs and some other goods.",
+    "Article 254: repugnancy between Union and State laws.",
+    "Article 263: Inter-State Council."
+   ],
+   "q": {
+    "text": "Cooperative institutions, not a change in the Seventh Schedule, are the answer to India's agricultural coordination problem. Do you agree?",
+    "marks": 15,
+    "intro": "Define the problem: national risks, State subject.",
+    "body": [
+     "Case for Concurrent status, with the Swaminathan Commission.",
+     "Federal objections and lessons of 2020.",
+     "Middle path through Article 263 or a council model."
+    ],
+    "close": "Close with coordination first and a narrow entry only if needed."
+   },
+   "sources": [
+    {
+     "t": "Insights IAS summary",
+     "u": "https://www.insightsonindia.com/2026/12/22/shifting-agriculture-to-the-concurrent-list/"
+    },
+    {
+     "t": "Vision IAS summary of the article",
+     "u": "https://visionias.in/current-affairs/upsc-daily-news-summary/article/2026-12-22/the-hindu/polity-and-governance/shift-agriculture-to-the-concurrent-list"
+    }
+   ],
+   "image": {
+    "src": "img/agri-concurrent.jpg",
+    "alt": "A farmer in Punjab",
+    "author": "Neil Palmer, CIAT",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Agriculture_in_India%2C_Farmer_Punjab.jpg"
+   }
+  },
+  {
+   "id": "toll-fee",
+   "title": "No proper road, no full toll: the Supreme Court on highway fees",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "subject": "Governance",
+   "date": "2026-12-18",
+   "summary": "In NHAI v. Sugandha Sawhney the Supreme Court dismissed the highway authority's appeal and kept toll at 20% at two plazas in Jammu and Kashmir until the stretch is fully operational.",
+   "syllabus": "Infrastructure: roads; citizens' charters, accountability; fundamental rights",
+   "facts": [
+    "Decided on 18 December 2026 by Justices Ujjal Bhuyan and Atul S. Chandurkar.",
+    "The Court upheld a February 2025 order of the High Court of Jammu & Kashmir and Ladakh on the Lakhanpur and Bann plazas.",
+    "Toll on an incomplete or badly kept road is an unreasonable restriction on free movement under Article 19(1)(d).",
+    "The right remedy is to suspend the toll or reduce it in proportion until the road meets the standard."
+   ],
+   "thesis": "A fee is payment for a service. If the road is unfinished, the citizen pays for something not delivered. The ruling makes this ordinary fairness enforceable and pushes the authority to treat users as rights-holders.",
+   "antithesis": "Highways are financed on expected toll income. If every stretch can be litigated, lenders will price in the risk and roads may cost more. Courts are not well placed to judge engineering standards or fix rates.",
+   "synthesis": "Accountability and finance can be reconciled if the reduction is automatic and technical. Independent road-quality audits, a published formula linking toll to condition, and contract clauses that place the loss on whoever caused the delay would protect users without a petition for each plaza.",
+   "cross": [
+    {
+     "lens": "Rights",
+     "view": "Expands Article 19(1)(d) from freedom from barriers to quality of access."
+    },
+    {
+     "lens": "Public finance",
+     "view": "Restores the quid pro quo idea that separates a fee from a tax."
+    },
+    {
+     "lens": "Ethics",
+     "view": "A public body that collects without delivering breaks the trust that makes citizens pay willingly."
+    },
+    {
+     "lens": "Federal",
+     "view": "Remote and border regions with few alternative routes bear poor roads most heavily."
+    }
+   ],
+   "bank": [
+    "nhai-sawhney",
+    "shirur-mutt",
+    "kelkar",
+    "dubey",
+    "arc-ethics"
+   ],
+   "prelims": [
+    "Article 19(5) allows reasonable restrictions on free movement.",
+    "Tolls are levied under the National Highways Act, 1956 and the 2008 Fee Rules."
+   ],
+   "q": {
+    "text": "User charges for public infrastructure create a reciprocal duty on the State. Examine with reference to recent judicial decisions on highway tolls.",
+    "marks": 10,
+    "intro": "Open with the December 2026 ruling.",
+    "body": [
+     "Fee and quid pro quo.",
+     "Free movement and reasonable restriction.",
+     "Effect on project finance."
+    ],
+    "close": "Close with automatic, audited toll reduction."
+   },
+   "sources": [
+    {
+     "t": "Verdictum report",
+     "u": "https://www.verdictum.in/supreme-court/national-highways-authority-of-india-v-sugandha-sawhney-toll-on-highway-under-construction-1628079"
+    },
+    {
+     "t": "Rising Kashmir",
+     "u": "https://risingkashmir.com/top-stories/sc-upholds-jk-hc-order-on-80-toll-cut-at-lakhanpur-bann-plazas-12931379"
+    }
+   ],
+   "image": {
+    "src": "img/toll-fee.jpg",
+    "alt": "A toll plaza on a national highway",
+    "author": "TeshTesh",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Road_Toll_Plaza_National_Highway_11_India_March_2015.jpg"
+   }
+  },
+  {
+   "id": "aravalli",
+   "title": "An expert panel rejects the 100-metre test for the Aravalli hills",
+   "gs": [
+    "GS1",
+    "GS3"
+   ],
+   "subject": "Environment",
+   "date": "2026-11-30",
+   "summary": "A High Powered Committee told the Supreme Court on 30 November 2026 that defining the Aravallis by a 100-metre height would leave out about 94% of the range's landforms. The next hearing is expected in January 2027; reports give different dates.",
+   "syllabus": "Physical geography; conservation, environmental degradation; mining",
+   "facts": [
+    "The earlier definition counted landforms at least 100 metres above the local ground, and grouped hills within 500 metres of each other as a range.",
+    "The panel estimated that 14,148 landforms, 94.4% of the total, fall below the threshold.",
+    "The Court had put its acceptance of the definition on hold in December 2025.",
+    "The range runs through Gujarat, Rajasthan, Haryana and Delhi."
+   ],
+   "thesis": "The Aravallis work as a system. Low ridges slow desert winds, recharge groundwater and connect wildlife habitat. A height rule protects the visible peaks and opens the connecting land to mining, so it saves the name and loses the range.",
+   "antithesis": "Law needs a line that officials can apply. Without one, different States use different rules, honest leaseholders face uncertainty and illegal miners exploit the confusion. Minerals and building stone support local jobs and cannot simply be shut off.",
+   "synthesis": "The choice is not between a crude number and no rule. A definition based on function, using slope, geology, recharge and connectivity on a public map, can be both precise and ecological. Graded zones, with no mining in core areas and strict limits elsewhere, would give certainty and still protect the system.",
+   "cross": [
+    {
+     "lens": "Geography",
+     "view": "One of the world's oldest fold ranges, worn low by erosion. Height is a poor measure of its importance."
+    },
+    {
+     "lens": "Legal",
+     "view": "Follows the precautionary principle and the wide meaning of 'forest' in the Godavarman case."
+    },
+    {
+     "lens": "Economic",
+     "view": "The gains from stone are private and quick; the losses in water and air are public and slow."
+    },
+    {
+     "lens": "Governance",
+     "view": "When a definition decides land value, the method must be open to public scrutiny."
+    }
+   ],
+   "bank": [
+    "godavarman",
+    "vellore",
+    "ranjitsinh",
+    "gadgil",
+    "whanganui"
+   ],
+   "prelims": [
+    "Guru Shikhar on Mount Abu is the highest peak.",
+    "The Aravallis divide the drainage of the Arabian Sea from that of the Bay of Bengal."
+   ],
+   "q": {
+    "text": "Environmental protection fails when ecosystems are reduced to simple measurements. Discuss with reference to the Aravalli range.",
+    "marks": 15,
+    "intro": "Open with the panel's 94.4% finding.",
+    "body": [
+     "Ecological role of low hills.",
+     "Need for legal certainty.",
+     "Function-based mapping and zoning.",
+     "Precautionary principle and case law."
+    ],
+    "close": "Close with a public, scientific map as the basis for law."
+   },
+   "sources": [
+    {
+     "t": "The Wire on the panel report",
+     "u": "https://m.thewire.in/article/environment/sc-panel-rejects-govts-definition-of-aravallis-says-it-excludes-integral-parts-of-the-hill-range"
+    },
+    {
+     "t": "Down To Earth",
+     "u": "https://www.downtoearth.org.in/forests/100-metre-rule-would-exclude-over-94-per-cent-of-aravalli-landforms-from-definition-of-hills"
+    },
+    {
+     "t": "SCC Online on the 2025 stay",
+     "u": "https://www.scconline.com/blog/post/2025/12/29/sc-stays-aravalli-order-directs-constitution-of-expert-committee/"
+    }
+   ],
+   "image": {
+    "src": "img/aravalli.jpg",
+    "alt": "The Aravalli hills near Udaipur",
+    "author": "Nagarjun Kandukuru",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:An_aerial_view_of_Udaipur_and_Aravali_hills_Rajasthan_India_2012.jpg"
+   }
+  },
+  {
+   "id": "cop31",
+   "title": "COP31 in Antalya ended without its main agreement",
+   "gs": [
+    "GS3",
+    "GS2"
+   ],
+   "subject": "Environment",
+   "date": "2026-11-22",
+   "summary": "The UN climate conference in Türkiye closed on 22 November 2026 with no consensus on the proposed Antalya Pact. A figure of at least $120 billion a year for adaptation was dropped with it.",
+   "syllabus": "Conservation; international environmental agreements; climate finance",
+   "facts": [
+    "The talks were due to end on 20 November and ran two days over.",
+    "A separate work programme on climate finance, which developing countries had sought, was reported as adopted.",
+    "The aim of tripling adaptation finance by 2035 has no agreed baseline, so progress is hard to measure.",
+    "India spoke for the Like-Minded Developing Countries and opposed unilateral measures such as the EU carbon border charge."
+   ],
+   "thesis": "Consensus among nearly 200 states has reached its limit. If one round after another ends with weak texts, action should move to smaller groups, development banks and carbon markets that can decide and spend.",
+   "antithesis": "The UN process is the only table where the most exposed countries have an equal seat. Coalitions of the willing serve those with money. Leaving it would drop the principle of common but differentiated responsibilities and any legal claim to finance.",
+   "synthesis": "The two tracks should feed each other. The UN process should set principles, baselines and accounting. Smaller coalitions should deliver projects and report back under those rules. For India this means defending equity at the talks while building bankable adaptation projects at home and not waiting for the finance.",
+   "cross": [
+    {
+     "lens": "Justice",
+     "view": "Those who emitted least face the earliest damage, so finance is a matter of obligation and not charity."
+    },
+    {
+     "lens": "Economic",
+     "view": "Mitigation can earn a return; adaptation often cannot. Private money alone will not fill the gap."
+    },
+    {
+     "lens": "Diplomatic",
+     "view": "India acts both as a voice of the Global South and as a large present-day emitter, and must manage both roles."
+    },
+    {
+     "lens": "Domestic",
+     "view": "Heat, floods and water stress hit informal workers first, which links climate policy to social protection."
+    }
+   ],
+   "bank": [
+    "ranjitsinh",
+    "vellore",
+    "uk-climate",
+    "odisha-cyclone"
+   ],
+   "prelims": [
+    "Article 9 of the Paris Agreement deals with finance.",
+    "CBDR-RC: common but differentiated responsibilities and respective capabilities.",
+    "CBAM is the EU's Carbon Border Adjustment Mechanism."
+   ],
+   "q": {
+    "text": "Adaptation finance is the weakest pillar of global climate governance. Examine the reasons and suggest a way forward for India.",
+    "marks": 15,
+    "intro": "Open with the dropped $120 billion figure at COP31.",
+    "body": [
+     "Why adaptation attracts less money.",
+     "Limits of consensus.",
+     "India's position and responsibilities.",
+     "Domestic steps."
+    ],
+    "close": "Close with equity abroad and preparedness at home."
+   },
+   "sources": [
+    {
+     "t": "The Federal",
+     "u": "https://thefederal.com/category/business/cop31-climate-summit-ends-in-deadlock-what-the-antalya-fallout-means-for-india-263930"
+    },
+    {
+     "t": "Saur Energy",
+     "u": "https://www.saurenergy.com/solar-energy-news/cop31-collapses-over-fossil-fuels-and-finance-12832849"
+    }
+   ],
+   "image": {
+    "src": "img/cop31.jpg",
+    "alt": "The harbour at Antalya, Türkiye",
+    "author": "zolakoma",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Antalya_Harbour.jpg"
+   }
+  },
+  {
+   "id": "women-work",
+   "title": "More women are in the labour force, mostly in villages",
+   "gs": [
+    "GS1",
+    "GS3"
+   ],
+   "subject": "Society",
+   "date": "2026-12-15",
+   "summary": "Female labour force participation rose to 36.1% in November 2026, a one-year high, while overall unemployment eased to 4.7%. Rural women led the rise at 40.8%; urban women stood at 26.4%.",
+   "syllabus": "Role of women; employment; inclusive growth",
+   "facts": [
+    "Female participation: 36.1% in November against 35.0% in October.",
+    "Rural women 40.8%; urban women 26.4%.",
+    "Female unemployment 4.7%: rural 3.6%, urban 8.2%.",
+    "Overall unemployment 4.7% against 4.9% in October. Figures are for ages 15 and above from the monthly PLFS bulletin."
+   ],
+   "thesis": "The rise signals real change: more education, fewer children, better access to water, fuel and bank accounts, and self-help groups that turn unpaid skill into income. More women at work raises household security and bargaining power.",
+   "antithesis": "Participation is not the same as good work. Much rural work by women is self-employment or unpaid help on family farms, and it can rise in distress. Urban women, who are often better educated, take part far less and face more than twice the rural unemployment rate.",
+   "synthesis": "The number should be read with a second question: what kind of work, at what pay, and at what hours? Policy should shift from counting women in to removing what keeps them out: care work, unsafe travel, and the shortage of salaried jobs near home. Childcare and transport are labour policy, not welfare extras.",
+   "cross": [
+    {
+     "lens": "Social",
+     "view": "Paid work changes status at home only when women control the income."
+    },
+    {
+     "lens": "Economic",
+     "view": "A growing economy with few urban women at work wastes its investment in their education."
+    },
+    {
+     "lens": "Statistical",
+     "view": "One month can reflect the farm season. Compare the same month in different years."
+    },
+    {
+     "lens": "Ethical",
+     "view": "Unpaid care keeps the economy running but is missing from GDP."
+    }
+   ],
+   "bank": [
+    "vishaka",
+    "kudumbashree",
+    "verma",
+    "iceland-pay",
+    "norway-quota"
+   ],
+   "prelims": [
+    "Labour force = employed + unemployed people seeking work.",
+    "PLFS is run by the National Statistics Office; monthly bulletins began in 2025."
+   ],
+   "q": {
+    "text": "Rising female labour force participation in India is a necessary but not sufficient sign of empowerment. Discuss.",
+    "marks": 15,
+    "intro": "Open with 36.1% and the gap between 40.8% and 26.4%.",
+    "body": [
+     "Drivers of the rise.",
+     "Quality of work and distress hypothesis.",
+     "Urban barriers: care, safety, job shortage."
+    ],
+    "close": "Close with care infrastructure and control over income."
+   },
+   "sources": [
+    {
+     "t": "PIB press note on PLFS, November 2026",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349810&reg=3&lang=1"
+    },
+    {
+     "t": "DD India on the PLFS bulletin",
+     "u": "https://ddindia.co.in/2026/12/female-labour-force-participation-rises-to-36-1-overall-unemployment-falls-to-4-7-in-november/"
+    },
+    {
+     "t": "People Matters",
+     "u": "https://www.peoplematters.in/news/recruiting-and-onboarding/indias-unemployment-rate-eases-to-47-pc-in-nov-govt-data-53972"
+    }
+   ],
+   "image": {
+    "src": "img/women-work.jpg",
+    "alt": "Women planting rice in Assam",
+    "author": "ঈশান জ্যোতি বৰা",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Women_planting_seedlings_at_a_paddy_field_of_Assam.jpg"
+   }
+  },
+  {
+   "id": "heritage-ppp",
+   "title": "Private money is invited to monuments, but not into conservation",
+   "gs": [
+    "GS1",
+    "GS2"
+   ],
+   "subject": "Art and culture",
+   "date": "2026-12-09",
+   "summary": "The Cabinet approved a National Policy for Heritage Public-Private Partnerships on 9 December 2026. Private partners would build visitor facilities, while the Archaeological Survey of India keeps responsibility for conservation.",
+   "syllabus": "Indian heritage and culture; government policies; public-private partnership",
+   "facts": [
+    "Ticketed centrally protected monuments are to rise from 144 to 500 in phases.",
+    "India has more than 3,600 centrally protected monuments and sites.",
+    "The policy aims at about ₹10,000 crore of private investment over three years, with 15-year concessions.",
+    "Sites are to be bundled into viable projects, and viability gap funding may be considered.",
+    "A Heritage Investment Cell is to be set up in the Archaeological Survey of India."
+   ],
+   "thesis": "Most protected sites have no basic facilities and few visitors. Private investment in toilets, signs, lighting and access can bring in income, local jobs and public interest without touching the monument itself.",
+   "antithesis": "Investors will prefer famous sites, not neglected ones. Commercial pressure can turn places of memory into event venues, raise entry costs and push out local vendors. A line between 'facilities' and 'conservation' is easy to draw on paper and hard to keep on site.",
+   "synthesis": "Partnership is sound when the public side is strong. The policy already plans to bundle sites into viable projects; each bundle should have to include neglected ones. Cap prices, reserve space for local guides and craftspeople, publish every agreement, and give the ASI enough trained staff to refuse. The measure should be the condition of monuments and not ticket sales.",
+   "cross": [
+    {
+     "lens": "Cultural",
+     "view": "Heritage carries community meaning. Local people should have a say, not only access."
+    },
+    {
+     "lens": "Constitutional",
+     "view": "Article 49 places protection of monuments on the State, and Article 51A(f) on every citizen."
+    },
+    {
+     "lens": "Economic",
+     "view": "Tourism income spreads only if local enterprise is part of the contract."
+    },
+    {
+     "lens": "Administrative",
+     "view": "The ASI must grow in skill if it is to supervise hundreds of contracts."
+    }
+   ],
+   "bank": [
+    "kelkar",
+    "arc-ethics"
+   ],
+   "prelims": [
+    "AMASR Act, 1958 protects ancient monuments; the National Monuments Authority was set up under its 2010 amendment.",
+    "Article 49 is a Directive Principle on monuments of national importance."
+   ],
+   "q": {
+    "text": "Public-private partnership in heritage management can widen access but may commercialise memory. Critically examine.",
+    "marks": 10,
+    "intro": "Open with the December 2026 policy.",
+    "body": [
+     "Need: 144 ticketed of more than 3,600.",
+     "Gains.",
+     "Risks and equity.",
+     "Safeguards."
+    ],
+    "close": "Close with Article 49 and a strong ASI."
+   },
+   "sources": [
+    {
+     "t": "PIB on the Cabinet decision",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347434&reg=3&lang=1"
+    },
+    {
+     "t": "Deccan Herald",
+     "u": "https://www.deccanherald.com/india/cabinet-approves-heritage-ppp-policy-to-upgrade-500-monuments-boost-private-investment-4248180"
+    }
+   ],
+   "image": {
+    "src": "img/heritage-ppp.jpg",
+    "alt": "Humayun's Tomb, Delhi",
+    "author": "DeepsDeepakIndia",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Front_View_of_Humayun%27s_tomb_01.jpg"
+   }
+  },
+  {
+   "id": "anti-doping",
+   "title": "A Bill proposes criminal penalties in anti-doping law",
+   "gs": [
+    "GS4",
+    "GS2"
+   ],
+   "subject": "Ethics",
+   "date": "2026-12-21",
+   "summary": "The National Anti-Doping (Amendment) Bill, 2026 is listed for the Winter Session. It would add penal provisions to the 2022 Act and bring it in line with the revised World Anti-Doping Code of 2027.",
+   "syllabus": "Ethics in public and private life; integrity; government policies",
+   "facts": [
+    "The Winter Session runs from 21 to 30 December 2026, with seven sittings (PRS).",
+    "The Bill amends the National Anti-Doping Act, 2022.",
+    "The aims listed by PRS are penal provisions and alignment with the World Anti-Doping Code, 2027."
+   ],
+   "thesis": "Doping is organised, not only personal. Coaches, suppliers and doctors profit while the athlete carries the ban. Criminal penalties aimed at supply can reach people whom sports sanctions never touch.",
+   "antithesis": "Punishment falls on the easiest target. Young athletes from poor families often do not know what they are given. Criminal law may discourage them from speaking, and in sport they already face strict liability and long bans.",
+   "synthesis": "Direct criminal law at trafficking and at adults who dope minors, and keep athletes within a sports process with counselling, testing and protection for those who report. Integrity grows from education and fair support; penalties are the last line and not the first.",
+   "cross": [
+    {
+     "lens": "Virtue",
+     "view": "Sport matters because of effort honestly made. A win by doping defeats its own purpose."
+    },
+    {
+     "lens": "Consequence",
+     "view": "The gain is one medal; the loss is health, trust and the chances of clean athletes."
+    },
+    {
+     "lens": "Duty",
+     "view": "Fair play is owed to rivals, even when no one is watching."
+    },
+    {
+     "lens": "Justice",
+     "view": "Fault should follow power: the coach who supplies is more to blame than the trainee who trusts."
+    }
+   ],
+   "bank": [
+    "nolan",
+    "arc-ethics",
+    "pame"
+   ],
+   "prelims": [
+    "The National Anti-Doping Agency (NADA) is the national body; WADA is the global one.",
+    "India is a party to the UNESCO convention against doping in sport."
+   ],
+   "q": {
+    "text": "A young athlete from a poor family is told by a trusted coach to take a 'supplement' before a selection trial. She later learns it is banned. Identify the ethical issues and discuss the options before her.",
+    "marks": 20,
+    "intro": "Name the values in conflict: honesty, loyalty, livelihood, fairness.",
+    "body": [
+     "Stakeholders: athlete, coach, rivals, federation, family.",
+     "Options: stay silent, withdraw quietly, report and seek help.",
+     "Test each option by duty, consequence and virtue."
+    ],
+    "close": "Choose reporting with support, and suggest reforms so that honesty is not punished."
+   },
+   "sources": [
+    {
+     "t": "PRS session alert, Winter Session 2026",
+     "u": "https://prsindia.org/sessiontrack/winter-session-2026/session-alert"
+    }
+   ],
+   "image": {
+    "src": "img/anti-doping.jpg",
+    "alt": "The running track at IIT Madras",
+    "author": "Sivahari",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Manohar_C_Watsa_Stadium_IITM_Synthetic_Track.jpg"
+   }
+  }
+ ],
+ "bank": [],
+ "quiz": [
+  {
+   "q": "Which of the following statements about amending the Constitution under Article 368 is/are correct?",
+   "ask": "Select the answer using the code given below:",
+   "options": [
+    "1 only",
+    "1 and 2",
+    "2 and 3",
+    "3 only"
+   ],
+   "answer": 0,
+   "why": "Only the first is correct. No prior permission is needed, and Article 108 joint sittings do not apply to amendment Bills. Each House must pass the Bill separately by a special majority.",
+   "ref": "i-delimitation-107",
+   "statements": [
+    "An amendment Bill may be introduced in either House of Parliament.",
+    "It needs the prior permission of the President.",
+    "A deadlock over it can be settled in a joint sitting."
+   ]
+  },
+  {
+   "q": "Which of the following statements about price indices in India is/are not correct?",
+   "ask": "Select the answer using the code given below:",
+   "options": [
+    "1 only",
+    "1 and 2",
+    "2 and 3",
+    "3 only"
+   ],
+   "answer": 3,
+   "why": "Only statement 3 is not correct. The target uses the Consumer Price Index: 4% with a band of 2 percentage points either side. The Office of the Economic Adviser works under the Commerce and Industry Ministry.",
+   "ref": "i-rbi-food-inflation",
+   "statements": [
+    "The Consumer Price Index is released by the National Statistics Office.",
+    "The Wholesale Price Index is released by the Office of the Economic Adviser.",
+    "The RBI's inflation target is based on the Wholesale Price Index."
+   ]
+  },
+  {
+   "q": "Which of the following statements about the UN Security Council is/are correct?",
+   "ask": "Select the answer using the code given below:",
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": 2,
+   "why": "Statements 1 and 3 are correct. Article 23 of the Charter bars immediate re-election. The veto applies to substantive matters, such as recommending a Secretary-General.",
+   "ref": "i-un-sg-deadlock",
+   "statements": [
+    "Its ten non-permanent members are elected for two-year terms.",
+    "A retiring non-permanent member can be re-elected immediately.",
+    "Decisions on procedural matters need nine affirmative votes and cannot be vetoed."
+   ]
+  },
+  {
+   "q": "Which one of the following best describes 'monetary policy transmission'?",
+   "ask": "",
+   "options": [
+    "The transfer of the RBI's surplus to the government",
+    "The printing of new currency to meet a deficit",
+    "The passing of policy rate changes to bank rates, credit and prices",
+    "The sharing of price data between the RBI and the States"
+   ],
+   "answer": 2,
+   "why": "Transmission is the path from a policy rate change to bank lending and deposit rates, then to credit, demand and prices. It takes several quarters, which is why rate rises act slowly on food prices.",
+   "ref": "n-repo"
+  },
+  {
+   "q": "Which of the following pairs of peaks and hill ranges is/are correctly matched?",
+   "ask": "Select the answer using the code given below:",
+   "options": [
+    "3 and 4",
+    "2 and 3",
+    "1 only",
+    "1 and 2"
+   ],
+   "answer": 3,
+   "why": "Pairs 1 and 2 are correct. Dhupgarh, near Pachmarhi, is in the Satpura Range. Doddabetta is in the Nilgiri Hills, where the Western and Eastern Ghats meet.",
+   "ref": "i-aravalli",
+   "statements": [
+    "Guru Shikhar : Aravalli Range",
+    "Anamudi : Western Ghats",
+    "Dhupgarh : Vindhya Range",
+    "Doddabetta : Eastern Ghats"
+   ]
+  },
+  {
+   "q": "Which of the following statements about the Supreme Court of India is/are correct?",
+   "ask": "Select the answer using the code given below:",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": 3,
+   "why": "All three are correct. See Article 145(3) on Constitution Benches, Article 124(1) on the number of judges and Article 127 on ad hoc judges when there is no quorum.",
+   "ref": "i-cec-appointments",
+   "statements": [
+    "At least five judges must sit to decide a substantial question on interpreting the Constitution.",
+    "Parliament can increase the number of its judges by law.",
+    "The Chief Justice may, with the President's prior consent, ask a High Court judge to sit as an ad hoc judge."
+   ]
+  },
+  {
+   "q": "With reference to Humayun's Tomb, which of the following statements is/are correct?",
+   "ask": "Select the answer using the code given below:",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "3 only",
+    "1, 2 and 3"
+   ],
+   "answer": 1,
+   "why": "Statements 2 and 3 are correct. The tomb was commissioned by Bega Begum in the sixteenth century, before the Taj Mahal, and is an early example of a garden tomb in India.",
+   "ref": "i-heritage-ppp",
+   "statements": [
+    "It was built after the Taj Mahal.",
+    "It was commissioned by Humayun's widow.",
+    "It is a UNESCO World Heritage Site."
+   ]
+  },
+  {
+   "q": "With reference to different committees in India, consider the following details:",
+   "ask": "In which of the above rows are all the details correctly matched?",
+   "options": [
+    "1 only",
+    "1 and 2",
+    "2 and 3",
+    "1 and 3"
+   ],
+   "answer": 1,
+   "why": "Rows 1 and 2 are correct. The Punchhi Commission on Centre-State relations was set up by the Union Government in 2007, years before NITI Aayog existed.",
+   "ref": "b-nayak",
+   "table": {
+    "head": [
+     "Sl. No.",
+     "Committee",
+     "Subject",
+     "Set up by"
+    ],
+    "rows": [
+     [
+      "1.",
+      "Urjit Patel Committee",
+      "Monetary policy framework",
+      "Reserve Bank of India"
+     ],
+     [
+      "2.",
+      "P.J. Nayak Committee",
+      "Governance of bank boards",
+      "Reserve Bank of India"
+     ],
+     [
+      "3.",
+      "Punchhi Commission",
+      "Centre-State relations",
+      "NITI Aayog"
+     ]
+    ]
+   }
+  },
+  {
+   "q": "Which of the following statements about climate agreements is/are correct?",
+   "ask": "Select the answer using the code given below:",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "answer": 3,
+   "why": "Statements 1 and 3 are correct. Under the Paris Agreement countries must prepare, submit and report on their contributions, but achieving the target itself is not legally binding.",
+   "ref": "i-cop31",
+   "statements": [
+    "The Kyoto Protocol was adopted in 1997.",
+    "The Paris Agreement makes it legally binding to achieve each national emission target.",
+    "India has announced a target of net zero emissions by 2070."
+   ]
+  },
+  {
+   "q": "Consider the following statements about work and the Directive Principles:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "options": [
+    "There are two correct statements, that include statement 2.",
+    "There are two correct statements, that are statements 1 and 3.",
+    "There is only one correct statement.",
+    "All three statements are correct."
+   ],
+   "answer": 0,
+   "why": "Statements 1 and 2 are correct. Article 37 says Directive Principles are not enforceable by any court, though they are fundamental in governing the country.",
+   "ref": "i-women-work",
+   "statements": [
+    "Article 39(d) speaks of equal pay for equal work for men and women.",
+    "Article 42 speaks of just and humane conditions of work and maternity relief.",
+    "These provisions can be directly enforced by any court."
+   ]
+  },
+  {
+   "q": "Which of the following statements about national highways in India is/are correct?",
+   "ask": "Select the answer using the code given below:",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": 2,
+   "why": "Statements 2 and 3 are correct. The Authority is a statutory body under an Act of 1988. Entry 23 of the Union List covers national highways, and the National Highways Act, 1956 allows fees.",
+   "ref": "i-toll-fee",
+   "statements": [
+    "The National Highways Authority of India is a constitutional body.",
+    "Highways declared by law made by Parliament to be national highways are in the Union List.",
+    "The Central Government can levy fees for the use of national highways."
+   ]
+  },
+  {
+   "q": "Match List I with List II and select the answer using the code given below the Lists:",
+   "ask": "",
+   "options": [
+    "A-2, B-4, C-1, D-3",
+    "A-4, B-2, C-1, D-3",
+    "A-2, B-4, C-3, D-1",
+    "A-4, B-2, C-3, D-1"
+   ],
+   "answer": 0,
+   "why": "The GST Council is under Article 279A, the Finance Commission under Article 280, the Inter-State Council under Article 263 and the Election Commission under Article 324.",
+   "ref": "i-agri-concurrent",
+   "lists": {
+    "ha": "List I (Body)",
+    "a": [
+     "GST Council",
+     "Finance Commission",
+     "Inter-State Council",
+     "Election Commission"
+    ],
+    "hb": "List II (Article)",
+    "b": [
+     "Article 263",
+     "Article 279A",
+     "Article 324",
+     "Article 280"
+    ]
+   }
+  }
+ ],
+ "prelims": [
+  {
+   "id": "delimitation-static",
+   "subject": "Polity",
+   "format": "Conclusions",
+   "q": "Consider the following statements about delimitation in India:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "options": [
+    "All three statements are correct.",
+    "There is no correct statement.",
+    "There are two correct statements, that include statement 3.",
+    "There is only one correct statement."
+   ],
+   "answer": 0,
+   "why": "All three statements are correct. The 42nd Amendment of 1976 fixed each State's share of seats on the 1971 Census so that States which controlled population growth would not lose representation. The 84th Amendment of 2001 extended that freeze until the first census after 2026. The 87th Amendment of 2003 then allowed boundaries inside each State to be redrawn on 2001 figures, without changing the State's total. This separation between a State's share and its internal boundaries is the idea most often tested. Article 329(a) keeps courts away from the validity of delimitation laws. The Supreme Court, however, held in Kishorchandra Rathod (2024) that an order which is manifestly arbitrary and offends constitutional values can still be reviewed. Current link: the 107th Amendment Act, 2026 keeps inter-State shares linked to 1971 until 2051, raises seats by 50 per cent, and lifts the Lok Sabha ceiling from 550 to 850 members. Remember the difference between the ceiling of 850 and the expected strength of about 824.",
+   "sources": [
+    {
+     "t": "Constitution of India, Articles 81, 82, 170, 327 and 329",
+     "u": ""
+    },
+    {
+     "t": "PRS, 132nd Amendment Bill",
+     "u": "https://prsindia.org/billtrack/the-constitution-132nd-amendment-bill-2026"
+    }
+   ],
+   "issue": "delimitation-107",
+   "statements": [
+    "The 42nd Constitutional Amendment froze the allocation of Lok Sabha seats to States on the basis of the 1971 Census.",
+    "The 87th Constitutional Amendment allowed constituencies within States to be redrawn on the basis of the 2001 Census.",
+    "Article 329 bars courts from questioning the validity of any law on delimitation made under Article 327."
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "id": "eci-static",
+   "subject": "Polity",
+   "format": "Conclusions",
+   "q": "Consider the following statements about the Election Commission of India:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "options": [
+    "There are two correct statements, that include statement 1.",
+    "There is only one correct statement, that is statement 2.",
+    "All three statements are correct.",
+    "There is no correct statement."
+   ],
+   "answer": 1,
+   "why": "Only the second statement is correct. Article 324(2) says the Commission consists of the Chief Election Commissioner and such number of other commissioners as the President may from time to time fix. The number is therefore not written in the Constitution, although the Commission has worked with three members since 1993. Under Article 324(5) the Chief Election Commissioner enjoys the same protection from removal as a Supreme Court judge, while other commissioners can be removed on the recommendation of the Chief Election Commissioner. That gap in protection is a favourite area for questions. The third statement is wrong because the Constitution is silent on appointments after retirement, which critics see as a weakness. Current link: a Constitution Bench will hear the challenge to the 2023 appointment law in January 2027. That law replaced the Chief Justice, whom the Court had placed on an interim committee in Anoop Baranwal (2023), with a Union Minister nominated by the Prime Minister.",
+   "sources": [
+    {
+     "t": "Constitution of India, Article 324",
+     "u": ""
+    },
+    {
+     "t": "The Week on the reference",
+     "u": "https://www.theweek.in/news/india/2026/09/23/supreme-court-refers-cec-appointment-law-to-constitution-bench-after-1-1-split-justice-datta-flags-concerns-over-executive-dominance.html"
+    }
+   ],
+   "issue": "cec-appointments",
+   "statements": [
+    "The Constitution fixes the number of Election Commissioners other than the Chief Election Commissioner.",
+    "The Chief Election Commissioner can be removed only in the manner provided for a judge of the Supreme Court.",
+    "The Constitution bars a retiring Election Commissioner from any further appointment by the government."
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "id": "mpc-static",
+   "subject": "Economy",
+   "format": "Statements with code",
+   "q": "Which of the following statements about inflation targeting in India is/are correct?",
+   "ask": "Select the answer using the code given below:",
+   "options": [
+    "1 and 4",
+    "2 and 3 only",
+    "2, 3 and 4",
+    "1, 2 and 3"
+   ],
+   "answer": 3,
+   "why": "The first three statements are correct and the fourth is wrong. The Reserve Bank of India Act was amended in 2016 to give flexible inflation targeting a legal basis, following the Urjit Patel Committee of 2014. The government, after consulting the Bank, sets the consumer price target every five years. It is 4 per cent, with a band of two percentage points on either side. The Monetary Policy Committee has six members: three from the Bank, including the Governor as chairperson, and three chosen by the Central Government. Each has one vote, and the Governor breaks a tie. Failure is defined as inflation staying outside the band for three consecutive quarters, not two. The Bank must then report the reasons, the remedies and the likely time for recovery. Current link: retail inflation reached 6.17 per cent in November 2026, above the upper limit, and the repo rate was raised to 6 per cent on 4 December 2026.",
+   "sources": [
+    {
+     "t": "RBI Act, 1934, sections 45ZA, 45ZB and 45ZN",
+     "u": ""
+    },
+    {
+     "t": "MoSPI CPI release, November 2026",
+     "u": "https://mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf"
+    }
+   ],
+   "issue": "rbi-food-inflation",
+   "statements": [
+    "The inflation target is set by the Central Government in consultation with the Reserve Bank once in every five years.",
+    "The Monetary Policy Committee has six members, three of whom are appointed by the Central Government.",
+    "In a tie, the Governor of the Reserve Bank has a second or casting vote.",
+    "The target is treated as missed if inflation stays outside the band for two consecutive quarters."
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "id": "plfs-terms",
+   "subject": "Economy",
+   "format": "Relationships",
+   "q": "Consider the following statements with reference to the labour survey for November 2026 (age 15 and above):",
+   "ask": "Select the answer using the code given below:",
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "answer": 2,
+   "why": "Relationships 1 and 2 are correct. The unemployment rate is measured against the labour force and not the whole population. It can therefore fall for a bad reason: people may give up looking for work and leave the labour force. Here participation rose, so that explanation does not fit. The worker population ratio counts those actually working as a share of the population. Its rise supports the reading that more people found work. The third relationship fails because none of these figures tells us about pay, hours or security. Under current weekly status, a person who worked for one hour on any day of the reference week is counted as employed. Unpaid helpers in family enterprises are counted too. Keep the three measures apart: participation counts workers and job seekers, the worker ratio counts only workers, and unemployment compares job seekers with the labour force. Never compare weekly status with usual status, which looks at the whole past year.",
+   "sources": [
+    {
+     "t": "PIB press note on PLFS, November 2026",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349810&reg=3&lang=1"
+    }
+   ],
+   "issue": "women-work",
+   "premises": [
+    "The unemployment rate fell from 4.9% in October to 4.7% in November.",
+    "The labour force participation rate rose from 55.7% to 56.3%.",
+    "The worker population ratio reached a one-year high of 53.7%."
+   ],
+   "mid": "Which of the following relationships among the above statements is/are correct?",
+   "statements": [
+    "Statement II weakens the view that unemployment fell only because people stopped looking for work.",
+    "Statement III supports the improvement shown in statement I.",
+    "Statements I and III together prove that the quality of jobs has improved."
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "id": "aravalli-rivers",
+   "subject": "Geography",
+   "format": "Pairs",
+   "q": "Which of the following pairs of rivers and the place where they end is/are not correctly matched?",
+   "ask": "Select the answer using the code given below:",
+   "options": [
+    "1 and 2",
+    "2 only",
+    "2 and 4",
+    "3 and 4"
+   ],
+   "answer": 2,
+   "why": "Pairs 2 and 4 are wrongly matched, so the answer is (c). The Luni rises in the Aravalli hills near Ajmer, flows south-west through dry country and is lost in the marshes of the Rann of Kachchh, so it never forms a normal mouth at sea. The Sabarmati rises in the Aravallis of Rajasthan and drains into the Gulf of Khambhat. The Banas also rises in the Aravallis, near Kumbhalgarh, but it is a tributary of the Chambal, which in turn joins the Yamuna. The Mahi rises in the Vindhyas of Madhya Pradesh, crosses the Tropic of Cancer twice and ends in the Gulf of Khambhat, not Kachchh. The pattern to remember is that the Aravallis divide the streams of the Arabian Sea from those of the Ganga system. Read the word 'not' twice in such questions. Current link: an expert committee told the Supreme Court in November 2026 that a 100-metre test would exclude about 94 per cent of Aravalli landforms.",
+   "sources": [
+    {
+     "t": "Physical geography of India, NCERT Class XI",
+     "u": ""
+    },
+    {
+     "t": "Down To Earth on the panel report",
+     "u": "https://www.downtoearth.org.in/forests/100-metre-rule-would-exclude-over-94-per-cent-of-aravalli-landforms-from-definition-of-hills"
+    }
+   ],
+   "issue": "aravalli",
+   "statements": [
+    "Luni : Rann of Kachchh",
+    "Banas (Rajasthan) : Yamuna, directly",
+    "Sabarmati : Gulf of Khambhat",
+    "Mahi : Gulf of Kachchh"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "id": "un-charter",
+   "subject": "International relations",
+   "format": "Assertion",
+   "q": "Consider the following assertion:",
+   "ask": "Select the answer using the code given below:",
+   "options": [
+    "1 and 2 only",
+    "1 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": 0,
+   "why": "Statements 1 and 2 support the assertion. Article 97 of the Charter says that the General Assembly appoints the Secretary-General on the recommendation of the Security Council. The recommendation is treated as a substantive matter, so a negative vote by any permanent member can block it. Together these two facts explain why the major powers must first agree. Statement 3 is true but does not support the assertion. Article 99 lets the Secretary-General bring to the Council any matter that may threaten international peace; it concerns what the office can do, not how it is filled. This is the main trap in assertion questions: a correct fact may still be irrelevant. Also remember that the Charter does not fix the length of the term. Current link: with no candidate acceptable to all five permanent members, the Council recommended Catherine Pollard on 21 December 2026 as caretaker for January and February 2027. Revise Article 100 as well, on the independence of the Secretariat.",
+   "sources": [
+    {
+     "t": "Charter of the United Nations, Articles 27, 97, 99 and 100",
+     "u": ""
+    },
+    {
+     "t": "Premium Times",
+     "u": "https://premiumtimesng.com/foreign/934117-un-security-council-recommends-interim-secretary-general-amid-deadlock-over-guterres-successor.html"
+    }
+   ],
+   "issue": "un-sg-deadlock",
+   "passage": "The choice of the United Nations Secretary-General depends on agreement among the permanent members of the Security Council.",
+   "mid": "Which of the following statements support/supports the above assertion?",
+   "statements": [
+    "The General Assembly appoints the Secretary-General on the recommendation of the Security Council.",
+    "The recommendation is treated as a substantive matter, on which a permanent member can use the veto.",
+    "The Secretary-General may bring threats to international peace to the Council's attention."
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "id": "paris-articles",
+   "subject": "Environment",
+   "format": "Match the lists",
+   "q": "Match List I with List II and select the answer using the code given below the Lists:",
+   "ask": "",
+   "options": [
+    "A-4, B-3, C-1, D-2",
+    "A-3, B-4, C-1, D-2",
+    "A-4, B-3, C-2, D-1",
+    "A-3, B-4, C-2, D-1"
+   ],
+   "answer": 0,
+   "why": "The correct match is A-4, B-3, C-1, D-2. Article 6 covers cooperative approaches, including the transfer of mitigation outcomes between countries and a mechanism supervised by a UN body. This is the legal basis for carbon markets under the Agreement. Article 8 deals with loss and damage caused by the harmful effects of climate change. Article 9 says that developed countries shall provide financial resources to help developing countries with both mitigation and adaptation. Article 13 sets up the enhanced transparency framework through which countries report on action and support. Also remember Article 2 on temperature goals, Article 4 on nationally determined contributions, Article 7 on adaptation and Article 14 on the global stocktake held every five years. In matching questions, fix the pair you are surest of and remove options that disagree with it. Current link: COP31 in Antalya ended on 22 November 2026 without its main decision, and a proposed floor of 120 billion dollars a year for adaptation finance was dropped.",
+   "sources": [
+    {
+     "t": "Paris Agreement, 2015",
+     "u": ""
+    },
+    {
+     "t": "The Federal on COP31",
+     "u": "https://thefederal.com/category/business/cop31-climate-summit-ends-in-deadlock-what-the-antalya-fallout-means-for-india-263930"
+    }
+   ],
+   "issue": "cop31",
+   "lists": {
+    "ha": "List I (Paris Agreement)",
+    "hb": "List II (Subject)",
+    "a": [
+     "Article 6",
+     "Article 8",
+     "Article 9",
+     "Article 13"
+    ],
+    "b": [
+     "Finance",
+     "Transparency framework",
+     "Loss and damage",
+     "Cooperative approaches"
+    ]
+   },
+   "date": "2026-12-23"
+  },
+  {
+   "id": "monuments-law",
+   "subject": "Art and culture",
+   "format": "Table",
+   "q": "With reference to the protection of heritage in India, consider the following details:",
+   "ask": "In how many of the above rows are the given details correctly matched?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "None"
+   ],
+   "answer": 1,
+   "why": "Two rows are correct. Article 49 asks the State to protect monuments of national importance. It is a Directive Principle, so by Article 37 no court can enforce it directly, though it is fundamental in governing the country. Article 51A(f) makes it a duty of citizens to value and preserve the rich heritage of our composite culture. The third row is wrong. The National Monuments Authority is a statutory body and not a constitutional one. It was created when the Ancient Monuments and Archaeological Sites and Remains Act, 1958 was amended in 2010. The same amendment fixed a prohibited area of 100 metres around a protected monument and a regulated area of a further 200 metres. In table questions a row counts only if every cell in it is right. Current link: the National Policy for Heritage Public-Private Partnerships, approved in December 2026, seeks to raise ticketed monuments from 144 to 500, while conservation stays with the Government.",
+   "sources": [
+    {
+     "t": "AMASR Act, 1958, as amended in 2010",
+     "u": ""
+    },
+    {
+     "t": "PIB on the heritage policy",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347434&reg=3&lang=1"
+    }
+   ],
+   "issue": "heritage-ppp",
+   "table": {
+    "head": [
+     "Sl. No.",
+     "Provision or body",
+     "Purpose",
+     "Nature"
+    ],
+    "rows": [
+     [
+      "1.",
+      "Article 49",
+      "Protection of monuments of national importance",
+      "Directive Principle"
+     ],
+     [
+      "2.",
+      "Article 51A(f)",
+      "Preserving the heritage of our composite culture",
+      "Fundamental Duty"
+     ],
+     [
+      "3.",
+      "National Monuments Authority",
+      "Advice on construction near protected monuments",
+      "Constitutional body"
+     ]
+    ]
+   },
+   "date": "2026-12-23"
+  },
+  {
+   "id": "article-253",
+   "subject": "Polity",
+   "format": "Two views",
+   "q": "",
+   "ask": "Based on the above, select the correct conclusion from the options given below:",
+   "options": [
+    "'X' is correct, since the Seventh Schedule is final on such matters.",
+    "The views of both 'X' and 'Y' are correct.",
+    "The view of only 'Y' is correct.",
+    "Neither view is correct, since agriculture is in the Concurrent List."
+   ],
+   "answer": 2,
+   "why": "Only 'Y' is correct. Agriculture is Entry 14 of the State List, so Parliament normally cannot make law on it, and the fourth option is wrong. But Article 253 begins with the words 'notwithstanding anything in the foregoing provisions' and allows law for the whole or any part of India to implement a treaty, agreement or convention. 'X' is wrong for other reasons too. Parliament can legislate on State subjects under Article 249, through a Rajya Sabha resolution in the national interest, under Article 250 during an emergency, and under Article 252 at the request of two or more States. Entry 33 of the Concurrent List covers trade in foodstuffs and was the Union's basis for the farm laws of 2020. Current link: the debate of December 2026 on moving agriculture to the Concurrent List, and the interim trade agreement with the United States. The Punchhi Commission wanted States to be more involved in treaties that touch State subjects.",
+   "sources": [
+    {
+     "t": "Constitution of India, Articles 249 to 253 and Seventh Schedule",
+     "u": ""
+    }
+   ],
+   "issue": "agri-concurrent",
+   "passage": "'X' told a seminar that Parliament can never make a law on agriculture, because it is a State subject under the Seventh Schedule. 'Y' replied that Parliament can do so to implement an international agreement. 'X' was not convinced.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "highway-situation",
+   "subject": "Public administration",
+   "format": "Case situation",
+   "q": "",
+   "ask": "Select the answer using the code given below:",
+   "options": [
+    "1 and 2 only",
+    "2 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "answer": 3,
+   "why": "Actions 1 and 3 are right. Ms. R holds a public trust. Her first duty is to keep the record truthful, so she should decline to certify and give her reasons in writing. Her second duty is safety, so barriers and signs cannot wait for the dispute to end. Action 2 is wrong because a private note does not cure a false public certificate, and it leaves road users at risk. The principles tested are integrity, accountability and public interest, and the correct channel is the competent authority, not silence and not a leak. Such situations appeared several times in the 2026 paper, so practise removing options that are dishonest, unsafe or reckless. Static link: under Article 19(5), limits on free movement must be reasonable. Current link: in NHAI v. Sugandha Sawhney (2026 INSC 1397) the Supreme Court held that full toll cannot be charged on an incomplete or badly maintained highway; it must be suspended or reduced until the road is fit.",
+   "sources": [
+    {
+     "t": "Bar and Bench on the toll judgment",
+     "u": "https://www.barandbench.com/news/litigation/excessive-toll-on-broken-roads-violates-right-of-movement-supreme-court-upholds-jk-hc-direction-to-reduce-toll-on-incomplete-nh"
+    },
+    {
+     "t": "The situation itself is fictional",
+     "u": ""
+    }
+   ],
+   "issue": "toll-fee",
+   "passage": "Ms. R is a project officer on a national highway. A stretch is due to open next week, but crash barriers are missing at two curves. She is asked to certify the work as complete so that toll collection can begin on time.",
+   "mid": "What amongst the following should Ms. R do now?",
+   "statements": [
+    "Decline to certify the work, giving her reasons in writing to the competent authority",
+    "Sign the certificate to protect revenue, and keep a private note of the defects",
+    "Put up temporary barriers and warning signs at the two curves without delay"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "id": "trade-terms",
+   "subject": "Economy",
+   "format": "Best description",
+   "q": "Which one of the following best describes a 'tariff-rate quota' in international trade?",
+   "ask": "",
+   "options": [
+    "A ban on imports once a fixed quantity has entered the country",
+    "A subsidy paid to exporters up to a fixed quantity",
+    "A minimum price below which imports are not allowed",
+    "A lower duty on imports up to a fixed quantity and a higher duty beyond it"
+   ],
+   "answer": 3,
+   "why": "The answer is (d). A tariff-rate quota has two steps. Imports up to a fixed quantity pay a lower duty, and anything above that quantity pays a higher duty. Trade does not stop at the limit, which is why option (a) is wrong. A complete limit on quantity would be a quantitative restriction. Option (b) describes an export subsidy, and option (c) describes a minimum import price. The tool is popular with governments because it opens a market a little while protecting home producers. Revise two linked rules. The most-favoured-nation rule in Article I of the General Agreement on Tariffs and Trade means equal treatment among trading partners. National treatment in Article III means equal treatment of imported and domestic goods inside the market. Article XXIV allows free trade areas on conditions. Current link: the interim agreement between India and the United States, announced in December 2026, uses such quotas for some goods and leaves dairy and cereals protected.",
+   "sources": [
+    {
+     "t": "GATT 1994, Articles I, III and XXIV",
+     "u": ""
+    },
+    {
+     "t": "PIB on the interim agreement",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349658&reg=3&lang=1"
+    }
+   ],
+   "issue": "india-us-trade",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "anti-doping-bodies",
+   "subject": "International relations",
+   "format": "Identify",
+   "q": "Identify the organisation on the basis of the following information:",
+   "ask": "Select the answer from the following:",
+   "options": [
+    "International Olympic Committee",
+    "World Anti-Doping Agency",
+    "Court of Arbitration for Sport",
+    "United Nations Educational, Scientific and Cultural Organization"
+   ],
+   "answer": 1,
+   "why": "The answer is the World Anti-Doping Agency. It is an independent international foundation set up in 1999, with its headquarters in Montreal, and it is funded jointly by governments and the sports movement. It is not a United Nations body, which is the point most often tested. The International Olympic Committee and the Court of Arbitration for Sport are both based in Lausanne, Switzerland, so the city alone removes two options. UNESCO is based in Paris. Its link with this subject is the International Convention against Doping in Sport, adopted in 2005, through which governments support the World Anti-Doping Code. India is a party to that convention. At home, the National Anti-Doping Act of 2022 gave the National Anti-Doping Agency a statutory basis, with a national board to oversee it. Current link: the National Anti-Doping (Amendment) Bill, 2026 is listed for the Winter Session and seeks to add penal provisions and to follow the revised Code of 2027.",
+   "sources": [
+    {
+     "t": "National Anti-Doping Act, 2022; UNESCO Convention, 2005",
+     "u": ""
+    },
+    {
+     "t": "PRS session alert",
+     "u": "https://prsindia.org/sessiontrack/winter-session-2026/session-alert"
+    }
+   ],
+   "issue": "anti-doping",
+   "statements": [
+    "It was set up in 1999.",
+    "Its headquarters is in Montreal, Canada.",
+    "It is funded by governments and the sports movement.",
+    "It publishes a Code that sets common rules for sports bodies."
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "id": "poona-pact",
+   "subject": "History",
+   "format": "Statements with code",
+   "q": "Which of the following statements about the Communal Award and the Poona Pact of 1932 is/are correct?",
+   "ask": "Select the answer using the code given below:",
+   "options": [
+    "1 and 2 only",
+    "2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": 2,
+   "why": "Statements 1 and 3 are correct. British Prime Minister Ramsay MacDonald announced the Communal Award on 16 August 1932. It extended separate electorates and gave the Depressed Classes 71 special seats in the provincial legislatures. Gandhi, then in Yerwada jail, began a fast against separate electorates for them. The Poona Pact of 24 September 1932 followed talks with Dr Ambedkar. It gave up separate electorates in favour of joint electorates with reserved seats, so statement 2 is wrong. In return the number of reserved seats rose to about 148; some accounts say 147. This is the origin of the reserved seat with a common electorate that the Constitution later adopted in Articles 330 and 332. Keep three dates in order: separate electorates for Muslims in 1909, their extension in 1919, and the Award in 1932. Current link: the 107th Amendment Act, 2026 also uses reserved seats, not separate electorates, for women, including women of the Scheduled Castes and Scheduled Tribes.",
+   "sources": [
+    {
+     "t": "Poona Pact, summary",
+     "u": "https://en.wikipedia.org/wiki/Poona_Pact"
+    },
+    {
+     "t": "PIB on the 107th Amendment",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348833&reg=3&lang=1"
+    }
+   ],
+   "issue": "delimitation-107",
+   "statements": [
+    "The Communal Award was announced by the British Prime Minister Ramsay MacDonald.",
+    "The Poona Pact gave the Depressed Classes separate electorates.",
+    "The Poona Pact raised the number of seats reserved for them in provincial legislatures."
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "id": "sculpture-schools",
+   "subject": "Art and culture",
+   "format": "Match the lists",
+   "q": "Match List I with List II and select the answer using the code given below the Lists:",
+   "ask": "",
+   "options": [
+    "A-1, B-2, C-3",
+    "A-2, B-3, C-1",
+    "A-3, B-1, C-2",
+    "A-2, B-1, C-3"
+   ],
+   "answer": 1,
+   "why": "The correct match is A-2, B-3, C-1. The Gandhara school worked mainly in grey schist, and later in stucco, in the north-west of the subcontinent. It is known for wavy hair, heavy folds of drapery and a clear Graeco-Roman influence. The Mathura school used spotted red sandstone from quarries near Sikri. Its figures are fuller and more Indian in feeling, and it made images for Buddhism, Jainism and Hinduism. The Amaravati school, in the lower Krishna valley, carved a white limestone that is often called marble, with crowded and lively narrative scenes. Its influence travelled to Sri Lanka and South-East Asia. Learn each school through four heads: place, stone, patron and style. Most questions change only one of these. The 2026 paper asked about Amaravati directly, so this area remains important. Current link: the heritage policy of December 2026 allows interpretation centres and museums at protected monuments, where such regional schools can be explained to visitors in simple language.",
+   "sources": [
+    {
+     "t": "Ancient Indian art, NCERT Class XI, An Introduction to Indian Art",
+     "u": ""
+    },
+    {
+     "t": "PIB on the heritage policy",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347434&reg=3&lang=1"
+    }
+   ],
+   "issue": "heritage-ppp",
+   "lists": {
+    "ha": "List I (School)",
+    "hb": "List II (Main stone)",
+    "a": [
+     "Gandhara",
+     "Mathura",
+     "Amaravati"
+    ],
+    "b": [
+     "White limestone",
+     "Grey schist",
+     "Spotted red sandstone"
+    ]
+   },
+   "date": "2026-12-23"
+  },
+  {
+   "id": "nisar",
+   "subject": "Science and technology",
+   "format": "Statements with code",
+   "q": "Which of the following statements with regard to the NISAR satellite is/are correct?",
+   "ask": "Select the answer using the code given below:",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": 1,
+   "why": "Statements 1 and 2 are correct. NISAR stands for the NASA-ISRO Synthetic Aperture Radar mission. It was launched on 30 July 2025 from Sriharikota on GSLV-F16. It is the first Earth observation satellite to carry radars of two frequencies on one platform: an L-band radar from NASA and an S-band radar from ISRO. Radar sends out its own signal, so it does not depend on sunlight and can see through cloud. Statement 3 is wrong. The satellite is in a sun-synchronous polar orbit at about 747 kilometres and returns to each place every 12 days. A geostationary satellite stays above one point on the Equator at about 36,000 kilometres and suits weather watch and communication. NISAR helps to track land movement, glaciers, forests, wetlands and soil moisture. Current link: the expert committee on the Aravallis has asked for fresh scientific mapping, including high-resolution terrain mapping and LiDAR surveys. Satellite radar can support such work by showing changes in land over time.",
+   "sources": [
+    {
+     "t": "ISRO, NISAR mission page",
+     "u": "https://www.isro.gov.in/Mission_GSLVF16_NISAR_Home.html"
+    },
+    {
+     "t": "PIB, Department of Space",
+     "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=2150367"
+    }
+   ],
+   "issue": "aravalli",
+   "statements": [
+    "It carries radars working in both the L-band and the S-band.",
+    "It can take images at night and through clouds.",
+    "It is placed in a geostationary orbit."
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "id": "el-nino",
+   "subject": "Geography",
+   "format": "Not correct",
+   "q": "Which of the following statements about climate patterns is/are not correct?",
+   "ask": "Select the answer using the code given below:",
+   "options": [
+    "1 only",
+    "1 and 2",
+    "2 and 3",
+    "3 only"
+   ],
+   "answer": 3,
+   "why": "Only statement 3 is not correct, so the answer is (d). El Niño is the unusual warming of surface water in the central and eastern tropical Pacific. It tends to weaken the trade winds and is often linked with a weaker monsoon in India. But the link is a tendency and not a rule. In 1997, a year of very strong El Niño, India's monsoon rainfall was close to normal. One reason was a positive Indian Ocean Dipole, in which the western Indian Ocean becomes warmer than the eastern part and can support rainfall over India. La Niña is the opposite, cool phase in the Pacific and often goes with good monsoon rain. Words such as 'always' and 'every' should make you careful, though they are not always wrong. Current link: food inflation reached 9.04 per cent in November 2026, and agriculture was reported to have been hurt by adverse weather, which shows how climate shocks enter household budgets.",
+   "sources": [
+    {
+     "t": "Fundamentals of physical geography, NCERT Class XI",
+     "u": ""
+    },
+    {
+     "t": "MoSPI CPI release, November 2026",
+     "u": "https://mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf"
+    }
+   ],
+   "issue": "rbi-food-inflation",
+   "statements": [
+    "El Niño is linked with unusual warming of the central and eastern tropical Pacific Ocean.",
+    "In a positive Indian Ocean Dipole, the western Indian Ocean is warmer than the eastern part.",
+    "Every El Niño year brings a drought in India."
+   ],
+   "date": "2026-12-23"
+  }
+ ],
+ "mains": [
+  {
+   "id": "aravalli-10",
+   "paper": "GS1",
+   "topic": "Geography",
+   "marks": 10,
+   "words": 150,
+   "q": "(a) Explain the physical and ecological significance of the Aravalli range. (b) Why is it vulnerable today, and how can it be protected?",
+   "case": null,
+   "parts": [
+    {
+     "h": "(a) Physical and ecological significance",
+     "points": [
+      {
+       "b": "Ancient fold mountains",
+       "t": "Among the oldest fold ranges in the world. Long erosion has left low, broken ridges, so height is a poor measure of value."
+      },
+      {
+       "b": "Barrier to the desert",
+       "t": "The ridges slow the eastward movement of sand and dry winds from the Thar towards Haryana, Delhi and the Ganga plain."
+      },
+      {
+       "b": "Climate control",
+       "t": "The range lies nearly parallel to the Arabian Sea branch of the monsoon, so it causes little uplift. This partly explains the dryness of western Rajasthan."
+      },
+      {
+       "b": "Drainage divide",
+       "t": "The Luni and Sabarmati drain towards the Arabian Sea. The Banas joins the Chambal and the Ganga system."
+      },
+      {
+       "b": "Groundwater recharge",
+       "t": "Cracked quartzite and valley sands store rain and feed wells in water-stressed districts of Haryana and Rajasthan."
+      },
+      {
+       "b": "Mineral base",
+       "t": "Khetri copper, Zawar lead and zinc, and Makrana marble have supported industry and crafts for centuries."
+      },
+      {
+       "b": "Living corridor",
+       "t": "Forests and scrub connect wildlife areas such as Sariska and Kumbhalgarh, and shelter leopards close to Delhi."
+      }
+     ]
+    },
+    {
+     "h": "(b) Vulnerability and protection",
+     "points": [
+      {
+       "b": "Narrow definition",
+       "t": "The 2026 expert panel found that a 100-metre test would leave out 14,148 landforms, or 94.4% of the total."
+      },
+      {
+       "b": "Mining pressure",
+       "t": "In 2018 a Supreme Court panel reported that 31 of 128 hills sampled in Rajasthan's Aravallis had vanished."
+      },
+      {
+       "b": "Urban spread",
+       "t": "In M.C. Mehta (2018, Kant Enclave) the Court ordered demolition of construction on protected Aravalli land in Faridabad."
+      },
+      {
+       "b": "Map by function",
+       "t": "Use slope, geology, recharge and wildlife links on a public map, in place of height alone."
+      },
+      {
+       "b": "Apply settled law",
+       "t": "Godavarman (1996) reads 'forest' by its dictionary meaning; Vellore (1996) supplies the precautionary principle."
+      },
+      {
+       "b": "Restore the land",
+       "t": "The Aravalli Green Wall, launched in March 2023, aims to green a 5 km buffer in four States, starting with 75 water bodies."
+      },
+      {
+       "b": "Share the gain",
+       "t": "Hiware Bazar's water budgeting shows that villages protect a watershed when they manage and benefit from it."
+      }
+     ]
+    }
+   ],
+   "approach": [
+    "Define the range in one line and give its extent from Gujarat to Delhi.",
+    "Part (a): move from landform to climate, water, minerals and life.",
+    "Part (b): pair each threat with a remedy.",
+    "Draw a small map marking the range, the Thar, Luni and Banas."
+   ],
+   "intro": "The Aravallis run from Gujarat through Rajasthan and Haryana to Delhi. Their value lies less in their height than in the work they do for climate, water and wildlife.",
+   "close": "The range should be protected for what it does and not for how tall it stands. A public, scientific map followed by restoration with local communities offers both certainty and conservation.",
+   "sources": [
+    {
+     "t": "Down To Earth on the 2026 panel report",
+     "u": "https://www.downtoearth.org.in/forests/100-metre-rule-would-exclude-over-94-per-cent-of-aravalli-landforms-from-definition-of-hills"
+    },
+    {
+     "t": "PIB on the Aravalli Green Wall",
+     "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=1910745"
+    },
+    {
+     "t": "M.C. Mehta v. Union of India (Kant Enclave), Supreme Court, 2018",
+     "u": ""
+    }
+   ],
+   "issue": "aravalli",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "women-work-15",
+   "paper": "GS1",
+   "topic": "Indian society",
+   "marks": 15,
+   "words": 250,
+   "q": "(a) Account for the recent rise in women's labour force participation in India. (b) Does higher participation mean empowerment? Suggest measures.",
+   "case": null,
+   "parts": [
+    {
+     "h": "(a) Reasons for the rise",
+     "points": [
+      {
+       "b": "A real upward trend",
+       "t": "The Economic Survey 2025-26 records a rise from 23.3% in 2017-18 to 41.7% in 2023-24 on usual status."
+      },
+      {
+       "b": "Rural lead",
+       "t": "In November 2026 the monthly rate was 36.1%: rural women 40.8%, urban women 26.4%."
+      },
+      {
+       "b": "Smaller families",
+       "t": "Fertility fell to 2.0 children per woman in NFHS-5 (2019-21) and 1.9 in the 2024 sample registration data, freeing years for paid work."
+      },
+      {
+       "b": "More schooling",
+       "t": "Education raises aspirations. Claudia Goldin's U-shaped curve suggests that participation recovers as education and services expand."
+      },
+      {
+       "b": "Time saved at home",
+       "t": "Piped water and cooking gas reduce drudgery. Daily unpaid domestic work by women of 15 to 59 fell from 315 to 305 minutes between 2019 and 2024."
+      },
+      {
+       "b": "Group finance",
+       "t": "Self-help groups provide credit and confidence. Kudumbashree alone links 48.08 lakh women in Kerala."
+      },
+      {
+       "b": "Changing farms",
+       "t": "As men move to towns, women take over farm and livestock work, often called the feminisation of agriculture."
+      },
+      {
+       "b": "Access and identity",
+       "t": "Bank accounts and digital payment make small earnings visible. Women are 54% of e-Shram registrations."
+      },
+      {
+       "b": "Better counting",
+       "t": "Surveys now probe unpaid and part-time work more carefully, so part of the rise is improved measurement."
+      }
+     ]
+    },
+    {
+     "h": "(b) Limits and measures",
+     "points": [
+      {
+       "b": "Type of work",
+       "t": "The Survey shows most rural women as own-account workers or household helpers; only about one in ten has a regular wage job."
+      },
+      {
+       "b": "Double burden",
+       "t": "Women of 15 to 59 who give care spend 140 minutes a day on it, against 74 minutes for men (Time Use Survey 2024)."
+      },
+      {
+       "b": "Urban gap",
+       "t": "Urban female unemployment was 8.2% in November 2026, more than twice the rural 3.6%."
+      },
+      {
+       "b": "Control of income",
+       "t": "Work empowers only when a woman decides how her earnings are used. Kudumbashree joins credit with a role in local government."
+      },
+      {
+       "b": "Safety at work",
+       "t": "Vishaka (1997) led to the law of 2013. Internal committees must function in small firms as well as large ones."
+      },
+      {
+       "b": "Childcare",
+       "t": "The Maternity Benefit law of 2017 requires creches in units with 50 or more employees. Extend shared creches to informal clusters."
+      },
+      {
+       "b": "Equal opportunity",
+       "t": "In Babita Puniya (2020) the Supreme Court rejected stereotypes and opened permanent commission to women officers."
+      },
+      {
+       "b": "Equal pay",
+       "t": "Since September 2026 Iceland asks employers with 50 or more staff to report pay data every three years and correct unexplained gaps."
+      },
+      {
+       "b": "Safe mobility",
+       "t": "Street lighting, reliable buses and hostels widen the area in which a woman can accept work."
+      }
+     ]
+    }
+   ],
+   "approach": [
+    "Open with one figure for the rise and one for the rural and urban gap.",
+    "Part (a): group reasons under social, economic and statistical heads.",
+    "Part (b): answer 'does it mean empowerment' directly, then give measures.",
+    "Do not mix usual status and weekly status figures."
+   ],
+   "intro": "Female participation in the labour force reached 36.1% in November 2026, a one-year high. The rise is welcome, but its meaning depends on the kind of work women are finding.",
+   "close": "Participation opens the door; quality, pay and control over income decide whether women walk through it. The next step is to count good jobs, not only workers.",
+   "sources": [
+    {
+     "t": "PIB press note on PLFS, November 2026",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349810&reg=3&lang=1"
+    },
+    {
+     "t": "PIB on the Economic Survey 2025-26",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219940&reg=3&lang=1"
+    },
+    {
+     "t": "PIB on the Time Use Survey 2024",
+     "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=2106113"
+    },
+    {
+     "t": "Kudumbashree Mission",
+     "u": "https://www.kudumbashree.org/pages/292"
+    }
+   ],
+   "issue": "women-work",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "eci-10",
+   "paper": "GS2",
+   "topic": "Polity",
+   "marks": 10,
+   "words": 150,
+   "q": "(a) Why does the method of appointing Election Commissioners matter? (b) Suggest reforms to strengthen the Commission's independence.",
+   "case": null,
+   "parts": [
+    {
+     "h": "(a) Why the method matters",
+     "points": [
+      {
+       "b": "Constitutional role",
+       "t": "Article 324 gives the Commission superintendence, direction and control of elections to Parliament, States and the offices of President and Vice-President."
+      },
+      {
+       "b": "Basic structure",
+       "t": "Indira Gandhi v. Raj Narain (1975) treated free and fair elections as essential to democracy."
+      },
+      {
+       "b": "Gap in the text",
+       "t": "Article 324(2) leaves appointments to a law of Parliament. No such law existed until 2023."
+      },
+      {
+       "b": "Judicial stop-gap",
+       "t": "Anoop Baranwal (2023) created a panel of the Prime Minister, Leader of Opposition and Chief Justice until Parliament acted."
+      },
+      {
+       "b": "Executive majority",
+       "t": "The 2023 Act replaced the Chief Justice with a Union Minister, giving the executive two votes out of three."
+      },
+      {
+       "b": "Unequal security",
+       "t": "Under Article 324(5) only the Chief Election Commissioner has the removal protection of a Supreme Court judge."
+      },
+      {
+       "b": "Scale of trust",
+       "t": "About 97 crore electors were registered for the 2024 general election. Losers accept results only if the umpire is trusted."
+      }
+     ]
+    },
+    {
+     "h": "(b) Reforms",
+     "points": [
+      {
+       "b": "Neutral third member",
+       "t": "The Goswami Committee (1990) and the 255th Law Commission Report (2015) favoured broad-based selection including the Chief Justice."
+      },
+      {
+       "b": "Consensus and reasons",
+       "t": "Require unanimity where possible, with written and published reasons when a member dissents."
+      },
+      {
+       "b": "Open shortlist",
+       "t": "Publish criteria and the shortlist a few days ahead, so that the opposition can respond meaningfully."
+      },
+      {
+       "b": "Equal removal protection",
+       "t": "Extend the Chief Election Commissioner's security to all commissioners, as the 255th Report advised."
+      },
+      {
+       "b": "Own secretariat",
+       "t": "An independent secretariat, like that of Parliament, reduces dependence on staff lent by the government."
+      },
+      {
+       "b": "Post-retirement limits",
+       "t": "A cooling-off period before any government appointment removes the appearance of reward."
+      },
+      {
+       "b": "Learn from others",
+       "t": "In South Africa an all-party committee of the Assembly nominates and a majority of the Assembly approves."
+      }
+     ]
+    }
+   ],
+   "approach": [
+    "Quote Article 324 at the start.",
+    "Part (a): show the chain from text to vacuum, judgment, law and present challenge.",
+    "Part (b): give reforms on entry, tenure, resources and exit.",
+    "State clearly that the 2023 law is under challenge and has not been struck down."
+   ],
+   "intro": "The Election Commission is the umpire of Indian democracy. A Constitution Bench will hear the challenge to the 2023 appointment law in January 2027, which makes the question timely.",
+   "close": "Independence needs safe entry, safe tenure and a clean exit. A selection process that all sides accept will do more for trust than any single member of the panel.",
+   "sources": [
+    {
+     "t": "Constitution of India, Article 324",
+     "u": ""
+    },
+    {
+     "t": "The Week on the reference",
+     "u": "https://www.theweek.in/news/india/2026/09/23/supreme-court-refers-cec-appointment-law-to-constitution-bench-after-1-1-split-justice-datta-flags-concerns-over-executive-dominance.html"
+    },
+    {
+     "t": "Law Commission of India, 255th Report, 2015",
+     "u": ""
+    }
+   ],
+   "issue": "cec-appointments",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "delimitation-15",
+   "paper": "GS2",
+   "topic": "Polity",
+   "marks": 15,
+   "words": 250,
+   "q": "(a) How does the 107th Constitutional Amendment seek to balance federal interests with women's representation? (b) Examine its costs for political equality and suggest a way forward.",
+   "case": null,
+   "parts": [
+    {
+     "h": "(a) Federal balance and women's representation",
+     "points": [
+      {
+       "b": "Uniform increase",
+       "t": "Every State and Union Territory gets 50% more Lok Sabha seats. The House would grow from 543 to about 824 members."
+      },
+      {
+       "b": "Shares held steady",
+       "t": "Relative shares stay linked to the 1971 Census until 2051, continuing the freeze of the 42nd and 84th Amendments."
+      },
+      {
+       "b": "No penalty for success",
+       "t": "PRS estimates that Tamil Nadu gets 59 seats instead of 43, and Kerala 30 instead of 21, compared with 2027 population."
+      },
+      {
+       "b": "Consent of States",
+       "t": "Ratification by at least half the State legislatures under Article 368(2) gave States a formal voice."
+      },
+      {
+       "b": "Earlier reservation",
+       "t": "One-third of seats for women will follow the first delimitation, without waiting for the census of 2027."
+      },
+      {
+       "b": "Women of weaker sections",
+       "t": "The quota also covers seats reserved for Scheduled Castes and Scheduled Tribes, so the benefit is not limited to one group."
+      },
+      {
+       "b": "Independent body",
+       "t": "The Commission is led by a serving or former Supreme Court judge and includes the State Election Commissioner."
+      },
+      {
+       "b": "Local voice",
+       "t": "Five MLAs and five MPs from each State join as associate members without a vote, and public sittings are required."
+      },
+      {
+       "b": "Comparative support",
+       "t": "The European Parliament openly accepts degressive proportionality. Rwanda's quota of 30% led to over 60% women in its lower house."
+      }
+     ]
+    },
+    {
+     "h": "(b) Costs and way forward",
+     "points": [
+      {
+       "b": "Unequal votes",
+       "t": "Dr Ambedkar spoke of one vote, one value. The freeze suspends that principle for another 25 years."
+      },
+      {
+       "b": "Large States lose",
+       "t": "Uttar Pradesh gets 120 seats against 137 on projected population; Bihar gets 60 against 75."
+      },
+      {
+       "b": "Uneven representation",
+       "t": "PRS puts Tamil Nadu at 32% above and Bihar at 22% below the national average of seats per person."
+      },
+      {
+       "b": "Weaker Rajya Sabha",
+       "t": "Its strength is unchanged, so its weight falls in joint sittings under Article 108 and in presidential elections."
+      },
+      {
+       "b": "Larger ministries",
+       "t": "The 15% ceiling in Article 75 now permits about 123 ministers, up from 81."
+      },
+      {
+       "b": "Less time to speak",
+       "t": "More members share the same sitting days. Parliament needs more sittings and stronger committees."
+      },
+      {
+       "b": "Technical conflict",
+       "t": "Rajasthan's Assembly would have 300 seats and its Lok Sabha share 38, though one must be a multiple of the other."
+      },
+      {
+       "b": "Review with restraint",
+       "t": "Kishorchandra Rathod (2024) allows courts to correct manifestly arbitrary delimitation orders despite Article 329."
+      },
+      {
+       "b": "Way forward",
+       "t": "Strengthen the Rajya Sabha, use the Inter-State Council urged by Sarkaria, weigh population in transfers, and publish a path to 2051."
+      }
+     ]
+    }
+   ],
+   "approach": [
+    "Introduce the Act with its date of assent, 12 December 2026.",
+    "Part (a): treat federal balance and women's representation together.",
+    "Part (b): use two or three PRS figures and not a long list.",
+    "Keep a balanced tone: name the value chosen and the value given up."
+   ],
+   "intro": "The 107th Amendment Act, 2026 enlarges the Lok Sabha by half, holds inter-State shares until 2051 and brings forward one-third reservation for women. It settles one conflict by postponing another.",
+   "close": "The Act chooses federal peace over strict arithmetic. That choice is defensible as a bridge, provided the years to 2051 are used to rebuild political equality by agreement.",
+   "sources": [
+    {
+     "t": "PRS, 132nd Amendment Bill",
+     "u": "https://prsindia.org/billtrack/the-constitution-132nd-amendment-bill-2026"
+    },
+    {
+     "t": "PIB explainer on the three Acts",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348833&reg=3&lang=1"
+    },
+    {
+     "t": "Kishorchandra Chhanganlal Rathod v. Union of India, Supreme Court, 2024",
+     "u": ""
+    }
+   ],
+   "issue": "delimitation-107",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "food-inflation-10",
+   "paper": "GS3",
+   "topic": "Economy",
+   "marks": 10,
+   "words": 150,
+   "q": "(a) Why is monetary policy a limited tool against food inflation? (b) What supply-side steps can make food prices stable?",
+   "case": null,
+   "parts": [
+    {
+     "h": "(a) Limits of monetary policy",
+     "points": [
+      {
+       "b": "Source of the problem",
+       "t": "In November 2026 food inflation was 9.04% while headline inflation was 6.17%. The shock came mainly from food."
+      },
+      {
+       "b": "Rates do not grow crops",
+       "t": "A repo rate of 6% affects borrowing and demand, not rainfall, pests or storage losses."
+      },
+      {
+       "b": "Low response of demand",
+       "t": "Families cut other spending before food, so dearer credit does little to reduce demand for vegetables."
+      },
+      {
+       "b": "Time lag",
+       "t": "Rate changes work through the economy over several quarters, while vegetable prices can turn in weeks."
+      },
+      {
+       "b": "Cost to growth",
+       "t": "Dearer credit reaches small firms and home buyers. The primary sector grew only 1.2% in July to September 2026."
+      },
+      {
+       "b": "Weak link to farmers",
+       "t": "An RBI working paper (2024) put the farmer's share of the consumer's rupee at 33% for tomato, 36% for onion and 37% for potato."
+      },
+      {
+       "b": "Why it still matters",
+       "t": "The Urjit Patel Committee (2014) chose headline inflation as the target because food prices shape expectations and wages."
+      }
+     ]
+    },
+    {
+     "h": "(b) Supply-side steps",
+     "points": [
+      {
+       "b": "Storage near farms",
+       "t": "Cold stores and ventilated onion sheds spread arrivals over months and cut distress sales."
+      },
+      {
+       "b": "Processing",
+       "t": "Operation Greens, begun for tomato, onion and potato, links producer groups with processors to absorb gluts."
+      },
+      {
+       "b": "Timely buffers",
+       "t": "Release onion and pulse buffers under the Price Stabilisation Fund at the first signs of a rise."
+      },
+      {
+       "b": "Wider markets",
+       "t": "e-NAM, started in 2016, can link mandis if grading, transport and dispute settlement also improve."
+      },
+      {
+       "b": "Producer organisations",
+       "t": "Amul's cooperative chain shows how collective ownership raises the producer's share and steadies supply."
+      },
+      {
+       "b": "Predictable trade policy",
+       "t": "Sudden export bans hurt growers and discourage planting. Announce rules before sowing."
+      },
+      {
+       "b": "Climate-ready farming",
+       "t": "The Dalwai Committee stressed risk management. Heat-tolerant seed, micro-irrigation and forecasts reduce shocks."
+      }
+     ]
+    }
+   ],
+   "approach": [
+    "Open with the latest figures and the source.",
+    "Part (a): six limits and one reason the RBI must still act.",
+    "Part (b): follow the crop from field to market.",
+    "A small flow chart from farm to consumer can replace two points."
+   ],
+   "intro": "Retail inflation crossed the RBI's upper limit of 6% in October and November 2026, led by food. This tests a framework built mainly to manage demand.",
+   "close": "Monetary policy can prevent a food shock from spreading, but only better supply can prevent the shock. Price stability needs the RBI and the farm economy to work together.",
+   "sources": [
+    {
+     "t": "MoSPI CPI release, November 2026",
+     "u": "https://mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf"
+    },
+    {
+     "t": "RBI Working Paper 08/2024 on vegetable prices",
+     "u": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=58813"
+    },
+    {
+     "t": "MoSPI GDP press note, Q2 2026-27",
+     "u": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1796034726977_7aa38d5e-44ef-4eda-9a1c-43e6f4666502_Press_Note_on_GDP_Estimates_for_Q2_2026-27.pdf"
+    }
+   ],
+   "issue": "rbi-food-inflation",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "adaptation-15",
+   "paper": "GS3",
+   "topic": "Environment",
+   "marks": 15,
+   "words": 250,
+   "q": "(a) Why does climate adaptation receive less finance than it needs? (b) How can India strengthen adaptation with or without external finance?",
+   "case": null,
+   "parts": [
+    {
+     "h": "(a) Why adaptation is underfunded",
+     "points": [
+      {
+       "b": "Size of the gap",
+       "t": "UNEP (2026) estimates needs of about $305 billion a year by 2035. Public international flows were only $28.2 to 31.7 billion in 2024."
+      },
+      {
+       "b": "Weak targets",
+       "t": "Even tripling the present flows would meet only 20 to 29% of the need, according to the same report."
+      },
+      {
+       "b": "Failed consensus",
+       "t": "COP31 in Antalya (November 2026) ended without a cover decision, and a floor of $120 billion a year was dropped."
+      },
+      {
+       "b": "No agreed baseline",
+       "t": "The aim of tripling adaptation finance has no agreed starting point, so progress can be claimed but not tested."
+      },
+      {
+       "b": "Little private return",
+       "t": "A solar plant earns income; a sea wall prevents loss. Investors prefer the first."
+      },
+      {
+       "b": "Local benefits",
+       "t": "Mitigation helps the whole world, while adaptation mostly helps one place, so donors feel less urgency."
+      },
+      {
+       "b": "Loans over grants",
+       "t": "Finance that comes as debt adds to the burden of countries already hit by disasters."
+      },
+      {
+       "b": "Hard to measure",
+       "t": "Tonnes of carbon can be counted. Lives not lost are harder to show in a report."
+      },
+      {
+       "b": "Dispute over duty",
+       "t": "Article 9 of the Paris Agreement places the duty on developed countries, which want a wider group of donors."
+      }
+     ]
+    },
+    {
+     "h": "(b) What India can do",
+     "points": [
+      {
+       "b": "Treat it as a right",
+       "t": "In M.K. Ranjitsinh (2024) the Supreme Court recognised a right against the adverse effects of climate change."
+      },
+      {
+       "b": "Heat action plans",
+       "t": "A study linked Ahmedabad's 2013 plan with about 1,190 fewer deaths a year (95% range 162 to 2,218). Fund and copy it."
+      },
+      {
+       "b": "Early warning",
+       "t": "Odisha moved over 1.2 million people before Cyclone Fani (2019), a clear gain over the 1999 super cyclone."
+      },
+      {
+       "b": "Water at village level",
+       "t": "Hiware Bazar budgets water before sowing. Such watershed work is low-cost adaptation."
+      },
+      {
+       "b": "Natural barriers",
+       "t": "MISHTI, announced in 2023, supports mangroves that protect coasts and livelihoods together."
+      },
+      {
+       "b": "Resilient infrastructure",
+       "t": "The India-led Coalition for Disaster Resilient Infrastructure (2019) can set standards for roads, power and telecom."
+      },
+      {
+       "b": "Domestic finance",
+       "t": "Sovereign green bonds, first issued in January 2023, can include a clear share for adaptation."
+      },
+      {
+       "b": "Legal framework",
+       "t": "The UK's Climate Change Act (2008), though now politically contested, uses five-year budgets and an independent committee."
+      },
+      {
+       "b": "Diplomacy with proof",
+       "t": "Press Article 9 claims through the developing-country group while showing bankable district projects at home."
+      }
+     ]
+    }
+   ],
+   "approach": [
+    "Define adaptation in one line and separate it from mitigation.",
+    "Part (a): group reasons as market, measurement and politics.",
+    "Part (b): give Indian examples with evidence.",
+    "Mention the uncertainty range when you quote the Ahmedabad study."
+   ],
+   "intro": "Adaptation means adjusting to climate harm that can no longer be avoided. It protects the poor first, yet it remains the weakest part of climate finance.",
+   "close": "India should claim finance as a matter of justice and prepare as a matter of duty. Every rupee spent early on warning, water and shade saves lives without waiting for the next summit.",
+   "sources": [
+    {
+     "t": "UNEP, Adaptation Gap Report 2026",
+     "u": "https://www.unep.org/en/news-and-stories/press-release/world-heads-overshoot-15degc-adaptation-too-slow"
+    },
+    {
+     "t": "Ahmedabad heat plan evaluation, 2018",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6236972"
+    },
+    {
+     "t": "The Federal on COP31",
+     "u": "https://thefederal.com/category/business/cop31-climate-summit-ends-in-deadlock-what-the-antalya-fallout-means-for-india-263930"
+    }
+   ],
+   "issue": "cop31",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "integrity-10",
+   "paper": "GS4",
+   "topic": "Ethics theory",
+   "marks": 10,
+   "words": 150,
+   "q": "\"Law fixes the minimum we must do; integrity decides what we do beyond it.\" (a) Distinguish integrity from legal compliance. (b) How can public institutions build integrity?",
+   "case": null,
+   "parts": [
+    {
+     "h": "(a) Integrity and compliance",
+     "points": [
+      {
+       "b": "Source",
+       "t": "Compliance comes from an outside rule. Integrity comes from values a person has accepted as their own."
+      },
+      {
+       "b": "When no one watches",
+       "t": "A compliant officer avoids being caught; an officer with integrity acts the same way without inspection."
+      },
+      {
+       "b": "Range",
+       "t": "Law cannot foresee every case. Integrity guides conduct where the rule is silent or unclear."
+      },
+      {
+       "b": "Consistency",
+       "t": "Integrity joins thought, word and action. A person may obey one rule and still misuse another."
+      },
+      {
+       "b": "Moral motive",
+       "t": "Kant valued action done from duty. An act done only from fear of penalty has less moral worth."
+      },
+      {
+       "b": "Courage under cost",
+       "t": "Satyendra Dubey, an engineer on the Golden Quadrilateral, reported corruption in 2003 and was killed that year."
+      },
+      {
+       "b": "Mutual need",
+       "t": "Law without integrity becomes a search for loopholes. Integrity without law depends too much on individuals."
+      }
+     ]
+    },
+    {
+     "h": "(b) Building integrity in institutions",
+     "points": [
+      {
+       "b": "Clear values",
+       "t": "Nolan's seven principles (1995) name selflessness, integrity, objectivity, accountability, openness, honesty and leadership."
+      },
+      {
+       "b": "Code of ethics",
+       "t": "The Second ARC's report Ethics in Governance (2007) supports codes of ethics along with rules of conduct."
+      },
+      {
+       "b": "Protect reporters",
+       "t": "The Whistle Blowers Protection Act was passed in 2014, but it has not been brought into force. Commence and strengthen it."
+      },
+      {
+       "b": "Open records",
+       "t": "The RTI Act, 2005 and the electoral bonds judgment (2024) rest on the idea that openness prevents wrongdoing."
+      },
+      {
+       "b": "Public audit",
+       "t": "Meghalaya's law of 2017 made social audit a regular part of public programmes."
+      },
+      {
+       "b": "Lead by example",
+       "t": "Armstrong Pame's People's Road in Manipur shows that honest leadership can draw public trust and resources."
+      },
+      {
+       "b": "Train and reward",
+       "t": "Mission Karmayogi (2020) can use real dilemmas in training, and postings should reward integrity."
+      }
+     ]
+    }
+   ],
+   "approach": [
+    "Explain the quotation in one sentence.",
+    "Part (a): use short contrasts and one real example.",
+    "Part (b): move from values to systems and then people.",
+    "Name an ethical thinker only if you apply the idea."
+   ],
+   "intro": "Law tells a public servant what is punishable. Integrity asks what is right, even when the wrong choice is safe and legal.",
+   "close": "Rules can make dishonesty risky; only character makes honesty normal. Good institutions protect the honest until honesty becomes the habit of the office.",
+   "sources": [
+    {
+     "t": "The Seven Principles of Public Life, United Kingdom",
+     "u": "https://www.gov.uk/government/publications/the-7-principles-of-public-life"
+    },
+    {
+     "t": "Second Administrative Reforms Commission, Fourth Report, 2007",
+     "u": ""
+    },
+    {
+     "t": "Satyendra Dubey, summary of the record",
+     "u": "https://en.wikipedia.org/wiki/Satyendra_Dubey"
+    }
+   ],
+   "issue": "anti-doping",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "highway-case-20",
+   "paper": "GS4",
+   "topic": "Case study",
+   "marks": 20,
+   "words": 250,
+   "q": "(a) Identify the ethical issues in the case. (b) Evaluate the options available to Meera. (c) What should she do, and what reforms would prevent such a situation?",
+   "case": "Meera is a project director for a national highway. A 40 km stretch is due to open next week. Her inspection finds that crash barriers are missing on a curve and that one bridge approach is unfinished. Her senior asks her to sign the completion certificate at once, so that toll collection can begin and the contractor's payment can be released. She learns that the senior's nephew works for the contractor. The contractor says that forty workers have not been paid and will get their wages only after the certificate. Her senior hints that refusal may lead to a transfer to a remote post. Her daughter is under medical treatment in the city.",
+   "parts": [
+    {
+     "h": "(a) Ethical issues",
+     "points": [
+      {
+       "b": "Truth against pressure",
+       "t": "She is asked to certify as complete a road that she knows is incomplete."
+      },
+      {
+       "b": "Public safety",
+       "t": "Missing barriers and an unfinished bridge approach put lives at risk every day."
+      },
+      {
+       "b": "Fairness to users",
+       "t": "People would pay full toll for a service not delivered, against the idea behind NHAI v. Sugandha Sawhney (2026)."
+      },
+      {
+       "b": "Conflict of interest",
+       "t": "Her senior's relative works for the contractor, which weakens the claim of an impartial instruction."
+      },
+      {
+       "b": "Obedience and conscience",
+       "t": "Civil service discipline requires respect for orders, but not for an order to make a false record."
+      },
+      {
+       "b": "Care for the team",
+       "t": "Forty workers may lose wages if payment stops. Their hardship is real and must be addressed."
+      },
+      {
+       "b": "Personal cost",
+       "t": "A transfer would disturb her daughter's treatment. Courage here has a price for her family."
+      },
+      {
+       "b": "Misuse of public money",
+       "t": "Early payment and toll collection would transfer public funds to a contractor who has not finished the work."
+      },
+      {
+       "b": "Institutional trust",
+       "t": "One false certificate weakens every honest certificate that the authority issues."
+      }
+     ]
+    },
+    {
+     "h": "(b) Options before Meera",
+     "points": [
+      {
+       "b": "Sign: apparent gain",
+       "t": "Pleases her senior, avoids a transfer and releases the workers' wages at once."
+      },
+      {
+       "b": "Sign: cost",
+       "t": "Creates a false public record and direct responsibility for accidents, with possible criminal liability."
+      },
+      {
+       "b": "Sign: ethical test",
+       "t": "Fails duty (it is a lie), consequence (risk to life) and publicity (she could not defend it in public)."
+      },
+      {
+       "b": "Stay silent or go on leave: gain",
+       "t": "Avoids open conflict and protects her position for some time."
+      },
+      {
+       "b": "Stay silent: cost",
+       "t": "The certificate may be signed by another officer, and the danger to the public continues."
+      },
+      {
+       "b": "Stay silent: ethical test",
+       "t": "Avoids the lie but fails in responsibility. Silence with knowledge is also a choice."
+      },
+      {
+       "b": "Refuse and record: gain",
+       "t": "Truth stays on file, users are protected and the senior has a chance to correct the decision."
+      },
+      {
+       "b": "Refuse and record: cost",
+       "t": "Possible transfer, isolation and delay. Written procedure and support can reduce the risk."
+      },
+      {
+       "b": "Refuse and record: ethical test",
+       "t": "Meets duty, public interest and the virtues of honesty and courage. This is the best option."
+      }
+     ]
+    },
+    {
+     "h": "(c) Course of action and reforms",
+     "points": [
+      {
+       "b": "Inspect and document",
+       "t": "Make a joint inspection with photographs, measurements and a dated list of unfinished work."
+      },
+      {
+       "b": "Refuse in writing",
+       "t": "Decline to certify, give technical reasons politely, and ask that any contrary order also be in writing."
+      },
+      {
+       "b": "Offer a lawful path",
+       "t": "Propose opening only the safe length, with toll reduced in proportion as the contract and law allow."
+      },
+      {
+       "b": "Protect the public first",
+       "t": "Put up barriers, lights, warning signs and a speed limit immediately."
+      },
+      {
+       "b": "Protect the workers",
+       "t": "Ask for direct release of wages due for verified work, so that labour does not suffer for the contractor's default."
+      },
+      {
+       "b": "Escalate properly",
+       "t": "If pressure continues, report the matter and the conflict of interest to the chief vigilance officer."
+      },
+      {
+       "b": "Reform certification",
+       "t": "Use independent engineers chosen at random, geotagged evidence and public display of completion reports."
+      },
+      {
+       "b": "Reform protection",
+       "t": "Bring whistleblower protection into force and bar punitive transfers during an inquiry. Dubey's death in 2003 shows the need."
+      },
+      {
+       "b": "Reform incentives",
+       "t": "Link toll automatically to audited road quality, so that no one gains from a false certificate."
+      }
+     ]
+    }
+   ],
+   "approach": [
+    "Underline the facts and list stakeholders: users, workers, contractor, senior officer, family and authority.",
+    "Part (a): name the values in conflict, not only the events.",
+    "Part (b): test each option by gain, cost and ethical principle.",
+    "Part (c): give steps in the order she would take them, then reforms."
+   ],
+   "intro": "The case sets professional truth and public safety against authority, loyalty and family need. The key duty is not to create a false record that endangers others.",
+   "close": "Meera should refuse the false certificate and offer a safe and lawful alternative. Her courage will matter most if the system changes so that the next officer does not need to be a hero.",
+   "sources": [
+    {
+     "t": "Verdictum on NHAI v. Sugandha Sawhney",
+     "u": "https://www.verdictum.in/supreme-court/national-highways-authority-of-india-v-sugandha-sawhney-toll-on-highway-under-construction-1628079"
+    },
+    {
+     "t": "The case itself is fictional",
+     "u": ""
+    }
+   ],
+   "issue": "toll-fee",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "essay-map",
+   "paper": "Essay",
+   "topic": "Philosophical",
+   "marks": 125,
+   "words": 1100,
+   "q": "A map can measure the hill, but not the shade it gives",
+   "case": null,
+   "parts": [],
+   "issue": "aravalli",
+   "approach": [
+    "Decide the central idea: measurement is necessary, but it does not capture all that has value.",
+    "Interpret both images. The map stands for numbers, rules and reports. The shade stands for care, meaning and use.",
+    "Plan the dimensions: nature, economy, education, governance, relationships and ethics.",
+    "Present the opposite view fairly: without measurement, neglect stays hidden and power goes unchecked.",
+    "Resolve it: measure with humility, ask who is missing from the number, and join data with experience.",
+    "Use one thread, the shepherd and the hill, to open and close the essay."
+   ],
+   "intro": "",
+   "close": "",
+   "essay": [
+    "A shepherd in Rajasthan once rested his flock every noon under a low ridge. One day a survey team arrived with instruments. The ridge, they told him, was too small to be called a hill. The shepherd looked at the shade in which his animals lay and wondered what else a hill was meant to do. The surveyors were not wrong about its height. They had simply answered a question that he had never asked.",
+    "The topic turns on this difference. A map is one of the finest works of human reason. It reduces a confusing world to lines that anyone can read. Yet every map leaves something out, and what it leaves out may be the reason the place matters. To measure is to choose. The danger begins when we forget that a choice was made.",
+    "Nature offers the plainest example. In November 2026 an expert panel told the Supreme Court that a rule based on a height of 100 metres would exclude about 94 per cent of the landforms of the Aravallis. On paper the rule was neat. On the ground, the low ridges it ignored slow the desert wind, hold rainwater and connect the homes of wild animals. The number was exact and the understanding was incomplete. New Zealand took another path in 2017, when its law recognised the Whanganui River as a legal person. It listened to a community that had always known the river as an ancestor and not as a volume of water.",
+    "The economy tells a similar story. National income is an essential measure, and a poor country cannot be careless about growth. But it counts the cost of treating polluted lungs and does not count the clean air that would have kept them healthy. It leaves out the cooking, cleaning and care that hold a family together. India's Time Use Survey of 2024 found that women between fifteen and fifty-nine who do unpaid domestic work spend about 305 minutes a day on it. The economy rests in that shade every day, and the map rarely shows it.",
+    "Averages can hide as much as omissions do. India's Human Development Index value of 0.700 in the 2026 report placed it among countries of high human development for the first time. Adjusted for inequality, the value falls to 0.490. Both figures are true. The first shows how far the country has climbed, and the second asks who is still standing at the foot of the hill.",
+    "Education faces the same temptation. An examination can test memory, speed and method. It cannot easily test curiosity, kindness or the courage to admit an error. When marks become the only map of a child, teachers begin to teach the map. The student who asks an awkward question seems to waste time, although that question may be the beginning of all learning. A good school uses marks as a thermometer and not as a portrait.",
+    "In government the matter becomes one of justice. A welfare list may show that every eligible family has been covered, while an old woman whose fingerprint no longer matches the machine returns home without grain. The report says the target was met; her kitchen says something else. This is why the best administrators leave their offices. They know that a file is a map, and that a citizen lives in the territory.",
+    "Our closest relationships are perhaps the clearest proof. No one can state in units the worth of a friend who sits silently beside us in grief. A parent's sacrifice has no invoice. If we tried to measure such things exactly, we would damage them, because their value lies in being given without counting.",
+    "Yet it would be a mistake to turn this into a complaint against measurement. Those who dislike numbers are sometimes those who fear being questioned. Before infant deaths were counted, they were treated as fate. Before pollution was measured, factories could deny it. The careful recording of cyclones, shelters and roads helped Odisha move more than 1.2 million people to safety before Cyclone Fani in 2019. In 1999, a super cyclone in the same State had killed thousands. Here the map did not ignore the shade. It helped people reach it.",
+    "Measurement is also a friend of the weak. A worker with a record of hours can claim wages. A village with data on its water can question a factory. Feelings may be dismissed as opinion, but evidence must be answered. The poet and the statistician are therefore not enemies. Each protects us from the blindness of the other.",
+    "The real question is how to measure wisely. The first requirement is humility: every index should tell us what it leaves out. The second is participation. The people who live under the hill should help to draw the map, as gram sabhas do when they decide the use of common land. The third is variety. No single figure should decide the fate of a forest, a school or a person. Hiware Bazar in Maharashtra measures its rainfall and its wells every year, but the village meets to decide what the figures mean for the coming crop. Data informs the decision, and the community makes it.",
+    "There is a personal lesson as well. We live in an age that counts steps, followers, ranks and salaries. These numbers can guide us, but they can also persuade us that whatever is not counted does not count. A life may be rich in things that appear on no chart: a promise kept, a temper controlled, a stranger helped. Gandhi's advice to recall the face of the poorest person before taking a decision was a method of measurement too. It only used a different instrument.",
+    "So we should not throw away the map. We should carry it, correct it and look up from it often. The surveyor needs the shepherd to tell him what the hill does. The shepherd needs the surveyor so that the hill can be defended in court. When the two sit together at noon, one with his instruments and the other with his flock, the hill is seen at last in full: its height in the notebook, and its shade upon them both."
+   ],
+   "sources": [
+    {
+     "t": "Down To Earth on the Aravalli panel",
+     "u": "https://www.downtoearth.org.in/forests/100-metre-rule-would-exclude-over-94-per-cent-of-aravalli-landforms-from-definition-of-hills"
+    },
+    {
+     "t": "PIB on the Time Use Survey 2024",
+     "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=2106113"
+    },
+    {
+     "t": "Press reports on the Human Development Report 2026",
+     "u": "https://dailypioneer.com/india/india-enters-high-human-development-category-of-undp-for-first-time"
+    },
+    {
+     "t": "The opening scene is imagined",
+     "u": ""
+    }
+   ],
+   "date": "2026-12-23"
+  }
+ ],
+ "live": {
+  "case": {
+   "id": "live-nhai-sawhney",
+   "kind": "case",
+   "title": "NHAI v. Sugandha Sawhney",
+   "meta": "Supreme Court, 18 December 2026, 2026 INSC 1397. Justices Ujjal Bhuyan and Atul S. Chandurkar",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "issue": "toll-fee",
+   "why": "The newest ruling on what a public authority owes citizens when it charges a fee.",
+   "background": "A public interest case challenged full toll on the Pathankot to Udhampur stretch of National Highway 44 while the road was still under construction. In February 2025 the High Court of Jammu & Kashmir and Ladakh cut the toll to 20% at the Lakhanpur and Bann plazas. The highways authority appealed.",
+   "pointsTitle": "What the Court held",
+   "points": [
+    "Toll is payment for the use of a road that is built and maintained. A toll barrier by itself does not violate free movement.",
+    "Excessive toll on an incomplete or badly maintained highway can be an unreasonable restriction on Article 19(1)(d).",
+    "Maintaining the road is the duty that goes with the power to collect toll.",
+    "The 20% rate stays at the two plazas until the highway is fully operational.",
+    "The rule against a second toll plaza within 60 km, in Rule 8(2) of the 2008 Fee Rules, was upheld in this case.",
+    "The authority is part of the State and must put public welfare before profit."
+   ],
+   "value": "Links the idea of a fee as payment for a service with a fundamental right. Useful for accountability, infrastructure, user charges and citizen-centred governance.",
+   "limit": "Roads are financed on expected toll income, so lenders may price in the risk. An automatic, audited formula would work better than a court case for each plaza.",
+   "line": "A public authority may charge only for what it delivers.",
+   "sources": [
+    {
+     "t": "Bar and Bench",
+     "u": "https://www.barandbench.com/news/litigation/excessive-toll-on-broken-roads-violates-right-of-movement-supreme-court-upholds-jk-hc-direction-to-reduce-toll-on-incomplete-nh"
+    },
+    {
+     "t": "LiveLaw",
+     "u": "https://www.livelaw.in/supreme-court/toll-cannot-be-levied-if-highway-is-incomplete-or-poorly-maintained-supreme-court-563214"
+    },
+    {
+     "t": "ETV Bharat",
+     "u": "https://www.etvbharat.com/en/bharat/nhai-is-state-it-must-focus-on-public-welfare-rather-than-getting-fixated-on-profitability-sc-enn26121807544"
+    },
+    {
+     "t": "Judgment text, Advocate Khoj",
+     "u": "https://www.advocatekhoj.com/library/judgments/index.php?go=2026%2Fdecember%2Fnational-highways-authority-of-india-vs-sugandha-sawhney-89"
+    }
+   ],
+   "verified": "Date, bench, citation and holding compared across several independent legal reports. The judgment itself was not read in full.",
+   "date": "2026-12-23"
+  },
+  "committee": {
+   "id": "live-aravalli-hpc",
+   "kind": "committee",
+   "title": "High Powered Committee on the Aravalli Hills",
+   "meta": "Appointed by the Supreme Court. Report filed on 30 November 2026",
+   "gs": [
+    "GS1",
+    "GS3"
+   ],
+   "issue": "aravalli",
+   "why": "Its findings will guide how the Court defines and protects one of India's oldest ranges.",
+   "background": "In November 2025 the Court accepted a definition that counted only landforms at least 100 metres high, with hills grouped if they were within 500 metres of each other. After concern that this could open much of the range to mining, the Court put that order on hold and asked for expert study.",
+   "pointsTitle": "What the committee found and recommended",
+   "points": [
+    "Of 14,992 mapped landforms, 14,148 (94.4%) fall below the 100-metre mark.",
+    "Height and distance should not be used as fixed or exclusive tests.",
+    "Judge the range as a landscape, through its geology, ecology, landforms and water.",
+    "Carry out fresh mapping with high-resolution terrain data, phased LiDAR surveys and field checks.",
+    "Study the combined impact of mining, not each lease alone.",
+    "Mark no-go areas, tighten checks on illegal mining and restore abandoned mines."
+   ],
+   "value": "Shows how a definition can decide the fate of an ecosystem. Useful for environmental governance, scientific policy-making, mining and the precautionary principle.",
+   "limit": "A landscape test is harder for officials to apply than a number. It needs a clear public map, or it may lead to new disputes. The Court has not yet accepted the report.",
+   "line": "Protect the Aravallis for what they do, not for how tall they stand.",
+   "sources": [
+    {
+     "t": "The Tribune",
+     "u": "https://www.tribuneindia.com/news/india/sc-appointed-panel-rejects-100-metre-aravalli-height-criterion-calls-for-stricter-mining-curbs"
+    },
+    {
+     "t": "Down To Earth",
+     "u": "https://www.downtoearth.org.in/forests/100-metre-rule-would-exclude-over-94-per-cent-of-aravalli-landforms-from-definition-of-hills"
+    },
+    {
+     "t": "The Wire",
+     "u": "https://m.thewire.in/article/environment/sc-panel-rejects-govts-definition-of-aravallis-says-it-excludes-integral-parts-of-the-hill-range"
+    }
+   ],
+   "verified": "Figures and recommendations compared across independent news reports. The full report was not available to read.",
+   "date": "2026-12-23"
+  }
+ }
+}

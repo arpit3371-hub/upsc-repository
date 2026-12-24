@@ -1,0 +1,102 @@
+{
+ "id": "polity-parliament",
+ "topic": "b05",
+ "gs": "GS2",
+ "subject": "Polity",
+ "title": "Parliament I: composition, members and presiding officers",
+ "summary": "Lok Sabha, Rajya Sabha, seats after the 107th Amendment, qualifications, Speaker and Chairman.",
+ "intro": "Parliament consists of the President, the Rajya Sabha and the Lok Sabha. Its make-up decides whose voice is heard in national law.",
+ "sections": [
+  {
+   "h": "The two Houses",
+   "paras": [
+    "The **Lok Sabha** is directly elected by adults for **five years** and now has 543 members. Until 2020 two Anglo-Indian members could be nominated, a provision ended by the 104th Amendment. The **107th Amendment (December 2026)** raises the ceiling from 550 to **850**, increases every State's seats by half at the next delimitation and keeps the **shares of States on the 1971 Census until 2051**. The **Rajya Sabha** has a ceiling of 250: up to 238 elected by State assemblies through proportional representation with a single transferable vote, and **12 nominated** for literature, science, art and social service. It is **never dissolved**. One-third of its members retire every second year."
+   ],
+   "table": {
+    "head": [
+     "Matter",
+     "Lok Sabha",
+     "Rajya Sabha"
+    ],
+    "rows": [
+     [
+      "Money Bill",
+      "Introduced only here",
+      "May delay 14 days"
+     ],
+     [
+      "Council of Ministers",
+      "Responsible to it",
+      "Cannot remove it"
+     ],
+     [
+      "Special powers",
+      "Final word in joint sitting by numbers",
+      "Articles 249 and 312"
+     ],
+     [
+      "Presiding officer",
+      "Speaker, a member",
+      "Vice-President, not a member"
+     ],
+     [
+      "Minimum age",
+      "25",
+      "30"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Women and representation",
+   "paras": [
+    "The Lok Sabha of 2024 has 74 women, about 14%. The **106th Amendment (2023)** reserves **one-third of seats** in the Lok Sabha and Assemblies for women, including within seats for Scheduled Castes and Tribes. It came into force on 16 April 2026, and the reservation will begin after the next **delimitation**. Critics ask for a share for backward caste women and worry about rotation of seats."
+   ]
+  },
+  {
+   "h": "Members",
+   "paras": [
+    "A member must be a citizen and an elector and take an oath. **Disqualification** follows from an office of profit, unsound mind declared by a court, insolvency, loss of citizenship or a law of Parliament (Article 102). The **President decides**, bound by the opinion of the **Election Commission** (103). In **Lily Thomas (2013)** the Court held that a member who is convicted and sentenced to **two years or more** loses the seat at once."
+   ]
+  },
+  {
+   "h": "Speaker and Chairman",
+   "paras": [
+    "The **Speaker** is elected by the Lok Sabha, conducts business, keeps order, certifies **Money Bills** and decides on **defection**. Removal needs a resolution by a majority of **all the then members**, after 14 days' notice. The Speaker votes only in a tie. The office continues after dissolution until the new House first meets. The **Vice-President** is the Chairman of the Rajya Sabha. The post of **Deputy Speaker** should be filled \"as soon as may be\" under Article 93, yet it stayed vacant through the whole of the 17th Lok Sabha. The **V.S. Page Committee** and others suggested that a Speaker should leave party politics, as in Britain."
+   ]
+  },
+  {
+   "h": "Is the Rajya Sabha needed?",
+   "paras": [
+    "Critics call it a refuge for defeated leaders. Since 2003 a member need not live in the State represented, a change upheld in **Kuldip Nayar (2006)**. Defenders say that it gives States a voice, checks haste and brings experience. The **Punchhi Commission** suggested equal seats for all States. Its federal role would be stronger if residence in the State again mattered."
+   ]
+  }
+ ],
+ "traps": [
+  "The Rajya Sabha can never be dissolved, but it is not permanent for its members, who serve six years.",
+  "The Speaker's certificate decides whether a Bill is a Money Bill.",
+  "Women's reservation does not cover the Rajya Sabha or Legislative Councils."
+ ],
+ "q": {
+  "text": "Has the Rajya Sabha served as a House of the States? Examine and suggest reforms.",
+  "marks": 15,
+  "frame": [
+   "Introduction: purpose of a second chamber.",
+   "Federal role: Articles 249, 312, election by assemblies.",
+   "Weakness: party voting, no residence rule, unequal seats.",
+   "Strength: revision, continuity, committees.",
+   "Reforms and conclusion."
+  ]
+ },
+ "sources": [
+  {
+   "t": "PRS on the 132nd Amendment Bill (107th Amendment Act)",
+   "u": "https://prsindia.org/billtrack/the-constitution-132nd-amendment-bill-2026"
+  },
+  {
+   "t": "Digital Sansad",
+   "u": "https://sansad.in/"
+  }
+ ],
+ "updated": "2026-12-24"
+}

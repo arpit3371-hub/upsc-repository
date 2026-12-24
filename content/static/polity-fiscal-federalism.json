@@ -1,0 +1,102 @@
+{
+ "id": "polity-fiscal-federalism",
+ "topic": "b02",
+ "gs": "GS2",
+ "subject": "Polity",
+ "title": "Fiscal federalism: taxes, grants, GST and the Finance Commission",
+ "summary": "Who taxes, who spends and how the money is shared.",
+ "intro": "The Union collects more, while the States spend more. Fiscal federalism is the art of closing that gap without making the States dependent.",
+ "sections": [
+  {
+   "h": "Power to tax",
+   "paras": [
+    "Taxes are listed separately for the Union and the States, and **no tax appears in the Concurrent List**. Some duties are levied by the Union but collected and kept by the States, such as stamp duty on bills of exchange (268). Tax on inter-State supplies under **Article 269A** is collected by the Union and shared. All other Union taxes are shared under **Article 270**, except **cesses and surcharges**, which the Union keeps. **Article 275** gives statutory grants on the advice of the Finance Commission. **Article 282** allows grants for any public purpose and carries most central schemes. States may **borrow** within India, but they need the Union's consent if they still owe it money (293)."
+   ]
+  },
+  {
+   "h": "The Finance Commission",
+   "paras": [
+    "**Article 280** asks the President to set up a Commission **every fifth year** or earlier. It has a chairperson and four members. It recommends the share of States in taxes, the division among them, grants, and steps to support **panchayats and municipalities**. Its advice is not binding, though by custom the share is accepted. The **Fourteenth** Commission raised the share of States from 32% to **42%**. The **Fifteenth** fixed **41%** after the change in Jammu and Kashmir. The **Sixteenth**, chaired by **Arvind Panagariya**, kept **41% for 2026-31** and for the first time gave weight, about 10%, to a State's contribution to national output."
+   ],
+   "table": {
+    "head": [
+     "Principle",
+     "What it rewards",
+     "Who gains"
+    ],
+    "rows": [
+     [
+      "Income distance",
+      "Being poorer than the richest State",
+      "Bihar, Uttar Pradesh and others"
+     ],
+     [
+      "Population",
+      "Need for services",
+      "Large States"
+     ],
+     [
+      "Demographic performance",
+      "Control of population growth",
+      "Southern States"
+     ],
+     [
+      "Contribution to GDP",
+      "Economic output",
+      "Maharashtra, Gujarat, Karnataka, Tamil Nadu"
+     ],
+     [
+      "Area and forest",
+      "Cost of services and ecology",
+      "Hill and forest States"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "GST",
+   "paras": [
+    "The **101st Amendment (2016)** brought the **Goods and Services Tax** from 1 July 2017. The **GST Council** under **Article 279A** has the Union Finance Minister as chairperson and ministers of all States. The Union has **one-third** of the votes and the States two-thirds, and a decision needs **three-fourths**. So neither side can decide alone. In **Mohit Minerals (2022)** the Court held that its recommendations have **persuasive value** and do not bind legislatures. Rates were reduced to fewer slabs in September 2025. Alcohol for drinking stays outside, and petrol and diesel are not yet included."
+   ]
+  },
+  {
+   "h": "Points of friction",
+   "paras": [
+    "States complain about growing **cesses**, central schemes with fixed designs and limits on borrowing. Kerala's challenge on borrowing is before a Constitution Bench. In **July 2024** nine judges held in the **mineral rights case** that States may tax mineral-bearing land and that royalty is not a tax. The Union points to States that offer costly schemes before elections and to their hidden debt. Both are right in part. **M. Govinda Rao** and others have asked for a permanent Finance Commission secretariat, and **N.K. Singh** for better coordination with the GST Council."
+   ]
+  },
+  {
+   "h": "Third level",
+   "paras": [
+    "Panchayats and municipalities raise very little. **State Finance Commissions** under Article 243I are often late, and their advice is ignored. A State that asks Delhi for more should share more with its own cities and villages. Fiscal federalism is complete only when money reaches the level that **does the work**."
+   ]
+  }
+ ],
+ "traps": [
+  "Cesses and surcharges are not part of the divisible pool.",
+  "The Finance Commission's advice is not binding on the government.",
+  "Article 282 grants are discretionary; Article 275 grants follow the Finance Commission."
+ ],
+ "q": {
+  "text": "Cesses and surcharges are weakening fiscal federalism in India. Examine and suggest remedies.",
+  "marks": 15,
+  "frame": [
+   "Introduction: Article 270 and what lies outside it.",
+   "Why they grew and how they reduce States' effective share.",
+   "Union's defence: earmarked national needs.",
+   "Remedies: cap, sunset clause, merging old cesses, transparent accounts.",
+   "Conclusion."
+  ]
+ },
+ "sources": [
+  {
+   "t": "PRS, Report of the 16th Finance Commission",
+   "u": "https://prsindia.org/policy/report-summaries/report-of-the-16th-finance-commission-for-2026-31"
+  },
+  {
+   "t": "GST Council",
+   "u": "https://gstcouncil.gov.in/"
+  }
+ ],
+ "updated": "2026-12-24"
+}

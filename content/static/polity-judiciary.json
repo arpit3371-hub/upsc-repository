@@ -1,0 +1,108 @@
+{
+ "id": "polity-judiciary",
+ "topic": "b06",
+ "gs": "GS2",
+ "subject": "Polity",
+ "title": "The Supreme Court, High Courts and subordinate courts",
+ "summary": "Structure, jurisdiction and the challenge of pendency.",
+ "intro": "India has one integrated system of courts, with the Supreme Court at the top. Law declared by it binds every other court under Article 141.",
+ "sections": [
+  {
+   "h": "The Supreme Court",
+   "paras": [
+    "It began on 28 January 1950 with 8 judges. In 2026 its sanctioned strength rose from 34 to **38**, including the Chief Justice, first by an ordinance and then by an Act passed in August. A judge must be a citizen who has been a High Court judge for **five years**, an advocate for **ten years** or a distinguished jurist. Judges retire at **65**.",
+    "A **curative petition** is a last remedy created in **Rupa Hurra (2002)**. **Article 129** makes the Court a court of record with power to punish for contempt. **Article 142** has been used for Bhopal victims, Ayodhya and the release of long-serving prisoners. Critics call it power without clear limits."
+   ],
+   "table": {
+    "head": [
+     "Jurisdiction",
+     "Article",
+     "Point"
+    ],
+    "rows": [
+     [
+      "Original",
+      "131",
+      "Union and State disputes; writs under 32"
+     ],
+     [
+      "Appellate",
+      "132 to 134",
+      "Constitutional, civil, criminal"
+     ],
+     [
+      "Special leave",
+      "136",
+      "Wide discretion; source of most cases"
+     ],
+     [
+      "Advisory",
+      "143",
+      "President may ask; opinion not binding"
+     ],
+     [
+      "Review",
+      "137",
+      "Can correct its own judgment"
+     ],
+     [
+      "Complete justice",
+      "142",
+      "Any order necessary in a pending matter"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "High Courts",
+   "paras": [
+    "There are **25 High Courts**, and one may serve several States. Judges retire at **62**, a difference that many commissions wish to remove. **Article 226** gives wide writ power, and **Article 227** gives **superintendence** over lower courts and tribunals. Judges may be transferred under Article 222. On 1 December 2026 about 816 of 1,122 posts were filled, so more than a **quarter were vacant**."
+   ]
+  },
+  {
+   "h": "Subordinate courts",
+   "paras": [
+    "District judges are appointed by the Governor in consultation with the High Court (**Article 233**), and control rests with the High Court (**235**). In 2025 the Supreme Court restored the rule that candidates for the entry-level judicial service need **three years of practice**. An **All India Judicial Service** is permitted by Article 312 for posts not below district judge. It could bring talent and diversity, but States and High Courts fear loss of control and problems of language."
+   ]
+  },
+  {
+   "h": "Pendency",
+   "paras": [
+    "More than five crore cases are pending in all courts, most of them in the districts. About 95,000 wait in the Supreme Court. Causes are few judges for the population, vacancies, frequent adjournments, poor staff and the **government as the largest litigant**. The number of judges is only part of the answer. **Case management**, limits on adjournments, a national litigation policy and regular Constitution Benches matter as much. **E-Courts** Phase III, translation tools and live streaming have improved access."
+   ]
+  },
+  {
+   "h": "Access and purpose",
+   "paras": [
+    "A court that takes twenty years gives no justice even when its judgment is right. Regional Benches, proposed by the Law Commission in its 229th report, would help people far from Delhi. The Court has not agreed so far. Its most important work remains the defence of **rights and the federal structure**. It should save its time for that by taking fewer ordinary appeals."
+   ]
+  }
+ ],
+ "traps": [
+  "High Court judges retire at 62 and Supreme Court judges at 65.",
+  "An advisory opinion under Article 143 is not binding, and the Court may decline to give one.",
+  "Article 226 is wider than Article 32."
+ ],
+ "q": {
+  "text": "Judicial delay is as much a problem of management as of numbers. Discuss.",
+  "marks": 15,
+  "frame": [
+   "Introduction: scale of pendency.",
+   "Numbers: vacancies, judge-population ratio.",
+   "Management: adjournments, listing, government litigation.",
+   "Reforms: case management, technology, AIJS debate, regional benches.",
+   "Conclusion."
+  ]
+ },
+ "sources": [
+  {
+   "t": "National Judicial Data Grid",
+   "u": "https://njdg.ecourts.gov.in/"
+  },
+  {
+   "t": "Supreme Court Observer on the strength of 38",
+   "u": "https://www.scobserver.in/journal/ordinance-lifts-sc-strength-to-38-collegium-likely-to-begin-deliberations/"
+  }
+ ],
+ "updated": "2026-12-24"
+}

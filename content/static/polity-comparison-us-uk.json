@@ -1,0 +1,126 @@
+{
+ "id": "polity-comparison-us-uk",
+ "topic": "b04",
+ "gs": "GS2",
+ "subject": "Polity",
+ "title": "Comparing constitutions I: forms of government, the United States and the United Kingdom",
+ "summary": "Parliamentary and presidential, federal and unitary, with India beside the two oldest models.",
+ "intro": "Comparison is useful when it explains a choice. India looked closely at Britain and America and copied neither.",
+ "sections": [
+  {
+   "h": "Two pairs of forms",
+   "paras": [
+    "In a **parliamentary** system the government comes from the legislature and answers to it every day. In a **presidential** system the head is elected separately for a fixed term. **Ambedkar** said that the first gives more **responsibility** and the second more **stability**, and that India preferred responsibility. In a **federal** system powers are divided by the constitution. In a **unitary** one local powers come from the centre and can be taken back."
+   ],
+   "table": {
+    "head": [
+     "Feature",
+     "India",
+     "United Kingdom",
+     "United States"
+    ],
+    "rows": [
+     [
+      "Constitution",
+      "Written, very detailed",
+      "Not in one document",
+      "Written, short, 1789"
+     ],
+     [
+      "Supreme authority",
+      "Constitution",
+      "Parliament",
+      "Constitution"
+     ],
+     [
+      "Head of State",
+      "Elected President, nominal",
+      "Hereditary monarch",
+      "President, real"
+     ],
+     [
+      "Structure",
+      "Federal with strong centre",
+      "Unitary with devolution",
+      "Federal, equal States"
+     ],
+     [
+      "Upper House",
+      "Seats by population",
+      "Lords, mainly appointed",
+      "Senate, two for each State"
+     ],
+     [
+      "Judicial review",
+      "Laws and amendments",
+      "Cannot strike down an Act",
+      "Laws, since 1803"
+     ],
+     [
+      "Choice of judges",
+      "Collegium",
+      "Appointments Commission",
+      "President with Senate's consent"
+     ],
+     [
+      "Amendment",
+      "Partly rigid, partly flexible",
+      "Ordinary law",
+      "Very hard, 27 so far"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "With Britain",
+   "paras": [
+    "India took cabinet government, the office of Speaker, question hour and the rule of law. It differs in three ways. Its Parliament is **not sovereign**. Its head of State is **elected**. Its Prime Minister may come from **either House**. British conventions, such as a Speaker who leaves the party, are weaker here. Britain also changed. The **Human Rights Act, 1998** lets judges declare a law incompatible with rights, and a separate **Supreme Court** began work in 2009. **Devolution** has given power to Scotland, Wales and Northern Ireland."
+   ]
+  },
+  {
+   "h": "With the United States",
+   "paras": [
+    "India took rights and judicial review. America's rights are stated in short, broad words, while India lists **restrictions in the text**. American **due process** once gave courts wider power than India's \"procedure established by law\", but after **Maneka Gandhi** the two are close. The American Senate gives **equal seats** to every State and approves treaties and judges, so it is far stronger than the Rajya Sabha. Residuary powers there belong to the **States**. A President with a hostile Congress may face deadlock and government **shutdowns**, which cannot happen in India."
+   ]
+  },
+  {
+   "h": "What each can teach",
+   "paras": [
+    "From Britain India can learn a **neutral Speaker**, opposition days and strong select committees with elected chairs. From America it can learn open **confirmation hearings**, well-staffed committees and independent budget offices. In turn India shows both how to run a vote for nearly a hundred crore people and how to build unity without sameness."
+   ]
+  },
+  {
+   "h": "A caution",
+   "paras": [
+    "Institutions do not travel alone. A presidential system in a country with many regions might place all hopes in one person. A British style of convention needs trust that has to be built. The best borrowing is of **principles**, fitted to local need, as the Constituent Assembly did."
+   ]
+  }
+ ],
+ "traps": [
+  "The United Kingdom has constitutional laws, but not in a single written document.",
+  "American States have equal seats in the Senate; Indian States do not in the Rajya Sabha.",
+  "A British court cannot strike down an Act of Parliament."
+ ],
+ "q": {
+  "text": "Compare the working of checks and balances in India and the United States. What can India learn?",
+  "marks": 15,
+  "frame": [
+   "Introduction: strict and functional separation.",
+   "Legislature over executive: confirmation, budget, committees.",
+   "Courts: judicial review, appointment.",
+   "Lessons and limits of borrowing.",
+   "Conclusion."
+  ]
+ },
+ "sources": [
+  {
+   "t": "The Constitution of India",
+   "u": "https://legislative.gov.in/constitution-of-india/"
+  },
+  {
+   "t": "Constituent Assembly Debates",
+   "u": "https://eparlib.sansad.in/"
+  }
+ ],
+ "updated": "2026-12-24"
+}

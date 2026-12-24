@@ -1,0 +1,93 @@
+{
+ "id": "polity-ministries-civil-services",
+ "topic": "b06",
+ "gs": "GS2",
+ "subject": "Polity",
+ "title": "Ministries, departments and the civil services",
+ "summary": "How government is organised, Articles 308 to 323 and the debate on neutrality and reform.",
+ "intro": "Ministers decide and civil servants advise and carry out. Good government needs both a clear political direction and officials who can say no in time.",
+ "sections": [
+  {
+   "h": "How government is organised",
+   "paras": [
+    "The President makes the **Allocation of Business Rules** and the **Transaction of Business Rules** under **Article 77**. A **ministry** has a minister at the top and one or more **departments**, each led by a **secretary**. **Attached offices** carry out policy, and subordinate offices work in the field. The **Cabinet Secretariat**, under the Cabinet Secretary, brings ministries together and serves the Cabinet. Work passes through secretaries, joint secretaries, directors and section officers. Critics say that this ladder produces files and delay. The government has tried digital files, fewer levels and **Mission Karmayogi (2020)** for training by role."
+   ]
+  },
+  {
+   "h": "Constitutional protection",
+   "paras": [
+    "**Article 309** lets legislatures regulate recruitment. **Article 310** says that civil servants hold office during the **pleasure** of the President or Governor. **Article 311** limits this. No one can be dismissed by an authority below the one that appointed, and there must be an **inquiry with a hearing**. There are three exceptions: a criminal conviction, a case where inquiry is not practical, and security of the State. In **Tulsiram Patel (1985)** the Court upheld these exceptions.",
+    "**Sardar Patel** called the All India Services the steel frame of a united country. **Article 312** lets Parliament create a new one if the **Rajya Sabha** agrees by two-thirds of those present and voting."
+   ],
+   "table": {
+    "head": [
+     "Service",
+     "Recruited by",
+     "Serves"
+    ],
+    "rows": [
+     [
+      "All India Services: IAS, IPS, IFoS",
+      "Union, through the UPSC",
+      "Union and States"
+     ],
+     [
+      "Central services",
+      "Union",
+      "Union departments"
+     ],
+     [
+      "State services",
+      "State Public Service Commission",
+      "State"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Neutrality and pressure",
+   "paras": [
+    "The model comes from **Weber**: neutral, chosen on merit and bound by rules. In practice **transfers** are the main weapon of political control. In **T.S.R. Subramanian (2013)** the Court asked for **Civil Services Boards**, a minimum tenure and written instructions. In **Prakash Singh (2006)** it gave similar directions for the police. Compliance is poor. Rules allow the Union to call officers on deputation, and changes proposed in 2022 led to objections from States."
+   ]
+  },
+  {
+   "h": "Lateral entry and reform",
+   "paras": [
+    "**Lateral entry** brings experts from outside at senior levels. Supporters want domain knowledge. Critics fear loss of reservation and of neutrality, and an advertisement of August 2024 was withdrawn on the question of quotas. Major ideas come from the **Second Administrative Reforms Commission**: citizens' charters under the **Sevottam** model, performance reviews at 14 and 20 years, and an ethics code. The **Hota Committee (2004)** asked for training and use of technology."
+   ]
+  },
+  {
+   "h": "Citizen's view",
+   "paras": [
+    "People judge the State at the counter and not in the secretariat. **Right to Services laws** in many States fix time limits and penalties. The test of reform is simple: does a poor person get a service **without a visit, a favour or a bribe**? Officials need protection for honest mistakes, and citizens need a quick remedy for dishonest ones."
+   ]
+  }
+ ],
+ "traps": [
+  "Article 311 protects members of civil services, not of the armed forces.",
+  "A new All India Service needs a Rajya Sabha resolution first.",
+  "A Cabinet Secretary heads the civil service but is not a constitutional office."
+ ],
+ "q": {
+  "text": "Security of tenure for civil servants is as important as accountability. Discuss.",
+  "marks": 15,
+  "frame": [
+   "Introduction: neutrality and Article 311.",
+   "Tenure: transfers, T.S.R. Subramanian, police reform.",
+   "Accountability: performance review, charters, vigilance.",
+   "Balance: written orders, boards, protection for honest error.",
+   "Conclusion."
+  ]
+ },
+ "sources": [
+  {
+   "t": "Department of Administrative Reforms, Second ARC reports",
+   "u": "https://darpg.gov.in/arc-reports"
+  },
+  {
+   "t": "The Constitution of India",
+   "u": "https://legislative.gov.in/constitution-of-india/"
+  }
+ ],
+ "updated": "2026-12-24"
+}

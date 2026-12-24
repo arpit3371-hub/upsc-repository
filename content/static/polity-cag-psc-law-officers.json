@@ -1,0 +1,98 @@
+{
+ "id": "polity-cag-psc-law-officers",
+ "topic": "b08",
+ "gs": "GS2",
+ "subject": "Polity",
+ "title": "CAG, Public Service Commissions, Attorney General and national commissions",
+ "summary": "Audit, merit, legal advice and safeguards for SCs, STs and backward classes.",
+ "intro": "These offices guard money, merit, law and social justice. They have dignity by the Constitution, but their effect depends on whether others act on their words.",
+ "sections": [
+  {
+   "h": "Comptroller and Auditor General",
+   "paras": [
+    "**Articles 148 to 151** create the office. The President appoints the CAG for **six years or up to 65**. Removal is like that of a Supreme Court judge, and no further government post is allowed. The CAG audits the Union, the States and public companies, and reports go to Parliament or the State legislature, where the **Public Accounts Committee** studies them. There are **financial, compliance and performance** audits. In India the CAG audits but does not control the release of money, unlike the British officer of a similar name. Reports on **2G spectrum and coal** led to large debates on whether audit may question policy. Fewer and later reports are the worry now. **Ambedkar** thought this the most important office in the Constitution."
+   ]
+  },
+  {
+   "h": "Public Service Commissions",
+   "paras": [
+    "The **Union Public Service Commission** (Articles 315 to 323) is the watchdog of merit. Its members serve six years or up to **65**, and State members up to **62**. The President can remove them for insolvency, outside work or infirmity, and for **misbehaviour** only after a Supreme Court inquiry. Its advice is **not binding**, but the government must explain any refusal to Parliament. The UPSC completed a century in October 2026, counting from the body of 1926. State commissions suffer from delay, court cases and paper leaks. The **Public Examinations (Prevention of Unfair Means) Act, 2024** punishes organised cheating."
+   ]
+  },
+  {
+   "h": "Law officers",
+   "paras": [
+    "The **Attorney General** (Article 76) is the highest law officer and must be qualified to be a Supreme Court judge. The office is held at the President's pleasure. He or she may speak in both Houses and committees but **cannot vote**, and is not a full-time government servant. The **Solicitor General** is a statutory and not a constitutional post. The **Advocate General** (165) is the State counterpart."
+   ]
+  },
+  {
+   "h": "Commissions for Scheduled Castes, Tribes and Backward Classes",
+   "paras": [
+    "All three have the powers of a **civil court** while inquiring, and governments must consult them on major policy. They investigate safeguards, hear complaints and report every year. After the **Maratha judgment (2021)** the **105th Amendment** restored the power of States to keep their own lists of backward classes. Their weakness is common: posts stay vacant, reports reach Parliament late and advice is not binding."
+   ],
+   "table": {
+    "head": [
+     "Commission",
+     "Article",
+     "Origin"
+    ],
+    "rows": [
+     [
+      "Scheduled Castes",
+      "338",
+      "65th Amendment (1990); separate since the 89th (2003)"
+     ],
+     [
+      "Scheduled Tribes",
+      "338A",
+      "89th Amendment, 2003"
+     ],
+     [
+      "Backward Classes",
+      "338B",
+      "102nd Amendment, 2018"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Special officer for linguistic minorities",
+   "paras": [
+    "**Article 350B**, added by the 7th Amendment, provides for a special officer who checks safeguards for linguistic minorities and reports to the President. The office shows how the Constitution cares for groups that have few votes."
+   ]
+  },
+  {
+   "h": "What would help",
+   "paras": [
+    "Fixed dates for placing reports, a duty to give **reasons** when advice is refused, selection by a broad committee and timely filling of posts would cost little. Strong words in the Constitution need **strong habits** in government."
+   ]
+  }
+ ],
+ "traps": [
+  "The CAG is not an officer of Parliament by the text, though the office helps Parliament.",
+  "The Solicitor General is not mentioned in the Constitution.",
+  "UPSC members retire at 65, State commission members at 62."
+ ],
+ "q": {
+  "text": "The CAG should be a guide to better administration and not only a finder of faults. Discuss.",
+  "marks": 10,
+  "frame": [
+   "Introduction: Ambedkar's view.",
+   "Functions and kinds of audit.",
+   "Debate on performance audit and policy.",
+   "Reforms: timely reports, outcome audit, selection committee.",
+   "Conclusion."
+  ]
+ },
+ "sources": [
+  {
+   "t": "Comptroller and Auditor General of India",
+   "u": "https://cag.gov.in/"
+  },
+  {
+   "t": "Union Public Service Commission",
+   "u": "https://upsc.gov.in/"
+  }
+ ],
+ "updated": "2026-12-24"
+}

@@ -1,0 +1,100 @@
+{
+ "id": "polity-fr-freedom",
+ "topic": "b01",
+ "gs": "GS2",
+ "subject": "Polity",
+ "title": "Fundamental Rights II: freedom and personal liberty",
+ "summary": "Articles 19 to 22: speech, protection in criminal cases, the growth of Article 21 and preventive detention.",
+ "intro": "Liberty is the part of the Constitution that has grown the most. The words have hardly changed since 1950, but their meaning has.",
+ "sections": [
+  {
+   "h": "Article 19: six freedoms",
+   "paras": [
+    "Citizens have the freedom of **speech and expression, peaceful assembly without arms, association, movement, residence and profession**. The right to property was removed from this list by the 44th Amendment in 1978. Each freedom can be limited only by a **law** that places a **reasonable restriction** on the grounds named in clauses (2) to (6). For speech these include the sovereignty and integrity of India, security of the State, friendly relations, public order, decency, contempt of court, defamation and incitement to an offence. In **Shreya Singhal (2015)** the Court struck down Section 66A of the IT Act and separated **discussion, advocacy and incitement**. Only the last can be punished. In **Anuradha Bhasin (2020)** it held that internet shutdowns must be necessary, limited in time and **published**."
+   ]
+  },
+  {
+   "h": "Article 20: safeguards for the accused",
+   "paras": [
+    "**Article 20** gives three protections, and they cannot be suspended even in an emergency. No one may be punished under a law made **after the act**. No one may be prosecuted and punished **twice** for the same offence. No accused person may be forced to be a **witness against himself or herself**. In **Selvi (2010)** the Court barred compulsory narco-analysis and lie-detector tests."
+   ]
+  },
+  {
+   "h": "Article 21: the widest right",
+   "paras": [
+    "In **A.K. Gopalan (1950)** the Court read the Article narrowly: any procedure made by law was enough. **Maneka Gandhi (1978)** changed Indian law. The procedure must be **just, fair and reasonable**, and Articles 14, 19 and 21 must be read together. Since then the right to life has come to mean life with **dignity**. It covers livelihood, health, a clean environment, speedy trial, legal aid and shelter. In **Puttaswamy (2017)** nine judges declared **privacy** a Fundamental Right and set a test: a law, a legitimate aim, **proportion** and safeguards. **Common Cause (2018)** allowed passive euthanasia with safeguards. In **M.K. Ranjitsinh (2024)** the Court recognised a right against the harmful effects of climate change. **Article 21A**, added in 2002, gives free education from 6 to 14 years."
+   ],
+   "table": {
+    "head": [
+     "Case",
+     "Contribution to liberty"
+    ],
+    "rows": [
+     [
+      "Maneka Gandhi, 1978",
+      "Fair procedure; Articles 14, 19 and 21 linked"
+     ],
+     [
+      "Hussainara Khatoon, 1979",
+      "Speedy trial and legal aid"
+     ],
+     [
+      "Olga Tellis, 1985",
+      "Livelihood is part of life"
+     ],
+     [
+      "D.K. Basu, 1997",
+      "Rules for arrest and custody"
+     ],
+     [
+      "Navtej Johar, 2018",
+      "Consensual same-sex relations not a crime"
+     ],
+     [
+      "Puttaswamy, 2017",
+      "Privacy and proportionality"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Article 22 and preventive detention",
+   "paras": [
+    "A person who is arrested must be told the reasons, may consult a lawyer of choice and must be produced before a magistrate within **24 hours**. These rules do not protect enemy aliens or persons under **preventive detention**, which is detention to stop a future act. Such detention beyond **three months** needs the approval of an **Advisory Board**. The 44th Amendment wanted to reduce this to two months, but that part has never been brought into force. Special laws such as the **UAPA** make bail very hard. In **Najeeb (2021)** the Court said that long delay in trial can still justify bail."
+   ]
+  },
+  {
+   "h": "Balance",
+   "paras": [
+    "India is unusual in allowing preventive detention in peacetime by its Constitution. Security is a real need. The danger is that the **process becomes the punishment**. The right balance needs written reasons, time limits, quick review and compensation for wrongful detention."
+   ]
+  }
+ ],
+ "traps": [
+  "Article 19 is only for citizens. Articles 20, 21 and 22 protect every person.",
+  "\"Procedure established by law\" is in the text; the idea of due process entered through Maneka Gandhi.",
+  "Articles 20 and 21 cannot be suspended even during a national emergency."
+ ],
+ "q": {
+  "text": "The right to life has become a source of many rights that the Constitution never listed. Is this a strength or a risk?",
+  "marks": 15,
+  "frame": [
+   "Introduction: from Gopalan to Maneka Gandhi.",
+   "Strength: dignity, livelihood, privacy, environment.",
+   "Risk: vague rights, judicial policy-making, weak enforcement.",
+   "Way forward: statutes with budgets, clear tests such as proportionality.",
+   "Conclusion."
+  ]
+ },
+ "sources": [
+  {
+   "t": "The Constitution of India",
+   "u": "https://legislative.gov.in/constitution-of-india/"
+  },
+  {
+   "t": "Supreme Court of India, judgments",
+   "u": "https://www.sci.gov.in/"
+  }
+ ],
+ "updated": "2026-12-24"
+}

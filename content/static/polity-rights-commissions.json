@@ -1,0 +1,108 @@
+{
+ "id": "polity-rights-commissions",
+ "topic": "b09",
+ "gs": "GS2",
+ "subject": "Polity",
+ "title": "Human rights, women, children, minorities and disability commissions",
+ "summary": "Statutory watchdogs for rights: powers, limits and reform.",
+ "intro": "Statutory commissions are created by ordinary law. They bring rights closer to people who cannot reach a court, but few of them have teeth.",
+ "sections": [
+  {
+   "h": "National Human Rights Commission",
+   "paras": [
+    "It was set up under the **Protection of Human Rights Act, 1993**, in line with the **Paris Principles**. The chairperson is a former Chief Justice or judge of the Supreme Court, a change made in **2019**. The term is **three years** or up to 70. A committee chosen by law advises the President on appointment. It includes the Prime Minister, the Speaker, the Home Minister, the Leaders of Opposition in both Houses and the Deputy Chairman of the Rajya Sabha. The Commission can act on its own, visit jails, call witnesses like a civil court and advise compensation. It **cannot punish**. It cannot act on events more than **one year old**, and for the armed forces it can only ask the Union for a report."
+   ]
+  },
+  {
+   "h": "A question of standing",
+   "paras": [
+    "The global alliance of such bodies put off India's review in 2023 and 2024. In 2025 its committee advised a fall from **\"A\" to \"B\"**, citing the use of police officers in inquiries and lack of independence and diversity. A further review was due late in 2026. The Commission has called itself independent and has pointed to its record on custodial death and bonded labour. Former judges have used the phrase **toothless tiger**."
+   ]
+  },
+  {
+   "h": "Other bodies",
+   "paras": [
+    "The six minorities are Muslims, Christians, Sikhs, Buddhists, Parsis and Jains. In December 2026 the child rights commission published **draft guidelines** on children's use of social media, which rely on parental consent and safer design."
+   ],
+   "table": {
+    "head": [
+     "Body",
+     "Law",
+     "Point to remember"
+    ],
+    "rows": [
+     [
+      "National Commission for Women",
+      "Act of 1990",
+      "Reviews laws; complaints; no power to enforce"
+     ],
+     [
+      "National Commission for Minorities",
+      "Act of 1992",
+      "Six notified communities"
+     ],
+     [
+      "National Commission for Protection of Child Rights",
+      "Act of 2005",
+      "Child is anyone below 18; watches education and POCSO laws"
+     ],
+     [
+      "Chief Commissioner for Persons with Disabilities",
+      "Act of 2016",
+      "21 disabilities; can take up complaints"
+     ],
+     [
+      "State Human Rights Commissions",
+      "Act of 1993",
+      "Matters in State and Concurrent Lists"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Why impact is limited",
+   "paras": [
+    "There are four reasons. Advice is **not binding**. Governments choose the members, and posts often stay empty. Staff come on loan from the same departments they must examine. Reports are placed late and rarely debated. State commissions are weaker still, and some have not worked for long periods."
+   ]
+  },
+  {
+   "h": "What they do achieve",
+   "paras": [
+    "They create a **record** of abuse, set standards and give a hearing to people who are otherwise ignored. The rights commission's guidelines on encounters and its action in the Gujarat cases after 2002 influenced the courts. A bold chairperson, as Justice **J.S. Verma** was, can give a weak law a strong voice."
+   ]
+  },
+  {
+   "h": "Reform",
+   "paras": [
+    "The **Ahmadi Committee (2000)** and others asked for the power to look into the armed forces, longer time limits and independent investigators. Selection should be open and diverse. Governments should reply within a **fixed time with reasons**. South Africa shows that a commission is stronger when its independence is written in the constitution and Parliament appoints it. Rights need courts, but they also need bodies that **listen before the case begins**."
+   ]
+  }
+ ],
+ "traps": [
+  "The NHRC is statutory, not constitutional.",
+  "The commissions for SCs, STs and Backward Classes are constitutional; those for women, minorities and children are not.",
+  "The NHRC cannot take up a matter after one year from the event."
+ ],
+ "q": {
+  "text": "India has many rights commissions but few effective ones. Examine and suggest reforms.",
+  "marks": 15,
+  "frame": [
+   "Introduction: purpose and Paris Principles.",
+   "Achievements: record, standards, relief.",
+   "Limits: advice, appointments, staff, time bar.",
+   "Comparison: South Africa.",
+   "Reforms and conclusion."
+  ]
+ },
+ "sources": [
+  {
+   "t": "National Human Rights Commission",
+   "u": "https://nhrc.nic.in/"
+  },
+  {
+   "t": "The Protection of Human Rights Act, 1993",
+   "u": "https://www.indiacode.nic.in/"
+  }
+ ],
+ "updated": "2026-12-24"
+}

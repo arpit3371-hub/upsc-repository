@@ -1,0 +1,108 @@
+{
+ "id": "polity-parliament-work",
+ "topic": "b05",
+ "gs": "GS2",
+ "subject": "Polity",
+ "title": "Parliament II: sessions, law-making, budget and committees",
+ "summary": "How a Bill becomes law, how money is controlled and why scrutiny is falling.",
+ "intro": "Parliament speaks through procedure. Knowing the steps shows where scrutiny happens and where it is lost.",
+ "sections": [
+  {
+   "h": "Sessions and devices",
+   "paras": [
+    "The President summons Parliament, and not more than **six months** may pass between two sessions. There are usually three: **Budget, Monsoon and Winter**. **Adjournment** pauses a sitting, **prorogation** ends a session and **dissolution** ends the Lok Sabha itself. **Quorum** is one-tenth. A **starred question** gets an oral answer and allows further questions. **Zero Hour** is an Indian habit since the 1960s and is not in the rules. An **adjournment motion** interrupts business for an urgent matter. A **no-confidence motion** needs the support of 50 members and can be moved only in the Lok Sabha."
+   ]
+  },
+  {
+   "h": "How a Bill becomes law",
+   "paras": [
+    "A Bill has three readings, and the detailed work is best done in **committee**. The President may give assent, withhold it or **return** a Bill once, but not a Money Bill. Joint sittings have been held only **three times**: on dowry (1961), banking (1978) and terrorism (2002). The use of the **Money Bill** route for laws such as Aadhaar is disputed. A question on this from **Rojer Mathew (2019)** is still pending before seven judges."
+   ],
+   "table": {
+    "head": [
+     "Type",
+     "Where introduced",
+     "Majority",
+     "Joint sitting"
+    ],
+    "rows": [
+     [
+      "Ordinary Bill",
+      "Either House",
+      "Simple",
+      "Yes, Article 108"
+     ],
+     [
+      "Money Bill, Article 110",
+      "Lok Sabha, on President's recommendation",
+      "Simple",
+      "No"
+     ],
+     [
+      "Financial Bill of first kind",
+      "Lok Sabha, on recommendation",
+      "Simple",
+      "Yes"
+     ],
+     [
+      "Amendment Bill, Article 368",
+      "Either House",
+      "Special",
+      "No"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Ordinances",
+   "paras": [
+    "Under **Article 123** the President may issue an ordinance when at least one House is not sitting and quick action is needed. It must be approved within **six weeks** of the next sitting. In **D.C. Wadhwa (1987)** and **Krishna Kumar Singh (2017)** the Court called repeated re-issue a fraud on the Constitution."
+   ]
+  },
+  {
+   "h": "Control over money",
+   "paras": [
+    "**Article 112** requires an annual financial statement. Spending **charged** on the Consolidated Fund, such as judges' salaries, is discussed but not voted. The rest is voted as **demands for grants**, and members may move policy, economy and token **cut motions**. The **Appropriation Bill** permits withdrawal and the **Finance Bill** gives effect to taxes. A **vote on account** gives money for a short time. Many demands pass without debate through the **guillotine**. Since 2017 the Railway Budget is merged, and the date is 1 February."
+   ]
+  },
+  {
+   "h": "Committees",
+   "paras": [
+    "The **Public Accounts Committee** of 22 members studies the CAG's reports and is by custom led by the opposition. The **Estimates Committee** has 30 members, all from the Lok Sabha. The **Committee on Public Undertakings** has 22. Ministers cannot be members. The **24 departmentally related standing committees**, begun in 1993, study Bills and budgets. Their share of work has fallen: about **71%** of Bills went to committees in 2009-14 and about a **fifth** in the present Lok Sabha (PRS)."
+   ]
+  },
+  {
+   "h": "Reform",
+   "paras": [
+    "Sittings have fallen to about half of the level of the 1950s. The **NCRWC (2002)** asked for at least 120 days a year for the Lok Sabha and 100 for the Rajya Sabha. Other useful steps are automatic reference of Bills to committees, a fixed calendar, time for the opposition and research support. Disruption has two parents: a government that avoids debate and an opposition that finds noise more useful than argument."
+   ]
+  }
+ ],
+ "traps": [
+  "Zero Hour is not mentioned in the Rules of Procedure.",
+  "There is no joint sitting for Money Bills and amendment Bills.",
+  "The Rajya Sabha has no role in voting demands for grants, though it discusses the budget."
+ ],
+ "q": {
+  "text": "Parliamentary committees are Parliament in action. Examine their role and the reasons for their decline.",
+  "marks": 15,
+  "frame": [
+   "Introduction: Woodrow Wilson's idea of committees at work.",
+   "Role: detail, consensus, expertise, oversight.",
+   "Decline: PRS data, short sessions, haste.",
+   "Reforms: compulsory reference, longer terms, response with reasons.",
+   "Conclusion."
+  ]
+ },
+ "sources": [
+  {
+   "t": "PRS, Vital Stats",
+   "u": "https://prsindia.org/parliamenttrack/vital-stats"
+  },
+  {
+   "t": "Digital Sansad",
+   "u": "https://sansad.in/"
+  }
+ ],
+ "updated": "2026-12-24"
+}

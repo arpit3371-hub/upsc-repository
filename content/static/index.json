@@ -16,6 +16,62 @@
   "summary": "Two ideas that explain most of India's relief, earthquakes, rainfall and farming."
  },
  {
+  "id": "polity-background",
+  "topic": "b01",
+  "gs": "GS2",
+  "subject": "Polity",
+  "title": "From Company rule to the Constituent Assembly",
+  "summary": "The laws of 1773 to 1947, what each one added, and how the Constitution was written."
+ },
+ {
+  "id": "polity-features-preamble",
+  "topic": "b01",
+  "gs": "GS2",
+  "subject": "Polity",
+  "title": "Salient features and the Preamble",
+  "summary": "What is special about the Constitution, where its ideas came from and what each word of the Preamble means."
+ },
+ {
+  "id": "polity-union-citizenship",
+  "topic": "b01",
+  "gs": "GS2",
+  "subject": "Polity",
+  "title": "The Union, its territory and citizenship",
+  "summary": "How States are made and changed, and who is a citizen of India."
+ },
+ {
+  "id": "polity-fr-equality",
+  "topic": "b01",
+  "gs": "GS2",
+  "subject": "Polity",
+  "title": "Fundamental Rights I: the State and the right to equality",
+  "summary": "Articles 12 to 18, reasonable classification, reservation and the abolition of untouchability."
+ },
+ {
+  "id": "polity-fr-freedom",
+  "topic": "b01",
+  "gs": "GS2",
+  "subject": "Polity",
+  "title": "Fundamental Rights II: freedom and personal liberty",
+  "summary": "Articles 19 to 22: speech, protection in criminal cases, the growth of Article 21 and preventive detention."
+ },
+ {
+  "id": "polity-fr-other",
+  "topic": "b01",
+  "gs": "GS2",
+  "subject": "Polity",
+  "title": "Fundamental Rights III: exploitation, religion, minorities, property and remedies",
+  "summary": "Articles 23 to 35, Article 300A and the five writs."
+ },
+ {
+  "id": "polity-dpsp-duties",
+  "topic": "b01",
+  "gs": "GS2",
+  "subject": "Polity",
+  "title": "Directive Principles and Fundamental Duties",
+  "summary": "Part IV, Part IVA, their link with rights and the Uniform Civil Code debate."
+ },
+ {
   "id": "constitution-basic-structure",
   "topic": "b01",
   "gs": "GS2",
@@ -24,12 +80,228 @@
   "summary": "Where the Constitution came from, how it changes, and what can never be destroyed."
  },
  {
+  "id": "polity-federalism",
+  "topic": "b02",
+  "gs": "GS2",
+  "subject": "Polity",
+  "title": "Federalism and Centre-State relations",
+  "summary": "Legislative and administrative relations, commissions, inter-State disputes and today's points of tension."
+ },
+ {
+  "id": "polity-fiscal-federalism",
+  "topic": "b02",
+  "gs": "GS2",
+  "subject": "Polity",
+  "title": "Fiscal federalism: taxes, grants, GST and the Finance Commission",
+  "summary": "Who taxes, who spends and how the money is shared."
+ },
+ {
+  "id": "polity-emergency",
+  "topic": "b02",
+  "gs": "GS2",
+  "subject": "Polity",
+  "title": "Emergency provisions",
+  "summary": "National emergency, President's Rule and financial emergency, with the lessons of 1975 and Bommai."
+ },
+ {
+  "id": "polity-special-provisions",
+  "topic": "b02",
+  "gs": "GS2",
+  "subject": "Polity",
+  "title": "Union Territories, scheduled areas and special provisions for States",
+  "summary": "Asymmetric federalism: Articles 239 to 241, 371 to 371J and the Fifth and Sixth Schedules."
+ },
+ {
+  "id": "polity-local-government",
+  "topic": "b02",
+  "gs": "GS2",
+  "subject": "Polity",
+  "title": "Panchayats, municipalities and co-operatives",
+  "summary": "The 73rd, 74th and 97th Amendments: structure, money, performance and reform."
+ },
+ {
+  "id": "polity-separation-review",
+  "topic": "b03",
+  "gs": "GS2",
+  "subject": "Polity",
+  "title": "Separation of powers, judicial review and public interest litigation",
+  "summary": "How the three organs check one another and when activism becomes overreach."
+ },
+ {
+  "id": "polity-tribunals-adr",
+  "topic": "b03",
+  "gs": "GS2",
+  "subject": "Polity",
+  "title": "Tribunals and alternative ways to settle disputes",
+  "summary": "Administrative justice, the 2026 Tribunals Act, Lok Adalats, arbitration, mediation and Gram Nyayalayas."
+ },
+ {
+  "id": "polity-parliament",
+  "topic": "b05",
+  "gs": "GS2",
+  "subject": "Polity",
+  "title": "Parliament I: composition, members and presiding officers",
+  "summary": "Lok Sabha, Rajya Sabha, seats after the 107th Amendment, qualifications, Speaker and Chairman."
+ },
+ {
+  "id": "polity-parliament-work",
+  "topic": "b05",
+  "gs": "GS2",
+  "subject": "Polity",
+  "title": "Parliament II: sessions, law-making, budget and committees",
+  "summary": "How a Bill becomes law, how money is controlled and why scrutiny is falling."
+ },
+ {
+  "id": "polity-privileges-defection",
+  "topic": "b05",
+  "gs": "GS2",
+  "subject": "Polity",
+  "title": "Parliamentary privileges and the anti-defection law",
+  "summary": "Articles 105 and 194, the Tenth Schedule and the need for reform."
+ },
+ {
+  "id": "polity-state-legislature",
+  "topic": "b05",
+  "gs": "GS2",
+  "subject": "Polity",
+  "title": "State legislatures",
+  "summary": "Assembly and Council, differences from Parliament and why States legislate so little."
+ },
+ {
+  "id": "polity-president",
+  "topic": "b06",
+  "gs": "GS2",
+  "subject": "Polity",
+  "title": "The President and the Vice-President",
+  "summary": "Election, powers, veto, pardon and real discretion."
+ },
+ {
+  "id": "polity-governor",
+  "topic": "b06",
+  "gs": "GS2",
+  "subject": "Polity",
+  "title": "The Governor",
+  "summary": "Constitutional position, discretion, the quarrel over Bills and proposals for reform."
+ },
+ {
+  "id": "polity-pm-cm",
+  "topic": "b06",
+  "gs": "GS2",
+  "subject": "Polity",
+  "title": "Prime Minister, Chief Minister and Councils of Ministers",
+  "summary": "Real executive power at both levels, collective responsibility and prime ministerial government."
+ },
+ {
+  "id": "polity-ministries-civil-services",
+  "topic": "b06",
+  "gs": "GS2",
+  "subject": "Polity",
+  "title": "Ministries, departments and the civil services",
+  "summary": "How government is organised, Articles 308 to 323 and the debate on neutrality and reform."
+ },
+ {
+  "id": "polity-judiciary",
+  "topic": "b06",
+  "gs": "GS2",
+  "subject": "Polity",
+  "title": "The Supreme Court, High Courts and subordinate courts",
+  "summary": "Structure, jurisdiction and the challenge of pendency."
+ },
+ {
+  "id": "polity-judicial-appointments",
+  "topic": "b06",
+  "gs": "GS2",
+  "subject": "Polity",
+  "title": "Appointment, transfer and accountability of judges",
+  "summary": "The collegium, the NJAC case, removal of judges and ideas for reform."
+ },
+ {
+  "id": "polity-parties-pressure",
+  "topic": "b06",
+  "gs": "GS2",
+  "subject": "Polity",
+  "title": "Political parties, pressure groups and associations",
+  "summary": "Recognition, party democracy, money and the role of organised interests."
+ },
+ {
+  "id": "polity-rpa",
+  "topic": "b07",
+  "gs": "GS2",
+  "subject": "Polity",
+  "title": "The Representation of the People Acts, 1950 and 1951",
+  "summary": "Rolls and seats, qualifications, disqualification, corrupt practices and election disputes."
+ },
+ {
+  "id": "polity-electoral-reforms",
+  "topic": "b07",
+  "gs": "GS2",
+  "subject": "Polity",
+  "title": "Electoral reforms",
+  "summary": "Money, crime, media, simultaneous elections and the voting system."
+ },
+ {
+  "id": "polity-eci",
+  "topic": "b08",
+  "gs": "GS2",
+  "subject": "Polity",
+  "title": "Election Commission of India and State Election Commissions",
+  "summary": "Article 324, appointment, powers and the question of trust."
+ },
+ {
   "id": "constitutional-bodies",
   "topic": "b08",
   "gs": "GS2",
   "subject": "Polity",
   "title": "Constitutional bodies",
   "summary": "Articles, appointment, removal and the real test of independence, in one table."
+ },
+ {
+  "id": "polity-cag-psc-law-officers",
+  "topic": "b08",
+  "gs": "GS2",
+  "subject": "Polity",
+  "title": "CAG, Public Service Commissions, Attorney General and national commissions",
+  "summary": "Audit, merit, legal advice and safeguards for SCs, STs and backward classes."
+ },
+ {
+  "id": "polity-rights-commissions",
+  "topic": "b09",
+  "gs": "GS2",
+  "subject": "Polity",
+  "title": "Human rights, women, children, minorities and disability commissions",
+  "summary": "Statutory watchdogs for rights: powers, limits and reform."
+ },
+ {
+  "id": "polity-watchdogs",
+  "topic": "b09",
+  "gs": "GS2",
+  "subject": "Polity",
+  "title": "Lokpal, CVC, CBI and the Information Commissions",
+  "summary": "Institutions against corruption and secrecy, and why they often fall silent."
+ },
+ {
+  "id": "polity-regulators",
+  "topic": "b09",
+  "gs": "GS2",
+  "subject": "Polity",
+  "title": "Regulators, NITI Aayog and quasi-judicial bodies",
+  "summary": "SEBI, RBI, TRAI, CCI, NGT and others: why they exist and who watches them."
+ },
+ {
+  "id": "polity-comparison-us-uk",
+  "topic": "b04",
+  "gs": "GS2",
+  "subject": "Polity",
+  "title": "Comparing constitutions I: forms of government, the United States and the United Kingdom",
+  "summary": "Parliamentary and presidential, federal and unitary, with India beside the two oldest models."
+ },
+ {
+  "id": "polity-comparison-others",
+  "topic": "b04",
+  "gs": "GS2",
+  "subject": "Polity",
+  "title": "Comparing constitutions II: France, Germany, Canada, Australia, South Africa, Japan, Switzerland and China",
+  "summary": "What each model does differently and one lesson from each."
  },
  {
   "id": "government-budgeting",

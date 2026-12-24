@@ -1,0 +1,151 @@
+{
+ "id": "polity-special-provisions",
+ "topic": "b02",
+ "gs": "GS2",
+ "subject": "Polity",
+ "title": "Union Territories, scheduled areas and special provisions for States",
+ "summary": "Asymmetric federalism: Articles 239 to 241, 371 to 371J and the Fifth and Sixth Schedules.",
+ "intro": "Equal treatment does not always mean the same treatment. The Constitution gives different arrangements to different regions so that all can stay together.",
+ "sections": [
+  {
+   "h": "Union Territories",
+   "paras": [
+    "Union Territories are governed by the **President through an administrator** (Article 239). They exist for reasons of strategy, size, culture or the needs of the capital. **Puducherry** has an assembly under Article 239A. **Delhi** has a special place under **Article 239AA**, added by the **69th Amendment (1991)**. Its assembly can make laws on State and Concurrent subjects except **public order, police and land**. In **2018** the Court held that the Lieutenant Governor is bound by the advice of ministers in their field. In **2023** it gave the elected government control over services, and Parliament then passed a law that changed this by creating a **National Capital Civil Service Authority**. **Jammu and Kashmir** became a Union Territory with an assembly in 2019, and Ladakh one without."
+   ]
+  },
+  {
+   "h": "Article 370",
+   "paras": [
+    "Article 370 gave Jammu and Kashmir its own constitution and limited the reach of Union laws. In August 2019 the President and Parliament ended this. In **December 2023** five judges upheld the change and called the Article a **temporary provision**. The Court asked for elections to be held by September 2024, which was done, and for statehood to be restored **as early as possible**. Critics say that the ruling left open whether a State can be turned into a Union Territory while its assembly is not sitting."
+   ]
+  },
+  {
+   "h": "Articles 371 to 371J",
+   "paras": [
+    "In 2026 the Union offered **Ladakh** safeguards on the lines of Article 371, while local bodies continued to ask for the Sixth Schedule. Talks had not ended when this note was written."
+   ],
+   "table": {
+    "head": [
+     "Article",
+     "State",
+     "Main point"
+    ],
+    "rows": [
+     [
+      "371",
+      "Maharashtra, Gujarat",
+      "Development boards for some regions"
+     ],
+     [
+      "371A",
+      "Nagaland",
+      "Custom, land and resources protected from Union law without assembly's consent"
+     ],
+     [
+      "371B, 371C",
+      "Assam, Manipur",
+      "Assembly committees for tribal or hill areas"
+     ],
+     [
+      "371D, 371E",
+      "Andhra Pradesh, Telangana",
+      "Fair chance in jobs and education; central university"
+     ],
+     [
+      "371F",
+      "Sikkim",
+      "Protection of old laws; assembly of at least 30"
+     ],
+     [
+      "371G",
+      "Mizoram",
+      "Custom and land protected"
+     ],
+     [
+      "371H",
+      "Arunachal Pradesh",
+      "Governor's special duty for law and order"
+     ],
+     [
+      "371I",
+      "Goa",
+      "Assembly of at least 30"
+     ],
+     [
+      "371J",
+      "Karnataka",
+      "Development of the Hyderabad-Karnataka region"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Fifth and Sixth Schedules",
+   "paras": [
+    "The **Fifth Schedule** covers scheduled areas in ten States. The Governor may change or bar the application of laws and reports to the President, and a **Tribes Advisory Council** gives advice. In **Samatha (1997)** the Court barred the transfer of tribal land there to private mining firms. **PESA (1996)** extends panchayats to these areas with a central role for the Gram Sabha. The **Sixth Schedule** covers tribal areas of **Assam, Meghalaya, Tripura and Mizoram**. It creates **autonomous district councils** with powers to make laws on land, forests, inheritance and custom, and to run courts for local disputes."
+   ],
+   "table": {
+    "head": [
+     "Point",
+     "Fifth Schedule",
+     "Sixth Schedule"
+    ],
+    "rows": [
+     [
+      "Where",
+      "Ten States outside the North-East",
+      "Four States of the North-East"
+     ],
+     [
+      "Body",
+      "Advisory council",
+      "Elected council with law-making power"
+     ],
+     [
+      "Main authority",
+      "Governor",
+      "District council"
+     ],
+     [
+      "Panchayats",
+      "Extended through PESA",
+      "Not applicable"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Does asymmetry work?",
+   "paras": [
+    "**Louise Tillin** and others show that special provisions are often weaker in practice than on paper. Councils depend on State governments for money, and Governors rarely use Fifth Schedule powers. Still, the alternative is worse. Mizoram's peace after 1986 rested on accommodation. The principle to defend is that **unity is stronger when it makes room for difference**."
+   ]
+  }
+ ],
+ "traps": [
+  "Panchayat provisions do not apply to Sixth Schedule areas; PESA applies only to the Fifth.",
+  "Manipur's hill areas are under Article 371C, not the Sixth Schedule.",
+  "Delhi's assembly cannot legislate on public order, police and land."
+ ],
+ "q": {
+  "text": "Asymmetric federalism is a bridge to unity and not a road to separation. Discuss with examples.",
+  "marks": 15,
+  "frame": [
+   "Introduction: meaning of asymmetry.",
+   "Examples: Nagaland, Mizoram, Sixth Schedule, Delhi.",
+   "Fears: inequality among States, demand for more.",
+   "Lessons: Article 370, Ladakh, Mizoram.",
+   "Conclusion."
+  ]
+ },
+ "sources": [
+  {
+   "t": "The Constitution of India",
+   "u": "https://legislative.gov.in/constitution-of-india/"
+  },
+  {
+   "t": "Ministry of Tribal Affairs",
+   "u": "https://tribal.nic.in/"
+  }
+ ],
+ "updated": "2026-12-24"
+}

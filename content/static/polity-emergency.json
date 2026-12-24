@@ -1,0 +1,103 @@
+{
+ "id": "polity-emergency",
+ "topic": "b02",
+ "gs": "GS2",
+ "subject": "Polity",
+ "title": "Emergency provisions",
+ "summary": "National emergency, President's Rule and financial emergency, with the lessons of 1975 and Bommai.",
+ "intro": "An emergency turns a federal system into a unitary one without changing the text. That is why its use needs strict conditions.",
+ "sections": [
+  {
+   "h": "National emergency: Article 352",
+   "paras": [
+    "The President may proclaim it when the security of India or a part of it is threatened by **war, external aggression or armed rebellion**. The last phrase replaced \"internal disturbance\" in 1978. The advice must come **in writing from the Cabinet**. Both Houses must approve within **one month** by a **special majority**, and approval lasts six months at a time. The Lok Sabha can end it by a simple majority. It has been used **three times**: in 1962, 1971 and 1975. During it Parliament can legislate on State subjects, and the life of the Lok Sabha may be extended by a year at a time."
+   ]
+  },
+  {
+   "h": "Effect on rights",
+   "paras": [
+    "Under **Article 358** the freedoms in Article 19 are suspended automatically, but only when the emergency is for **war or external aggression**. Under **Article 359** the President may suspend the right to move courts for named rights, **except Articles 20 and 21**. This exception is the answer of the 44th Amendment to **ADM Jabalpur (1976)**, in which the majority had held that a detained person had no remedy. Justice **H.R. Khanna** alone dissented. In **Puttaswamy (2017)** the Court formally overruled that judgment."
+   ]
+  },
+  {
+   "h": "President's Rule: Article 356",
+   "paras": [
+    "If the President is satisfied, on a **Governor's report or otherwise**, that the government of a State cannot run by the Constitution, the Union may take over. **Article 365** adds failure to follow Union directions. Parliament must approve within **two months** by simple majority. It lasts six months at a time, up to a **maximum of three years**. Beyond one year it needs a national emergency in some part of India and a certificate from the Election Commission. The **High Court's powers are not touched**.",
+    "**Ambedkar** hoped that Article 356 would remain a dead letter. It has been used more than a hundred times. In **S.R. Bommai (1994)** nine judges set limits. The proclamation is open to **judicial review**. The majority must be tested on the **floor of the House**. The assembly should not be dissolved before Parliament approves. A government that acts against **secularism** can be dismissed. In **Rameshwar Prasad (2006)** the Court held the dissolution of the Bihar Assembly unconstitutional. Use has fallen sharply since."
+   ],
+   "table": {
+    "head": [
+     "Point",
+     "National emergency",
+     "President's Rule"
+    ],
+    "rows": [
+     [
+      "Ground",
+      "War, external aggression, armed rebellion",
+      "Failure of constitutional machinery"
+     ],
+     [
+      "Approval",
+      "One month, special majority",
+      "Two months, simple majority"
+     ],
+     [
+      "Longest period",
+      "No limit, renewed every six months",
+      "Three years"
+     ],
+     [
+      "State government",
+      "Continues",
+      "Dismissed or suspended"
+     ],
+     [
+      "Rights",
+      "Can be affected",
+      "No effect"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Financial emergency: Article 360",
+   "paras": [
+    "It can be proclaimed when the **financial stability or credit** of India is threatened. Parliament must approve within two months by simple majority, and it then has no time limit. The Union can direct States to be thrifty and reduce salaries, including those of judges. It has **never been used**, not even in 1991."
+   ]
+  },
+  {
+   "h": "Lessons",
+   "paras": [
+    "The Emergency of 1975 showed how fast institutions can bend: press censorship, mass detention and forced sterilisation came within months. The 44th Amendment repaired the text. The deeper safeguards are a **free press, brave judges and an alert public**. Disasters such as a pandemic are handled by ordinary laws, and some experts want a separate law with regular review by Parliament for such cases."
+   ]
+  }
+ ],
+ "traps": [
+  "Written advice must come from the Cabinet, not the whole Council of Ministers.",
+  "President's Rule has no effect on Fundamental Rights.",
+  "Article 19 is suspended automatically only for war or external aggression, not for armed rebellion."
+ ],
+ "q": {
+  "text": "S.R. Bommai changed Article 356 from a political weapon into a last resort. Examine.",
+  "marks": 15,
+  "frame": [
+   "Introduction: Ambedkar's dead letter and the record before 1994.",
+   "What Bommai held.",
+   "Effect: fewer cases, floor tests, judicial review.",
+   "Remaining gaps: role of Governors, defections, speed of courts.",
+   "Conclusion with Sarkaria and Punchhi."
+  ]
+ },
+ "sources": [
+  {
+   "t": "The Constitution of India",
+   "u": "https://legislative.gov.in/constitution-of-india/"
+  },
+  {
+   "t": "S.R. Bommai v. Union of India, 1994",
+   "u": "https://main.sci.gov.in/"
+  }
+ ],
+ "updated": "2026-12-24"
+}

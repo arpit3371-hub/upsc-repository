@@ -1,0 +1,102 @@
+{
+ "id": "polity-separation-review",
+ "topic": "b03",
+ "gs": "GS2",
+ "subject": "Polity",
+ "title": "Separation of powers, judicial review and public interest litigation",
+ "summary": "How the three organs check one another and when activism becomes overreach.",
+ "intro": "Power that is divided is easier to control. India does not separate its organs fully, but it gives each a way to stop the others.",
+ "sections": [
+  {
+   "h": "Separation the Indian way",
+   "paras": [
+    "**Montesquieu** warned that liberty is lost when one person makes the law, carries it out and judges by it. The United States follows a strict separation. India has a **functional** one, since ministers sit in the legislature. **Article 50** asks for a judiciary separate from the executive. **Articles 121 and 211** bar legislatures from discussing a judge's conduct, except during removal. **Articles 122 and 212** bar courts from questioning procedure in the House. In **Indira Gandhi v. Raj Narain (1975)** the Court treated separation as part of the basic structure."
+   ],
+   "table": {
+    "head": [
+     "Check",
+     "By whom",
+     "On whom"
+    ],
+    "rows": [
+     [
+      "Questions, no-confidence",
+      "Legislature",
+      "Executive"
+     ],
+     [
+      "Removal of judges",
+      "Parliament",
+      "Judiciary"
+     ],
+     [
+      "Judicial review",
+      "Courts",
+      "Legislature and executive"
+     ],
+     [
+      "Appointments, pardons",
+      "Executive",
+      "Judiciary"
+     ],
+     [
+      "Veto or return of Bills",
+      "President, Governor",
+      "Legislature"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Judicial review",
+   "paras": [
+    "Courts can test **laws, executive orders and constitutional amendments**. The power rests on Articles **13, 32, 131 to 136, 143, 226 and 227**. The grounds are violation of Fundamental Rights, lack of competence and conflict with the Constitution. For amendments the test is the **basic structure**. In **I.R. Coelho (2007)** the Court held that laws placed in the **Ninth Schedule** after 24 April 1973 can also be reviewed. In **L. Chandra Kumar (1997)** it said that the review power of High Courts cannot be taken away."
+   ]
+  },
+  {
+   "h": "Public interest litigation",
+   "paras": [
+    "After the Emergency judges **P.N. Bhagwati** and **V.R. Krishna Iyer** relaxed the rule that only an injured person may sue. Anyone acting in good faith can now approach the court for those who cannot. PIL freed prisoners awaiting trial, bonded labourers and people harmed by pollution. It led to rules on sexual harassment in **Vishaka (1997)** and on food in the PUCL case. Misuse also grew, with cases filed for publicity or business rivalry. In **Balwant Singh Chaufal (2010)** the Court gave guidelines: check the petitioner, give priority to large public harm and punish frivolous cases with costs."
+   ]
+  },
+  {
+   "h": "Activism and restraint",
+   "paras": [
+    "**Judicial activism** means using review with energy to protect rights. **Judicial overreach** means entering the field of policy, as critics said of bans near highways and of the management of cricket. Supporters answer that courts act because others do not. **Pratap Bhanu Mehta** warns that decisions then depend on the judge and not on principle. A useful guide is to ask three things. Is a **right** at stake? Is there a **vacuum in law**? Can the court **enforce** its order? If the answers are yes, action is easier to defend."
+   ]
+  },
+  {
+   "h": "Three organs in dialogue",
+   "paras": [
+    "Recent years show the give and take. The Court struck down the NJAC in 2015 and electoral bonds in 2024. It upheld the voter roll revision in May 2026. Parliament changed the law on election commissioners after a judgment and wrote a new Tribunals Act in 2026 after the old one fell. In **November 2025** the Court said that judges cannot fix a timetable for Governors in general terms. No organ has the last word for ever. The health of the system depends on **reasons given in public** and on mutual respect."
+   ]
+  }
+ ],
+ "traps": [
+  "The term judicial review is not used in the Constitution, but the power is there.",
+  "Article 122 protects procedure in Parliament, not illegality or unconstitutional acts.",
+  "PIL has no statute behind it. It was created by judges."
+ ],
+ "q": {
+  "text": "Judicial activism is a symptom of weak institutions elsewhere. Do you agree?",
+  "marks": 15,
+  "frame": [
+   "Introduction: activism, overreach, restraint.",
+   "Evidence: Vishaka, prisons, environment, elections.",
+   "Counter: judges' own reach for power, selective hearing.",
+   "Test: rights, vacuum, ability to enforce.",
+   "Conclusion: stronger legislatures reduce the need."
+  ]
+ },
+ "sources": [
+  {
+   "t": "Supreme Court of India",
+   "u": "https://www.sci.gov.in/"
+  },
+  {
+   "t": "S.P. Sathe, Judicial Activism in India, 2002",
+   "u": ""
+  }
+ ],
+ "updated": "2026-12-24"
+}

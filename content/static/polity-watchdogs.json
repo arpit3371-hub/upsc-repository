@@ -1,0 +1,107 @@
+{
+ "id": "polity-watchdogs",
+ "topic": "b09",
+ "gs": "GS2",
+ "subject": "Polity",
+ "title": "Lokpal, CVC, CBI and the Information Commissions",
+ "summary": "Institutions against corruption and secrecy, and why they often fall silent.",
+ "intro": "Corruption grows in secrecy and slow justice. India has built several watchdogs, and the common question is who holds the leash.",
+ "sections": [
+  {
+   "h": "Lokpal and Lokayuktas",
+   "paras": [
+    "The idea comes from the Scandinavian **ombudsman**. The **First Administrative Reforms Commission (1966)** proposed it, and it took nearly fifty years and the movement of 2011 to become the **Lokpal and Lokayuktas Act, 2013**. The first Lokpal took office in 2019. It has a chairperson and up to **eight members**, half of them judicial and at least half from Scheduled Castes, Scheduled Tribes, backward classes, minorities and women. It covers the **Prime Minister, with exceptions** for security and foreign affairs, ministers, members of Parliament and officials. It can direct the CBI in cases it sends. In early 2025 the Lokpal said that it could look into complaints against High Court judges. The **Supreme Court stayed** that order. The number of prosecutions has been small. Many States have weak Lokayuktas; **Karnataka** and **Kerala** have been the most active at different times."
+   ]
+  },
+  {
+   "h": "Central Vigilance Commission",
+   "paras": [
+    "It was created in 1964 on the advice of the **Santhanam Committee** and became statutory in **2003** after **Vineet Narain (1997)**. It has a chief commissioner and up to two others. The Prime Minister, the Home Minister and the Leader of Opposition choose them. It supervises vigilance work in Union bodies and the CBI's corruption cases. It is an **advisory** body and cannot punish."
+   ]
+  },
+  {
+   "h": "Central Bureau of Investigation",
+   "paras": [
+    "The CBI works under the **Delhi Special Police Establishment Act, 1946** and has no law of its own. The Prime Minister, Leader of Opposition and Chief Justice choose the director, who has a term of **two years**, extendable up to five. **States must consent** before it can act on their soil (Section 6), unless a constitutional court orders it. Several States have withdrawn general consent. The Court once called it a **caged parrot**. A separate Act with its own cadre and budget has been advised by parliamentary committees."
+   ]
+  },
+  {
+   "h": "Information Commissions",
+   "paras": [
+    "The **Right to Information Act, 2005** gives citizens an answer in **30 days**, or 48 hours where life or liberty is at stake. The **Central Information Commission** hears appeals and can fine an officer up to ₹25,000. The **2019 amendment** let the government fix the term and pay of commissioners. The **data protection law**, in force on this point since November 2025, changed **Section 8(1)(j)** so that personal information is exempt without the older public interest test in that clause. Petitions against the change are before the Supreme Court. Long waiting lists and empty posts do more harm than any amendment."
+   ],
+   "table": {
+    "head": [
+     "Body",
+     "Basis",
+     "Main limit"
+    ],
+    "rows": [
+     [
+      "Lokpal",
+      "Act of 2013",
+      "Few cases; depends on other agencies"
+     ],
+     [
+      "CVC",
+      "Act of 2003",
+      "Advice only"
+     ],
+     [
+      "CBI",
+      "Act of 1946",
+      "State consent; control by government"
+     ],
+     [
+      "CIC",
+      "Act of 2005",
+      "Vacancies; term fixed by government"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Laws and protection of honest officers",
+   "paras": [
+    "The **Prevention of Corruption Act** was changed in 2018. Giving a bribe is now an offence, and **Section 17A** needs approval before an inquiry into official decisions. In January 2026 two judges **differed** on its validity, and a larger Bench will decide. The **Whistle Blowers Protection Act, 2014** has never been brought into force."
+   ]
+  },
+  {
+   "h": "The way ahead",
+   "paras": [
+    "More bodies are not the answer. **Open data, simple rules and quick trials** reduce the chance of corruption. Watchdogs need independent selection, their own investigators and yearly public reports. As the MKSS showed in Rajasthan, the best audit begins when citizens can **read the record**."
+   ]
+  }
+ ],
+ "traps": [
+  "The CVC and CBI are not constitutional bodies.",
+  "The Lokpal does cover the Prime Minister, with exceptions and special procedure.",
+  "General consent by a State is not needed when a High Court or the Supreme Court orders a CBI inquiry."
+ ],
+ "q": {
+  "text": "Anti-corruption bodies in India are many in number and weak in effect. Examine the reasons.",
+  "marks": 15,
+  "frame": [
+   "Introduction: the family of watchdogs.",
+   "Reasons: control, consent, delay, vacancies, sanction rules.",
+   "Recent changes: Section 17A, RTI amendments.",
+   "Reforms: CBI law, whistle-blower Act, open data, time limits.",
+   "Conclusion."
+  ]
+ },
+ "sources": [
+  {
+   "t": "Lokpal of India",
+   "u": "https://lokpal.gov.in/"
+  },
+  {
+   "t": "Central Information Commission",
+   "u": "https://cic.gov.in/"
+  },
+  {
+   "t": "Verdictum on the Section 17A verdict",
+   "u": "https://www.verdictum.in/court-updates/supreme-court/centre-for-public-interest-litigation-v-union-of-india-2026-insc-55-pca-1604409"
+  }
+ ],
+ "updated": "2026-12-24"
+}

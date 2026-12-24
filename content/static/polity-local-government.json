@@ -1,0 +1,101 @@
+{
+ "id": "polity-local-government",
+ "topic": "b02",
+ "gs": "GS2",
+ "subject": "Polity",
+ "title": "Panchayats, municipalities and co-operatives",
+ "summary": "The 73rd, 74th and 97th Amendments: structure, money, performance and reform.",
+ "intro": "Government is most real where people live. Since 1993 the Constitution has recognised a third level, but its power still depends on the States.",
+ "sections": [
+  {
+   "h": "Road to 1992",
+   "paras": [
+    "**Gandhi** wanted self-governing villages, and Article 40 gave the idea a place among the Directives. The **Balwantrai Mehta Committee (1957)** proposed three tiers, and Rajasthan began in 1959. The **Ashok Mehta Committee (1978)** preferred two tiers and party participation. The **G.V.K. Rao (1985)** and **L.M. Singhvi (1986)** committees asked for real power and constitutional status. The **73rd Amendment** came into force on **24 April 1993** and the **74th** on **1 June 1993**."
+   ]
+  },
+  {
+   "h": "What the Constitution requires",
+   "paras": [
+    "Some provisions are **compulsory**: a Gram Sabha, three tiers in States with more than 20 lakh people, direct elections, a five-year term, elections within six months of dissolution, and a minimum age of 21. Seats are reserved for **Scheduled Castes and Tribes** by population and at least **one-third for women**. Each State must have a **State Election Commission** (243K) and a **State Finance Commission** (243I). The transfer of the **29 subjects of the Eleventh Schedule** and the **18 of the Twelfth** is left to State legislatures."
+   ],
+   "table": {
+    "head": [
+     "Point",
+     "Panchayats, Part IX",
+     "Municipalities, Part IXA"
+    ],
+    "rows": [
+     [
+      "Types",
+      "Village, intermediate, district",
+      "Nagar panchayat, council, corporation"
+     ],
+     [
+      "Citizens' forum",
+      "Gram Sabha of all voters",
+      "Wards committee in cities above 3 lakh"
+     ],
+     [
+      "Subjects",
+      "29, Eleventh Schedule",
+      "18, Twelfth Schedule"
+     ],
+     [
+      "Planning",
+      "Village and district plans",
+      "District and Metropolitan Planning Committees"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Performance",
+   "paras": [
+    "The gains are social. India has over 30 lakh elected local representatives, and about **46% are women**. Studies by **Chattopadhyay and Duflo** found that women leaders gave more attention to drinking water. The failures are fiscal. Reserve Bank studies show that panchayats raise only about a **tenth** of their receipts themselves. Municipal revenue is around one per cent of GDP. The Ministry's **Devolution Index (2024)** placed Kerala first, followed by Maharashtra and Karnataka. **Kerala's People's Plan** of 1996, which passed over a third of plan funds to local bodies, remains the best example."
+   ]
+  },
+  {
+   "h": "Cities and co-operatives",
+   "paras": [
+    "Indian cities are run by many bodies that do not answer to the mayor: development authorities, water boards and State engineers. Elections are often delayed. The **Second Administrative Reforms Commission** asked for an empowered mayor, and the call has been repeated since. **Co-operatives** gained constitutional status by the **97th Amendment (2011)**, which made forming them a right under Article 19 and added Article 43B and Part IXB. In **Rajendra Shah (2021)** the Supreme Court struck down Part IXB for single-State societies, because half the States had not ratified it. A separate Ministry of Cooperation was created in 2021."
+   ]
+  },
+  {
+   "h": "Reform",
+   "paras": [
+    "The needs are known as the three Fs: **functions, functionaries and funds**. A clear **activity map** should say who does what at each level. Property tax should be modern and local. State Finance Commissions should report on time, with reasons if their advice is refused. In tribal areas **PESA** needs rules and respect. In December 2026 a House panel asked the Union to be more active on this. Local government will be complete when a citizen can say **whom to blame** for a broken drain."
+   ]
+  }
+ ],
+ "traps": [
+  "Transfer of the 29 and 18 subjects is not compulsory for the States.",
+  "States with fewer than 20 lakh people need not have the intermediate level.",
+  "Local elections are held by the State Election Commission, not the Election Commission of India."
+ ],
+ "q": {
+  "text": "The Constitution created local bodies, but the States have kept their powers. Examine and suggest reforms.",
+  "marks": 15,
+  "frame": [
+   "Introduction: 1993 and the word \"may\".",
+   "Evidence: funds, staff, parallel bodies, delayed elections.",
+   "Success: Kerala, women's leadership.",
+   "Reforms: activity mapping, own revenue, SFCs, mayors.",
+   "Conclusion."
+  ]
+ },
+ "sources": [
+  {
+   "t": "Ministry of Panchayati Raj",
+   "u": "https://panchayat.gov.in/"
+  },
+  {
+   "t": "RBI, Finances of Panchayati Raj Institutions",
+   "u": "https://rbi.org.in/Scripts/PublicationsView.aspx?id=24106"
+  },
+  {
+   "t": "Supreme Court, Union of India v. Rajendra N. Shah, 2021",
+   "u": "https://main.sci.gov.in/"
+  }
+ ],
+ "updated": "2026-12-24"
+}

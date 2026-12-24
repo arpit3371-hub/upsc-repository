@@ -1,0 +1,107 @@
+{
+ "id": "polity-dpsp-duties",
+ "topic": "b01",
+ "gs": "GS2",
+ "subject": "Polity",
+ "title": "Directive Principles and Fundamental Duties",
+ "summary": "Part IV, Part IVA, their link with rights and the Uniform Civil Code debate.",
+ "intro": "Rights tell the State what it must not do. Directive Principles tell it what it should do, and Duties speak to the citizen.",
+ "sections": [
+  {
+   "h": "Nature of the Directives",
+   "paras": [
+    "**Part IV (Articles 36 to 51)** follows the Irish example. **Article 37** says that these principles cannot be enforced by any court but are **fundamental in the governance of the country**. They aim at a **welfare State** and at economic democracy. They are often put into three groups. The **socialist** group includes Articles 38, 39, 39A, 41, 42, 43, 43A and 47. The **Gandhian** group includes village panchayats (40), cottage industry (43), co-operatives (43B), the interests of weaker sections (46) and prohibition (47). The **liberal** group includes the Uniform Civil Code (44), early childhood care (45), separation of the judiciary from the executive (50) and international peace (51)."
+   ],
+   "table": {
+    "head": [
+     "Article",
+     "Direction",
+     "How it was carried out"
+    ],
+    "rows": [
+     [
+      "39(d)",
+      "Equal pay for equal work",
+      "Equal Remuneration Act, now in the Code on Wages"
+     ],
+     [
+      "39A",
+      "Free legal aid",
+      "Legal Services Authorities Act, 1987"
+     ],
+     [
+      "40",
+      "Village panchayats",
+      "73rd Amendment"
+     ],
+     [
+      "45",
+      "Early childhood care",
+      "Anganwadi services"
+     ],
+     [
+      "48A",
+      "Environment",
+      "Forest and environment laws"
+     ],
+     [
+      "50",
+      "Separate judiciary",
+      "Criminal procedure law of 1973"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Conflict and balance with rights",
+   "paras": [
+    "The two Parts have often met in court. **Champakam (1951)** placed rights above Directives. The **25th Amendment** gave **Article 39(b) and (c)** priority over Articles 14 and 19, and **Kesavananda** accepted the first part of it. The **42nd Amendment** tried to extend this to all Directives. **Minerva Mills (1980)** struck that down and said that **harmony between the two Parts** is part of the basic structure. Today courts use Directives to read rights more widely, as with education and environment."
+   ]
+  },
+  {
+   "h": "Uniform Civil Code",
+   "paras": [
+    "**Article 44** asks the State to try to secure a uniform civil code. **Those in favour** speak of equality for women, national unity and a simple law. The Court repeated the wish in **Shah Bano (1985)** and **Sarla Mudgal (1995)**. **Those against** fear that it may impose one community's customs on others, and that tribal customs protected by the Constitution may suffer. The **21st Law Commission (2018)** said that a uniform code was neither necessary nor desirable at that stage and asked for **reform within each personal law**. Goa has long had a common civil law. **Uttarakhand** brought its code into force in January 2025, and some other States have since passed their own. A wise path begins with what few can oppose: **equal rights for women in marriage, divorce and inheritance** in every community."
+   ]
+  },
+  {
+   "h": "Fundamental Duties",
+   "paras": [
+    "The **42nd Amendment (1976)** added **ten duties** in Article 51A on the advice of the **Swaran Singh Committee**. The **86th Amendment (2002)** added an **eleventh**: a parent or guardian must provide a chance of education to a child from 6 to 14. The duties apply to **citizens only** and are not enforceable, but courts use them to read laws and the legislature may give them effect. The **Verma Committee (1999)** listed laws that already carry out several of them. Critics call some words vague, such as \"composite culture\". Others regret that voting and paying taxes are missing. Their real use is in schools and in public habits."
+   ]
+  },
+  {
+   "h": "Judgement",
+   "paras": [
+    "**K.T. Shah** feared that the Directives would be like a cheque payable when the bank is able. **Granville Austin** called rights and Directives together the conscience of the Constitution. Seventy-five years later much has been done, including legal aid, panchayats and free schooling. The weakest areas are **living wage, nutrition and inequality**. The Directives work when voters ask about them."
+   ]
+  }
+ ],
+ "traps": [
+  "Directives are not enforceable, yet they are fundamental in governance.",
+  "There are eleven Fundamental Duties today, not ten.",
+  "Paying taxes and voting are not Fundamental Duties."
+ ],
+ "q": {
+  "text": "Is a uniform civil code the best route to gender justice in personal laws? Critically examine.",
+  "marks": 15,
+  "frame": [
+   "Introduction: Article 44 and the present State codes.",
+   "Case for: equality, clarity, national unity.",
+   "Case against: diversity, tribal custom, fear of majority rule.",
+   "Middle path: reform within laws, Law Commission 2018, common minimum rights.",
+   "Conclusion."
+  ]
+ },
+ "sources": [
+  {
+   "t": "The Constitution of India",
+   "u": "https://legislative.gov.in/constitution-of-india/"
+  },
+  {
+   "t": "Law Commission of India, consultation paper on family law, 2018",
+   "u": "https://lawcommissionofindia.nic.in/"
+  }
+ ],
+ "updated": "2026-12-24"
+}

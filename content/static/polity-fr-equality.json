@@ -1,0 +1,94 @@
+{
+ "id": "polity-fr-equality",
+ "topic": "b01",
+ "gs": "GS2",
+ "subject": "Polity",
+ "title": "Fundamental Rights I: the State and the right to equality",
+ "summary": "Articles 12 to 18, reasonable classification, reservation and the abolition of untouchability.",
+ "intro": "Fundamental Rights are limits on power. They begin by asking who must obey them and then promise that all persons will be treated as equals.",
+ "sections": [
+  {
+   "h": "Article 12 and Article 13",
+   "paras": [
+    "Rights are mainly claimed against **the State**, which Article 12 defines as the Union and State governments and legislatures, local authorities and **other authorities**. Courts look for deep government control over money, work and management, following **Ajay Hasia (1981)** and **Pradeep Kumar Biswas (2002)**. **Article 13** makes any law that takes away these rights **void to that extent**. It is the textual home of **judicial review**. Three doctrines belong here. **Severability** saves the good part of a law. **Eclipse** treats an older law as sleeping and not dead. **Waiver** is not allowed, since a citizen cannot give up a Fundamental Right."
+   ]
+  },
+  {
+   "h": "Article 14: equality in two forms",
+   "paras": [
+    "**Equality before law** is a British idea that denies special privilege. **Equal protection of the laws** is an American idea that asks for equal treatment in equal conditions. Equality therefore permits **reasonable classification**, if there is a real difference between groups and it is linked with the aim of the law. In **E.P. Royappa (1974)** the Court added a second test: **arbitrary action is itself unequal**. In **Shayara Bano (2017)** instant triple talaq fell on this ground."
+   ]
+  },
+  {
+   "h": "Articles 15 to 18",
+   "paras": [
+    "**Article 15** bars discrimination on grounds only of religion, race, caste, sex or place of birth, but allows special provisions for women, children, backward classes, Scheduled Castes and Tribes, and since 2019 the **economically weaker sections**. **Article 16** promises equal opportunity in public jobs and permits reservation. **Article 17** abolishes **untouchability** in any form and applies against private persons as well. It is given effect by the Protection of Civil Rights Act, 1955 and the Prevention of Atrocities Act, 1989. **Article 18** ends titles, though national awards such as the Bharat Ratna are not titles."
+   ],
+   "table": {
+    "head": [
+     "Case",
+     "What it settled on reservation"
+    ],
+    "rows": [
+     [
+      "Champakam Dorairajan, 1951",
+      "Led to Article 15(4) through the First Amendment"
+     ],
+     [
+      "Indra Sawhney, 1992",
+      "Upheld 27% for OBCs; 50% ceiling; creamy layer"
+     ],
+     [
+      "M. Nagaraj, 2006",
+      "Data needed for quota in promotion"
+     ],
+     [
+      "Jarnail Singh, 2018",
+      "Data on backwardness not needed for SCs and STs; creamy layer applies in promotion"
+     ],
+     [
+      "Janhit Abhiyan, 2022",
+      "Upheld 10% for economically weaker sections by 3:2"
+     ],
+     [
+      "Davinder Singh, 2024",
+      "States may divide Scheduled Castes into sub-groups"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "The unfinished argument",
+   "paras": [
+    "Supporters of reservation say that **formal equality** in an unequal society only protects old advantage. **Ambedkar** defended it but wanted it to stay within a minority of posts. Critics point to elite capture within groups, politics of competitive demands and the neglect of schooling. **Sub-classification** and the coming **caste count in the Census of 2027** will reopen the question of the 50% ceiling. A balanced answer keeps reservation as a **tool of representation**, asks for data and periodic review, and adds quality schooling and fair private hiring."
+   ]
+  }
+ ],
+ "traps": [
+  "Article 15 forbids discrimination on grounds \"only\" of the five listed. Residence is not among them; Article 16 adds descent and residence for public jobs.",
+  "Article 17 has no exception and can be enforced against private persons.",
+  "The 50% ceiling comes from the Court, not from the text of the Constitution."
+ ],
+ "q": {
+  "text": "Does sub-classification of Scheduled Castes strengthen or weaken the idea of equality? Discuss.",
+  "marks": 15,
+  "frame": [
+   "Introduction: Davinder Singh (2024), 6:1.",
+   "For: unequal progress within the group, substantive equality.",
+   "Against: common stigma of untouchability, fear of division, need for data.",
+   "Safeguards: empirical evidence, no exclusion of any caste, judicial review.",
+   "Conclusion with Ambedkar."
+  ]
+ },
+ "sources": [
+  {
+   "t": "The Constitution of India",
+   "u": "https://legislative.gov.in/constitution-of-india/"
+  },
+  {
+   "t": "Supreme Court of India, judgments",
+   "u": "https://www.sci.gov.in/"
+  }
+ ],
+ "updated": "2026-12-24"
+}

@@ -1,0 +1,107 @@
+{
+ "id": "polity-parties-pressure",
+ "topic": "b06",
+ "gs": "GS2",
+ "subject": "Polity",
+ "title": "Political parties, pressure groups and associations",
+ "summary": "Recognition, party democracy, money and the role of organised interests.",
+ "intro": "Parties try to win power, and pressure groups try to influence it. Democracy needs both, along with rules that keep them open.",
+ "sections": [
+  {
+   "h": "Parties in the law",
+   "paras": [
+    "The Constitution did not mention parties until the **Tenth Schedule** of 1985. They are registered under **Section 29A of the Representation of the People Act, 1951**. The Election Commission recognises them as **national or State parties** under the Symbols Order of 1968. Recognition brings a reserved symbol, free broadcast time and access to voter lists. A party becomes national if, for example, it wins **6% of votes in four States and four Lok Sabha seats**, 2% of Lok Sabha seats from three States, or State party status in **four States**. In 2025 the Commission removed hundreds of registered parties that had not contested elections for years."
+   ]
+  },
+  {
+   "h": "Problems within parties",
+   "paras": [
+    "Most parties have little **internal democracy**. Leaders choose candidates, and posts pass within families. In **Institute of Social Welfare (2002)** the Court held that the Commission cannot cancel a registration for breaking promises. **Money** is the second problem. Donations above ₹20,000 must be reported. The **electoral bond scheme** of 2018 allowed secret gifts through banks, and in **February 2024** the Court struck it down for violating the voter's **right to information**. Candidates face a spending limit, but **parties do not**. Third is **crime**: 46% of members elected to the Lok Sabha in 2024 had declared criminal cases (ADR)."
+   ]
+  },
+  {
+   "h": "Pressure groups",
+   "paras": [
+    "Their methods run from quiet **lobbying** to open protest. They inform policy, carry the voice of groups between elections and check the government. The farmers' protest of 2020-21 led to the repeal of three laws. But groups are unequal. The rich have access while migrants and tenants have none. India has **no law on lobbying**, though the United States requires registration."
+   ],
+   "table": {
+    "head": [
+     "Kind",
+     "Examples",
+     "Usual methods"
+    ],
+    "rows": [
+     [
+      "Business",
+      "CII, FICCI, ASSOCHAM",
+      "Meetings, reports, funding"
+     ],
+     [
+      "Labour",
+      "BMS, INTUC, AITUC, CITU",
+      "Strikes, bargaining"
+     ],
+     [
+      "Farmers",
+      "BKU, AIKS, SKM",
+      "Marches, sit-ins"
+     ],
+     [
+      "Professional",
+      "IMA, Bar Council bodies",
+      "Expert advice, court cases"
+     ],
+     [
+      "Identity",
+      "Caste and religious bodies",
+      "Mobilisation, bargaining for votes"
+     ],
+     [
+      "Cause",
+      "PUCL, Chipko, ADR",
+      "Campaigns, public interest cases"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Associations and civil society",
+   "paras": [
+    "Self-help groups, NGOs and co-operatives work with the State in health, credit and rights. The **MKSS** in Rajasthan gave birth to the right to information. Changes to the **Foreign Contribution (Regulation) Act** in 2020 limited transfer of foreign funds. The government speaks of accountability, and critics see a narrowing of space. In **Noel Harper (2022)** the Court upheld the changes."
+   ]
+  },
+  {
+   "h": "Reform",
+   "paras": [
+    "Ideas with wide support include a law on **inner-party elections**, public audit of party accounts, limits on party spending and partial **State funding** as the **Indrajit Gupta Committee (1998)** proposed. A public register of lobbying would show who meets whom. Political equality needs more than one person, one vote. It needs that **money should not have a louder voice** than citizens."
+   ]
+  }
+ ],
+ "traps": [
+  "The Election Commission can register parties, but its power to deregister is very limited.",
+  "Candidates have spending limits; parties do not.",
+  "Pressure groups seek influence, not office."
+ ],
+ "q": {
+  "text": "Political parties are the weakest democratic institutions inside a democracy. Discuss in the Indian context.",
+  "marks": 15,
+  "frame": [
+   "Introduction: role of parties and constitutional silence.",
+   "Weaknesses: internal elections, family control, funding, crime.",
+   "Law: Section 29A, bonds judgment, limits of ECI.",
+   "Reforms: Goswami, Indrajit Gupta, Law Commission.",
+   "Conclusion."
+  ]
+ },
+ "sources": [
+  {
+   "t": "Election Commission of India",
+   "u": "https://www.eci.gov.in/"
+  },
+  {
+   "t": "Association for Democratic Reforms",
+   "u": "https://www.adrindia.org/"
+  }
+ ],
+ "updated": "2026-12-24"
+}

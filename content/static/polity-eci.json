@@ -1,0 +1,103 @@
+{
+ "id": "polity-eci",
+ "topic": "b08",
+ "gs": "GS2",
+ "subject": "Polity",
+ "title": "Election Commission of India and State Election Commissions",
+ "summary": "Article 324, appointment, powers and the question of trust.",
+ "intro": "An election is fair when the loser accepts it. The Election Commission exists to earn that acceptance.",
+ "sections": [
+  {
+   "h": "Structure",
+   "paras": [
+    "**Article 324** gives the superintendence, direction and control of elections to Parliament, State legislatures and the offices of President and Vice-President to one Commission. It has been a **three-member** body since 1993. The members are equal and decide by majority. The Act of 2023 gives them the salary and rank of a Supreme Court judge. The term is six years or up to the age of 65."
+   ]
+  },
+  {
+   "h": "Appointment and removal",
+   "paras": [
+    "For decades the government alone chose the commissioners. In **Anoop Baranwal (March 2023)** the Court created a panel of the Prime Minister, the Leader of Opposition and the **Chief Justice** until Parliament made a law. The Act of **December 2023** replaced the Chief Justice with a **Union Minister** named by the Prime Minister. A challenge was referred to a **Constitution Bench** after two judges differed in September 2026, and hearing on the main question is listed for January 2027. The **Chief Election Commissioner** can be removed only like a Supreme Court judge. Other commissioners can be removed on the Chief's **recommendation**, which gives them weaker protection."
+   ]
+  },
+  {
+   "h": "Powers",
+   "paras": [
+    "In **Mohinder Singh Gill (1978)** the Court called Article 324 a **reservoir of power** where the law is silent. The Commission prepares rolls, fixes dates, recognises parties, allots symbols, settles disputes between factions and advises the President or Governor on **disqualification**. It has no power to punish for contempt. The **Model Code of Conduct** begins with the announcement of dates. It works through moral pressure and quick orders."
+   ],
+   "table": {
+    "head": [
+     "Point",
+     "Election Commission of India",
+     "State Election Commission"
+    ],
+    "rows": [
+     [
+      "Article",
+      "324",
+      "243K and 243ZA"
+     ],
+     [
+      "Elections",
+      "Parliament, Assemblies, President, Vice-President",
+      "Panchayats and municipalities"
+     ],
+     [
+      "Appointed by",
+      "President",
+      "Governor"
+     ],
+     [
+      "Removal",
+      "Like a Supreme Court judge (CEC)",
+      "Like a High Court judge"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Performance and doubt",
+   "paras": [
+    "The general election of 2024 had about 97 crore registered voters and turnout near 66%. Few countries can match this. Recent doubts concern even-handed use of the Model Code, delays in publishing turnout data, and the **Special Intensive Revision** of rolls. In May 2026 the Supreme Court upheld the revision and asked for safeguards. Supporters say that clean rolls protect every honest vote. Critics fear that the poor, migrants and married women may lose names because of **papers and not because of facts**."
+   ]
+  },
+  {
+   "h": "State Election Commissions",
+   "paras": [
+    "They are often forgotten. Many lack staff and depend on the State for money and for the drawing of wards, which delays local polls. In **Kishansing Tomar (2006)** the Court said that they must hold elections on time and should get the same cooperation as the national Commission."
+   ]
+  },
+  {
+   "h": "Reform",
+   "paras": [
+    "A broad panel for selection, equal protection for all three members, an independent secretariat, expenses charged on the Consolidated Fund and a bar on government posts after retirement have been advised for years. The Commission can also help itself by publishing data fast and giving **reasons for its orders**. Independence must be real and must also be **seen**."
+   ]
+  }
+ ],
+ "traps": [
+  "Panchayat and municipal elections are not held by the Election Commission of India.",
+  "Only the Chief Election Commissioner has removal protection like a Supreme Court judge.",
+  "The Constitution does not fix qualifications for commissioners."
+ ],
+ "q": {
+  "text": "The credibility of the Election Commission depends on how its members are chosen. Examine.",
+  "marks": 15,
+  "frame": [
+   "Introduction: Article 324 and trust.",
+   "Appointment: Baranwal, the 2023 Act, pending challenge.",
+   "Other factors: conduct, data, courts, staff.",
+   "Reforms: Goswami, Law Commission 255, equal protection.",
+   "Conclusion."
+  ]
+ },
+ "sources": [
+  {
+   "t": "Election Commission of India",
+   "u": "https://www.eci.gov.in/"
+  },
+  {
+   "t": "PRS on the CEC and other ECs Act, 2023",
+   "u": "https://prsindia.org/billtrack/the-chief-election-commissioner-and-other-election-commissioners-appointment-conditions-of-service-and-term-of-office-bill-2023"
+  }
+ ],
+ "updated": "2026-12-24"
+}

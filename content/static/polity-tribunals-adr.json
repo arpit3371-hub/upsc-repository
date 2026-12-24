@@ -1,0 +1,97 @@
+{
+ "id": "polity-tribunals-adr",
+ "topic": "b03",
+ "gs": "GS2",
+ "subject": "Polity",
+ "title": "Tribunals and alternative ways to settle disputes",
+ "summary": "Administrative justice, the 2026 Tribunals Act, Lok Adalats, arbitration, mediation and Gram Nyayalayas.",
+ "intro": "More than five crore cases wait in Indian courts. Tribunals and out-of-court settlement were created to share the load without lowering the quality of justice.",
+ "sections": [
+  {
+   "h": "Tribunals",
+   "paras": [
+    "The **42nd Amendment (1976)** added **Article 323A** on service matters, which only Parliament can use, and **Article 323B** on subjects such as tax, land and elections, which both Parliament and States can use. The **Central Administrative Tribunal** began in 1985. Others cover income tax, company law, the environment, electricity, telecom and the armed forces. They promise **expertise, speed and simple procedure**, and they are not bound by the strict law of evidence. In **L. Chandra Kumar (1997)** the Court held that their orders can be reviewed by a **Division Bench of the High Court**."
+   ]
+  },
+  {
+   "h": "The struggle over independence",
+   "paras": [
+    "The government is the largest litigant before many tribunals and also controls their appointments. For this reason the Court struck down several laws in the long series of **Madras Bar Association** cases. In November 2025 it set aside key parts of the **Tribunals Reforms Act, 2021**, which had given members a short four-year term and a minimum age of 50. Parliament then passed the **Tribunals Reforms Act, 2026**. It creates a **National Tribunals Commission** to oversee appointments and administration. Critics say that the government still has too large a role in choosing the Commission itself."
+   ]
+  },
+  {
+   "h": "Lok Adalats and legal aid",
+   "paras": [
+    "**Article 39A** promises equal justice and free legal aid. The **Legal Services Authorities Act, 1987** set up bodies from the national to the taluk level. Women, children, Scheduled Castes and Tribes, persons in custody and the poor are entitled to free aid. A **Lok Adalat** settles cases by consent, charges no fee, and its award is **final like a court decree** with no appeal. **Permanent Lok Adalats** for public utilities can decide a case even if the parties do not agree. **Gram Nyayalayas** under the Act of 2008 were meant to bring courts to villages, but only a few hundred work."
+   ],
+   "table": {
+    "head": [
+     "Method",
+     "Who decides",
+     "Result"
+    ],
+    "rows": [
+     [
+      "Arbitration",
+      "Arbitrator chosen by parties",
+      "Binding award"
+     ],
+     [
+      "Conciliation",
+      "Conciliator suggests terms",
+      "Binding if signed"
+     ],
+     [
+      "Mediation",
+      "Parties themselves with a mediator's help",
+      "Binding settlement under the 2023 Act"
+     ],
+     [
+      "Lok Adalat",
+      "Parties by compromise",
+      "Final award, no appeal"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Arbitration and mediation",
+   "paras": [
+    "The **Arbitration and Conciliation Act, 1996** follows the UN model law. Later changes set time limits and planned an Arbitration Council. India wants to be a centre for arbitration, but courts still interfere often and government bodies appeal nearly every award. The **Mediation Act, 2023** gives legal force to settlements reached by mediation, including online, and provides for a Mediation Council of India. **Family courts, consumer commissions and commercial courts** complete the picture. During the pandemic **online dispute resolution** proved useful for small claims."
+   ]
+  },
+  {
+   "h": "Does it reach the poor?",
+   "paras": [
+    "Lok Adalats dispose of very large numbers, but many are traffic fines and bank recovery. **Marc Galanter** warned that a quick compromise can become cheap justice for the weak, who accept less because they cannot wait. Speed must not replace fairness. Good reform would fill posts early, give each tribunal its own staff, train mediators and publish data on **quality as well as numbers**."
+   ]
+  }
+ ],
+ "traps": [
+  "Article 323A tribunals can be created only by Parliament; 323B ones by Parliament or States.",
+  "A Lok Adalat award cannot be appealed, though it can be challenged in rare cases by writ.",
+  "In mediation the parties decide; in arbitration the arbitrator does."
+ ],
+ "q": {
+  "text": "Tribunals were created to reduce the burden on courts but have become a new site of delay. Examine.",
+  "marks": 15,
+  "frame": [
+   "Introduction: 42nd Amendment and purpose.",
+   "Problems: vacancies, control by ministries, no uniform rules.",
+   "Judicial response: Chandra Kumar, Madras Bar Association cases.",
+   "The 2026 Act: promise and doubt.",
+   "Conclusion."
+  ]
+ },
+ "sources": [
+  {
+   "t": "PIB on tribunal reform, 2026",
+   "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298157"
+  },
+  {
+   "t": "National Legal Services Authority",
+   "u": "https://nalsa.gov.in/"
+  }
+ ],
+ "updated": "2026-12-24"
+}

@@ -1,0 +1,113 @@
+{
+ "id": "polity-comparison-others",
+ "topic": "b04",
+ "gs": "GS2",
+ "subject": "Polity",
+ "title": "Comparing constitutions II: France, Germany, Canada, Australia, South Africa, Japan, Switzerland and China",
+ "summary": "What each model does differently and one lesson from each.",
+ "intro": "Questions on comparison often go beyond Britain and America. One clear feature and one lesson from each country are enough for a strong paragraph.",
+ "sections": [
+  {
+   "h": "France and Germany",
+   "paras": [
+    "**France** since 1958 has a **semi-presidential** system. A directly elected President shares power with a Prime Minister who needs the support of parliament. When they belong to rival camps it is called **cohabitation**. The **Constitutional Council** can review a law **before** it comes into force. French secularism, **laïcité**, keeps religion out of public institutions, while India keeps equal respect and allows reform. **Germany** has a **Basic Law** of 1949 with an **eternity clause**: human dignity and the federal, democratic order can never be amended. The idea is close to India's basic structure, but it is written in the text. Its **constructive vote of no confidence** lets parliament remove a Chancellor only by choosing another. This prevents a gap in power."
+   ]
+  },
+  {
+   "h": "Canada, Australia and Switzerland",
+   "paras": [
+    "**Canada** has a strong centre like India and residuary powers with the Union. Its **Charter** of 1982 has a **notwithstanding clause**, which lets a legislature keep a law for five years in spite of some rights. **Australia** gave India the Concurrent List and the joint sitting. Its Senate has equal seats for States, and **voting is compulsory**. **Switzerland** uses **direct democracy**, with referendums and citizens' initiatives, and a Federal Council of seven that shares the headship of government."
+   ]
+  },
+  {
+   "h": "South Africa and Japan",
+   "paras": [
+    "**South Africa's** Constitution of 1996 makes **social and economic rights** enforceable. In **Grootboom (2000)** its court asked whether the State's housing plan was **reasonable**. India reached similar rights through Article 21. Its independent bodies, such as the Public Protector, are protected in the constitution itself. **Japan's** Constitution of 1947 gives up war in **Article 9** and keeps an emperor as a symbol. It has never been amended."
+   ]
+  },
+  {
+   "h": "China",
+   "paras": [
+    "**China** has a one-party system. The National People's Congress is supreme in form, while the **Communist Party** leads in fact. There is no separation of powers and no independent review of laws. In 2018 the limit of two terms for the President was removed. The contrast shows that a constitution can exist without **constitutionalism**."
+   ],
+   "table": {
+    "head": [
+     "Country",
+     "Special feature",
+     "Lesson or contrast for India"
+    ],
+    "rows": [
+     [
+      "Germany",
+      "Constructive vote of no confidence",
+      "Stability without weakening responsibility"
+     ],
+     [
+      "South Africa",
+      "Enforceable social rights",
+      "Test of reasonableness for welfare policy"
+     ],
+     [
+      "Switzerland",
+      "Referendum",
+      "Citizens' voice between elections"
+     ],
+     [
+      "Australia",
+      "Compulsory voting",
+      "High turnout, but a debate on freedom"
+     ],
+     [
+      "France",
+      "Review before a law begins",
+      "Early correction of bad laws"
+     ],
+     [
+      "Canada",
+      "Notwithstanding clause",
+      "Dialogue between court and legislature"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Neighbours",
+   "paras": [
+    "**Nepal** became a federal republic in 2015 with proportional seats and strong inclusion rules. **Sri Lanka** has moved several times between strong and limited presidential power. In **Pakistan** the 27th Amendment of 2025 created a Federal Constitutional Court and changed the position of the Supreme Court. These cases show how fast courts and presidencies can be redesigned."
+   ]
+  },
+  {
+   "h": "How to use comparison in an answer",
+   "paras": [
+    "Do not list facts by country. Choose **one principle**, such as stability, rights or federal balance. Show how two countries handle it and say what would fit Indian conditions. End with a reason and not with admiration."
+   ]
+  }
+ ],
+ "traps": [
+  "Germany's eternity clause is in the text; India's basic structure was developed by judges.",
+  "Residuary powers lie with the Union in India and Canada, and with the States in the United States, Australia and Switzerland.",
+  "South Africa's social rights are enforceable by courts; India's Directive Principles are not."
+ ],
+ "q": {
+  "text": "What can India learn from the constitutions of Germany and South Africa? Discuss.",
+  "marks": 15,
+  "frame": [
+   "Introduction: why compare.",
+   "Germany: eternity clause, constructive vote, federal chamber.",
+   "South Africa: social rights, independent bodies.",
+   "Indian parallels: basic structure, Article 21.",
+   "What would fit and what would not. Conclusion."
+  ]
+ },
+ "sources": [
+  {
+   "t": "The Constitution of India",
+   "u": "https://legislative.gov.in/constitution-of-india/"
+  },
+  {
+   "t": "Constitute Project, texts of world constitutions",
+   "u": "https://www.constituteproject.org/"
+  }
+ ],
+ "updated": "2026-12-24"
+}

@@ -1,0 +1,108 @@
+{
+ "id": "polity-electoral-reforms",
+ "topic": "b07",
+ "gs": "GS2",
+ "subject": "Polity",
+ "title": "Electoral reforms",
+ "summary": "Money, crime, media, simultaneous elections and the voting system.",
+ "intro": "India's elections are widely trusted for the vote and widely doubted for what happens before it. Reform is mostly about that second part.",
+ "sections": [
+  {
+   "h": "What has been done",
+   "paras": [
+    "Voting age came down to **18** in 1989. Electronic machines were used across the country from 2004, and paper trails followed. Photo identity cards, the enforcement of the **Model Code of Conduct** under **T.N. Seshan**, disclosure by candidates, NOTA, and home voting for people above 85 and with disabilities have all improved the process. Several of these came from courts and the Commission and not from Parliament."
+   ]
+  },
+  {
+   "h": "Committees to remember",
+   "paras": [],
+   "table": {
+    "head": [
+     "Committee or report",
+     "Main advice"
+    ],
+    "rows": [
+     [
+      "Dinesh Goswami, 1990",
+      "State support in kind; limited whip; independent Commission"
+     ],
+     [
+      "Vohra, 1993",
+      "Nexus of criminals, politicians and officials"
+     ],
+     [
+      "Indrajit Gupta, 1998",
+      "Partial State funding in kind"
+     ],
+     [
+      "NCRWC, 2002",
+      "Inner-party democracy; bar on charge-sheeted candidates after a time"
+     ],
+     [
+      "Law Commission 244th, 2014",
+      "Disqualify when charges are framed, with safeguards"
+     ],
+     [
+      "Law Commission 255th, 2015",
+      "Limits on party spending; selection committee for the Commission"
+     ],
+     [
+      "Kovind Committee, 2024",
+      "Simultaneous elections"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Money",
+   "paras": [
+    "Elections are costly, and the real spending is far above the legal limit. After the end of **electoral bonds** in 2024, large gifts continue through **electoral trusts** and direct donations. Useful steps are a limit on party spending, quick online disclosure of all donors above a small sum, and an independent audit. **State funding** may reduce dependence on rich donors, but without limits on private money it only adds more."
+   ]
+  },
+  {
+   "h": "Crime",
+   "paras": [
+    "The Court has asked parties to publish candidates' cases, but winning matters more to them. **Milan Vaishnav** finds that voters sometimes choose a strong man where the State is weak. So better policing and courts are also electoral reforms. Disqualification when a court **frames charges** for grave offences, at least a year before the poll, is a fair middle course."
+   ]
+  },
+  {
+   "h": "Simultaneous elections",
+   "paras": [
+    "The **129th Amendment Bill (2024)** would align State elections with the Lok Sabha. It is before a joint committee. **For** it: lower cost, less time under the Model Code and steady policy. **Against** it: national issues may drown State ones, shorter terms after a mid-term fall weaken the vote, and federalism may suffer. Some prefer **two cycles** in five years, an idea of the Law Commission and a parliamentary committee."
+   ]
+  },
+  {
+   "h": "The voting system and new threats",
+   "paras": [
+    "**First past the post** is simple and gives stable governments, but a party can win most seats with well under half of the votes. **Proportional representation** is fairer to small parties but can bring weak coalitions. The Law Commission's 170th report suggested a mixture. **Artificial intelligence** adds cloned voices and false videos. The Commission's advisory of October 2025 asks for labels on such content. **Appointment of commissioners** is another live question. The law of 2023 gives the government two of three seats on the selection panel, and a Constitution Bench is to hear the challenge in January 2027."
+   ]
+  }
+ ],
+ "traps": [
+  "NOTA does not lead to a fresh election even if it wins the most votes.",
+  "The Model Code of Conduct has no statutory force.",
+  "Simultaneous elections need a constitutional amendment."
+ ],
+ "q": {
+  "text": "Money and crime, and not machines, are the real threats to electoral integrity in India. Discuss.",
+  "marks": 15,
+  "frame": [
+   "Introduction: trust in the count, doubt about the contest.",
+   "Money: bonds case, no limit for parties.",
+   "Crime: ADR data, slow trials.",
+   "New threats: deepfakes, inducements.",
+   "Reform package and conclusion."
+  ]
+ },
+ "sources": [
+  {
+   "t": "Law Commission of India, 255th report",
+   "u": "https://lawcommissionofindia.nic.in/"
+  },
+  {
+   "t": "Association for Democratic Reforms",
+   "u": "https://www.adrindia.org/"
+  }
+ ],
+ "updated": "2026-12-24"
+}

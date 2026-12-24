@@ -1,0 +1,102 @@
+{
+ "id": "polity-state-legislature",
+ "topic": "b05",
+ "gs": "GS2",
+ "subject": "Polity",
+ "title": "State legislatures",
+ "summary": "Assembly and Council, differences from Parliament and why States legislate so little.",
+ "intro": "Most laws that touch daily life, on police, land, health and farming, come from State legislatures. They are also the least watched part of our democracy.",
+ "sections": [
+  {
+   "h": "Composition",
+   "paras": [
+    "A State legislature consists of the **Governor** and one or two Houses. The **Legislative Assembly** has 60 to 500 members, though a few small States have fewer by special provision. The 107th Amendment raises the upper limit to 650 and increases seats by half at the next delimitation. The term is five years. A **Legislative Council** exists in **six States**: Andhra Pradesh, Bihar, Karnataka, Maharashtra, Telangana and Uttar Pradesh. It can have between 40 members and one-third of the Assembly's strength."
+   ],
+   "table": {
+    "head": [
+     "Members of the Council",
+     "Share"
+    ],
+    "rows": [
+     [
+      "Elected by local bodies",
+      "One-third"
+     ],
+     [
+      "Elected by the Assembly",
+      "One-third"
+     ],
+     [
+      "Elected by graduates",
+      "One-twelfth"
+     ],
+     [
+      "Elected by teachers",
+      "One-twelfth"
+     ],
+     [
+      "Nominated by the Governor",
+      "One-sixth"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Creating and ending a Council",
+   "paras": [
+    "Under **Article 169** Parliament can create or abolish a Council by **simple majority**, if the State Assembly passes a resolution by a **special majority**. This is not treated as a constitutional amendment. A Council is weaker than the Rajya Sabha. It can delay an ordinary Bill by three months the first time and one month the second, after which the Assembly's will prevails. There is **no joint sitting** in the States."
+   ]
+  },
+  {
+   "h": "The Governor and Bills",
+   "paras": [
+    "Under **Article 200** the Governor may assent, withhold assent, return a Bill once for reconsideration, or **reserve** it for the President. Reservation is compulsory if a Bill would endanger the position of the High Court. Under **Article 201** the President may assent or withhold. In November **2025** a Constitution Bench said that courts cannot fix a general time limit or treat a Bill as assented to, though they may look at a **long and unexplained delay**."
+   ]
+  },
+  {
+   "h": "Performance",
+   "paras": [
+    "PRS studies find that State Assemblies sit for only a few weeks a year, and the average has been well below **30 days** in recent years. Many Bills are passed on the day they are introduced or the next. Few States have subject committees like those of Parliament. **Kerala** is an exception, with a system of subject committees and a larger number of sittings. Ordinances are used heavily in some States."
+   ]
+  },
+  {
+   "h": "Do we need Councils?",
+   "paras": [
+    "Supporters say that a second House checks haste and brings in teachers, graduates and experts. Critics see an expense that offers places to those who lost elections. States have acted both ways: Andhra Pradesh abolished its Council in 1985 and revived it in 2007. A national policy, as a parliamentary committee has suggested, would stop creation and abolition from following **party gain**."
+   ]
+  },
+  {
+   "h": "Reform",
+   "paras": [
+    "The best steps are simple: a fixed minimum of sitting days, standing committees for all departments, Bills published before introduction, live broadcast and a research service. States ask Delhi to respect federalism. Their own legislatures would make that claim stronger if they **questioned their governments more**."
+   ]
+  }
+ ],
+ "traps": [
+  "Only six States have Legislative Councils.",
+  "Creation or abolition of a Council is not an amendment under Article 368.",
+  "State legislatures have no provision for a joint sitting."
+ ],
+ "q": {
+  "text": "State legislatures are the weakest link in India's parliamentary democracy. Discuss.",
+  "marks": 10,
+  "frame": [
+   "Introduction: subjects in their care.",
+   "Evidence: sittings, haste, few committees, ordinances.",
+   "Causes: strong Chief Ministers, whip, poor research support.",
+   "Examples of better practice: Kerala.",
+   "Reforms and conclusion."
+  ]
+ },
+ "sources": [
+  {
+   "t": "PRS, State Legislatures",
+   "u": "https://prsindia.org/legislatures/state"
+  },
+  {
+   "t": "The Constitution of India",
+   "u": "https://legislative.gov.in/constitution-of-india/"
+  }
+ ],
+ "updated": "2026-12-24"
+}

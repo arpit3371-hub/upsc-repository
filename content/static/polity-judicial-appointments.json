@@ -1,0 +1,97 @@
+{
+ "id": "polity-judicial-appointments",
+ "topic": "b06",
+ "gs": "GS2",
+ "subject": "Polity",
+ "title": "Appointment, transfer and accountability of judges",
+ "summary": "The collegium, the NJAC case, removal of judges and ideas for reform.",
+ "intro": "Judges must be independent of the government but not of the Constitution. The hard question is who should choose them and who should correct them.",
+ "sections": [
+  {
+   "h": "How the collegium grew",
+   "paras": [
+    "**Articles 124 and 217** say that the President appoints judges after consultation with the Chief Justice and other judges. In the **First Judges Case (1981)** the Court gave the final word to the executive. The **Second (1993)** reversed this and read consultation as **concurrence**. The **Third (1998)** fixed the **collegium**: the Chief Justice and the **four senior-most** judges for the Supreme Court, and two for High Court appointments. The government may send a name back once, but must accept it if repeated."
+   ]
+  },
+  {
+   "h": "NJAC",
+   "paras": [
+    "The **99th Amendment (2014)** created the **National Judicial Appointments Commission** of six: the Chief Justice, two senior judges, the Law Minister and two eminent persons. Any two members could block a name. In **2015** the Court struck it down by **4:1**, because it reduced judicial primacy and so harmed the basic structure. Justice **Chelameswar** dissented and called the collegium's working opaque."
+   ],
+   "table": {
+    "head": [
+     "Model",
+     "Strength",
+     "Weakness"
+    ],
+    "rows": [
+     [
+      "Executive choice, before 1993",
+      "Democratic link",
+      "Risk of political favour"
+     ],
+     [
+      "Collegium",
+      "Independence",
+      "Closed, slow, few women and Dalits"
+     ],
+     [
+      "NJAC",
+      "Wider voice",
+      "Veto could block judicial view"
+     ],
+     [
+      "UK commission",
+      "Open applications, lay members",
+      "Needs trust and resources"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Problems today",
+   "paras": [
+    "The **Memorandum of Procedure** has been under discussion since 2015. The government delays some names without giving reasons, and recommendations are sometimes divided. Women are still a small part of the higher judiciary. The collegium now publishes some reasons and has begun to talk with candidates. Judges declare assets on the Court's website. These steps help, but there is **no permanent secretariat** and no public list of criteria."
+   ]
+  },
+  {
+   "h": "Removal and discipline",
+   "paras": [
+    "A judge can be removed only for **proved misbehaviour or incapacity** (Article 124(4)). A motion needs 100 members of the Lok Sabha or 50 of the Rajya Sabha. A committee of three under the **Judges (Inquiry) Act, 1968** examines the charge. Each House must then pass it by a **special majority**. No judge of the higher courts has been removed by a completed process. **V. Ramaswami** was saved in 1993 when many abstained, and **Soumitra Sen** resigned in 2011. **Justice Yashwant Varma**, at whose house burnt currency was found in March 2025, resigned in April 2026 while a committee set up by the Speaker was still at work. Its report, laid in August 2026, found the charges proved. For lesser wrongs there is only an **in-house procedure**, which has no statute behind it."
+   ]
+  },
+  {
+   "h": "Reform",
+   "paras": [
+    "A useful middle path would keep a **majority of judges** in any appointing body, so that independence is safe, and add a few respected members from outside. It would fix time limits for both sides, publish criteria and invite applications. A **judicial complaints body** with judges in the majority could deal with misconduct that does not deserve removal. A **cooling-off period** before government posts after retirement would protect trust. Independence and openness are not enemies. In the long run each needs the other."
+   ]
+  }
+ ],
+ "traps": [
+  "The word collegium does not appear in the Constitution.",
+  "The process for removing a judge is not called impeachment in the Constitution.",
+  "For High Court judges the collegium consists of the Chief Justice of India and two senior-most judges."
+ ],
+ "q": {
+  "text": "The collegium protects independence but lacks transparency. Suggest a model that secures both.",
+  "marks": 15,
+  "frame": [
+   "Introduction: Judges cases in one line.",
+   "Merit of the collegium; its defects.",
+   "NJAC and why it failed.",
+   "Model: judicial majority, lay members, criteria, secretariat, timelines.",
+   "Conclusion."
+  ]
+ },
+ "sources": [
+  {
+   "t": "Supreme Court of India, collegium resolutions",
+   "u": "https://www.sci.gov.in/"
+  },
+  {
+   "t": "Supreme Court Advocates-on-Record Association v. Union of India, 2015",
+   "u": "https://main.sci.gov.in/"
+  }
+ ],
+ "updated": "2026-12-24"
+}

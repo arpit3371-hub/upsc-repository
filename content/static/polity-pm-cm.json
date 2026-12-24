@@ -1,0 +1,103 @@
+{
+ "id": "polity-pm-cm",
+ "topic": "b06",
+ "gs": "GS2",
+ "subject": "Polity",
+ "title": "Prime Minister, Chief Minister and Councils of Ministers",
+ "summary": "Real executive power at both levels, collective responsibility and prime ministerial government.",
+ "intro": "In a parliamentary system the head of government leads because the lower House trusts him or her. Everything else follows from this.",
+ "sections": [
+  {
+   "h": "Appointment",
+   "paras": [
+    "Under **Article 75** the President appoints the Prime Minister, who by convention is the leader of the majority in the Lok Sabha. The Chief Minister is appointed by the Governor under **Article 164**. A person who is not a member may be a minister for **six months**. In **S.R. Chaudhuri (2001)** the Court barred reappointment of a non-member again and again within the same House. The size of the Council is limited to **15%** of the lower House by the 91st Amendment, with a minimum of 12 in a State."
+   ]
+  },
+  {
+   "h": "The Prime Minister",
+   "paras": [
+    "**Ambedkar** called the Prime Minister the keystone of the cabinet. He or she chooses ministers, gives them departments, presides over the Cabinet and is the link with the President (**Article 78**). The Prime Minister also chairs NITI Aayog, the National Security Council structures and many appointment committees. Resignation or death ends the whole ministry. The **Prime Minister's Office** has grown from a small secretariat into a centre of policy."
+   ]
+  },
+  {
+   "h": "Responsibility",
+   "paras": [
+    "**Collective responsibility** (Article 75(3)) means that all ministers stand or fall together in the Lok Sabha and must defend cabinet decisions or resign. **Individual responsibility** (75(2)) means that a minister holds office at the President's pleasure, in practice the Prime Minister's. India has **no legal responsibility** as in Britain, where a minister signs each royal order. In **Kaushal Kishor (2023)** the Court held that a minister's personal statement cannot be blamed on the whole government."
+   ],
+   "table": {
+    "head": [
+     "Body",
+     "Nature",
+     "Role"
+    ],
+    "rows": [
+     [
+      "Council of Ministers",
+      "Constitutional, large",
+      "All ranks; rarely meets as a whole"
+     ],
+     [
+      "Cabinet",
+      "Named in Article 352 since 1978",
+      "Senior ministers; real decisions"
+     ],
+     [
+      "Cabinet Committees",
+      "Extra-constitutional",
+      "Security, appointments, economic affairs"
+     ],
+     [
+      "Kitchen cabinet",
+      "Informal",
+      "Trusted advisers"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Cabinet or prime ministerial government?",
+   "paras": [
+    "Strong majorities, television and social media have made elections a choice between **leaders**. Coalition years from 1989 to 2014 pulled power back to allies. Since 2014 the centre has been strong again. The BJP fell short of a majority in 2024 and governs with allies, though the style has changed less than the numbers. Strong leadership brings speed and clear blame. It becomes a risk when **ministers stop disagreeing in private** and Parliament stops asking in public."
+   ]
+  },
+  {
+   "h": "Chief Ministers",
+   "paras": [
+    "The Chief Minister does in the State what the Prime Minister does at the Union, with one difference: a **Governor** with some discretion. Regional leaders often control party and government more tightly than any Prime Minister. Chief Ministers also sit in the GST Council process, the Inter-State Council and NITI Aayog's Governing Council. In States with a special position, such as Delhi, the elected Chief Minister shares power with a Lieutenant Governor."
+   ]
+  },
+  {
+   "h": "A Bill to watch",
+   "paras": [
+    "The **Constitution (130th Amendment) Bill, 2025** would remove a Prime Minister, Chief Minister or minister who is held for **30 days in a row** on serious charges. Supporters speak of clean government. Critics say that arrest is not proof and that agencies could topple rivals. A joint committee has time until the end of the Budget Session of 2027."
+   ]
+  }
+ ],
+ "traps": [
+  "The Council of Ministers is responsible to the Lok Sabha, not to Parliament as a whole.",
+  "The word Cabinet appears only in Article 352.",
+  "A Prime Minister may be a member of the Rajya Sabha."
+ ],
+ "q": {
+  "text": "Collective responsibility is the soul of cabinet government. Is it losing meaning in India?",
+  "marks": 15,
+  "frame": [
+   "Introduction: Articles 74 and 75.",
+   "Meaning and conventions.",
+   "Pressures: leader-centred politics, PMO, coalition of interests.",
+   "Counterweights: allies, Parliament, courts, federalism.",
+   "Conclusion."
+  ]
+ },
+ "sources": [
+  {
+   "t": "The Constitution of India",
+   "u": "https://legislative.gov.in/constitution-of-india/"
+  },
+  {
+   "t": "PRS, Constitution (130th Amendment) Bill, 2025",
+   "u": "https://prsindia.org/"
+  }
+ ],
+ "updated": "2026-12-24"
+}

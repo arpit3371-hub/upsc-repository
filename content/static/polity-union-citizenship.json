@@ -1,0 +1,88 @@
+{
+ "id": "polity-union-citizenship",
+ "topic": "b01",
+ "gs": "GS2",
+ "subject": "Polity",
+ "title": "The Union, its territory and citizenship",
+ "summary": "How States are made and changed, and who is a citizen of India.",
+ "intro": "Two questions come before all others in a constitution: which land, and which people. Parts I and II answer them.",
+ "sections": [
+  {
+   "h": "The Union and its territory",
+   "paras": [
+    "**Article 1** says that India, that is Bharat, shall be a **Union of States**. The word Union shows that the federation did not come from an agreement among States, and that none may leave. India's territory includes the States, the Union Territories and any land that it may acquire. Under **Article 2** Parliament may admit new States from outside. Under **Article 3** it may form a new State or change the area, boundary or name of an existing one by **simple majority**. The Bill needs the President's **recommendation**, and the State legislature is only asked for its **view**, which does not bind Parliament. This makes India an indestructible Union of destructible States. To give land to a foreign country a **constitutional amendment** is needed, as the Berubari opinion explained. The land boundary agreement with Bangladesh took the 100th Amendment in 2015."
+   ]
+  },
+  {
+   "h": "How the map changed",
+   "paras": [
+    "The Constitution first had States in Parts A, B, C and D. The **Dhar Commission (1948)** and the **JVP Committee** did not favour language as the basis for States. The death of **Potti Sriramulu** in 1952 changed the mood, and Andhra was formed in 1953. The **Fazl Ali Commission** accepted language as a major factor but rejected one language, one State. The **States Reorganisation Act and the 7th Amendment of 1956** created **14 States and 6 Union Territories**. Later came Gujarat (1960), Nagaland (1963), Punjab and Haryana (1966), the hill States of the North-East, and Chhattisgarh, Uttarakhand and Jharkhand (2000). **Telangana** followed in 2014. Jammu and Kashmir became two Union Territories in 2019. In August 2026 Kerala officially became **Keralam**. India now has **28 States and 8 Union Territories**."
+   ]
+  },
+  {
+   "h": "Citizenship",
+   "paras": [
+    "**Articles 5 to 11** settled who was a citizen on 26 January 1950 and left the future to Parliament. The **Citizenship Act, 1955** gives five ways to become a citizen: **birth, descent, registration, naturalisation and incorporation of territory**. A citizen may lose this status by **renunciation, termination or deprivation**. India allows only **single citizenship**. The **Overseas Citizen of India** card gives a long-term visa and many facilities, but it is not citizenship and carries no vote."
+   ],
+   "table": {
+    "head": [
+     "Born in India",
+     "Citizen by birth?"
+    ],
+    "rows": [
+     [
+      "26 January 1950 to 30 June 1987",
+      "Yes, whatever the parents' nationality"
+     ],
+     [
+      "1 July 1987 to 2 December 2004",
+      "Yes, if either parent was a citizen"
+     ],
+     [
+      "From 3 December 2004",
+      "Yes, if both parents are citizens, or one is and the other is not an illegal migrant"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "The debate since 2019",
+   "paras": [
+    "The **Citizenship (Amendment) Act, 2019** opens a faster path to Hindus, Sikhs, Buddhists, Jains, Parsis and Christians who came from Afghanistan, Bangladesh and Pakistan by the end of 2014. Supporters say that it helps **persecuted minorities**. Critics ask why religion should be a test, and why groups such as Ahmadis or people from other neighbours are left out. They rely on **Article 14**. The rules were notified in March 2024, and challenges are before the Supreme Court. In **October 2024** the Court upheld **Section 6A**, the special rule for Assam that uses **24 March 1971** as the cut-off."
+   ]
+  },
+  {
+   "h": "What to carry into an answer",
+   "paras": [
+    "Easy reorganisation has been a source of strength. It let India meet regional wishes by law and not by war. The cost is that a State can be changed without its **consent**, which happened in 2019. On citizenship the hard task is to control illegal entry without making poor citizens prove who they are again and again."
+   ]
+  }
+ ],
+ "traps": [
+  "The view of the State legislature under Article 3 must be sought but need not be followed.",
+  "Birth in India after 2004 does not by itself give citizenship.",
+  "Rights under Articles 15, 16, 19, 29 and 30 are for citizens only. Articles 14, 20, 21, 25 and 27 protect all persons."
+ ],
+ "q": {
+  "text": "Parliament's power to redraw States without their consent has strengthened the Union but weakened federal trust. Discuss.",
+  "marks": 10,
+  "frame": [
+   "Introduction: Article 3 and the idea of a Union of States.",
+   "Strength: linguistic States, new hill States, 2000 and 2014.",
+   "Concern: non-binding views, Jammu and Kashmir in 2019.",
+   "Reform: real consultation and time for debate in the State.",
+   "Conclusion."
+  ]
+ },
+ "sources": [
+  {
+   "t": "The Constitution of India",
+   "u": "https://legislative.gov.in/constitution-of-india/"
+  },
+  {
+   "t": "The Citizenship Act, 1955",
+   "u": "https://www.indiacode.nic.in/"
+  }
+ ],
+ "updated": "2026-12-24"
+}

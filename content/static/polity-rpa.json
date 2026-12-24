@@ -1,0 +1,108 @@
+{
+ "id": "polity-rpa",
+ "topic": "b07",
+ "gs": "GS2",
+ "subject": "Polity",
+ "title": "The Representation of the People Acts, 1950 and 1951",
+ "summary": "Rolls and seats, qualifications, disqualification, corrupt practices and election disputes.",
+ "intro": "The Constitution promises free elections in a few lines. These two Acts turn the promise into rules.",
+ "sections": [
+  {
+   "h": "The two Acts",
+   "paras": [
+    "The **Act of 1950** deals with **preparation**: allocation of seats, constituencies, the qualification of voters and the **electoral roll**. The **Act of 1951** deals with **conduct**: qualification of candidates, notification, nomination, polling, counting, offences and disputes. The boundaries of constituencies are drawn by a **Delimitation Commission**, whose orders have the force of law and cannot be questioned in court."
+   ]
+  },
+  {
+   "h": "Voters and rolls",
+   "paras": [
+    "A voter must be a citizen aged **18** and ordinarily resident. Since 2021 there are **four qualifying dates** a year. The **Special Intensive Revision** of rolls began in Bihar in 2025 and later covered other States. In **May 2026** the Supreme Court upheld the Commission's power to carry it out under **Article 324 and Section 21(3)** of the Act of 1950. It said that deletion from the roll does not decide a person's citizenship. Service voters may vote by proxy or by an electronic postal ballot. Persons in prison cannot vote, except those under preventive detention."
+   ]
+  },
+  {
+   "h": "Disqualification",
+   "paras": [
+    "Section 8(4) once let sitting members keep their seats if they appealed. **Lily Thomas (2013)** struck it down, so loss of the seat is **immediate**. If a higher court suspends the **conviction**, the seat can be restored."
+   ],
+   "table": {
+    "head": [
+     "Section",
+     "Ground",
+     "Period"
+    ],
+    "rows": [
+     [
+      "8",
+      "Conviction for listed offences, or a sentence of two years or more",
+      "Sentence plus six years after release"
+     ],
+     [
+      "8A",
+      "Corrupt practice",
+      "Up to six years"
+     ],
+     [
+      "9",
+      "Dismissal for corruption or disloyalty",
+      "Five years"
+     ],
+     [
+      "9A",
+      "Government contracts",
+      "While the contract lasts"
+     ],
+     [
+      "10A",
+      "Failure to file election expenses",
+      "Three years"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Corrupt practices and disputes",
+   "paras": [
+    "**Section 123** lists corrupt practices: bribery, undue influence, appeals to religion, caste or language, promotion of hatred, false statements on a candidate and use of officials. In **Abhiram Singh (2017)** a majority held that an appeal to the religion of the **candidate, the voters or anyone else** is barred. An election can be challenged only by an **election petition** in the **High Court**, filed within 45 days (Section 80 and 81). **Article 329** bars courts from stopping an election once it has begun, as **Ponnuswami (1952)** explained."
+   ]
+  },
+  {
+   "h": "The voter's right to know",
+   "paras": [
+    "In the **ADR case (2002)** and **PUCL (2003)** the Court held that voters have a right to know a candidate's criminal cases, assets and education. Form 26 now asks for these. In 2020 and 2021 the Court made parties publish cases against their candidates and **reasons for choosing them**. **NOTA** came in 2013, but it does not cancel an election even if it gets the most votes. **VVPAT** slips are matched in five polling stations in each Assembly segment, and in April 2024 the Court refused to order a full count."
+   ]
+  },
+  {
+   "h": "Assessment",
+   "paras": [
+    "The Acts gave India elections of a scale never seen before. They are weaker against **money**, **hate speech** and slow trials. A person can fight elections for years while a serious case waits. Special courts for legislators have helped a little. The next step is to decide such cases **within a year of framing charges**."
+   ]
+  }
+ ],
+ "traps": [
+  "The Act of 1950 covers rolls and seats; the Act of 1951 covers conduct of elections.",
+  "Being accused does not disqualify; conviction does.",
+  "Orders of the Delimitation Commission cannot be challenged in court in the normal way."
+ ],
+ "q": {
+  "text": "Discuss the grounds of disqualification under the Representation of the People Act, 1951. Are they enough to keep criminals out of politics?",
+  "marks": 15,
+  "frame": [
+   "Introduction: Articles 102 and 191 with Section 8.",
+   "Grounds and Lily Thomas.",
+   "Gap: long trials, only conviction counts.",
+   "Options: disqualify on framing of charges, fast courts, party duty.",
+   "Risk of misuse and conclusion."
+  ]
+ },
+ "sources": [
+  {
+   "t": "The Representation of the People Act, 1951",
+   "u": "https://www.indiacode.nic.in/"
+  },
+  {
+   "t": "Supreme Court Observer on the voter roll case",
+   "u": "https://www.scobserver.in/cases/challenge-to-the-eci-special-intensive-revision-of-electoral-rolls/"
+  }
+ ],
+ "updated": "2026-12-24"
+}

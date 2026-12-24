@@ -1,0 +1,125 @@
+{
+ "id": "polity-regulators",
+ "topic": "b09",
+ "gs": "GS2",
+ "subject": "Polity",
+ "title": "Regulators, NITI Aayog and quasi-judicial bodies",
+ "summary": "SEBI, RBI, TRAI, CCI, NGT and others: why they exist and who watches them.",
+ "intro": "When the State stopped producing everything, it had to learn to make fair rules. Regulators are the result, and they join powers that the Constitution usually keeps apart.",
+ "sections": [
+  {
+   "h": "Why regulators?",
+   "paras": [
+    "After 1991 private firms entered telecom, power, insurance and finance. A ministry that also owned a company could not be a fair referee. **Independent regulators** were created to protect consumers, ensure competition and give investors confidence. They make rules, grant licences, investigate and punish. In this they hold **legislative, executive and judicial** powers together. Scholars call this the rise of the **regulatory State**.",
+    "The **Reserve Bank** (Act of 1934) is both a regulator and the monetary authority. Since 2016 a **Monetary Policy Committee** of six sets the policy rate with an inflation target of 4%, give or take 2."
+   ],
+   "table": {
+    "head": [
+     "Regulator",
+     "Law",
+     "Field",
+     "Appeal"
+    ],
+    "rows": [
+     [
+      "SEBI",
+      "1992",
+      "Securities market",
+      "Securities Appellate Tribunal"
+     ],
+     [
+      "TRAI",
+      "1997",
+      "Telecom",
+      "TDSAT"
+     ],
+     [
+      "IRDAI",
+      "1999",
+      "Insurance",
+      "Securities Appellate Tribunal"
+     ],
+     [
+      "CERC",
+      "Electricity Act, 2003",
+      "Power",
+      "Appellate Tribunal for Electricity"
+     ],
+     [
+      "CCI",
+      "Competition Act, 2002",
+      "Fair competition",
+      "NCLAT"
+     ],
+     [
+      "PFRDA",
+      "2013",
+      "Pensions",
+      "Securities Appellate Tribunal"
+     ],
+     [
+      "FSSAI",
+      "2006",
+      "Food safety",
+      "Food Safety Appellate Tribunal"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Quasi-judicial bodies",
+   "paras": [
+    "A **quasi-judicial** body decides disputes and penalties by hearing both sides, though it is not a court. Examples are the **National Green Tribunal (2010)**, consumer commissions under the Act of 2019, the National Company Law Tribunal, tax tribunals and the information commissions. They must follow **natural justice**: hear the other side, do not judge your own cause and give reasons. The NGT applies the principles of **sustainable development, precaution and polluter pays**. In 2021 the Court held that it can act on its own."
+   ]
+  },
+  {
+   "h": "NITI Aayog",
+   "paras": [
+    "**NITI Aayog** replaced the Planning Commission on **1 January 2015** by a resolution of the Cabinet, so it is **neither constitutional nor statutory**. The Prime Minister is the chairperson, and its Governing Council includes all Chief Ministers. It advises, ranks States and supports aspirational districts. It does **not allot funds**, which is the main difference from its predecessor. Critics say that it lacks power to correct regional imbalance. Supporters say that a think tank should persuade and not command."
+   ]
+  },
+  {
+   "h": "Problems of accountability",
+   "paras": [
+    "Retired officials fill many posts. Ministries can issue **policy directions** and often control money. Rules are sometimes made with little public consultation. Overlaps cause conflict, as between the competition and telecom regulators. **Parliament** rarely discusses their annual reports. Penalties may stay unpaid for years on appeal. Questions raised in 2024 on conflicts of interest at the head of a market regulator showed that watchdogs also need **clear rules on disclosure**."
+   ]
+  },
+  {
+   "h": "Principles for reform",
+   "paras": [
+    "The **Second Administrative Reforms Commission** and the **Financial Sector Legislative Reforms Commission** (Justice Srikrishna, 2013) gave good advice. Each regulator should have a clear aim in law, transparent selection, its own funds and a duty to consult before making rules. It should study **costs and benefits**, separate its investigators from its judges and report to a committee of Parliament. Independence from ministers must be matched with **answerability to the people**."
+   ]
+  }
+ ],
+ "traps": [
+  "NITI Aayog and the old Planning Commission were created by executive resolution.",
+  "SEBI began in 1988 and became statutory in 1992.",
+  "A quasi-judicial body must follow natural justice but not the full procedure of a court."
+ ],
+ "q": {
+  "text": "Regulators hold the powers of all three organs. How can they be made accountable without losing independence?",
+  "marks": 15,
+  "frame": [
+   "Introduction: rise of the regulatory State.",
+   "Why independence matters.",
+   "Gaps: appointments, directions, weak parliamentary review.",
+   "Reforms: ARC, FSLRC, consultation, separation within the body.",
+   "Conclusion."
+  ]
+ },
+ "sources": [
+  {
+   "t": "NITI Aayog",
+   "u": "https://www.niti.gov.in/"
+  },
+  {
+   "t": "Department of Administrative Reforms, Second ARC 13th report",
+   "u": "https://darpg.gov.in/arc-reports"
+  },
+  {
+   "t": "National Green Tribunal",
+   "u": "https://greentribunal.gov.in/"
+  }
+ ],
+ "updated": "2026-12-24"
+}

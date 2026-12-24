@@ -1,0 +1,102 @@
+{
+ "id": "polity-governor",
+ "topic": "b06",
+ "gs": "GS2",
+ "subject": "Polity",
+ "title": "The Governor",
+ "summary": "Constitutional position, discretion, the quarrel over Bills and proposals for reform.",
+ "intro": "The Governor is the head of a State and also a link with the Union. The office works well when the first role is stronger than the second.",
+ "sections": [
+  {
+   "h": "Position",
+   "paras": [
+    "The Governor is **appointed by the President** and holds office during the President's **pleasure**, with a normal term of five years. A person may serve more than one State since the 7th Amendment. The Constituent Assembly gave up the idea of an elected Governor because it feared a rival to the Chief Minister. By custom the Governor comes from **outside the State** and is chosen after consulting the Chief Minister, though this second custom is often ignored."
+   ]
+  },
+  {
+   "h": "Powers and discretion",
+   "paras": [
+    "The Governor appoints the Chief Minister, summons the Assembly, gives assent to Bills, issues ordinances (213) and grants pardons (161). **Article 163** says that the Governor acts on advice **except where the Constitution requires discretion**. Discretion is express when reserving a Bill, recommending President's Rule or acting for tribal areas under the Sixth Schedule. It is situational when no party has a majority. In **Shamsher Singh (1974)** and **Nabam Rebia (2016)** the Court said that discretion is narrow and that a Governor cannot summon the House against the ministers' advice."
+   ],
+   "table": {
+    "head": [
+     "Point",
+     "President",
+     "Governor"
+    ],
+    "rows": [
+     [
+      "Choice",
+      "Elected",
+      "Appointed"
+     ],
+     [
+      "Discretion",
+      "Not mentioned in the text",
+      "Mentioned in Article 163"
+     ],
+     [
+      "Removal",
+      "Impeachment",
+      "Pleasure of the President"
+     ],
+     [
+      "Ordinary Bill",
+      "Assent, withhold, return",
+      "Also reserve for the President"
+     ],
+     [
+      "Pardon",
+      "Includes court-martial",
+      "Does not"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "The quarrel over Bills",
+   "paras": [
+    "Governors in several States kept Bills waiting for long periods. In **State of Punjab (2023)** the Court said that a Governor who withholds assent must return the Bill to the Assembly. In April 2025, in the **Tamil Nadu case**, two judges fixed time limits. The President then asked for an opinion, and on **20 November 2025** five judges held that courts cannot set such timelines or create **deemed assent**. They may still act in a case of **prolonged and unexplained delay**. The Governor must choose among the options in Article 200 and cannot simply do nothing for ever."
+   ]
+  },
+  {
+   "h": "Commissions and courts on the office",
+   "paras": [
+    "**Sarkaria (1988)** wanted an eminent person from outside who has kept away from active politics in the recent past. It set an order for inviting parties to form a government: a pre-poll alliance, the largest party with support, and then a post-poll alliance. **Punchhi (2010)** asked for a fixed five-year term, removal by the State legislature, a time limit on Bills and no post of university chancellor. In **B.P. Singhal (2010)** the Court held that a Governor cannot be removed for no reason or only because the ruling party in Delhi has changed."
+   ]
+  },
+  {
+   "h": "Judgement",
+   "paras": [
+    "Some want to abolish the office. The need for a neutral person to invite, warn and advise will remain, so reform is better than removal. Agreement on **appointment**, clear rules on **hung Assemblies** and a short, known time for **Bills** would solve most disputes. A Governor should be, as Ambedkar said, a representative of the people of the **whole State** and not of a party."
+   ]
+  }
+ ],
+ "traps": [
+  "A Governor has no power to pardon a sentence by court-martial.",
+  "Reserving a Bill is compulsory only if it endangers the position of the High Court.",
+  "The time limits given in April 2025 are no longer good law after the opinion of November 2025."
+ ],
+ "q": {
+  "text": "The office of the Governor needs reform and not abolition. Examine in the light of recent judgments.",
+  "marks": 15,
+  "frame": [
+   "Introduction: detached figure or agent.",
+   "Problems: Bills, government formation, reports under 356.",
+   "Judgments: Nabam Rebia, Punjab 2023, opinion of 2025.",
+   "Reforms: Sarkaria, Punchhi.",
+   "Conclusion."
+  ]
+ },
+ "sources": [
+  {
+   "t": "Supreme Court Observer on the Presidential Reference",
+   "u": "https://www.scobserver.in/"
+  },
+  {
+   "t": "Inter-State Council Secretariat, Punchhi and Sarkaria reports",
+   "u": "https://interstatecouncil.gov.in/"
+  }
+ ],
+ "updated": "2026-12-24"
+}

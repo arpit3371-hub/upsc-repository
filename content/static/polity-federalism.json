@@ -1,0 +1,102 @@
+{
+ "id": "polity-federalism",
+ "topic": "b02",
+ "gs": "GS2",
+ "subject": "Polity",
+ "title": "Federalism and Centre-State relations",
+ "summary": "Legislative and administrative relations, commissions, inter-State disputes and today's points of tension.",
+ "intro": "India is a federation with a strong centre. The text sets the structure, but parties, money and courts decide how it feels in practice.",
+ "sections": [
+  {
+   "h": "Nature",
+   "paras": [
+    "Federal features are a written and supreme Constitution, a **division of powers**, an independent judiciary and two houses. Unitary features are a strong Union List, power to change State boundaries, single citizenship, **All India Services**, appointed Governors and emergency powers. **K.C. Wheare** called it **quasi-federal**. **Granville Austin** preferred **cooperative federalism**, and **Morris-Jones** saw **bargaining**. In **S.R. Bommai (1994)** the Court placed federalism within the basic structure and said that States are not mere agents of the Centre."
+   ]
+  },
+  {
+   "h": "Legislative relations",
+   "paras": [
+    "The **Seventh Schedule** has three lists. The Union List has the subjects of national importance, the State List those of local importance, and in the **Concurrent List** both may act. **Residuary powers** lie with Parliament (Article 248). In a conflict on a concurrent subject the **Union law prevails**, unless the State law has the **President's assent** (Article 254). Parliament can make law on a **State subject** in five cases: a Rajya Sabha resolution by two-thirds (249), a national emergency (250), a request by two or more States (252), a treaty (253) and President's Rule (356). The 42nd Amendment moved **five subjects** to the Concurrent List, among them education and forests."
+   ],
+   "table": {
+    "head": [
+     "Doctrine",
+     "What it asks"
+    ],
+    "rows": [
+     [
+      "Pith and substance",
+      "What is the true nature of the law?"
+     ],
+     [
+      "Colourable legislation",
+      "Is a legislature doing indirectly what it cannot do directly?"
+     ],
+     [
+      "Repugnancy",
+      "Do the two laws truly conflict?"
+     ],
+     [
+      "Harmonious construction",
+      "Can both entries be given meaning?"
+     ],
+     [
+      "Territorial nexus",
+      "Is there a real link with the State?"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Administrative relations",
+   "paras": [
+    "States must use their executive power so as to obey Union laws (256) and not to block the Union (257). The Union can give **directions** on national highways, railways and means of communication. Both levels may entrust work to each other (258 and 258A). The **All India Services** under Article 312 serve both. Disputes over central agencies have grown. In **West Bengal v. Union of India (2024)** the Court agreed to hear the State's suit about the use of the CBI without its consent."
+   ]
+  },
+  {
+   "h": "Disputes between States",
+   "paras": [
+    "Under **Article 262** Parliament may keep **river water disputes** away from all courts, and the Act of 1956 provides tribunals. They are slow: the Cauvery award took 17 years. **Article 263** allows an **Inter-State Council**, set up in 1990 on the advice of the Sarkaria Commission. **Zonal Councils** are statutory bodies under the Act of 1956, chaired by the Union Home Minister, and the North-Eastern Council has its own Act. **Article 131** gives the Supreme Court original jurisdiction over disputes between the Union and States. **Article 301** protects free trade within India."
+   ]
+  },
+  {
+   "h": "Commissions and reform",
+   "paras": [
+    "The **Rajamannar Committee (1971)** wanted far more autonomy. The **Sarkaria Commission (1988)** kept a strong Centre but asked for consultation, a permanent Inter-State Council and rare use of Article 356. The **Punchhi Commission (2010)** proposed a fixed term for Governors and an agreement with States before using concurrent powers."
+   ]
+  },
+  {
+   "h": "Tensions today",
+   "paras": [
+    "Points of stress include **delay by Governors** on Bills, cesses that States do not share, the design of central schemes, and language. **Delimitation** was a major fear of the south. The **107th Amendment of December 2026** keeps each State's share of Lok Sabha seats on the 1971 Census until **2051** while raising all seats by half. In **Mohit Minerals (2022)** the Court called Indian federalism a dialogue in which cooperation and contest both have a place. The cure is not less Centre or more Centre but **regular talk before decisions**."
+   ]
+  }
+ ],
+ "traps": [
+  "Zonal Councils are statutory; the Inter-State Council is constitutional.",
+  "A Rajya Sabha resolution under Article 249 lasts one year at a time.",
+  "Residuary powers are with the Union in India, unlike in the United States."
+ ],
+ "q": {
+  "text": "Cooperative federalism in India needs institutions and not only goodwill. Discuss.",
+  "marks": 15,
+  "frame": [
+   "Introduction: meaning of cooperative federalism.",
+   "Institutions: Inter-State Council, GST Council, Zonal Councils, NITI Aayog.",
+   "Why goodwill is not enough: Governors, cesses, schemes, agencies.",
+   "Reform: Sarkaria, Punchhi, time limits, permanent secretariat.",
+   "Conclusion."
+  ]
+ },
+ "sources": [
+  {
+   "t": "Inter-State Council Secretariat",
+   "u": "https://interstatecouncil.gov.in/"
+  },
+  {
+   "t": "The Constitution of India",
+   "u": "https://legislative.gov.in/constitution-of-india/"
+  }
+ ],
+ "updated": "2026-12-24"
+}

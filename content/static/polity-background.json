@@ -1,0 +1,104 @@
+{
+ "id": "polity-background",
+ "topic": "b01",
+ "gs": "GS2",
+ "subject": "Polity",
+ "title": "From Company rule to the Constituent Assembly",
+ "summary": "The laws of 1773 to 1947, what each one added, and how the Constitution was written.",
+ "intro": "The Constitution of 1950 did not begin on a blank page. British laws created institutions, and the national movement gave them a purpose. A good answer separates the two.",
+ "sections": [
+  {
+   "h": "Company rule, 1773 to 1853",
+   "paras": [
+    "British control began with the **Regulating Act of 1773**. It made the Governor of Bengal the **Governor-General of Bengal** and led to a Supreme Court at Calcutta in 1774. **Pitt's India Act of 1784** separated trade from politics and placed political affairs under a **Board of Control**. The **Charter Act of 1833** was the high point of centralisation. It created the **Governor-General of India**, took away law-making power from Bombay and Madras and ended the Company's commercial work. The **Charter Act of 1853** separated the law-making and executive work of the Governor-General's council and opened the civil service to **competition**."
+   ]
+  },
+  {
+   "h": "Crown rule, 1858 to 1919",
+   "paras": [
+    "After the revolt of 1857 power passed to the Crown. The Act of **1858** created the **Secretary of State for India**, and the Governor-General became the Viceroy as well. The Councils Act of **1861** let the Viceroy nominate Indians to his council and began to return law-making power to the provinces. The Act of **1892** allowed discussion of the budget. The **Morley-Minto reforms of 1909** enlarged the councils but introduced **separate electorates** for Muslims, a step that did lasting harm. The **Montagu-Chelmsford reforms of 1919** brought **dyarchy** to the provinces: transferred subjects went to ministers answerable to the council, and reserved subjects stayed with the Governor. The centre received **two houses** and direct elections on a narrow franchise."
+   ]
+  },
+  {
+   "h": "The Act of 1935 and independence",
+   "paras": [
+    "The **Government of India Act, 1935** planned an all-India federation, which never came into being because the princes did not join. It replaced dyarchy in the provinces with **provincial autonomy** and brought dyarchy to the centre. It divided powers into **three lists**, set up a **Federal Court** in 1937 and gave the vote to roughly a tenth of the people. The **Indian Independence Act, 1947** ended British rule on 15 August 1947 and made the Constituent Assembly of each dominion fully sovereign."
+   ],
+   "table": {
+    "head": [
+     "Act",
+     "What to remember"
+    ],
+    "rows": [
+     [
+      "1773",
+      "First step of parliamentary control; Governor-General of Bengal"
+     ],
+     [
+      "1833",
+      "Governor-General of India; full centralisation"
+     ],
+     [
+      "1853",
+      "Open competition for the civil service"
+     ],
+     [
+      "1909",
+      "Separate electorates for Muslims"
+     ],
+     [
+      "1919",
+      "Dyarchy in provinces; two houses at the centre"
+     ],
+     [
+      "1935",
+      "Provincial autonomy; three lists; Federal Court"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "The Constituent Assembly",
+   "paras": [
+    "**M.N. Roy** suggested a Constituent Assembly in 1934, and the Congress made it an official demand in 1935. The **Cabinet Mission Plan of 1946** shaped it: 389 seats, filled through **indirect election** by provincial assemblies and nomination from the princely states. It first met on **9 December 1946**, with **Sachchidananda Sinha** as temporary president. **Rajendra Prasad** was then elected president, and **B.N. Rau** served as constitutional adviser. **Nehru** moved the **Objectives Resolution** on 13 December 1946, and it was adopted on 22 January 1947. The **Drafting Committee** of seven, led by **B.R. Ambedkar**, was formed on 29 August 1947. The Constitution was adopted on **26 November 1949** and came into full force on **26 January 1950**. The work took 2 years, 11 months and 18 days."
+   ]
+  },
+  {
+   "h": "How should we judge the Assembly?",
+   "paras": [
+    "Critics say that it was not elected by all adults, that the Congress dominated it and that lawyers wrote too much of it. **Granville Austin** replies that the Congress itself held many views, and that members decided by **consensus and accommodation**. People later accepted the Constitution through elections with universal franchise. **Ambedkar** met the charge of borrowing by saying that no one holds a patent on the basic ideas of a constitution. Its deepest strength was a choice that few poor countries had dared to make: **one vote for every adult** from the very first election."
+   ]
+  }
+ ],
+ "traps": [
+  "The federation planned in 1935 never came into force, but provincial autonomy did, in 1937.",
+  "Separate electorates came in 1909 for Muslims and were extended to some other groups in 1919.",
+  "The Constituent Assembly was not directly elected. The Constitution was adopted on 26 November 1949, not on 26 January 1950."
+ ],
+ "q": {
+  "text": "The Government of India Act, 1935 gave the framework of the Constitution but not its spirit. Discuss.",
+  "marks": 10,
+  "frame": [
+   "Introduction: how much was taken from 1935.",
+   "Framework: federal lists, Governor, emergency powers, commissions.",
+   "New spirit: universal franchise, Fundamental Rights, Directive Principles.",
+   "Source of authority: the people and not the British Parliament.",
+   "Conclusion: old machinery with a new purpose."
+  ]
+ },
+ "sources": [
+  {
+   "t": "Constituent Assembly Debates, Parliament digital library",
+   "u": "https://eparlib.sansad.in/"
+  },
+  {
+   "t": "Granville Austin, The Indian Constitution: Cornerstone of a Nation",
+   "u": ""
+  },
+  {
+   "t": "The Constitution of India",
+   "u": "https://legislative.gov.in/constitution-of-india/"
+  }
+ ],
+ "updated": "2026-12-24"
+}

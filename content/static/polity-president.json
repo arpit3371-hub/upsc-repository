@@ -1,0 +1,92 @@
+{
+ "id": "polity-president",
+ "topic": "b06",
+ "gs": "GS2",
+ "subject": "Polity",
+ "title": "The President and the Vice-President",
+ "summary": "Election, powers, veto, pardon and real discretion.",
+ "intro": "The President is the head of the State but not of the government. The office is mostly formal and becomes decisive when no one else can decide.",
+ "sections": [
+  {
+   "h": "Election and removal",
+   "paras": [
+    "The President is chosen by an **electoral college** of elected members of both Houses and of the Assemblies of States, Delhi and Puducherry. Nominated members do not vote. The method is **proportional representation by single transferable vote** with a secret ballot. The value of votes gives **parity** between States and between the Union and the States together, and still uses the **1971 population**. The term is five years, with no limit on re-election. The President can be removed for **violation of the Constitution** through **impeachment** under Article 61. This needs 14 days' notice by a quarter of the members and a two-thirds majority of the total in each House. **Nominated members do take part** in impeachment. It has never been used."
+   ]
+  },
+  {
+   "h": "Powers",
+   "paras": [
+    "The President appoints the Prime Minister, ministers, judges, Governors and heads of constitutional bodies. The office summons Parliament, addresses the first session of the year, nominates 12 members to the Rajya Sabha and issues ordinances. The President is supreme commander of the forces. Almost all of this is done on the **advice of the Council of Ministers**, which the 42nd Amendment made binding. The 44th allows the President to ask **once** for reconsideration."
+   ],
+   "table": {
+    "head": [
+     "Veto",
+     "Meaning",
+     "Example"
+    ],
+    "rows": [
+     [
+      "Absolute",
+      "Assent refused",
+      "PEPSU Appropriation Bill, 1954"
+     ],
+     [
+      "Suspensive",
+      "Bill returned; can be passed again by simple majority",
+      "Office of Profit Bill, 2006"
+     ],
+     [
+      "Pocket",
+      "No action, no time limit",
+      "Indian Post Office Bill, 1986"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Pardon",
+   "paras": [
+    "**Article 72** covers offences against Union law, sentences by court-martial and all **death sentences**. It includes pardon, commutation, remission, respite and reprieve. In **Kehar Singh (1989)** the Court said that the President acts on advice and need not give a hearing. In **Shatrughan Chauhan (2014)** it held that **long delay** in deciding a mercy plea can be a ground to commute a death sentence. The Governor's power under Article 161 does not extend to court-martial. In **Maru Ram** and later cases limited review was accepted."
+   ]
+  },
+  {
+   "h": "Where discretion is real",
+   "paras": [
+    "When no party has a majority the President chooses whom to invite, a role that mattered in the 1990s. **K.R. Narayanan** twice asked the cabinet to reconsider President's Rule. Questions, delay and public words are the quiet tools of the office. **Ambedkar** compared the position to that of the British Crown: the President **represents the nation but does not rule it**."
+   ]
+  },
+  {
+   "h": "The Vice-President",
+   "paras": [
+    "The Vice-President is elected by **all members of both Houses**, elected and nominated, for five years. The main duty is to preside over the **Rajya Sabha**. If the President's office falls vacant, the Vice-President acts until a new President is elected **within six months**. Removal needs a resolution of the Rajya Sabha by an effective majority, agreed to by the Lok Sabha. In July 2025 **Jagdeep Dhankhar** resigned during his term, and **C.P. Radhakrishnan** was elected in September 2025."
+   ]
+  }
+ ],
+ "traps": [
+  "Nominated MPs vote in the election of the Vice-President but not of the President.",
+  "The Constitution sets no time limit for the President to act on a Bill.",
+  "MLAs take part in electing the President, not in impeachment."
+ ],
+ "q": {
+  "text": "The President of India is neither a rubber stamp nor a rival to the government. Discuss.",
+  "marks": 10,
+  "frame": [
+   "Introduction: Articles 53 and 74.",
+   "Formal nature: binding advice.",
+   "Real space: hung House, return of advice, veto, moral voice.",
+   "Examples: Zail Singh, Narayanan, Kalam.",
+   "Conclusion."
+  ]
+ },
+ "sources": [
+  {
+   "t": "The Constitution of India",
+   "u": "https://legislative.gov.in/constitution-of-india/"
+  },
+  {
+   "t": "The President of India",
+   "u": "https://presidentofindia.gov.in/"
+  }
+ ],
+ "updated": "2026-12-24"
+}

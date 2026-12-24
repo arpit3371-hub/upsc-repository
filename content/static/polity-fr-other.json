@@ -1,0 +1,109 @@
+{
+ "id": "polity-fr-other",
+ "topic": "b01",
+ "gs": "GS2",
+ "subject": "Polity",
+ "title": "Fundamental Rights III: exploitation, religion, minorities, property and remedies",
+ "summary": "Articles 23 to 35, Article 300A and the five writs.",
+ "intro": "These Articles protect people from exploitation, protect faith and culture, and then give every other right its teeth through Article 32.",
+ "sections": [
+  {
+   "h": "Against exploitation",
+   "paras": [
+    "**Article 23** bans traffic in human beings, begar and other **forced labour**. It binds private persons too. In the **Asiad Workers case (1982)** the Court held that work for less than the minimum wage is forced labour. **Article 24** bans the employment of children below **14** in factories, mines and hazardous work. The amended child labour law of 2016 bans all employment below 14, except help in family enterprises, and hazardous work for those from 14 to 18."
+   ]
+  },
+  {
+   "h": "Freedom of religion",
+   "paras": [
+    "**Article 25** gives all persons freedom of conscience and the right to **profess, practise and propagate** religion. It is subject to public order, morality, health and the other Fundamental Rights. The State may regulate secular activity linked with religion and may open Hindu temples to all classes. **Article 26** gives denominations the right to manage their affairs. **Articles 27 and 28** bar taxes for a particular religion and religious teaching in fully State-funded institutions. In **Shirur Mutt (1954)** the Court said that **essential practices** are protected. In **Stanislaus (1977)** it held that the right to propagate is not a right to convert another by force or fraud. After the **Sabarimala** ruling of 2018, larger questions went to nine judges, who heard them and **reserved judgment on 14 May 2026**."
+   ]
+  },
+  {
+   "h": "Cultural and educational rights",
+   "paras": [
+    "**Article 29** lets any section of citizens with a distinct **language, script or culture** conserve it. **Article 30** lets religious and linguistic minorities **establish and administer** educational institutions of their choice. **T.M.A. Pai (2002)** held that minorities are identified State by State. In November 2024, in the **Aligarh Muslim University case**, a majority overruled Azeez Basha and said that an institution does not lose minority character only because a statute created it."
+   ]
+  },
+  {
+   "h": "Property",
+   "paras": [
+    "The right to property was a Fundamental Right under Articles 19(1)(f) and 31. Land reform led to long conflict between Parliament and the courts. The **44th Amendment (1978)** made it a **constitutional right under Article 300A**: no one shall be deprived of property except by authority of law. In **Property Owners Association (November 2024)** a majority held that not every private property is a material resource of the community under Article 39(b)."
+   ]
+  },
+  {
+   "h": "Remedies and writs",
+   "paras": [
+    "**Ambedkar** called **Article 32** the soul and heart of the Constitution. A citizen can go straight to the Supreme Court to enforce a Fundamental Right. **Article 226** gives High Courts a **wider** power, since they can also act for other legal rights.",
+    "**Article 33** lets Parliament limit rights for the armed forces, and **Article 34** deals with martial law. **Article 35** gives Parliament alone the power to make laws on certain rights, such as punishments for untouchability."
+   ],
+   "table": {
+    "head": [
+     "Writ",
+     "Meaning",
+     "Used against"
+    ],
+    "rows": [
+     [
+      "Habeas corpus",
+      "Produce the body",
+      "State or private person"
+     ],
+     [
+      "Mandamus",
+      "We command",
+      "Public authority that fails in a duty; not the President or a Governor"
+     ],
+     [
+      "Prohibition",
+      "To forbid",
+      "Lower court or tribunal, before it decides"
+     ],
+     [
+      "Certiorari",
+      "To be certified",
+      "Lower court, tribunal or authority, to quash an order"
+     ],
+     [
+      "Quo warranto",
+      "By what authority",
+      "Person holding a public office without right"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Reading the rights together",
+   "paras": [
+    "Religion is the hardest area. Judges who decide what is essential to a faith enter theology, but refusing to decide may leave women and Dalits without help. Many scholars prefer a simpler question: does the practice harm **equality or dignity**? That test keeps courts within law and still protects the weak."
+   ]
+  }
+ ],
+ "traps": [
+  "High Courts have wider writ power than the Supreme Court.",
+  "Quo warranto can be sought by any person, not only by one who is harmed.",
+  "Property is a constitutional right under Article 300A, not a Fundamental Right."
+ ],
+ "q": {
+  "text": "Should courts decide which religious practices are essential? Examine with cases.",
+  "marks": 15,
+  "frame": [
+   "Introduction: Shirur Mutt and the doctrine.",
+   "Use: temple entry, triple talaq, hijab dispute, Sabarimala.",
+   "Problems: judges as theologians, uneven results.",
+   "Alternative: test of dignity and equality.",
+   "Conclusion, noting the nine-judge ruling awaited."
+  ]
+ },
+ "sources": [
+  {
+   "t": "The Constitution of India",
+   "u": "https://legislative.gov.in/constitution-of-india/"
+  },
+  {
+   "t": "Supreme Court Observer",
+   "u": "https://www.scobserver.in/"
+  }
+ ],
+ "updated": "2026-12-24"
+}

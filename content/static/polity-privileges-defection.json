@@ -1,0 +1,96 @@
+{
+ "id": "polity-privileges-defection",
+ "topic": "b05",
+ "gs": "GS2",
+ "subject": "Polity",
+ "title": "Parliamentary privileges and the anti-defection law",
+ "summary": "Articles 105 and 194, the Tenth Schedule and the need for reform.",
+ "intro": "Members need freedom to speak, and parties need loyalty to govern. Privileges protect the first, and the Tenth Schedule enforces the second. The two do not always agree.",
+ "sections": [
+  {
+   "h": "Privileges",
+   "paras": [
+    "**Articles 105 and 194** give members **freedom of speech in the House** and immunity from courts for anything said or any vote given there. Other privileges are not listed and still follow those of the British House of Commons in 1950. The House can publish or forbid reports of its debates, exclude strangers and punish for **contempt**. A member cannot be arrested in **civil cases** for 40 days before and after a session. There is no such protection in criminal matters."
+   ]
+  },
+  {
+   "h": "Privileges against rights",
+   "paras": [
+    "In **Searchlight (1958)** the Court let privilege prevail over the press. In the **Keshav Singh reference (1965)** it said that courts can examine whether a privilege exists. In **Raja Ram Pal (2007)** it upheld the power to expel members but kept the right of review. The most important recent case is **Sita Soren (2024)**. Seven judges held that a member who takes a **bribe** for a vote or speech has **no immunity**, and so overruled the ruling of 1998. Many experts and the NCRWC want privileges to be **codified**. Legislatures resist, because a code could be tested against Fundamental Rights."
+   ]
+  },
+  {
+   "h": "The Tenth Schedule",
+   "paras": [
+    "The **52nd Amendment (1985)** added the anti-defection law after years of floor-crossing, remembered as \"Aaya Ram, Gaya Ram\". A member is disqualified for **voluntarily giving up** party membership or for voting or abstaining **against the whip** without permission. An independent loses the seat on joining any party, and a nominated member on joining a party after six months. The **91st Amendment (2003)** removed the exception for a split of one-third. Only a **merger agreed by two-thirds** remains. It also limited ministers to **15%** of the House."
+   ],
+   "table": {
+    "head": [
+     "Case",
+     "What it held"
+    ],
+    "rows": [
+     [
+      "Kihoto Hollohan, 1992",
+      "Upheld the law; Speaker's decision open to review"
+     ],
+     [
+      "Ravi Naik, 1994",
+      "Conduct can show that membership was given up"
+     ],
+     [
+      "Nabam Rebia, 2016",
+      "Speaker facing removal should not decide defections; under review by a larger Bench"
+     ],
+     [
+      "Keisham Meghachandra, 2020",
+      "Decide within three months in normal cases"
+     ],
+     [
+      "Subhash Desai, 2023",
+      "Limits on the role of Governor and legislative wing in the Shiv Sena dispute"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "What went wrong",
+   "paras": [
+    "The law stopped small, retail defection but not **wholesale** movement by groups, as Maharashtra showed in 2022 and 2023. **Speakers**, who belong to a party, delay cases against friends. Members have become **voting machines**, since even an ordinary Bill can carry a whip. Resignations followed by re-election give another way round the law."
+   ]
+  },
+  {
+   "h": "Reform",
+   "paras": [
+    "The **Dinesh Goswami Committee (1990)** wanted the whip limited to **votes of confidence**. The Law Commission and the Supreme Court have suggested that an **independent tribunal** or the Election Commission should decide cases. A fixed time limit, a ban on office for defectors until re-election, and freedom to speak and vote on ordinary laws would keep governments stable and still let members think."
+   ]
+  }
+ ],
+ "traps": [
+  "The Speaker or Chairman decides defection cases; the President decides other disqualifications.",
+  "The exception for a one-third split no longer exists.",
+  "Privileges have not been codified in India."
+ ],
+ "q": {
+  "text": "The anti-defection law has given stability at the cost of deliberation. Critically examine.",
+  "marks": 15,
+  "frame": [
+   "Introduction: 1985 and its reason.",
+   "Stability: fewer individual defections.",
+   "Cost: whip on all votes, weak debate, partisan Speakers.",
+   "Reform: limited whip, tribunal, time limit.",
+   "Conclusion."
+  ]
+ },
+ "sources": [
+  {
+   "t": "The Constitution of India, Tenth Schedule",
+   "u": "https://legislative.gov.in/constitution-of-india/"
+  },
+  {
+   "t": "Sita Soren v. Union of India, 2024",
+   "u": "https://main.sci.gov.in/"
+  }
+ ],
+ "updated": "2026-12-24"
+}

@@ -1,0 +1,108 @@
+{
+ "id": "polity-features-preamble",
+ "topic": "b01",
+ "gs": "GS2",
+ "subject": "Polity",
+ "title": "Salient features and the Preamble",
+ "summary": "What is special about the Constitution, where its ideas came from and what each word of the Preamble means.",
+ "intro": "A constitution limits power and gives it direction. India's does both at great length, because its makers trusted detail more than convention.",
+ "sections": [
+  {
+   "h": "Constitution and constitutionalism",
+   "paras": [
+    "A **constitution** is a document that sets up government. **Constitutionalism** is the practice of **limited government**. A country can have the first without the second, as many dictatorships do. India tries to secure the second through Fundamental Rights, an independent judiciary, a division of powers and regular elections. **Ambedkar** warned that the best constitution fails in bad hands. He asked for **constitutional morality**, which means respect for its forms even when we disagree with the result."
+   ]
+  },
+  {
+   "h": "Salient features",
+   "paras": [
+    "The Constitution is among the **longest in the world**. It began with 395 Articles, 22 Parts and 8 Schedules, and now has **12 Schedules** and about 25 Parts. It mixes **rigidity with flexibility**, since different Articles need different majorities. It is **federal in form with a strong centre**. It adopts the **parliamentary system**, a **single integrated judiciary**, **single citizenship** and **universal adult franchise** from the age of 18, lowered from 21 by the 61st Amendment. It joins Fundamental Rights with Directive Principles and, since 1976, with Fundamental Duties. It also protects **independent bodies** for elections, audit and recruitment."
+   ],
+   "table": {
+    "head": [
+     "Source",
+     "What India took and changed"
+    ],
+    "rows": [
+     [
+      "Britain",
+      "Parliamentary government, rule of law, single citizenship, writs"
+     ],
+     [
+      "United States",
+      "Fundamental Rights, judicial review, removal of judges"
+     ],
+     [
+      "Ireland",
+      "Directive Principles, method of electing the President"
+     ],
+     [
+      "Canada",
+      "Strong centre, residuary powers with the Union"
+     ],
+     [
+      "Australia",
+      "Concurrent List, joint sitting, freedom of trade"
+     ],
+     [
+      "Germany (Weimar)",
+      "Suspension of rights in an emergency"
+     ],
+     [
+      "Soviet Union",
+      "Fundamental Duties; ideal of justice in the Preamble"
+     ],
+     [
+      "South Africa",
+      "Amendment procedure, election of Rajya Sabha members"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "The Preamble, word by word",
+   "paras": [
+    "The Preamble names the **source of authority**, \"We, the People of India\". It describes the State as **Sovereign, Socialist, Secular, Democratic, Republic**. The words Socialist and Secular, and later in the text **Integrity**, were added by the **42nd Amendment in 1976**. It then sets out the aims: **justice** that is social, economic and political; **liberty** of thought, expression, belief, faith and worship; **equality** of status and of opportunity; and **fraternity** that assures the dignity of the individual and the unity and integrity of the nation. Indian secularism does not mean distance from all religion. It means **equal respect with a right to reform**."
+   ]
+  },
+  {
+   "h": "Legal position",
+   "paras": [
+    "In the **Berubari opinion (1960)** the Supreme Court said that the Preamble was not part of the Constitution. **Kesavananda Bharati (1973)** corrected this. It is a part, it can be amended without harming the basic structure, and it helps judges to read unclear words. It gives no power and creates no right that a court can enforce by itself. In **Balram Singh (2024)** the Court refused to remove the words Socialist and Secular."
+   ]
+  },
+  {
+   "h": "Why it still matters",
+   "paras": [
+    "Every large dispute of our time turns on one of its words. Data on inequality test the promise of **economic justice**. Hate speech tests **fraternity**, the value that Ambedkar thought the most neglected. The Preamble does not decide these disputes. It tells us **what a good decision must respect**."
+   ]
+  }
+ ],
+ "traps": [
+  "Socialist, Secular and Integrity were added in 1976. Sovereign, Democratic and Republic were there from the start.",
+  "The Preamble is part of the Constitution but is not enforceable in a court.",
+  "The order is Justice, Liberty, Equality, Fraternity."
+ ],
+ "q": {
+  "text": "Fraternity is the most neglected value of the Preamble. Examine its meaning and its importance today.",
+  "marks": 15,
+  "frame": [
+   "Introduction: Ambedkar on liberty, equality and fraternity as a trinity.",
+   "Meaning: dignity of the individual with unity of the nation.",
+   "Neglect: caste, communal hate, regional hostility.",
+   "Constitutional tools: Articles 15, 17, 25 and 51A(e).",
+   "Conclusion: law can punish hatred, but society must build fellowship."
+  ]
+ },
+ "sources": [
+  {
+   "t": "The Constitution of India",
+   "u": "https://legislative.gov.in/constitution-of-india/"
+  },
+  {
+   "t": "D.D. Basu, Introduction to the Constitution of India",
+   "u": ""
+  }
+ ],
+ "updated": "2026-12-24"
+}

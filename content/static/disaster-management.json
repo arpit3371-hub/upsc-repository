@@ -4,7 +4,7 @@
  "gs": "GS3",
  "subject": "Disaster management",
  "title": "Disaster management",
- "summary": "Risk, institutions, the Sendai Framework and what works on the ground.",
+ "summary": "Risk, law and institutions, the disaster cycle, and community preparedness, with two detailed chapters.",
  "intro": "A hazard becomes a disaster only when it meets people and property that are exposed and unprepared. So the aim has moved from relief after the event to reducing risk before it.",
  "sections": [
   {
@@ -110,7 +110,69 @@
   {
    "t": "Sendai Framework, UNDRR",
    "u": "https://www.undrr.org/publication/sendai-framework-disaster-risk-reduction-2015-2030"
+  },
+  {
+   "t": "Wikipedia, Disaster Management Act, 2005",
+   "u": "https://en.wikipedia.org/wiki/Disaster_Management_Act,_2005"
   }
  ],
- "updated": "2026-12-23"
+ "updated": "2026-12-24",
+ "concepts": [
+  {
+   "h": "Law and institutions of disaster management",
+   "q": "Describe the legal and institutional framework of disaster management in India and assess it.",
+   "paras": [
+    "**Before 2005** relief was the business of the revenue officer. The word came from famine codes. The **super cyclone of 1999**, **Bhuj in 2001** and the **tsunami of 2004** taught that food packets after the event are too little. The **Yokohama** strategy of 1994 and **Hyogo** of 2005 pointed to prevention.",
+    "**The Disaster Management Act, 2005** defines a disaster as a catastrophe, natural or man-made, beyond the capacity of the community. Since the Constitution has no entry on disasters, Parliament used that on social security.",
+    "**National level.** The **National Disaster Management Authority**, with the **Prime Minister** as chairman, makes policy and guidelines. The **National Executive Committee** under the Home Secretary carries them out. The **National Crisis Management Committee** under the Cabinet Secretary handles great events. The **National Institute** trains and studies.",
+    "**State level.** Authority under the **Chief Minister**. **District** level: authority under the **Collector**, with the elected head of the district council as co-chair. Here the Act lives or dies.",
+    "**National Disaster Response Force** (2006): **16 battalions** from the central police forces, trained for collapsed buildings, floods and chemical accidents. They stand near the danger zones and go out before a cyclone arrives. In **2023** they worked in **Turkey** after the earthquake. States have forces of their own of very unequal quality.",
+    "**Money.** **Response** and **mitigation** funds at national and State level. In most States the Centre pays **75 per cent** of the response fund, in the hills and the North-East 90. The **Sixteenth Finance Commission** recommended about **1.56 lakh crore** rupees for disasters for 2026 to 2031. Earlier most money went for response, and since 2021 a fifth goes for **mitigation**.",
+    "**National Plan** of **2016**, revised in **2019**, follows the Sendai Framework and gives each ministry its task.",
+    "**The amendment of 2025** let the national and State authorities prepare plans themselves, allowed **urban authorities** for capitals and cities with municipal corporations and State response forces by law, and asked for a **database** of disasters.",
+    "**Courts.** In **Swaraj Abhiyan (2016)** the Supreme Court held that drought is a disaster and must be handled under the Act. In **2021** it ordered help for the families of those who died in the pandemic. The Act of 2005 was the legal ground for the **lockdown of 2020**, a use of which its authors had hardly thought.",
+    "**Early warning.** The **IMD** for weather, the **Central Water Commission** for floods, **INCOIS** for tsunamis, the Geological Survey for landslides, **SACHET** for messages to all telephones of an area.",
+    "**Community.** **Aapda Mitra** has trained over a lakh volunteers. **Yuva Aapda Mitra** followed. In the first hour it is always the neighbour with a spade who saves.",
+    "**International.** **Sendai Framework (2015 to 2030)**: seven targets, four priorities. **CDRI**, begun by India in **2019**. SAARC centre at Gandhinagar. **Operation Dost** in Turkey, **Operation Brahma** in Myanmar in **March 2025**.",
+    "**Assessment.** **Good**: deaths by cyclones have fallen dramatically. Response is quick. **Weak**:",
+    "**Plans on paper**: district plans copied from others.",
+    "**Local bodies** have duties and no money.",
+    "**Centralisation**: the Act gives orders from above, and the States depend on the Centre for the declaration of a severe disaster. There is no legal category of a **national disaster**. **Wayanad** in 2024 showed the quarrel about this.",
+    "**Slow disasters**, drought, heat, erosion, receive little attention. **Heat waves** were only considered for the national list by the Finance Commission.",
+    "**Rebuilding** forgets tenants, women and Dalits. Studies after the tsunami found that camps were separated by **caste**.",
+    "**Audits**: hospitals without fire safety. Fires in **Rajkot** and a children's hospital in **Delhi** in May **2024** were no acts of God.",
+    "**Reform.** Money straight to panchayats and wards for prevention. Trained officers who are not moved every year. Public risk maps with every sale of land. Insurance for poor households, as in the **parametric** cover of Nagaland. Lessons collected after each event by independent experts.",
+    "It has often been said that a disaster is **the failure of development**. An institution cannot repair in three days what planning neglected for thirty years. The best disaster manager in a town is therefore a man whom nobody knows: the engineer who **refused to sign**."
+   ],
+   "src": "Reference entries on the Disaster Management Act, the NDMA, the NDRF and the Sendai Framework; PRS summary of the amendment"
+  },
+  {
+   "h": "The disaster management cycle and community preparedness",
+   "q": "Explain the phases of the disaster management cycle with examples. What is community-based disaster management?",
+   "paras": [
+    "**Terms.** **Hazard**: an event that can harm, as an earthquake. **Exposure**: who and what stands in its way. **Vulnerability**: how easily they are hurt. **Capacity**: what they can do. **Risk = hazard × exposure × vulnerability ÷ capacity**. A cyclone over an empty sea is weather.",
+    "**Types of disaster.** **Geological**: earthquake, tsunami, landslide, volcano. **Water and climate**: flood, cyclone, drought, heat, lightning, avalanche. **Biological**: epidemics, locusts. **Chemical, industrial, nuclear**: Bhopal, **Visakhapatnam gas leak of May 2020**. **Accidents**: fires, train collisions, **stampedes** at festivals, as at **Hathras in 2024**, and in Prayagraj, New Delhi and Bengaluru in **2025**.",
+    "**The cycle.**",
+    "**1. Prevention**: avoid the danger altogether. Do not build on the flood plain.",
+    "**2. Mitigation**: reduce the harm. **Structural**: dams, shelters, strong houses, mangroves. **Non-structural**: laws, maps, insurance, education.",
+    "**3. Preparedness**: plans, warnings, drills, stocks, lists of boats and doctors.",
+    "**4. Response**: search and rescue, medical help, food, water, shelter, communication, care of the dead. The first **72 hours** decide.",
+    "**5. Recovery**: **relief** for weeks, **rehabilitation** of life and work, **reconstruction** of buildings. The rule is **build back better**.",
+    "Then prevention begins again. The phases overlap.",
+    "**Command.** The **Incident Response System** gives one commander and clear sections for operations, planning, supplies and money, so that ten agencies do not rescue the same man and forget another.",
+    "**Warning that works** has four links: knowledge of risk, observation, **message that is understood**, and ability to act. In the Uttarakhand flood of 2013 the message existed. It did not arrive. A message in a foreign tongue, or one that warns ten times in vain, is no message.",
+    "**Technology.** Satellites, radar, drones, sensors on slopes, telephone alerts, maps that show the deep water of each street, social media, with rumours as their shadow.",
+    "**Community-based management** means that people in the place find their risks, plan and act themselves. **Why?** They are there first. They know who is lame and who is alone. Outsiders leave. **How?** A walk through the village to map hazards. **Task groups** for warning, rescue, first aid, shelter and food. A place for cattle, since people do not leave without them. A mock drill each year. A fund of grain.",
+    "**Examples.** **Odisha**: women's groups cook in cyclone shelters, which are schools in normal times. **Samiyarpettai** in Tamil Nadu lost few lives in the tsunami, because volunteers had been trained. **Assam**: houses on stilts (**Chang Ghar**). **Bihar's** fishermen as rescuers. **Kerala 2018**: fishermen took their boats on lorries inland and saved tens of thousands. **Ladakh** learned from old people where the mud had flowed before.",
+    "**Special needs.** **Women** die more often in tsunamis and floods, because they stay with children, cannot swim and wait for permission. **Persons with disability** need lists and helpers. **Children** need school again as soon as possible. **Migrants** are on no list. **Dalits** live at the lowest place. **Animals** are the capital of the poor.",
+    "**The mind.** Fear and grief remain when cameras have gone. **NIMHANS** gives psychological first aid.",
+    "**Economy.** By common estimates **one rupee spent before saves several** afterwards. But the minister who prevents a disaster has nothing to show. Nobody thanks for a flood that did not come. **Amartya Sen's** remark on famine holds here as well: a free press makes neglect dear for governments.",
+    "**Development and disaster.** Roads cut without support make landslides. Embankments create false safety. Slums stand on drains because the poor were offered nothing else. **Climate change** makes old records worthless: what came once in a hundred years comes every twenty.",
+    "**Nature as helper.** **Bhitarkanika's** mangroves protected villages in 1999. Wetlands of **Kolkata** swallow rain. Dunes, bamboo and vetiver hold soil. These defences repair themselves.",
+    "**Checklist for an answer.** Name the hazard. Show who is vulnerable. Go through the cycle. Give one success and one failure. End with law, money and people.",
+    "**Bangladesh** has shown the world what is possible. The cyclone of **1970** killed perhaps three to five lakh people. In **2020 Amphan**, similar in strength, killed a few dozen there. The country had not become rich. It had put **a volunteer with a megaphone** into each village, and had taught everybody that his voice means: now, and not after supper."
+   ],
+   "src": "Reference entries on the Sendai Framework, the Incident Command System and earlier notes on natural hazards on this site"
+  }
+ ]
 }

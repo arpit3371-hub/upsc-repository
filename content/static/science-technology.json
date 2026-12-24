@@ -1,0 +1,344 @@
+{
+ "id": "science-technology",
+ "topic": "c11",
+ "topics": [
+  "c11",
+  "c12",
+  "c13"
+ ],
+ "gs": "GS3",
+ "subject": "Science and technology",
+ "title": "Science and technology",
+ "summary": "Everyday applications, achievements of Indians, indigenisation, space, IT and AI, robotics and nano, biotechnology, and intellectual property.",
+ "intro": "Eight chapters explain the ideas in plain words, give India's position and ask who gains and who bears the risk. Learn one Indian example for each field.",
+ "sections": [
+  {
+   "h": "Dates to remember",
+   "paras": [
+    "Recent events with their dates."
+   ],
+   "table": {
+    "head": [
+     "Event",
+     "Date"
+    ],
+    "rows": [
+     [
+      "Chandrayaan-3 landing",
+      "23 August 2023"
+     ],
+     [
+      "Aditya-L1 at its point",
+      "January 2024"
+     ],
+     [
+      "SpaDeX docking",
+      "January 2025"
+     ],
+     [
+      "NISAR launch",
+      "30 July 2025"
+     ],
+     [
+      "AI Impact Summit, Delhi",
+      "February 2026"
+     ],
+     [
+      "Fast breeder reactor critical",
+      "6 April 2026"
+     ],
+     [
+      "Vikram-1, first private orbital rocket",
+      "18 July 2026"
+     ],
+     [
+      "Gaganyaan, first flight without crew",
+      "Aimed at early 2027"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Kinds of intellectual property",
+   "paras": [
+    "The term of protection is a favourite of Prelims."
+   ],
+   "table": {
+    "head": [
+     "Right",
+     "Protects",
+     "Term"
+    ],
+    "rows": [
+     [
+      "Patent",
+      "Invention",
+      "20 years"
+     ],
+     [
+      "Copyright",
+      "Work of art or text",
+      "Life and 60 years"
+     ],
+     [
+      "Trademark",
+      "Name, sign",
+      "10 years, renewable"
+     ],
+     [
+      "Design",
+      "Look",
+      "10 and 5 years"
+     ],
+     [
+      "Geographical indication",
+      "Product of a place",
+      "10 years, renewable"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Three nuclear stages",
+   "paras": [
+    "**First**: natural uranium, heavy water reactors. **Second**: fast breeders. **Third**: thorium. India entered the second stage in April 2026."
+   ]
+  }
+ ],
+ "traps": [
+  "Machine learning is a part of artificial intelligence, not another word for it.",
+  "Chandrayaan-3 landed near the south pole of the Moon, not at it.",
+  "A geographical indication belongs to a community, a trademark to a firm.",
+  "Genome editing need not add a foreign gene. Genetic modification usually does."
+ ],
+ "q": {
+  "text": "Digital public infrastructure is India's most original contribution to technology policy. Discuss its strengths and risks.",
+  "marks": 15,
+  "frame": [
+   "Introduction: identity, payment, data sharing as open rails.",
+   "Strengths: low cost, inclusion, competition.",
+   "Risks: exclusion, privacy, single point of failure.",
+   "Safeguards: law, offline ways, grievance offices.",
+   "Conclusion: public rails need public control."
+  ]
+ },
+ "sources": [
+  {
+   "t": "PIB, First criticality of the fast breeder reactor, April 2026",
+   "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=2249537"
+  },
+  {
+   "t": "PIB, AI Impact Summit, March 2026",
+   "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=2238195"
+  },
+  {
+   "t": "Wikipedia, Chandrayaan-3",
+   "u": "https://en.wikipedia.org/wiki/Chandrayaan-3"
+  },
+  {
+   "t": "Wikipedia, CRISPR gene editing",
+   "u": "https://en.wikipedia.org/wiki/CRISPR_gene_editing"
+  },
+  {
+   "t": "Wikipedia, TRIPS Agreement",
+   "u": "https://en.wikipedia.org/wiki/TRIPS_Agreement"
+  }
+ ],
+ "concepts": [
+  {
+   "h": "Science and technology in everyday life",
+   "q": "Discuss the applications and effects of science and technology in everyday life.",
+   "paras": [
+    "**Science** asks how things are. **Technology** asks what can be done with them. The two have grown together: the steam engine came before the theory of heat, the transistor came after quantum physics.",
+    "**A morning in an Indian home** shows it all. The alarm is a satellite clock in a telephone. The tooth powder has fluoride. The milk was **pasteurised** and chilled. The gas burns through a regulator. The LED lamp uses a tenth of the power of the old bulb. The bus is tracked. The vegetable seller is paid by code. The child has been **vaccinated** against a dozen diseases that filled graveyards a century ago.",
+    "**Fields of application.**",
+    "**Health.** Vaccines ended **smallpox (1977 in the world)** and **polio (India certified in 2014)**. **Oral rehydration**, sugar and salt in clean water, was proved in the refugee camps of 1971 by **Dilip Mahalanabis** and has saved many millions. **Telemedicine** by **eSanjeevani** brings the doctor to the hill village. **Generic** medicines, the **Jaipur foot** and low-cost lenses from **Aurolab** show Indian strength: good quality at small cost.",
+    "**Food.** High-yielding seeds, drip, soil cards, forecasts, cold chains, food testing with simple kits.",
+    "**Water and sanitation.** Chlorine, arsenic filters, reverse osmosis, which also wastes much water.",
+    "**Energy.** Solar pumps and lanterns, induction stoves, smart meters.",
+    "**Communication.** The **mobile telephone** is the most widespread machine in history. **5G**, started in India in October **2022**, brings high speed and very short delay, for surgery at a distance and machines that talk. **6G** is being prepared, with an Indian vision for 2030.",
+    "**Money.** UPI, cash machines, Aadhaar-based payment by the village agent.",
+    "**Education.** **DIKSHA**, **SWAYAM**, television channels for each class, translation into Indian languages by **Bhashini**.",
+    "**Transport.** Metro, electric rickshaws, FASTag, navigation.",
+    "**Government.** DigiLocker, online records, satellite pictures of crops and encroachments.",
+    "**Safety.** Cyclone warning, Kavach, fingerprint and DNA in court.",
+    "**Effects on society.** Longer life, less drudgery, more choice. Women gained time by the hand pump, the mill and the gas stove. News reaches everyone. The young know more than their parents, which changes authority at home.",
+    "**Dark sides.** **Divide**: who has no signal, no reading or no money falls further behind. **Privacy**: the machine knows when you sleep. **Health**: screens, sitting, noise. **Work**: some jobs vanish and others come under the clock of an algorithm. **Environment**: electronic waste, plastic, radiation of heat. **Truth**: pictures lie. **Dependence**: when the net fails, the shop closes.",
+    "**Scientific temper.** **Nehru** used the phrase in The Discovery of India. **Article 51A(h)** makes it a duty of every citizen to develop **scientific temper, humanism and the spirit of inquiry and reform**. It is not the same as owning gadgets. Horoscopes are now cast by computer. The murder of **Narendra Dabholkar** in **2013**, who fought superstition, shows that the duty can be dangerous.",
+    "**Policy.** Science policy resolution of **1958**, technology policy of 1983, policies of 2003 and 2013. Spending on research is about **0.64 per cent** of GDP, more than half of it by the State, whereas in the leading countries companies pay the greater part. The **Anusandhan National Research Foundation (Act of 2023)** is to give 50,000 crore rupees in five years and to reach State universities, where most students are. A **Research, Development and Innovation** fund of **one lakh crore** for private projects was launched in **2025**. India ranked **38th of 139** in the **Global Innovation Index of 2026**.",
+    "**Appropriate technology.** **E.F. Schumacher**, in **Small is Beautiful (1973)**, praised tools that people can own, repair and understand. **Anil Gupta's Honey Bee Network** and the **National Innovation Foundation** collect inventions of ordinary people: the clay refrigerator **Mitticool** of **Mansukhbhai Prajapati**, a cotton stripper, a bicycle that crosses water.",
+    "**What should guide us?** Four questions for every new machine. Who can **use** it? Who can **repair** it? What does it **replace**? What does it **leave behind**?",
+    "A technology has truly entered everyday life when nobody notices it any more. The poor woman notices the tap every morning. For her it is **still science**."
+   ],
+   "src": "Reference entries on science and technology in India, the Anusandhan National Research Foundation and 5G; earlier economy notes on this site"
+  },
+  {
+   "h": "Achievements of Indians in science and technology",
+   "q": "Give an account of the contributions of Indians to science and technology.",
+   "paras": [
+    "**Ancient and medieval.**",
+    "**Mathematics.** Place value and the numeral **zero** are India's best-known gift. **Brahmagupta (seventh century)** gave rules for counting with zero and negative numbers. **Aryabhata**, in the **Aryabhatiya of 499**, gave a good value of pi, a table of sines, explained eclipses by shadows and taught that the **earth turns** on its axis. **Bhaskara II** worked on equations and came near to ideas of calculus. The **Kerala school**, founded by **Madhava of Sangamagrama** in the fourteenth century, found infinite series for pi and sine about two centuries before Europe.",
+    "**Medicine.** **Charaka** on inner medicine, **Sushruta** on surgery, with some three hundred operations, among them the repair of the **nose**. The **iron pillar** at Mehrauli and **wootz** steel, exported for the swords of Damascus, show metallurgy. **Zinc** was distilled at Zawar.",
+    "**Ulugh Beg's** instruments inspired the **Jantar Mantar** of **Sawai Jai Singh** in the eighteenth century.",
+    "**Modern science under foreign rule.**",
+    "**Jagadish Chandra Bose** worked with very short radio waves in the 1890s and measured how plants respond. **Prafulla Chandra Ray** founded chemistry and an industry. **Srinivasa Ramanujan (1887 to 1920)**, a clerk from Kumbakonam, filled notebooks with theorems that still occupy mathematicians. **C.V. Raman** found on **28 February 1928** how light changes when scattered by molecules, and received the **Nobel Prize in 1930**. The day is National Science Day. **Satyendra Nath Bose** wrote in **1924** to Einstein on the statistics of light. The particles that follow his law are called **bosons**. **Meghnad Saha's** ionisation equation made it possible to read the temperature of stars. **Birbal Sahni** studied fossil plants. **P.C. Mahalanobis** gave statistics a distance named after him, and the great sample survey.",
+    "**Medicine of that time.** **Upendranath Brahmachari** found urea stibamine against **kala-azar** and saved countless lives. **Yellapragada Subbarow** worked in America on **folic acid** and on **methotrexate**, one of the first medicines against cancer. **Sambhu Nath De** of Calcutta proved in **1959** that cholera kills by a **toxin**. He was hardly honoured at home.",
+    "**Women.** **Janaki Ammal** bred sweeter sugarcane and mapped the chromosomes of plants. **Asima Chatterjee** found medicines in plants. **Anna Mani** built instruments for weather and solar energy. **Kadambini Ganguly** was among the first women doctors. **Tessy Thomas** led a missile project, and **Ritu Karidhal** and others worked on the Moon missions.",
+    "**Nobel laureates of Indian origin** who worked abroad: **Har Gobind Khorana** (1968, genetic code), **Subrahmanyan Chandrasekhar** (1983, limit of about 1.44 solar masses for white dwarfs), **Venki Ramakrishnan** (2009, ribosome).",
+    "**Builders of institutions.** **Homi Bhabha**: Tata Institute (1945) and the atomic programme. **Vikram Sarabhai**: rockets from the fishing village **Thumba** since **1963**, for the use of the common man. **Shanti Swarup Bhatnagar**: the chain of CSIR laboratories. **Satish Dhawan, U.R. Rao, A.P.J. Abdul Kalam. M.S. Swaminathan** for seeds, **Verghese Kurien** for milk, **C.N.R. Rao** for materials, **G.N. Ramachandran** for the structure of proteins. **E.C.G. Sudarshan** and **Jayant Narlikar** in physics and cosmology.",
+    "**Achievements since 1990.** **PARAM** supercomputer (**1991**), after America had refused one. **Generic** medicines against AIDS, by which **Cipla** offered treatment for about a dollar a day in **2001**. **Hepatitis B**, **rotavirus** and **Covaxin** vaccines. **Digital public infrastructure**. **Chandrayaan-3** at the south polar region on **23 August 2023**. **Prototype fast breeder reactor** critical on **6 April 2026**.",
+    "**Why not more?** Colonial neglect, then small budgets. Research stands apart from teaching. Paper counts for more than problems. Rules for buying a microscope. **Brain drain**: Khorana found no post in India in 1949. Little place for women after marriage and for the lower castes in the laboratories. Prizes for age.",
+    "**What do these lives teach?** Most did great things with little equipment: Raman's cost some two hundred rupees. They had **questions of their own**. And nearly all were helped by one person who recognised them, **Hardy** for Ramanujan, **Asutosh Mookerjee** for Raman and Bose.",
+    "Pride in the past is a good beginning and a bad end. Whoever says that everything was known in the Vedas honours neither the Vedas nor **the people who had to find it out**."
+   ],
+   "src": "Reference entries on Aryabhata, Brahmagupta, Sushruta, Madhava, Raman, Ramanujan, S.N. Bose, Saha, Bhabha, Sarabhai, Khorana, Chandrasekhar, S.N. De, Brahmachari and Janaki Ammal"
+  },
+  {
+   "h": "Indigenisation and new technology: defence, nuclear energy, supercomputers",
+   "q": "What is indigenisation of technology? Examine the achievements and problems with examples.",
+   "paras": [
+    "**Indigenisation** means that a country can **design, make, repair and improve** a technology itself. Mere assembly of foreign parts is not enough, and the wish to make every screw at home is foolish. What matters is control over the parts on which one can be **blackmailed**.",
+    "**Why?** **Security**: supplies stop in war. In **1998** sanctions followed the nuclear tests. **Economy**: money and jobs stay. **Skill**: who builds, learns. **Suitability**: a tank for Rajasthan is not the same as one for Germany. **Export.**",
+    "**Roads to it.** Buy and copy. Licence production. Joint development. Own research. Return of experts from abroad. Purchase with a duty to transfer knowledge (**offset**).",
+    "**Defence.** Founded in **1958**, **DRDO** has some fifty laboratories. The **missile programme of 1983** under **Kalam** brought **Prithvi, Agni, Akash, Trishul and Nag**. **Agni-V** reaches beyond 5,000 kilometres and was tested in March **2024** with several warheads. **BrahMos**, with Russia, flies at nearly three times the speed of sound and has been sold to the **Philippines**. **Tejas** is the light fighter, late but flying, with an American engine whose delivery was delayed. **INS Vikrant**, commissioned on **2 September 2022**, is the first aircraft carrier built in India. **Arihant** submarines carry missiles with nuclear warheads and complete the **triad**. In **May 2025** Akash and Indian drones showed their use in **Operation Sindoor**. Defence production reached a record **1.78 lakh crore** rupees in 2025-26 and exports **38,424 crore**, by official figures.",
+    "**Policy**: lists of goods that may no longer be imported, corridors in **Uttar Pradesh and Tamil Nadu**, **iDEX** for start-ups, foreign investment up to 74 per cent and more, conversion of the ordnance factories into companies (2021).",
+    "**Nuclear.** **Bhabha's** three stages. **First**: natural uranium in heavy water reactors. **Second**: **fast breeders**, which make more fuel than they use. **Third**: **thorium**, of which India has much. The **500 megawatt Prototype Fast Breeder Reactor** at **Kalpakkam** reached **first criticality on 6 April 2026**, designed at home by IGCAR and built by BHAVINI. With it the second stage began, two decades later than planned. The uses go beyond power: isotopes against cancer, irradiation of mangoes and onions, better seeds of pulses from **BARC**.",
+    "**Supercomputing.** After the refusal of a Cray in the 1980s **Vijay Bhatkar** and **C-DAC** built **PARAM**. The **National Supercomputing Mission (2015)** has installed machines at many institutes, with more and more Indian parts, such as the **Rudra** server.",
+    "**Telecommunication.** **C-DOT** built the rural telephone exchange in the 1980s under **Sam Pitroda**. An Indian **4G** network was started for BSNL in **2025**. India is one of the few countries that own such a stack.",
+    "**Health.** The pandemic brought ventilators, test kits and vaccines within months. **CAR-T** therapy against blood cancer, developed at **IIT Bombay** and Tata Memorial, was approved in **2023** at about a tenth of the foreign price.",
+    "**Rail and energy**: Vande Bharat, Kavach, electrolysers.",
+    "**Problems.**",
+    "**Long delays**: Kaveri, the engine for Tejas, never flew it. **Materials and engines** are the hardest, since they need decades of patient failure. **Low spending** on research. **Users** who prefer the foreign product at once to an Indian one in three years, and change their wishes in between. **Private** firms were kept out for long. **Universities** have few links with industry. **Hidden imports**: the case is Indian and the chip is not. **Lowest bid** rules punish quality.",
+    "**What works?** **ISRO** and the missile complex show the conditions: a clear goal, stable leadership, room to fail, many small suppliers, and a customer who waits. **Mission mode** for engines, chips and batteries. Orders that are assured in advance. Joint teams of soldier, scientist and firm. Test ranges open to start-ups. **Critical minerals** and magnets as part of the plan.",
+    "**Atmanirbhar** and open. **Jayant Narlikar** and others warned that isolation makes second-rate science. The world's best machines are made by **many** countries. Self-reliance is the ability to choose one's dependence. **A country is independent not when it needs nobody, but when several others need it.**"
+   ],
+   "src": "PIB on the fast breeder reactor, April 2026; reference entries on the guided missile programme, BrahMos, INS Vikrant and Tejas; earlier economy notes on this site"
+  },
+  {
+   "h": "Space technology",
+   "q": "Discuss the achievements of India's space programme and its applications for development.",
+   "paras": [
+    "**Beginning.** On **21 November 1963** a small American rocket rose from **Thumba** in Kerala. The church was the office, and parts were carried on bicycles. **Vikram Sarabhai** answered those who asked why a poor nation needs space: we must be second to none in the application of advanced technologies to the real problems of man and society. **ISRO** was founded in **1969**. **Aryabhata**, the first satellite, flew in **1975** on a Soviet rocket. The **SITE** experiment brought television to 2,400 villages in the same year.",
+    "**Launch vehicles.**",
+    "**SLV-3** (1980, Rohini). **PSLV**, the workhorse since the 1990s, for polar orbits, with **104 satellites at once in 2017**. **GSLV** with an Indian **cryogenic** engine, whose technology had been refused to India in 1992. **LVM3**, the strongest, for the Moon and for people. **SSLV** for small loads.",
+    "**Orbits.** **Low** (up to 2,000 km): pictures, space stations. **Sun-synchronous**: passes each place at the same local time. **Geostationary** (**35,786 km** above the Equator): seems to stand still, for television and weather. **Lagrange** points: where the attractions balance.",
+    "**Applications.**",
+    "**Communication**: INSAT and GSAT, television, village telephones, distance teaching, link for ships.",
+    "**Earth observation**: **Resourcesat, Cartosat, Oceansat, RISAT** with radar that sees through cloud. They count forests, estimate crops, find water for wells, show fishermen where fish gather, and expose illegal mines. **NISAR**, built with NASA and launched on **30 July 2025**, measures movements of the ground of a few millimetres.",
+    "**Weather**: **INSAT-3DS (2024)**. Cyclone warnings of several days.",
+    "**Navigation**: **NavIC**, planned with seven satellites, for India and 1,500 kilometres around. After failures of clocks a new series (**NVS**) replaces the old, and the number in service has been a worry. **GAGAN** guides aircraft.",
+    "**Science and exploration.**",
+    "**Chandrayaan-1 (2008)** found signs of **water** on the Moon. **Mars Orbiter Mission** reached Mars on **24 September 2014** at the first attempt, for about 450 crore rupees. **Chandrayaan-2 (2019)** lost its lander. **Chandrayaan-3** landed softly on **23 August 2023** near the south pole, the first to do so there, and India became the fourth country to land. The day is **National Space Day**. **Aditya-L1** has watched the Sun since January **2024** from a point 15 lakh kilometres away. **XPoSat (2024)** studies black holes.",
+    "**SpaDeX**: in **January 2025** two satellites docked in orbit. Only three countries had done it before. It is needed for a station and for bringing back samples.",
+    "**Plans.** **Gaganyaan**, Indians in orbit. The first flight without crew was put off, and Parliament was told in December **2026** that it is aimed at the **first quarter of 2027**. The crewed flight is expected about **2028**. **Shubhanshu Shukla** visited the International Space Station in **June and July 2025**. **Chandrayaan-4** is to bring back Moon soil. A **Venus** orbiter is planned. The **Bharatiya Antariksh Station** shall have its first module in **2028** and be complete by **2035**, and an Indian shall walk on the Moon by **2040**.",
+    "**Private sector.** **IN-SPACe (2020)** gives permissions, **NewSpace India** sells services, the **Space Policy** came in **2023**, and foreign investment was opened in 2024. **Skyroot's Vikram-1** was reported to have reached orbit in **July 2026**, the first private Indian rocket to do so. **Agnikul** prints engines, **Pixxel** makes sharp-eyed satellites. India's share in the world space economy is about two per cent, and the goal is eight to ten.",
+    "**Problems.** Small budget. Few launches. Two PSLV failures in a row, in May 2025 and January 2026, hurt the reputation of the workhorse. Brain drain to start-ups and abroad. No space **law** yet for liability. **Debris**: more than 30,000 large pieces circle the earth. India promised missions free of debris by 2030. **Weapons**: with **Mission Shakti** in March **2019** India destroyed its own satellite and showed that it could.",
+    "**International law.** The **Outer Space Treaty (1967)**: space belongs to all, no weapons of mass destruction. India signed the American-led **Artemis Accords** in **2023**.",
+    "**Is it worth it?** The programme costs about 13,700 crore rupees in the budget of 2026-27, well below half a per cent of the Union budget. A cyclone warning that saves ten thousand people pays for a decade. And there is something that no account shows. On that evening in August 2023 children in villages without a science teacher looked up. **For some of them it was a decision.**"
+   ],
+   "src": "Reference entries on ISRO, Chandrayaan-3, Aditya-L1, Gaganyaan, SpaDeX, NavIC, NISAR and IN-SPACe; reports of December 2026 on Gaganyaan and of July 2026 on Vikram-1"
+  },
+  {
+   "h": "IT, computers, artificial intelligence and quantum technology",
+   "q": "Explain the basic ideas and applications of artificial intelligence and quantum computing, and India's initiatives.",
+   "paras": [
+    "**Computers** follow instructions on zeros and ones. **Hardware** is the machine, **software** the instructions. The **cloud** is somebody else's computer, used by rent. **Edge** computing works near the source, in a car or a camera. The **Internet of things** connects objects: meters, pumps, pacemakers. **Big data** is known by volume, speed and variety.",
+    "**Artificial intelligence** is the ability of machines to do tasks that would need intelligence in people. **Alan Turing** asked in **1950** whether machines can think. **John McCarthy** coined the term in 1955 for a meeting of 1956.",
+    "**How does it work now?** Older systems followed **rules**. **Machine learning** finds patterns in examples. **Supervised** learning has examples with answers, **unsupervised** learning looks for groups, **reinforcement** learning learns by reward. **Deep learning** uses many layers of artificial **neurons**. **Large language models** learn from vast texts to predict the next word, and thereby write, translate and program. **Generative** AI makes pictures, sound and text. **Narrow** AI does one kind of thing. **General** AI, equal to people in all, does not exist so far.",
+    "**Uses in India.** Reading X-rays for **tuberculosis**. Forecast of the monsoon. Translation by **Bhashini**. **Finding** missing children. Courts use **SUVAS** for translation. Tax offices find false invoices.",
+    "**Dangers.** **Bias**: it repeats the prejudice in its data. **Hallucination**: it invents with a calm face. **Deepfakes**. **Jobs** of beginners in offices. **Power** in few companies. **Surveillance** and weapons that choose their targets. **Water and electricity** of data centres. **Copyright** of those from whose works it learned. The **black box**: nobody can say why it refused the loan.",
+    "**India's steps.** The **IndiaAI Mission (2024)** of over 10,300 crore rupees offers more than **38,000** graphics processors at low rent, builds Indian models and trains people. In February **2026** Delhi hosted the **AI Impact Summit**, the first of the series in the Global South. **92** countries and organisations endorsed its declaration. India prefers **guidelines** to a strict law, the **European Union** has a law by degrees of risk (2024). Rules of 2026 require labels on artificial pictures.",
+    "**Blockchain** is a list of records shared by many computers. Each block carries the fingerprint of the one before, so that secret change is nearly impossible. Uses: crypto money, land records, certificates, medicine supply. It does not make a false entry true.",
+    "**Quantum technology.** In the world of atoms a particle can be in several states at once (**superposition**), and two can be linked over distance (**entanglement**). A **qubit** may hold zero and one together. A quantum computer can therefore try many ways at a time for **some** problems: new medicines, materials, optimisation, breaking codes. It will not replace the office computer. Qubits lose their state by the smallest disturbance, are cooled close to **absolute zero** and make errors.",
+    "**Quantum communication** sends keys that show if somebody has listened. **Quantum sensors** measure gravity, time and magnetism.",
+    "**National Quantum Mission (2023 to 2031)** with about 6,000 crore rupees: computers of **50 to 1,000** qubits within eight years, secure links by satellite and fibre over 2,000 kilometres, four hubs at Bengaluru, Madras, Bombay and Delhi. Secure communication over **1,000 kilometres** was reported in **2026**. China and America are far ahead. Data stored today may be read by quantum machines later. Therefore banks and armies must change to **post-quantum** codes in time.",
+    "**Semiconductors** are the rice of the electronic age. See the note on industry.",
+    "**E-waste.** India produces over four million tonnes a year, third in the world. Rules of 2022 make producers responsible. Children in **Seelampur** in Delhi still burn cables for copper.",
+    "**Digital public infrastructure**, identity, payment and data sharing as open rails, is India's own model. Several countries have taken over parts of it.",
+    "**What does a citizen need?** Not programming for all, but judgment. Who made it, from what data, for whose benefit, and **whom can I ring when it is wrong?** A machine can answer every question except the one **which question is worth asking**."
+   ],
+   "src": "PIB on the AI Impact Summit, March 2026; reference entries on artificial intelligence, machine learning, blockchain and quantum computing; reports on the National Quantum Mission"
+  },
+  {
+   "h": "Robotics and nanotechnology",
+   "q": "What are robotics and nanotechnology? Discuss their applications, risks and India's efforts.",
+   "paras": [
+    "**Robots** are machines that **sense, decide and act**. The word comes from the Czech play R.U.R. by **Karel Čapek (1920)**, where it means forced labour. **Isaac Asimov** wrote three laws: do not harm a human, obey, protect yourself, in this order. They are literature and not engineering.",
+    "**Parts.** Sensors (camera, touch, laser), a controller, motors and joints, energy, and now often artificial intelligence.",
+    "**Kinds.** **Industrial** arms weld and paint cars. **Collaborative** robots, cobots, work beside people. **Service** robots clean and carry. **Medical**: surgeons operate through small cuts with steady hands of steel. **Humanoid**. **Drones** and underwater vehicles. **Exoskeletons** help paralysed people to stand.",
+    "**Uses in India.** Welding in **Chennai and Pune**. Surgical systems, among them the Indian **SSI Mantra**. **Bandicoot**, made by young engineers of Kerala, cleans **manholes**, so that no man has to go down. It should be in every town. **Daksh** of DRDO defuses bombs. **Vyommitra**, a half-humanoid, is to fly in Gaganyaan. Milking machines, weeding robots, drones for pesticides and mapping. During the tunnel accident at **Silkyara** in **November 2023** machines failed, and **rat-hole miners** with their hands freed the 41 men. It is a useful reminder.",
+    "**Effects.** Quality, safety, work in heat, poison and depth. On the other side lost jobs, above all repetitive ones, and advantages of rich countries over cheap labour. Economists differ. Machines destroy tasks more than whole jobs, and new ones arise, but not in the same place nor for the same people. India installs some thousands of industrial robots a year and is among the first ten markets, though the number for each worker is low.",
+    "**Questions.** Who is liable when a driverless car kills? May a machine decide on life and death? The **United Nations** discusses lethal autonomous weapons without result.",
+    "**Nanotechnology** works with matter of **1 to 100 nanometres**. A nanometre is a **billionth of a metre**. A hair is some 80,000 wide. **Richard Feynman** opened the view in **1959** with his talk **There's Plenty of Room at the Bottom**. **Norio Taniguchi** coined the word in 1974.",
+    "**Why is small different?** The **surface** grows in relation to the volume, so that things react faster. **Quantum effects** appear. **Gold** looks red and melts earlier. Carbon becomes stronger than steel.",
+    "**Materials.** **Fullerenes**, balls of sixty carbon atoms. **Carbon nanotubes**, strong and conducting. **Graphene**, one layer of atoms, found in **2004** with adhesive tape by **Andre Geim and Konstantin Novoselov** (Nobel Prize 2010). **Quantum dots** (Nobel Prize 2023) for screens. **Nano silver** against germs.",
+    "**Two ways of making**: **top-down**, cutting smaller, as for chips, and **bottom-up**, building from atoms, as nature does.",
+    "**Applications.**",
+    "**Medicine**: medicines carried to the tumour, tests for infection, the fat droplets that carried **mRNA** vaccines.",
+    "**Farming**: **nano urea** by IFFCO since 2021. Its effect is **disputed** among scientists. Sensors for ripeness.",
+    "**Water**: filters for arsenic and pesticides. **T. Pradeep** of IIT Madras has developed ones used in villages.",
+    "**Energy**: better batteries and solar cells. **Textiles** that repel stains. **Electronics**: every modern chip. **Defence**: light armour, detection of gases. **Environment**: cleaning of oil.",
+    "**Risks.** Particles so small pass through skin and into cells, perhaps into the brain. Some nanotubes behave in the lung like **asbestos**. Their way through soil and water is unknown. Nobody has to write them on the packet.",
+    "**India.** The **Nano Mission (2007)** made India one of the first countries in number of scientific papers. Few of them became products. Institutes exist in **Mohali**, Bengaluru and Coimbatore. Guidelines for nano products in farming (2020) and medicine (2019) exist, but no law.",
+    "**What to do?** Test for safety before sale. Labels. Laboratories shared with small firms. Link of papers and workshops. Training of technicians and not only of doctors of science.",
+    "Both fields extend the hand of man, one to places where it is **too weak**, the other to places where it is **too large**. What the hand does there is decided, as always, a little higher up."
+   ],
+   "src": "Reference entries on robotics, nanotechnology, carbon nanotubes and graphene"
+  },
+  {
+   "h": "Biotechnology",
+   "q": "Discuss the applications of biotechnology in health, agriculture and industry and the ethical issues it raises.",
+   "paras": [
+    "**Biotechnology** uses living things or their parts to make products. Curd, bread and wine are its oldest works. The modern kind begins with **genes**.",
+    "**Basics.** **DNA**, a double spiral described in **1953** by **James Watson and Francis Crick** with the help of **Rosalind Franklin's** pictures, holds the plan of life in four letters. A **gene** is a passage with the instruction for a protein. **RNA** carries the message. The **genome** is the whole text, in humans about three billion letters.",
+    "**Tools.**",
+    "**Recombinant DNA (1973)**: cut a gene and put it into another being. Bacteria with a human gene make **insulin** since **1982**.",
+    "**PCR** copies a bit of DNA a million times, for tests and crime.",
+    "**Gene editing** with **CRISPR-Cas9**: a guide finds the place and a protein cuts it. **Emmanuelle Charpentier and Jennifer Doudna** received the Nobel Prize in **2020**. It is a **pair of scissors with an address**.",
+    "**Cloning**: **Dolly** the sheep, 1996. India cloned the first buffalo in 2009 at Karnal.",
+    "**Stem cells** can become many kinds of cells. **Tissue culture** makes thousands of equal banana plants.",
+    "**Colours of biotechnology**: **red** medicine, **green** farming, **white** industry, **blue** sea.",
+    "**Health.** Vaccines: hepatitis B, **Covaxin** (inactivated virus), **Covishield** (vector), **mRNA**, **ZyCoV-D**, the first DNA vaccine for people. **Monoclonal** antibodies. **Gene therapy** against thalassaemia and haemophilia, with a first success in India reported from **Vellore** in 2024. **CAR-T**: the patient's own cells are trained to hunt the cancer. **Genome India** has read **10,000** genomes of 83 groups, finished in 2024 to 2025, since medicines tested on Europeans do not always suit us. **Biosimilars** make dear medicines cheap. A mission against **sickle cell** disease among Adivasis runs from **2023 to 2047**.",
+    "**Agriculture.** **Bt cotton (2002)** carries a gene of a soil bacterium that kills the bollworm. It covers more than nine tenths of the cotton land. **Bt brinjal** was stopped in **2010**, while **Bangladesh** grows it. **GM mustard** waits for the Supreme Court. **Golden rice** with vitamin A is grown in the Philippines, with interruptions by courts. **Genome-edited** rice, **Kamala and Pusa DST Rice 1**, was presented in **May 2025**. **Biofertilisers** such as Rhizobium and **biopesticides** are quieter helpers.",
+    "**For and against genetically modified crops.** **For**: less poison, more yield, better food, resistance to drought. **Against**: insects adapt, seeds have to be bought anew, few companies hold the rights, genes may wander to wild relatives, long-term effects are not known. No great harm to health has been proved in thirty years of use. The **Genetic Engineering Appraisal Committee** decides, and is asked for more openness.",
+    "**Industry and environment.** Enzymes in washing powder. **Ethanol** from straw. Plastics that rot. **Bioremediation**: bacteria eat oil. The **BioE3 policy (2024)** wants biology as a new base of industry. India's bioeconomy is estimated at over **165 billion dollars**.",
+    "**Ethics.**",
+    "**Designer babies**: in **2018** a Chinese scientist changed the genes of twins and went to prison. **Privacy** of the genome: may the insurer know? **Justice**: treatments for crores of rupees. **Biopiracy**: turmeric, neem, basmati. **Animals** in experiments. **Weapons**: the convention of **1972** forbids them and has no inspectors. **Sex selection** by early tests. **Surrogacy**, now only without payment under the law of **2021**.",
+    "**Rules.** Environment Act rules of 1989. DNA law for crime was withdrawn in 2023. Guidelines on stem cells allow use only in trials, except for blood diseases, yet clinics promise miracles.",
+    "**India's strengths**: cheap and skilled production, about **three fifths** of the world's vaccines by number, great diversity of plants and people. **Weaknesses**: basic research, risk capital, slow approval, imported reagents.",
+    "**A principle.** The **precautionary** principle says: if great harm is possible, do not wait for the last proof. Its friend and opponent, the principle of **benefit**, says: whoever forbids is also responsible for those who die without the medicine. Wise policy hears both, **tests in the open, and publishes failures**.",
+    "For four billion years life wrote its own text. We have learned to read it and begin to correct it. An editor should know the whole book **before he takes up the red pencil**."
+   ],
+   "src": "Reference entries on recombinant DNA, CRISPR, Bt cotton, stem cells, mRNA vaccines, CAR-T cells and the Genome India Project"
+  },
+  {
+   "h": "Intellectual property rights",
+   "q": "What are intellectual property rights? How has India balanced them with public health and traditional knowledge?",
+   "paras": [
+    "**Idea.** A field can be used by one at a time. A song can be sung by all. Whoever invents may therefore be copied by everybody and earn nothing. The law gives him for a time a **monopoly**, in return for which he **publishes** his secret. It is a bargain between inventor and society. If it is too short, few invent. If it is too long, few can use.",
+    "**Kinds.**",
+    "**Patent**: for an invention that is **new, not obvious and useful**. **20 years** from filing. Product or process.",
+    "**Copyright**: books, music, films, programs. Life of the author and **60 years**.",
+    "**Trademark**: name and sign. Ten years, renewable for ever.",
+    "**Design**: the look. Ten and five years.",
+    "**Geographical indication**: a product whose quality comes from its **place** and skill. Owned by a **community**. Ten years, renewable. **Darjeeling tea** was the first in **2004**. More than six hundred follow, from **Kanchipuram silk** to Nagpur oranges.",
+    "**Plant varieties**: the Act of **2001** protects breeders **and** the farmer's right to save, use, exchange and sell his seed. Few laws in the world do so.",
+    "**Semiconductor layout**, **trade secrets**, which in India rest only on contract.",
+    "**International.** **Paris** (1883) and **Berne** (1886) Conventions. **WIPO**. **TRIPS**, the agreement of the World Trade Organization, in force from **1995**, set minimum rules for all. India used the period of change until **2005**. **Doha (2001)** confirmed that health comes first and that countries may grant **compulsory licences**.",
+    "**India's road.** The **Patents Act of 1970**, based on the report of **Justice N. Rajagopala Ayyangar**, allowed only **process** patents for food and medicines. Indian firms found other ways to the same medicine, and India became the **pharmacy of the poor**. Since **2005** products can be patented, but with safeguards.",
+    "**Section 3(d)**: no patent for a new form of a known substance without better **effect**. In **Novartis (1 April 2013)** the Supreme Court refused one for the cancer drug **Glivec**. This stops **evergreening**.",
+    "**Compulsory licence** (section 84): in **2012** **Natco** was allowed to make Bayer's kidney cancer drug. The price fell from **2.8 lakh rupees a month to 8,800**. It has remained the only one.",
+    "**Opposition** before and after grant, also by patients' groups. **Exception** for research and for preparing generics (**Bolar**). In 2024 rules were eased for applicants, which critics fear will weaken opposition.",
+    "**The other side.** America places India on its **priority watch list** each year. Companies want **data exclusivity** and longer terms, so do partners in trade talks. India refuses in most cases.",
+    "**Traditional knowledge.** In **1995** an American patent on **turmeric** for wounds was granted, and cancelled in **1997** after CSIR showed old texts. **Neem** was won in Europe in 2000 and **basmati** in part. The **Traditional Knowledge Digital Library (2001)** holds hundreds of thousands of recipes in five world languages, so that examiners can see that they are old. The **Biological Diversity Act** demands a share for communities. The **Kani** tribe of Kerala received a part of the income from the plant **arogyapacha**. In **2024** a WIPO treaty obliged applicants to name the origin of genetic resources.",
+    "**Numbers.** In **2025-26** more than **1.43 lakh** patent applications were made in India, 30 per cent more than the year before. Many come from universities that count for rankings and not for use. Examiners are few, and grants fell in 2025.",
+    "**National IPR Policy (2016)**: creative India, innovative India. Awareness, faster offices, commercial courts. Fees are lower for start-ups, women and small firms.",
+    "**Open questions.** Can a machine be an **inventor**? Courts mostly say no. May AI learn from protected works? A lawsuit runs in Delhi. Who owns the folk song that a film uses? How are weavers of a protected cloth to profit, if the machine copy costs a tenth?",
+    "**Alternatives to patents**: prizes, public research, **open source**, as with software, and pools of patents, as for AIDS medicines.",
+    "**The balance.** A strong right for a true invention, none for a trick. **Yusuf Hamied** of Cipla asked in 2001 what a patent is worth to a dead patient. **Jonas Salk**, asked in 1955 who owned the polio vaccine, answered: the people, I would say. **Could you patent the sun?**"
+   ],
+   "src": "Reference entries on intellectual property in India, TRIPS, Novartis v. Union of India, compulsory licence, the traditional knowledge library and geographical indications; reports on patents 2025-26"
+  }
+ ],
+ "updated": "2026-12-24"
+}

@@ -605,12 +605,95 @@
   ]
  },
  {
+  "id": "science-technology",
+  "topic": "c11",
+  "topics": [
+   "c11",
+   "c12",
+   "c13"
+  ],
+  "gs": "GS3",
+  "subject": "Science and technology",
+  "title": "Science and technology",
+  "summary": "Everyday applications, achievements of Indians, indigenisation, space, IT and AI, robotics and nano, biotechnology, and intellectual property.",
+  "concepts": [
+   "Science and technology in everyday life",
+   "Achievements of Indians in science and technology",
+   "Indigenisation and new technology: defence, nuclear energy, supercomputers",
+   "Space technology",
+   "IT, computers, artificial intelligence and quantum technology",
+   "Robotics and nanotechnology",
+   "Biotechnology",
+   "Intellectual property rights"
+  ]
+ },
+ {
+  "id": "environment-conservation",
+  "topic": "c14",
+  "topics": [
+   "c14"
+  ],
+  "gs": "GS3",
+  "subject": "Environment",
+  "title": "Environment: ecology, conservation, pollution, climate and EIA",
+  "summary": "Ecology, biodiversity, pollution, climate change, and environmental impact assessment with the law.",
+  "concepts": [
+   "Ecology: ecosystems, food chains and cycles",
+   "Conservation of biodiversity",
+   "Environmental pollution and degradation",
+   "Climate change: science, agreements and India's position",
+   "Environmental impact assessment and environmental law"
+  ]
+ },
+ {
   "id": "disaster-management",
   "topic": "c15",
   "gs": "GS3",
   "subject": "Disaster management",
   "title": "Disaster management",
-  "summary": "Risk, institutions, the Sendai Framework and what works on the ground."
+  "summary": "Risk, law and institutions, the disaster cycle, and community preparedness, with two detailed chapters.",
+  "concepts": [
+   "Law and institutions of disaster management",
+   "The disaster management cycle and community preparedness"
+  ]
+ },
+ {
+  "id": "internal-security-threats",
+  "topic": "c16",
+  "topics": [
+   "c16",
+   "c17"
+  ],
+  "gs": "GS3",
+  "subject": "Internal security",
+  "title": "Internal security: extremism, external actors, terrorism and insurgency",
+  "summary": "Development and extremism, State and non-State actors, Kashmir, the North-East and the policy on terrorism.",
+  "concepts": [
+   "Development and the spread of extremism",
+   "External state actors and non-state actors",
+   "Terrorism, insurgency in Kashmir and the North-East"
+  ]
+ },
+ {
+  "id": "cyber-borders-forces",
+  "topic": "c18",
+  "topics": [
+   "c18",
+   "c19",
+   "c20"
+  ],
+  "gs": "GS3",
+  "subject": "Internal security",
+  "title": "Cyber security, media, money laundering, borders, organised crime and forces",
+  "summary": "Six detailed chapters on cyber security, social media, money laundering, border management, organised crime and the security forces.",
+  "concepts": [
+   "Cyber security",
+   "Media and social networking sites in security",
+   "Money laundering and its prevention",
+   "Border areas: challenges and management",
+   "Organised crime and terrorism",
+   "Security forces and agencies and their mandates"
+  ]
  },
  {
   "id": "foundational-values",

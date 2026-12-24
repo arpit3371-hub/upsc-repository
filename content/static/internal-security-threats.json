@@ -1,0 +1,213 @@
+{
+ "id": "internal-security-threats",
+ "topic": "c16",
+ "topics": [
+  "c16",
+  "c17"
+ ],
+ "gs": "GS3",
+ "subject": "Internal security",
+ "title": "Internal security: extremism, external actors, terrorism and insurgency",
+ "summary": "Development and extremism, State and non-State actors, Kashmir, the North-East and the policy on terrorism.",
+ "intro": "Security answers need balance: firm on violence, honest on causes, faithful to the Constitution. Three chapters give history, facts and approaches.",
+ "sections": [
+  {
+   "h": "Timeline",
+   "paras": [
+    "Dates that make an answer precise."
+   ],
+   "table": {
+    "head": [
+     "Event",
+     "Date"
+    ],
+    "rows": [
+     [
+      "Naxalbari",
+      "May 1967"
+     ],
+     [
+      "CPI (Maoist) formed",
+      "2004"
+     ],
+     [
+      "Mumbai attacks",
+      "26 November 2008"
+     ],
+     [
+      "Article 370 ended",
+      "August 2019"
+     ],
+     [
+      "Bodo accord",
+      "27 January 2020"
+     ],
+     [
+      "Violence in Manipur begins",
+      "3 May 2023"
+     ],
+     [
+      "Pahalgam attack",
+      "22 April 2025"
+     ],
+     [
+      "Operation Sindoor",
+      "7 to 10 May 2025"
+     ],
+     [
+      "PRAHAAR policy",
+      "23 February 2026"
+     ],
+     [
+      "Statement on Naxal-free India",
+      "30 March 2026"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Extremism: two sides of the answer",
+   "paras": [
+    "Neither works without the other."
+   ],
+   "table": {
+    "head": [
+     "Security",
+     "Development and rights"
+    ],
+    "rows": [
+     [
+      "Trained local police",
+      "Forest and land rights"
+     ],
+     [
+      "Forward camps",
+      "Roads, schools, health"
+     ],
+     [
+      "Joint command",
+      "PESA and gram sabha"
+     ],
+     [
+      "Surrender policy",
+      "Jobs and justice"
+     ]
+    ]
+   }
+  }
+ ],
+ "traps": [
+  "Naxal-free is the statement of the government. Quote it as such.",
+  "The Indus Waters Treaty is in abeyance. It has not been terminated.",
+  "AFSPA applies only in areas declared disturbed.",
+  "UAPA has allowed naming of individuals since 2019."
+ ],
+ "q": {
+  "text": "The end of armed Maoism is the beginning of a harder task. Discuss.",
+  "marks": 15,
+  "frame": [
+   "Introduction: decline up to March 2026.",
+   "What force achieved.",
+   "Unfinished: land, forest rights, displacement, justice.",
+   "Measures: PESA, services, local police, rehabilitation.",
+   "Conclusion: legitimacy as the final victory."
+  ]
+ },
+ "sources": [
+  {
+   "t": "Wikipedia, Naxalite-Maoist insurgency",
+   "u": "https://en.wikipedia.org/wiki/Naxalite–Maoist_insurgency"
+  },
+  {
+   "t": "Wikipedia, 2025 Pahalgam attack",
+   "u": "https://en.wikipedia.org/wiki/2025_Pahalgam_attack"
+  },
+  {
+   "t": "Wikipedia, Insurgency in Northeast India",
+   "u": "https://en.wikipedia.org/wiki/Insurgency_in_Northeast_India"
+  },
+  {
+   "t": "Ministry of External Affairs, PRAHAAR policy document",
+   "u": "https://www.mea.gov.in/Images/CPV/PRAHAAREnglish_23022026.pdf"
+  }
+ ],
+ "concepts": [
+  {
+   "h": "Development and the spread of extremism",
+   "q": "Examine the linkages between development and the spread of left-wing extremism. How has India dealt with it?",
+   "paras": [
+    "**Extremism** pursues political aims outside the constitutional frame and is ready for violence. In this part of the syllabus **left-wing extremism** is meant.",
+    "**History.** In **May 1967** peasants at **Naxalbari** in north Bengal seized land. **Charu Majumdar** and **Kanu Sanyal** took Mao as their guide: power grows out of the barrel of a gun. The first wave reached students of Calcutta and was crushed by about 1972. A **second** grew in Andhra from **1980** with the **People's War Group** of **Kondapalli Seetharamaiah**. In **2004** it joined with the Maoist Communist Centre into the **CPI (Maoist)**. In **2006** Prime Minister Manmohan Singh called it the greatest internal security challenge. In its best time it had influence in some two hundred districts along a **red corridor** from Nepal to Andhra. In **2010** 76 policemen were killed at **Tadmetla** in Dantewada.",
+    "**Aims and methods.** Overthrow of the State by a long people's war: bases in the forest, then encircling the towns. **Parallel** government with people's courts. Levies from contractors, tendu leaf traders and mines. Mines under roads. Killing of alleged informers, most of them poor Adivasis. Destruction of **schools, roads and towers**, since isolation is its capital.",
+    "**How is it linked with development?** The expert group of the Planning Commission under **D. Bandyopadhyay (2008)** gave the best analysis.",
+    "**Land**: ceilings not applied, tribal land taken by fraud. **Forest**: people made trespassers in their own home by the laws of 1927 and 1980. **Displacement** by mines and dams without a new life. **Labour**: low wages, bondage. **Absence of the State**: no teacher, no doctor, only the forest guard and the policeman, and these as oppressors. **Dignity**: insults, and violence against women. The map of extremism was nearly the map of **minerals, forests and Adivasis**, and of the worst figures for health.",
+    "**But poverty alone does not explain it.** Many poorer regions stayed quiet. An **organisation**, terrain, State borders and weak police are needed as well. And violence itself keeps development away. It is a **circle**.",
+    "**The answer of the State.**",
+    "**Security**: central forces, **Greyhounds** of Andhra, a small, well-trained local force, the **District Reserve Guard** in Bastar with former Maoists, the **CoBRA** battalions, camps deep in the forest, joint command, the doctrine **SAMADHAN (2017)**.",
+    "**Development**: roads, mobile towers, banks, **Eklavya** schools, skill centres, **special central assistance**, the **Aspirational Districts**, **Niyad Nellanar**, your good village, in Chhattisgarh around new camps.",
+    "**Rights**: **PESA (1996)** and **Forest Rights Act (2006)**, applied half-heartedly.",
+    "**Surrender** with money, training and housing.",
+    "**Mistakes.** **Salwa Judum (2005)** armed villagers against villagers and emptied hundreds of villages. In **Nandini Sundar (2011)** the Supreme Court declared the use of such special police officers unconstitutional. False encounters and long imprisonment of innocents made recruits for the Maoists.",
+    "**The present state.** Violence fell year by year. In **May 2025** the general secretary **Nambala Keshava Rao**, called Basavaraju, was killed. In **October 2025** **Mallojula Venugopal Rao** laid down arms with sixty others, and in **November Madvi Hidma** was killed. The government had set **31 March 2026** as the end. On **30 March 2026** the Home Minister told the Lok Sabha that India had become **Naxal-free**. Reports still spoke of small remaining groups. Armed Maoism as a military force is thus broken. This is a claim of the government with much evidence behind it. It is not a proof that the causes have gone.",
+    "**What now?** The vacuum must be filled by the **teacher and the ration shop**, not only by the mine. Land titles and community forest rights. Consent of the **gram sabha** in earnest. Release of those held without proof. Care for widows on both sides. Police from the region who speak **Gondi**. Watch on criminal gangs that take over the levy.",
+    "**A lesson from Andhra.** It combined Greyhounds with roads, land distribution and talks in 2004. The movement lost first its **sympathy** and then its territory.",
+    "**A second reading.** **K. Balagopal**, the human rights lawyer, criticised State and Maoists alike: the one for forgetting its Constitution, the other for treating human beings as material of history. A complaint often reported from Bastar says it more shortly: by day the police, by night the others. **Peace will have come when both have become unnecessary.**"
+   ],
+   "src": "Reference entries on the Naxalite-Maoist insurgency, Salwa Judum and the Red Corridor; reports on the statement of the Home Minister in the Lok Sabha, 30 March 2026"
+  },
+  {
+   "h": "External state actors and non-state actors",
+   "q": "How do external state and non-state actors create challenges to India's internal security?",
+   "paras": [
+    "**Terms.** **State actors** are governments and their organs: armies, secret services, State companies. **Non-state actors** work without being a government: terrorists, smugglers, gangs, hackers, and also foundations and firms. Between them stands the **proxy**: a group that acts for a State which then denies it. This gives **deniability** at small cost.",
+    "**Forms of conflict today.** **Hybrid** war mixes everything: raids, cyber attacks, money, news, migration, law. The **grey zone** lies below the threshold of open war. The aim is often not to conquer land but to **exhaust, divide and shame**.",
+    "**Pakistan.** After defeat in **1971** its generals chose, in the phrase used there, to **bleed India by a thousand cuts**. The **ISI** supported militants in **Punjab** in the 1980s and in **Kashmir** since **1989**: training, arms, crossing. **Groups**: **Lashkar-e-Taiba** (Mumbai 2008), **Jaish-e-Mohammed** (Parliament 2001, Pathankot 2016, Pulwama 2019), **Hizbul Mujahideen**. New names such as **The Resistance Front** hide old ones. **Other means**: false money, drugs, **drones** that drop rifles and heroin in Punjab, propaganda.",
+    "**India's answer has changed.** Restraint after 2001 and 2008. A raid across the line after **Uri (September 2016)**. Air strike on **Balakot** after **Pulwama (February 2019)**. On **22 April 2025** **26** people were murdered at **Pahalgam**, after being asked their religion. India put the **Indus Waters Treaty in abeyance** and struck nine sites on **7 May** in **Operation Sindoor**. Four days of missiles and drones ended on **10 May**. The new line, as stated by the Prime Minister, is: an act of terror will be answered on India's terms, nuclear threats will not deter, and no difference is made between terrorists and their sponsors. The treaty was still in abeyance in 2026.",
+    "**China.** Border pressure (**Doklam 2017, Galwan June 2020**), help to Pakistan, dams on the **Brahmaputra**, claims on **Arunachal** by new names, cyber operations. Attacks on power networks near Ladakh were reported in 2022. Economic dependence is itself a lever. In former times it trained rebels of the North-East.",
+    "**Others.** **Myanmar** since the coup of 2021: refugees, arms, drugs, camps of Indian rebels. **Bangladesh** after August 2024: uncertainty about groups that had been expelled. **Nepal**: open border and false notes. **Sri Lanka**: once the Tamil Tigers, who murdered **Rajiv Gandhi** in 1991. **Canada and others**: Khalistani extremists and gangs among emigrants.",
+    "**Global groups.** **Al-Qaeda** in the Indian subcontinent (2014). **Islamic State** and its branch **Khorasan** work by the internet and find few but dangerous followers. In **November 2025** a car exploded near the **Red Fort** in Delhi and killed more than ten people. Investigators spoke of a network with **doctors** in it.",
+    "**Why do such seeds grow?** They need soil: grievances, unemployed young men, prisons as schools, hatred between communities, and corrupt border posts. **An external hand can push a door only if it is not shut from inside.**",
+    "**What can be done?**",
+    "**Deterrence**: cost for the sponsor, by force, trade, water and diplomacy.",
+    "**Denial**: borders, coast, identity papers, protection of soft targets.",
+    "**Intelligence**: one picture from many services. **NATGRID**, **Multi Agency Centre**.",
+    "**Law**: UAPA, NIA with powers abroad, extradition. **Tahawwur Rana** was brought from America in **April 2025**.",
+    "**Money**: FATF, which kept Pakistan on its grey list from 2018 to 2022.",
+    "**Diplomacy**: India proposed a **comprehensive convention on terrorism** at the United Nations in **1996**. It is stuck on the definition. One man's terrorist is still another's fighter.",
+    "**Neighbours**: friendly ones are the best border guards. **Bhutan** (2003) and Bangladesh (2009 onward) cleared camps.",
+    "**Society**: a Kashmiri pony guide, **Syed Adil Hussain Shah**, died at Pahalgam while protecting tourists. Villages came out with candles against the killers. This was the opposite of what had been planned.",
+    "**Limits.** Force can answer a State. It does not reach a boy at a screen in Hyderabad. And a democracy that wins by giving up its law has been defeated in another way.",
+    "Terror is a kind of theatre, with the public as the true target. The attackers wished that Indians would look at their neighbours **with suspicion**. Whether a blow has succeeded can be read less from the crater than from the **tea stalls of the following week**."
+   ],
+   "src": "Reference entries on hybrid warfare, the ISI, Lashkar-e-Taiba, the Pahalgam attack and the conflict of 2025; reports of 2026 on the Indus Waters Treaty"
+  },
+  {
+   "h": "Terrorism, insurgency in Kashmir and the North-East",
+   "q": "Trace the causes of militancy in Jammu and Kashmir and the North-East and evaluate the approaches to peace.",
+   "paras": [
+    "**Terrorism** is violence or its threat against civilians, for a political, religious or ideological aim, in order to spread fear beyond the victims. **Insurgency** is an armed rising that seeks land and people. **Militancy** is the general word. The three overlap.",
+    "**Jammu and Kashmir.**",
+    "**Causes**: the disputed accession and Pakistan's claim. Promises on autonomy that were hollowed out. The election of **1987**, widely held to have been rigged, whose losers took up guns. Unemployment, corruption, excesses by forces, religious radicalisation.",
+    "**Phases**: from **1989** the **JKLF** for independence, then Hizbul and foreign fighters. Flight of most **Kashmiri Pandits**. Peak around 2001. Stone throwing in 2010 and 2016 after the death of **Burhan Wani**.",
+    "**Turning point**: on **5 and 6 August 2019** the special status under **Article 370** was ended and the State divided into two Union Territories. The Supreme Court upheld this in **December 2023** and asked for statehood as soon as possible. Elections in **autumn 2024** had a high turnout, and **Omar Abdullah** became Chief Minister. Local recruitment has fallen strongly. Trained foreigners moved to the forests of **Jammu**. Pahalgam showed that calm can be broken in ten minutes.",
+    "**Peace** needs statehood, jobs, return of Pandits in dignity, justice for wrongs, and a politics in which one may be angry without a gun. **Atal Bihari Vajpayee** spoke of **Insaniyat, Jamhooriyat, Kashmiriyat**: humanity, democracy and the spirit of Kashmir.",
+    "**The North-East.** Eight States, some two hundred peoples, joined to the rest by a neck of about **22 kilometres** at **Siliguri**.",
+    "**Causes**: distance and neglect, fear of being outnumbered by migrants, borders that cut through peoples, rivalry over land and quotas, easy arms from Myanmar, extortion as a business.",
+    "**Nagaland**: the oldest, since the 1950s. **A.Z. Phizo**. **NSCN** split in 1988. Ceasefire of **1997**, **Framework Agreement of 3 August 2015**. A separate flag and constitution remain the obstacle.",
+    "**Mizoram**: rising in **1966**, peace in **1986**. The great success.",
+    "**Assam**: **ULFA** (1979). Accord with the pro-talks group in **December 2023**. **Bodo** accord of **27 January 2020**, **Karbi** 2021.",
+    "**Tripura**: ended by local police, tribal councils and politics.",
+    "**Meghalaya, Arunachal**: smaller problems.",
+    "**Manipur**: on **3 May 2023** violence broke out between **Meiteis** of the valley and **Kuki-Zo** of the hills. The occasion was the demand of the Meiteis for the status of a Scheduled Tribe. Below lie land, poppy, refugees from Myanmar and distrust. More than **250** died and some sixty thousand fled. President's rule was imposed in February **2025** and withdrawn on **4 February 2026**, when a new government under **Yumnam Khemchand Singh** took office. The two peoples live practically apart.",
+    "**Methods of peace**: accords, autonomous councils under the **Sixth Schedule**, jobs and roads, **Act East**, cooperation with neighbours. **AFSPA (1958)**, which allows arrest and shooting on suspicion and protects soldiers from trial without permission of the Centre, has been lifted from most of the region. **Irom Sharmila** fasted against it for sixteen years. The **Jeevan Reddy** Committee (2005) recommended its repeal. In **Extra Judicial Execution Victim Families (2016)** the Supreme Court said that no one has absolute immunity.",
+    "**The rest of India.** Serial blasts in **Mumbai 1993**, the attack of **26 November 2008** with **166** victims, **Indian Mujahideen**, and also cells of Hindu extremists. Court cases in Malegaon and Mumbai trains ended in acquittals in 2025, a sign of weak investigation in all directions.",
+    "**Law.** **TADA** (1985 to 1995) and **POTA** (2002 to 2004) were misused and lapsed or were repealed. **UAPA (1967)**, sharpened in 2004, 2008 and **2019**, now allows single persons to be named as terrorists. Bail is hard. Convictions are few. The **NIA (2008)** investigates. The Bharatiya Nyaya Sanhita has a definition of terrorism.",
+    "**PRAHAAR.** On **23 February 2026** the Home Ministry published India's first **national counter-terrorism policy and strategy**. It rests on prevention, quick response, joint action of agencies, human rights and the rule of law, work against radicalisation, and international cooperation.",
+    "**Principles.** Zero tolerance for terror and for torture. One command. Local police first. Talks with those who lay down arms. Honest compensation. **Winning hearts** is no slogan of the soft. Without tips from the people the army is blind.",
+    "**A bitter arithmetic.** Each innocent man killed gives the militants several brothers. Each boy who returns from the forest and finds work takes away several more. **Security is counted in bodies by the impatient, and in schools reopened by those who win.**"
+   ],
+   "src": "Reference entries on insurgency in Kashmir and the North-East, the Bodo and Naga accords, AFSPA, UAPA and the NIA; reports on PRAHAAR and on Manipur, February 2026"
+  }
+ ],
+ "updated": "2026-12-24"
+}

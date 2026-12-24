@@ -1,0 +1,331 @@
+{
+ "id": "cyber-borders-forces",
+ "topic": "c18",
+ "topics": [
+  "c18",
+  "c19",
+  "c20"
+ ],
+ "gs": "GS3",
+ "subject": "Internal security",
+ "title": "Cyber security, media, money laundering, borders, organised crime and forces",
+ "summary": "Six detailed chapters on cyber security, social media, money laundering, border management, organised crime and the security forces.",
+ "intro": "The second half of the security syllabus deals with networks: of computers, of money, of smugglers and of the agencies that follow them.",
+ "sections": [
+  {
+   "h": "Borders and guards",
+   "paras": [
+    "The principle is one border, one force."
+   ],
+   "table": {
+    "head": [
+     "Border",
+     "Length",
+     "Guard"
+    ],
+    "rows": [
+     [
+      "Bangladesh",
+      "4,096 km",
+      "BSF"
+     ],
+     [
+      "China",
+      "3,488 km",
+      "ITBP"
+     ],
+     [
+      "Pakistan",
+      "3,323 km",
+      "BSF"
+     ],
+     [
+      "Nepal",
+      "1,751 km",
+      "SSB"
+     ],
+     [
+      "Myanmar",
+      "1,643 km",
+      "Assam Rifles"
+     ],
+     [
+      "Bhutan",
+      "699 km",
+      "SSB"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Agencies",
+   "paras": [
+    "Know the task and the year."
+   ],
+   "table": {
+    "head": [
+     "Agency",
+     "Task",
+     "Year"
+    ],
+    "rows": [
+     [
+      "IB",
+      "Intelligence inside",
+      "1887"
+     ],
+     [
+      "R&AW",
+      "Intelligence outside",
+      "1968"
+     ],
+     [
+      "NTRO",
+      "Technical intelligence",
+      "2004"
+     ],
+     [
+      "NIA",
+      "Terror investigation",
+      "2008"
+     ],
+     [
+      "CERT-In",
+      "Cyber incidents",
+      "2004"
+     ],
+     [
+      "ED",
+      "Money laundering, foreign exchange",
+      "1956"
+     ],
+     [
+      "FIU-IND",
+      "Suspicious transactions",
+      "2004"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Stages of laundering",
+   "paras": [
+    "**Placement**: cash enters the system. **Layering**: the trail is confused. **Integration**: the money returns clean."
+   ]
+  }
+ ],
+ "traps": [
+  "Digital arrest does not exist in Indian law.",
+  "The Assam Rifles are under the Home Ministry for administration and under the Army for operations.",
+  "The Coast Guard is under the Ministry of Defence.",
+  "India has not joined the Budapest Convention."
+ ],
+ "q": {
+  "text": "Border management is as much about people as about fences. Discuss.",
+  "marks": 15,
+  "frame": [
+   "Introduction: variety of India's borders.",
+   "Fences and technology: use and limits.",
+   "People: villages, divided communities, trade.",
+   "Programmes: Vibrant Villages, check posts, haats.",
+   "Conclusion: inhabited borders are safer."
+  ]
+ },
+ "sources": [
+  {
+   "t": "PRS Legislative Research, Summary of the CAPF Bill, 2026",
+   "u": "https://prsindia.org/files/bills_acts/bills_parliament/2026/Summary_CAPF_Bill_2026.pdf"
+  },
+  {
+   "t": "Wikipedia, Prevention of Money Laundering Act, 2002",
+   "u": "https://en.wikipedia.org/wiki/Prevention_of_Money_Laundering_Act,_2002"
+  },
+  {
+   "t": "Wikipedia, Financial Action Task Force",
+   "u": "https://en.wikipedia.org/wiki/Financial_Action_Task_Force"
+  },
+  {
+   "t": "Wikipedia, CERT-In",
+   "u": "https://en.wikipedia.org/wiki/CERT-In"
+  },
+  {
+   "t": "Wikipedia, India-Myanmar border",
+   "u": "https://en.wikipedia.org/wiki/India–Myanmar_border"
+  }
+ ],
+ "concepts": [
+  {
+   "h": "Cyber security",
+   "q": "What are the threats to cyber security in India? Examine the legal and institutional response.",
+   "paras": [
+    "**Cyber security** protects computers, networks and data against theft, damage and misuse. The three goals are **confidentiality, integrity and availability**.",
+    "**Why is India exposed?** Around a **billion** internet users, many of them new. Payments, land records, power stations and hospitals on the net. Foreign hardware and software. Too few experts.",
+    "**Kinds of threat.** **Cyber crime** for money. **Cyber espionage** for secrets. **Cyber terrorism** for fear. **Cyber war** between States.",
+    "**Methods.** **Malware** is the general word. A **virus** needs a host, a **worm** travels alone, a **Trojan** hides in something useful. **Ransomware** locks files and asks for money, as at **AIIMS Delhi in November 2022**. **Phishing** fishes for passwords by false messages. **Denial of service** floods a site. **Zero-day** attacks use a hole that nobody knows. **Man in the middle** listens. **SIM swap**, **deepfake** voice of the boss. **Supply chain** attacks poison the update.",
+    "**Cases.** **Stuxnet** (2010) destroyed centrifuges in Iran and showed that code can break steel. **WannaCry** (2017). An administrative network of **Kudankulam** was infected in 2019. During the conflict of May 2025 lakhs of attacks on Indian sites were counted, most without effect.",
+    "**Fraud.** By official figures quoted in Parliament and the press Indians lost about **22,800 crore** rupees in **2024** and about **22,500 crore in 2025**. False **investments** took most. In **digital arrest** a man in uniform appears on the screen, accuses the victim and keeps him before the camera until he pays. **No such arrest exists in law.** Many calls come from camps in **Cambodia, Myanmar and Laos**, where trafficked young people, Indians among them, are forced to cheat. **Mule accounts**, lent for a few thousand rupees, move the money.",
+    "**Law.** **Information Technology Act, 2000**: section 43 and 66 on hacking, 66F on cyber terrorism with life imprisonment, 69 on interception, 69A on blocking, 70 on protected systems. Section 66A was struck down in **Shreya Singhal (2015)**. **Digital Personal Data Protection Act, 2023**: consent, duties of those who hold data, a Board, penalties up to **250 crore** rupees. Its rules were notified in **November 2025**, and most duties apply after **eighteen months**. Critics point to wide exceptions for the State and a weakened right to information. The three new **criminal codes** of 2024 accept electronic evidence.",
+    "**Institutions.** **CERT-In (2004)** receives reports, which must be made within **six hours**. **NCIIPC** protects critical systems: power, banks, telecom, transport, government. The **Indian Cyber Crime Coordination Centre (I4C)** helps police. Number **1930** and the portal cybercrime.gov.in: money reported in the first hour can often be stopped. **National Cyber Security Coordinator**. **Defence Cyber Agency (2019)**. **Cyber Swachhta Kendra** cleans infected devices. State cyber stations.",
+    "**Policy.** The policy of **2013** is old, a new strategy has been awaited for years. **Bharat NCX** exercises. Trusted sources for telecom equipment since 2021. India was placed in the first tier of the world index of the ITU in **2024**.",
+    "**International.** The **Budapest Convention (2001)** was made without India, which has not joined. A **United Nations convention** on cybercrime was adopted in December **2024** and opened for signature at **Hanoi in October 2025**. Some fear that it could be used against critics. In the **Quad** and with several countries India shares warnings.",
+    "**Problems.** Police stations without tools. Borders: the server is in one country, the thief in another, the money in a third. Low conviction. Firms hide attacks for shame. Old systems in offices. **Dependence** on foreign clouds. Tension between **encryption**, which protects citizens, and investigation.",
+    "**What should be done?** A modern law and strategy. Separation of critical networks. Regular **audit** and drills. Own chips and operating systems for the core. Many more trained people. A delay of some hours for first large transfers by the old. Banks that answer for mule accounts. Post-quantum codes.",
+    "**The human being** is the weakest link and the first defence. **Rules**: strong and different passwords, two factors, updates, copies kept offline, no application from unknown links. Whoever presses for **hurry, secrecy and fear** is a cheat.",
+    "**A comparison.** In a city we do not ask every citizen to be a policeman. We light the streets, register cars and teach children to look left and right. The net needs the same: **light, number plates and habits**. So far we have given everybody a fast car and called it inclusion."
+   ],
+   "src": "Reference entries on CERT-In, the IT Act, ransomware, Stuxnet and cyberwarfare; reports on cyber fraud losses in 2025 and on the data protection rules"
+  },
+  {
+   "h": "Media and social networking sites in security",
+   "q": "How are social media and communication networks used to challenge internal security? Suggest measures compatible with free speech.",
+   "paras": [
+    "**Communication networks** are the nerves of a country: telephone, internet, satellite, power control, broadcasting. **Social media** are platforms on which users themselves make and spread content.",
+    "**Ways in which networks are used against security.**",
+    "**1. Rumour and riot.** In **2012** false pictures made tens of thousands of people from the North-East flee from **Bengaluru** and Pune. In **2013** an old video fanned the riots of **Muzaffarnagar**. In **2018** rumours of child lifters led to more than thirty **lynchings**.",
+    "**2. Radicalisation.** Recruiters find the lonely, praise him, separate him from friends and give him an enemy. **Algorithms** help without intending it, since anger holds attention. They create **echo chambers**.",
+    "**3. Coordination** by encrypted groups, as in the attack of **Pulwama**.",
+    "**4. Live help to attackers.** In November **2008** television showed the positions of commandos in Mumbai, and the handlers in Pakistan watched. The Supreme Court criticised it in **Kasab (2012)**.",
+    "**5. Information war.** Hundreds of false accounts from abroad spread hatred. In May **2025** old films and pictures from computer games passed as battle reports, also on Indian channels.",
+    "**6. Espionage** by **honey traps** of soldiers and scientists.",
+    "**7. Crime**: fraud, blackmail, sale of drugs and arms on the **dark net**, abuse of children.",
+    "**8. Influence on elections** by micro-targeting, as shown by **Cambridge Analytica** in 2018, and by **deepfakes**.",
+    "**9. Data**: a fitness application betrayed the position of military camps.",
+    "**Words.** **Misinformation** is false without intention. **Disinformation** is false with intention. **Malinformation** is true and used to harm.",
+    "**The other side.** The same networks find missing people, call for blood, expose bribes and carry warnings. During floods they were the lifeline. Journalism by citizens shows what others hide. A tool is not guilty.",
+    "**The State's tools.** Section **69A** with rules of 2009: blocking on grounds of sovereignty, security and public order. **IT Rules of 2021**: officers for complaints, removal in a set time, tracing of the first sender by large messengers, which **WhatsApp** fights in court. In **2026** the time for removal after an order was made much shorter, and artificial pictures must be **labelled**. The **Sahyog** portal for orders was upheld by the Karnataka High Court in September **2025**. A government **fact check unit** was struck down by the Bombay High Court in **2024**. **PIB Fact Check** goes on.",
+    "**Shutdowns.** India has for years been among the countries with the most interruptions of the internet. **Anuradha Bhasin (2020)**: orders must be published, limited in time, necessary and proportionate. Shutdowns stop rumours, and also examinations, payments, medicines and the correction of rumours. There is little proof that they lower violence.",
+    "**Freedom of speech.** Article **19(1)(a)** and the grounds of **19(2)**. **Shreya Singhal**: only **incitement**, not mere offence, can be punished. **Kaushal Kishor (2023)**: no further limits than those in the Constitution. Surveillance must pass the test of **Puttaswamy (2017)**: law, legitimate aim, necessity, proportion. The case of the spyware **Pegasus (2021)** remains without a clear end.",
+    "**The task** is to stop the call to murder and to let live the bitter joke.",
+    "**What can be done?**",
+    "**Platforms**: openness about algorithms and advertising, moderators who know Assamese and Bhojpuri, a **brake** on mass forwarding (the limit to five groups lowered it), clear appeals.",
+    "**State**: narrow orders by a **judge or independent body**, published reasons, quick and honest information. An empty space is filled by rumour in ten minutes.",
+    "**Police**: a social media cell that answers and does not only watch. In **Telangana's** Gadwal district the officer **Rema Rajeshwari** sent drummers and folk singers to villages against rumours in 2018. No lynching occurred.",
+    "**Media**: no live pictures of operations, a rule since 2015 in the cable law. Self-control with teeth.",
+    "**Schools**: lessons in reading the net, as in **Kerala's** Satyameva Jayate programme and in **Finland**.",
+    "**Counter-voices**: former extremists, mothers, clerics, comedians.",
+    "**Children**: Australia barred those below sixteen from social media in December **2025**. India debates.",
+    "**The oldest network** is the bazaar. **Kautilya** knew the use of rumours and advised spies as fortune tellers. New is only the speed. A lie runs around the country before truth has found its sandals. One cannot make truth run faster. One can teach the country **not to open the door to every runner**."
+   ],
+   "src": "Reference entries on internet censorship in India and radicalization; Constitution of India, Article 19; earlier notes on this site"
+  },
+  {
+   "h": "Money laundering and its prevention",
+   "q": "What is money laundering? Discuss its stages, its link with terrorism and the measures to prevent it.",
+   "paras": [
+    "**Money laundering** makes dirty money look clean. The gain of a crime receives a false biography. The name is often traced to the laundries of American gangsters. **Black money** is wider: any income hidden from tax, even if honestly earned.",
+    "**Three stages.**",
+    "**Placement**: cash enters the system, in small sums (**smurfing**), through casinos, shops, jewellers.",
+    "**Layering**: it is moved from account to account, through **shell companies**, tax havens, shares, false invoices, crypto money, until nobody can follow.",
+    "**Integration**: it returns as a loan, a hotel, a film, a flat.",
+    "**Methods.** **Hawala**: a man in Dubai takes dirhams, a man in Kozhikode pays rupees, by a code word. Nothing crosses the border but trust. It is cheap and fast and used by honest workers too. **Trade-based**: a box of stones is declared as diamonds. **Round tripping**: Indian money returns as foreign investment. **Benami** property under another name. **Religious or charitable** trusts. **Online betting** and gaming, forbidden for money by the Act of **August 2025**. **Mule** accounts.",
+    "**Harm.** Crime pays. Banks fail. House prices rise beyond honest wages. Taxes are missing. Politics is bought. Investors stay away. **Security**: terror needs little money and a steady flow. The attack of 9/11 cost less than half a million dollars. Terror finance works in the **opposite** direction: often clean money becomes dirty.",
+    "**Law.** The **Prevention of Money Laundering Act, 2002**, in force since **1 July 2005**. The offence stands on a **scheduled offence**, such as fraud, corruption, drugs. Punishment: **three to seven** years, up to ten for drugs. Property may be **attached** for 180 days and later confiscated. **Section 45** makes bail very difficult: the accused must show that he is probably innocent. **Banks, casinos, brokers**, since 2023 also crypto exchanges and some accountants, must know their customers, keep records and report.",
+    "**Vijay Madanlal Choudhary (2022)** upheld the wide powers. Later judgments softened them: **Pankaj Bansal (2023)**, reasons of arrest in writing, and **Manish Sisodia (August 2024)**, long imprisonment without trial leads to bail. A review is pending.",
+    "**Agencies.** **Enforcement Directorate (1956)** investigates. **Financial Intelligence Unit (2004)** receives and sorts reports. **CBI, Income Tax, Customs, NIA, Serious Fraud Investigation Office**, State police. The **Economic Intelligence Council** should connect them.",
+    "**Other laws.** **Fugitive Economic Offenders Act (2018)** for those who fled with more than 100 crore. **Black Money Act (2015)** on hidden foreign assets. **Benami** Act, sharpened in 2016. **FEMA**. **FCRA** on foreign gifts to associations.",
+    "**International.** **Vienna Convention (1988)** on drugs. **FATF (1989)**, which India joined in **2010**, with **40 recommendations**, a **grey** and a **black** list. In **2024** it placed India in the best group, **regular follow-up**, and asked for faster trials. **Egmont Group** of intelligence units. **Palermo Convention (2000)**. Exchange of tax data since 2017. Treaties for legal help.",
+    "**Assessment.** Attachments run into lakhs of crores by now, and part was returned to banks and victims. But **convictions** are very few against more than five thousand cases. Critics see a tool against **opponents**: most cases against politicians concern those out of power. The process itself becomes the punishment. A law meant for drug lords is used for small offences. On the other side the Directorate points to complicated trails and slow courts.",
+    "**Demonetisation (8 November 2016)** took 86 per cent of the notes out of use in order to strike at black money. More than **99 per cent** came back to the banks. Hidden wealth sits in land and gold and not in notes.",
+    "**Improvement.**",
+    "**1.** Special courts with judges who understand accounts. Trial within a fixed time.",
+    "**2.** Limit the Act to serious crimes. An independent prosecutor.",
+    "**3.** A public register of the **true owners** of companies and land.",
+    "**4.** Honest prices of land and low stamp duties. **5.** Clean **party funding**. The Supreme Court struck down **electoral bonds** on **15 February 2024**.",
+    "**6.** Cheap legal ways for workers to send money. This dries out hawala better than raids.",
+    "**7.** Data analysis across agencies, with protection of privacy. **8.** Rules for crypto assets agreed among countries.",
+    "**Follow the money** is good advice for policemen, since a murderer may be silent and an account speaks. But it leads now and then **to doors at which one would rather not knock**. The strength of a law against laundering shows itself there."
+   ],
+   "src": "Reference entries on money laundering, the PMLA, hawala, the FATF and the Enforcement Directorate"
+  },
+  {
+   "h": "Border areas: challenges and management",
+   "q": "Discuss the security challenges in India's border areas and their management.",
+   "paras": [
+    "India has about **15,100 kilometres** of land border with **seven** countries and more than **11,000 kilometres** of coast. Hardly another State has such different neighbours. The principle is **one border, one force**.",
+    "**Pakistan: 3,323 km.** International border, **Line of Control** (since 1972) and the line on **Siachen**. Guard: **BSF**, on the Line of Control the army. **Challenges**: infiltration, tunnels in Jammu, **drones** with heroin and pistols in Punjab, shelling, salt marsh at **Sir Creek**. **Means**: fence with floodlights, nearly complete, sensors, anti-drone systems. The ceasefire of February 2021 held until 2025.",
+    "**China: 3,488 km.** The **Line of Actual Control** is not agreed on a map. West (Ladakh), middle, east (Arunachal). Guard: **ITBP** and army. **Challenges**: patrols that meet, new Chinese villages and roads, shortage of oxygen and roads on our side. After **Galwan (15 June 2020)** both sides stood face to face. An arrangement on patrolling at **Depsang and Demchok** came on **21 October 2024**, and since 2025 flights, pilgrimages and talks have resumed. Troops remain. **Means**: tunnels (**Atal, Sela**), bridges, airfields.",
+    "**Bangladesh: 4,096 km**, the longest. Rivers, rice fields, houses on the line. Guard: **BSF**. **Challenges**: migration without papers, **cattle**, false notes, trafficking of women, erosion that moves the border. The **Land Boundary Agreement** of **2015** exchanged the **enclaves**. About four fifths are fenced. Shots at smugglers burden relations. After 2024 tension grew.",
+    "**Myanmar: 1,643 km.** Hills, forest, and peoples on both sides. Guard: **Assam Rifles**. **Challenges**: rebels, heroin and **methamphetamine** from the **Golden Triangle**, refugees after 2021. The **Free Movement Regime** let hill people cross 16 kilometres without visa. In **February 2024** the government announced its end and a fence along the whole line for some 31,000 crore. Passes with registration within ten kilometres are used at present. Only small parts have been fenced. **Mizoram and Nagaland** object, since it cuts through families.",
+    "**Nepal: 1,751 km** and **Bhutan: 699 km**. Open. Guard: **SSB**. Friendship, work and trade, and also false notes, gold, trafficking and fugitives. Disputes over **Kalapani**.",
+    "**Afghanistan**: 106 km on the map, held by Pakistan.",
+    "**Coast.** The men of 2008 came by sea in a hijacked fishing boat. Since then there are **three rings**: marine police near the shore, **Coast Guard** in the middle, **Navy** outside with overall responsibility. Radar chain, cards and transponders for fishermen, operation centres, exercise **Sagar Kavach**. **Weak**: State marine police without fuel, two lakh small boats.",
+    "**General problems.** Different terrain. Villages without school and signal that become empty. Poor pay for guards, stress and suicides. Local people treated as suspects. Lack of coordination of customs, police and army.",
+    "**Management.**",
+    "**Fence and technology**: **CIBMS**, a system of thermal cameras, radars and sensors, tried since **2018** in Jammu and at Dhubri.",
+    "**Roads**: **Border Roads Organisation (1960)**.",
+    "**People**: **Border Area Development Programme** (1986 to 1987). **Vibrant Villages Programme (2023)** for the north, extended by a second phase in **2025** to other land borders. The last village is now called the **first village**.",
+    "**Trade**: **integrated check posts** as at **Attari, Petrapole, Raxaul**, with customs, bank and doctor under one roof. Border **haats** with Bangladesh.",
+    "**Diplomacy**: joint patrols, flag meetings, coordinated plans.",
+    "**Law**: the jurisdiction of the BSF was widened to **50 kilometres** in 2021 in Punjab, Bengal and Assam, which States contested. The **Immigration and Foreigners Act of 2025** replaced four old laws.",
+    "**Committees.** The **Kargil Review Committee (1999)** and the Group of Ministers (**2001**) laid the ground: a department for border management (2004), one force for each border. **Madhukar Gupta (2016)** on gaps in the west.",
+    "**What next?** Smart fences where they make sense, and gates where families live. Better housing for guards. Recruitment of border people. Schools and hospitals so that villages stay alive, since an empty village is an open door. **Watch towers against wire**: friendship costs less.",
+    "**Two ideas of a border.** For the map it is a line without breadth. For the woman whose field lies beyond the fence it is a gate that opens at eight and closes at five. Good management secures the first **without forgetting the second**."
+   ],
+   "src": "Reference entries on India's borders with Bangladesh and Myanmar, the Line of Actual Control and border management; reports on the Myanmar fence, 2026"
+  },
+  {
+   "h": "Organised crime and terrorism",
+   "q": "Discuss the linkages between organised crime and terrorism and how they can be broken.",
+   "paras": [
+    "**Organised crime** is a lasting group with a division of labour that commits serious crimes for **gain**, by violence and corruption. **Terrorism** wants a political **aim**. In theory the two are opposites. The gangster needs the State to be weak and quiet. The terrorist wants it to fall with a loud noise. In practice they meet.",
+    "**Kinds of organised crime in India.** Smuggling of gold and drugs. Extortion and contract killing. **Trafficking** of people. False money. Illegal mining, sand and timber. Betting. Trade in animals. Cyber fraud. Land grabbing.",
+    "**History.** Bombay's underworld grew from smuggling and prohibition: **Haji Mastan, Varadarajan, Dawood Ibrahim**. In **March 1993**, after the riots, Dawood's gang and the ISI placed **thirteen** bombs and killed **257** people. It was the classic marriage of crime and terror. The **Vohra Committee (1993)** described a network of criminals, officials and politicians as a **parallel government**.",
+    "**How do they work together?**",
+    "**1. Money.** Terrorists tax or run crime. Heroin from the **Golden Crescent** (Afghanistan, Iran, Pakistan) and pills from the **Golden Triangle** (Myanmar, Laos, Thailand) pay for arms. This is **narco-terrorism**. In **2021** nearly three tonnes of heroin were found at **Mundra** port.",
+    "**2. Logistics.** The same routes, boats, tunnels, forgers and drivers carry gold on Monday and grenades on Tuesday.",
+    "**3. Services.** Gangs kill for hire. In Punjab and beyond the network of **Lawrence Bishnoi** and Khalistani groups have exchanged men, weapons and hiding places abroad.",
+    "**4. Transformation.** Gangsters find a cause, rebels find a business. Many groups of the **North-East** live from **extortion** and call it tax.",
+    "**5. Prisons**, where the two meet.",
+    "**6. Corruption** opens the gate for both.",
+    "**Differences remain.** Motive, public attention, attitude to the State. Partnership is often for a time and full of distrust.",
+    "**Regional pattern.** **North-West**: heroin, drones, gangsters. **West coast**: gold, drugs. **East**: cattle, false notes, girls. **North-East**: methamphetamine, arms, poppy in Manipur's hills. **Centre**: levies on tendu leaves and mines by Maoists.",
+    "**Drugs.** Punjab, Manipur, Delhi, and now quiet towns of Kerala. A survey of **2019** found that about **2.3 crore** people had used opioids in a year. The **NDPS Act (1985)** punishes hard. The **Narcotics Control Bureau** has caught ever larger amounts. Treatment lags far behind. A user is a patient and a source of information. In prison he becomes a member.",
+    "**Human trafficking** is the third great business after drugs and arms. Article **23** forbids it. Girls from Jharkhand and Assam for homes and brothels, boys for workshops, graduates for cyber fraud camps in Myanmar.",
+    "**False currency** is, since 2012, a terrorist act if it is of high quality and harms the monetary stability.",
+    "**Law.** **MCOCA** of Maharashtra (**1999**), copied in Delhi, Gujarat and elsewhere, with recorded talks as evidence and strict bail. The **Bharatiya Nyaya Sanhita** of 2024 defines **organised crime (section 111)** and petty organised crime (112) for the whole country for the first time, and **terrorist acts (113)**. Critics find the words too wide. **UAPA, PMLA, NDPS, Arms Act**. The **NIA** has treated gangs as terror syndicates since 2022.",
+    "**International.** **Palermo Convention (2000)** with protocols on trafficking, smuggling of migrants and arms, ratified by India in **2011**. **Interpol**, whose red notices are requests and not warrants. Extradition fails often because of conditions in Indian prisons.",
+    "**Obstacles.** Police is a State subject, gangs know no State. Witnesses are killed or bought. The scheme for **witness protection** (2018) is thin. Politicians need money and muscle: in the Lok Sabha of 2024 **46 per cent** of members had declared criminal cases, by the count of ADR. Young men admire the gangster on the screen of their telephone.",
+    "**What breaks the link?**",
+    "**Money**: seize property, watch land and crypto. **Joint teams** of NIA, ED, NCB and State police with one file. **Borders and ports**: scanners for containers. **Prisons**: jammers, separation, humane order. **Witnesses**: new names and work. **Politics**: fast trial of accused members. **Society**: treatment, sport, work, **stories of those who left**.",
+    "**Italy** shows that it is possible. After the murder of the judges **Falcone and Borsellino** in **1992** citizens hung white sheets from their windows. The State confiscated villas of the Mafia and made schools and farms of them. Confiscation hurt the bosses more than prison. For a gangster can bear being hated or feared. What he cannot bear is that **children play football in his drawing room**."
+   ],
+   "src": "Reference entries on the Golden Triangle, the Golden Crescent, drug trade, trafficking and the Palermo Convention"
+  },
+  {
+   "h": "Security forces and agencies and their mandates",
+   "q": "Describe the various security forces and agencies of India and their mandates. What reforms are needed?",
+   "paras": [
+    "**Constitutional frame.** Defence is a subject of the Union, **police and public order** belong to the States. Article **355** obliges the Union to protect every State against external aggression and internal disturbance. Internal security lies with the **Ministry of Home Affairs**.",
+    "**Central Armed Police Forces**, about ten lakh men and women.",
+    "**BSF (1 December 1965)**, after the war of that year: borders with Pakistan and Bangladesh. With an air wing, boats, camels and dogs.",
+    "**CRPF (1939, present name since 1949)**: the largest, for internal order, elections, Kashmir and the former Maoist areas. Special units: **RAF** against riots (1992), **CoBRA** for the jungle (2008).",
+    "**ITBP (24 October 1962)**, founded during the war with China: the high border from the Karakoram to Jachep La.",
+    "**SSB (1963)**: formed after that war to win the border people, since 2001 on the borders with **Nepal and Bhutan**.",
+    "**CISF (1969)**: airports, metro, atomic plants, ports, and by payment private companies.",
+    "**Assam Rifles (1835)**, the oldest: Myanmar border and North-East. **Dual control**: administration by the Home Ministry, command by the **Army**.",
+    "**NSG (1984)**, the black cats, after Operation Blue Star: hijacking, hostage taking, bombs. Hubs in several cities since 2008.",
+    "**SPG (1985)**: only the Prime Minister and, for a time, former ones.",
+    "**NDRF** for disasters.",
+    "**The Act of 2026.** The **Central Armed Police Forces (General Administration) Act**, in force since **8 October 2026**, sets common rules for service. It reserves part of the highest posts for officers of the **Indian Police Service**: half of the inspectors general, at least 67 per cent of additional directors general, all special and directors general. In **2025** the Supreme Court had asked for a gradual **reduction** of such deputation, for which officers of the forces had fought for years. They see their careers blocked. The government speaks of links with the States.",
+    "**Coast.** **Indian Coast Guard (1978)** under the Ministry of Defence.",
+    "**Intelligence.**",
+    "**Intelligence Bureau (1887)**: inside the country. **R&AW (1968)**: outside. **NTRO (2004)**: technical, satellites and signals. **Defence Intelligence Agency (2002)**. **Directorate of Revenue Intelligence**: smuggling. **Narcotics Control Bureau (1986)**. **FIU**.",
+    "**Investigation.** **NIA**, **CBI**, which rests on an Act of **1946** and needs the consent of States, **ED**.",
+    "**Coordination.** **National Security Council (1998)** under the Prime Minister with a strategic policy group, an advisory board and a secretariat. The **National Security Adviser** is the central person. **Multi Agency Centre (2001)**, renewed after 2008. **NATGRID** links databases. **Chief of Defence Staff** since **1 January 2020**, joint **theatre commands** under preparation.",
+    "**State police.** Over 20 lakh sanctioned posts, about a fifth vacant. The **first** responder in every attack was a constable. **Tukaram Omble** held Kasab's rifle with bare hands. Special units: Greyhounds, Force One, Special Operations Group.",
+    "**Army** in aid of civil power, only for a time. **Rashtriya Rifles (1990)** in Kashmir.",
+    "**Problems.**",
+    "**Overlap** and rivalry. Information that is shared too late or as a paper that says everything might happen.",
+    "**No law and no parliamentary control** for IB, R&AW and NTRO. In Britain, America and Germany committees of parliament watch over them.",
+    "**Stress**: long absence from home, few leaves, over a hundred suicides a year. Women about four per cent.",
+    "**Old police**: Act of **1861**. **Prakash Singh (2006)** gave seven directions, fixed terms, State security commissions, separation of investigation from order. Few States follow honestly.",
+    "**Numbers**: far fewer police for the people than the United Nations recommend.",
+    "**Dependence**: States call central forces for every quarrel, so their training suffers.",
+    "**Reform.** A **legal charter** for the services with limits and oversight. A maritime and a cyber command. Better pay and housing of constables. Modern forensic laboratories, now required by law for grave crimes. Officers of the forces in their own top posts according to merit. Joint schools. Complaints authorities that citizens trust.",
+    "**K. Subrahmanyam**, who led the Kargil review, observed that India's weakness was less in collecting information than in **believing and using** it. A State has many eyes and ears. What it needs is a head that listens, hands that are clean, and citizens who **do not cross the street when they see a uniform**."
+   ],
+   "src": "PRS summary of the CAPF Bill, 2026; reference entries on the BSF, CRPF, CISF, ITBP, SSB, NSG, Assam Rifles, Coast Guard, IB, R&AW, NTRO and the National Security Council"
+  }
+ ],
+ "updated": "2026-12-24"
+}

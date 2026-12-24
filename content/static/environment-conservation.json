@@ -1,0 +1,290 @@
+{
+ "id": "environment-conservation",
+ "topic": "c14",
+ "topics": [
+  "c14"
+ ],
+ "gs": "GS3",
+ "subject": "Environment",
+ "title": "Environment: ecology, conservation, pollution, climate and EIA",
+ "summary": "Ecology, biodiversity, pollution, climate change, and environmental impact assessment with the law.",
+ "intro": "Five chapters for Mains and Prelims together: how nature works, what harms it, what the law says and what India has promised to the world.",
+ "sections": [
+  {
+   "h": "India's climate targets",
+   "paras": [
+    "Approved on 25 March 2026 for the year 2035."
+   ],
+   "table": {
+    "head": [
+     "Point",
+     "Target"
+    ],
+    "rows": [
+     [
+      "Emission intensity of GDP",
+      "47% below 2005"
+     ],
+     [
+      "Non-fossil electric capacity",
+      "60%"
+     ],
+     [
+      "Carbon sink",
+      "3.5 to 4 billion tonnes"
+     ],
+     [
+      "Net zero",
+      "2070"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Protected areas",
+   "paras": [
+    "Figures of 2025 and 2026."
+   ],
+   "table": {
+    "head": [
+     "Kind",
+     "Number"
+    ],
+    "rows": [
+     [
+      "All protected areas",
+      "1,134"
+     ],
+     [
+      "Tiger reserves",
+      "58"
+     ],
+     [
+      "Biosphere reserves",
+      "18, of which 13 in the world network"
+     ],
+     [
+      "Ramsar sites",
+      "About 100"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Main treaties",
+   "paras": [
+    "Match the treaty with its subject."
+   ],
+   "table": {
+    "head": [
+     "Treaty",
+     "Subject"
+    ],
+    "rows": [
+     [
+      "Montreal, 1987",
+      "Ozone"
+     ],
+     [
+      "CBD, 1992",
+      "Biodiversity"
+     ],
+     [
+      "Kyoto, 1997",
+      "Emission cuts for rich countries"
+     ],
+     [
+      "Cartagena, 2000",
+      "Modified organisms"
+     ],
+     [
+      "Nagoya, 2010",
+      "Benefit sharing"
+     ],
+     [
+      "Paris, 2015",
+      "Climate, all countries"
+     ],
+     [
+      "Kunming-Montreal, 2022",
+      "30% protected by 2030"
+     ]
+    ]
+   }
+  }
+ ],
+ "traps": [
+  "The pyramid of energy is always upright.",
+  "Installed capacity from non-fossil sources is not the share in electricity produced.",
+  "The Forest (Conservation) Act was renamed Van Adhiniyam in 2023.",
+  "Prior environmental clearance remains the rule after the judgment of 29 July 2026."
+ ],
+ "q": {
+  "text": "Environmental impact assessment has become a formality. Examine and suggest reforms.",
+  "marks": 15,
+  "frame": [
+   "Introduction: purpose and rule of 2006.",
+   "Weaknesses: paid consultants, hearings, monitoring.",
+   "Judicial position: Vanashakti, 2026.",
+   "Reforms: independent authority, open data, cumulative studies.",
+   "Conclusion: cheapest insurance for a project."
+  ]
+ },
+ "sources": [
+  {
+   "t": "PIB, India's climate targets for 2035",
+   "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=2245209"
+  },
+  {
+   "t": "Wikipedia, Environmental impact assessment",
+   "u": "https://en.wikipedia.org/wiki/Environmental_impact_assessment"
+  },
+  {
+   "t": "Wikipedia, Paris Agreement",
+   "u": "https://en.wikipedia.org/wiki/Paris_Agreement"
+  },
+  {
+   "t": "Wikipedia, Protected areas of India",
+   "u": "https://en.wikipedia.org/wiki/Protected_areas_of_India"
+  },
+  {
+   "t": "PIB, Protected areas, February 2026",
+   "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=2223756"
+  }
+ ],
+ "concepts": [
+  {
+   "h": "Ecology: ecosystems, food chains and cycles",
+   "q": "Explain the structure and functions of an ecosystem.",
+   "paras": [
+    "**Ecology** studies the relations of living things with each other and with their surroundings. The word was coined by **Ernst Haeckel** in 1866. **Ecosystem** is the term of **A.G. Tansley (1935)** for a community of life together with its non-living ground. A pond is one, and so is the biosphere.",
+    "**Levels.** Individual, **population**, **community**, ecosystem, **biome**, **biosphere**. **Habitat** is the address of a species, **niche** its profession. Two species with the same niche cannot live together for long. **Ecotone** is the border zone of two communities, such as mangrove or grassland at the forest's edge, often richer than both. This is the **edge effect**.",
+    "**Components.** **Non-living**: light, heat, water, soil, salts. **Living**: **producers**, mainly green plants, **consumers** and **decomposers**, bacteria and fungi, without which the world would choke in leaves.",
+    "**Energy** flows one way. Plants use about one per cent of the sunlight. At each step of the **food chain** only around **ten per cent** passes on. This is the law of **Raymond Lindeman (1942)**. Therefore there are few tigers, and therefore a hectare feeds more people with grain than with meat. **Grazing** chains start from green plants, **detritus** chains from dead matter. Many chains form a **food web**, and the richer the web the more stable it is.",
+    "**Pyramids** show number, mass or energy at each level. That of **energy** always stands upright. That of mass can be inverted in the sea, and that of number on a tree.",
+    "**Productivity.** **Gross primary** production is all that plants make, **net** is what remains after their own breathing. Rain forests, **estuaries, coral reefs** and swamps are most productive, deserts and the open ocean least for each square metre.",
+    "**Cycles.** Matter goes round. **Carbon** moves between air, plants, soil, sea and rock. **Nitrogen**, four fifths of the air, must be **fixed** by bacteria such as Rhizobium, by lightning or in factories. Nitrifying and denitrifying bacteria pass it on. **Phosphorus** has no gas phase and comes from rock. **Water** evaporates, falls and flows. Man has doubled the nitrogen cycle and broken open that of carbon.",
+    "**Succession.** Bare rock is settled by **pioneers** such as lichens, then moss, herbs, shrubs and trees, until a **climax** community stands. **Primary** succession begins on new ground, **secondary** after fire or farming, and is much faster.",
+    "**Relations.** **Mutualism**: both gain, as bee and flower. **Commensalism**: one gains, as the orchid on the tree. **Parasitism**, **predation**, **competition**.",
+    "**Kinds of species.** **Keystone**: small in number and decisive, as the fig tree or the tiger. **Flagship**: loved by the public, as the elephant. **Umbrella**: saving it saves many. **Indicator**: shows the state of things, as lichens for clean air. **Endemic**: found only here, as the lion-tailed macaque. **Invasive**: brought from elsewhere and out of control, as **Lantana** and water hyacinth.",
+    "**Accumulation of poison.** **Bioaccumulation**: a poison gathers in one body over time. **Biomagnification**: it grows from level to level. **DDT** made eggshells of eagles thin. **Rachel Carson** described it in **Silent Spring (1962)**. Mercury in fish killed people at **Minamata** in Japan.",
+    "**Eutrophication.** Fertiliser and sewage feed algae. They cover the water, die, and bacteria use up the oxygen. Fish suffocate. **Biological oxygen demand** measures the burden.",
+    "**Carrying capacity** is the number that a place can feed for ever. **Garrett Hardin** wrote in **1968** of the **tragedy of the commons**: each adds one more cow, and the meadow dies. **Elinor Ostrom** (Nobel Prize 2009) showed by many cases that communities can keep commons for centuries if they make and watch their own **rules**. The forest councils of Uttarakhand prove her right.",
+    "**Services of nature.** **Provisioning**: food, water, wood, medicine. **Regulating**: climate, flood, pollination. **Supporting**: soil, cycles. **Cultural**: beauty, worship, rest.",
+    "**Planetary boundaries.** **Johan Rockström** and others named nine in **2009**. By recent studies **seven** have been crossed, among them climate, species, nitrogen and, lately, the acid of the oceans.",
+    "**The first law of ecology**, said **Barry Commoner**, is that everything is connected to everything else. The second is that everything must go somewhere. The third is that nature knows best. The fourth, which politicians like least, is that **there is no such thing as a free lunch**."
+   ],
+   "src": "Reference entries on ecosystem, food chain and eutrophication"
+  },
+  {
+   "h": "Conservation of biodiversity",
+   "q": "Why does biodiversity matter? Discuss the threats and the measures of conservation in India.",
+   "paras": [
+    "**Biodiversity** is the variety of life on three levels: **genes** (thousands of kinds of rice), **species**, and **ecosystems**. India has about 2.4 per cent of the land of the world and **seven to eight per cent** of the known species. It is one of **seventeen megadiverse** countries.",
+    "**Value.** **Direct**: food, wood, medicines. More than half of modern medicines have a natural model. **Indirect**: water, soil, pollination. **Option**: what we do not yet know. **Ethical**: other beings have a right of their own. **Bishnois** of Rajasthan have died for trees and antelopes since **1730**, when **Amrita Devi** and 363 others were killed at **Khejarli**.",
+    "**Hotspots** are regions with at least **1,500 endemic plants** that have lost **70 per cent** or more of their original cover. The idea is **Norman Myers's** (1988). There are **36**. Four touch India: **Western Ghats** with Sri Lanka, **Himalaya**, **Indo-Burma** and **Sundaland**, with the Nicobars.",
+    "**Threats: HIPPO.** **Habitat** loss, first of all. **Invasive** species. **Pollution**. **Population** and consumption. **Overuse** and poaching. Climate change joins them. Roads and lines cut forests into islands. The **Red List** of the IUCN has nine groups, from least concern to extinct. **Critically endangered** in India are among others the **Great Indian Bustard, gharial, Jerdon's courser, Malabar civet** and several vultures.",
+    "**In situ conservation**, in the place itself.",
+    "**National parks**: strictest protection, no grazing. **Hailey**, now **Corbett**, was the first in **1936**. **Wildlife sanctuaries**: some rights may remain. **Conservation and community reserves** since 2002. In all **1,134** protected areas were counted in 2025.",
+    "**Biosphere reserves**: **18**, with core, buffer and transition zones, where people live. **Nilgiri** was the first in 1986. **Thirteen** are in the world network, the **Cold Desert** of Himachal since **2025**.",
+    "**Tiger reserves**: **58**. **Project Tiger** began on **1 April 1973**. Tigers rose from 1,411 in 2006 to **3,682** in 2022, about three quarters of the wild tigers of the world. Two thirds of the reserves have too little prey or poor habitat, by a government report of 2026.",
+    "**Elephant reserves**, **Project Dolphin, Project Lion, Project Cheetah** (2022, animals from Namibia and South Africa at **Kuno**), **snow leopard**.",
+    "**Ramsar sites** for wetlands: the number reached **a hundred** in 2026 by official reports.",
+    "**Sacred groves**, thousands of them, are the oldest protected areas.",
+    "**Ex situ**, outside: zoos, botanical gardens, seed banks such as **Chang La** in Ladakh, the national gene bank in Delhi, breeding of **vultures** at Pinjore.",
+    "**Law.** **Wild Life (Protection) Act, 1972**, reshaped in **2022** with four schedules and rules for trade under **CITES**. **Forest (Conservation) Act, 1980**, amended in **2023** under the name **Van Adhiniyam**, which frees some land near borders and unrecorded forests. The Supreme Court ordered that the wide meaning of forest from **T.N. Godavarman (1996)** continue. **Biological Diversity Act, 2002**, with a national authority, State boards and village committees that keep **people's biodiversity registers**. Its change of **2023** freed doctors of Indian medicine from sharing benefits and replaced prison by fines.",
+    "**International.** **Convention on Biological Diversity (1992)**: conservation, sustainable use, fair sharing. **Cartagena** Protocol (2000) on modified organisms, **Nagoya** (2010) on benefit sharing. **Kunming-Montreal (2022)**: 30 per cent of land and sea protected by **2030**, 23 targets. **CITES (1973)**, **Bonn** Convention on migrating animals. The **International Big Cat Alliance** was started by India in **2023**.",
+    "**Conflict of man and animal.** Elephants kill some five to six hundred people a year, and people kill about a hundred elephants, by wires, trains and poison. **Answers**: corridors, early warning by telephone, quick compensation, crops that elephants dislike, underpasses as on the highway through **Pench**.",
+    "**People and parks.** The older idea was fortress conservation: animals inside, people outside. Hundreds of thousands were moved. The **Forest Rights Act of 2006** demands their consent. Where communities share the income, as in **Periyar**, former poachers became guards. **Joint forest management** began at **Arabari** in Bengal in the 1970s.",
+    "**What is missing?** Grasslands and scrub are called wasteland. Marine life is hardly protected. Money lies unused in the **CAMPA** fund. Plantations of one species are counted as forest. A third of the guards' posts are vacant.",
+    "**Edward O. Wilson** compared the destruction of species with burning a library **before one has read the catalogue**. In India the library also has readers who have lived in it for thousands of years. They should be asked where the books stand."
+   ],
+   "src": "Reference entries on the Biological Diversity Act, the Wild Life (Protection) Act, Project Tiger, biosphere reserves and hotspots; PIB and reports on protected areas, 2026"
+  },
+  {
+   "h": "Environmental pollution and degradation",
+   "q": "Discuss the sources, effects and control of air, water, soil and other pollution in India.",
+   "paras": [
+    "**Pollution** is matter or energy in the wrong place, in amounts that harm. **Degradation** is the loss of what land, water and air can do.",
+    "**Air.** **Sources**: vehicles, power stations, brick kilns, dust from building, stoves that burn wood and dung, waste fires, and stubble in October and November. **Pollutants**: **PM 2.5**, particles so fine that they pass into the blood, PM 10, nitrogen and sulphur oxides, carbon monoxide, ground-level **ozone**, ammonia, lead. **Primary** ones are emitted, **secondary** ones form in the air.",
+    "**Effects**: asthma, heart disease, stroke, children with small lungs. Studies attribute well over **ten lakh** deaths a year in India to dirty air. Crops lose yield. The Taj turns yellow. **Acid rain** falls near coalfields.",
+    "**Why Delhi in winter?** Cold air lies like a lid (**inversion**), wind is weak, and the whole plain produces smoke. It is a problem of an **airshed** and not of a city.",
+    "**Control**: **National Clean Air Programme (2019)** for 130 cities, now with the aim of **40 per cent** less PM 10 by 2026 against 2017. Results are uneven. **BS-VI** fuel since **2020**. The **Commission for Air Quality Management** for Delhi and its neighbours (law of 2021) with a plan by grades (**GRAP**). **Ujjwala**. Machines for stubble. Filters for sulphur in power stations were made largely voluntary in 2025. **Smog towers** and artificial rain are theatre. Buses, clean stoves and strict checks are policy.",
+    "**Water.** **Point** sources, a pipe, and **diffuse** ones, a field. More than half of the sewage of towns goes untreated. Factories add **chromium** (Kanpur) and dyes (**Tiruppur, Pali**). The Pollution Control Board identified **296** bad river stretches in its report of 2025, fewer than before. Groundwater carries **arsenic** in the Ganga plain, **fluoride** in Rajasthan, uranium in Punjab.",
+    "**Namami Gange (2014)** built treatment plants, cleaned ghats and protected dolphins. Water at some places became better. The river needs above all **flow**. **Yamuna** in Delhi is on 2 per cent of its length loaded with about three quarters of its dirt.",
+    "**Soil.** Too much urea, pesticides, salt, heavy metals from city waste, plastic films. **Endosulfan** crippled children in **Kasaragod** and was banned in 2011.",
+    "**Solid waste.** Towns make about 1.6 lakh tonnes a day. New rules in force from **April 2026** demand separation into **four** kinds at home. **Indore** shows that it is possible. **Landfills** burn at Ghazipur. **Waste to energy** suits dry waste and not wet peelings.",
+    "**Plastic.** India was named in a study of 2024 as the largest emitter of loose plastic waste. **Single-use** goods were banned in **July 2022**, and bags are still in every market. **Microplastics** were found in blood and milk. Talks on a world treaty ended without result at Geneva in **August 2025**.",
+    "**Noise** above 65 decibels by day makes ill. **Light** confuses birds and turtles. **Heat** from power stations kills fish. **Radioactive** waste needs guarding for thousands of years.",
+    "**Bhopal.** In the night of **2 to 3 December 1984** methyl isocyanate escaped from the factory of **Union Carbide**. Thousands died at once and many more later. The settlement of 1989 was small. Poisoned waste was taken away and burned only in **2025**. The disaster gave birth to the **Environment (Protection) Act of 1986** and to the principle of **absolute liability** in **M.C. Mehta (1987)**.",
+    "**Principles.** **Polluter pays**. **Precaution**. **Sustainable development**. **Public trust**: rivers belong to all, and the State is only the guardian. The Supreme Court read them into Article **21**. Under the **Jan Vishwas** law of 2023 many offences lead to penalties in money instead of prison.",
+    "**Institutions.** Water Act (**1974**), Air Act (**1981**), Central and State **boards**, often with half of the posts empty, the **National Green Tribunal (2010)**.",
+    "**Economics.** Pollution is an **externality**: he who causes it does not pay. **Taxes** on harm (**A.C. Pigou**), trade in permits, as in **Surat**, where a market for particles brought cleaner air at lower cost, **producer responsibility**, public lists of offenders.",
+    "**Citizens.** **Afroz Shah** began to clean Versova beach in Mumbai in 2015 with his neighbour. Schoolchildren went to court for clean air. The poorest suffer most and pollute least. They live beside the drain, cook over smoke and sort our waste with bare hands.",
+    "Clean air is not a luxury of rich countries. London had its deadly fog in **1952** and Los Angeles its smog. They became clean by **law, technology and anger**. The first two are available in India."
+   ],
+   "src": "Reference entries on air and water pollution, the clean air programme, Namami Gange, plastic pollution and the Bhopal disaster"
+  },
+  {
+   "h": "Climate change: science, agreements and India's position",
+   "q": "Examine the causes and effects of climate change and India's response.",
+   "paras": [
+    "**Science.** The sun warms the earth, and the earth sends back heat. Water vapour, **carbon dioxide, methane, nitrous oxide** and fluorinated gases hold part of it. Without this **greenhouse effect** the mean temperature would be about minus 18 degrees. Man has strengthened it by burning coal, oil and gas, by felling forests, by cattle and rice. Carbon dioxide rose from **280** parts per million before industry to over **420**. The earth has warmed by well over **one degree**, and **2024** was the first calendar year above 1.5. **Methane** is about 28 times as strong over a century and stays only a dozen years, so that cutting it brings quick relief. **IPCC**, founded in **1988**, sums up what is known.",
+    "**Effects.** Heat, heavier rain, stronger storms, rising sea, melting ice, sour oceans, less wheat and rice, spread of dengue, migration. India belongs to the most exposed. **Heat** will make outdoor work impossible on many days. **Mumbai, Kolkata**, the **Sundarbans** and dry Marathwada stand in the first line.",
+    "**Agreements.**",
+    "**Montreal Protocol (1987)** against gases that destroy **ozone**, the most successful treaty of all. The **Kigali** amendment (2016) adds gases of refrigerators.",
+    "**Rio (1992)**: framework convention, with the principle of **common but differentiated responsibilities**.",
+    "**Kyoto (1997)**: binding cuts for rich countries, trade in emissions. America never joined in full.",
+    "**Paris (2015)**: all countries set their own **contributions**, keep warming well below two degrees and try for **1.5**. Review every five years. The **United States** left for the second time in January **2026**.",
+    "**Glasgow (2021)**: phase **down** of coal. **Sharm el-Sheikh (2022)**: a fund for **loss and damage**. **Dubai (2023)**: transition away from fossil fuels. **Baku (2024)**: 300 billion dollars a year by 2035, which India called an optical illusion. **Belém (2025)**. **Antalya (November 2026)** ended without an agreement on the main decision. It adopted a work programme on **climate finance** until 2028.",
+    "**Justice.** India has a sixth of mankind and has caused only about **four per cent** of the warming gases since 1850. An Indian emits about **two tonnes** of carbon dioxide a year, an American about seven times as much. **Anil Agarwal and Sunita Narain** drew in **1991** the line between **survival** and **luxury** emissions. On the other hand India is today the **third largest** emitter in total.",
+    "**India's promises.** The new contribution approved on **25 March 2026** for **2035**: **47 per cent** less emission for each unit of GDP than in 2005, **60 per cent** of electric capacity from non-fossil sources, and a carbon sink of **3.5 to 4 billion tonnes** by forests and trees. **Net zero by 2070**. The former goal of 50 per cent capacity by 2030 was reached in 2025. Critics note that **capacity** is not **energy**, and that total emissions go on rising.",
+    "**Domestic policy.** **National Action Plan on Climate Change (2008)** with eight missions: solar, efficiency, habitat, water, Himalaya, green India, agriculture, knowledge. State plans. **Carbon market** with targets for industry. **Mission LiFE (2022)**: mindful use. **Green hydrogen**, electric vehicles, ethanol.",
+    "**International initiatives of India.** **International Solar Alliance (2015)** with France, **Coalition for Disaster Resilient Infrastructure (2019)**, **Global Biofuels Alliance (2023)**, **One Sun One World One Grid**.",
+    "**Mitigation and adaptation.** The first cuts gases, the second lives with the change: heat plans, resistant seeds, sea walls and mangroves, insurance. Most money goes to the first, while the poor need the second. **Maladaptation** makes things worse, like walls that push the wave to the neighbour.",
+    "**The European carbon border tax**, applied in full since January **2026**, falls on steel and aluminium from India. India sees in it protection in green clothes.",
+    "**Courts.** In **M.K. Ranjitsinh (2024)** the Supreme Court recognised a right to be **free from the adverse effects** of climate change under Articles 14 and 21. In **July 2025** the International Court of Justice held that States have legal duties to protect the climate.",
+    "**Debates.** Must growth end? **Nuclear** or not? **Carbon capture**, dear and small so far. **Geoengineering**, shading the sun, a dangerous last idea.",
+    "**An answer for India** joins three: develop without repeating the dirtiest stage, protect those who are already hit, and insist on justice without using it as a pillow. The atmosphere does not ask who began. **It adds up.** The farmer of Bundelkhand, who has never seen an aeroplane from inside, pays the first instalments."
+   ],
+   "src": "PIB on India's targets for 2035, March 2026; reports on COP31, November 2026; reference entries on the Paris Agreement, the Kyoto Protocol, the UNFCCC and the national action plan"
+  },
+  {
+   "h": "Environmental impact assessment and environmental law",
+   "q": "What is environmental impact assessment? Critically examine its working in India.",
+   "paras": [
+    "**Environmental impact assessment (EIA)** is a study made **before** a project is allowed. What will the dam, the mine or the port do to water, air, forest, animals and people? Are there other ways? It began with an American law of **1969**. In India it started with river projects in 1976 to 1977 and became binding by notification under the Environment Act on **27 January 1994**. The present rule is that of **14 September 2006**.",
+    "**Categories.** **A**: large projects, decided by the Centre. **B**: decided by State authorities (**SEIAA**). **B1** needs a full study, **B2** does not.",
+    "**Stages.**",
+    "**1. Screening**: is a study needed?",
+    "**2. Scoping**: what is to be studied? Terms of reference.",
+    "**3. Baseline** data over at least one season, prediction of effects, management plan.",
+    "**4. Public consultation**: a hearing on the spot with at least 30 days' notice, and written views.",
+    "**5. Appraisal** by a committee of experts.",
+    "**6. Decision**: clearance with conditions, or refusal.",
+    "**7. Monitoring** by half-yearly reports.",
+    "**Related tools.** **Social** impact assessment (2013), **strategic** assessment of whole policies, **cumulative** assessment of many dams on one river, life-cycle assessment, environmental **audit**, for which private auditors were allowed in 2025.",
+    "**What is good?** It forces thinking before acting. It opens papers to the public. Some bad projects were stopped or improved.",
+    "**What is wrong?**",
+    "**Conflict of interest**: the builder chooses and pays the consultant.",
+    "**Copy and paste**: reports with tigers of another country were found.",
+    "**Hearings**: called far away, in English, with police. Yet at **Niyamgiri** twelve village assemblies said no, and it counted.",
+    "**Conditions** are written and not checked. The **CAG** found this again and again.",
+    "**Splitting** of projects in order to remain below the limit, as with highways cut into pieces of less than 100 kilometres in the Himalaya.",
+    "**Speed** as the only measure. More than nine of ten applications are granted.",
+    "**Exemptions** have grown, for roads near borders, some mines and buildings. The draft of **2020**, which wished to weaken hearings, met nearly twenty lakh objections and was not made final.",
+    "**Clearance after the fact.** Can a project that began without permission be regularised? A notification of **2017** opened a window, a memorandum of **2021** made it permanent. In **Vanashakti (May 2025)** two judges struck both down. A larger bench recalled this in November 2025. On **29 July 2026** three judges decided by **two to one**: **prior** clearance is the rule. The government may allow later clearance only by a **statutory notification** that is narrow and limited in time. The notification of 2017 was upheld, and the memorandum of 2021 was quashed for the future.",
+    "**The Aravallis.** In November **2025** the Supreme Court accepted a definition that counted only hills of **100 metres** and more above the ground. After a public outcry it suspended its own order on **29 December 2025** and called for a new expert committee. The matter was still open in 2026.",
+    "**Main laws.** Water Act 1974, Air Act 1981, **Environment (Protection) Act 1986** as umbrella, **Coastal Regulation Zone** rules (1991, 2011, 2019), waste rules, forest and wildlife laws, **Public Liability Insurance Act 1991**.",
+    "**Constitution.** Article **48A** (State) and **51A(g)** (citizens), both of 1976. Article 21 by interpretation.",
+    "**National Green Tribunal (2010).** Judges and experts, decision within six months as the aim, principles of precaution and polluter pays. India was among the first countries to have one. It has imposed large penalties. **Weak**: few benches and members, orders that are not carried out, no jurisdiction over the wildlife law.",
+    "**Movements that made law.** **Chipko (1973)**, women of Reni with **Gaura Devi** in 1974, **Silent Valley** in Kerala, saved in the 1980s, **Appiko**, **Narmada Bachao Andolan**. Leaders such as **Sunderlal Bahuguna, Chandi Prasad Bhatt, Medha Patkar** and scientists such as **Madhav Gadgil**, who died in January **2026**.",
+    "**Reform.** An independent authority that chooses consultants by lot and is paid from a common fund. All data on one open map. Hearings in the local tongue and with the gram sabha. Cumulative studies for the Himalaya. Satellites for monitoring. Punishment for false reports. Fewer conditions, all of them checked.",
+    "**Development against environment?** The contrast is often false. A road that slides into the river each August serves nobody. **Uttarakhand** paid in 2013 and 2021 for studies that were not made. An honest assessment is the **cheapest insurance** a project can buy.",
+    "The question at the hearing should be simple: what will be here after the project has earned its money? If the answer takes three hundred pages and nobody in the village can read them, **it has not been given**."
+   ],
+   "src": "Reference entries on environmental impact assessment, the NGT and the Environment Protection Act; reports on the Vanashakti judgment of 29 July 2026 and on the Aravalli orders"
+  }
+ ],
+ "updated": "2026-12-24"
+}

@@ -8,7 +8,7 @@
   "gs": "GS1",
   "subject": "Art and culture",
   "title": "Indian art and culture",
-  "summary": "Architecture, temples, Indo-Islamic buildings, painting, dance, music, literature, Bhakti and Sufi.",
+  "summary": "Architecture, sculpture, painting, dance, music, literature, and the Bhakti and Sufi movements, in full chapters.",
   "concepts": [
    "Architecture and sculpture from Harappa to the Guptas",
    "Temple architecture: Nagara, Dravida and Vesara",
@@ -17,7 +17,8 @@
    "Classical and folk dance, music and theatre",
    "Literature from the Vedas to modern times",
    "Bhakti and Sufi movements"
-  ]
+  ],
+  "qa": 2
  },
  {
   "id": "modern-history-1757-1885",
@@ -25,7 +26,7 @@
   "gs": "GS1",
   "subject": "Modern history",
   "title": "Modern India, 1707 to 1885",
-  "summary": "Decline of the Mughals, British conquest, land revenue, economy, 1857, early uprisings and reform.",
+  "summary": "The eighteenth century, British conquest, land revenue, economic impact, 1857, popular uprisings and social reform, in full chapters.",
   "concepts": [
    "India in the eighteenth century",
    "How the British conquered India",
@@ -34,7 +35,8 @@
    "The Revolt of 1857",
    "Tribal and peasant uprisings before Gandhi",
    "Social and religious reform"
-  ]
+  ],
+  "qa": 2
  },
  {
   "id": "freedom-struggle",
@@ -42,7 +44,7 @@
   "gs": "GS1",
   "subject": "Modern history",
   "title": "The freedom struggle, 1885 to 1947",
-  "summary": "Stages, methods, social groups and debates of the national movement in seven full chapters, with a timeline.",
+  "summary": "From the Moderates to Partition, with women, workers and the regions, in full chapters.",
   "concepts": [
    "The Congress and the Moderates, 1885 to 1905",
    "Swadeshi, extremists and revolutionaries, 1905 to 1917",
@@ -51,7 +53,8 @@
    "Quit India, the INA and the last years, 1939 to 1946",
    "Communal politics and Partition",
    "Women, workers, regions and the wider struggle"
-  ]
+  ],
+  "qa": 2
  },
  {
   "id": "post-independence-consolidation",
@@ -59,13 +62,14 @@
   "gs": "GS1",
   "subject": "Post-independence India",
   "title": "India after independence",
-  "summary": "Integration of States, refugees and first elections, reorganisation, and the crises up to 1991.",
+  "summary": "Princely States, nation-building, reorganisation of States and the crises up to 1991, in full chapters.",
   "concepts": [
    "Integration of the princely States",
    "Refugees, first elections and building the State",
    "Reorganisation of States",
    "Challenges to unity and democracy, 1962 to 1991"
-  ]
+  ],
+  "qa": 2
  },
  {
   "id": "world-history",
@@ -73,7 +77,7 @@
   "gs": "GS1",
   "subject": "World history",
   "title": "World history from the eighteenth century",
-  "summary": "Industrial Revolution, revolutions, nationalism, imperialism, world wars, decolonisation and political philosophies.",
+  "summary": "From the Industrial Revolution to decolonisation, with the political philosophies, in full chapters.",
   "concepts": [
    "Industrial Revolution",
    "American and French Revolutions",
@@ -82,7 +86,8 @@
    "First World War, the peace and the Russian Revolution",
    "Depression, fascism and the Second World War",
    "Decolonisation, redrawn borders and the political philosophies"
-  ]
+  ],
+  "qa": 2
  },
  {
   "id": "indian-society",

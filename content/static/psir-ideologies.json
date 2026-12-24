@@ -133,8 +133,23 @@
    "u": ""
   }
  ],
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "concepts": [
+  {
+   "h": "What is an ideology?",
+   "q": "Define ideology and discuss its functions in politics.",
+   "paras": [
+    "Few people read philosophy, yet almost everyone has an idea of what is wrong with society and who should put it right. Sets of such ideas that are shared by large groups and lead to action are called **ideologies**.",
+    "There are two main uses of the word. The **critical** use comes from Marx. Ideology is distorted thought that serves the powerful by hiding real relations. In this sense no one says, \"I have an ideology\"; it is always the other person's. The **neutral** use, common in political science, covers every organised body of political ideas, liberalism as well as fascism. **Lenin** already spoke of a socialist ideology, and **Gramsci** saw in ideology the ground on which people become conscious of their position.",
+    "**Martin Seliger** and later **Andrew Heywood** describe three elements. An ideology gives an **account** of the existing order, a picture of a **better future**, and a theory of **how change** can and should come. It thus joins understanding with commitment, and thought with action. It stands between philosophy and programme: less careful than the first, more general than the second.",
+    "What does it do? It **explains** a confusing world. It **evaluates**. It gives **identity**: we are workers, Hindus, women, the people. And it **mobilises**. For rulers it provides **legitimacy**, and for opponents the language of protest.",
+    "**Michael Freeden** studied ideologies as **structures of concepts**. Each has a **core** without which it would be something else, and adjacent and peripheral concepts that change with time. Liberty is at the core of liberalism, but its meaning depends on its neighbours, property in one version, welfare in another. The approach explains why the same word means different things in different mouths, and why ideologies can change and remain themselves.",
+    "The arrangement from **left to right** goes back to the seating of the French Assembly in 1789. It mostly shows attitudes to equality. But it cannot place everything. Nationalism, feminism and environmentalism cross it, and a second line from **liberty to authority** is often added.",
+    "Are ideologies dangerous? **Hannah Arendt** saw in totalitarian ideology the logic of a single idea, applied without regard to experience. **Karl Popper** warned against blueprints for the whole of society. Others answer that the claim to be free from ideology is often the strongest ideology of all, because it presents present arrangements as mere **common sense**.",
+    "In India parties combine elements freely: welfare with nationalism, caste justice with regional pride, socialism with markets. This does not mean that ideas are absent. **Constitution, secularism, Hindutva, social justice and federalism** are words around which real conflicts are fought. The student's task is to ask of each ideology: what does it explain, what does it leave out, and **who gains if it is believed**?"
+   ],
+   "src": "Reference entries on political theorists; Marx, The German Ideology; Stanford Encyclopedia of Philosophy, entries on Gramsci and critical theory"
+  },
   {
    "h": "Liberalism",
    "q": "Discuss the main tenets of liberalism and its transformation from the classical to the contemporary phase.",
@@ -150,6 +165,21 @@
    ]
   },
   {
+   "h": "Varieties of liberalism and the debate on liberty",
+   "q": "\"Liberalism is not one doctrine but a family of doctrines.\" Examine.",
+   "paras": [
+    "All liberals agree on a starting point: freedom needs no justification, and **restriction** does. The burden of proof lies on those who would limit liberty. They disagree about what liberty is and what it requires.",
+    "**Classical** liberalism, from **Locke and Adam Smith** to **Hayek**, ties liberty to **private property** and the market. Property gives a sphere in which one is master, and dispersed ownership limits the State. Government should be limited to security, justice and a few public works.",
+    "**New** or social liberalism appeared around 1900. **T.H. Green** and **L.T. Hobhouse** saw that a starving man who signs a contract is not free. Liberty is **effective power to act**. The State should therefore provide education, regulate work and tax unearned wealth. **Keynes, Beveridge and Rawls** belong to this line. In Europe the word liberal still means mostly the first type, and in America mostly the second.",
+    "A further division concerns **depth**. **Comprehensive** liberalism, as in Mill, is a view of the good life: people should be autonomous and develop their individuality. **Political** liberalism, in the later Rawls, claims only to offer fair terms on which people with different views can live together. It can welcome those who do not value autonomy for themselves.",
+    "The debate on **liberty** runs through all this. **Isaiah Berlin** separated two questions. Negative liberty asks: **what is the area** within which I am left alone? Positive liberty asks: **who is the source** of control? The second is noble, but carries a danger. If the real self is identified with reason, the class or the nation, then others who claim to know it may force me to be free. **Charles Taylor** answered that freedom is not just an absence of obstacles. Some obstacles are inner, such as fear and false beliefs, and some freedoms matter more than others. **Gerald MacCallum** held that there is only **one concept**: a person is free from something, to do something.",
+    "**Republican** thinkers, **Quentin Skinner and Philip Pettit**, offer a third view. Think of a slave with a kind master, who is never interfered with. On the negative view he is free. But he lives at another's mercy, and must flatter and fear. Freedom is **non-domination**, and it needs laws and active citizens.",
+    "The **critics** see limits common to the family: an abstract individual, blindness to culture and empire, trust in property. The strength of liberalism has been its capacity to answer criticism by changing.",
+    "In **India** all types have had voices: **Ranade and Gokhale** a social liberalism, the **Swatantra Party** of C. Rajagopalachari the classical one, **Ambedkar** a liberalism joined with social revolution. The Constitution is closest to the last. It protects negative liberties in Article 19, demands positive conditions in Part IV, and in Articles 17 and 23 forbids **domination by private persons**."
+   ],
+   "src": "Stanford Encyclopedia of Philosophy, entries on liberalism, positive and negative liberty, and republicanism; Locke, Second Treatise; Mill, On Liberty"
+  },
+  {
    "h": "Socialism",
    "q": "Discuss the varieties of socialism and its relevance today.",
    "paras": [
@@ -161,6 +191,21 @@
     "In India **Nehru** favoured planning and a mixed economy, and the Congress adopted a **socialistic pattern of society** in 1955. **Ram Manohar Lohia** warned that European socialism did not see caste. His **seven revolutions** joined the struggle against class with those against caste, gender inequality and racial rule. **Jayaprakash Narayan** moved from Marxism to sarvodaya and in 1974 called for **total revolution**. **Acharya Narendra Deva** linked socialism with the peasantry. The word \"Socialist\" entered the Preamble in 1976, and in **November 2024** the Supreme Court refused to strike it out, saying that it stands for a **welfare State** and equality of opportunity.",
     "The fall of the Soviet Union seemed to end the story. Yet rising inequality, insecure work and climate change have revived the question in new forms, from debates on **universal basic income** to **eco-socialism**. Socialism survives less as a complete system than as a permanent demand: the economy must **answer to society**."
    ]
+  },
+  {
+   "h": "Varieties of socialism",
+   "q": "Compare evolutionary, Fabian, guild and democratic socialism.",
+   "paras": [
+    "Socialists share three convictions. Capitalism **exploits and divides**. Human beings are capable of **cooperation**. And the main means of production should be under **social control**. How to get there, and what social control means, has been disputed for two hundred years.",
+    "**Evolutionary socialism** begins with **Eduard Bernstein**. In **1899** he told German Social Democrats that Marx's predictions had not come true. Capitalism had not collapsed, the middle class had not disappeared, and workers were not growing poorer. Socialists should therefore use elections, unions and laws to improve life step by step. His phrase, that **the goal is nothing and the movement everything**, shocked the party. **Rosa Luxemburg** replied that reforms without the aim of ending wage labour are like the labour of Sisyphus. The party condemned Bernstein and in practice followed him.",
+    "**Fabian socialism** is the English version. The society was founded in **1884** and named after the Roman general Fabius, who wore down Hannibal by patient delay. **Sidney and Beatrice Webb** and **Bernard Shaw** rejected class war. Facts, reports and expert administration would persuade all parties. They spoke of the inevitability of gradualness, helped to found the Labour Party and the London School of Economics, and influenced **Nehru**. Critics call their socialism one from above, by officials.",
+    "**Guild socialism**, of **G.D.H. Cole**, was a reaction to this. Nationalisation only replaces the private boss by a public one. Workers should run each industry through self-governing guilds, while the State represents consumers. **Syndicalism**, stronger in France, wished to win control by the general strike.",
+    "**Democratic socialism** wants social ownership in the main sectors, reached and kept by democratic means. **Social democracy** accepts a market economy and corrects it by taxes, welfare and regulation. After 1945 it shaped Western Europe. The **Third Way** of **Anthony Giddens** and Tony Blair moved further towards markets and stressed education, responsibility and opportunity.",
+    "**Market socialism** tries to join social ownership with prices. **Oskar Lange** defended it against Hayek and Mises in the 1930s, and **John Roemer** and **David Schweickart** have proposed newer models, with worker-managed firms or shares held by all citizens. **Ecosocialists** add that endless growth is itself part of the problem.",
+    "**Indian** socialism had several schools. Nehru joined planning with parliamentary democracy. **Acharya Narendra Deva** stayed close to Marx. **Rammanohar Lohia** insisted that in India caste must be fought together with class and demanded special opportunity for backward castes and women. **Jayaprakash Narayan** went from Marxism through democratic socialism to sarvodaya.",
+    "Judged by results, reformist types have done best for ordinary people. The question put by revolutionaries has not gone away: can reforms **last** when economic power stays where it is? The return of inequality since 1980 gives it new weight."
+   ],
+   "src": "Reference entries on the Fabian Society, Eduard Bernstein and the Third Way; Stanford Encyclopedia of Philosophy, entry on socialism; Marx, Critique of the Gotha Programme"
   },
   {
    "h": "Marxism after Marx: neo-Marxism and critical theory",
@@ -176,6 +221,21 @@
    ]
   },
   {
+   "h": "Critical theory from Horkheimer to Habermas",
+   "q": "Discuss the contribution of the Frankfurt School to political theory.",
+   "paras": [
+    "In **1923** an Institute for Social Research was opened in Frankfurt. After 1933 its members, most of them of Jewish origin, fled to New York. They had seen a workers' revolution fail, Stalin rise in the East and Hitler in the centre of European culture. Marxism as they had learned it could not explain this.",
+    "**Max Horkheimer** gave the programme in **1937**. Traditional theory imitates natural science and accepts society as a fact. **Critical theory** asks how it came about, whom it harms and how it can be changed, and its aim is **emancipation**. It joins philosophy with economics, sociology and psychology. **Freud** was needed to understand why people love their chains.",
+    "With **Theodor Adorno** he wrote **Dialectic of Enlightenment**, first circulated in 1944 and published in **1947**. Reason was to free human beings from fear. But it became **instrumental reason**, which asks only for efficient means and never about ends. Nature, and then people, are treated as material. A chapter on the **culture industry** says that films, songs and magazines are not made by the masses but for them. They give rest from work so that work can go on, and make everyone want the same things.",
+    "**Herbert Marcuse** carried the argument to America. In **One-Dimensional Man** he described a society that wins consent by comfort. Opposition is absorbed, and people lose the ability to imagine anything else. Hope lies in outsiders and in art, in what he called **the Great Refusal**. Students in 1968 read him everywhere.",
+    "**Jürgen Habermas** thought that this ended in a dead end. If all reason is domination, with what reason do we criticise it? He found another kind in everyday **language**. When we speak in order to understand each other, we claim to be truthful, right and sincere, and accept the **\"unforced force of the better argument\"**. This is **communicative action**. Modern society has two sides: the **system**, economy and administration, steered by money and power, and the **lifeworld** of family, culture and public debate. The trouble comes when the system invades the lifeworld, its **colonisation**, as when schools and care are run only by targets. His early book on the **public sphere** and his later work on law made him the main theorist of deliberative democracy.",
+    "A third generation goes on. **Axel Honneth** bases social criticism on the struggle for **recognition**. **Nancy Fraser** brings back capitalism, gender and ecology.",
+    "Marxists reproach the school with having no contact with workers. Lukács said that they lived in a Grand Hotel Abyss, with a fine view of the void. Others find it Eurocentric, silent on empire and caste.",
+    "Its concepts have grown more useful with time. **Algorithms** that choose what we see are a culture industry of a new kind. **Instrumental reason** describes development that counts output and forgets the displaced. And Habermas gives a measure for television debates and Parliament alike: is anyone still ready to be **moved by an argument**?"
+   ],
+   "src": "Stanford Encyclopedia of Philosophy, entries on critical theory, Habermas and Marcuse"
+  },
+  {
    "h": "Fascism",
    "q": "Examine the nature and social basis of fascism.",
    "paras": [
@@ -186,6 +246,19 @@
     "Is it a thing of the past? Most scholars separate fascism from **military dictatorship**, which wants a silent people, and from **populism**, which claims to defend democracy and keeps elections. Fascism mobilises the masses in order to **destroy** democracy. The word is often thrown at opponents, and careless use empties it of meaning. **Indian thinkers noticed the danger early.** **M.N. Roy** wrote on fascism in the 1930s, and **Nehru** refused to meet Mussolini.",
     "Its value for students today is as a warning. Democracies are weakened when economic anxiety, wounded national pride, hatred of a minority and faith in a saviour come together, and when respectable leaders decide that **the danger can be managed**."
    ]
+  },
+  {
+   "h": "The sources and structure of fascist ideology",
+   "q": "Is fascism an ideology? Discuss its intellectual sources and main features.",
+   "paras": [
+    "Fascists liked to say that they had no theory, only action. **Mussolini** boasted that his programme was simple: to govern Italy. The movement he founded in **Milan in 1919** changed its positions with ease. Yet behind the changing slogans there is a recognisable set of ideas.",
+    "Its **sources** lie in a revolt against the Enlightenment at the end of the nineteenth century. From **Nietzsche** it took, in a crude form, contempt for the herd and praise of will. **Sorel** taught that masses are moved by **myth** and violence. **Le Bon** described the psychology of crowds. **Social Darwinism** applied the struggle for survival to nations and races. **Pareto and Mosca** offered proof that elites always rule. The idealist philosopher **Giovanni Gentile** supplied the theory of a State in which the individual finds his true self. The essay **The Doctrine of Fascism**, published in **1932** under Mussolini's name, was largely his work. The **First World War** gave the model of comradeship, obedience and total mobilisation.",
+    "Its **features** can be summed up as follows. **Ultra-nationalism**: the nation is an organic body, sick and to be reborn. **Roger Griffin** calls this myth of rebirth **palingenetic** and sees in it the core of fascism. The **State** is total: everything in it, nothing outside it, nothing against it. The **leader** embodies the will of the people without election. **Elitism** goes with mass movement: people are to march and not to decide. **Violence** and war are healthy. Class conflict is replaced by the **corporate** State, in which employers and workers are joined under State control, in fact to the benefit of employers. **Enemies** hold it together: communists, liberals, foreigners, Jews.",
+    "**Nazism** shares this and makes **race** the centre. For Mussolini the State creates the nation. For Hitler the State is only a means to preserve the race. The result was the murder of six million Jews and of many others.",
+    "Is it an ideology, then? **Emilio Gentile** and Griffin answer yes. **Robert Paxton** thinks that it is better defined by what it **does** than by what it says. **Umberto Eco**, who grew up under it, gave a list of **fourteen** features in **1995**, among them the cult of tradition, action for action's sake, disagreement as treason, fear of difference, obsession with a plot, and an impoverished language. Not all need be present. One of them, he thought, is enough for fascism to gather around it.",
+    "The word should be used with care. Not every harsh government is fascist, and careless use weakens the warning. But the elements can appear again in new dress, and usually with a claim to be defending **the people**. The best protection lies in what fascism hated most: **free discussion, independent institutions, and the equal worth of every person**."
+   ],
+   "src": "Reference entries on fascism, The Doctrine of Fascism, Ur-Fascism and Roger Griffin"
   },
   {
    "h": "Gandhism as an ideology",
@@ -211,6 +284,22 @@
     "In India **Savitribai Phule** opened schools for girls in Pune, and **Tarabai Shinde's Stri Purush Tulana (1882)** and **Pandita Ramabai's** writings attacked Brahmanical patriarchy. The report **Towards Equality (1974)** exposed the decline in women's condition after independence and gave life to the modern movement. **Sharmila Rege** and other Dalit feminists showed how caste and gender work together. **Vandana Shiva's ecofeminism** links the domination of women with that of nature, though **Bina Agarwal** replies that material conditions, such as access to land, explain more than any natural bond.",
     "Some critics call feminism Western or anti-family. The record of Indian women answers the first charge. As for the second, feminists ask not for the end of the family but for **justice within it**. Low participation in paid work, violence at home and few seats in legislatures show that the work is unfinished. **bell hooks** gave the simplest definition of the aim: a movement to end sexism, and therefore a movement **for everybody**."
    ]
+  },
+  {
+   "h": "Schools of feminism in detail",
+   "q": "Compare liberal, Marxist, radical, socialist and intersectional feminism.",
+   "paras": [
+    "Feminists agree that women are subordinated and that this is wrong and can be changed. They disagree about the **cause**, and therefore about the cure.",
+    "**Liberal feminism** finds the cause in unequal laws, education and chances. **Mary Wollstonecraft** wrote in **1792** that women seem weak because they are taught to be weak. Reason has no sex. **J.S. Mill** asked for perfect equality in law. **Betty Friedan** spoke for educated housewives in the suburbs. The method is reform: votes, equal pay, shared parental leave. The criticism is that it takes the male career as its model and leaves housework to poorer women.",
+    "**Marxist feminism** follows **Engels**. The defeat of women came with private property, when men wished to pass wealth to their own heirs. Women's unpaid work feeds and brings up workers and so serves capital. In the 1970s a campaign demanded **wages for housework**, less to be paid than to make this work visible. The criticism is that women were subordinate before capitalism and remained so under socialism.",
+    "**Radical feminism** makes **patriarchy** the first and deepest form of power. **Kate Millett** traced it through literature and family. **Shulamith Firestone** saw its root in reproduction and hoped for technology. **Catharine MacKinnon** finds it in sexuality. Rape, harassment and pornography became political questions through this school. The criticism is that it speaks of men and women as fixed groups with one experience each.",
+    "**Socialist feminism** joins the two. In the **dual-systems** view of **Heidi Hartmann** capitalism and patriarchy are separate structures that support each other, sometimes in conflict. The family wage and the segregation of jobs show the partnership.",
+    "**Difference** or cultural feminism values what is called feminine, such as care and connection. **Postmodern** feminism, with **Judith Butler**, doubts that there is a stable category of woman at all.",
+    "**Intersectional** feminism starts from those at the crossing of several forms of power. The **Combahee River Collective** of black women wrote in 1977 that major systems of oppression are interlocking. **Kimberlé Crenshaw** gave the idea its name in **1989**. In India **Dalit feminists** had the same experience. **Sharmila Rege** argued that a feminism that does not see caste is incomplete, and **Gopal Guru** defended the right of Dalit women to talk differently.",
+    "**Ecofeminism** and **postcolonial** feminism complete the picture. **Chandra Talpade Mohanty** criticised Western writers for inventing one single, helpless Third World woman.",
+    "The schools are better seen as **lenses** than as armies. For a problem such as low female employment in India each shows something: law and safety, unpaid care, control of mobility, segregated jobs, caste and class. A policy that uses only one lens will miss **the women it cannot see**."
+   ],
+   "src": "Stanford Encyclopedia of Philosophy, entries on liberal feminism, feminist perspectives on class and work, and feminist political philosophy; Mill, The Subjection of Women"
   }
  ]
 }

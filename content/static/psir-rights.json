@@ -124,8 +124,22 @@
    "u": "https://plato.stanford.edu/entries/rights-human/"
   }
  ],
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "concepts": [
+  {
+   "h": "What is a right? Hohfeld, interests and choices",
+   "q": "Explain the structure and function of rights.",
+   "paras": [
+    "We say that a person has a right to vote, to silence, to a pension, to life. The same word covers very different things. The American jurist **Wesley Hohfeld** brought order into the matter early in the twentieth century. He distinguished four basic positions.",
+    "A **claim** means that someone else has a duty towards me. A worker has a claim to wages, and the employer a duty to pay. A **privilege** or liberty means that I have no duty not to act. I may pick up a shell on the beach, but no one is bound to help me find one. A **power** is the ability to change the legal position of oneself or others, as when one makes a will, sells land or, as a minister, issues an order. An **immunity** means that others lack the power to change my position. **Fundamental Rights** are in this sense immunities: Parliament cannot take them away by ordinary law.",
+    "Most real rights are **bundles** of these. Ownership includes a privilege to use, a claim that others keep off, a power to sell, and an immunity against seizure without law. The scheme prevents bad arguments. From the liberty to seek work it does not follow that anyone has a duty to give work.",
+    "What are rights **for**? Two theories compete. The **will** or choice theory, defended by **H.L.A. Hart**, says that a right gives its holder control over another's duty. He is a small-scale sovereign, who may demand performance or release from it. The theory explains the link between rights and **freedom**. But it seems to say that infants, or people in a coma, have no rights, and that a right one cannot give up, such as that against slavery, is not a right.",
+    "The **interest** theory, held by **Bentham** in one form and by **Joseph Raz** in another, says that a right exists when a person's **interest** is weighty enough to place others under a duty. It covers children and rights that cannot be waived. Its difficulty is that not every strong interest makes a right. I may have a great interest in your keeping a promise made to someone else, and yet I have no right to it.",
+    "Rights may also be sorted as **negative**, asking others only to refrain, and **positive**, asking for action. The contrast is weaker than it looks. The right to a fair trial or to vote costs a great deal of public money. **Henry Shue** noted that every right brings three duties: to avoid harming, to protect from others, and to aid.",
+    "Lastly, rights and **duties** are connected in more than one way. My right implies your duty. My own rights are safe only if I respect those of others. But it does not follow that a person who fails in his duties loses his basic rights. **Rights are not a reward for good behaviour.**"
+   ],
+   "src": "Stanford Encyclopedia of Philosophy, entry on rights"
+  },
   {
    "h": "Theory of natural rights",
    "q": "Critically examine the theory of natural rights.",
@@ -137,6 +151,34 @@
     "Yet the theory refused to die. The crimes of the Nazi State were often committed according to law, and they showed the danger of the view that rights are only what the State allows. The **Universal Declaration of 1948** revived the idea under the name of human rights. **H.L.A. Hart** argued that if there are any moral rights at all, there is at least one natural right, the **equal right of all to be free**. **John Finnis** rebuilt natural law on basic human goods, and **Nozick** built a theory of the State on it.",
     "Indian constitutional law shows its continuing life. In **Kesavananda Bharati** and **Maneka Gandhi** judges spoke of rights that a person does not owe to the State, and **Puttaswamy (2017)** described privacy as a natural right that the Constitution **recognises and does not create**. The theory is weak as history and uncertain in philosophy. As a **moral limit on power** it has no substitute."
    ]
+  },
+  {
+   "h": "Legal, historical, idealist and social-welfare theories",
+   "q": "Discuss the different theories of rights.",
+   "paras": [
+    "Where do rights come from? Apart from natural rights, which are treated separately, there are four classical answers.",
+    "The **legal theory** says that they come from the State. **Bentham** was its sharpest voice. A right is the child of law, and from imaginary laws come only imaginary rights. Talk of natural rights he called simple nonsense, and of natural and imprescriptible rights nonsense upon stilts. The merit of this view is **certainty**: a right has a source, a holder and a remedy. Its weakness appears under bad laws. If rights are only what the State gives, slaves under a slave law suffer no wrong. We need some standard by which law itself can be judged.",
+    "The **historical theory** looks to custom. **Edmund Burke** defended the rights of Englishmen against the rights of man. English liberties, he wrote, are **\"an entailed inheritance derived to us from our forefathers, and to be transmitted to our posterity\"**. Abstract rights ignore circumstances, which give **\"to every political principle its distinguishing color and discriminating effect\"**. Society is a partnership between the living, the dead and those yet to be born. This teaches caution and respect for what has grown. But custom has also carried sati, untouchability and serfdom. **Thomas Paine** replied that each generation is as free to act for itself as those before it, and that the vanity of governing beyond the grave is the most insolent of tyrannies.",
+    "The **idealist** or moral theory, of **T.H. Green** and later **Ernest Barker**, sees rights as conditions for the development of personality. A person needs certain freedoms to become a moral being, and society recognises them because it shares this good. Green says that **recognition** makes a right, and critics ask what happens when society refuses to recognise a just claim.",
+    "The **social-welfare** theory holds that rights are what serves the general good. **Harold Laski** joined it with the idealist view. In A Grammar of Politics he called rights those conditions of social life without which no man can seek to be himself at his best. They come before the State, which is to be judged by the rights it maintains. Work, a living wage, leisure, education and a share in the control of industry must therefore stand beside free speech.",
+    "Each theory holds a part of the truth. Law gives rights **force**, history gives them **roots**, morality gives them **reason**, and welfare gives them **purpose**. The Indian Constitution shows the combination. Part III gives legal force. The national movement gave roots, from the **Nehru Report** to **Karachi**. The Preamble gives reasons. Part IV states the social purpose. When the courts read **Article 21** as including livelihood, health and a clean environment, they moved from the first theory towards the last."
+   ],
+   "src": "Burke, Reflections on the Revolution in France; Stanford Encyclopedia of Philosophy, entries on Burke, Bentham and rights"
+  },
+  {
+   "h": "The critics of rights: conservative, utilitarian, Marxist, communitarian and feminist",
+   "q": "\"Rights-talk is the language of egoistic man.\" Examine the main critiques of rights.",
+   "paras": [
+    "Rights have become the common language of modern politics. For that very reason it is worth listening to those who distrust it.",
+    "The **conservative** objection, from **Burke** on, is that rights are too abstract. They dissolve the ties of family, faith and custom that make people decent, and invite each generation to tear down what it cannot build. The **utilitarian** objection is that they are too **rigid**. If a small invasion of a right prevents a great evil, why should the right prevail? Bentham feared that such talk would only stir up revolt.",
+    "The **Marxist** objection is that they are **one-sided**. In On the Jewish Question Marx wrote that none of the so-called rights of man goes beyond **egoistic man**, separated from the community. Freedom means the right to be left alone, property the right to enjoy one's wealth without regard for others. Behind equal rights stand unequal people. **Lenin** drew the conclusion that rights were a bourgeois form. The history of States that acted on it is the strongest argument against him.",
+    "The **communitarian** objection is that rights make for a **cold** society. **Mary Ann Glendon** described how every quarrel in America becomes a clash of absolute claims, with little talk of responsibility. **Alasdair MacIntyre** declared bluntly that belief in human rights is one with belief in witches and unicorns.",
+    "The **feminist** objection is that rights were made in the image of **men**, protecting the home from the law just where women needed law. Some writers add that rights language fits badly with relations of care. Others, like **Patricia Williams**, a black American jurist, answer from experience. For those who have been treated as property, to be given rights is not cold at all. It is to be seen as a person.",
+    "**Critical legal scholars** say that rights are **indeterminate**. Each side in a dispute can find one, and judges choose. And the search for remedies in courts takes energy from political struggle.",
+    "What can be said in reply? First, rights do not compel anyone to be selfish. They protect the weak and are used **together**, in unions, religions and movements. Second, the communities to which critics appeal have often been harsh to women and dissenters. Third, that rights conflict shows the need for judgment, not that they are worthless. **Upendra Baxi** speaks of **human wrongs**: the language of rights lives because the suffering it names is real.",
+    "The criticisms still teach something. Rights need **institutions**, resources and a public culture. They need **duties** in others. And they are not the whole of morality: generosity, forgiveness and civic friendship begin where rights end. A society that had only rights would be poor. A society without them would be **unsafe for all who are weak**."
+   ],
+   "src": "Burke, Reflections; Marx, On the Jewish Question; Stanford Encyclopedia of Philosophy, entries on rights and feminist political philosophy"
   },
   {
    "h": "Multicultural and group rights",
@@ -151,6 +193,20 @@
    ]
   },
   {
+   "h": "Three generations of human rights and their protection",
+   "q": "Trace the development of human rights through its three generations.",
+   "paras": [
+    "The **Universal Declaration of Human Rights** was adopted in Paris on **10 December 1948** by 48 votes to none, with **eight abstentions**. **Eleanor Roosevelt** chaired the drafting commission. **Hansa Mehta** of India objected to the words \"all men\", and the first article now says that **all human beings** are born free and equal in dignity and rights. It has thirty articles and was not a treaty. Its force was moral, yet hardly any document has shaped so many constitutions.",
+    "Two **Covenants** of **1966**, in force from 1976, turned it into law: one on civil and political, the other on economic, social and cultural rights. The division reflected the Cold War, the West pressing for the first and the socialist bloc for the second.",
+    "In the late 1970s the jurist **Karel Vasak** proposed the scheme of **three generations**, following the French words liberty, equality and fraternity. The **first** consists of civil and political rights: life, fair trial, speech, religion, the vote. They grew from the revolutions of the eighteenth century. The **second** covers work, social security, health, housing and education, won by labour movements and welfare States. The **third**, rights of **solidarity**, belongs to peoples as well as persons: self-determination, development, peace, a healthy environment, a share in the common heritage of mankind. It was carried mainly by the countries of the South. The United Nations declared the **right to development** in 1986 and recognised the right to a clean, healthy and sustainable environment in **2022**. Some speak now of a fourth generation for digital and genetic questions.",
+    "The scheme is helpful but can mislead. The generations did not replace each other. And the claim that only the first are real rights does not hold. The **Vienna Conference** of 1993 called all rights universal, indivisible, interdependent and interrelated. **Amartya Sen's** remark that famines do not occur in functioning democracies shows how freedom of the press protects the right to food.",
+    "**Protection** works at several levels. The UN has the **Human Rights Council**, with its universal periodic review, and committees that watch over treaties. There are regional courts in Europe, the Americas and Africa, but none for Asia. The **International Criminal Court** tries persons for the gravest crimes. Most important of all are **national** courts and commissions.",
+    "The weaknesses are known: selectivity, States that judge their own friends, and the absence of force. **Samuel Moyn** argues that human rights became dominant only in the 1970s, when other utopias had failed, and that they say too little about inequality.",
+    "**India** took part in drafting the Declaration, ratified both Covenants in 1979 with some reservations, and has a **National Human Rights Commission** under the Act of 1993. It has signed but not ratified the convention against **torture**. The Supreme Court often uses international law to interpret Fundamental Rights, as in Vishaka and Puttaswamy."
+   ],
+   "src": "Reference entries on the Universal Declaration and on the three generations of human rights; Stanford Encyclopedia of Philosophy, entry on human rights"
+  },
+  {
    "h": "Human rights: universalism and cultural relativism",
    "q": "\"Human rights are universal in claim but contested in practice.\" Discuss.",
    "paras": [
@@ -161,6 +217,20 @@
     "A middle position is the most useful. **Donnelly** calls it **relative universality**: the core is common, while form and application can vary. **Abdullahi An-Na'im** seeks legitimacy for rights through dialogue inside each tradition. **Upendra Baxi**, in **The Future of Human Rights**, reminds us that the true authors of human rights are **suffering people and their movements**, not only diplomats.",
     "Practice remains the weak point. Powerful States apply standards selectively. Social and economic rights are treated as second class. **Hannah Arendt's** warning about the stateless is confirmed by the condition of refugees. In India the National Human Rights Commission has moral authority but only recommendatory power. New threats from surveillance, artificial intelligence and climate change call for new duties on companies as well as States. The idea is universal because **vulnerability is universal**. Its practice will be so only when the strong accept the rules that they recommend to the weak."
    ]
+  },
+  {
+   "h": "Rights in conflict: trumps, limits and duties",
+   "q": "\"Rights are trumps.\" Can rights ever be limited?",
+   "paras": [
+    "If rights matter, they must be able to stop other considerations. **Ronald Dworkin** put it in a word that has become famous: rights are **trumps**. In a card game a trump beats a higher card of another suit. In politics a right beats the ordinary reason that some measure would make most people a little better off. If a government may silence a speaker whenever the majority is annoyed, there is no right to speak.",
+    "**Nozick** went further and saw rights as **side constraints** that may not be violated even to prevent more violations. Most writers find this too strict. If torture of one could save a city, or the breaking of a door save a life, can the answer always be no? Even Nozick left open the case of catastrophe.",
+    "The problem is sharper when **right meets right**: free speech and dignity, religion and gender equality, privacy and the freedom of the press. Some, like Hillel Steiner, hold that properly defined rights cannot conflict. Most think that they do, and that judges must **weigh** them.",
+    "The method now used in much of the world is **proportionality**. A restriction must have a basis in **law**, serve a **legitimate aim**, be **suitable** to it, be **necessary** so that no milder means would do, and keep a fair **balance**. The Supreme Court accepted this test for privacy in **Puttaswamy (2017)** and used it on the Aadhaar scheme and on electoral bonds.",
+    "The Indian Constitution builds limits into the text. **Article 19** guarantees six freedoms and lists the grounds on which they may be restricted, such as the security of the State, public order, decency, defamation and incitement to an offence. Only **reasonable** restrictions are allowed, and courts decide what is reasonable. Some rights are stronger: **Articles 20 and 21** cannot be suspended even in an emergency. The danger is that words like public order may be stretched. The proper question is whether the restriction is the **exception** or has become the rule.",
+    "And **duties**? **Gandhi** wrote, when asked about a charter of human rights, that he had learned from his mother that all rights to be deserved and preserved come from duty well done. **Article 51A**, added in 1976, lists the duties of citizens. They are not enforceable by themselves, though courts use them in interpretation, above all for the environment. Two misuses should be avoided. One is to treat duty as a **condition** for basic rights. The other is to forget that the first bearers of duty are **States and the powerful**.",
+    "A mature theory of rights thus avoids two extremes. If every interest is called a right, the word loses its force. If rights are too easily balanced away, it loses its point. The skill of constitutional government lies in keeping them **few enough to be strong and strong enough to matter**."
+   ],
+   "src": "Stanford Encyclopedia of Philosophy, entry on rights; Constitution of India, Articles 19, 21 and 51A"
   }
  ]
 }

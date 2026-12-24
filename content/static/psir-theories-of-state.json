@@ -127,8 +127,37 @@
    "u": ""
   }
  ],
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "concepts": [
+  {
+   "h": "The State and sovereignty",
+   "q": "Explain the concept of sovereignty and the challenges to it.",
+   "paras": [
+    "The State is so familiar that it seems to have existed always. In fact, for most of history people lived under tribes, cities, empires and feudal lords. The modern State has four marks: a **population**, a defined **territory**, a **government**, and **sovereignty**. **Max Weber** adds the means peculiar to it, the monopoly of legitimate physical force. State is not the same as **government**, which is its agent and changes, nor as **nation**, a people with a feeling of belonging together, nor as **society**, the whole web of human relations.",
+    "**Sovereignty** is its defining quality. The Stanford Encyclopedia gives the core meaning as **\"supreme authority within a territory\"**. Each word counts. It is **authority**, a right to command and not mere power. It is **supreme**, with nothing above it. And it is **territorial**: it covers people by where they live and not by who they are.",
+    "The idea grew with the thing. **Jean Bodin**, writing in France during the wars of religion in **1576**, defined it as absolute and perpetual power, whose first mark is the making of laws for all without their consent. He still held it bound by divine and natural law. **Hobbes** removed this limit in practice. **Rousseau** moved it to the people, as the general will, which cannot be divided or represented. **John Austin** gave the lawyer's version in the nineteenth century: the sovereign is a determinate human superior whom the bulk of society habitually obeys and who obeys no one. The Peace of **Westphalia of 1648** is usually named as the beginning of the system of sovereign States, though it was the result of a long development.",
+    "Two sides must be kept apart. **Internal** sovereignty is supremacy at home. **External** sovereignty is independence from others. And **legal** sovereignty, for example of a parliament, differs from **political** sovereignty, the people who stand behind it.",
+    "Austin's theory met many objections. **Henry Maine** pointed to custom in the East: even a ruler like Ranjit Singh never made a law in Austin's sense. In federations it is hard to name the one superior. **Pluralists** such as Laski said that it would be a benefit to political science if the whole concept were given up.",
+    "After **1945** limits grew from another side. Human rights law, the United Nations, European integration and the principle of the **Responsibility to Protect (2001)** all say that a State's treatment of its people is not its own affair alone. Markets, climate and digital companies cross every border.",
+    "Is sovereignty dying? New States still desire it more than anything else, and in the pandemic it was States that closed borders and bought vaccines. It is better to say that it has become **conditional and shared**. In India it rests with the people by the words of the Preamble, is divided in its exercise between Union and States, and is limited by a Constitution that no organ may destroy."
+   ],
+   "src": "Stanford Encyclopedia of Philosophy, entry on sovereignty; Hobbes, Leviathan; reference entry on the Westphalian system"
+  },
+  {
+   "h": "Political obligation: why should we obey the State?",
+   "q": "Critically examine the main theories of political obligation.",
+   "paras": [
+    "To say that a State has authority is to say that its citizens have a duty to obey. But why? A robber too gives orders backed by force. What is the difference between being **obliged** by threat and having an **obligation**?",
+    "**Consent** is the classic answer. **Socrates**, in Plato's Crito, says that by staying in Athens he has agreed to its laws. **Locke** built government on consent, and extended it to **tacit** consent given by living in a country or using its roads. **David Hume** made the famous reply: can we say that a poor peasant, who knows no foreign language, has a free choice to leave? It is as if a man on board a ship consented to the captain because he did not jump into the sea.",
+    "**Fair play** is a second answer, given by **H.L.A. Hart** and Rawls. When many people restrict their freedom in a common enterprise, those who benefit owe the same restraint. We should not be free riders. **Nozick** objected that benefits thrust upon me create no debt. If my neighbours set up a public address system to entertain the street, I am not bound to take my turn.",
+    "**Gratitude** compares the State to a parent. But one can be grateful in other ways than by obeying. **Natural duty**, in Rawls's later view, says that everyone has a duty to support just institutions that apply to him. The difficulty is to explain why I owe this duty to **my** State and not to every just State. **Membership** theories, for example of **Ronald Dworkin**, answer that political community, like family or friendship, brings duties we did not choose.",
+    "**Philosophical anarchism** says that all these fail. **Robert Paul Wolff** held that a person has a duty to decide for himself, and that this cannot be joined with obeying commands simply because they are commands. **A. John Simmons** reaches a similar result by criticism of each argument. They do not call for disorder: there may be good reasons to keep most laws, since they forbid what is wrong anyway. But there is no general duty.",
+    "**Joseph Raz** offers a middle path. Authority is justified when, by following it, I act better on the reasons I already have than by my own judgment, as with a doctor or traffic rules. It is therefore a matter of **degree and field**.",
+    "And when law is unjust? **Civil disobedience** breaks a law openly, without violence and in acceptance of the penalty, to appeal to the conscience of the majority. **Thoreau, Gandhi and Martin Luther King** gave it its practice, and Rawls a theory for nearly just societies. Ambedkar warned in 1949 that it should have no place where constitutional methods are open.",
+    "A reasonable conclusion is that obligation is real but **conditional**. It is strongest where laws are made by fair procedure, protect basic rights and leave room for dissent. It weakens as these are lost. The duty to obey and the right to resist grow from **the same root**."
+   ],
+   "src": "Stanford Encyclopedia of Philosophy, entries on political obligation, authority and civil disobedience"
+  },
   {
    "h": "Liberal theory of the State",
    "q": "Discuss the evolution of the liberal theory of the State from the night-watchman State to the welfare State.",
@@ -140,6 +169,21 @@
     "Even so, the liberal theory has given modern politics its working language: constitution, rights, rule of law, independent courts and regular elections. Its strongest side is that it **expects power to be misused** and plans for it.",
     "The Indian Constitution shows the theory in an adapted form. **Part III** reflects classical liberal rights, while **Part IV** and the abolition of untouchability ask the State to change society. Rajeev Bhargava and others have noted that Indian liberalism had to deal with community and hierarchy, not only with the individual. The present debate on data collection, preventive detention and free speech shows that the liberal question has lost none of its force: **who guards the citizen from the guardian?**"
    ]
+  },
+  {
+   "h": "The welfare State: growth, crisis and defence",
+   "q": "Trace the evolution of the welfare State and the debate about its future.",
+   "paras": [
+    "In the nineteenth century the ideal of liberals was a **night-watchman** State, which protected against violence, theft and fraud and enforced contracts. A hundred years later the same countries ran schools, hospitals and pensions. How did this change come about?",
+    "Several forces worked together. **Industrial life** brought risks that no family could meet alone. **Workers** won the vote and formed parties. Rulers wished to prevent revolution: **Bismarck** introduced sickness and old-age insurance in Germany in the 1880s partly to weaken the socialists. **New liberals** such as **T.H. Green** argued that freedom is the power to do something worth doing, and that the State should remove hindrances to it. The **Depression** destroyed faith in self-correcting markets, and **Keynes** showed how public spending could keep employment high.",
+    "The turning point in Britain was the **Beveridge Report** of November **1942**. It named five giants on the road of reconstruction: **\"Want, Disease, Ignorance, Squalor and Idleness\"**. After the war came national insurance and a free health service.",
+    "**T.H. Marshall** supplied the theory. In **Citizenship and Social Class** he said that citizenship had grown in three steps: **civil** rights in the eighteenth century, **political** rights in the nineteenth, and **social** rights in the twentieth. Social rights give everyone a share in the common standard of civilised life. They do not abolish class, but they lessen its power over a person's status.",
+    "From the 1970s the consensus broke. Prices and unemployment rose together. The **new right** said that welfare destroys effort, creates dependence, and feeds a self-serving bureaucracy. **Nozick** called taxation of earnings on a par with forced labour. The **left** had its own criticism: welfare serves capital by keeping workers fit and quiet, and **Claus Offe** noted the contradiction that capitalism cannot live with the welfare State and cannot live without it. **Feminists** showed that many systems took for granted a male earner and a wife at home.",
+    "**Gosta Esping-Andersen** made clear that there is not one welfare State but several: a **liberal** type with small means-tested help, a **conservative** type tied to occupation and family, and a **social democratic** type with equal services for all.",
+    "**India** took a path of its own. The Directive Principles in **Articles 38, 39, 41 and 47** describe a welfare State, but Article 37 makes them non-justiciable. For decades the State planned industry more than it provided health and schools. Rights to work, education and food came after 2000, and later direct transfers. **Universal** or **targeted** help, services or cash, right or gift: these are today's questions.",
+    "The core of the defence is not charity. A person who is hungry, ill or illiterate cannot use his liberties. **Welfare is what makes equal citizenship real.**"
+   ],
+   "src": "Reference entry on the Beveridge Report; Stanford Encyclopedia of Philosophy, entries on citizenship and libertarianism"
   },
   {
    "h": "Neo-liberal theory of the State",
@@ -202,6 +246,20 @@
     "Indian feminism shows this double experience. The movement after the **Mathura case** led to changes in the law on rape in 1983. The **Vishaka guidelines (1997)** and the Act of 2013 dealt with harassment at work, and the **Protection of Women from Domestic Violence Act, 2005** opened the home to law. Reservation for women in panchayats since 1993 has brought over a million women into office. Yet **Nivedita Menon** warns against placing all hope in law, for legal language can fix women in the role of victims. **Flavia Agnes** has shown how the debate on personal law can be used for other political ends. The refusal so far to criminalise marital rape reveals how far the State still protects the family as a private sphere.",
     "The most balanced position is that of **critical engagement**. The State is neither a simple friend nor an enemy. It is a **field of struggle**. Women gain most when an independent movement outside presses for change, and women in office carry it through from within."
    ]
+  },
+  {
+   "h": "The State in the age of globalisation",
+   "q": "\"The State is in retreat.\" Critically examine.",
+   "paras": [
+    "In the 1990s it became common to say that the nation-state was finished. **Kenichi Ohmae** wrote of a borderless world, and **Susan Strange** of the **retreat of the State**. Money moved across the globe in seconds, companies were richer than many countries, and governments of left and right followed the same policies to please investors.",
+    "Three positions formed in the debate. **David Held** and his colleagues named them. The **hyperglobalists** believe that markets have replaced States as the main power. The **sceptics**, such as **Paul Hirst and Grahame Thompson**, answer that trade and investment were almost as international before 1914, that most companies have a home base, and that States made globalisation by their own decisions. The **transformationalists** hold a middle view. The State is not disappearing but **changing its form**. Power is shared among local, national, regional and global levels.",
+    "What has really changed? First, **policy space** is narrower. A country that taxes capital heavily or runs large deficits may be punished by markets. Second, there is **governance without government**: rules on trade, banking, the internet and disease come from bodies such as the WTO, networks of regulators and private standard-setters. Third, **problems have outgrown borders**. No State can deal alone with climate, pandemics or terrorism. Fourth, **digital platforms** hold data on more people than any State rules, and decide what may be said to them.",
+    "Yet the State has shown great strength. In **2008** only governments could rescue the banks. During the **pandemic** they closed whole societies. **Dani Rodrik** points out that countries with open economies often have larger governments, because people demand protection from outside shocks. He also states a **trilemma**: deep economic integration, national sovereignty and democratic politics cannot all be had in full. One must give way.",
+    "There are losses in **democracy**. If important decisions move to markets, courts and experts abroad, elections change persons but not policy. This is one source of today's **populist** anger. Some answer with global democracy: Held proposed a **cosmopolitan** order with stronger world institutions. Others, such as **Michael Sandel**, want to rebuild community and civic power at home.",
+    "For **developing countries** the question looks different. Many never had full control over their territory or their economy. The danger is less the end of the State than a **weak State** facing strong companies and stronger States. Industrial policy in East Asia shows that openness worked best where the State was capable.",
+    "India's experience confirms this. Since 1991 the State has left many industries but built **digital public infrastructure**, regulators and welfare systems. It negotiates over data, trade and climate with new weight. The conclusion may be that the State is not in retreat but on **new ground**. What matters is its **capacity**, and to whom it answers."
+   ],
+   "src": "Stanford Encyclopedia of Philosophy, entries on sovereignty and global justice"
   }
  ]
 }

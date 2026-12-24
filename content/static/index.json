@@ -352,8 +352,13 @@
   "title": "Political theory: meaning and approaches",
   "summary": "Normative and empirical theory, the decline debate, and seven approaches compared.",
   "concepts": [
-   "Decline and resurgence of political theory",
-   "Behaviouralism and post-behaviouralism"
+   "Meaning, nature and uses of political theory",
+   "The normative and philosophical approaches",
+   "Historical, legal and institutional approaches",
+   "Behaviouralism and post-behaviouralism",
+   "Systems theory, functionalism and rational choice",
+   "Marxist, feminist and postcolonial approaches",
+   "Decline and resurgence of political theory"
   ]
  },
  {
@@ -365,12 +370,16 @@
   "title": "Theories of the State",
   "summary": "Liberal, neo-liberal, Marxist, pluralist, post-colonial and feminist theories, applied to India.",
   "concepts": [
+   "The State and sovereignty",
+   "Political obligation: why should we obey the State?",
    "Liberal theory of the State",
+   "The welfare State: growth, crisis and defence",
    "Neo-liberal theory of the State",
    "Marxist theory of the State",
    "Pluralist theory of the State",
    "Post-colonial theory of the State",
-   "Feminist theory of the State"
+   "Feminist theory of the State",
+   "The State in the age of globalisation"
   ]
  },
  {
@@ -382,10 +391,15 @@
   "title": "Justice: Rawls and his critics",
   "summary": "The original position, two principles, and the libertarian, communitarian, feminist and capability replies.",
   "concepts": [
+   "The idea and types of justice",
    "Rawls's theory of justice as fairness",
+   "The original position and the two principles in detail",
+   "Political liberalism and global justice",
    "The communitarian critique of Rawls",
    "Nozick's entitlement theory",
-   "Sen's idea of justice and the capability approach"
+   "Sen's idea of justice and the capability approach",
+   "Gender, family and justice",
+   "Social justice in India"
   ]
  },
  {
@@ -397,8 +411,12 @@
   "title": "Equality: meanings, liberty and affirmative action",
   "summary": "Formal and substantive equality, equality of what, and reservation in law and theory.",
   "concepts": [
-   "Equality and liberty",
+   "Dimensions of equality: from formal to substantive",
+   "Equality of opportunity and its critics",
    "Equality of what: welfare, resources and capabilities",
+   "Priority, sufficiency and the levelling-down objection",
+   "Relational and complex equality",
+   "Equality and liberty",
    "Affirmative action"
   ]
  },
@@ -411,9 +429,14 @@
   "title": "Rights: theories, kinds and human rights",
   "summary": "Hohfeld, natural and legal rights, three generations, and the relativism debate.",
   "concepts": [
+   "What is a right? Hohfeld, interests and choices",
    "Theory of natural rights",
+   "Legal, historical, idealist and social-welfare theories",
+   "The critics of rights: conservative, utilitarian, Marxist, communitarian and feminist",
    "Multicultural and group rights",
-   "Human rights: universalism and cultural relativism"
+   "Three generations of human rights and their protection",
+   "Human rights: universalism and cultural relativism",
+   "Rights in conflict: trumps, limits and duties"
   ]
  },
  {
@@ -425,9 +448,14 @@
   "title": "Democracy: theories and models",
   "summary": "Classical and contemporary theories; representative, participatory and deliberative models; and democratic decline.",
   "concepts": [
+   "From Athens to mass democracy: the evolution of an idea",
+   "Why democracy? Intrinsic and instrumental justifications",
    "Representative democracy and elite theory",
+   "Elite, pluralist and polyarchal theories",
    "Participatory democracy",
-   "Deliberative democracy"
+   "Deliberative democracy",
+   "Majority rule, minorities and constitutional limits",
+   "Democracy under strain: populism, inequality and backsliding"
   ]
  },
  {
@@ -439,9 +467,13 @@
   "title": "Power, hegemony, ideology and legitimacy",
   "summary": "From Weber and Lukes to Foucault and Beetham, and how consent is made.",
   "concepts": [
+   "Power, authority, influence and force: clearing the concepts",
    "Three dimensions of power and Foucault",
-   "Ideology and the end of ideology debate",
-   "Legitimacy and legitimation crisis"
+   "Foucault: discipline, biopower and governmentality",
+   "Weber's three types of authority",
+   "Legitimacy and legitimation crisis",
+   "Feminist and postcolonial views of power and hegemony",
+   "Ideology and the end of ideology debate"
   ]
  },
  {
@@ -453,12 +485,18 @@
   "title": "Political ideologies",
   "summary": "Liberalism, Socialism, Marxism, Fascism, Gandhism and Feminism, compared and criticised.",
   "concepts": [
+   "What is an ideology?",
    "Liberalism",
+   "Varieties of liberalism and the debate on liberty",
    "Socialism",
+   "Varieties of socialism",
    "Marxism after Marx: neo-Marxism and critical theory",
+   "Critical theory from Horkheimer to Habermas",
    "Fascism",
+   "The sources and structure of fascist ideology",
    "Gandhism as an ideology",
-   "Feminism"
+   "Feminism",
+   "Schools of feminism in detail"
   ]
  },
  {

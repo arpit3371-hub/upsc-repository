@@ -109,8 +109,36 @@
    "u": ""
   }
  ],
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "concepts": [
+  {
+   "h": "From Athens to mass democracy: the evolution of an idea",
+   "q": "Trace the evolution of the idea of democracy.",
+   "paras": [
+    "For most of its history democracy was a word of abuse. Plato and Aristotle classed it among bad governments, and as late as the eighteenth century educated people used it for mob rule. How did it become the name that almost every State claims?",
+    "**Athens** in the fifth century BC is the first chapter. Citizens met in the Assembly on a hill and voted on war, law and money. Most offices were filled by **lot**, since election was thought to favour the rich and well known. Juries of hundreds judged without professional lawyers. **Pericles** praised a constitution in which power is in the hands not of a few but of the whole people. But women, slaves and foreigners, by far the greater number, stood outside.",
+    "**Rome** gave another idea, the **republic**, public affairs under law with mixed powers. The Italian cities, and later Machiavelli, kept it alive. In England the struggle of Parliament with the Crown produced the principle of **consent** and, in the Levellers of the 1640s, a first demand for a wide vote.",
+    "The modern form was born from joining two things that the ancients had kept apart: popular power and **representation**. **James Madison** preferred a representative republic to pure democracy, because it could cover a large country and control factions. The French Revolution added the sovereignty of the **nation** and the rights of man. **Rousseau** remained the great critic, for whom a will cannot be represented.",
+    "**Alexis de Tocqueville**, who visited America in 1831, saw that democracy is a **state of society** before it is a form of government. Its essence is equality of condition, and it advances everywhere. He admired township meetings and **associations**, and feared two dangers: the tyranny of the majority over thought, and a new mild despotism, **\"an immense and tutelary power\"** that watches over people and keeps them **\"in perpetual childhood\"**.",
+    "The vote widened slowly. Property tests fell in the nineteenth century. Women won the vote in New Zealand in **1893** and in France only in 1944. In the United States black citizens could vote in fact only after **1965**. **India** made the leap at once, in 1950, for a population of whom most could not read.",
+    "**Samuel Huntington** described three **waves** of democratisation: the first from 1828, the second after 1945, the third from 1974 in Portugal through Latin America and Eastern Europe. Each was followed by a reverse wave, and many scholars believe that we are living in one now.",
+    "The story has two lessons. Democracy grew by the struggle of the **excluded** and not by the gift of rulers. And it has always meant more than voting: **equality, participation, law and the freedom to disagree**."
+   ],
+   "src": "Stanford Encyclopedia of Philosophy, entry on democracy; Aristotle, Politics; Tocqueville, Democracy in America"
+  },
+  {
+   "h": "Why democracy? Intrinsic and instrumental justifications",
+   "q": "How is democracy justified? Is it valuable in itself or for its results?",
+   "paras": [
+    "That a thing is popular does not show that it is good. Two kinds of argument are offered for democracy.",
+    "**Instrumental** arguments point to its results. The first is **protection**. **Bentham** and James Mill held that rulers follow their own interest, and that only the vote can make them serve ours. **Sen's** observation that no major famine has occurred in a functioning democracy with a free press is the most powerful modern case. The second is **better decisions**. **Condorcet** proved in the eighteenth century that if each voter is a little more likely to be right than wrong, and all judge independently, then a large majority is almost certain to be right. **Hélène Landemore** adds that a group of diverse people often solves problems better than a group of similar experts. The third is **character**. **J.S. Mill** thought that taking part in public affairs makes people active, informed and concerned for others. The fourth is **peace**. Democracies change governments without blood and seldom fight one another.",
+    "**Intrinsic** arguments say that democracy is right even if another system would sometimes do better. It treats people as **equals**. Where we disagree about what is just, **Thomas Christiano** argues, giving each an equal say is the only way to show equal respect publicly. It realises **liberty**, since we live under laws we had a part in making. And it gives public **justification**: laws must be defended before those who must obey them.",
+    "The critics are as old as **Plato**. Would you choose a ship's captain by vote? **Anthony Downs** gave the point a modern form. Since one vote hardly counts, it is rational to remain **ignorant**. **Jason Brennan** therefore proposes **epistocracy**, more power for the informed, by a test or by extra votes. **Joseph Schumpeter** thought that the ordinary citizen drops to a lower level of mental performance as soon as he enters politics.",
+    "The replies are strong. Who writes the test? Every past test of fitness has been used against the poor, women or a race. Knowledge of facts is not knowledge of **where the shoe pinches**. Experts have interests of their own and make large mistakes. **David Estlund** puts it neatly: you may be right, but **who made you boss**?",
+    "Both kinds of argument are needed. Results alone would leave us defenceless if some autocracy grew faster for twenty years. Principle alone would ask people to accept misery with a ballot paper. The Indian voter seems to understand this. Surveys of **Lokniti** have for decades found that the **poor** in India value and use the vote more than the well-off, because it is the one day on which they count the same."
+   ],
+   "src": "Stanford Encyclopedia of Philosophy, entry on democracy; Mill, Considerations on Representative Government"
+  },
   {
    "h": "Representative democracy and elite theory",
    "q": "Critically examine Schumpeter's elitist theory of democracy.",
@@ -123,6 +151,20 @@
     "The criticism is that it **lowers the ideal to fit the facts**. **Carole Pateman** says that apathy is a result of a system that gives people little to decide. **C.B. Macpherson** calls it an **equilibrium model** that treats citizens as consumers in a political market, where demand is unequal because money is unequal. **Peter Bachrach** objects that it removes the **moral purpose** of democracy, the growth of persons. It also gives no reason why anyone should vote, apart from fear of something worse.",
     "India confirms and corrects Schumpeter. Elections are fiercely contested and governments are often removed, which shows competition at work. Dynastic leadership, rising wealth of candidates and weak inner-party democracy show elite control. Yet **the poor often vote in larger numbers than the rich**, and the rise of Dalit and backward caste parties proves that voting can change who the elite are. **Hanna Pitkin** offers a better standard: representation means **\"acting in the interest of the represented, in a manner responsive to them\"**. By that measure elections are necessary but not enough."
    ]
+  },
+  {
+   "h": "Elite, pluralist and polyarchal theories",
+   "q": "\"Who says organization, says oligarchy.\" Is democracy only the rule of elites?",
+   "paras": [
+    "Around 1900 three writers in Italy looked at democracies with cold eyes and saw everywhere the **rule of the few**.",
+    "**Gaetano Mosca** said that in all societies two classes appear, one that rules and one that is ruled. The ruling class wins because it is a small **organised** minority facing an unorganised majority. It justifies itself by a **political formula**, such as divine right or the will of the people. **Vilfredo Pareto** explained the rise and fall of rulers by qualities of character. Borrowing from Machiavelli, he spoke of **lions**, who rule by force, and **foxes**, who rule by cunning. When an elite grows weak and does not take in new blood, it is replaced. History is a graveyard of aristocracies, a **circulation of elites**.",
+    "**Robert Michels** gave the most disturbing proof, because he studied his own side. The German Social Democrats preached equality, yet their party was run by a small group of officials. Every large organisation needs specialists, full-time leaders and discipline. Leaders gain knowledge, control of funds and of the press, and the mass is grateful and passive. **\"Who says organization, says oligarchy.\"** This is the **iron law of oligarchy** of **1911**.",
+    "**Schumpeter** accepted the fact and built it into democracy. Elites **compete** for votes, and that is all that democracy can mean. **C. Wright Mills** used the idea critically. In America of the 1950s he found one power elite of business, military and political chiefs who move easily between top posts.",
+    "**Robert Dahl** denied that there is a single elite. His study of New Haven showed different groups winning on different issues. Real systems he called **polyarchies**. In **Polyarchy (1971)** he measured them along two lines: **contestation**, how freely opposition can act, and **inclusiveness**, how many may take part. Elected officials, free and fair elections, an inclusive vote, the right to run for office, free expression, alternative information and freedom of association are its institutions. Democracy itself remained for him an ideal that no country has reached. In his later work he worried that **economic inequality** and the power of corporations were eating into political equality.",
+    "How good is the elite theory? It explains parties run by families, and movements that become machines. It punctures fine words. But it turns a **tendency** into a law. Parties differ greatly in inner democracy. Rules on terms, primaries, open accounts and women's quotas change who leads. And it matters very much whether elites can be **dismissed**.",
+    "**India** offers evidence for both sides. Power has moved from upper-caste professionals to farmers and backward castes, a true circulation. At the same time most parties are controlled by a leader or family, tickets depend on money, and inner elections are a formality. The question for reform is not how to abolish leadership but how to make it **open, temporary and answerable**."
+   ],
+   "src": "Reference entries on Robert Michels and on polyarchy; Stanford Encyclopedia of Philosophy, entry on democracy"
   },
   {
    "h": "Participatory democracy",
@@ -148,6 +190,36 @@
     "In India **Amartya Sen's The Argumentative Indian** finds a long tradition of public reasoning, from Buddhist councils to Akbar's debates. The **Constituent Assembly** is the finest example, for it discussed the Constitution for nearly three years and tried to decide by agreement. Village-level research by **Vijayendra Rao** and **Paromita Sanyal** shows that gram sabhas let poor citizens question officials in public, even across lines of caste. Against this stand shrinking days of legislative sitting, fewer Bills sent to committees, television shouting and online abuse. The pre-legislative consultation policy of 2014 is often ignored.",
     "Deliberation is best seen as a **supplement to voting and not a substitute**. It cannot promise agreement. It can ensure that power has to **explain itself**."
    ]
+  },
+  {
+   "h": "Majority rule, minorities and constitutional limits",
+   "q": "\"Democracy is not the same as majority rule.\" Discuss.",
+   "paras": [
+    "When people disagree and must act together, some rule is needed. The rule that the **greater number** decides treats all votes alike, and by it fewer people are overruled than by any other. But does the majority have a right to everything?",
+    "**Tocqueville** gave the classic warning. If one man with absolute power may misuse it, why not a majority? He feared less the violence of law than the pressure of **opinion**, which leaves the body free and goes straight to the soul. **Madison** saw the same danger in faction. Three kinds of harm may be separated. The majority may **invade rights**. It may simply **ignore** the interests of a group. And there may be a **persistent minority**, a group that is always on the losing side, for whom equal votes bring no share in power.",
+    "The first answer is **constitutionalism**. Some matters are taken out of the reach of ordinary majorities by a written constitution, a bill of rights and judicial review. **Jon Elster** compared this to **Ulysses**, who had himself bound to the mast before the sirens sang. A people at a calm moment ties its own hands for moments of passion.",
+    "**Jeremy Waldron** objects. We do not agree about rights either. If nine judges decide by five to four, that too is majority rule, only among very few people whom no one elected. In a society with a working legislature and a general respect for rights, he says, it is insulting to remove such questions from the citizens. **Ronald Dworkin** answers that rights are conditions of democracy, and to protect them is not to limit it. **John Hart Ely** takes a middle view: courts should mainly keep the **process** open and guard minorities who are shut out.",
+    "The second answer is **power-sharing**. **Arend Lijphart** described **consociational** democracy for divided societies: grand coalitions, a mutual veto, proportional shares of posts and autonomy for each group. He later argued that India had long worked in this way through its broad Congress party, federalism and linguistic States. Critics fear that it freezes identities and strengthens community leaders.",
+    "A third answer is **proportional representation**, which lets minorities win seats, and a fourth is **deliberation**, which asks majorities to give reasons.",
+    "**India** uses several devices: fundamental rights, judicial review and the basic structure, federal autonomy, reserved seats, and cultural rights in **Articles 29 and 30**. Ambedkar told the Assembly that to diehards who have developed a kind of fanaticism against minority protection he would say that minorities are an explosive force, and that it is for the majority to realise its duty not to discriminate against them.",
+    "The conclusion is not that majorities should not rule. They must, or minorities will. It is that majority rule is legitimate only when today's minority may become **tomorrow's majority**, and when no one has to fear for his basic standing in the meantime."
+   ],
+   "src": "Tocqueville, Democracy in America; Stanford Encyclopedia of Philosophy, entries on democracy and constitutionalism"
+  },
+  {
+   "h": "Democracy under strain: populism, inequality and backsliding",
+   "q": "\"Democracies now die slowly and by legal means.\" Examine the challenges before democracy today.",
+   "paras": [
+    "In 1989 it seemed that liberal democracy had no rival left. A generation later the mood has changed. According to the **V-Dem** report of 2026 there were **92 autocracies and 87 democracies** at the end of 2025, and about three quarters of humanity lived in autocracies.",
+    "The manner of decline is new. Tanks in the street are rare. **Steven Levitsky and Daniel Ziblatt** describe how elected leaders themselves weaken democracy **\"slowly, in barely visible steps\"**. **Nancy Bermeo** calls it **executive aggrandisement**. Courts are filled with friends, election bodies are captured, the press is bought or sued, and investigators look only at opponents. Each step is legal, and there is no single moment at which the alarm rings. Two unwritten rules are lost first: **mutual toleration**, seeing opponents as legitimate, and **forbearance**, not using every legal power to the limit.",
+    "**Populism** is often the vehicle. **Cas Mudde** defines it as a thin ideology that divides society into a pure people and a corrupt elite and says that politics should express the general will. **Jan-Werner Müller** finds its danger in the claim that **only we** represent the true people. Then opponents are not wrong but illegitimate. **Ernesto Laclau** saw a better side: populism may bring excluded demands into politics. It is well to ask in each case whether it widens the people or narrows it.",
+    "Why now? **Economic** explanations point to stagnant wages, insecure work and great fortunes that buy influence. **Cultural** ones point to migration and changing values, and the feeling of having lost one's country. **Technology** adds false news, closed groups and artificial images and voices. **Institutions** play a part: when important decisions seem to be made by distant experts and markets, voters take revenge on the whole system.",
+    "Other challenges are quieter. The young join parties less. Problems such as climate need long time, while elections are short. Emergency powers taken for terrorism or disease are seldom fully returned.",
+    "What helps? Studies of recovery, as in Poland or Brazil, name united oppositions, independent courts, professional civil servants, a free press and citizens ready to act. Reforms include transparent funding, media education, citizens' assemblies, and above all policies that reduce **insecurity**.",
+    "**India** is part of this debate. Its record of peaceful change, high turnout and strong opposition governments in the States shows resilience. Concerns are raised about money, the independence of institutions, hate speech and short parliamentary sittings, and the government rejects foreign rankings as biased. A good answer states both and rests on facts.",
+    "The lesson is old. Ambedkar said that democracy in India is only a **top-dressing**. A constitution protects a democracy just as long as **enough people protect the constitution**."
+   ],
+   "src": "Reference entries on democratic backsliding and populism; Stanford Encyclopedia of Philosophy, entry on democracy"
   }
  ]
 }

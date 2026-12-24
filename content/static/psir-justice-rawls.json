@@ -92,8 +92,24 @@
   }
  ],
  "opt": "psir",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "concepts": [
+  {
+   "h": "The idea and types of justice",
+   "q": "\"Justice is giving each his due.\" What is each person's due?",
+   "paras": [
+    "The Roman law books define justice as **\"the constant and perpetual will to render to each his due\"**. The formula seems empty until we ask what is due, to whom, by whom and on what ground. But it already says four things. Justice concerns **individuals** and their claims. It is a matter of what is **owed** and not of kindness. It requires **impartial** rules. And it needs an **agent** who can act: a natural disaster is a misfortune, and becomes an injustice only when someone who should have helped did not.",
+    "Several distinctions help to order the field.",
+    "**Conservative and ideal justice.** The first respects existing law, promises and expectations. The second criticises them in the name of a better standard. Every reform brings a clash between the two, as when land reform met the settled rights of zamindars.",
+    "**Corrective and distributive justice**, a distinction made by **Aristotle**. Corrective justice repairs a wrong between two persons and ignores who they are: whether a good man has robbed a bad one or the reverse, the law looks only at the loss. Distributive justice divides honours, wealth and offices in proportion to some merit. The quarrel is about which merit counts: birth, effort, need, contribution or simple humanity.",
+    "**Retributive justice** deals with punishment. Retributivists hold that wrongdoers **deserve** to suffer in proportion to their crime. Utilitarians look forward to deterrence and reform. **Restorative** justice brings together offender, victim and community in order to repair harm.",
+    "**Procedural and substantive justice.** Sometimes there is an independent standard of a right result, and a good procedure helps to find it, as in a trial. Sometimes a fair procedure **makes** the result just, whatever it is, as in a fair lottery. **Hayek** and **Nozick** think of the market in this second way. Critics answer that a race is not fair if the starting lines differ.",
+    "**Comparative and non-comparative.** Equal pay for equal work compares people. The claim not to be tortured does not depend on how others are treated.",
+    "What principles of distribution compete? **Desert** rewards what people have done, but talent and upbringing are not earned. **Need** looks to what people lack, but has to be defined. **Equality** treats all alike, and must decide what is to be equal. **Utility** seeks the greatest total. **David Miller** argues that each has its own place: need among those in solidarity, desert in economic life, and equality among citizens.",
+    "**Hume** noted the circumstances in which justice arises at all: moderate scarcity and limited generosity. In abundance or among perfect friends it would not be needed. Justice is thus the virtue of a **real, divided and imperfect** society, and this is why every age has to define it again."
+   ],
+   "src": "Stanford Encyclopedia of Philosophy, entries on justice and retributive justice; Aristotle, Nicomachean Ethics"
+  },
   {
    "h": "Rawls's theory of justice as fairness",
    "q": "Explain Rawls's idea of justice as fairness and examine its main criticisms.",
@@ -105,6 +121,35 @@
     "Rawls revised his view. In **Political Liberalism (1993)** he presented justice as fairness as a **political conception** that citizens with different religions and philosophies can share.",
     "In India the theory offers a language for judging policy. Reservation can be read as fair opportunity, and food security as concern for the least advantaged. The parallel with **Ambedkar** is instructive, since he too placed the weakest at the centre, though he began from the **lived experience of caste** and not from a veil of ignorance. Rawls's lasting achievement is the demand that every inequality must **justify itself to those who have least**."
    ]
+  },
+  {
+   "h": "The original position and the two principles in detail",
+   "q": "How does Rawls derive his principles of justice?",
+   "paras": [
+    "Rawls's theory has two parts that are often confused: a **method of choosing** principles and the **principles** themselves. One may accept either without the other.",
+    "The **original position** is a thought experiment and not an event in history. Its aim is fairness. Representatives of free and equal citizens must agree on principles for the **basic structure** of society, the main political, economic and social institutions that decide people's chances from birth. They stand behind a **veil of ignorance**. They know general facts about human life and economics. They do not know their own class, race, sex, talents, religion or idea of the good, nor to which generation they belong. No one can therefore design principles for his own advantage. The veil turns a self-interested choice into an **impartial** one.",
+    "What do they want? **Primary goods**, things useful for any plan of life: rights and liberties, opportunities, income and wealth, and the social bases of **self-respect**, which he calls perhaps the most important.",
+    "They would choose two principles. **First**, each person has the same claim to a fully adequate scheme of **equal basic liberties**, compatible with the same scheme for all. **Second**, social and economic inequalities must satisfy two conditions: they must be attached to offices open to all under **fair equality of opportunity**, and they must be to the greatest benefit of the least advantaged members of society. This last is the **difference principle**. The first principle comes before the second, and fair opportunity before the difference principle. Liberty may not be sold for wealth.",
+    "Why would they not choose the greatest average utility? Rawls gives several arguments. When so much is at stake and probabilities are unknown, it is rational to make the **worst outcome as good as possible**, the **maximin** rule. There are also the **strains of commitment**. People must be able to keep the agreement in real life, and no one could honestly promise to accept slavery or misery for the benefit of others. Finally, principles that respect everyone support **self-respect** and stability.",
+    "The difference principle does not demand equality of result. A doctor may earn more if this brings better care to the poorest. What it rejects is the belief that talents give a moral claim to their market price. **Natural gifts are a matter of luck**, and society should treat their distribution as in some way a common asset.",
+    "The method has been questioned from the start. **John Harsanyi**, using a similar device, reached average utilitarianism, because he thought maximin far too cautious. **G.A. Cohen** asked from the left why talented people in a just society should need extra pay at all. **Rawls** himself later gave up the claim that the principles follow from pure rational choice, and rested them on the idea of citizens as **free, equal and reasonable**.",
+    "As a tool of public reasoning it is unmatched. Before supporting a rule on taxes, caste or disability, ask: would I accept it if I did not know **who I would be**?"
+   ],
+   "src": "Stanford Encyclopedia of Philosophy, entries on John Rawls and the original position"
+  },
+  {
+   "h": "Political liberalism and global justice",
+   "q": "How did Rawls extend his theory in his later works? Has he an adequate theory of global justice?",
+   "paras": [
+    "A Theory of Justice imagined a society whose members all accept the same liberal philosophy. Rawls came to see this as unrealistic. In a free country people will always hold different religious, moral and philosophical views. This is no failure but the natural result of reason under freedom. He called it the fact of **reasonable pluralism**.",
+    "**Political Liberalism (1993)** therefore changes the question. How can citizens who are deeply divided live together over time in a just and stable society? The answer is to make justice **political and not metaphysical**. Its principles are presented as a view about basic institutions, free of any claim about God, truth or the best life. A Catholic, a Muslim and an atheist may support the same principles, each for reasons of his own. This is an **overlapping consensus**, stronger than a truce, because each accepts it on moral grounds.",
+    "Citizens also owe each other a duty of civility. On constitutional essentials they should offer **public reasons**, which others can reasonably accept, and not only the authority of their own scripture. Critics such as **Michael Sandel** and many religious thinkers feel that this excludes them. Rawls allowed religious arguments if public reasons are added in due course. In India **Rajeev Bhargava** and others discuss whether equal respect for religions offers a better basis than keeping them out.",
+    "**The Law of Peoples (1999)** turns to the world. Its parties are **peoples** and not individuals. Liberal peoples should tolerate **decent** hierarchical societies that are peaceful and respect basic human rights. Outlaw States may be resisted. There is a **duty of assistance** towards burdened societies, until they can manage their own affairs. But there is no global difference principle. The wealth of a country, he thinks, depends mainly on its **political culture** and not on its resources.",
+    "This disappointed many of his followers. **Charles Beitz** argued that resources are distributed as arbitrarily as talents, and that world trade already forms a system of cooperation to which principles of justice should apply. **Thomas Pogge** goes further. The rich do not only fail to help. They **harm**, by imposing a global order that lets any dictator sell his country's oil and borrow in its name. **Peter Singer** needs no theory of institutions. If you would ruin your clothes to save a child drowning in a pond, distance is no reason not to save one far away.",
+    "On the other side **Thomas Nagel** and **Michael Blake** hold that strict justice applies only where people live under a common **coercive** authority. **David Miller** defends special duties to fellow nationals.",
+    "For India both parts matter. The first speaks to a society of many faiths. The second bears on climate, vaccines and patents. The principle of **common but differentiated responsibilities** is an argument of global justice, resting on past contribution and present capacity."
+   ],
+   "src": "Stanford Encyclopedia of Philosophy, entries on John Rawls, international distributive justice and global justice"
   },
   {
    "h": "The communitarian critique of Rawls",
@@ -142,6 +187,36 @@
     "Critics ask several questions. Without some idea of the just society, how do we know in which direction to move? **Thomas Pogge** defends resources and doubts that capabilities do better as a public standard. Others find the approach too vague for law, or too focused on individuals and too silent about capitalism and power.",
     "Its influence in practice has been great. The **Human Development Index**, developed with **Mahbub ul Haq** in 1990, moved attention from income to health and education. In India the rights to education and food reflect the same concern. The approach also asks new questions of welfare: does a transfer of money give a woman **real control** over her life, or only appear in her account? Rawls remains the greater architect of principles. Sen reminds us that justice is also a matter of **removing plain injustices here and now**."
    ]
+  },
+  {
+   "h": "Gender, family and justice",
+   "q": "Examine the feminist critique of theories of justice.",
+   "paras": [
+    "In the long tradition from Plato to Rawls the family appears mostly as something that lies before justice, a place of love where such cold ideas are not needed. Feminists ask who gains from this silence.",
+    "**Susan Moller Okin**, in **Justice, Gender, and the Family (1989)**, made the case most clearly. The family is the first school of justice. A child who sees one parent serve and the other command learns that inequality is normal. The division of work at home makes women **vulnerable**: they are expected to give up earnings, become dependent, and lose most when marriages end. All public life rests on this unpaid work. A theory that leaves it out cannot be a theory of justice.",
+    "She applied this to the great names. **Nozick**, taken strictly, leads to absurdity: if people own what they produce, mothers would own their children. **Walzer** accepts shared meanings, though these are often made by men. **Rawls** she criticised as a friend. The veil of ignorance should hide one's **sex** as well, a point he had not mentioned in 1971. He had spoken of heads of families and assumed that the family is just. If the parties did not know whether they would be men or women, they would hardly accept present arrangements.",
+    "Another line questions the idea of justice itself. **Carol Gilligan** heard in the moral reasoning of girls and women a different voice, concerned with relationships and responsibility and less with rules. From this grew an **ethics of care**. **Joan Tronto** and **Eva Kittay** insist that every human being is dependent at the beginning and often at the end of life. Society is not made of independent adults making contracts, and someone must do the caring.",
+    "Some feminists fear that praise of care keeps women where they are. The better view, taken by most today, is that **care must be justly shared**, and that justice should learn to see need and dependence.",
+    "**Iris Marion Young** widened the field. Injustice is more than wrong distribution. She names five faces of **oppression**: exploitation, marginalisation, powerlessness, cultural imperialism and violence. **Nancy Fraser** joins two demands that are often opposed, **redistribution** of resources and **recognition** of status, and adds a third, **representation**.",
+    "Rawls replied late in life. The principles of justice apply to the family as part of the basic structure, not to its inner life directly, but they protect its members as equal citizens, and the State should make good the disadvantage of women who raise children.",
+    "Indian law has moved along this road. The courts have held that daughters are equal **coparceners**, that a homemaker's work has economic value, and that violence at home is a public wrong. The surveys of **time use** show how much remains: Indian women still do several times as much unpaid work as men. The question of justice begins, as Mill had said, **where the day begins, at home**."
+   ],
+   "src": "Stanford Encyclopedia of Philosophy, entry on feminist political philosophy; Aristotle, Politics; Mill, The Subjection of Women"
+  },
+  {
+   "h": "Social justice in India",
+   "q": "Discuss the idea of social justice in Indian political thought and the Constitution.",
+   "paras": [
+    "Western theories of justice begin mostly from class or from the individual. In India the first question has been **caste**, an order in which rank, work and dignity were fixed by birth and approved by religion. Social justice here means more than a fair share of goods. It means **equal standing**.",
+    "The idea has several roots. **Jyotirao Phule** described the exploitation of Shudras and women through control of knowledge, and opened schools for them. **Sri Narayana Guru** in Kerala taught one caste, one religion, one God for humankind. **Periyar** made **self-respect** the centre of a movement in the Tamil country and demanded representation in proportion to numbers. **Gandhi** appealed to the conscience of the upper castes. The princely States of **Kolhapur and Mysore** reserved posts for backward classes long before independence.",
+    "**Ambedkar** gave the idea its theory. Caste offends all three principles of a good society. It denies **liberty** because work is assigned, **equality** because rank is graded, and **fraternity** because contact is forbidden. Justice needs a change of social structure, and not only charity or law.",
+    "The **Constitution** makes it a national aim. The Preamble puts justice, **social, economic and political**, before liberty and equality. **Article 17** abolishes untouchability. **Articles 15(4), 16(4) and 46** allow and demand special measures. **Article 38** asks the State to reduce inequalities in income, status, facilities and opportunities. **Article 39A** adds equal access to law. Rights and Directives together aim at what **Granville Austin** called a **social revolution**.",
+    "The courts have given the idea shape: reservation as part of equality, the creamy layer, sub-classification of Scheduled Castes in **2024**, dignity in manual scavenging cases.",
+    "How do these ideas relate to modern theory? Reservation can be explained by **Rawls**, as fair opportunity, by **Fraser**, as recognition with redistribution, and by **Sen**, as capability. But the Indian debate adds something. It shows that injustice can be **cumulative**: poverty, stigma, lack of land and exclusion from learning support one another. **Marc Galanter** spoke of competing equalities, and **Gopal Guru** stresses the experience of **humiliation**, which no transfer of money can repair.",
+    "The record is mixed. A Dalit and backward-class middle class has risen, and political power has moved downwards. But deaths in sewers continue, land remains unequal, and private employment is hardly touched. There are also quarrels among the disadvantaged about shares.",
+    "The best summary remains the warning of 25 November 1949. In politics we would have equality and **\"in social and economic life we will have inequality\"**. Social justice is the work of removing that **contradiction**, and it cannot be left to law alone."
+   ],
+   "src": "Constitution of India; Constituent Assembly debate, 25 November 1949; Ambedkar, Annihilation of Caste"
   }
  ]
 }

@@ -95,8 +95,23 @@
    "u": ""
   }
  ],
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "concepts": [
+  {
+   "h": "Power, authority, influence and force: clearing the concepts",
+   "q": "Distinguish between power, authority and influence.",
+   "paras": [
+    "**Bertrand Russell** said that power is the fundamental concept in social science, as energy is in physics. Yet the word covers many things, and clear answers begin by separating them.",
+    "A first distinction is between **power to** and **power over**. Power to is ability: I can speak, build, learn. Power over is a relation in which one makes another do something. **Hobbes** defined power in the first way, as a man's present means to obtain some future good. **Weber** defined it in the second, as the chance to carry out one's will even against resistance. A third form, **power with**, is stressed by **Hannah Arendt**: it arises when people act together, belongs to the group, and disappears when the group breaks up.",
+    "**Force** is the use of physical means that leave no choice. **Coercion** works by threat. **Influence** changes behaviour without threat, by example, friendship or prestige. **Persuasion** gives reasons that the other can test. **Manipulation** hides what it is doing. **Authority** is different from all these. It is the **recognised right** to command. A traffic constable stops a truck with one raised hand. He has little power in his arm, but he has authority.",
+    "Authority may be **de facto**, accepted in practice, or **de jure**, justified by rules. One can have either without the other. And one can be **in** authority because of an office, or **an** authority because of knowledge.",
+    "A second question is whether power is a fixed quantity. In the **zero-sum** view what one gains another loses. **Talcott Parsons** disagreed. Like money in a growing economy, the power of a whole society can increase when people trust their institutions and work together. Both can be true. A dam project may increase the power of the State as a whole and reduce that of the villagers who are moved.",
+    "A third question is where to look for it. In **resources** such as money, arms or numbers? Then the richest should always win, and they do not. In **outcomes**? But a person may gain from a decision he did not cause. **Joseph Nye** speaks of **hard, soft and smart** power: the ability to command, the ability to attract, and the skill to combine them.",
+    "Finally there is the source. **Marx** finds it in ownership, **Weber** in class, status and party, elite theorists in organisation, **Foucault** in networks without a centre.",
+    "The distinctions are practical. When a government that has lost **authority** turns to **force**, the change shows weakness and not strength. In a democracy most power should take the form of authority, and most influence the form of **persuasion**. What citizens should watch for is the place where one is quietly exchanged for the other."
+   ],
+   "src": "Stanford Encyclopedia of Philosophy, entries on authority and feminist perspectives on power; Arendt entry"
+  },
   {
    "h": "Three dimensions of power and Foucault",
    "q": "Compare Lukes's three-dimensional view of power with Foucault's understanding of power.",
@@ -110,17 +125,34 @@
    ]
   },
   {
-   "h": "Ideology and the end of ideology debate",
-   "q": "Discuss the concept of ideology. Is the end of ideology thesis tenable?",
+   "h": "Foucault: discipline, biopower and governmentality",
+   "q": "\"Where there is power, there is resistance.\" Explain Foucault's concept of power.",
    "paras": [
-    "Ideology is one of the most slippery words in politics. In ordinary speech it means the rigid beliefs of one's opponents. In political science it has two main senses, one **critical** and one **neutral**.",
-    "The word was coined by **Antoine Destutt de Tracy** in the 1790s for a **science of ideas**. **Napoleon** turned it into a term of abuse for impractical thinkers. **Marx and Engels** gave it a critical meaning in **The German Ideology**. The ideas of the ruling class are the ruling ideas. They present a particular interest as the interest of all, and make a historical order look natural. **Engels** later spoke of **false consciousness**. Within Marxism **Lenin** used the word neutrally, for socialist ideology as well as bourgeois. **Gramsci** saw ideology as lived common sense through which hegemony is built. **Louis Althusser** argued that it exists in **material practices**. The school, church, family and media are **ideological State apparatuses** that call people into their roles as subjects.",
-    "**Karl Mannheim**, in **Ideology and Utopia (1929)**, extended the critique to everyone. All thought is shaped by social position. **Ideology** supports the existing order, and **utopia** tries to break it. His own problem was how anyone could then speak the truth, and he placed his hope in relatively free intellectuals. **Karl Popper** and **Hannah Arendt** reserved the word for **closed systems** that claim to explain everything. **Michael Freeden** offers the most useful neutral account today: ideologies fix the meaning of contested concepts such as liberty and equality, and **no one can act in politics without one**.",
-    "In 1955 and after, **Raymond Aron**, **Edward Shils**, **S.M. Lipset** and above all **Daniel Bell** announced the **end of ideology**. In the West, they said, the old passions were exhausted. A rough agreement existed on the welfare State, a mixed economy and pluralist democracy, and the problems that remained were technical. After the Cold War **Francis Fukuyama** made a larger claim. In **\"The End of History?\" (1989)** he suggested that liberal democracy might be the final form of human government.",
-    "The critics replied that the thesis was **itself an ideology**. **C. Wright Mills** called it an ideology of complacency that defended the American way of life. **Alasdair MacIntyre** made a similar point. **Samuel Huntington** predicted that conflict would continue along lines of **civilisation**. Events were also unkind. The 1960s brought the New Left, feminism and environmentalism. Later decades brought religious politics, ethnic nationalism and populism on right and left.",
-    "In India parties often seem to exchange programmes and members easily, which suggests a decline of ideology. **Pradeep Chhibber and Rahul Verma**, in **Ideology and Identity (2018)**, argue the opposite. Indian politics is divided over two deep questions: how far the State should **regulate society**, and how far it should **recognise groups**.",
-    "Ideology has changed its forms and its language, but it has not ended. As long as people disagree on **what is just and who belongs**, they will need maps of the political world. The task is not to live without such maps but to remember that they are maps."
-   ]
+    "Political theory, said **Michel Foucault**, has never cut off the king's head. It still imagines power as something possessed at the top, which speaks in laws and says **no**. He wanted to study how it really works, at the ends of its branches, in prisons, clinics, schools and barracks.",
+    "He describes several forms. **Sovereign** power was the right to take: goods, time and finally life. Its symbol is the scaffold, and **Discipline and Punish** opens with a terrible public execution of 1757. A few pages later comes the timetable of a prison for the young. This is the new form, **discipline**. It does not break the body but trains it. Its tools are **hierarchical observation**, **normalising judgement**, which compares each person with an average, and the **examination**, which joins the two. The model is **Bentham's Panopticon**, a prison in which the inmates can always be seen but never know when. In the end they watch over themselves.",
+    "In The History of Sexuality he adds **biopower**, which cares for life. Birth, health, hygiene and length of life become the business of the State, by means of statistics and public campaigns. Its aim is to foster life. But a power over life can also decide which lives count less, and so racism could be joined to modern medicine and planning.",
+    "In lectures of the late 1970s he spoke of **governmentality**, the art of guiding the conduct of people. Its roots lie in the Christian **pastor** who knows and leads each of his flock. Liberal and neo-liberal government rule through **freedom**: they arrange conditions so that people choose what is wanted and see themselves as small enterprises.",
+    "Three general theses follow. Power is **relational**, not a thing. It is **productive**: it creates abilities, desires and types of person, such as the delinquent or the good student. And it is tied to **knowledge**. Sciences of man grew up in institutions of control, and what counts as true depends on them. Finally, **resistance** is not outside power but inside every relation of it.",
+    "Critics ask hard questions. **Jürgen Habermas** and **Nancy Fraser** find a missing norm. If power is everywhere, why should we resist, and which side should we take? **Marxists** miss the economy and the State. **Feminists** have used him much but note that he hardly mentioned how differently men and women are disciplined. Others doubt his history.",
+    "In later work he turned to **ethics**, the way in which people form themselves, and described his task as showing that what seems necessary is not. That is a kind of freedom.",
+    "For India he helps to see the colonial **census**, which fixed fluid castes into categories, criminal tribes as a category of knowledge and control, and today's **biometric identity**, face recognition and scoring of citizens. The useful question is never only who gives the orders, but **what kind of people the system makes us into**."
+   ],
+   "src": "Stanford Encyclopedia of Philosophy, entry on Michel Foucault"
+  },
+  {
+   "h": "Weber's three types of authority",
+   "q": "Explain Weber's typology of authority and its relevance to India.",
+   "paras": [
+    "Why do people obey when no one is holding a stick? **Max Weber** thought that habit, interest and affection are not enough to make a rule last. There must also be a **belief in its legitimacy**. He distinguished three pure types.",
+    "**Traditional** authority rests on the sanctity of what has always been. People obey the chief, the patriarch or the king because their fathers did. Its administration consists of relatives and favourites, and its limits are custom. Weber called the form in which the ruler treats the State as his household **patrimonialism**.",
+    "**Charismatic** authority rests on devotion to an extraordinary person: a prophet, a war hero, a great speaker. Followers obey him and not a rule. His staff are disciples. Charisma is the **revolutionary** force of history, able to break tradition. It is also unstable, for it must prove itself again and again, and ends with the person. Its survival requires **routinisation**. It passes into a dynasty, a church or an office.",
+    "**Legal-rational** authority rests on belief in rules made by proper procedure. One obeys the **office** and not the person. Its purest form is **bureaucracy**: fixed duties, hierarchy, written files, appointment by qualification, salary, and separation of office from private life. Weber thought it technically superior to all other forms and feared it for the same reason. Rationalisation could enclose modern people in a **steel-hard casing**, usually translated as the iron cage.",
+    "Real systems are **mixtures**. A modern president holds a legal office, may win it by charisma and uses the symbols of tradition.",
+    "The criticisms are several. Weber describes belief and does not ask whether it is **justified**. A clever propaganda could make any regime legitimate. **David Beetham** therefore adds that power is legitimate when it follows rules, when the rules can be justified by shared beliefs, and when there is evidence of **consent**. The legal type is thin: why should one believe in the legality of a law that is wicked? **Peter Blau** and others showed that informal relations make offices work, and that strict rules may become an end in themselves.",
+    "**India** is a good place to test the types. Village councils and religious heads hold traditional authority. **Gandhi** is the classic charismatic leader, though he also built an organisation. The Constitution and the civil service represent the legal type. **Rajni Kothari** and the **Rudolphs** showed that tradition did not simply give way to modernity. Caste associations used old loyalties for elections and petitions. **Dynasties** in parties are routinised charisma. In offices personal favour still mixes with rule, a **patrimonial** element inside a legal shell.",
+    "Ambedkar's warning against **bhakti** in politics can be put in Weber's terms. A democracy needs leaders with charisma, but it must bind them firmly to **law and office**."
+   ],
+   "src": "Stanford Encyclopedia of Philosophy, entries on legitimacy and authority"
   },
   {
    "h": "Legitimacy and legitimation crisis",
@@ -133,6 +165,34 @@
     "**David Easton** adds a useful distinction between **specific support**, given in return for benefits, and **diffuse support**, a reserve of goodwill for the system itself. **S.M. Lipset** noted that a regime needs both **legitimacy and effectiveness**, and that long success in the second can create the first.",
     "Colonial rule in India is a clear case of a deficit. It had law and force, but no shared justification and no consent. **Gandhi** understood this and attacked legitimacy itself by asking people to **withdraw cooperation**. The Indian Republic drew its first legitimacy from the freedom movement and the Constitution. Today it rests on elections, on welfare delivery and on the courts. High turnout suggests strong diffuse support, while low trust in the police and in parties suggests weakness.",
     "Elsewhere some governments rely on **performance legitimacy** through growth, or on nationalism and charismatic leadership. Both can fade quickly. The general lesson is that legitimacy is **never owned once and for all**. It has to be earned through fair rules, good reasons and real consent."
+   ]
+  },
+  {
+   "h": "Feminist and postcolonial views of power and hegemony",
+   "q": "How have feminist thinkers rethought the concept of power?",
+   "paras": [
+    "The usual theories look for power in parliament, office and factory. Feminists found it at the breakfast table. This changed the list of places to look at, and also the concept.",
+    "The Stanford Encyclopedia groups their views under three heads. The first sees power as a **resource** that men have and women lack, as in Mill or **Susan Okin**. The remedy is fairer distribution. **Iris Marion Young** objected that power is not a stuff that can be shared out like bread. It is a relation, kept alive by many people who may mean no harm.",
+    "The second sees power as **domination**. For **Catharine MacKinnon** gender itself is a hierarchy: difference is the velvet glove on the iron fist of domination. **Carole Pateman** found in the marriage contract a relation of command and obedience that looks like agreement. The risk is to see women only as victims.",
+    "The third sees power as **empowerment**, power to and power with. Mothering, friendship and solidarity give strength that does not depend on ruling anyone. The risk is to praise qualities that grew from subordination.",
+    "Three developments go beyond these. **Intersectionality** shows that gender works together with race, class and caste. **Patricia Hill Collins** speaks of a **matrix of domination** in which a person may be oppressed in one respect and privileged in another. **Judith Butler**, using Foucault, asks how repeated acts produce the very women in whose name feminism speaks. And **republican** writers such as **Philip Pettit** define domination as subjection to another's **arbitrary will**. A wife with a kind husband is not free if he could be cruel without anyone stopping him.",
+    "**Postcolonial** thinkers add empire. **Ranajit Guha** described colonial rule as **dominance without hegemony**. The British spoke of improvement and law, but in the last resort they ruled by force and by the loyalty owed to a master, since they never won the active consent of the people. The Indian elite too, he thought, failed to speak for the whole nation. **Partha Chatterjee** answered that nationalism won its hegemony first in the inner world of family and culture, where women became the bearers of tradition.",
+    "**Naila Kabeer**, who works on South Asia, made the idea practical. Empowerment is the growth of the ability to make **strategic choices** by those who were denied it. It has three parts: resources, agency and achievements. A woman may have a loan in her name and no say over it.",
+    "In India the reserved seats in **panchayats** show all this. Some women served at first as names for their husbands. Research found that many learned to speak, changed local spending, and raised the hopes of girls. Power given on paper became power in fact when it was joined with **training, networks and time**."
+   ],
+   "src": "Stanford Encyclopedia of Philosophy, entries on feminist perspectives on power, domination and Gramsci"
+  },
+  {
+   "h": "Ideology and the end of ideology debate",
+   "q": "Discuss the concept of ideology. Is the end of ideology thesis tenable?",
+   "paras": [
+    "Ideology is one of the most slippery words in politics. In ordinary speech it means the rigid beliefs of one's opponents. In political science it has two main senses, one **critical** and one **neutral**.",
+    "The word was coined by **Antoine Destutt de Tracy** in the 1790s for a **science of ideas**. **Napoleon** turned it into a term of abuse for impractical thinkers. **Marx and Engels** gave it a critical meaning in **The German Ideology**. The ideas of the ruling class are the ruling ideas. They present a particular interest as the interest of all, and make a historical order look natural. **Engels** later spoke of **false consciousness**. Within Marxism **Lenin** used the word neutrally, for socialist ideology as well as bourgeois. **Gramsci** saw ideology as lived common sense through which hegemony is built. **Louis Althusser** argued that it exists in **material practices**. The school, church, family and media are **ideological State apparatuses** that call people into their roles as subjects.",
+    "**Karl Mannheim**, in **Ideology and Utopia (1929)**, extended the critique to everyone. All thought is shaped by social position. **Ideology** supports the existing order, and **utopia** tries to break it. His own problem was how anyone could then speak the truth, and he placed his hope in relatively free intellectuals. **Karl Popper** and **Hannah Arendt** reserved the word for **closed systems** that claim to explain everything. **Michael Freeden** offers the most useful neutral account today: ideologies fix the meaning of contested concepts such as liberty and equality, and **no one can act in politics without one**.",
+    "In 1955 and after, **Raymond Aron**, **Edward Shils**, **S.M. Lipset** and above all **Daniel Bell** announced the **end of ideology**. In the West, they said, the old passions were exhausted. A rough agreement existed on the welfare State, a mixed economy and pluralist democracy, and the problems that remained were technical. After the Cold War **Francis Fukuyama** made a larger claim. In **\"The End of History?\" (1989)** he suggested that liberal democracy might be the final form of human government.",
+    "The critics replied that the thesis was **itself an ideology**. **C. Wright Mills** called it an ideology of complacency that defended the American way of life. **Alasdair MacIntyre** made a similar point. **Samuel Huntington** predicted that conflict would continue along lines of **civilisation**. Events were also unkind. The 1960s brought the New Left, feminism and environmentalism. Later decades brought religious politics, ethnic nationalism and populism on right and left.",
+    "In India parties often seem to exchange programmes and members easily, which suggests a decline of ideology. **Pradeep Chhibber and Rahul Verma**, in **Ideology and Identity (2018)**, argue the opposite. Indian politics is divided over two deep questions: how far the State should **regulate society**, and how far it should **recognise groups**.",
+    "Ideology has changed its forms and its language, but it has not ended. As long as people disagree on **what is just and who belongs**, they will need maps of the political world. The task is not to live without such maps but to remember that they are maps."
    ]
   }
  ]

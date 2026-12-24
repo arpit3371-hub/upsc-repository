@@ -27,7 +27,7 @@
      ],
      [
       "Copper",
-      "Chile, Peru, Congo"
+      "Chile, Congo, Peru"
      ],
      [
       "Bauxite",
@@ -113,6 +113,10 @@
  },
  "sources": [
   {
+   "t": "USGS, Mineral Commodity Summaries 2026",
+   "u": "https://pubs.usgs.gov/publication/mcs2026"
+  },
+  {
    "t": "Wikipedia, Rare-earth element",
    "u": "https://en.wikipedia.org/wiki/Rare-earth_element"
   },
@@ -139,15 +143,15 @@
    "q": "Discuss the distribution of the key mineral and energy resources of the world and its geopolitical significance.",
    "paras": [
     "**Why are they unevenly spread?** Minerals are gifts of geological history. **Metals** are found mostly in old, hard **shields** such as Canada, Brazil, Africa, Western Australia and the Indian Peninsula, where ancient magma cooled. **Copper** and gold also follow young mountains with volcanoes, as in the **Andes**. **Coal, oil and gas** lie in **sedimentary** basins. **Bauxite** forms by strong weathering in the wet tropics. Heavy grains such as **monazite** collect in beach sand.",
-    "**Iron ore.** **Australia** (the **Pilbara**) and **Brazil** (**Carajás**, Minas Gerais) lead world exports. **China** has much ore of low quality and buys most of what is traded. India, Russia, Ukraine (**Krivoy Rog**), South Africa and the United States (**Mesabi**, Lake Superior) follow. **Haematite** and **magnetite** are the main ores. New mines at **Simandou** in Guinea are changing the map.",
-    "**Copper.** **Chile** is the largest producer, with **Chuquicamata** and Escondida. **Peru**, the **Democratic Republic of the Congo**, China and the United States follow. The **Copperbelt** runs through Congo and Zambia. Electric motors and grids need ever more of it.",
-    "**Bauxite**, the ore of aluminium. **Guinea** has the largest reserves. Australia, China, Brazil, India, Vietnam and **Jamaica** follow. Smelting needs very much electricity, so that aluminium has been called solid electricity. Countries with cheap water power such as Norway and Canada therefore smelt ore from elsewhere.",
+    "**Iron ore.** **Australia** (the **Pilbara**) and **Brazil** (**Carajás**, Minas Gerais) lead world exports. **India** was third in usable ore in **2025**, just ahead of **China**, which has much ore of low quality and buys most of what is traded. Russia, Ukraine (**Krivoy Rog**), South Africa and the United States (**Mesabi**, Lake Superior) follow. **Haematite** and **magnetite** are the main ores. New mines at **Simandou** in Guinea are changing the map.",
+    "**Copper.** **Chile** is the largest producer, with **Chuquicamata** and Escondida and a little under a quarter of the world's mine output. The **Democratic Republic of the Congo**, **Peru**, China and Russia follow. The **Copperbelt** runs through Congo and Zambia. Electric motors and grids need ever more of it.",
+    "**Bauxite**, the ore of aluminium. **Guinea** has the largest reserves and now also the largest production. Australia, China, Brazil, India, Vietnam and **Jamaica** follow. Smelting needs very much electricity, so that aluminium has been called solid electricity. Countries with cheap water power such as Norway and Canada therefore smelt ore from elsewhere.",
     "**Manganese**: South Africa, Gabon, Australia. **Chromite and platinum**: **South Africa**, with the Bushveld complex. **Tin**: China, Indonesia, Myanmar. **Gold**: China, Russia, Australia, Canada, and once the **Witwatersrand**. **Diamonds**: Russia, **Botswana**, Congo. **Mica**: India was long known for it. **Uranium**: **Kazakhstan** first, then Canada, Namibia, Australia.",
     "**Critical minerals** are those on which modern technology depends and whose supply is at risk.",
-    "**Lithium**: the **Lithium Triangle** of **Chile, Argentina and Bolivia** has salt lakes with brine. **Australia** mines hard rock and has led production. **China** refines most.",
-    "**Cobalt**: over half comes from the **Congo**, partly from small mines with child labour.",
-    "**Rare earths**: seventeen elements for magnets, turbines and missiles. They are not so rare as difficult to separate. **China** has more than a third of reserves and dominates mining and even more the **refining**. It has used export controls as a political tool, since 2010 and again in 2025.",
-    "**Graphite**: China. **Nickel**: Indonesia.",
+    "**Lithium**: the **Lithium Triangle** of **Chile, Argentina and Bolivia** has salt lakes with brine. Chile has the largest reserves. **Australia** mines hard rock and leads production, with **China** second. China refines most.",
+    "**Cobalt**: about **three quarters** of the world's mine output in 2025 came from the **Congo**, partly from small mines with child labour.",
+    "**Rare earths**: seventeen elements for magnets, turbines and missiles. They are not so rare as difficult to separate. **China** has somewhat over half of the counted reserves and about **70 per cent** of mining, and dominates **refining** even more. It has used export controls as a political tool, since 2010 and again in 2025.",
+    "**Graphite**: China mined more than three quarters in 2025. **Nickel**: Indonesia, about two thirds. These shares are calculated from the tables of the **United States Geological Survey** for 2026.",
     "**Energy.**",
     "**Coal**: large reserves in the **United States, Russia, Australia, China and India**. China mines about half of the world's coal, and **India** is second. Indonesia and Australia are the great exporters.",
     "**Oil**: about half of the known reserves lie around the **Persian Gulf**, in Saudi Arabia, Iran, Iraq, Kuwait and the Emirates. **Venezuela** has the largest on paper, mostly heavy oil. The **United States** became the largest producer through **shale**.",
@@ -159,7 +163,7 @@
     "**Sustainable use.** Recycling saves ore and energy: used aluminium needs about **one twentieth** of the energy of new. The other rules are longer life of goods, substitutes, fair contracts for local people, and closing mines properly.",
     "The green transition does not free the world from digging. It **changes what is dug and where**. The next Hormuz may be a refinery, and the next oil sheikh a salt flat **four thousand metres above the sea**."
    ],
-   "src": "Reference entries on iron ore, bauxite, copper, lithium, rare-earth elements, coal and oil reserves"
+   "src": "USGS Mineral Commodity Summaries 2026 for metals and critical minerals; reference entries for coal and oil"
   },
   {
    "h": "Natural resources of India: minerals, energy, water, soil and forest",

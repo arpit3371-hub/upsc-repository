@@ -8,7 +8,7 @@
  "gs": "GS3",
  "subject": "Economy",
  "title": "Infrastructure and investment models",
- "summary": "Energy, transport, and the models and money for building them.",
+ "summary": "Energy, transport and investment models, in full chapters.",
  "intro": "Roads, ports, power lines and airports carry everything else in the economy. Three chapters describe where they stand and how they are paid for.",
  "sections": [
   {
@@ -134,46 +134,32 @@
    "h": "Energy",
    "q": "Discuss the energy sector of India: its structure, problems and transition.",
    "paras": [
-    "**Energy** is the ability to do work, and an economy is work. Where a woman gathers wood three hours a day, a child reads by a lamp, and a mill stands still, energy is poverty in another word.",
-    "**Mix.** Of all primary energy **coal** gives more than half, **oil** about a quarter, then biomass, gas, and a small but quickly growing part from sun, wind and water. India is the **third largest** consumer in the world. Use per head is still about a third of the world average.",
-    "**Electricity: capacity.** About **560 GW** in October **2026**, of which non-fossil sources had **55 per cent**. On **30 November 2026** these stood at **318.5 GW**: **solar 180.5**, **wind 59.8**, **large hydro 52.3**, bio power 11.9, small hydro 5.2, **nuclear 8.8**. The goal is **500 GW by 2030**.",
-    "**Capacity is not energy.** The sun shines some hours. **Coal** still produces about **seven tenths** of the electricity. Always say which of the two you mean.",
-    "**Three steps.** **Generation** is open to all since the **Electricity Act of 2003**. **Transmission**: one national grid since the end of **2013**, with green corridors for the sun of Rajasthan. **Distribution** by State companies, **discoms**, is the sick link.",
-    "**Why are discoms sick?** They sell below cost to farmers and homes and above cost to industry, which goes away. Power is stolen or not billed. Governments pay subsidies late. Losses have fallen from a quarter and more to around **fifteen to sixteen per cent**. **Rescue** came again and again: 2002, 2012, **UDAY (2015)**, the **revamped scheme of 2021** with smart meters. Each time debts were moved and habits stayed. In 2024-25 discoms together showed a small profit for the first time in many years.",
-    "**Reform**: subsidies to the person, separate lines for farms, private or public competition as in **Delhi** and **Odisha**, tariffs by time of day, regulators who dare.",
-    "**Access.** All villages since April **2018**, nearly all homes since **Saubhagya (2017)**. **Quality** of supply is the next question. **PM Surya Ghar (2024)** wants solar roofs on **one crore** homes, with 300 units free a month. **Ujjwala (2016)** gave gas connections to more than ten crore women. Refills are dear, and many still cook partly with wood.",
-    "**Oil and gas.** India imports nearly **nine tenths** of its crude oil. **Answers**: many suppliers, among them **Russia** since 2022, reserves in caverns at **Visakhapatnam, Mangaluru and Padur**, exploration under an open licence policy (2016), **ethanol**, which reached **20 per cent** of petrol in **2025**, five years early, city gas and biogas.",
-    "**Nuclear.** Under **3 per cent** of electricity. **Homi Bhabha's** plan has three stages: natural uranium, plutonium in fast breeders, thorium. The **SHANTI Act** of December **2025** replaced the laws of 1962 and 2010 and allows private companies to build and run plants. The goal is **100 GW by 2047**. Questions of liability, waste, water and trust of neighbours remain.",
-    "**The transition.** At **Glasgow** in **2021** India promised **net zero by 2070**. Solar power has become the cheapest new source, below three rupees a unit in auctions. **Difficulties**: the evening, when the sun has gone and lamps are lit. Hence **batteries** and **pumped storage**. Lines are late, and some solar power is thrown away. Cells and lithium come from **China**. Land in Rajasthan is also home of the **bustard**.",
-    "**Green hydrogen mission (2023)**: five million tonnes a year by 2030, for fertiliser, refineries and steel. The cost has to fall by half.",
-    "**Just transition.** Coal feeds **Dhanbad, Korba and Singrauli**, millions of families, half the freight income of the railways and the budgets of States. If mines close without new work, the bill of the clean air will be paid by those who have breathed the dust.",
-    "**Efficiency** is the cheapest source. **LED** lamps under **UJALA**, star labels, the **PAT** scheme for factories, building codes, metros. Carbon trading begins under rules of 2023.",
-    "**Energy security** means enough, at all times, at a bearable price and without ruin of nature. No source gives all four. **Diversity** is therefore not a compromise. It is the policy.",
-    "The first light bulb in many Indian homes was switched on by people now in middle age. They remember the evening. A sector that decides on **who may read after sunset** should not be discussed in gigawatts alone."
+    "Energy is the capacity to do work, and an economy is, seen physically, nothing other than work. Where a woman spends three hours a day collecting firewood, where a child reads by a kerosene lamp and where a mill stands still during a power cut, the lack of energy is another name for poverty. India is the third largest consumer of energy in the world, but an average Indian still uses only about a third of the world average. Demand will therefore continue to rise for decades, and the question is how it can be met without ruining the budget, the air and the climate.",
+    "Of all the **primary energy** used in India coal supplies more than half and petroleum about a quarter, followed by biomass, natural gas and a rapidly growing share from water, wind and sun. In **electricity** a remarkable change has taken place. The installed capacity was about 560 gigawatts in autumn 2026, of which some fifty-five per cent did not depend on fossil fuels. On 30 November 2026 the non-fossil capacity amounted to 318.48 gigawatts: solar 180.5, wind 59.8, large hydropower 52.3, nuclear 8.8 and the remainder from biomass and small hydropower. The target is 500 gigawatts by 2030. One must not confuse **capacity** with **energy**. A solar panel works during a part of the day, a coal plant around the clock. Coal therefore still produces about seven tenths of the electricity that is actually consumed.",
+    "The sector has three stages. **Generation** was opened to private firms by the **Electricity Act of 2003** and is no longer the bottleneck. **Transmission** connects the whole country in one synchronous grid since the end of 2013, so that wind from Tamil Nadu can light a lamp in Punjab. **Distribution** by companies of the States is the weak link. They sell to farmers and households below cost and to industry above it, whereupon industry builds its own plants. Electricity is stolen or not billed, and subsidies promised by governments arrive late. Losses have declined from more than a quarter to about fifteen or sixteen per cent. Rescue programmes in 2002, 2012, 2015 under the name **UDAY**, and 2021 moved the debts without changing the habits. In 2024-25 the companies together reported a small profit for the first time in many years.",
+    "Reforms would pay subsidies directly to the persons concerned, separate the lines of farms from those of villages, introduce smart meters and tariffs that vary with the hour, and protect regulators from the calendar of elections. In Delhi privatisation reduced losses drastically after 2002, while in other cities franchises failed. Ownership alone does not decide.",
+    "With regard to **access** India has achieved in twenty years what took other countries fifty. All inhabited villages have been connected since April 2018 and nearly all households since the Saubhagya programme. The question is now quality, that is, how many hours and at what voltage. **PM Surya Ghar**, introduced in 2024, supports solar panels on the roofs of one crore houses. For cooking, **Ujjwala** has provided more than ten crore women with gas connections since 2016, but because refills are expensive, many continue to use wood for a part of the meals.",
+    "**Petroleum** is the sector's weak point with regard to security, for nearly nine tenths of the crude oil is imported. India has therefore distributed its purchases over many countries, among them Russia since 2022, stores strategic reserves in caverns at Visakhapatnam, Mangaluru and Padur, and mixes ethanol with petrol. The share of twenty per cent was reached in 2025, five years before the original date, though critics warn of the water used by sugarcane and of competition with food.",
+    "**Nuclear energy** contributes about three per cent of electricity. **Homi Bhabha** designed a programme in three stages, using natural uranium first, then plutonium in fast breeder reactors, and finally thorium, of which India possesses large deposits. The **SHANTI Act of December 2025** replaced the laws of 1962 and 2010 and allows private companies to build and operate plants. The goal is a hundred gigawatts by 2047. Liability, waste, the need for water and the confidence of the neighbourhood remain difficult subjects.",
+    "The **transition** to clean energy was given a direction at Glasgow in 2021, when India announced net zero emissions by 2070. Solar electricity has become the cheapest new source. Its difficulty is the **evening**, when the sun has set and lamps, fans and kitchens are switched on. Batteries and pumped storage are needed. Transmission lines are late, so that some solar power has to be discarded. Cells and lithium come mainly from China. The deserts of Rajasthan, where the panels stand, are also the last home of the Great Indian Bustard, which has occupied the Supreme Court. For steel, fertiliser and refineries, where electricity cannot replace fuel directly, the **Green Hydrogen Mission** of 2023 aims at five million tonnes a year by 2030, provided that costs fall considerably.",
+    "A transition must also be **just**. Dhanbad, Korba and Singrauli live from coal, and so do the freight income of the railways and the budgets of several States. If the mines close without new occupations having been created, the price of clean air will be paid by those who have breathed the dust. New industries, retraining and the restoration of mined land should be planned twenty years in advance.",
+    "The cheapest source of energy is that which is not used. The distribution of LED lamps under **UJALA**, star labels on appliances, the scheme of tradable targets for large factories, and building codes have saved the construction of many power stations. **Energy security** is usually defined as sufficient energy, at all times, at an affordable price and without destruction of nature. No single source fulfils all four conditions. Coal is reliable and dirty, the sun clean and intermittent, oil convenient and foreign, the atom steady and feared. **Diversity is therefore not a compromise between policies but the policy itself**, and its success will be noticed by how rarely people have to think about it."
    ],
-   "src": "Reports of the Ministry of New and Renewable Energy, November 2026; reference entries on the electricity sector, renewable energy and solar power in India; reports on the SHANTI Act"
+   "src": "Reports of the Ministry of New and Renewable Energy, November and December 2026; reference entries on the electricity sector, renewable energy and solar power in India; reports on the SHANTI Act"
   },
   {
    "h": "Transport: roads, railways, ports, airports and waterways",
    "q": "Examine the status and problems of transport infrastructure in India.",
    "paras": [
-    "**Why it matters.** A good is worth something only where it is wanted. Bad transport is like a customs duty inside one's own country. **Modes in freight**: roads carry around **two thirds**, railways a little more than a quarter, the rest goes by pipe, coast and river. The cheapest and cleanest modes are used least.",
-    "**Roads.** India has the second largest network, over sixty lakh kilometres. **National Highways** measured about **1.46 lakh kilometres** in March 2026, against 91,000 in 2014. They are about two per cent of the length and carry **some 40 per cent** of the traffic. **Expressways** in use measured more than 7,000 kilometres by some counts, with more under construction.",
-    "**Programmes**: the **Golden Quadrilateral** (from 1999) between Delhi, Mumbai, Chennai and Kolkata, **PM Gram Sadak Yojana (2000)** for villages, **Bharatmala (2017)** for 34,800 kilometres, **FASTag**. Studies found that firms near the Golden Quadrilateral became more productive, and that a village road takes workers out of farming into better jobs.",
-    "**Problems**: land, forest permission, contractors in debt, low bids with bad quality, poor maintenance, overloaded lorries. More than **1.7 lakh** people die on the roads each year, more than in any other country.",
-    "**Railways.** The first train ran in **1853**. Today there are about **69,900 route kilometres**, **99.6 per cent** electrified by 2026. They are among the largest employers in the country.",
-    "**Money**: the **operating ratio** for 2026-27 is planned at **98.4 per cent**. For a hundred rupees earned more than 98 are spent on running. Freight pays for passengers: goods are too dear and go by lorry, tickets are cheap. The budget pays for new lines.",
-    "**Freight corridors**: the **Eastern** and **Western** corridors, together **2,843 kilometres**, have been wholly in operation since **September 2026**. Lorries ride on trains, and goods trains double their speed. A new corridor from **Dankuni to Surat** was announced in the budget of 2026.",
-    "**Speed**: **Vande Bharat** trains since 2019, built in Chennai. The **Mumbai-Ahmedabad** line of 508 kilometres with Japanese help is under construction. **Seven** further high-speed corridors were proposed in 2026.",
-    "**Safety**: the accident of **Balasore** in June **2023** with nearly three hundred dead showed what a wrong signal can do. **Kavach**, an Indian system that brakes by itself, covers only a part of the lines. Crowded general coaches remain the everyday reality.",
-    "**Ports.** About **95 per cent** of foreign trade by volume and 70 by value goes by sea. There are **12 major ports** under the Centre in operation, among them **Mumbai, JNPT, Deendayal (Kandla), Chennai, Visakhapatnam and Paradip**, and about two hundred others under the States, of which some sixty handle cargo. **Mundra** is private and the largest. **Vizhinjam** in Kerala, opened in **2025**, is the first deep-water port for transhipment, work that Colombo and Singapore did for us. **Vadhavan** is being built. The time that ships wait has been cut to about a day.",
-    "**Sagarmala (2015)** wants industry led by ports. Laws of **2025** renewed the rules of ports and shipping. **Weak**: few ships under Indian flag, small shipbuilding, for which a package of nearly 70,000 crore was approved in 2025.",
-    "**Waterways.** **111** are declared national. The **Ganga** from Haldia to Varanasi is the first. Water needs least fuel, but depth, bridges and terminals are lacking, and dredging harms **dolphins**.",
-    "**Airports.** **165** in operation in July **2026**, against 74 in 2014. India is the third largest domestic market. **UDAN (2016)** supports small places: **679** routes to 95 airports by July 2026. Many routes were given up when the support ended. New airports at **Navi Mumbai** and **Jewar** relieve the large cities. **Problems**: tax on fuel, two airlines with most of the market, too few controllers. The accident at **Ahmedabad** in June **2025** shook confidence.",
-    "**Cities.** **Metro** lines grew from 248 kilometres in 2014 to about **1,155** in 2026, the third largest network of the world. Many carry fewer passengers than planned, because the way to the station is bad. **Buses** are the need of most, and there are far too few.",
-    "**Together.** **PM Gati Shakti (2021)** puts maps of sixteen and more ministries upon one another, so that the road is not dug up for the pipe a month later. **Multimodal parks**, one electronic window (**ULIP**).",
-    "**What next?** Move freight to rail and water. Maintain before building. Price roads honestly. Link villages in the hills. Make streets for walkers.",
-    "**Every infrastructure has two lives**: one at the inauguration and one after ten monsoons. India has become good at the first. It will be rich when the second also has **its own minister**."
+    "A good has value only where it is needed. Bad transport acts like a customs duty within one's own country: it makes the brick dearer in Assam and the apple cheaper for the grower in Himachal. In India roads carry about two thirds of the freight and railways somewhat more than a quarter, while pipelines, coastal ships and inland waterways take the rest. The means which are cheapest and cleanest for each tonne, water and rail, are thus used least.",
+    "The network of **roads** is the second longest in the world, with more than sixty lakh kilometres. National Highways grew from 91,000 kilometres in 2014 to about 1.46 lakh in March 2026. They make up some two per cent of the length and bear about forty per cent of the traffic. The **Golden Quadrilateral**, begun in 1999, connected Delhi, Mumbai, Chennai and Kolkata. Economists found that firms situated near it became more productive and that industry moved to smaller towns along the route. The rural roads built since 2000 under the **Pradhan Mantri Gram Sadak Yojana** changed villages in another way. Young people could leave agriculture and work in the nearest town, and children stayed longer at school. **Bharatmala**, approved in 2017, added economic corridors.",
+    "The problems are well known: delays in the acquisition of land and the clearance of forests, contractors in financial difficulties, bids so low that quality suffers, overloaded lorries, and maintenance that is postponed until a road has to be built anew. The gravest is **safety**. More than 1.7 lakh persons die on Indian roads each year, more than in any other country. Most are young, and many are pedestrians and riders of two-wheelers. Better design, helmets, control of speed, and treatment during the first hour save lives at low cost, as the reduction of deaths on the Mumbai-Pune Expressway has shown.",
+    "The **railways**, whose first train ran from Bombay to Thane in 1853, operate about 69,900 route kilometres, of which 99.6 per cent were electrified by 2026. Their finances suffer from an old habit. Freight is charged too much in order to keep passenger fares low, and as a result goods move to the road. The **operating ratio** planned for 2026-27 is 98.4 per cent, which means that of each hundred rupees earned more than ninety-eight are spent on running the trains, and new lines depend on the budget. The most important change of recent years is the completion of the **Eastern and Western Dedicated Freight Corridors**, 2,843 kilometres in all, in September 2026. Goods trains no longer have to wait for passenger trains, and their speed has roughly doubled. A further corridor from Dankuni to Surat was announced in the budget of 2026.",
+    "**Vande Bharat** trains, designed in Chennai, have run since 2019, and the high-speed line between Mumbai and Ahmedabad is under construction with Japanese support. In June 2023 nearly three hundred people died at Balasore because of a wrongly set signal. The Indian system **Kavach** applies the brakes automatically, but has so far been installed on only a part of the network. For the majority of travellers the daily reality is the crowded general coach, and whether investment is directed to it or to the prestige train is a question of distribution.",
+    "About ninety-five per cent of foreign trade by volume passes through **ports**. Twelve major ones are under the Union, and about two hundred others under the States, of which some sixty handle cargo. Mundra, privately operated, is the largest. **Vizhinjam** in Kerala, opened in 2025, is the first deep-water port at which containers can be transferred between large ships, work which was formerly done in Colombo and Singapore. **Sagarmala** (2015) seeks to connect ports with industry. Laws of 2025 replaced colonial statutes on shipping and ports, and a package of nearly 70,000 crore rupees is to revive shipbuilding, since only a small part of Indian trade is carried by Indian ships.",
+    "Of **inland waterways** 111 have been declared national, with the Ganga between Haldia and Varanasi as the first. Transport by water needs the least fuel. But the depth changes with the season, bridges are low and terminals few, and dredging disturbs dolphins and fishermen. In **aviation** the number of operational airports rose from 74 in 2014 to 165 in July 2026, and India has become the third largest domestic market. The **UDAN** scheme had opened 679 routes to ninety-five airports by then, though many were abandoned when the subsidy ended. New airports at Navi Mumbai and Jewar relieve the two largest cities. Taxes on fuel are high, two airlines dominate the market, and the accident at Ahmedabad in June 2025 raised questions about supervision.",
+    "In **cities** the length of metro lines increased from 248 kilometres in 2014 to about 1,155 in 2026. Many lines carry fewer passengers than expected, since the last kilometre from the station has been neglected. Buses, on which most citizens depend, are far too few. Footpaths, which everybody uses, are hardly mentioned in any plan.",
+    "Formerly each ministry built for itself, and a new road was dug up a month later for a pipe. **PM Gati Shakti**, introduced in October 2021, places the plans of many ministries on one digital map with forests, rivers and property. Together with the National Logistics Policy of 2022 and multimodal parks it is to reduce the cost of transport. The next tasks follow from the survey. Freight should be moved from road to rail and water by honest prices. Existing assets should be maintained before new ones are begun. Mountain regions need roads that respect their geology, for in Uttarakhand and Himachal widened highways slide into the river every monsoon. **Infrastructure has two lives, one on the day of inauguration and one after ten rainy seasons.** The first is reported, but it is the second in which people travel."
    ],
    "src": "PRS on the Demands for Grants 2026-27 for Railways and Roads; PIB on infrastructure, 2026, as reported; reference entries on freight corridors, Sagarmala, Bharatmala and UDAN"
   },
@@ -181,38 +167,219 @@
    "h": "Investment models and financing of infrastructure",
    "q": "Compare the different investment models for infrastructure. Why have public-private partnerships faced difficulties in India?",
    "paras": [
-    "**Investment** is spending today for income tomorrow. It may be **public**, **private**, **foreign** or in **partnership**, and it may be **greenfield**, from nothing, or **brownfield**, in something that stands.",
-    "**Theories of investment.** **Harrod-Domar**: savings and the productivity of capital. **Rosenstein-Rodan's big push**: many projects at once, since each is the customer of the other. **Ragnar Nurkse's balanced** and **Albert Hirschman's unbalanced** growth: invest in all, or in key sectors that pull the rest. The **Mahalanobis** model chose the second for heavy industry.",
-    "**Why is infrastructure special?** It is large, slow and cannot be moved. It earns for forty years and must be paid for in five. It is often a natural monopoly. Much of its use goes to people who do not pay. So the market alone builds too little, and the State alone lacks money and sometimes speed.",
-    "**Public-private partnership (PPP).** The public body and a private firm share work, risk and reward by a long contract. The asset serves the public. **Principle**: each **risk** should be borne by the one who can **handle it best**. Building risk by the builder, political risk by the State.",
-    "**The models.**",
-    "**BOT Toll** (build, operate, transfer): the firm raises the money, builds, collects toll for 20 to 30 years and gives back. It bears the risk of **traffic**.",
-    "**BOT Annuity**: the State pays a fixed amount every half year. The traffic risk is with the State.",
-    "**EPC** (engineering, procurement, construction): the State pays all, the firm designs and builds at a fixed price. No private capital. Fast.",
-    "**HAM (hybrid annuity, 2016)**: a mixture. The State pays **40 per cent** during construction, the firm brings **60** and is repaid in annuities with interest. The State collects the toll. It revived road building when BOT had died.",
-    "**TOT** (toll, operate, transfer): the State hands over a **finished** road for 20 to 30 years against a large sum paid at once.",
-    "**BOO** (build, own, operate), **BOOT**, **DBFOT** (design, build, finance, operate, transfer), used for airports and highways.",
-    "**Lease and management contracts**, **O&M** contracts, joint ventures.",
-    "**Swiss challenge**: a firm proposes a project, others may make better offers, and the first may match them.",
-    "**Examples.** Good: **Delhi and Mumbai airports**, **Cochin airport** with ten thousand shareholders, the Delhi-Gurugram road at first, many ports. Difficult: **Delhi Airport Metro Express**, given up by Reliance in **2013** and in court until 2024, and several road projects.",
-    "**Why did PPPs fall ill after 2011?**",
-    "**Bids too bold**: firms counted on wonders of traffic. **Land and permits** came late, and costs ran away. **Banks** lent short money for long projects and closed both eyes. **Contracts** were stiff and one-sided. **Disputes** lasted ten years. **Officials** feared investigators and decided nothing. Some firms padded the cost.",
-    "The **Vijay Kelkar Committee (2015)** recommended fair division of risk, renegotiation under rules, an institute (**3P India**), independent regulators, protection for honest decisions, and no PPP for very small projects.",
-    "**Money.**",
-    "**Budget**: capital spending of about **12.2 lakh crore** rupees in 2026-27, and interest-free loans of fifty years to States.",
-    "**Viability gap funding (2005)**: a grant of up to **20 per cent**, more in social sectors, for projects that are useful but do not pay.",
-    "**Institutions**: IIFCL, **NIIF (2015)**, **NABFID (2021)**, foreign development banks.",
-    "**Markets**: **InvITs**, bonds, pension and insurance funds.",
-    "**Monetisation**: the first **National Monetisation Pipeline (2021 to 2025)** aimed at six lakh crore. The second, of **February 2026**, has a target of **16.72 lakh crore** over five years to 2030 in twelve sectors. **Idea**: sell the use, not the ownership, and build anew with the money. **Critics** fear monopolies and higher charges.",
-    "**Risk Guarantee Fund** of the budget **2026-27**: a partial guarantee to lenders during the building phase, when projects are most often in danger.",
-    "**National Infrastructure Pipeline (2019 to 2025)**: a list of projects of 111 lakh crore.",
-    "**Which model when?** Heavy and certain traffic: BOT. Moderate: HAM. Poor or strategic regions: EPC. Finished assets: TOT. Schools, hospitals and water need care, since what is easily **measured** is not all that counts.",
-    "**Foreign models.** **Britain's** private finance contracts became so dear that the country stopped them in **2018**. **Chile** ended road contracts when a fixed **value** of toll had been earned, however long it took, a clever answer to uncertain traffic. **Korea** and Australia share losses and gains within bands.",
-    "**Public interest.** Contracts should be public. A toll that goes on when the road has long been paid is a **private tax**. Users need a voice.",
-    "**Conclusion.** A partnership is not a way to get something for nothing. Someone always pays, the user or the taxpayer, today or later. **A good model is one in which everybody knows from the beginning who that is.**"
+    "To invest is to give up something today in order to have more tomorrow. The theory of development has asked in what order a poor country should do this. **Paul Rosenstein-Rodan** recommended in 1943 a **big push**, since a shoe factory fails if nobody but its own workers can buy shoes, whereas many factories built at the same time create customers for one another. **Ragnar Nurkse** developed from this the idea of **balanced growth**. **Albert Hirschman** objected that a country able to invest everywhere at once would not be poor, and advised **unbalanced growth**, in which a few key industries pull others along by their demand. The Second Plan of **Mahalanobis** followed the latter path.",
+    "**Infrastructure** is a special kind of investment. It is large, cannot be moved, takes years to build and decades to repay. It is often a natural monopoly, because nobody builds a second railway beside the first. And many who benefit do not pay, such as the owner whose land becomes more valuable near a metro station. The market alone therefore provides too little of it, while the State lacks money and sometimes speed. **Public-private partnership** tries to combine the two. A public authority and a private firm share tasks, risks and income by a long contract. The guiding principle is that each risk should be borne by the party which can control it best: construction by the builder, permits and politics by the State.",
+    "The **models** differ in who pays and who bears which risk. In **EPC**, engineering, procurement and construction, the State pays everything and the firm designs and builds for a fixed price. In **BOT-toll**, build, operate and transfer, the firm raises the money, builds the road, collects toll for twenty to thirty years and then returns it. It carries the risk that fewer vehicles come than expected. In **BOT-annuity** the State keeps the toll and pays a fixed amount every half year. The **hybrid annuity model** of 2016, **HAM**, lies between them. The State pays forty per cent during construction, the firm finances the rest and is repaid in instalments with interest, and the risk of traffic remains with the State. In **TOT**, toll, operate and transfer, an existing road is handed over for a period against a large payment in advance. For airports and ports **DBFOT**, design, build, finance, operate and transfer, is common. Under a **Swiss challenge** a firm proposes a project of its own, others may make better offers, and the first has the right to match them.",
+    "Good **examples** are the airports of Delhi and Mumbai and several ports. The airport of Cochin was financed by some ten thousand shareholders, many of them Indians working abroad. A difficult example is the Airport Metro Express in Delhi, which the private partner gave up in 2013 and which occupied the courts until 2024.",
+    "Between 2005 and 2012 India had one of the largest programmes of partnerships in the world. Then it **fell ill**, for reasons from which one can learn. In the general optimism firms had offered sums that could be earned only with miraculous traffic. Land and clearances came late, so that costs ran away. Banks had lent for five or seven years to projects that needed twenty. Contracts were rigid and gave no answer to changed conditions. Disputes lasted a decade. Officials feared inquiries by vigilance agencies and preferred to decide nothing. Some promoters had inflated costs and withdrawn their own capital. In the end roads remained half finished and banks were left with bad loans.",
+    "A committee under **Vijay Kelkar** examined the experience in 2015. It recommended allocating risks more sensibly, permitting renegotiation under clear rules, establishing independent regulators and an institute for expertise, protecting officials who decide in good faith, and not using partnerships for very small projects or as a way of avoiding public responsibility.",
+    "Where does the **money** come from today? The largest part comes again from the **budget**. The Centre has provided about 12.2 lakh crore rupees for capital expenditure in 2026-27 and lends to the States for fifty years without interest. **Viability gap funding**, introduced in 2005, gives a grant to projects that are useful to society but not profitable enough. Specialised institutions such as the National Investment and Infrastructure Fund of 2015 and the National Bank for Financing Infrastructure and Development of 2021 provide long-term capital. Infrastructure investment trusts, bonds, insurance companies and pension funds bring in savers. A **Risk Guarantee Fund** announced in the budget of 2026-27 is to cover a part of the lenders' risk during construction, when most projects fail.",
+    "A further source is the **monetisation** of existing assets. The first National Monetisation Pipeline of 2021 to 2025 aimed at six lakh crore rupees. The second, published in February 2026, names a potential of 16.72 lakh crore over five years. The use of an asset, not its ownership, is transferred for a period, and the proceeds are to finance new construction. Critics fear private monopolies and higher charges, and ask whether the money will really be invested and not used to fill holes in the budget.",
+    "Which model is suitable **when**? Where traffic is heavy and predictable, BOT can work. Where it is moderate, HAM divides the risk reasonably. Remote and strategic regions need EPC. Finished assets lend themselves to TOT. In schools, hospitals and water supply great caution is advisable, since a contract can measure the number of beds but not the attention of a nurse. **Abroad** Britain stopped its private finance contracts in 2018, because they had proved more expensive than public loans. Chile found an elegant answer to uncertain traffic: the concession ends when a previously fixed amount of toll has been earned, however long this takes.",
+    "The public has a right to know what has been promised in its name. Contracts and traffic figures should therefore be published, and a toll should end when a road has been paid for. A partnership does not provide anything for nothing. **In the end either the user or the taxpayer pays, now or later.** The best model is that in which everybody knows from the beginning who it will be, and nobody can afterwards pass the bill to someone who was not present."
    ],
    "src": "Reference entries on public-private partnership and viability gap funding; reports on NMP 2.0 and the Budget 2026-27; PRS on road transport"
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-24",
+ "qa": [
+  {
+   "q": "(a) Discuss the challenges of India's energy transition. (b) How can transport infrastructure be made more efficient and safe?",
+   "marks": 15,
+   "words": 250,
+   "intro": "India had 318.48 GW of non-fossil capacity on 30 November 2026. At the same time coal still produces about seven tenths of electricity.",
+   "parts": [
+    {
+     "h": "(a) Energy transition",
+     "points": [
+      {
+       "b": "Growing demand",
+       "t": "Energy use per person is only about a third of the world average and must rise."
+      },
+      {
+       "b": "Evening peak",
+       "t": "Solar power falls when household demand rises, so storage is essential."
+      },
+      {
+       "b": "Weak distribution companies",
+       "t": "Losses and late subsidies reduce their ability to buy clean power."
+      },
+      {
+       "b": "Grid delay",
+       "t": "New lines must reach solar and wind areas in time."
+      },
+      {
+       "b": "Import dependence",
+       "t": "Solar cells, batteries and critical minerals come largely from China."
+      },
+      {
+       "b": "Oil security",
+       "t": "Nearly nine tenths of crude oil is imported."
+      },
+      {
+       "b": "Land and wildlife",
+       "t": "Solar parks and lines affect grazing land and the Great Indian Bustard."
+      },
+      {
+       "b": "Just transition",
+       "t": "Coal districts such as Dhanbad and Korba need new work before mines close."
+      },
+      {
+       "b": "Affordable finance",
+       "t": "Long-term low-cost loans are needed for storage and green hydrogen."
+      }
+     ]
+    },
+    {
+     "h": "(b) Efficient and safe transport",
+     "points": [
+      {
+       "b": "Shift to rail",
+       "t": "The freight corridors completed in 2026 can take heavy goods from highways."
+      },
+      {
+       "b": "Water transport",
+       "t": "Coastal shipping and inland waterways use less fuel for each tonne."
+      },
+      {
+       "b": "Joint planning",
+       "t": "Gati Shakti places roads, pipes and lines on one map."
+      },
+      {
+       "b": "Regular maintenance",
+       "t": "Funds for repair should be protected in every project."
+      },
+      {
+       "b": "Road safety",
+       "t": "More than 1.7 lakh deaths a year call for safer design and speed control."
+      },
+      {
+       "b": "Rail safety",
+       "t": "Kavach should cover busy routes quickly after lessons from Balasore."
+      },
+      {
+       "b": "Fair rail prices",
+       "t": "Freight should not carry most of the cost of passenger service."
+      },
+      {
+       "b": "Public transport",
+       "t": "Buses, footpaths and links to metro stations serve most city travellers."
+      },
+      {
+       "b": "Hill roads",
+       "t": "Geological study should guide width and slope in the Himalaya."
+      }
+     ]
+    }
+   ],
+   "close": "Infrastructure should be judged by service over its whole life. Clean energy and safe movement need maintenance and planning as much as new construction.",
+   "plus": [
+    {
+     "b": "Target",
+     "t": "500 GW of non-fossil capacity by 2030 and net zero by 2070."
+    },
+    {
+     "b": "Law",
+     "t": "The SHANTI Act (December 2025) opened nuclear power to private companies."
+    },
+    {
+     "b": "Data",
+     "t": "National Highways grew from 91,000 km in 2014 to about 1.46 lakh km in March 2026."
+    },
+    {
+     "b": "Example",
+     "t": "Losses in Delhi's power supply fell sharply after private participation began in 2002."
+    }
+   ]
+  },
+  {
+   "q": "(a) Compare the main investment models for infrastructure. (b) Why did many public-private partnerships fail in India, and what are the lessons?",
+   "marks": 10,
+   "words": 150,
+   "intro": "Infrastructure needs large capital and gives slow returns. Partnership models divide cost and risk between the State and private firms.",
+   "parts": [
+    {
+     "h": "(a) Models",
+     "points": [
+      {
+       "b": "EPC",
+       "t": "The State pays and the firm designs and builds at a fixed price."
+      },
+      {
+       "b": "BOT-toll",
+       "t": "The firm invests, collects toll and bears the traffic risk."
+      },
+      {
+       "b": "BOT-annuity",
+       "t": "The firm receives fixed payments, and the State keeps the traffic risk."
+      },
+      {
+       "b": "HAM",
+       "t": "The State pays 40 per cent during construction and the rest in later instalments."
+      },
+      {
+       "b": "TOT",
+       "t": "A finished road is leased for years against an advance payment."
+      },
+      {
+       "b": "DBFOT",
+       "t": "The firm designs, builds, finances and runs assets such as airports."
+      },
+      {
+       "b": "Swiss challenge",
+       "t": "Rivals may improve a private proposal, and its author can match the best offer."
+      }
+     ]
+    },
+    {
+     "h": "(b) Failures and lessons",
+     "points": [
+      {
+       "b": "Unreal bids",
+       "t": "Firms expected too much traffic, so estimates should be tested independently."
+      },
+      {
+       "b": "Late land",
+       "t": "Work should start only when most land and permissions are ready."
+      },
+      {
+       "b": "Wrong finance",
+       "t": "Short bank loans did not suit projects that earn over decades."
+      },
+      {
+       "b": "Rigid contracts",
+       "t": "Clear rules are needed for renegotiation when conditions change."
+      },
+      {
+       "b": "Slow disputes",
+       "t": "Expert bodies should settle claims within fixed months."
+      },
+      {
+       "b": "Fear in decisions",
+       "t": "Honest officers need protection, as the Kelkar Committee advised in 2015."
+      },
+      {
+       "b": "Public openness",
+       "t": "Contracts, tolls and traffic data should be published."
+      }
+     ]
+    }
+   ],
+   "close": "No model removes cost; it only decides who pays and who bears risk. Honest estimates and flexible contracts are the first conditions of success.",
+   "plus": [
+    {
+     "b": "Example",
+     "t": "Chile ends a road concession once an agreed toll revenue has been earned."
+    },
+    {
+     "b": "Fund",
+     "t": "Viability gap funding supports useful projects that are not profitable enough."
+    },
+    {
+     "b": "Data",
+     "t": "The second monetisation pipeline (2026) names a potential of 16.72 lakh crore rupees."
+    }
+   ]
+  }
+ ]
 }

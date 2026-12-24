@@ -751,13 +751,14 @@
   "gs": "GS3",
   "subject": "Economy",
   "title": "Food processing and land reforms",
-  "summary": "Food processing and supply chains, land reforms since 1947, and present questions of leasing, titles and acquisition.",
+  "summary": "Food processing, supply chains, land reforms and present land questions, in full chapters.",
   "concepts": [
    "Food processing: scope, location and requirements",
    "Supply chain management in food processing",
    "Land reforms in India",
    "Land today: leasing, records, acquisition and consolidation"
-  ]
+  ],
+  "qa": 2
  },
  {
   "id": "liberalisation-industry",
@@ -768,12 +769,13 @@
   "gs": "GS3",
   "subject": "Economy",
   "title": "Liberalisation and industrial policy",
-  "summary": "Industrial policy before 1991, the reforms and their results, and industry today.",
+  "summary": "Industrial policy before 1991, the reforms, and industry today, in full chapters.",
   "concepts": [
    "Industrial policy before 1991",
    "The reforms of 1991 and after",
    "Industrial growth after liberalisation: MSMEs, Make in India, insolvency"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "infrastructure-investment",
@@ -785,12 +787,13 @@
   "gs": "GS3",
   "subject": "Economy",
   "title": "Infrastructure and investment models",
-  "summary": "Energy, transport, and the models and money for building them.",
+  "summary": "Energy, transport and investment models, in full chapters.",
   "concepts": [
    "Energy",
    "Transport: roads, railways, ports, airports and waterways",
    "Investment models and financing of infrastructure"
-  ]
+  ],
+  "qa": 2
  },
  {
   "id": "science-technology",
@@ -803,7 +806,7 @@
   "gs": "GS3",
   "subject": "Science and technology",
   "title": "Science and technology",
-  "summary": "Everyday applications, achievements of Indians, indigenisation, space, IT and AI, robotics and nano, biotechnology, and intellectual property.",
+  "summary": "Everyday science, Indian achievements, indigenisation, space, AI and quantum, robotics, biotechnology and patents, in full chapters.",
   "concepts": [
    "Science and technology in everyday life",
    "Achievements of Indians in science and technology",
@@ -813,7 +816,8 @@
    "Robotics and nanotechnology",
    "Biotechnology",
    "Intellectual property rights"
-  ]
+  ],
+  "qa": 3
  },
  {
   "id": "environment-conservation",
@@ -824,14 +828,15 @@
   "gs": "GS3",
   "subject": "Environment",
   "title": "Environment: ecology, conservation, pollution, climate and EIA",
-  "summary": "Ecology, biodiversity, pollution, climate change, and environmental impact assessment with the law.",
+  "summary": "Ecology, biodiversity, pollution, climate change and impact assessment, in full chapters.",
   "concepts": [
    "Ecology: ecosystems, food chains and cycles",
    "Conservation of biodiversity",
    "Environmental pollution and degradation",
    "Climate change: science, agreements and India's position",
    "Environmental impact assessment and environmental law"
-  ]
+  ],
+  "qa": 2
  },
  {
   "id": "disaster-management",
@@ -839,11 +844,12 @@
   "gs": "GS3",
   "subject": "Disaster management",
   "title": "Disaster management",
-  "summary": "Risk, law and institutions, the disaster cycle, and community preparedness, with two detailed chapters.",
+  "summary": "Law, institutions, the disaster cycle and community preparedness, in full chapters.",
   "concepts": [
    "Law and institutions of disaster management",
    "The disaster management cycle and community preparedness"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "internal-security-threats",
@@ -855,12 +861,13 @@
   "gs": "GS3",
   "subject": "Internal security",
   "title": "Internal security: extremism, external actors, terrorism and insurgency",
-  "summary": "Development and extremism, State and non-State actors, Kashmir, the North-East and the policy on terrorism.",
+  "summary": "Extremism, external actors, terrorism and insurgency, in full chapters.",
   "concepts": [
    "Development and the spread of extremism",
    "External state actors and non-state actors",
    "Terrorism, insurgency in Kashmir and the North-East"
-  ]
+  ],
+  "qa": 2
  },
  {
   "id": "cyber-borders-forces",
@@ -873,7 +880,7 @@
   "gs": "GS3",
   "subject": "Internal security",
   "title": "Cyber security, media, money laundering, borders, organised crime and forces",
-  "summary": "Six detailed chapters on cyber security, social media, money laundering, border management, organised crime and the security forces.",
+  "summary": "Cyber security, social media, money laundering, borders, organised crime and security forces, in full chapters.",
   "concepts": [
    "Cyber security",
    "Media and social networking sites in security",
@@ -881,7 +888,8 @@
    "Border areas: challenges and management",
    "Organised crime and terrorism",
    "Security forces and agencies and their mandates"
-  ]
+  ],
+  "qa": 3
  },
  {
   "id": "foundational-values",

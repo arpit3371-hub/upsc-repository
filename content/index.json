@@ -18,6 +18,11 @@
  "log": [
   {
    "date": "2026-12-24",
+   "text": "GS3 is complete in full book chapters, from economy to internal security, with model answers under every topic.",
+   "ref": ""
+  },
+  {
+   "date": "2026-12-24",
    "text": "GS3 economy and agriculture rewritten in full book chapters, with nine questions and model answers.",
    "ref": ""
   },
@@ -160,11 +165,6 @@
    "date": "2026-12-24",
    "text": "Farm fires that satellites miss",
    "ref": "i-farm-fires"
-  },
-  {
-   "date": "2026-12-23",
-   "text": "A quote or shloka of the day now appears on the Today page and changes every midnight.",
-   "ref": ""
   }
  ],
  "months": [

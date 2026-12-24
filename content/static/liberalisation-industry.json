@@ -1,0 +1,160 @@
+{
+ "id": "liberalisation-industry",
+ "topic": "c08",
+ "topics": [
+  "c08"
+ ],
+ "gs": "GS3",
+ "subject": "Economy",
+ "title": "Liberalisation and industrial policy",
+ "summary": "Industrial policy before 1991, the reforms and their results, and industry today.",
+ "intro": "Why did India build walls, why did it take them down, and why has industry still not become the great employer? Three chapters follow the story from 1948 to 2026.",
+ "sections": [
+  {
+   "h": "Before and after 1991",
+   "paras": [
+    "The contrast is the core of most questions."
+   ],
+   "table": {
+    "head": [
+     "Point",
+     "Before",
+     "After"
+    ],
+    "rows": [
+     [
+      "Licence",
+      "Needed for almost all industry",
+      "Only for a few"
+     ],
+     [
+      "State monopoly",
+      "17 industries",
+      "Railways, parts of atomic energy"
+     ],
+     [
+      "Foreign investment",
+      "Up to 40%",
+      "Up to 100% in most branches"
+     ],
+     [
+      "Customs duty",
+      "Peak above 150%",
+      "About 10% by 2007-08"
+     ],
+     [
+      "Rupee",
+      "Fixed",
+      "Market rate, managed"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Present position",
+   "paras": [
+    "Manufacturing gives **17 to 18%** of GDP and **12.1%** of jobs (2025). Production linked incentives had brought investment of about **2.40 lakh crore** rupees by March 2026."
+   ]
+  }
+ ],
+ "traps": [
+  "Stabilisation is short-term, structural adjustment long-term.",
+  "Disinvestment can leave control with the State. Strategic sale transfers it.",
+  "The Insolvency Code allows 330 days in all, including litigation.",
+  "Growth had begun to rise in the 1980s, before 1991."
+ ],
+ "q": {
+  "text": "Has industrial policy returned to India? Compare the production linked incentive scheme with the licence system.",
+  "marks": 15,
+  "frame": [
+   "Introduction: policy after 2020.",
+   "Licence raj: permission, protection, no discipline.",
+   "PLI: reward for additional output, limited time.",
+   "Risks: assembly, dependence, choice of winners.",
+   "Conclusion: discipline and exit decide."
+  ]
+ },
+ "sources": [
+  {
+   "t": "Wikipedia, Economic liberalisation in India",
+   "u": "https://en.wikipedia.org/wiki/Economic_liberalisation_in_India"
+  },
+  {
+   "t": "Wikipedia, Licence Raj",
+   "u": "https://en.wikipedia.org/wiki/Licence_Raj"
+  },
+  {
+   "t": "Wikipedia, Insolvency and Bankruptcy Code, 2016",
+   "u": "https://en.wikipedia.org/wiki/Insolvency_and_Bankruptcy_Code,_2016"
+  },
+  {
+   "t": "PIB, Economic Survey 2025-26",
+   "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=2219912"
+  }
+ ],
+ "concepts": [
+  {
+   "h": "Industrial policy before 1991",
+   "q": "Trace the evolution of industrial policy in India up to 1991 and assess its results.",
+   "paras": [
+    "**The start.** In 1947 India had cotton and jute mills, sugar, cement and one large steel works, mostly around Bombay and Calcutta. Industry gave perhaps a tenth of income. It bought its machines abroad.",
+    "**Resolution of 1948.** It founded the **mixed economy**. Arms, atomic energy and railways were for the State. Six basic industries would see new units only by the State. The rest was open to private owners under regulation.",
+    "**Industries (Development and Regulation) Act, 1951.** To start, to expand, to move or to make a new product required a **licence**. This law was the tool of all that followed.",
+    "**Resolution of 1956**, often called the economic constitution of India. It followed the goal of a **socialistic pattern of society** adopted at **Avadi** in 1955. **Schedule A**: **17** industries reserved for the State, such as steel, heavy machines, coal, oil, air and rail transport. **Schedule B**: **12** in which the State would increasingly take the lead. **Schedule C**: the rest, for private owners under licence. Small industry and backward regions were to be helped.",
+    "**The idea** came from **Nehru and Mahalanobis**: a poor country must make its own steel and machines, or it will remain dependent. It must use scarce capital by plan, prevent monopolies and spread industry over the country.",
+    "**Tightening.** The **Monopolies (MRTP) Act of 1969** placed firms above a certain size under control. **Nationalisation** of banks (1969), general insurance (1972) and coal (1971 to 1973). The **Foreign Exchange Regulation Act (1973)** limited foreign holdings to 40 per cent. **IBM and Coca-Cola** left in 1977 to 1978. The policy of **1977** under the Janata government favoured **small and village** industry and reserved more than five hundred, later over **eight hundred**, goods for it.",
+    "**Loosening.** The statement of **1980** and the measures of Rajiv Gandhi after **1985** allowed more capacity than licensed, computers and some imports. **Maruti** (1983) with Suzuki showed what competition can do. Growth rose above five per cent, but on borrowed money.",
+    "**Results on the credit side.** A wide base, from watches to turbines. Skilled engineers and managers. Dams, steel towns, research laboratories, **ISRO, BHEL, ONGC**. Industry in regions that no private owner would have chosen. Medicines at a fraction of world prices, thanks to the **Patents Act of 1970**.",
+    "**On the debit side.** **C. Rajagopalachari** coined the phrase **licence-permit-quota raj**. A businessman needed dozens of signatures. Large houses kept licences in order to **block** rivals, as the **Dutt Committee** of 1969 showed. Behind high duties quality stood still. One waited years for a scooter or a telephone, and the **Ambassador** car hardly changed in three decades. **Jagdish Bhagwati and Padma Desai (1970)** and **Jagdish Bhagwati with T.N. Srinivasan** described the waste. **Anne Krueger**, looking at India and Turkey, invented the notion of the **rent-seeking society** (1974): people spend their energy on winning permits and not on making things.",
+    "**Small industry** was protected so well that it did not wish to grow. Goods reserved for tiny workshops, such as garments and toys, were exactly those with which **East Asia** conquered the world.",
+    "**Public enterprises** were asked to give jobs, sell cheaply, go to backward places and make profits all at once. Many could do none of it.",
+    "**Regional policy**: **freight equalisation** from the 1950s to about 1993 sold steel and coal at one price everywhere. Bihar and Bengal lost the advantage of their mines.",
+    "**Judgment.** Critics such as **Arvind Panagariya** see lost decades. Others recall that before 1950 India had hardly grown for half a century, that Korea also began with protection, and that without the engineers of 1960 there would be no software of 2000. The difference with Korea was not protection but **discipline**. Seoul withdrew help from firms that did not **export**. Delhi withdrew it from nobody.",
+    "**Why did it not change earlier?** It served many: the official with the pen, the industrialist with the licence, the union with the safe post, the politician with the election fund. **Pranab Bardhan** saw in this a coalition in which each could veto and none could lead.",
+    "A bandage is good for a wound. After forty years, the arm beneath it had **forgotten how to move**."
+   ],
+   "src": "Reference entries on the Industrial Policy Resolution of 1956, the licence raj, the Mahalanobis model and the Bombay Plan"
+  },
+  {
+   "h": "The reforms of 1991 and after",
+   "q": "What led to the economic reforms of 1991? Explain their components and assess them.",
+   "paras": [
+    "**The crisis.** All through the 1980s the State spent more than it earned and borrowed abroad at high interest. In August **1990** Iraq occupied Kuwait. Oil became dear, and Indian workers in the Gulf came home and sent nothing. The Soviet Union, a great customer, fell apart. Governments in Delhi changed. By the middle of **1991** the reserves paid for some **three weeks** of imports. **Gold** was sent to London and Switzerland. Inflation went above 13 per cent.",
+    "**P.V. Narasimha Rao** became Prime Minister in June and made the economist **Manmohan Singh** finance minister. On **24 July 1991** the latter quoted **Victor Hugo**: no power on earth can stop an idea whose time has come.",
+    "**Two parts.** **Stabilisation** for the emergency: devaluation of about a fifth in July, a loan of the **IMF**, cuts in the deficit. **Structural adjustment** for the long run. It is summed up as **LPG**.",
+    "**Liberalisation.** Licences were abolished for all but **18** industries, today only a handful such as arms, explosives, tobacco and hazardous chemicals. The list reserved for the State shrank from 17 to **8** and is now mainly **railways** and parts of atomic energy. The size limits of the monopolies law went, and the **Competition Act (2002)** took its place. Interest rates were freed, **SEBI** received legal powers in 1992, private banks were licensed. Income tax and duties were cut on the advice of **Raja Chelliah**.",
+    "**Privatisation.** At first only small packets of shares were sold, **disinvestment**. From **1999 to 2004** control was sold in some cases: **Modern Foods, BALCO, VSNL, Hindustan Zinc, Maruti**. **Air India** returned to the Tatas in **January 2022**. **LIC** was listed in 2022. The policy of **2021** keeps a minimum presence in four **strategic** sectors.",
+    "**Globalisation.** Peak customs duty fell from more than **150 per cent** to about ten in 2007 to 2008. The rupee was made convertible for trade. **Foreign investment** was welcomed, at first up to 51 per cent, now up to 100 in most branches. The **Foreign Exchange Management Act (1999)** treats offences as civil matters.",
+    "**Second generation.** The Electricity Act (2003), fiscal responsibility (2003), special economic zones (2005), **GST (2017)**, the **Insolvency Code (2016)**, **labour codes (2025)**. The **SHANTI Act** of December **2025** opened **nuclear power** to private companies.",
+    "**What was achieved?** Growth rose from 3.5 and 5 to **six to eight per cent**. Income per head has multiplied. Extreme poverty fell. Telephones came from five million lines to more than a billion connections. Software, medicines and motorcycles became world class. Reserves grew from **one** billion dollars in the worst week to several hundred.",
+    "**What was not?** Agriculture was hardly touched, and public investment in it fell. **Manufacturing** kept its share of some **17 to 18 per cent** and gave few jobs. Inequality rose. Health and schools had to wait. Reform went by **stealth**, as **Rob Jenkins** and others noted, and was seldom explained to voters. **Crony** capitalism took the place of the licence: spectrum, coal and land were given to friends, until the Supreme Court cancelled **122** telephone licences in **2012** and **204** coal blocks in **2014**.",
+    "**The debate.** **Bhagwati and Panagariya**: growth is the great remover of poverty, and more reform is needed in land and labour. **Drèze and Sen**: growth without public services is a building without a floor. **Prabhat Patnaik**: the State has given up its freedom to finance capital. **Dani Rodrik and Arvind Subramanian** (2004) found that growth had already turned around **1980**, when the government became friendlier to business, before it became friendlier to markets.",
+    "**Then and now.** Since about 2018 duties have been raised for many goods, and **industrial policy** has returned with production incentives and **Atmanirbhar Bharat**. It is no return to 1956. The State no longer says who may produce. It pays those who produce more. Whether it can stop paying in time is the question on which Korea succeeded.",
+    "**What remains?** Factor markets: **land, labour, capital, power**. Small firms that grow. Justice in reasonable time. States as the place of the next reforms.",
+    "In 1991 India opened because the purse was empty. This was painful and gave courage. The more difficult reforms need the opposite, **courage while the purse is full**."
+   ],
+   "src": "Reference entries on the crisis of 1991, economic liberalisation, privatisation and FDI in India; PIB on the Economic Survey 2025-26"
+  },
+  {
+   "h": "Industrial growth after liberalisation: MSMEs, Make in India, insolvency",
+   "q": "How have changes in industrial policy affected industrial growth? Discuss the present problems of Indian industry.",
+   "paras": [
+    "**The record.** Industry has grown after 1991, but in waves. **1992 to 1996**: a boom of new investment. **1997 to 2002**: overcapacity and restructuring. **2003 to 2008**: the best years, at eight to ten per cent, carried by world demand, credit and roads. After **2011** the **twin balance sheet** problem: companies with too much debt and banks with bad loans. **2020**: collapse and recovery. In the first half of **2025-26** manufacturing grew by **8.4 per cent**.",
+    "The **share** of manufacturing has nevertheless stayed at **17 to 18 per cent** of GDP. The policies of 2011 and 2014 wanted **25**. In China it was above thirty in its best time. Its share in work was **12.1 per cent** in 2025.",
+    "**What changed inside?** Cars, motorcycles, medicines, chemicals and refining became strong. **Electronics** is the new star: mobile telephones were once imported and are now among the first exports. Capital goods, toys and garments lost ground to China, Bangladesh and Vietnam. Production became more **capital-intensive** in a country with much labour. Many firms hire contract workers in order to avoid the law.",
+    "**Small and medium enterprises.** The **MSME** definition since **April 2025**: **micro** up to 2.5 crore rupees of investment and 10 crore turnover, **small** 25 and 100, **medium** 125 and 500. They give about **30 per cent** of GDP, over **45 per cent** of exports and work to many crores. **Problems**: credit, **late payment** by large buyers and the State, old machines, power, papers, and no wish to grow because benefits end. Economists speak of a **missing middle**: very many dwarfs, a few giants. **Help**: Udyam registration, credit guarantees, **TReDS**, clusters, the **GeM** portal, the rule that public bodies buy 25 per cent from them, and a tax rule since 2024 that punishes payment after 45 days.",
+    "**Make in India (25 September 2014)** wanted investment, less paper and strong branches. India rose from place 142 to **63** in the World Bank's list on doing business, before the list was stopped for faulty data.",
+    "**Production linked incentives (2020)** pay 4 to 6 per cent or more on **additional** sales for some years in **14** sectors. By March **2026** investment of about **2.40 lakh crore** rupees and sales of over 23 lakh crore were reported. Telephones and medicines took most. Textiles and batteries lagged behind. **Critics**, among them **Raghuram Rajan**, ask how much is really **made** here and how much only put together, and what happens when the money ends.",
+    "**Semiconductors.** A mission of 76,000 crore rupees since 2021, with a second phase approved in **2026**. Packing plants in Gujarat and Assam began production, and a large factory at **Dholera** is being built.",
+    "**Insolvency and Bankruptcy Code (2016).** Before, a bankrupt owner stayed in his chair for years. Under the Code creditors take over, look for a buyer within **180 days**, at most **330** with court time, or close the firm. **Essar Steel** and **Bhushan Steel** are the great cases. **Effect**: owners pay in order not to lose the firm. **Weaknesses**: delays of two years and more, creditors who receive about a third of their claims on average, few judges in the **NCLT**.",
+    "**Other tools.** Industrial corridors and twelve new smart cities (2024). **National Logistics Policy (2022)**. Labour codes. Lower corporate tax. **Special economic zones** gave exports and also land for speculators. **National Manufacturing Mission** (2025).",
+    "**Why does industry not take off?** Power is dear, since factories pay for the farmer's free pump. **Logistics** cost has been estimated at eight to nine per cent of GDP by newer studies, less than the 13 or 14 once quoted. Land is slow. Skills are few. **Research** gets about **0.64 per cent** of GDP, in China and Korea several times as much. Courts are slow. Duties on parts make final goods dear, an **inverted** structure. Demand at home is weak in the lower half.",
+    "**The next stage.** Join world chains while they move from China. Choose sectors with many hands, garments, shoes, furniture, food. Build housing for women workers. Let firms grow without losing help at once. Use **green** steel and hydrogen before others tax our carbon. The European **carbon border** tax has applied in full since January **2026**.",
+    "**A second view.** **Raghuram Rajan and Rohit Lamba**, in **Breaking the Mould (2023)**, doubt that India can repeat China. They advise services, design and people. **Others** answer that no large country has become rich without factories, and that not every young person from Gaya can write programs.",
+    "Probably both are right, and both roads begin at the same place. Whether a girl will one day run a loom, a laboratory or a call centre, **she must first be taught to read**. It is the cheapest industrial policy, and the only one that has never failed."
+   ],
+   "src": "PIB on the Economic Survey 2025-26; reports on PLI and FDI in 2025-26; reference entries on Make in India, PLI schemes and the Insolvency Code"
+  }
+ ],
+ "updated": "2026-12-24"
+}

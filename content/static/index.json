@@ -472,12 +472,137 @@
   "summary": "What each model does differently and one lesson from each."
  },
  {
+  "id": "economy-growth-planning-employment",
+  "topic": "c01",
+  "topics": [
+   "c01"
+  ],
+  "gs": "GS3",
+  "subject": "Economy",
+  "title": "Indian economy: growth, planning, resources and employment",
+  "summary": "National income, planning, mobilisation of resources, employment, money and inflation, and the external sector.",
+  "concepts": [
+   "Growth, development and national income",
+   "Planning in India: from five-year plans to NITI Aayog",
+   "Mobilisation of resources: savings, taxes, markets and foreign capital",
+   "Employment and unemployment",
+   "Money, banking and inflation",
+   "External sector: trade, balance of payments and the rupee"
+  ]
+ },
+ {
+  "id": "inclusive-growth",
+  "topic": "c02",
+  "topics": [
+   "c02"
+  ],
+  "gs": "GS3",
+  "subject": "Economy",
+  "title": "Inclusive growth",
+  "summary": "Meaning, need and measures of inclusive growth, financial inclusion and social security.",
+  "concepts": [
+   "Inclusive growth: meaning, need and measures",
+   "Financial inclusion and social security"
+  ]
+ },
+ {
   "id": "government-budgeting",
   "topic": "c03",
   "gs": "GS3",
   "subject": "Economy",
   "title": "Government budgeting",
-  "summary": "The budget cycle, funds, deficits, FRBM and how Parliament controls money."
+  "summary": "Budget process, types of budgeting, deficits and debt, GST and the Sixteenth Finance Commission.",
+  "concepts": [
+   "The budget process and types of budgeting",
+   "Deficits, debt and fiscal responsibility",
+   "Taxation, GST and the Finance Commission"
+  ]
+ },
+ {
+  "id": "crops-irrigation-marketing",
+  "topic": "c04",
+  "topics": [
+   "c04"
+  ],
+  "gs": "GS3",
+  "subject": "Economy",
+  "title": "Agriculture: crops, irrigation, marketing and e-technology",
+  "summary": "Cropping patterns, irrigation systems, storage, transport and marketing, and technology for farmers.",
+  "concepts": [
+   "Major crops and cropping patterns",
+   "Irrigation: types, systems and water use",
+   "Storage, transport and marketing of agricultural produce",
+   "E-technology in the aid of farmers"
+  ]
+ },
+ {
+  "id": "subsidies-msp-food-security",
+  "topic": "c05",
+  "topics": [
+   "c05"
+  ],
+  "gs": "GS3",
+  "subject": "Economy",
+  "title": "Farm subsidies, MSP, PDS, food security, missions and animal rearing",
+  "summary": "Direct and indirect subsidies, support prices, public distribution, buffer stocks, technology missions and livestock.",
+  "concepts": [
+   "Farm subsidies: direct and indirect",
+   "Minimum support price",
+   "Public distribution system, buffer stocks and food security",
+   "Technology missions in agriculture",
+   "Economics of animal rearing"
+  ]
+ },
+ {
+  "id": "food-processing-land",
+  "topic": "c06",
+  "topics": [
+   "c06",
+   "c07"
+  ],
+  "gs": "GS3",
+  "subject": "Economy",
+  "title": "Food processing and land reforms",
+  "summary": "Food processing and supply chains, land reforms since 1947, and present questions of leasing, titles and acquisition.",
+  "concepts": [
+   "Food processing: scope, location and requirements",
+   "Supply chain management in food processing",
+   "Land reforms in India",
+   "Land today: leasing, records, acquisition and consolidation"
+  ]
+ },
+ {
+  "id": "liberalisation-industry",
+  "topic": "c08",
+  "topics": [
+   "c08"
+  ],
+  "gs": "GS3",
+  "subject": "Economy",
+  "title": "Liberalisation and industrial policy",
+  "summary": "Industrial policy before 1991, the reforms and their results, and industry today.",
+  "concepts": [
+   "Industrial policy before 1991",
+   "The reforms of 1991 and after",
+   "Industrial growth after liberalisation: MSMEs, Make in India, insolvency"
+  ]
+ },
+ {
+  "id": "infrastructure-investment",
+  "topic": "c09",
+  "topics": [
+   "c09",
+   "c10"
+  ],
+  "gs": "GS3",
+  "subject": "Economy",
+  "title": "Infrastructure and investment models",
+  "summary": "Energy, transport, and the models and money for building them.",
+  "concepts": [
+   "Energy",
+   "Transport: roads, railways, ports, airports and waterways",
+   "Investment models and financing of infrastructure"
+  ]
  },
  {
   "id": "disaster-management",

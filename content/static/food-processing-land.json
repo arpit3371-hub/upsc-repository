@@ -1,0 +1,221 @@
+{
+ "id": "food-processing-land",
+ "topic": "c06",
+ "topics": [
+  "c06",
+  "c07"
+ ],
+ "gs": "GS3",
+ "subject": "Economy",
+ "title": "Food processing and land reforms",
+ "summary": "Food processing and supply chains, land reforms since 1947, and present questions of leasing, titles and acquisition.",
+ "intro": "Two topics that decide how much a farmer earns from an acre: what happens to the harvest, and to whom the acre belongs.",
+ "sections": [
+  {
+   "h": "Land reforms at a glance",
+   "paras": [
+    "Give the aim, the result and one example."
+   ],
+   "table": {
+    "head": [
+     "Measure",
+     "Result",
+     "Example"
+    ],
+    "rows": [
+     [
+      "Abolition of zamindari",
+      "Most successful",
+      "About two crore cultivators freed"
+     ],
+     [
+      "Tenancy reform",
+      "Good in few States",
+      "Operation Barga, Kerala"
+     ],
+     [
+      "Ceilings",
+      "Weak",
+      "About 2% of land distributed"
+     ],
+     [
+      "Consolidation",
+      "Regional",
+      "Punjab, Haryana, western UP"
+     ],
+     [
+      "Bhoodan",
+      "Moral force, small effect",
+      "Pochampally, 1951"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Land Acquisition Act, 2013",
+   "paras": [
+    "Consent of **80%** for private projects and **70%** for partnerships, social impact assessment, up to **four times** the market value in rural and **twice** in urban areas."
+   ]
+  },
+  {
+   "h": "Food processing",
+   "paras": [
+    "Processed food exports rose from **4.96** to **10.48 billion dollars** between 2014-15 and 2025-26."
+   ]
+  }
+ ],
+ "traps": [
+  "Land reform is a State subject. The First Amendment of 1951 protected the laws.",
+  "Registration of a sale is not a guarantee of title in India.",
+  "Upstream means before the factory, downstream after it."
+ ],
+ "q": {
+  "text": "Land leasing should be made legal and secure. Discuss with reference to small farmers.",
+  "marks": 15,
+  "frame": [
+   "Introduction: hidden tenancy.",
+   "Problems: no credit, insurance or relief.",
+   "Model Land Leasing Act of 2016 and its idea.",
+   "Safeguards for owner and tenant.",
+   "Conclusion: recognition of the one who tills."
+  ]
+ },
+ "sources": [
+  {
+   "t": "PIB, Food processing sector, December 2026",
+   "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350667"
+  },
+  {
+   "t": "Wikipedia, Land reform in India",
+   "u": "https://en.wikipedia.org/wiki/Land_reform_in_India"
+  },
+  {
+   "t": "Wikipedia, Land Acquisition Act, 2013",
+   "u": "https://en.wikipedia.org/wiki/Right_to_Fair_Compensation_and_Transparency_in_Land_Acquisition,_Rehabilitation_and_Resettlement_Act,_2013"
+  },
+  {
+   "t": "Wikipedia, Operation Barga",
+   "u": "https://en.wikipedia.org/wiki/Operation_Barga"
+  }
+ ],
+ "concepts": [
+  {
+   "h": "Food processing: scope, location and requirements",
+   "q": "Discuss the scope and significance of food processing industries in India and the factors in their location.",
+   "paras": [
+    "**What is it?** Processing turns raw produce into something that keeps longer, is easier to use or is worth more. **Primary**: cleaning, milling, chilling, as rice and milk. **Secondary**: flour to bread, tomato to paste. **Tertiary**: ready meals, snacks, baby food. India does much of the first and little of the last.",
+    "**Significance.**",
+    "**For farmers**: a second buyer, a better price, less waste. **For jobs**: it is among the largest employers in organised industry, needs few special skills and can stand in villages. Women find work near home. **For eaters**: food all year, safety, added vitamins. **For the country**: exports, less inflation in food. **For diversification**: a farmer leaves rice if a factory wants his maize or potato.",
+    "**Size and place.** Value added was put at **2.24 lakh crore** rupees in 2023-24. This is some **eight per cent** of manufacturing. Processed food exports rose from **4.96 billion dollars in 2014-15 to 10.48 in 2025-26**, and their share in farm exports from 13.7 to **20.45 per cent**. But of the harvest only a small part is processed, of fruits and vegetables a few per cent, against more than half in many rich countries. India is a leading producer of milk, mangoes, bananas, spices and pulses, and so the room for growth is large.",
+    "**Factors of location.**",
+    "**Raw material**: goods that spoil or lose weight are processed at the source. Sugar near cane, tomato paste near the field, fish at the harbour, tea in the garden.",
+    "**Market**: bread, ice cream and bakery near the city.",
+    "**Cold chain, power, water, roads, port.**",
+    "**Labour**, **credit**, **policy**: **Mega Food Parks**, tax relief, State incentives.",
+    "**Cluster**: **Nashik** for wine and raisins, **Anand** for milk, **Muzaffarpur** for litchi, **Sangli** for turmeric and grapes, **Guntur** for chilli, coastal **Andhra** for shrimp, **Indore** for snacks, **Agra** for petha.",
+    "**Upstream requirements**, before the factory: uniform quality, right **varieties** (a table tomato makes poor paste), steady supply, contracts, storage, sorting. **Downstream** requirements, after the factory: packing, brands, wholesale, retail, export standards, advertising, and return of waste.",
+    "**Why has it stayed small?**",
+    "**Supply**: small farms, many varieties, seasonal gluts. Factories run a hundred days.",
+    "**Cost**: power, credit, cartons, transport. The cold chain is broken.",
+    "**Structure**: more than nine of ten units are tiny and unregistered. They fry and grind in kitchens and lack capital and testing.",
+    "**Rules**: many permits, though the food safety authority now gives one licence.",
+    "**Demand**: Indians prefer fresh food, and rightly. Trust in packets is low.",
+    "**Export**: consignments are sent back for pesticides, antibiotics or toxins, as with spices in **2024**.",
+    "**Schemes.** **PM Kisan SAMPADA Yojana (2017)**: cold chains, parks, clusters. Since 2014-15 **899 projects** have been completed, with a capacity of nearly **240 lakh tonnes** a year and about 6.5 lakh jobs. **PMFME (2020)** helps tiny units with a subsidy of 35 per cent, brands and training, and follows **One District One Product**. About **1.9 lakh** loans have been paid. A **production linked incentive** of 10,900 crore supports brands and exports. **100 per cent foreign investment** is allowed. **World Food India** brings buyers. A National Institute of Food Technology in Bihar was announced in 2025.",
+    "**Successes to quote.** **Amul**. **Lijjat Papad**, begun in **1959** by seven women with 80 rupees and now a cooperative of some forty-five thousand sisters. **Kerala's** Kudumbashree. **Himachal's** HPMC with apple juice. **Sahyadri**. Women of **Mithila** with makhana.",
+    "**Dark sides.** **Ultra-processed** food, rich in sugar, salt and fat, brings diabetes and overweight, now also to the poor. In recent years the Supreme Court has pressed for **warning labels** on the front of packets. Factories use water and leave plastic. Big buyers can press small farmers. A healthy policy supports **pulses, millets, fruit and milk** more than chips.",
+    "**What should be done?** Contracts with fair settlement of quarrels. Small processing in the village: solar dryers, mini-mills, cooling rooms. Laboratories in each district. Common brands of women's groups in public shops. Waste as raw material, peel for pectin, straw for boards. Standards before subsidies.",
+    "Every tenth tomato that rots took water, seed and somebody's back. A factory that saves it has produced a tomato **without a field**. In a country with little land and much hunger for work this is perhaps the cheapest way to add an acre."
+   ],
+   "src": "PIB on the food processing sector, December 2026; reference entry on the food processing industry"
+  },
+  {
+   "h": "Supply chain management in food processing",
+   "q": "What is supply chain management? Discuss its importance and constraints in the food sector.",
+   "paras": [
+    "**Meaning.** A **supply chain** is the whole way from seed to plate: input dealers, farmers, collectors, transport, processors, wholesalers, shops, consumers. Goods flow **down** the chain, money and information should flow **up**. **Management** means that all links are planned together, so that the right thing arrives in the right amount, at the right time, safe and cheap. A **value chain** looks at the same way and asks **where value is added** and who keeps it.",
+    "**Why is food different?** It spoils. It comes in a season and from thousands of small producers. Its quality varies. It can make people ill. Prices jump. A car door can wait for a week. A litre of milk cannot.",
+    "**What a good chain does.** It lowers waste, cost and price swings. It raises the farmer's share. It makes food safe, since the source can be **traced**. It opens exports. It tells the farmer what is wanted **before** he sows.",
+    "**Models in India.**",
+    "**1. Traditional**: farmer, village trader, commission agent, wholesaler, retailer. Five or six hands, each taking a margin and a risk. Flexible, gives credit and work to crores, wasteful and without memory.",
+    "**2. Cooperative**: **Amul**. Milk is collected twice a day, tested, paid by fat and chilled within hours. The producer owns the brand.",
+    "**3. Contract farming**: **PepsiCo** with potatoes, poultry companies, gherkins in the south. Seed, advice and a price fixed before. In **2019** PepsiCo sued farmers of Gujarat over a potato variety and withdrew after public anger. The farmer's right under the **Act on plant varieties (2001)** was confirmed.",
+    "**4. Producer companies**: Sahyadri, MahaGrapes.",
+    "**5. Retailers and start-ups**: collection centres near the farm, orders by telephone, delivery the next morning.",
+    "**6. Export chains** with tracing: **GrapeNet** by APEDA since 2006 follows each box to its plot.",
+    "**7. Public chains**: grain from Punjab to a ration shop in Mizoram, the largest of the world.",
+    "**Constraints.**",
+    "**Infrastructure**: roads, power cuts, few refrigerated lorries, no pack houses.",
+    "**Scale**: 86 per cent of farmers have less than two hectares.",
+    "**Information**: nobody knows how much has been sown. So onions follow a **cobweb**: high price, much sowing, crash, tears.",
+    "**Finance**: money comes late, and the trader lends when banks do not.",
+    "**Law**: movement and stock limits under the **Essential Commodities Act of 1955**, used suddenly, frighten those who would build stores.",
+    "**Standards**: different, unknown or ignored.",
+    "**Trust**: contracts are broken by the farmer when the market is higher and by the company when it is lower.",
+    "**Skills and women**: women grade and pack, and are seldom paid as managers.",
+    "**Climate**: one flooded road stops all.",
+    "**Improvement.**",
+    "**Farm gate**: aggregation by producer groups, grading, pre-cooling, crates in place of sacks. **Crates alone** cut losses of tomatoes greatly.",
+    "**Transport**: refrigerated vans for hire, rail, multimodal parks, **FASTag** and e-way bills, which have shortened waiting.",
+    "**Processing**: clusters with common boilers, laboratories and waste treatment.",
+    "**Information**: digital crop survey, price forecasts, open data. **Blockchain** and QR codes for organic food and spices.",
+    "**Finance**: warehouse receipts, invoice discounting (**TReDS**), insurance of goods.",
+    "**Rules**: stable trade policy, one licence.",
+    "**Short chains**: farmers' markets, school kitchens that buy locally, canteens. The shortest chain is often the greenest.",
+    "**Lessons from the pandemic.** In April **2020** milk was poured away and grapes rotted, while cities queued. Those with their own chain, cooperatives, women's groups and house delivery, recovered first. **Resilience** needs a second path, even if it costs a little more.",
+    "**Who gains?** Better chains do not by themselves mean better pay for farmers. Large retailers can push all risk down to the weakest link. **Fair** chains need competition among buyers, organised farmers and quick justice.",
+    "**A test.** Ask at each step three questions. What is **added** here? What is **lost** here? Who **knows** what the next one needs? In most Indian chains the answers are: a margin, a tenth, and nobody.",
+    "**The potato in the packet** has travelled two thousand kilometres. Its grower has perhaps never seen the packet. Good supply chain management would mean that **the information travels back the same way**, and a little of the money too."
+   ],
+   "src": "Reference entries on Operation Flood and food processing; PIB on e-NAM and food processing; earlier chapter on marketing"
+  },
+  {
+   "h": "Land reforms in India",
+   "q": "Critically evaluate land reforms in India since independence.",
+   "paras": [
+    "**Why land reform?** In 1947 a small group owned a great part of the land, and those who ploughed it had neither title nor safety. **Zamindars** and layers of middlemen lived from rent. This was unjust and also inefficient: the tenant had no reason to improve the soil and the owner had no wish. The **Congress Agrarian Reforms Committee** under **J.C. Kumarappa** (1949) asked that land belong to the **tiller**.",
+    "**Constitutional background.** Land is a **State subject**. Landlords went to court on the right to property. The **First Amendment (1951)** therefore created Articles 31A and 31B and the **Ninth Schedule**. **Articles 39(b) and (c)** gave the goal.",
+    "**The parts of reform.**",
+    "**1. Abolition of intermediaries.** By the middle of the 1950s zamindari, jagirdari and similar tenures were abolished. About **two crore** cultivators came into direct relation with the State. It was the most successful part. **Weakness**: large compensation, and zamindars who kept land as **personal cultivation** by dismissing tenants.",
+    "**2. Tenancy reform.** **Rent** was limited to a quarter or a fifth of the produce. **Security**: no eviction without cause. **Ownership** for tenants, as in **Kerala** and Karnataka. **Weakness**: tenancy went underground. In many States leasing was forbidden, so tenants became invisible and more helpless than before.",
+    "**3. Ceilings.** Laws of the 1950s and after the guidelines of **1972** set limits by type of land. Surplus was to go to the landless. **Weakness**: generous limits, exceptions for orchards, mills and trusts, land written on the names of relatives, servants and even animals, years in court. Only about **two per cent** of the cultivated land was distributed, some five million acres, often the worst.",
+    "**4. Consolidation** of scattered plots. It worked in **Punjab, Haryana and western Uttar Pradesh** and prepared the Green Revolution. Elsewhere it failed for lack of records and of trust.",
+    "**5. Cooperative farming**, dear to Nehru, and decided at **Nagpur in 1959**, found few friends. **Charan Singh** opposed it with the pride of the peasant owner.",
+    "**6. Records**: maps of the time of Todar Mal and the British, names of the dead.",
+    "**Movements.** **Bhoodan**: On **18 April 1951** in **Pochampally**, Telangana, **Vinoba Bhave** asked for land for Dalits, and **Ramachandra Reddy** gave a hundred acres. Vinoba walked through India for thirteen years. Over four million acres were promised, much of it stony or disputed, and a good part never reached anybody. **Gramdan** wanted the whole village to hold its land together. Its moral force was great, its effect small.",
+    "**Two States that succeeded.**",
+    "**Kerala (1969 to 1970)** gave tenants ownership and hut dwellers their site. Movements of peasants, parties of the left and literate people stood behind it. Agricultural labourers gained less.",
+    "**West Bengal**: **Operation Barga** from **1978** registered about 1.4 million sharecroppers by meetings in the evening in the village and not in the office. They received security and three quarters of the crop. A study by **Abhijit Banerjee, Paul Gertler and Maitreesh Ghatak (2002)** found that **productivity rose**. **Jammu and Kashmir** too distributed land in 1950 without compensation.",
+    "**Balance.** The feudal class disappeared and a class of middle farmers rose, the later **Other Backward Classes** in politics. **Timothy Besley and Robin Burgess (2000)** found that land reforms, above all on tenancy, lowered poverty. But the landless, mostly **Dalits**, received little. **P.S. Appu** and the task force of **1973** named the cause: the **lack of political will**, since those who made and applied the laws were landowners.",
+    "**Comparison.** **Japan, Korea and Taiwan** distributed land quickly after 1945, under American pressure and without local landlords in power. Their schools and industries grew on this ground. **China** did it by violence. India did it by law, slowly, and with a door at the back.",
+    "**Women.** Few own land, though they do most of the work. The amendment of **2005** gave daughters equal rights by birth. Custom asks them to renounce.",
+    "**Is it still a live question?** Holdings are now so small that little is left above the ceiling. The questions have changed: secure **leasing**, clear titles, homestead plots, women's names, forest rights, and what happens when the State or a company takes land. They are treated in the next chapter.",
+    "Land reform was called an unfinished agenda in every plan until the plans themselves were finished. In the villages of **Bihar** one can still see what it means when the man who sows says **sir** to the man who measures."
+   ],
+   "src": "Reference entries on land reform, Operation Barga and the Bhoodan movement; earlier history notes on this site"
+  },
+  {
+   "h": "Land today: leasing, records, acquisition and consolidation",
+   "q": "Discuss the contemporary land issues in India, including leasing, titling and acquisition.",
+   "paras": [
+    "**The structure.** By the Agriculture Census of 2015-16 the average holding was **1.08 hectares**. **86 per cent** of holders had less than two hectares and together worked about **47 per cent** of the area. Each generation divides again.",
+    "**1. Leasing.** Perhaps a fifth to a third of farmers till land of others, in Andhra Pradesh many more. Since leasing is illegal or limited in many States, it is done by word of mouth. The tenant gets **no loan, no insurance, no relief** and no support payment. Among farmers who took their lives tenants have been frequent. The owner fears losing his land and changes the tenant each year, or leaves it **fallow**.",
+    "The **Haque Committee** of NITI Aayog drafted a **Model Land Leasing Act in 2016**: leasing legal everywhere, terms by agreement, security for the owner that title stays with him, and access to credit for the tenant. Few States followed. **Andhra Pradesh** gives cards to cultivators for the crop season. **Kudumbashree** in Kerala leases for groups of women, and more than fallow land has been won.",
+    "**2. Records and titles.** In India registration proves a **sale** and not a **title**. The title is only presumed and can be attacked for decades. About **two thirds of civil cases** are said to concern land and property. Investors hesitate, banks refuse, the weak lose.",
+    "**Digital India Land Records Modernisation Programme** (from 2008): computer records, linked maps, registry joined with revenue office. Most villages have digital text, fewer have correct maps. **Bhoomi** in **Karnataka** was the pioneer. **ULPIN**, a number of fourteen digits for every plot, is called the Aadhaar for land. **SVAMITVA (2020)** gives owners of village houses a card by drone survey. **Conclusive titling**, guaranteed by the State, as in the Torrens system of Australia, was passed as law in **Andhra Pradesh** in 2022 and repealed in 2024 after protest. It is good in principle and frightening if the first record is wrong.",
+    "**3. Acquisition.** By the principle of **eminent domain** the State may take land for a public purpose against payment. The Act of **1894** gave little and asked nobody. **Narmada, Singur, Nandigram, Bhatta Parsaul** and **Niyamgiri** became names of resistance.",
+    "**The Act of 2013** changed much. **Consent** of **80 per cent** of affected families for private projects and **70** for partnerships. **Social impact assessment**. Payment of up to **four times** the market value in rural and **twice** in urban areas. **Rehabilitation** also for labourers and tenants. Limits on fertile land. Return of **unused** land after five years.",
+    "**Criticism**: industry finds it slow and dear. An ordinance of **2014 to 2015**, which removed consent for some uses, lapsed after protest. Several States have since made their own exceptions. Many highways are built under other laws.",
+    "**Alternatives**: **land pooling**, in which owners give land and receive back smaller, developed plots. **Amaravati** (2015) used it on over thirty thousand acres. **Gujarat's** town planning schemes have done so for a century. **Leasing**, **annuities**, shares, and State **land banks**, which often consist of village commons.",
+    "**4. Consolidation today.** Not only by exchange of plots. Also by **working together**: producer companies, common pumps and tractors, collective leasing, cooperatives such as **Uralungal**. **Economies of scale without loss of ownership** is the formula.",
+    "**5. Commons and forests.** Pastures, ponds and woods make up a sixth or so of the land and give the poor fuel, fodder and food. They are the first to be encroached or given to industry. In **Jagpal Singh (2011)** the Supreme Court ordered their recovery. Under the **Forest Rights Act** more than **two million** titles have been given, community rights being the weaker part.",
+    "**6. Land use.** Cities eat good fields. Speculators wait. The **conversion** certificate is a well-known source of bribes. A **national land use policy** has been a draft since 2013. Land degradation touches nearly a third of the area.",
+    "**7. Women's names.** Lower stamp duty for women, as in several States, joint titles for new houses and plots. **Bina Agarwal** showed that ownership also protects against **violence**.",
+    "**What should come first?** Legal leasing with security for both sides. Correct maps with the village **present**. Fast land courts. Homestead plots of a few hundred square metres for the landless. Ceilings applied to those who hold thousands of acres through trusts. Honest prices in the registry, since false low values cheat the farmer at acquisition.",
+    "**The meaning of land.** For the economist it is a factor of production. For the bank it is security. For the farmer it is **standing**. A son who sells his field will be spoken of. Whoever plans a road through it should know that he is taking all three, and is offering to pay for **only the first**."
+   ],
+   "src": "Reference entry on the Land Acquisition Act, 2013; earlier notes on society and agriculture on this site"
+  }
+ ],
+ "updated": "2026-12-24"
+}

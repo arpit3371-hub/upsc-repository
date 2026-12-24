@@ -1,0 +1,236 @@
+{
+ "id": "crops-irrigation-marketing",
+ "topic": "c04",
+ "topics": [
+  "c04"
+ ],
+ "gs": "GS3",
+ "subject": "Economy",
+ "title": "Agriculture: crops, irrigation, marketing and e-technology",
+ "summary": "Cropping patterns, irrigation systems, storage, transport and marketing, and technology for farmers.",
+ "intro": "The syllabus follows the grain from the field to the buyer. These four chapters do the same: what is grown and why, how it gets water, how it is sold, and how a telephone can help.",
+ "sections": [
+  {
+   "h": "Production in 2025-26",
+   "paras": [
+    "Final estimates released on 26 November 2026."
+   ],
+   "table": {
+    "head": [
+     "Crop",
+     "Million tonnes"
+    ],
+    "rows": [
+     [
+      "Foodgrains",
+      "378.5"
+     ],
+     [
+      "Rice",
+      "155.2"
+     ],
+     [
+      "Wheat",
+      "122.1"
+     ],
+     [
+      "Maize",
+      "55.0"
+     ],
+     [
+      "Oilseeds",
+      "43.3"
+     ],
+     [
+      "Sugarcane",
+      "503.7"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Area under irrigation, 2022-23",
+   "paras": [
+    "The difference between crops explains much of Indian farm policy."
+   ],
+   "table": {
+    "head": [
+     "Crop",
+     "Irrigated"
+    ],
+    "rows": [
+     [
+      "Sugarcane",
+      "99%"
+     ],
+     [
+      "Wheat",
+      "96%"
+     ],
+     [
+      "Rice",
+      "69%"
+     ],
+     [
+      "Gram",
+      "39%"
+     ],
+     [
+      "Bajra",
+      "13%"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Groundwater, 2025",
+   "paras": [
+    "India uses **60.6%** of what can be drawn in a year. **10.8%** of units are over-exploited. **87%** of groundwater goes to agriculture."
+   ]
+  }
+ ],
+ "traps": [
+  "Minor irrigation means below 2,000 hectares and covers most of the irrigated area.",
+  "APMC laws are State laws.",
+  "The three farm laws of 2020 were repealed in 2021.",
+  "Drip irrigation saves water on the field, but total use may rise if more land is watered."
+ ],
+ "q": {
+  "text": "Why do farmers continue with water-intensive crops in dry regions? Suggest a workable change.",
+  "marks": 15,
+  "frame": [
+   "Introduction: rice in Punjab, sugarcane in Marathwada.",
+   "Reasons: assured price, free power, low risk.",
+   "Results: falling water tables, stubble smoke.",
+   "Change: assured price for other crops, meters with fixed credit, processing.",
+   "Conclusion: replace one certainty by another."
+  ]
+ },
+ "sources": [
+  {
+   "t": "PIB, Final crop estimates 2025-26",
+   "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=2342093"
+  },
+  {
+   "t": "PRS Legislative Research, Demand for Grants 2026-27, Agriculture",
+   "u": "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-agriculture-and-farmers-welfare"
+  },
+  {
+   "t": "PIB, Ten years of e-NAM",
+   "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=2251543"
+  },
+  {
+   "t": "Wikipedia, Irrigation in India",
+   "u": "https://en.wikipedia.org/wiki/Irrigation_in_India"
+  }
+ ],
+ "concepts": [
+  {
+   "h": "Major crops and cropping patterns",
+   "q": "Discuss the cropping patterns of India and the factors that determine them.",
+   "paras": [
+    "**Cropping pattern** is the share of the land under different crops at a time and its change over years. **Cropping system** is the order of crops on one field. **Cropping intensity** is the gross sown area divided by the net sown area, about **155 per cent** in India. Many fields are thus used twice.",
+    "**Seasons.** **Kharif** (June to October): rice, maize, millets, cotton, groundnut, soybean, tur, sugarcane. **Rabi** (October to April): wheat, barley, gram, mustard, peas. **Zaid** (March to June): cucumber, melon, fodder, moong.",
+    "**What decides?**",
+    "**Nature**: rain, heat, soil, slope. Rice wants more than 100 centimetres of rain or irrigation, wheat a cool growth and a dry ripening, cotton black soil and 210 days without frost, tea acid soil and slopes.",
+    "**Economy**: price, market, size of the farm, labour, credit. A small farmer grows food first, for safety.",
+    "**Institutions**: tenancy, irrigation, support prices.",
+    "**Technology**: seeds, machines. **Policy**: assured purchase of wheat and rice has drawn both into places where they do not belong, such as **rice in Punjab** and **sugarcane in Marathwada**.",
+    "**Culture**: taste and habit.",
+    "**Production in 2025-26** reached a record of **378.5 million tonnes** of foodgrains. **Rice** gave **155.2**, **wheat 122.1**, **maize 55.0**. **Oilseeds** gave **43.3** million tonnes and **sugarcane 503.7**. India leads the world in rice, pulses, millets, jute and spices, and is second in wheat and cotton. The kharif of **2026** suffered from **El Niño**, and first estimates were lower than the year before.",
+    "**Crops and regions.**",
+    "**Rice**: West Bengal, Uttar Pradesh, Punjab, Telangana, Chhattisgarh. **Wheat**: Uttar Pradesh, Madhya Pradesh, Punjab, Haryana. **Maize**: Karnataka, Madhya Pradesh, Bihar, more and more for ethanol and poultry. **Millets**: bajra in Rajasthan, jowar in Maharashtra, ragi in Karnataka. The year **2023** was the International Year of Millets.",
+    "**Pulses**: Madhya Pradesh, Maharashtra, Rajasthan. **Oilseeds**: groundnut in Gujarat, soybean in Madhya Pradesh and Maharashtra, mustard in Rajasthan. India still imports more than half of its edible oil. **Cotton**: Gujarat, Maharashtra, Telangana. **Sugarcane**: Uttar Pradesh, Maharashtra. **Jute**: West Bengal.",
+    "**Plantation**: tea in Assam, coffee in Karnataka, rubber in Kerala. **Horticulture** now gives about as many tonnes as foodgrains.",
+    "**Changes over time.** From food to non-food crops. From coarse grains to rice and wheat. After **1990** towards fruit, vegetables and milk. In the last years towards maize and moong in summer.",
+    "**Systems.** **Monoculture** of rice and wheat empties soil and water. **Rotation** with pulses fixes nitrogen. **Mixed** and **intercropping** spread risk. **Relay** cropping, **agroforestry**, **integrated farming** with fish, ducks and vegetables, **contract** farming.",
+    "**Problems.** Yields below those of China and even of Bangladesh in rice. About half of the area without irrigation. **Fragmented** plots: the average holding is around one hectare and shrinks. Soils poor in carbon. The ratio of nitrogen, phosphorus and potash is far from the ideal of 4:2:1. **Stubble** burning in October. A changing climate: heat in **March 2022** cost wheat its grain.",
+    "**Diversification.** Why does the farmer of Punjab not leave rice? Because its price and buyer are certain and those of maize are not. Advice does not help here. He needs equal certainty for other crops. **Haryana** pays per acre for leaving paddy.",
+    "**Sustainable ways.** **Natural farming**, for which a national mission was approved in **2024**. **SRI**, the system of rice intensification, with young plants and less water. **Direct seeding**. **Climate-resilient** varieties, of which the Prime Minister released 109 in **2024**. **Genome-edited** rice of **2025**. Crops by **agro-climatic zone**: the Planning Commission counted **15**.",
+    "**Policy in brief.** Rashtriya Krishi Vikas Yojana, **PM Dhan-Dhaanya Krishi Yojana (2025)** for a hundred weak districts, missions for pulses and oilseeds, crop insurance at **2 per cent** premium for kharif, **1.5** for rabi and 5 for commercial crops.",
+    "**M.S. Swaminathan** called for an **evergreen** revolution: more yield for ever, without harm to the land. The first revolution was fought against hunger, on the best fields. The second must be fought in **dry villages** and for the earth itself. There no canal runs, no minister cuts a ribbon, and **three fifths of the farmers live**."
+   ],
+   "src": "PIB on final crop estimates for 2025-26 (November 2026); PRS on the Demand for Grants 2026-27, Agriculture; reference entry on agriculture in India"
+  },
+  {
+   "h": "Irrigation: types, systems and water use",
+   "q": "Compare the different types of irrigation in India. How can water be used more efficiently?",
+   "paras": [
+    "**Why irrigate?** Rain falls in about a hundred days, unequally and unreliably. Irrigation allows a second crop, high-yielding seeds and sleep. Farm output on irrigated land is much higher than on dry land, and rural poverty is lower.",
+    "**Extent.** Somewhat more than half of the gross sown area is irrigated. The share differs by crop. In 2022-23 **sugarcane was irrigated on 99 per cent of its area, wheat on 96, rice on 69, gram on 39 and bajra on 13**. **Punjab** waters nearly all its land, **Maharashtra** less than a fifth, and half of its canals' water goes to sugarcane on a few per cent of the fields.",
+    "**Projects by size.** **Major**: more than **10,000 hectares** of command area. **Medium**: 2,000 to 10,000. **Minor**: below 2,000, mostly wells and tanks, which water about two thirds.",
+    "**Sources.**",
+    "**Wells and tubewells** water more than **three fifths** of the irrigated area. They are private, quick and under the farmer's hand. Free electricity makes them thirsty.",
+    "**Canals** water about a quarter: **Bhakra**, **Indira Gandhi** canal in Rajasthan, upper and lower Ganga, **Nagarjuna Sagar**, **Sardar Sarovar**. **Inundation** canals fill only in flood, **perennial** ones from a dam. **Gains**: silt, cheap water, power. **Losses**: seepage, **waterlogging**, salt, displaced people, and the **tail end** that stays dry while the head has too much.",
+    "**Tanks** are old works of the south: **Tamil Nadu, Telangana, Karnataka**. Many were filled up or neglected when the State took them from the village. **Mission Kakatiya** in Telangana revived them.",
+    "**Traditional systems**: **Ahar-Pyne** (Bihar), **Johad** (Rajasthan), **Kul** (Himachal), **Zing** (Ladakh), **Surangam** (Kerala and Karnataka), **bamboo drip** (Meghalaya), **Eri** (Tamil Nadu), **stepwells** or baoli.",
+    "**Methods on the field.** **Flooding** wastes more than half. **Furrow** and **check basin** are better. **Sprinklers** suit sandy and uneven land. **Drip** brings water drop by drop to the root, saves up to half and carries fertiliser. It was developed in **Israel**. It costs much at the start and clogs. India supports it under **Per Drop More Crop**.",
+    "**Groundwater.** India pumps more than any other country. In **2025** the use was **60.6 per cent** of what can be drawn in a year. The average hides the truth. In **Punjab, Haryana and Rajasthan** more is taken than comes back. **730** units, or 10.8 per cent, were **over-exploited**. **Agriculture takes 87 per cent** of the groundwater. Deep wells bring **arsenic** and **fluoride**.",
+    "**Causes of waste.** Free or flat-rate power. Support prices for thirsty crops. Water that belongs to whoever owns the land above, by the **Easements Act of 1882**. Canals built and distributaries forgotten. **Tushaar Shah** speaks of an anarchy of millions of pumps, which nobody planned and nobody controls.",
+    "**Policy.** **Command Area Development (1974)**. **Accelerated Irrigation Benefits Programme (1996)**. **PM Krishi Sinchayee Yojana (2015)**: water to every field and more crop per drop. **Atal Bhujal Yojana (2019)**: village water budgets in seven States. **PM-KUSUM**: solar pumps, and power sold to the grid. **Jal Shakti Abhiyan**, Amrit Sarovar. **Ken-Betwa**, the first link of rivers, is under construction since December **2024**, against protest because of the **Panna** forest.",
+    "**Interlinking of rivers.** **For**: water from flood to drought, power, transport. **Against**: cost, displacement, quarrels between States, and rivers that perhaps have no surplus when the climate changes.",
+    "**Ways to efficiency.**",
+    "**Price**: meters, and a fixed sum paid to the farmer who then gains by saving. Punjab tested this as **Pani Bachao, Paisa Kamao**.",
+    "**Crops**: millets and pulses instead of rice where water is scarce.",
+    "**Participation**: **water users' associations**, as in **Waghad** in Maharashtra. **Hiware Bazar** and **Ralegan Siddhi** count their water each year and forbid sugarcane.",
+    "**Local storage**: farm ponds, check dams, watershed work from ridge to valley. The **Pani Foundation** made a competition of it.",
+    "**Technique**: laser levelling, sensors, piped canals, reuse of city water.",
+    "**Law**: the **Model Groundwater Bill** treats it as a common trust.",
+    "**Virtual water.** With each kilo of rice exported from Punjab go some **3,000 litres** or more. India sells its water cheaply to the world.",
+    "The **Mihir Shah** Committee wrote in **2016** that we need to move from building to **managing**. Concrete can be opened with a garland. Management means that neighbours agree who opens the gate **on Tuesday**. The second is harder, and only the second brings water to the last field."
+   ],
+   "src": "PRS on the Demand for Grants 2026-27, Agriculture; Ministry of Jal Shakti on groundwater 2025 as reported; reference entries on irrigation and drip irrigation"
+  },
+  {
+   "h": "Storage, transport and marketing of agricultural produce",
+   "q": "What are the constraints in the storage, transport and marketing of farm produce? Discuss the reforms.",
+   "paras": [
+    "**The puzzle.** The eater in Delhi pays forty rupees for tomatoes, and the grower in Kolar gets ten, or throws them on the road. For fruits and vegetables farmers receive by several studies only about **a third** of what consumers pay. Where does the rest go?",
+    "**Storage.** Harvest comes in weeks, eating goes on all year. Without a store the farmer must sell at once and cheaply. This is a **distress sale**. The **Food Corporation** (1965), the **Central** and State warehousing corporations and private owners hold stocks. Losses are largest in fruits and vegetables. A study of 2022 put losses after harvest at about **1.5 lakh crore** rupees a year.",
+    "**Cold stores** hold nearly forty million tonnes, but most are for **potatoes** and stand in Uttar Pradesh, West Bengal, Gujarat and Punjab. What is missing are **pack houses**, refrigerated lorries and ripening chambers. Milk shows that a **cold chain** is possible in India.",
+    "**Steps**: the **Warehousing Act of 2007** made **negotiable receipts** possible. The farmer stores his grain, takes a loan on the paper and sells later. **Electronic** receipts since 2017. The **Agriculture Infrastructure Fund (2020)** of one lakh crore gives cheap loans. The world's largest grain storage plan in **cooperatives** began in **2023**. Steel **silos** replace heaps under plastic.",
+    "**Transport.** Bad village roads, few refrigerated wagons, waiting at borders. **PM Gram Sadak Yojana** has linked most villages since **2000**. **Kisan Rail** and Krishi Udan were tried for perishable goods.",
+    "**Marketing.** **Regulated markets** came from the 1960s to save farmers from cheating traders. Under State laws, by **Agricultural Produce Market Committees**, produce had to be sold in a **mandi** by open auction. Over time the protector became a wall. **Licences** went to a few. Traders formed rings. Fees rose, above all in Punjab. Mandis are too few and far away. The **arhtiya**, commission agent, is lender, buyer and friend in one, and hard to leave.",
+    "**The Shanta Kumar Committee (2015)** found that only about **6 per cent** of farmers sell to government agencies at support prices.",
+    "**Reforms.** **Model Acts** of 2003 and 2017 allowed private markets, direct sale and contract farming, and States adopted them in part. **Bihar** abolished its Act in **2006** and got neither good prices nor private markets. **Kerala** never had one.",
+    "**e-NAM (14 April 2016)** links mandis by computer. By **March 2026** it had joined **1,656** mandis in 23 States and 4 Union Territories, with **1.8 crore** farmers. Trade **between** mandis is still small, since quality must be tested and goods must travel.",
+    "**The three farm laws of 2020** allowed trade outside mandis without fees, contract farming and storage without limits. The government spoke of freedom to sell anywhere. Farmers, first of all from **Punjab and Haryana**, feared the end of mandis and support prices. They sat at the borders of Delhi for a year. The laws were repealed in **November 2021**. The lesson is as much about **method** as about content: agriculture is a State subject, and nobody had been asked.",
+    "**Farmers together.** **Farmer Producer Organisations**, companies owned by farmers, buy inputs and sell in bulk. The government supports ten thousand. **Sahyadri Farms** in Nashik sells grapes to Europe. Many others have only a signboard. **Amul** remains the best school. **Rythu Bazaars** in Andhra and Telangana, **Uzhavar Sandhai** in Tamil Nadu and **Apni Mandi** in Punjab let farmers sell directly.",
+    "**Futures** markets give prices for months ahead. They are often stopped by the government when prices rise.",
+    "**Exports** suffer from sudden bans, as on wheat in **2022** and on rice in 2023. A buyer who is let down once goes elsewhere.",
+    "**Operation Greens** (2018) for tomato, onion and potato, **price support** for pulses, and **Bhavantar** in Madhya Pradesh, which paid the difference between market and support price, are attempts to steady prices.",
+    "**What should be done?** More small markets, the **gramin haats**, near the farm. Grading and drying on the spot. Competition among buyers, with mandis alive as standard. Credit that frees from the arhtiya. Stable export policy. Women in producer companies. Data on prices that a child can read to its father.",
+    "A road, a scale, a roof and a second buyer. With these four, half of the literature on agricultural marketing would become unnecessary. **It is the second buyer who makes the first one honest.**"
+   ],
+   "src": "PIB on e-NAM, April 2026; PRS on food and public distribution 2026-27; reference entries on APMCs and the farm laws of 2020"
+  },
+  {
+   "h": "E-technology in the aid of farmers",
+   "q": "How can information and communication technology help farmers? Discuss with examples and limits.",
+   "paras": [
+    "**What does a farmer need to know?** When it will rain. Which seed suits his soil. What is eating his leaves. What the price is, here and in the next town. Which scheme he is entitled to. For centuries the answers came from the elder, the dealer and the moneylender. **E-technology** offers other sources.",
+    "**Before sowing.** The **Soil Health Card (2015)** tells what is missing in the soil. **Meghdoot** and **Mausam** give weather by block, now for villages. Satellites (**FASAL**) estimate crops. **SVAMITVA** maps houses by drone, and land records are being computerised.",
+    "**During growth.** **Kisan Call Centres** (toll-free, since **2004**) answer in 22 languages. **mKisan** sends messages. The **National Pest Surveillance System (2024)** recognises insects on a photograph. **Kisan e-Mitra** answers questions on schemes by voice. **Sensors** in the soil open the drip only when needed. **Drones** spray a field in ten minutes. Under **Namo Drone Didi** women's groups run them as a service.",
+    "**After harvest.** **e-NAM** for selling, **AGMARKNET** for prices, electronic warehouse receipts for loans, tracing of grapes and basmati for export.",
+    "**Money and insurance.** **PM-KISAN** goes directly to accounts. **Kisan Credit Cards** on the telephone. In crop insurance satellite pictures and photographs replace part of the slow cutting experiments.",
+    "**The foundation: AgriStack.** The **Digital Agriculture Mission** of September **2024** builds three registers: **farmers**, each with an identity number, **maps** of plots, and **crops sown**, recorded in a digital survey each season. With these a loan could be given in minutes and a loss be seen from above. Several crores of farmers already have the number.",
+    "**Private efforts.** ITC's **e-Choupal**, begun in **2000** with a computer in the village of Madhya Pradesh, gave farmers the price before they left home, and made mandis more honest. An economist, **Aparajita Goyal**, found that the price of soybean rose where kiosks came. Start-ups such as DeHaat, Ninjacart and CropIn offer advice, buying and data. **Digital Green** lets farmers make **videos** for farmers. People trust a neighbour on the screen more than an expert.",
+    "**Fishermen of Kerala** gave the classic proof. **Robert Jensen** showed in **2007** that with mobile telephones they called harbours from the sea and sailed to where fish was wanted. Waste almost vanished, prices became equal, and both fishermen and buyers gained.",
+    "**Artificial intelligence.** In Telangana a project for **chilli** growers joined advice, soil tests and quality grading. In **2025** monsoon forecasts by such models were sent to crores of farmers, with a warning of a pause in the rain weeks ahead.",
+    "**Limits.**",
+    "**Reach**: weak network, old telephones, little reading. Women do most work and own few smartphones and less land.",
+    "**Tenants** do not appear in land records. If aid follows the record, he who ploughs gets nothing. This is the greatest danger of AgriStack.",
+    "**Advice without means** is an insult: what use is the best date for irrigation without water?",
+    "**Quality**: messages in textbook language, general for a whole district.",
+    "**Data**: who owns it? A company that knows harvest and debts of each farmer can set the price against him. The **Data Protection Act of 2023** is to be applied fully only step by step.",
+    "**Errors** of machines meet no clerk who could correct them.",
+    "**Fragmented** applications: dozens, each with its own password.",
+    "**What makes it work?** Voice in the local tongue. A human link: **Krishi Sakhis**, agriculture graduates, **Krishi Vigyan Kendras**, of which there are more than seven hundred. Services by hire, so that a small farmer uses a drone without owning it. Registers that include tenants, sharecroppers and women. Open standards. A test by results: has income risen, has water been saved?",
+    "**A sober conclusion.** Technology lowers the cost of **information**. It does not replace credit, water, a road or a buyer. In Kerala the telephone made fishermen richer, because there were already **boats, roads and several harbours**.",
+    "Good advice at the right time was always worth more than rain. The difference is that now it can be sent **to everybody at once**. The rain still cannot."
+   ],
+   "src": "PIB on e-NAM, April 2026; reports on the Digital Agriculture Mission; earlier notes on technology on this site"
+  }
+ ],
+ "updated": "2026-12-24"
+}

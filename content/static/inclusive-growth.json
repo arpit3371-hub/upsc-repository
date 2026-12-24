@@ -1,0 +1,146 @@
+{
+ "id": "inclusive-growth",
+ "topic": "c02",
+ "topics": [
+  "c02"
+ ],
+ "gs": "GS3",
+ "subject": "Economy",
+ "title": "Inclusive growth",
+ "summary": "Meaning, need and measures of inclusive growth, financial inclusion and social security.",
+ "intro": "Growth is inclusive when people take part in making it as well as in sharing it. Two chapters explain the idea, the record and the instruments.",
+ "sections": [
+  {
+   "h": "Dimensions",
+   "paras": [
+    "Use these as headings in an answer."
+   ],
+   "table": {
+    "head": [
+     "Dimension",
+     "Gap",
+     "Instrument"
+    ],
+    "rows": [
+     [
+      "Sector",
+      "43% of workers in agriculture",
+      "Rural industry, skills"
+     ],
+     [
+      "Region",
+      "South and west ahead",
+      "Aspirational districts and blocks"
+     ],
+     [
+      "Group",
+      "Adivasis, Dalits, women",
+      "Reservation, assets, credit"
+     ],
+     [
+      "Security",
+      "Most workers uncovered",
+      "Social Security Code"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Two views",
+   "paras": [
+    "**Growth first**: Bhagwati and Panagariya. **Public services first**: Drèze and Sen. Korea and Taiwan did both, starting with land reform and schools."
+   ]
+  }
+ ],
+ "traps": [
+  "Inclusive growth is not the same as redistribution.",
+  "The Eleventh Plan made inclusive growth its theme.",
+  "Kuznets's curve is a hypothesis, not a law."
+ ],
+ "q": {
+  "text": "Financial inclusion is a necessary but not a sufficient condition for inclusive growth. Discuss.",
+  "marks": 15,
+  "frame": [
+   "Introduction: accounts and payments since 2014.",
+   "Necessary: savings, transfers, credit.",
+   "Not sufficient: unused accounts, no jobs, digital divide.",
+   "Complements: skills, health, social security.",
+   "Conclusion: from access to use to security."
+  ]
+ },
+ "sources": [
+  {
+   "t": "Wikipedia, Pradhan Mantri Jan Dhan Yojana",
+   "u": "https://en.wikipedia.org/wiki/Pradhan_Mantri_Jan_Dhan_Yojana"
+  },
+  {
+   "t": "PIB, Multidimensional poverty, January 2024",
+   "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=1996271"
+  },
+  {
+   "t": "Wikipedia, Unified Payments Interface",
+   "u": "https://en.wikipedia.org/wiki/Unified_Payments_Interface"
+  }
+ ],
+ "concepts": [
+  {
+   "h": "Inclusive growth: meaning, need and measures",
+   "q": "What is inclusive growth? Why has growth in India not been sufficiently inclusive?",
+   "paras": [
+    "**Meaning.** Growth is inclusive if all groups **take part** in it and **share** its fruits. Both halves count. If the poor receive a share by gifts while they have no part in producing, this is redistribution and not inclusion. The term came into Indian planning with the **Eleventh Plan (2007 to 2012)**. **Pro-poor** growth raises the income of the poor. **Inclusive** growth raises their income, their chances and their voice.",
+    "**Elements.** Productive jobs. Agriculture. Social services. Reduction of poverty and of gaps between regions and groups. Equal opportunity. Environment. Good governance.",
+    "**Why is it needed?** For **justice**: the Constitution demands in Articles 38 and 39 that wealth be not concentrated. For **growth** itself: when many can buy, firms invest, and talent is not wasted. For **peace**: districts left behind became the soil of extremism. For **democracy**: the vote and the purse should not live in two countries.",
+    "**How inclusive has it been?** Much has been won. Multidimensional poverty was put at **11.28 per cent** for 2022-23 against **29.17** nine years before. Bank accounts, electricity, toilets and roads have reached almost every village. Yet there are deep gaps.",
+    "**Sectors**: agriculture feeds **43 per cent** of workers with less than a fifth of income.",
+    "**Regions**: the south and west pull away from **Bihar, Uttar Pradesh, Jharkhand** and parts of the east.",
+    "**Groups**: Adivasis, Dalits, Muslims and women own less, learn less and earn less.",
+    "**Town and country**: a townsman spends far more than a villager, though the gap has narrowed.",
+    "**Wealth**: the top tenth holds the greater part of it. **Thomas Piketty** and **Lucas Chancel** found that inequality of income in India fell until the early 1980s and rose steeply afterwards. The government points to surveys of **consumption**, in which inequality is moderate and falling. **The two do not contradict each other.** One looks at the income of the rich, the other at the spending of everyone.",
+    "**Why did growth exclude?** It came from finance, software and property, which need the well educated. Land, credit and good schools were unequal at the start. Labour-intensive industry was weak. Public health was starved. Caste and gender kept doors closed. **Subsidies** went to those with land, pumps and vehicles.",
+    "**Is inequality the price of growth?** **Simon Kuznets** drew a curve in the shape of a hill. Inequality first rises and then falls. **East Asia** denied it. **Korea and Taiwan** began with **land reform** and schools, and grew quickly and equally. The **IMF** itself has found that great inequality shortens periods of growth. The famous trickle has often been **a drip**.",
+    "**What has India done?**",
+    "**Income and work**: wage work programmes, minimum wages, incentives for employment.",
+    "**Assets**: houses (**PM Awas**), land titles in villages (**SVAMITVA**).",
+    "**Services**: water at the tap (**Jal Jeevan**), **Ayushman Bharat** with hospital cover of five lakh rupees for poor families and, since 2024, for all above **seventy**.",
+    "**Food**: free grain for about **eighty crore**.",
+    "**Money**: **Jan Dhan**, direct transfers, **PM-KISAN** with 6,000 rupees a year.",
+    "**Regions**: aspirational districts and **blocks**, special support to the North-East and Bihar.",
+    "**Groups**: scholarships, reservation, **PM JANMAN**, **PM Vishwakarma** for craftsmen.",
+    "**Has the State chosen well?** The new welfare delivers **private goods**, a gas cylinder, a toilet. This is visible and quick. **Public goods**, a good school, a clean ward, a fair police, are slower and count more in the end. **Yamini Aiyar** calls it a shift from the citizen with rights to the beneficiary with gratitude.",
+    "**Priorities.**",
+    "**1.** Learning in the first five classes and health at the primary level.",
+    "**2.** Labour-intensive industry and services in middle towns.",
+    "**3.** Farming that adds value: milk, fish, fruit, processing.",
+    "**4.** Women: crèches, transport, safety, land titles.",
+    "**5.** Social security that moves with the worker.",
+    "**6.** Taxes that ask more of large wealth and spend it where people see it.",
+    "**7.** Decentralisation, with money for gram sabhas and wards.",
+    "**Measuring.** Watch the **median** income and not only the mean, the wage of the casual worker, the weight of the child, and the time that a girl in **Purnia** needs to reach a school that teaches.",
+    "**Gandhi's** talisman, to recall the face of the poorest person, is no formula for a budget. It is still the shortest test of inclusion that has been written, and **no model has made it superfluous**."
+   ],
+   "src": "MoSPI, PLFS 2025; NITI Aayog on multidimensional poverty; World Bank estimates as reported; earlier GS1 notes on this site"
+  },
+  {
+   "h": "Financial inclusion and social security",
+   "q": "Examine the role of financial inclusion and social security in inclusive growth.",
+   "paras": [
+    "**Financial inclusion** means that everyone has at reasonable cost an account, a way to pay, credit, insurance and a pension. The **Rangarajan Committee (2008)** defined it as access to timely and adequate credit and services for weaker groups at an affordable cost.",
+    "**Why does it matter?** Without an account a labourer keeps his savings in a tin, borrows at five per cent a **month** and receives aid through the hands of others. **Debt** bound generations. With an account aid comes straight, and saving becomes possible for a woman whose husband drinks.",
+    "**Steps in history.** **Cooperatives** from 1904. The **All-India Rural Credit Survey** of 1951 found that moneylenders gave nearly three quarters of rural credit. **Nationalisation (1969)**, **regional rural banks (1975)**, **NABARD (1982)**, the link of **self-help groups** with banks since **1992**, the **Kisan Credit Card (1998)**, business correspondents (2006).",
+    "**Jan Dhan (28 August 2014)** was the great leap. More than **fifty crore** accounts were opened, over half by women. The trinity of **Jan Dhan, Aadhaar and Mobile** made **direct benefit transfer** possible. **Nandan Nilekani** speaks of rails on which others can run. **UPI** has made the telephone a purse even for the vegetable seller. **Account Aggregators** let a small trader show his payments as proof when he asks for a loan.",
+    "**Microcredit.** **Muhammad Yunus** showed in Bangladesh that poor women repay. In India two models live side by side. **Self-help groups** of ten to twenty women save first and lend to each other. **Microfinance companies** lend to small groups. In **2010** a crisis broke out in **Andhra Pradesh**, with pressure, many loans on one head and suicides. The **Malegam** Committee brought rules. Studies by **Abhijit Banerjee and Esther Duflo** in Hyderabad found that microcredit helps some to expand a business and does **not** work wonders against poverty.",
+    "**What is missing?** Many accounts are little used. **Women** have fewer smartphones. **Credit** to small firms falls short by many lakh crores. The south has more branches than the east. **Digital frauds** have increased: false policemen on the screen, loan applications that threaten. **Financial literacy** lags behind technology.",
+    "**Social security** protects against sickness, accident, old age, loss of work and death of the earner. Most Indians work without any of it. For them illness is the straightest way back into poverty.",
+    "**Existing pieces.** For the organised: **provident fund** and **ESI**. For all: accident insurance (**PM Suraksha Bima**, twenty rupees a year), life insurance (**PM Jeevan Jyoti**), **Atal Pension Yojana** (all three of **2015**), **PM Shram Yogi Maandhan**, small State pensions for widows and the old, **e-Shram**, a register of more than thirty crore informal workers.",
+    "**The Code on Social Security, 2020**, in force since November **2025**, brings nine laws together and names **gig and platform workers**. Aggregators have to contribute **one to two per cent** of turnover. Rules and registration will decide what the promise is worth.",
+    "**The debate: targeted or universal?** **Targeting** saves money and errs in two ways: it leaves out the poor and lets in the rich. Studies found that leaving out is the more frequent error. **Universal** schemes, as the midday meal or the ration in Tamil Nadu, are simpler and keep their quality, because everybody watches. A **universal basic income** was discussed in the Economic Survey of **2016-17**. Its friends like dignity and simplicity, and its critics fear the cost and the end of services. Cash for women in many States is a partial and very political form.",
+    "**Exclusion by technology.** Fingerprints that do not match, names spelled differently, accounts closed by mistake. A machine that is right in 98 of 100 cases fails **lakhs** of people. An official with the power to correct on the spot is as important as the software.",
+    "**The way ahead.** One **portable** account of rights for every worker, whether in Surat or Siwan. Contributions by State, buyer and worker. Pensions linked to prices. Grievance offices with a human being. Women as banking agents (**Bank Sakhi**). Insurance for crops and heat.",
+    "**Lessons from abroad.** **Bismarck's** Germany began with sickness insurance in 1883, when it was poorer than one thinks. **Beveridge's** report of **1942** was written in the middle of a war. **Thailand** gave health cover to all in **2002** with a modest income. They did not wait to be rich.",
+    "Inclusion is not completed when everybody **has** an account. It is completed when nobody has to choose between a **fever and a fee**."
+   ],
+   "src": "Reference entries on Jan Dhan Yojana, UPI, self-help groups and microfinance; reports on the Social Security Code"
+  }
+ ],
+ "updated": "2026-12-24"
+}

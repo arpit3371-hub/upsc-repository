@@ -1,0 +1,295 @@
+{
+ "id": "economy-growth-planning-employment",
+ "topic": "c01",
+ "topics": [
+  "c01"
+ ],
+ "gs": "GS3",
+ "subject": "Economy",
+ "title": "Indian economy: growth, planning, resources and employment",
+ "summary": "National income, planning, mobilisation of resources, employment, money and inflation, and the external sector.",
+ "intro": "The first line of the economy syllabus names planning, resources, growth, development and employment. These six chapters treat each of them, and add money and foreign trade, without which the rest cannot be understood.",
+ "sections": [
+  {
+   "h": "Figures with date and source",
+   "paras": [
+    "Economic figures grow old quickly. Always give the period."
+   ],
+   "table": {
+    "head": [
+     "Indicator",
+     "Figure",
+     "Period"
+    ],
+    "rows": [
+     [
+      "Real GDP growth",
+      "7.6%",
+      "2025-26, second advance estimate"
+     ],
+     [
+      "Real GDP growth",
+      "7.9%",
+      "July to September 2026"
+     ],
+     [
+      "Fiscal deficit, Centre",
+      "4.3% of GDP",
+      "2026-27, budget"
+     ],
+     [
+      "Repo rate",
+      "6.00%",
+      "From 4 December 2026"
+     ],
+     [
+      "Unemployment, usual status",
+      "3.1%",
+      "2025"
+     ],
+     [
+      "Youth unemployment",
+      "9.9%",
+      "2025"
+     ],
+     [
+      "Workers in agriculture",
+      "43.0%",
+      "2025"
+     ],
+     [
+      "Current account deficit",
+      "0.8% of GDP",
+      "First half of 2025-26"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Types of unemployment",
+   "paras": [
+    "Match the type with an example."
+   ],
+   "table": {
+    "head": [
+     "Type",
+     "Example"
+    ],
+    "rows": [
+     [
+      "Disguised",
+      "Five people on a farm that needs three"
+     ],
+     [
+      "Seasonal",
+      "Sugar mill worker after the season"
+     ],
+     [
+      "Structural",
+      "Skills that no longer fit"
+     ],
+     [
+      "Cyclical",
+      "Lay-offs in a recession"
+     ],
+     [
+      "Frictional",
+      "Weeks between two jobs"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Three measures of cost and price",
+   "paras": [
+    "**Repo rate**: the RBI lends to banks. **CRR**: deposits kept with the RBI. **SLR**: safe bonds held by banks. The inflation target is **4%, plus or minus 2**."
+   ]
+  }
+ ],
+ "traps": [
+  "The base year of GDP is 2022-23 since February 2026, that of the CPI is 2024.",
+  "The unemployment rate is a share of the labour force, not of the population.",
+  "NITI Aayog does not allocate funds to States.",
+  "Net FDI is much smaller than gross FDI."
+ ],
+ "q": {
+  "text": "India's growth has been led by services and not by jobs. Examine the causes and suggest measures.",
+  "marks": 15,
+  "frame": [
+   "Introduction: share of sectors in income and in work.",
+   "Causes: skills, small firms, capital-heavy industry, women's low participation.",
+   "Consequences: informality, youth unemployment.",
+   "Measures: labour-intensive sectors, schooling, apprenticeship, middle towns.",
+   "Conclusion: count good jobs, not only growth."
+  ]
+ },
+ "sources": [
+  {
+   "t": "PIB, GDP for July to September 2026",
+   "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=2343758"
+  },
+  {
+   "t": "PIB, New GDP series, February 2026",
+   "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=2233518"
+  },
+  {
+   "t": "PIB, Economic Survey 2025-26",
+   "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=2219912"
+  },
+  {
+   "t": "MoSPI, Periodic Labour Force Survey 2025",
+   "u": "https://www.mospi.gov.in/"
+  }
+ ],
+ "concepts": [
+  {
+   "h": "Growth, development and national income",
+   "q": "Distinguish between economic growth and development. How is national income measured in India?",
+   "paras": [
+    "**Growth** is a rise in the output of goods and services. It is measured in one number and may be quick. **Development** is wider. It includes health, schooling, choice, better distribution and a change of structure, in which people move from low to high productivity. A country may grow without developing, if the gains stay with a few or if forests are sold as income. It can hardly develop for long without growing.",
+    "**The main measures.**",
+    "**GDP** is the money value of all **final** goods and services produced **within** a country in a year. Only final goods count, since the flour in the bread would otherwise be counted twice.",
+    "**GNP** adds net income from abroad: what Indians earn outside minus what foreigners earn here.",
+    "**NNP** subtracts depreciation, the wear of machines. At factor cost it is the traditional **national income**. Divided by the population it gives **income per head**.",
+    "**GVA** is output minus inputs, seen from the producer. **GDP equals GVA plus taxes on products minus subsidies on products.**",
+    "**Three ways of counting** should give the same result. The **production** method adds the value added by each sector. The **income** method adds wages, rent, interest and profit. The **expenditure** method adds private consumption, government consumption, investment and exports minus imports.",
+    "**Nominal** GDP uses the prices of the year. **Real** GDP uses the prices of a base year and shows true growth. The ratio of the two is the **GDP deflator**, a broad measure of prices.",
+    "**History of counting in India.** **Dadabhai Naoroji** made the first estimate for 1867 to 1868 and found about twenty rupees a head. **V.K.R.V. Rao** used scientific methods in the 1930s. The National Income Committee of **1949** had **P.C. Mahalanobis** as chairman. Today the **National Statistics Office** does the work.",
+    "**The new series.** On **27 February 2026** the base year was moved from 2011-12 to **2022-23**. It uses new data, among them those of the goods and services tax, better surveys of small firms, and separate price changes for inputs and outputs. A base year should be normal and recent, since the basket of a country changes.",
+    "**Latest figures.** Real GDP grew by **7.1 per cent in 2024-25** and by an estimated **7.6 per cent in 2025-26**. In **July to September 2026** it grew by **7.9 per cent**. Services rose by 8.8 per cent, while agriculture grew by only 2.1, because of bad weather. **Investment** rose by 10.4 per cent and private consumption by 7.1.",
+    "**Structure.** In value added agriculture has less than a fifth, industry a little more than a quarter and services more than half. In **employment** agriculture still held **43 per cent** in 2025. This gap is the central fact of the Indian economy.",
+    "**Growth theories.** The **Harrod-Domar** model says that growth equals the **savings rate divided by the capital-output ratio**. A country that saves 30 per cent and needs four rupees of capital for one of output grows at 7.5. **Robert Solow** showed that capital alone meets falling returns, and that lasting growth comes from **technology**. **Paul Romer** explained technology by investment in **ideas and people**. **W.W. Rostow** described five stages.",
+    "**What GDP does not see.** Unpaid work of women, black money, the condition of nature, the distribution of income and the peace of mind. It counts the repair after a flood as a gain. **Simon Kuznets**, who built the measure, warned that the welfare of a nation can hardly be read from it.",
+    "**Other measures.** The **Human Development Index** of **Mahbub ul Haq** and **Amartya Sen** (1990) joins life expectancy, schooling and income. There are further the inequality-adjusted index, the **Multidimensional Poverty Index**, **Green GDP**, **gross environment product**, which **Uttarakhand** has introduced, and the **Gross National Happiness** of Bhutan.",
+    "**Problems of Indian data.** The large informal sector must be estimated. The Census is late. Revisions change the picture after the debate is over. Experts have differed over the growth of the years after 2011.",
+    "A thermometer is needed by every doctor. But nobody is healthy only because the thermometer **has a new scale**."
+   ],
+   "src": "PIB on the new GDP series (February 2026) and on GDP for July to September 2026; reference entry on the economy of India"
+  },
+  {
+   "h": "Planning in India: from five-year plans to NITI Aayog",
+   "q": "Evaluate the achievements and failures of planning in India. How does NITI Aayog differ from the Planning Commission?",
+   "paras": [
+    "**Why plan?** In 1947 India had little industry, few engineers and hungry villages. Private capital was weak and markets served those who could pay. The Soviet example impressed many. **M. Visvesvaraya** had published **Planned Economy for India** in **1934**. The **National Planning Committee** of the Congress met under Nehru from **1938**. Industrialists wrote the **Bombay Plan** in **1944**, **M.N. Roy** a People's Plan, and **S.N. Agarwal** a Gandhian one. There was more agreement than one might expect.",
+    "**The Planning Commission** was set up on **15 March 1950** by a resolution of the cabinet, not by the Constitution or by law. The Prime Minister was chairman. The **National Development Council (1952)** brought in the Chief Ministers. The type was **indicative** and democratic planning in a mixed economy.",
+    "**The plans.**",
+    "**First (1951 to 1956)**: agriculture, irrigation and power, on the Harrod-Domar model. Good harvests carried it beyond its target: 3.6 per cent against 2.1.",
+    "**Second (1956 to 1961)**: the **Mahalanobis** model. Build machines that build machines, and accept fewer consumer goods for a time. Steel plants at **Bhilai, Durgapur and Rourkela**. **C.N. Vakil and P.R. Brahmananda** objected that wage goods and jobs were neglected.",
+    "**Third (1961 to 1966)**: self-reliance. Two wars and drought broke it. Three years of **plan holiday** followed.",
+    "**Fourth (1969 to 1974)**: growth with stability, by the formula of **D.R. Gadgil** for aid to States. **Fifth (1974 to 1979)**: **removal of poverty** and minimum needs, ended early by the Janata government, which tried a **rolling plan**.",
+    "**Sixth and Seventh (1980 to 1990)**: poverty programmes, productivity, technology. Growth went above five per cent. Two **annual plans** bridged the crisis of 1990 to 1992.",
+    "**Eighth (1992 to 1997)**: planning for an open economy, with **human development** at the centre. **Ninth** and **Tenth**. The Tenth and the **Eleventh (2007 to 2012)**, which was to be **faster and more inclusive**, saw the highest growth, near eight per cent. **Twelfth (2012 to 2017)**: faster, more inclusive and **sustainable**. It was the last.",
+    "**Achievements.** A broad industrial base, dams, power, scientific institutes, the end of famine, growing literacy and life span, a middle class, and savings that rose from about a tenth of income to a third.",
+    "**Failures.** Growth of only about **3.5 per cent** a year until 1980, which **Raj Krishna** called the **Hindu rate of growth**. Controls turned into the licence raj. Public enterprises lost money. Land reform and primary schools were neglected. Targets of jobs were missed. States became petitioners, since about half of their aid depended on the Commission's discretion. **One size** was cut for all.",
+    "**The change.** The Commission was wound up in August **2014**. **NITI Aayog**, the National Institution for Transforming India, began on **1 January 2015**.",
+    "**Differences.** The Commission **gave money** to States, NITI does not. The Finance Ministry now does this. The Commission planned from above, and NITI is meant to work by **cooperative and competitive federalism**. All Chief Ministers sit in its **Governing Council**. It is a **think tank**, watches programmes and ranks States on health, water, schools and the global goals. The **Aspirational Districts** programme is its best-known field work.",
+    "**Criticism of NITI.** Without money it has little weight, and the voice of poorer States for extra funds has no longer a place. It is close to the government of the day. A planner who thinks for fifteen years is missing. Defenders reply that a market economy needs referees and ideas and not quotas.",
+    "**Present form of planning.** Medium-term budgets, missions with targets, **Viksit Bharat 2047**, the aim of a developed country in the hundredth year of freedom, **Gati Shakti** for infrastructure, State vision documents and **district** plans.",
+    "**Lessons.** Plans worked where they built what the market would not: canals, institutes, steel in 1955. They failed where officials decided how many scooters should be made. **East Asia** shows a third way, a State that plans exports and learns from failure.",
+    "The word plan has become old-fashioned. The need has not. A country that does not know where its workers of **2040** will find work has not become free of planning. It has only become **free of an answer**."
+   ],
+   "src": "Reference entries on five-year plans, the Mahalanobis model, the Planning Commission and NITI Aayog"
+  },
+  {
+   "h": "Mobilisation of resources: savings, taxes, markets and foreign capital",
+   "q": "Discuss the sources of resource mobilisation for development in India and their limits.",
+   "paras": [
+    "Development costs money before it earns any. The question is from whom it is taken, in what form, and who pays it back.",
+    "**Domestic savings** are the base. They come from **households**, private **companies** and the **government**. Gross savings stand at about **thirty per cent** of income, and households give the largest part. In recent years households have saved less in **financial** form and borrowed more, for homes, cars and telephones, while the share of **gold and property** remains high. Money in a locker builds no bridge. The task is **financialisation**: bank deposits, insurance, provident funds, mutual funds. Small savers have come to the stock market in crores.",
+    "**Investment** was about **30 per cent** of GDP in 2025-26. If a country invests more than it saves, the gap appears as a **current account deficit** and must be filled from abroad.",
+    "**Government resources.**",
+    "**Tax revenue.** **Direct** taxes fall on income: personal income tax and corporation tax. They are **progressive**. The **Income-tax Act, 2025**, in force from **1 April 2026**, replaced that of 1961 with fewer sections and one **tax year**. **Indirect** taxes fall on goods: **GST**, customs, excise on fuel. They are **regressive**, since the poor man pays the same on soap. The **tax to GDP** ratio of Centre and States together is some 17 to 18 per cent, well below the rich countries. **Reasons**: a large informal sector, untaxed farm income, exemptions and evasion.",
+    "**Non-tax revenue**: dividends of public companies and of the **Reserve Bank**, interest, fees, spectrum.",
+    "**Capital receipts**: borrowing, recovery of loans, **disinvestment**, and **monetisation** of assets.",
+    "**Borrowing** is right for assets that earn. The Centre plans a fiscal deficit of **4.3 per cent** of GDP in 2026-27. Interest takes about **40 per cent of its revenue receipts**, according to PRS. This is money for the past and not for the future.",
+    "**Financial markets.** **Banks** lend for working capital. For long projects the **bond market** should serve, but in India it is thin below the best ratings. **Development finance institutions** such as **NABFID (2021)** try to fill the hole. **Municipal bonds** are few. **Green bonds** of the State exist since 2023. **InvITs** and REITs sell shares in roads and buildings.",
+    "**Foreign resources.**",
+    "**Direct investment** brings money, technology and management, and stays. Gross inflow in **2025-26** was reported at about **95 billion dollars**, the highest so far. **Net** inflow was much smaller, near 7 billion, since investors took home profits and Indian firms invested outside.",
+    "**Portfolio** investment in shares and bonds comes and goes with the mood of the world.",
+    "**Loans**: commercial borrowing, World Bank, ADB, Japan. **Deposits** of Indians abroad. **Remittances** are the largest received by any country and are no debt.",
+    "**Aid** has become small, and India now gives it.",
+    "**Limits and dangers.** High taxes can drive work underground. Large public borrowing can **crowd out** private firms. Foreign loans carry the risk of the currency. Easy bank credit left a mountain of bad loans after 2012. It has since been cleared, and bad loans were down to **2.2 per cent** in 2025.",
+    "**What can be done?** Widen the base by data and simplicity, and not by raids. Tax property in cities and large farm incomes at State level. Cut **exemptions**. Collect **user charges** from those who can pay for power and water. Sell or lease idle land. Deepen bonds through insurance and pension funds. Punish evasion with certainty.",
+    "**The question of justice.** **Nicholas Kaldor**, in his report on Indian taxes of **1956**, asked for taxes on wealth, gifts and expenditure. They were tried, evaded and abolished. The **wealth tax** ended in 2015. Whether a new form is possible is debated all over the world.",
+    "**Kautilya** advised the king to take taxes as the bee takes honey, without hurting the flower. The modern form of the advice is: take from **many flowers**, take a little, and let the people **taste the honey**."
+   ],
+   "src": "PIB on the Economic Survey 2025-26 and PRS on the Budget 2026-27; Income Tax Department on the Act of 2025; reports on FDI in 2025-26"
+  },
+  {
+   "h": "Employment and unemployment",
+   "q": "Explain the nature and types of unemployment in India. Why has growth not created enough good jobs?",
+   "paras": [
+    "**Terms.** The **labour force** is made of those who work and those who look for work. The **labour force participation rate** is its share in the population. The **worker population ratio** counts only those with work. The **unemployment rate** is the share of the **labour force** without work. A person who has given up looking is not counted as unemployed. So the rate can fall for a sad reason.",
+    "**Three ways of measuring** were proposed by the **Dantwala** and **Bhagwati** committees. **Usual status** looks at the year, **current weekly status** at the last week, **current daily status** at each half day. The **Periodic Labour Force Survey** has given yearly figures since 2017 and **monthly** ones since 2025.",
+    "**Figures for 2025**, usual status, from fifteen years: participation **59.3 per cent**, men 79.1, women **40.0**. Unemployment **3.1 per cent**. Among **youth** from 15 to 29 it was **9.9 per cent**, and **13.6** in towns. By the weekly measure unemployment stood at **4.7 per cent** in November **2026**.",
+    "**How do they work?** **Self-employed 56.2 per cent**, down from 58.2 in 2023. **Regular wage 23.6**, casual labour **20.2**. By sector: **agriculture 43.0 per cent**, manufacturing **12.1**, construction 12.0, trade and hotels 12.9.",
+    "**Types of unemployment.**",
+    "**Disguised**: more people on a farm than are needed. If two leave, output does not fall. **Arthur Lewis** built his theory of development on them.",
+    "**Seasonal**: between harvests, or in tourism and sugar mills.",
+    "**Structural**: skills do not fit the jobs, or capital is lacking.",
+    "**Cyclical**: demand falls in a recession.",
+    "**Frictional**: the time between two jobs. **Technological**: machines replace hands.",
+    "**Educated** unemployment is a mark of India. The poor cannot afford to be without work. They take anything. The graduate waits for a government post. Among women with education the rate is highest.",
+    "**Underemployment** and low pay are the wider problem. An engineer who delivers food appears in the statistics as employed.",
+    "**Causes.**",
+    "Growth came from **services** that need few and skilled people, and from capital-heavy industry. **Employment elasticity**, the rise in jobs for each per cent of growth, was low for long periods. Manufacturing never became the ladder that it was in East Asia. **Firms stay small**: laws, credit and custom keep them there. **Schools** teach for examinations. Only a small part of workers have had formal **vocational training**. Women are held back by care, safety and custom. Agriculture is burdened with those whom nobody else takes. **Artificial intelligence** now threatens beginners' posts in the offices.",
+    "**Policy.**",
+    "**Wage work.** The Employment Guarantee Scheme of **Maharashtra** was the model for the national Act of **2005**, which promised **100 days** to each rural household. It raised wages, gave women work and helped in bad years. It was replaced from **1 July 2026** by the **Viksit Bharat Guarantee for Rozgar and Ajeevika Mission (Gramin) Act**. This promises **125 days**, allows a pause of **60 days** at sowing and harvest, sets amounts for each State, and shares the cost **60 to 40** with most States. Supporters expect better assets. Critics fear that a right which depended on demand has become a scheme that depends on **money**.",
+    "**Self-employment.** **Mudra** loans, Stand-Up India, self-help groups.",
+    "**Private jobs.** **Production linked incentives**, the incentive for new employment (**PM Viksit Bharat Rozgar Yojana**, 2025), internships.",
+    "**Skills.** Skill India, apprenticeship, industrial training institutes.",
+    "**Law.** Four **labour codes** in force since **21 November 2025**.",
+    "**What would help most?** Sectors with many jobs: garments, food processing, footwear, tourism, building, care of children and the old, green energy. Clusters with housing for workers, above all for **women**. Primary schools that teach to read. Apprenticeship from the ninth class. Public posts, of which many lakhs are vacant, filled in time. Cheap power and logistics for small firms.",
+    "**A calculation.** For some years to come several million young people will enter the labour market each year. **A demographic dividend is paid out only at the factory gate, the office door and the clinic.** Those who find these closed do not vanish. They stand at the tea stall and **have time to listen to anyone**."
+   ],
+   "src": "MoSPI, Periodic Labour Force Survey 2025, press note; reports of the monthly bulletin of November 2026 and of the VB-G RAM G Act; PIB on the labour codes"
+  },
+  {
+   "h": "Money, banking and inflation",
+   "q": "Explain how the Reserve Bank controls inflation. What are the causes and effects of inflation in India?",
+   "paras": [
+    "**Money** is what everybody accepts. It is a medium of exchange, a measure and a store of value. The **Reserve Bank of India**, founded in **1935** and nationalised in **1949**, issues notes, is banker to the government and the banks, keeps the foreign reserves and guides interest rates.",
+    "**Banks create money.** When a bank gives a loan, it writes a deposit. Two rules limit this. The **cash reserve ratio** is the share of deposits kept with the RBI. The **statutory liquidity ratio** is the share held in safe bonds.",
+    "**Inflation** is a lasting rise of the general level of prices. **Disinflation** is a slower rise, **deflation** a fall. **Stagflation** joins rising prices with stagnation. **Core** inflation leaves out food and fuel.",
+    "**How it is measured.** The **Consumer Price Index** is the anchor of policy. A new series with base **2024** began in **February 2026**. The weight of food and beverages fell from **45.9 to about 36.8 per cent**, since people spend a smaller part on food. The **Wholesale Price Index** covers goods at the first stage and no services.",
+    "**Causes.**",
+    "**Demand-pull**: too much money for too few goods. **Milton Friedman** said that inflation is always and everywhere a monetary phenomenon.",
+    "**Cost-push**: oil, wages, a weak rupee.",
+    "**Structural**: poor storage, long chains of traders, monopolies. In India **food** drives prices. One bad monsoon makes onions a matter of State.",
+    "**Expectations**: people who expect higher prices demand higher wages, and so make them true.",
+    "**Effects.** The poor suffer first, since they hold cash and spend most on food. Savers lose and debtors gain. Exports become dear. Planning becomes a gamble. A **moderate** rate, on the other hand, oils the wheels. **Deflation** is worse, because everybody waits to buy.",
+    "**Inflation targeting.** Since **2016** the law sets a target of **4 per cent, with 2 per cent on either side**. A **Monetary Policy Committee** of six, three from the RBI and three from outside, decides by vote. If the rate stays outside the band for three quarters, the RBI has to explain itself.",
+    "**Tools.** The **repo rate** is the rate at which the RBI lends to banks. If it rises, loans become dearer and demand cools. The **standing deposit facility** forms the floor and the **marginal standing facility** the ceiling. **Open market operations** buy and sell bonds. **Qualitative** tools direct credit, for example the rule that **40 per cent** goes to **priority sectors**.",
+    "**Recent course.** Prices rose by only **1.7 per cent** on average from April to December 2025, thanks to cheap food, and the RBI lowered rates. In **2026** the wind turned with a weak monsoon and dearer imports. In October retail inflation was reported at **6.09 per cent**, above the band. On **4 December 2026** the RBI raised the repo rate by half a point to **6.00 per cent**. Quote such figures with their date.",
+    "**Limits.** The RBI can cool demand. It cannot grow tomatoes. **Transmission** is slow, since banks pass on cuts late. The **informal** lender does not follow the repo rate at all.",
+    "**What the government can do**: release buffer stocks, lower duties on edible oil and pulses, stop hoarding, build cold stores, and spend within limits.",
+    "**Banks: a short history.** **Nationalisation** of **14** banks in **1969** and six in **1980** brought branches to villages, and politics into loans. The **Narasimham** Committees (**1991 and 1998**) asked for lower reserves, competition and strict accounts. **Bad loans** reached more than eleven per cent in **2018**. Causes were a rush to build infrastructure, evergreening and fraud. The **4 R's**, recognition, resolution, recapitalisation and reform, the **Insolvency Code of 2016** and mergers brought them down to **2.2 per cent**.",
+    "**Digital money.** **UPI**, started in **2016**, makes more payments than any other system of its kind in the world. The **e-rupee** of the RBI is on trial. **Cryptocurrency** is taxed and not recognised as money.",
+    "Monetary policy has been compared with pulling a brick by a **rubber band**. Nothing moves for a long time, and then it **flies into one's face**. Hence the caution of central bankers, and their tiring language."
+   ],
+   "src": "Reference entries on the Reserve Bank and monetary policy; reports on the RBI policy of December 2026 and on the new CPI series; PIB on the Economic Survey 2025-26"
+  },
+  {
+   "h": "External sector: trade, balance of payments and the rupee",
+   "q": "Explain the components of the balance of payments and assess the external position of India.",
+   "paras": [
+    "The **balance of payments** is the account book of a country with the rest of the world for one year.",
+    "**Current account.** **Goods**: exports minus imports, the **trade balance**. **Services**: software, tourism, transport. **Transfers**: money sent home. **Income**: interest and profits. The sum is the current account balance.",
+    "**Capital account.** Direct investment, portfolio investment, loans, deposits of Indians abroad.",
+    "**Reserves** move so that the whole is balanced.",
+    "**The Indian pattern** has been stable for decades. A large **deficit in goods**, since we buy oil, gold, electronics and machines. A large **surplus in services**. A stream of **remittances**. What remains is a small current account deficit, **0.8 per cent** of GDP in the first half of **2025-26**. Economists regard up to about two and a half per cent as safe for India.",
+    "**Exports** of goods and services reached a record of **825.3 billion dollars in 2024-25**, nearly half of them services. Main goods are engineering products, refined oil, **electronics**, medicines, gems and textiles. **Imports** are crude oil, electronics, gold, machines, coal. The **United States** is the largest buyer, **China** the largest seller of goods.",
+    "**Crisis and cure.** In **1991** the reserves covered about **three weeks** of imports. Gold was sent abroad as security. The rupee was devalued in two steps in July. Today the reserves cover many months.",
+    "**Exchange rate.** Until 1992 it was fixed by the State. In March **1993** the rate was left to the market. The RBI buys and sells to smooth it, a **managed float**. The rupee is **convertible on the current account since 1994** and only partly on the capital account. The **Tarapore** Committees (1997 and 2006) named conditions for more. The crisis of East Asia in **1997** showed the wisdom of patience.",
+    "**Depreciation** makes exports cheaper and imports dearer. It helps the software firm and hurts the refinery and the student in Boston. **REER**, the rate corrected by prices, shows whether a currency is over- or undervalued.",
+    "**Trade policy.** From 1950 to 1991 India replaced **imports** by home production behind high walls. After 1991 duties fell. Since about 2018 some have been raised again for the sake of home industry. **Free trade agreements** have been made with Japan, Korea, ASEAN, the **Emirates (2022)**, **Australia (2022)** and the EFTA countries (2024). India stayed out of **RCEP** in **2019**. An agreement with the **United Kingdom** was signed in July **2025**, and the talks with the **European Union** were concluded in **January 2026**.",
+    "**World Trade Organization.** Born in **1995**. Its rules are **most favoured nation** treatment, **national treatment**, bound duties and settlement of disputes. The appeal body has been without judges since **2019**. For India the questions are **food stocks**, fisheries, digital trade and medicines. In **2001** at **Doha** the right to make cheap medicines in an emergency was confirmed.",
+    "**Weak points.** Few goods and few markets. Small share in world exports of goods, about **two per cent**. High cost of transport and power. Dependence on China for inputs of medicines, solar cells and rare magnets. **Tariffs** of the United States in 2025 showed how quickly a door can close. **Gold** swallows savings.",
+    "**What to do?** Join **value chains** with low duties on parts. Give small exporters credit and testing laboratories. Win markets in Africa and Latin America. Use trade agreements, which Indian firms often fail to do. Cut oil imports by electric transport. Settle trade in **rupees** where it makes sense.",
+    "**A view of the whole.** Openness is a risk, and so is closure. A country that sold to nobody in 1965 had to beg for wheat. A country that is linked to all feels every fever. The answer is neither the wall nor the open field. It is a house with **many doors**, and with **reserves in the cellar**."
+   ],
+   "src": "PIB on the Economic Survey 2025-26; reference entries on the balance of payments and the WTO; reports on FDI in 2025-26"
+  }
+ ],
+ "updated": "2026-12-24"
+}

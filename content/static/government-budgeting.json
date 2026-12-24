@@ -4,9 +4,59 @@
  "gs": "GS3",
  "subject": "Economy",
  "title": "Government budgeting",
- "summary": "The budget cycle, funds, deficits, FRBM and how Parliament controls money.",
+ "summary": "Budget process, types of budgeting, deficits and debt, GST and the Sixteenth Finance Commission.",
  "intro": "The Constitution does not use the word \"budget\". Article 112 asks for an Annual Financial Statement. Behind it stands one democratic rule: no tax without law, and no spending without the consent of the legislature.",
  "sections": [
+  {
+   "h": "Weights of the Sixteenth Finance Commission",
+   "paras": [
+    "States keep **41%** of the divisible pool for 2026 to 2031. The table shows how it is divided among them."
+   ],
+   "table": {
+    "head": [
+     "Criterion",
+     "15th Commission",
+     "16th Commission"
+    ],
+    "rows": [
+     [
+      "Income distance",
+      "45%",
+      "42.5%"
+     ],
+     [
+      "Population 2011",
+      "15%",
+      "17.5%"
+     ],
+     [
+      "Demographic performance",
+      "12.5%",
+      "10%"
+     ],
+     [
+      "Area",
+      "15%",
+      "10%"
+     ],
+     [
+      "Forest",
+      "10%",
+      "10%"
+     ],
+     [
+      "Tax effort",
+      "2.5%",
+      "None"
+     ],
+     [
+      "Contribution to GDP",
+      "None",
+      "10%"
+     ]
+    ]
+   }
+  },
   {
    "h": "Constitutional basis",
    "paras": [
@@ -86,17 +136,108 @@
  },
  "sources": [
   {
-   "t": "Union Budget documents",
-   "u": "https://www.indiabudget.gov.in/"
+   "t": "PRS Legislative Research, Union Budget 2026-27 analysis",
+   "u": "https://prsindia.org/budgets/parliament/union-budget-2026-27-analysis"
   },
   {
-   "t": "PRS Legislative Research, committee report summaries",
-   "u": "https://prsindia.org/"
+   "t": "PRS Legislative Research, Report of the 16th Finance Commission",
+   "u": "https://prsindia.org/policy/report-summaries/report-of-the-16th-finance-commission-for-2026-31"
+  },
+  {
+   "t": "Union Budget documents",
+   "u": "https://www.indiabudget.gov.in/"
   },
   {
    "t": "The Constitution of India, legislative.gov.in",
    "u": "https://legislative.gov.in/constitution-of-india/"
   }
  ],
- "updated": "2026-12-23"
+ "updated": "2026-12-24",
+ "concepts": [
+  {
+   "h": "The budget process and types of budgeting",
+   "q": "Explain the constitutional provisions on the budget and the stages through which it passes.",
+   "paras": [
+    "**What is a budget?** An estimate of receipts and spending for the coming year, and much more: a plan of policy, a legal authority to spend and a promise by which a government can be measured. The word does not occur in the Constitution. **Article 112** speaks of the **Annual Financial Statement**.",
+    "**Principles.** No tax without the authority of law (**Article 265**). No money from the **Consolidated Fund** without an appropriation made by law (**Article 266**). The executive **asks**, the Lok Sabha **grants**.",
+    "**Three funds.** The **Consolidated Fund** takes in all revenue, loans and recoveries. The **Contingency Fund (Article 267)**, thirty thousand crore rupees since **2021**, serves unforeseen needs before Parliament can meet. The **Public Account** holds money that does not belong to the government, such as provident funds. No vote is needed for payment from it.",
+    "**Charged and voted.** Some spending is **charged** on the Consolidated Fund and may be discussed but not voted: the salaries of the President, judges and the CAG, and **interest on debt**. This protects independence and credit. All else is voted as **demands for grants**.",
+    "**Stages.**",
+    "**1. Preparation**: from August or September the Budget Division asks ministries for estimates. Talks before the budget bring in industry, farmers, unions and economists.",
+    "**2. Presentation** in the Lok Sabha, since **2017** on **1 February**.",
+    "**3. General discussion** in both Houses, without a vote.",
+    "**4. Scrutiny** by the departmental **standing committees** during the recess.",
+    "**5. Voting on demands** in the Lok Sabha alone. Members may move a **policy cut** (demand reduced to one rupee), an **economy cut** (by a stated amount) or a **token cut** (by one hundred rupees). On the last day the Speaker applies the **guillotine**, and all remaining demands are put to the vote together. In most years the greater part of the money passes so.",
+    "**6. Appropriation Bill**, which allows withdrawal.",
+    "**7. Finance Bill**, which gives effect to taxes and must be passed within **75 days**.",
+    "**8. Execution, accounts, audit**: the **Controller General of Accounts** keeps the books, the **CAG** audits, the **Public Accounts Committee** asks questions.",
+    "**Other grants.** **Vote on account** (Article 116): money for some months until the budget is passed, mostly two. **Supplementary** grants for needs that arise, **excess** grants for overspending that has happened, votes of credit for emergencies. An **interim budget** is presented before elections.",
+    "**Documents.** Receipts, expenditure and demands, the budget **at a glance**, and the statements under the fiscal responsibility law.",
+    "**Merger.** The **Railway Budget**, separate since **1924**, was merged in **2017**. In the same year the division into plan and non-plan spending was replaced by **revenue and capital**.",
+    "**Types of budgeting.**",
+    "**Line-item**: a list of salaries, travel, furniture. Easy to control, silent about results.",
+    "**Performance** budgeting: links money to activity. The first **Administrative Reforms Commission** recommended it.",
+    "**Zero-based** budgeting, developed by **Peter Pyhrr** in America: every programme starts from **zero** and has to justify itself anew. It was tried in India in the 1980s and by Rajasthan and Haryana recently. It takes much time and creates much fear.",
+    "**Outcome** budgeting, since **2005**: not how much cement but how many children can read.",
+    "**Gender** budgeting, since **2005 to 2006**: a statement of what reaches women. It is no separate budget. Critics say that it is often a sorting of old schemes after the event.",
+    "**Participatory** budgeting: citizens decide on a part. **Porto Alegre** in Brazil began it in 1989, **Pune** and Kerala use forms of it.",
+    "**Weaknesses in India.** Little debate and much guillotine. Rush of spending in **March**. Receipts estimated too high. Obligations **outside the budget**, by companies of the State that borrow for it. Weak follow-up of audit reports. Cesses that are not used for their purpose.",
+    "**Reforms.** A **parliamentary budget office** with economists, as in many countries. Budgets for three years. Release of money **just in time** through the public financial management system. Accrual accounts, which show future pensions. A calendar of days for debate that cannot be shortened.",
+    "Whoever wants to know what a government believes should not listen to its speeches. He should read **page after page of its demands for grants**, and look for the line that has become smaller."
+   ],
+   "src": "Constitution of India, Articles 110 to 117 and 265 to 267; earlier notes on Parliament on this site; Union Budget documents"
+  },
+  {
+   "h": "Deficits, debt and fiscal responsibility",
+   "q": "What are the different kinds of deficits? Discuss the need for and limits of fiscal consolidation in India.",
+   "paras": [
+    "**Two divisions.** **Revenue** spending keeps the house running: salaries, interest, subsidies. It leaves no asset. **Capital** spending builds: roads, machines, schools. **Revenue receipts** (taxes, dividends) create no debt. **Capital receipts** either create debt (loans) or reduce assets (sale of shares).",
+    "**The deficits.**",
+    "**Revenue deficit**: revenue spending minus revenue receipts. Borrowing for daily bread.",
+    "**Effective revenue deficit**: the same, less grants with which States build assets.",
+    "**Fiscal deficit**: total spending minus all receipts other than borrowing. It is the **amount to be borrowed**.",
+    "**Primary deficit**: fiscal deficit minus interest. It shows what this year's government adds, without the burden of its fathers.",
+    "**Monetised deficit**: the part paid by the RBI by printing. Automatic printing ended in **1997**.",
+    "**Twin deficit**: fiscal and current account deficits together.",
+    "**The picture for 2026-27.** The Centre plans to spend **53.47 lakh crore** rupees. The fiscal deficit is put at **4.3 per cent** of GDP, against a revised 4.4 the year before and **9.2** in the year of the pandemic. The revenue deficit is **1.5 per cent**. Debt is to be **55.6 per cent** of GDP, with the goal of about **50** by March **2031**. **Interest** takes **26 per cent** of all spending and **40 per cent** of revenue receipts. Capital spending is budgeted at about **12.2 lakh crore**.",
+    "**Is a deficit bad?** **Classical** economists saw in the State a household. Debt takes savings away from private firms (**crowding out**), raises interest and prices and burdens grandchildren. **John Maynard Keynes** answered that in a slump nobody else spends. The State must do it, and savings grow with income. Public roads may even attract private money (**crowding in**). **Evsey Domar** gave the rule for safety: debt is bearable as long as the **economy grows faster than the rate of interest**.",
+    "So the question is **when, how much and for what**. A loan for a railway that will carry goods for fifty years is one thing. A loan for free electricity is another.",
+    "**Multiplier.** By estimates often quoted from the Reserve Bank and others a rupee of **capital** spending raises output by considerably more than a rupee over some years, a rupee of revenue spending by less.",
+    "**The law.** The **Fiscal Responsibility and Budget Management Act of 2003** set the goal of a fiscal deficit of **3 per cent** and at first of a zero revenue deficit. It was suspended in **2009** and its dates moved several times. The **N.K. Singh Committee (2017)** proposed **debt** as the anchor, 60 per cent in all, 40 for the Centre, a **fiscal council** and an **escape clause** of half a point for wars, disasters and deep slumps. Parliament accepted the anchor in 2018, not the council. Since 2026 the Centre steers by the ratio of **debt to GDP**.",
+    "**States.** They may borrow up to about 3 per cent of their product. Some, such as **Punjab, Kerala, West Bengal and Rajasthan**, carry heavy debt. Power companies, pensions and promises before elections weigh on them. The return to the **old pension scheme** in a few States alarms economists.",
+    "**The debate on freebies.** Is a cycle for schoolgirls a freebie or an investment? No list can answer this. Useful questions are: does it build ability, is it limited in time, is it honestly shown in the budget, and what is **not** being done for its sake?",
+    "**Risks of cutting.** The first victim of a squeeze is always the **capital** and social budget, since salaries and interest cannot be cut. After 2010 several countries of Europe saved themselves into deeper recession.",
+    "**Sensible consolidation.** More revenue from a wider base. Better subsidies, paid to persons and not to products. Sale of what the State need not own. No games outside the budget. **Counter-cyclical** rules: save in good years. An independent council that says in public when the figures are too rosy.",
+    "**Hidden debts.** Guarantees, losses of power companies, unpaid bills to contractors, and the **climate** damage for which nobody makes a provision.",
+    "Every deficit is a letter to the future. It may contain **an inheritance or a bill**. The voters who will open it are at present in **primary school**, and are not consulted."
+   ],
+   "src": "PRS analysis of the Union Budget 2026-27; PRS summary of the report of the 16th Finance Commission; reference entry on the FRBM Act"
+  },
+  {
+   "h": "Taxation, GST and the Finance Commission",
+   "q": "Assess the working of the goods and services tax and the recommendations of the Sixteenth Finance Commission.",
+   "paras": [
+    "**Good taxes.** **Adam Smith** gave four rules: **equity**, everyone according to ability, **certainty**, **convenience** and **economy** in collection. **Arthur Laffer's** curve adds that above some point a higher rate brings less money. Nobody knows exactly where the point lies.",
+    "**Direct and indirect.** On income tax see the chapter on resources. The government abolished the **wealth tax** in 2015 and cut the rate for **companies** to 22 per cent in **2019**, and for some years to 15 for new factories. In **2025** income up to twelve lakh rupees was freed from tax in the new regime by a rebate. Only a few crore persons actually pay income tax.",
+    "**Why GST?** Before **2017** a lorry stood for hours at State borders. Excise, service tax, VAT, entry tax and octroi were laid one upon the other, a **tax on tax**. The idea of a single tax was put forward in the budget of 2006, after work by **Vijay Kelkar**. The **101st Amendment (2016)** made it possible, and it began on **1 July 2017**.",
+    "**Design.** A tax on **value added** at each stage, with **credit** for tax paid on inputs, collected where the good is **consumed**. It is **dual**: **CGST** and **SGST** on sales within a State, **IGST** between States. The **GST Council** (Article **279A**), with the Union finance minister as chair and all States, decides by three fourths. The Centre has one third of the votes. In **Mohit Minerals (2022)** the Supreme Court held that its recommendations are persuasive and not binding.",
+    "**Rates.** At first there were four main rates: 5, 12, 18 and 28 per cent. From **22 September 2025** there are **two**, **5 and 18 per cent**, with **40** for luxury and harmful goods. Food staples are free, and so are individual life and health insurance premiums.",
+    "**Outside** remain petrol, diesel, crude oil, gas and aviation fuel, **alcohol** for drinking and electricity duty.",
+    "**Gains.** One market, quicker lorries, electronic invoices and way bills, more registered firms, and collections that have often passed 1.8 lakh crore a month.",
+    "**Problems.** Small firms suffer under returns and waiting for refunds. False invoices. States lost freedom and were promised **compensation** for five years, until **2022**. The pandemic led to a quarrel on how to pay it. Fuel outside means tax on tax continues for transport. The **appellate tribunal** came late. As a tax on consumption it falls more heavily on the poor, though low rates on necessities soften this.",
+    "**The Finance Commission (Article 280)** is appointed every five years to divide taxes between Centre and States (**vertical**) and among the States (**horizontal**), and to recommend grants.",
+    "**The Sixteenth Commission** under **Arvind Panagariya** reported for **2026 to 2031**. States keep **41 per cent** of the divisible pool. The weights are:",
+    "**income distance 42.5 per cent**, which favours poorer States, **population of 2011 17.5**, **demographic performance 10**, **area 10**, **forest 10**, and, new, **contribution to GDP 10**.",
+    "The last replaces tax effort and rewards the richer States. Grants of **9.47 lakh crore** go to local bodies and for disasters. Grants for **revenue deficits**, for sectors and for single States have been **ended**.",
+    "**Disputes.**",
+    "**Cesses and surcharges** are not shared. As they grew, the true share of States in all central taxes fell well below 41.",
+    "**South against north**: States with lower population growth and higher income feel punished. Poorer States ask how they shall ever catch up without help. Both have a point.",
+    "**Third tier**: many States delay their own finance commissions, and cities starve.",
+    "**Conditional** money through central schemes binds States to priorities of others.",
+    "**Reform.** Bring fuel and power into GST step by step. Make refunds automatic. Limit cesses by law. Give the Inter-State Council a standing role. Let States raise more of their own through property and land.",
+    "**Fiscal federalism** is the art of letting those who are near to the need decide, and of helping those who are far from the money. It is a family matter: the elder brother earns, the younger has more children, and **both quote their father**."
+   ],
+   "src": "Reference entry on GST; reports on the rates of September 2025; PRS summary of the report of the 16th Finance Commission; Income Tax Department"
+  }
+ ]
 }

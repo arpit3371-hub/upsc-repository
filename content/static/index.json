@@ -181,7 +181,12 @@
   "gs": "GS2",
   "subject": "Polity",
   "title": "From Company rule to the Constituent Assembly",
-  "summary": "The laws of 1773 to 1947, what each one added, and how the Constitution was written."
+  "summary": "Constitutional development from 1773 to 1947 in three full chapters, with every Act in points for revision.",
+  "concepts": [
+   "Company rule and the growth of parliamentary control, 1773 to 1853",
+   "From the Crown to dyarchy, 1858 to 1919",
+   "The Act of 1935 and the coming of independence"
+  ]
  },
  {
   "id": "polity-constituent-assembly",
@@ -189,7 +194,11 @@
   "gs": "GS2",
   "subject": "Polity",
   "title": "Making of the Constitution: the Constituent Assembly in detail",
-  "summary": "Demand, composition, committees, stages of drafting, adoption and criticism, point by point."
+  "summary": "Composition, working, criticism and defence of the Constituent Assembly in full chapters.",
+  "concepts": [
+   "The idea, composition and working of the Constituent Assembly",
+   "Criticism of the Assembly and its defence"
+  ]
  },
  {
   "id": "polity-features-preamble",
@@ -197,7 +206,11 @@
   "gs": "GS2",
   "subject": "Polity",
   "title": "Salient features and the Preamble",
-  "summary": "What is special about the Constitution, where its ideas came from and what each word of the Preamble means."
+  "summary": "Salient features and the Preamble explained in full, with Parts, Schedules and terms for revision.",
+  "concepts": [
+   "Salient features of the Constitution",
+   "The Preamble: philosophy, terms and legal status"
+  ]
  },
  {
   "id": "polity-union-citizenship",
@@ -205,7 +218,11 @@
   "gs": "GS2",
   "subject": "Polity",
   "title": "The Union, its territory and citizenship",
-  "summary": "How States are made and changed, and who is a citizen of India."
+  "summary": "Articles 1 to 11, the making of the map, citizenship law and the debate after 2019.",
+  "concepts": [
+   "The Union and its territory: Articles 1 to 4 and the making of the map",
+   "Citizenship: constitutional provisions, the Act of 1955 and the debate after 2019"
+  ]
  },
  {
   "id": "polity-fr-equality",
@@ -213,7 +230,12 @@
   "gs": "GS2",
   "subject": "Polity",
   "title": "Fundamental Rights I: the State and the right to equality",
-  "summary": "Articles 12 to 18, reasonable classification, reservation and the abolition of untouchability."
+  "summary": "Nature of Fundamental Rights, Articles 12 to 18, equality and reservation in full chapters.",
+  "concepts": [
+   "Nature of Fundamental Rights; the State and laws under Articles 12 and 13",
+   "Equality before the law: Article 14",
+   "Reservation, untouchability and titles: Articles 15 to 18"
+  ]
  },
  {
   "id": "polity-fr-freedom",
@@ -221,7 +243,12 @@
   "gs": "GS2",
   "subject": "Polity",
   "title": "Fundamental Rights II: freedom and personal liberty",
-  "summary": "Articles 19 to 22: speech, protection in criminal cases, the growth of Article 21 and preventive detention."
+  "summary": "Articles 19 to 22: free speech, life and liberty, arrest and preventive detention in full chapters.",
+  "concepts": [
+   "The six freedoms: Article 19",
+   "Protection in respect of conviction, and of life and personal liberty: Articles 20 and 21",
+   "Arrest and preventive detention: Article 22"
+  ]
  },
  {
   "id": "polity-fr-other",
@@ -229,7 +256,12 @@
   "gs": "GS2",
   "subject": "Polity",
   "title": "Fundamental Rights III: exploitation, religion, minorities, property and remedies",
-  "summary": "Articles 23 to 35, Article 300A and the five writs."
+  "summary": "Articles 23 to 35: exploitation, religion, minorities, property and remedies in full chapters.",
+  "concepts": [
+   "The right against exploitation and freedom of religion: Articles 23 to 28",
+   "Cultural and educational rights, and the right to property",
+   "The right to constitutional remedies: Article 32 and the writs"
+  ]
  },
  {
   "id": "polity-dpsp-duties",
@@ -237,7 +269,12 @@
   "gs": "GS2",
   "subject": "Polity",
   "title": "Directive Principles and Fundamental Duties",
-  "summary": "Part IV, Part IVA, their link with rights and the Uniform Civil Code debate."
+  "summary": "Directive Principles, their relation to rights, duties and the uniform civil code in full chapters.",
+  "concepts": [
+   "Directive Principles of State Policy",
+   "Fundamental Rights and Directive Principles: conflict and harmony",
+   "Fundamental Duties and the uniform civil code"
+  ]
  },
  {
   "id": "constitution-basic-structure",
@@ -245,7 +282,11 @@
   "gs": "GS2",
   "subject": "Polity",
   "title": "Making of the Constitution, amendment and basic structure",
-  "summary": "Where the Constitution came from, how it changes, and what can never be destroyed."
+  "summary": "Article 368 and the basic structure doctrine in two full chapters, with the main amendments.",
+  "concepts": [
+   "Amendment of the Constitution: Article 368",
+   "The doctrine of basic structure"
+  ]
  },
  {
   "id": "polity-federalism",

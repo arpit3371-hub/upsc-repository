@@ -1,0 +1,1163 @@
+{
+ "date": "2026-12-24",
+ "issues": [
+  {
+   "id": "pesa-30",
+   "title": "Thirty years of PESA: a House panel tells the Centre to stop pointing at the States",
+   "gs": [
+    "GS2",
+    "GS1"
+   ],
+   "subject": "Governance",
+   "date": "2026-12-24",
+   "summary": "The law that takes village self-rule to Fifth Schedule areas became an Act on 24 December 1996. A parliamentary committee has now rejected the Union's reply that implementation is only the States' business, and wants the Centre to coordinate and advise actively.",
+   "syllabus": "Devolution of powers up to local levels; mechanisms for the protection of vulnerable sections; tribal issues",
+   "facts": [
+    "PESA extends Part IX of the Constitution, on panchayats, to Fifth Schedule areas with changes that place the Gram Sabha at the centre.",
+    "Ten States have such areas. Odisha is the only one that has not notified its PESA rules, though a draft was ready in 2023.",
+    "The Standing Committee on Rural Development and Panchayati Raj, chaired by Saptagiri Sankar Ulaka, reviewed the Act on 31 July 2026.",
+    "It asked for operational guidelines for Gram Sabha consent in every case of land acquisition, mining lease and rehabilitation, with social audits of violations.",
+    "The two Union ministries replied that land is a State subject. The panel did not accept this and also wants an independent third-party evaluation of how States are doing (The Hindu).",
+    "Proper implementation of PESA was among the demands of the tribal protest in Chhattisgarh on 15 December 2026."
+   ],
+   "thesis": "The Union has a duty here and not only an interest. The Fifth Schedule gives the Governor special powers and allows the Union to give directions to a State on Scheduled Areas. Parliament itself wrote PESA. A Centre that only sends reminders is neglecting its own law.",
+   "antithesis": "Pressure from Delhi can itself weaken self-rule. States hold the land records, the revenue staff and the police. A single national model may not suit the customs of very different communities. And the Act speaks of consultation on land acquisition, so a demand for consent in all cases goes further than its words.",
+   "synthesis": "The two levels can share the work. The Union can set minimum standards, fund training, publish a yearly State ranking and pay for outside evaluation. The States must notify rules, amend conflicting laws and give Gram Sabhas staff and records. The real test is simple: can a village meeting say no, and does that no change anything?",
+   "cross": [
+    {
+     "lens": "Constitutional",
+     "view": "Article 243M keeps Part IX out of Scheduled Areas but lets Parliament extend it with changes. PESA is that extension."
+    },
+    {
+     "lens": "Tribal",
+     "view": "Land is identity as well as livelihood. A sale or acquisition can end a way of life."
+    },
+    {
+     "lens": "Administrative",
+     "view": "Forest, revenue, mining and panchayat departments each apply their own law, and the Gram Sabha falls between them."
+    },
+    {
+     "lens": "Gender",
+     "view": "Village meetings give women a voice only if timing, quorum and language allow them to attend and speak."
+    }
+   ],
+   "bank": [
+    "bhuria",
+    "xaxa",
+    "niyamgiri",
+    "panchayat-committees",
+    "operation-barga"
+   ],
+   "prelims": [
+    "PESA covers Fifth Schedule areas. The Sixth Schedule areas of Assam, Meghalaya, Tripura and Mizoram have autonomous district councils instead.",
+    "Under PESA the Gram Sabha or the panchayat at the right level is to be consulted before land is acquired.",
+    "Prior recommendation of the Gram Sabha or panchayat is mandatory for minor mineral leases in these areas."
+   ],
+   "q": {
+    "text": "PESA gave tribal villages rights on paper but little power in practice. Examine the reasons and suggest a role for the Union government.",
+    "marks": 15,
+    "intro": "Open with the thirtieth anniversary of the Act on 24 December 2026.",
+    "body": [
+     "Promise: Gram Sabha at the centre, control over resources.",
+     "Gaps: late rules, consultation treated as a formality, language, conflicting laws.",
+     "Union's role: standards, evaluation, funds, use of the Fifth Schedule.",
+     "Limits: State powers and local diversity."
+    ],
+    "close": "Close on the Gram Sabha's power to refuse as the real measure of self-rule."
+   },
+   "sources": [
+    {
+     "t": "PRS, committee report on PESA",
+     "u": "https://prsindia.org/policy/report-summaries/review-of-panchayats-extension-to-the-scheduled-areas-act-1996"
+    },
+    {
+     "t": "Text of the PESA Act, 1996",
+     "u": "https://ncst.gov.in/uploads/general_documents/Provisions%20of%20the%20Panchayats-3.pdf"
+    },
+    {
+     "t": "The Tribune on the PESA report",
+     "u": "https://www.tribuneindia.com/news/india/pesa-act-implementation-uneven-slow-in-tribal-areas-even-after-30-years-par-panel/"
+    },
+    {
+     "t": "The Hindu, 24 December 2026",
+     "u": ""
+    }
+   ]
+  },
+  {
+   "id": "homoeo-allopathy",
+   "title": "A one-year course cannot make a homoeopath an allopath, says the Bombay High Court",
+   "gs": [
+    "GS2"
+   ],
+   "subject": "Polity",
+   "date": "2026-12-21",
+   "summary": "On 21 December 2026 the Court struck down parts of a 2014 Maharashtra law that let homoeopaths practise modern medicine after a certificate course in pharmacology. The ruling rests on who may set medical standards: the State or Parliament.",
+   "syllabus": "Issues relating to health; federal structure; separation of powers and judicial review",
+   "facts": [
+    "Justices R.I. Chagla and Farhan P. Dubash held Sections 2 to 5 of the 2014 amending Act beyond the State legislature's competence.",
+    "The Court saw the law as setting an educational standard for modern medicine, a field that belongs to Parliament under Entry 66 of the Union List.",
+    "The State and its medical council must stop registering homoeopaths on the basis of the course. Their registration as homoeopaths is not affected.",
+    "The ruling is on hold until 31 January 2027 so that the State can appeal to the Supreme Court.",
+    "The Indian Medical Association went to court in 2014. About 900 homoeopaths had completed the requirements (The Hindu).",
+    "The Hindu notes that the challenges under Articles 14 and 21 were left open."
+   ],
+   "thesis": "Patients cannot judge a doctor's training, so the State must be able to vouch for it. One national standard protects a poor villager as much as a rich city patient. If shortage becomes a reason to lower the standard, rural people get a second class of care.",
+   "antithesis": "The shortage is real. The National Health Mission in Maharashtra reported 32% of contractual medical officer posts vacant. A trained homoeopath at a rural centre may be better than an untrained healer or no one. Courts can remove a poor answer, but they cannot supply a doctor.",
+   "synthesis": "Both concerns can be met inside the national framework. Many countries let nurses and other trained workers give a limited list of treatments under supervision. India's law already provides for community health providers. What matters is a clear list of tasks, a common test, supervision by a doctor and a record of results, along with better pay and housing for those who serve in villages.",
+   "cross": [
+    {
+     "lens": "Federal",
+     "view": "Public health is a State subject, but standards in higher education are a Union subject. The line between them decides this case."
+    },
+    {
+     "lens": "Ethical",
+     "view": "Consent needs honesty: a patient should know what kind of practitioner is prescribing."
+    },
+    {
+     "lens": "Social",
+     "view": "The burden of weak standards falls on those who have no other choice."
+    },
+    {
+     "lens": "Comparative",
+     "view": "Thailand improved rural care by sending doctors to villages early in service and by training local health workers."
+    }
+   ],
+   "bank": [
+    "ima-ccmp",
+    "hleg-health",
+    "thailand-uhc",
+    "sarkaria"
+   ],
+   "prelims": [
+    "Doctrine of pith and substance: a court looks at the true nature of a law to decide which List it falls in.",
+    "Entry 66, Union List: coordination and standards in higher education. Entry 26, Concurrent List: legal, medical and other professions.",
+    "The National Medical Commission works under an Act of 2019, and the National Commission for Homoeopathy under an Act of 2020."
+   ],
+   "q": {
+    "text": "Shortage of doctors in rural India cannot be a reason to dilute medical standards. Discuss, with alternatives.",
+    "marks": 15,
+    "intro": "Begin with the Bombay High Court ruling of 21 December 2026.",
+    "body": [
+     "Why standards matter: safety, consent, equality of care.",
+     "Why States look for shortcuts: vacancies, working conditions.",
+     "Alternatives: mid-level providers, rural service, incentives, telemedicine.",
+     "Federal design: experiment within a national framework."
+    ],
+    "close": "Close on equal quality of care for village and city."
+   },
+   "sources": [
+    {
+     "t": "LiveLaw",
+     "u": "https://www.livelaw.in/high-court/bombay-high-court/bombay-high-court-strikes-down-maharashtra-law-allowing-homoeopaths-to-practise-allopathy-after-one-year-certificate-course-563563"
+    },
+    {
+     "t": "Bar and Bench",
+     "u": "https://www.barandbench.com/news/bombay-high-court-strikes-down-state-law-allowing-homeopaths-to-practice-allopathy-after-certificate-course"
+    },
+    {
+     "t": "Free Press Journal",
+     "u": "https://www.freepressjournal.in/mumbai/bombay-hc-strikes-down-maharashtra-law-allowing-homeopaths-to-practise-allopathy-after-ccmp-judgment-stayed-until-january-31"
+    },
+    {
+     "t": "The Hindu, 24 December 2026",
+     "u": ""
+    }
+   ],
+   "image": {
+    "src": "img/homoeo-allopathy.jpg",
+    "alt": "Bottles of homoeopathic medicine in West Bengal",
+    "author": "Billjones94",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Homeopathy_medicine_bottles.jpg"
+   }
+  },
+  {
+   "id": "gst-arrest",
+   "title": "GST officers may lose the power to arrest",
+   "gs": [
+    "GS3",
+    "GS2"
+   ],
+   "subject": "Economy",
+   "date": "2026-12-23",
+   "summary": "Three Bills taken up in the Lok Sabha on 23 December 2026 would remove arrest powers from GST law, raise the amount at which a prosecution can begin and speed up refunds. They give effect to the GST Council's decisions of October.",
+   "syllabus": "Government budgeting and taxation; effects of liberalisation; government policies",
+   "facts": [
+    "The three Bills amend the Central, Integrated and Union Territory GST Acts. They were introduced on 21 December 2026.",
+    "The power of arrest, now in Section 69 of the Central GST Act, would go.",
+    "The lowest amount that can lead to imprisonment would rise from ₹1 crore to ₹5 crore, and the longest term, of up to five years, would apply only above ₹10 crore.",
+    "The minimum jail term of six months would end for specified offences, and courts could order jail, a fine or both.",
+    "No tax notice would be issued for sums below ₹10,000. Note: one newspaper report today printed this figure as ₹10,000 crore by mistake.",
+    "Input tax credit would widen, and 90% provisional refunds would extend to cases where inputs are taxed more than the output.",
+    "The 57th meeting of the GST Council recommended these changes on 8 October 2026."
+   ],
+   "thesis": "Tax law should collect revenue and not frighten the honest. The Finance Minister said that the arrest power came over from the old excise law. Fear raises the cost of doing business and opens a door to extortion. Civil penalties, data matching and quick refunds can do more for compliance.",
+   "antithesis": "Fake invoices are a real crime, and a threat of arrest may stop some of them. A trader who hides tax gains over one who pays. Opposition members asked why such repairs come almost ten years after a tax that promised simplicity. Honest small firms gain little if notices and refunds stay slow.",
+   "synthesis": "Trust and enforcement are partners. Keep criminal law for organised fraud, proved in court, and use civil penalties for the rest. The gain should be measured by facts: how many notices are issued, how long refunds take, and how much fake credit is found by data rather than by raids.",
+   "cross": [
+    {
+     "lens": "Liberty",
+     "view": "Arrest before trial is itself a punishment, so it needs a strong reason."
+    },
+    {
+     "lens": "Federal",
+     "view": "The Council decides by weighted votes, and States must pass matching laws for their own GST."
+    },
+    {
+     "lens": "Small business",
+     "view": "A ₹10,000 floor for notices matters most to small traders without an accountant."
+    },
+    {
+     "lens": "Governance",
+     "view": "Automatic refunds and cancellations reduce contact with officers, but errors by a system need a quick human remedy."
+    }
+   ],
+   "bank": [
+    "pmla-case",
+    "kelkar",
+    "sevottam",
+    "goi-1935"
+   ],
+   "prelims": [
+    "The GST Council works under Article 279A. The Union has one-third of the voting weight and the States two-thirds; a decision needs three-fourths.",
+    "Inverted duty structure: tax on inputs is higher than tax on the finished product.",
+    "Zero-rated supplies include exports and supplies to Special Economic Zones."
+   ],
+   "q": {
+    "text": "Decriminalising tax offences improves the ease of doing business but may weaken deterrence. Examine with reference to the GST Bills of 2026.",
+    "marks": 10,
+    "intro": "Start with the source of the arrest power in the older excise law.",
+    "body": [
+     "What changes: arrest, thresholds, notices, refunds.",
+     "Case for: trust, cost, abuse of power.",
+     "Risk: fake invoices and unfair competition."
+    ],
+    "close": "Close on data-based detection and criminal law only for serious fraud."
+   },
+   "sources": [
+    {
+     "t": "PRS, CGST (Amendment) Bill, 2026",
+     "u": "https://prsindia.org/billtrack/the-central-goods-and-services-tax-amendment-bill-2026"
+    },
+    {
+     "t": "PIB, 57th GST Council meeting",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2320934"
+    },
+    {
+     "t": "The Hindu, 24 December 2026",
+     "u": ""
+    }
+   ]
+  },
+  {
+   "id": "core-fertiliser",
+   "title": "Core output slows, and fertiliser shrinks for a ninth month",
+   "gs": [
+    "GS3"
+   ],
+   "subject": "Economy",
+   "date": "2026-12-21",
+   "summary": "The nine core industries grew 4.5% in November 2026, down from 11.6% in October. Fertiliser output fell 20.5% as gas supply suffered from the West Asian conflict. The worry is now food costs and energy imports, not weak demand.",
+   "syllabus": "Growth and development; infrastructure and energy; farm subsidies",
+   "facts": [
+    "Growth in November: electricity 12.1%, iron ore 5.3%, coal 5.1%, refinery products 5.0%, steel 4.6% (PIB, provisional).",
+    "Declines in November: fertilisers 20.5%, natural gas 11.0%, crude oil 4.3%, cement 3.2%.",
+    "Growth for April to November is 5.9%, against 2.4% in the same months of the previous year.",
+    "Fertiliser output has fallen every month since March 2026.",
+    "The new series, with base year 2022-23, has nine industries. Iron ore is the addition, and electricity has the largest weight, about 31%.",
+    "Parliament cleared extra spending of about ₹1.10 lakh crore for 2026-27, including ₹21,700 crore for fertiliser subsidy (The Hindu)."
+   ],
+   "thesis": "One weak month does not make a slowdown. The April to November figure is more than double last year's. Investment is strong, with gross fixed capital formation up 10.4% in the July to September quarter. November also had festival holidays, which slow construction.",
+   "antithesis": "The averages hide a weak base. Domestic oil and gas keep falling, so each foreign war arrives in Indian fields as costlier urea. Higher interest rates cannot produce gas. Subsidy protects the farmer today, but it moves the shock to the budget and rewards heavy use of chemicals.",
+   "synthesis": "The problem lies in supply, so the answer must too. In the short run, spread gas contracts and build buffer stocks. In the longer run, use nutrients better, support organic and bio inputs where yields hold, and produce more energy at home. Food security now depends on energy security.",
+   "cross": [
+    {
+     "lens": "Energy",
+     "view": "Gas is both the fuel and the raw material of urea, so a gas shock is a food shock."
+    },
+    {
+     "lens": "Fiscal",
+     "view": "A higher subsidy bill leaves less room for roads, schools and health."
+    },
+    {
+     "lens": "Farmer",
+     "view": "The price in the shop is held steady, but late supply can still hurt a crop."
+    },
+    {
+     "lens": "Ecology",
+     "view": "A shortage is also a chance to correct the overuse of nitrogen in the soil."
+    }
+   ],
+   "bank": [
+    "urjit-patel",
+    "critical-minerals",
+    "shanta-kumar",
+    "ap-natural"
+   ],
+   "prelims": [
+    "The Index of Core Industries is released by the Office of the Economic Adviser in the Commerce and Industry Ministry.",
+    "The nine: coal, natural gas, crude oil, refinery products, fertilisers, steel, cement, electricity and iron ore.",
+    "Urea is a nitrogen fertiliser made mainly from natural gas."
+   ],
+   "q": {
+    "text": "India's food security is increasingly tied to its energy security. Discuss with reference to fertilisers.",
+    "marks": 10,
+    "intro": "Begin with nine months of falling fertiliser output in 2026.",
+    "body": [
+     "The link: gas, urea, price, subsidy.",
+     "Short-term steps: contracts, buffers, targeted support.",
+     "Long-term steps: balanced use, bio inputs, home energy."
+    ],
+    "close": "Close on lowering dependence and not only raising supply."
+   },
+   "sources": [
+    {
+     "t": "PIB, Index of Core Industries, November 2026",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352445"
+    },
+    {
+     "t": "Business Standard",
+     "u": "https://www.business-standard.com/economy/news/core-sector-growth-rises-to-4-5-in-november-slows-from-october-s-11-6-126122100824_1.html"
+    },
+    {
+     "t": "The Hindu, 24 December 2026",
+     "u": ""
+    }
+   ]
+  },
+  {
+   "id": "farm-fires",
+   "title": "Farm fires move to the evening, and the satellites miss them",
+   "gs": [
+    "GS3"
+   ],
+   "subject": "Environment",
+   "date": "2026-12-23",
+   "summary": "A Rajya Sabha committee wants ISRO to build a satellite that can watch farm fires day and night, because many fires are now lit after the usual satellites pass. In Haryana a market for straw is showing another way out.",
+   "syllabus": "Environmental pollution and degradation; science and technology; agriculture",
+   "facts": [
+    "The Standing Committee on Science, Technology and Environment made its report public on 23 December 2026.",
+    "It also proposed alerts linked to digital land records, local networks to spot fires, and emission monitors at all thermal plants and industries (The Hindu).",
+    "The group iFOREST counted 11,265 fires in Punjab from 1 October to 9 December 2026. The official count was 7,206.",
+    "For Haryana the figures were 1,063 against 326. The study says that polar satellites pass early in the afternoon while fires now peak between 4 and 6 p.m.",
+    "The committee said that the government had not adequately protected people in Delhi-NCR from polluted air, including outdoor workers.",
+    "In Sirsa, Haryana, straw sold for ₹270 to ₹300 a quintal this season, as dry areas of Rajasthan and Gujarat need fodder (The Hindu)."
+   ],
+   "thesis": "You cannot govern what you cannot see. Fires that escape the count make policy look successful when it is not. A satellite that watches all day would give honest numbers, faster action and fair treatment of districts that really improve.",
+   "antithesis": "Watching is not solving. A farmer has only a few weeks between rice and wheat, and machines cost money. More surveillance with fines treats a problem of cropping and price as a crime. Farm fires are also only one source, and Delhi's traffic, dust and industry pollute all year.",
+   "synthesis": "Use better data to help first and punish last. Haryana's straw trade shows that fires fall when straw has a buyer. That market depends this year on drought elsewhere, so steady demand is needed from power plants, biofuel and fodder banks. Good measurement can then show which support works, and pay for results.",
+   "cross": [
+    {
+     "lens": "Technology",
+     "view": "Polar satellites see sharply but only at fixed hours; geostationary ones watch all day with less detail."
+    },
+    {
+     "lens": "Economic",
+     "view": "Straw is burnt when moving it costs more than it earns."
+    },
+    {
+     "lens": "Health",
+     "view": "Outdoor workers breathe the worst air and cannot buy a purifier."
+    },
+    {
+     "lens": "Federal",
+     "view": "The air of one State is shaped by the farms of another, so the answer must be shared."
+    }
+   ],
+   "bank": [
+    "ranjitsinh",
+    "swaminathan",
+    "sikkim",
+    "nudge"
+   ],
+   "prelims": [
+    "A geostationary satellite orbits at about 36,000 km above the Equator and appears fixed in the sky.",
+    "A polar satellite in a sun-synchronous orbit passes a place at about the same local time each day.",
+    "The Commission for Air Quality Management covers Delhi-NCR and adjoining areas under an Act of 2021."
+   ],
+   "q": {
+    "text": "Better monitoring of stubble burning is necessary but not sufficient for clean air. Discuss.",
+    "marks": 10,
+    "intro": "Open with the gap between official counts and independent estimates in 2026.",
+    "body": [
+     "What monitoring adds: honest data, timely action.",
+     "What it cannot do: change crops, costs and other sources.",
+     "What works: markets for straw, machines, crop change."
+    ],
+    "close": "Close on paying for results along with watching for fires."
+   },
+   "sources": [
+    {
+     "t": "Deccan Herald on the iFOREST study",
+     "u": "https://www.deccanherald.com/india/punjab-stubble-burning-56-above-official-count-haryana-gap-even-wider-4258296"
+    },
+    {
+     "t": "Business and policy report on the committee",
+     "u": "https://web.matrixnews.in/news/7hjtnkbn4s3xi/rajya-sabha-panel-calls-for-satellites-to-monitor-farm-fires-at-night"
+    },
+    {
+     "t": "Down To Earth on earlier committee reports",
+     "u": "https://www.downtoearth.org.in/air/parliament-debates-delhi-air-but-what-about-earlier-panel-reports--67865"
+    },
+    {
+     "t": "The Hindu, 24 December 2026",
+     "u": ""
+    }
+   ],
+   "image": {
+    "src": "img/farm-fires.jpg",
+    "alt": "Smoke rising from burnt rice straw in a field near Sangrur, Punjab",
+    "author": "Neil Palmer (CIAT)",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:NP_India_burning1_(6314801805).jpg"
+   }
+  },
+  {
+   "id": "child-online",
+   "title": "Fewer children report online harm after Australia's age limit, and India drafts its own rules",
+   "gs": [
+    "GS1",
+    "GS2",
+    "GS4"
+   ],
+   "subject": "Society",
+   "date": "2026-12-24",
+   "summary": "An Australian study finds that several kinds of online harm to children fell after the country kept under-16s off major social media. India's child rights commission has published draft guidelines that rely on parental consent and safer design instead of a ban.",
+   "syllabus": "Effects of technology on society; vulnerable sections; government policies; ethics of technology",
+   "facts": [
+    "Australia's minimum age law took effect in December 2025. The duty lies on the platforms.",
+    "The Australian Institute of Criminology surveyed 1,596 parents of children aged 9 to 15, before and after the change.",
+    "Online bullying fell from 16.2% to 11.7%, and unwanted sexual messages from 8.1% to 5.2%.",
+    "The authors urge caution. The two samples were different, and many children under 16 still used restricted platforms.",
+    "India's National Commission for Protection of Child Rights issued draft guidelines on 18 December 2026. Comments are open until 20 January 2027.",
+    "The draft divides children into age groups. It asks for verifiable parental consent for those below 13 and for autoplay and personalised advertising to be switched off for children."
+   ],
+   "thesis": "Children did not choose the design that holds them. Companies earn from attention, so asking a child or a tired parent to resist is unfair. An age limit moves the duty to the party with the power, and the first evidence is encouraging.",
+   "antithesis": "The evidence is early and rests on what parents noticed. Bans push children to hidden accounts and other apps. Age checks may collect sensitive data from everyone. For a lonely, disabled or minority child, an online group may be the only friendly place. In India a shared family phone makes any age check harder.",
+   "synthesis": "Start with design and not only with doors. Safe settings by default, no targeted advertising to minors, quick complaint systems and honest audits help every child, whatever the age limit. Add digital education in schools. If a minimum age is later chosen, it should rest on Indian evidence and use checks that protect privacy.",
+   "cross": [
+    {
+     "lens": "Ethical",
+     "view": "Protection and freedom are both owed to a child, and the balance changes with age."
+    },
+    {
+     "lens": "Privacy",
+     "view": "A rule that makes everyone prove their age can harm the privacy it hopes to protect."
+    },
+    {
+     "lens": "Market",
+     "view": "Engagement earns money and safety costs money, so rules must change the incentive."
+    },
+    {
+     "lens": "Social",
+     "view": "Parents differ greatly in time and digital skill, and the poorest get the least help."
+    }
+   ],
+   "bank": [
+    "aus-social",
+    "puttaswamy",
+    "dpdp",
+    "nudge"
+   ],
+   "prelims": [
+    "The National Commission for Protection of Child Rights is a statutory body under an Act of 2005.",
+    "The Digital Personal Data Protection Act, 2023 treats a person below 18 as a child and requires verifiable parental consent.",
+    "The UN Convention on the Rights of the Child was adopted in 1989."
+   ],
+   "q": {
+    "text": "Should children be kept off social media by law, or should platforms be made safe for them? Discuss.",
+    "marks": 15,
+    "intro": "Begin with the Australian study and the Indian draft of December 2026.",
+    "body": [
+     "Harm and its evidence.",
+     "Case for an age limit; case against.",
+     "Safety by design, education, privacy-protecting checks.",
+     "Indian conditions: shared phones, unequal skills."
+    ],
+    "close": "Close on the duty of the powerful party and the evolving capacity of the child."
+   },
+   "sources": [
+    {
+     "t": "PS News on the Australian study",
+     "u": "https://psnews.com.au/under-16s-social-media-ban-is-protecting-kids-says-new-criminology-study/190087/"
+    },
+    {
+     "t": "MediaNama on the draft guidelines",
+     "u": "https://www.medianama.com/2026/12/223-ncpcr-social-media-guidelines-children/"
+    },
+    {
+     "t": "NCPCR draft guidelines",
+     "u": "https://ncpcr.gov.in/public/viewPdf/17975890186b25081ac891f_draft-guidelines-social-media-gaming.pdf"
+    },
+    {
+     "t": "The Hindu, 24 December 2026",
+     "u": ""
+    }
+   ]
+  }
+ ],
+ "bank": [
+  {
+   "id": "ima-ccmp",
+   "type": "case",
+   "title": "Indian Medical Association v. State of Maharashtra",
+   "meta": "Bombay High Court, 21 December 2026",
+   "topics": [
+    "b13",
+    "b02"
+   ],
+   "gist": "Struck down a State law that let homoeopaths practise modern medicine after a one-year course, because standards of medical education belong to Parliament. On hold until 31 January 2027.",
+   "use": "Health standards, division of powers, pith and substance.",
+   "line": "Rural patients need more doctors and not a lower standard of doctor.",
+   "src": "Bombay High Court, Justices Chagla and Dubash",
+   "link": {
+    "t": "Verdictum",
+    "u": "https://www.verdictum.in/bombay-high-court/indian-medical-association-v-state-of-maharashtra-homoeopathy-to-allopathy-law-1628258"
+   },
+   "checked": "2026-12-24",
+   "gs": [
+    "GS2"
+   ]
+  },
+  {
+   "id": "bhuria",
+   "type": "committee",
+   "title": "Bhuria Committee",
+   "meta": "Panchayats in Scheduled Areas, 1995",
+   "topics": [
+    "b02",
+    "b12"
+   ],
+   "gist": "Asked for legal recognition of the Gram Sabha as the main centre of tribal self-government, with control over natural resources and settlement of disputes. It led to the PESA Act of 1996.",
+   "use": "Tribal self-rule, PESA, Fifth Schedule areas.",
+   "line": "The Bhuria Committee placed the village meeting, and not the office, at the centre of tribal governance.",
+   "src": "Committee report, January 1995",
+   "link": {
+    "t": "NIRDPR assessment of PESA",
+    "u": "http://nirdpr.org.in/nird_docs/srsc/srsc230217-15.pdf"
+   },
+   "checked": "2026-12-24",
+   "gs": [
+    "GS2"
+   ]
+  },
+  {
+   "id": "karachi-1931",
+   "type": "study",
+   "title": "Karachi Resolution of the Congress",
+   "meta": "1931, session chaired by Vallabhbhai Patel",
+   "topics": [
+    "a03",
+    "b01"
+   ],
+   "gist": "The Congress joined political freedom with social and economic rights: free speech, adult franchise, equality before law, free primary education, a living wage and relief to peasants. Many of these ideas later appear in the Constitution.",
+   "use": "Freedom struggle, roots of Fundamental Rights and Directive Principles.",
+   "line": "At Karachi the freedom struggle said what freedom was for.",
+   "src": "Indian National Congress, Karachi session",
+   "link": {
+    "t": "Sociology Institute",
+    "u": "https://sociology.institute/india-democracy-development/karachi-resolution-1931-india-socioeconomic-freedom-aspirations/"
+   },
+   "checked": "2026-12-24",
+   "gs": [
+    "GS1",
+    "GS2"
+   ]
+  },
+  {
+   "id": "svamitva",
+   "type": "study",
+   "title": "SVAMITVA scheme",
+   "meta": "Property cards for village homes",
+   "topics": [
+    "c07",
+    "c13"
+   ],
+   "gist": "Drones map village homes so that owners get a legal record. By August 2026 surveys were complete in 3.30 lakh villages and about 2.72 crore property cards had reached owners.",
+   "use": "Land records, rural credit, technology in governance.",
+   "line": "A property card turns a home into an asset that a bank can recognise.",
+   "src": "Ministry of Panchayati Raj",
+   "link": {
+    "t": "PIB, August 2026",
+    "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294294&reg=48&lang=2"
+   },
+   "checked": "2026-12-24",
+   "gs": [
+    "GS3",
+    "GS2"
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "The doctrine of 'pith and substance' is used by courts mainly to",
+   "options": [
+    "strike down any law that touches two Lists",
+    "find the true nature of a law and so the List to which it belongs",
+    "separate the valid part of a law from the invalid part",
+    "decide whether a law applies to past events"
+   ],
+   "answer": 1,
+   "why": "The doctrine looks at what a law really does. Small overlap with another List does not matter. Separating valid and invalid parts is the doctrine of severability.",
+   "ref": "i-homoeo-allopathy"
+  },
+  {
+   "q": "Which of the following statements about public spending is/are correct?",
+   "ask": "Select the answer using the code given below:",
+   "statements": [
+    "Money can be withdrawn from the Consolidated Fund of India only after an appropriation made by law.",
+    "A demand for supplementary grants may be made when the amount approved earlier is not enough.",
+    "The Rajya Sabha may amend an Appropriation Bill."
+   ],
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "answer": 2,
+   "why": "Articles 114 and 115 support the first two statements. An Appropriation Bill is a Money Bill, so the Rajya Sabha can only return it with suggestions within fourteen days.",
+   "ref": "i-core-fertiliser"
+  },
+  {
+   "q": "With reference to satellites used to observe the Earth, which one of the following statements is correct?",
+   "options": [
+    "A geostationary satellite passes over both poles in each orbit.",
+    "A satellite in a sun-synchronous orbit stays above the same point all day.",
+    "A geostationary satellite can cover the polar regions best.",
+    "A satellite in a sun-synchronous orbit crosses a place at nearly the same local time on each pass."
+   ],
+   "answer": 3,
+   "why": "Sun-synchronous satellites keep the same local time, which helps comparison but misses events at other hours. Geostationary satellites sit above the Equator and watch one region all day.",
+   "ref": "i-farm-fires"
+  }
+ ],
+ "prelims": [
+  {
+   "id": "pesa-static",
+   "subject": "Polity",
+   "format": "Statements with code",
+   "q": "Which of the following statements about the Panchayats (Extension to the Scheduled Areas) Act, 1996 is/are correct?",
+   "ask": "Select the answer using the code given below:",
+   "statements": [
+    "It extends Part IX of the Constitution, with changes, to areas under the Fifth Schedule.",
+    "It also covers the autonomous districts under the Sixth Schedule.",
+    "It provides for consultation with the Gram Sabha or the panchayat at the appropriate level before land is acquired for development projects."
+   ],
+   "options": [
+    "1 and 3 only",
+    "1 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": 0,
+   "why": "Statements 1 and 3 are correct. Article 243M says that Part IX, on panchayats, does not apply by itself to Scheduled Areas, but Parliament may extend it with exceptions and modifications. PESA is the law made under that power, and it covers the Fifth Schedule areas of ten States. Statement 2 is wrong. The tribal areas of Assam, Meghalaya, Tripura and Mizoram come under the Sixth Schedule and have autonomous district councils with law-making powers of their own. This difference is a favourite trap. Statement 3 is correct, and its wording matters. For land acquisition the Act speaks of consultation. For minor mineral leases it goes further and requires a prior recommendation of the Gram Sabha or panchayat. Current link: PESA received assent on 24 December 1996 and completes thirty years today. In 2026 a parliamentary committee asked for Gram Sabha consent in all cases of land acquisition. Also revise the Samatha judgment of 1997 and the Forest Rights Act of 2006.",
+   "sources": [
+    {
+     "t": "Text of the PESA Act, 1996",
+     "u": "https://ncst.gov.in/uploads/general_documents/Provisions%20of%20the%20Panchayats-3.pdf"
+    },
+    {
+     "t": "PRS, committee report on PESA",
+     "u": "https://prsindia.org/policy/report-summaries/review-of-panchayats-extension-to-the-scheduled-areas-act-1996"
+    }
+   ],
+   "issue": "pesa-30",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "core-index",
+   "subject": "Economy",
+   "format": "Not correct",
+   "q": "Which of the following statements about the Index of Core Industries, with base year 2022-23, is/are not correct?",
+   "ask": "Select the answer using the code given below:",
+   "statements": [
+    "Refinery products have the largest weight in the index.",
+    "It is released by the Office of the Economic Adviser.",
+    "Iron ore is one of the industries covered."
+   ],
+   "options": [
+    "2 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 only"
+   ],
+   "answer": 3,
+   "why": "Only statement 1 is not correct. In the new series electricity has the largest weight, about 30.9%, followed by refinery products at about 22.6% and steel at about 17.6%. In the older series refinery products came first, so an out-of-date book will mislead you here. Statement 2 is correct. The Office of the Economic Adviser, under the Ministry of Commerce and Industry, releases this index and also the Wholesale Price Index. The Index of Industrial Production is different: it comes from the statistics ministry. Statement 3 is correct. The new series has nine industries, since iron ore has joined coal, crude oil, natural gas, refinery products, fertilisers, steel, cement and electricity. Read the question twice, because it asks for the statement that is not correct. Current link: the index grew 4.5% in November 2026, down from 11.6% in October, while fertiliser output fell by 20.5%, its ninth fall in a row. The next release is due on 20 January 2027.",
+   "sources": [
+    {
+     "t": "PIB, Index of Core Industries, November 2026",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352445"
+    }
+   ],
+   "issue": "core-fertiliser",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "inverted-duty",
+   "subject": "Economy",
+   "format": "Best description",
+   "q": "In the context of the Goods and Services Tax, which one of the following best describes an 'inverted duty structure'?",
+   "options": [
+    "A State taxes a product at a higher rate than the Union does.",
+    "The rate of tax on inputs is higher than the rate on the finished product.",
+    "Imported goods are taxed at a lower rate than goods made in India.",
+    "The tax rate falls as the turnover of a firm rises."
+   ],
+   "answer": 1,
+   "why": "The second option is correct. When inputs are taxed at a higher rate than the finished product, a producer pays more tax on purchases than is collected on sales. The credit then piles up unused and blocks working capital. The law therefore allows a refund of unused credit in such cases. The first option is wrong because Central and State GST are normally charged at equal rates on a supply within a State. The third describes a customs problem, which is sometimes also called duty inversion, but it is not the meaning used under GST. The fourth describes a regressive rate by turnover, and GST has no such rule. Current link: the GST Bills of December 2026 extend provisional refunds of 90%, so far meant for exports and other zero-rated supplies, to claims that arise from an inverted structure. Also revise Article 279A on the GST Council, Article 269A on inter-State supplies and the meaning of zero-rated and exempt supplies.",
+   "sources": [
+    {
+     "t": "PRS, CGST (Amendment) Bill, 2026",
+     "u": "https://prsindia.org/billtrack/the-central-goods-and-services-tax-amendment-bill-2026"
+    },
+    {
+     "t": "PIB, 57th GST Council meeting",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2320934"
+    }
+   ],
+   "issue": "gst-arrest",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "gharial-id",
+   "subject": "Environment",
+   "format": "Identify",
+   "q": "Consider the following clues about an animal found in India: It eats mainly fish and has a long, narrow snout. Adult males grow a pot-shaped knob at the tip of the snout. Its largest breeding population is in the Chambal river. Which one of the following animals is being described?",
+   "options": [
+    "Mugger",
+    "Saltwater crocodile",
+    "Gharial",
+    "Water monitor"
+   ],
+   "answer": 2,
+   "why": "The animal is the gharial. Its name comes from the ghara, or pot, which describes the knob on the snout of adult males. The narrow snout with many thin teeth suits a diet of fish, so the animal needs clean, deep and flowing rivers with sandbanks for nesting. The mugger has a broad snout and lives in rivers, lakes and even canals. The saltwater crocodile lives in estuaries and mangroves, for example at Bhitarkanika in Odisha. The water monitor is a large lizard and not a crocodilian. The gharial is Critically Endangered on the IUCN Red List and stands in Schedule I of the Wild Life (Protection) Act, 1972. Current link: a survey by the Wildlife Institute of India in May and June 2026 recorded 510 nests, and 470 of them were on the Chambal. The others were on the Girwa, Kuno and Mahanadi. Such concentration in one river is itself a risk, and sand mining is a leading threat.",
+   "sources": [
+    {
+     "t": "Open magazine on the survey",
+     "u": "https://openthemagazine.com/india/india-counted-510-gharial-nests-why-were-470-of-them-on-the-chambal"
+    },
+    {
+     "t": "The Hindu, 24 December 2026",
+     "u": ""
+    }
+   ],
+   "issue": "",
+   "date": "2026-12-24"
+  }
+ ],
+ "mains": [
+  {
+   "id": "pesa-15",
+   "paper": "GS2",
+   "topic": "Local self-government",
+   "marks": 15,
+   "words": 250,
+   "q": "(a) Explain how the PESA Act, 1996 changes the normal panchayat system for tribal areas. (b) Why has its promise remained largely unfulfilled, and what should the Union and the States do?",
+   "case": null,
+   "parts": [
+    {
+     "h": "(a) What PESA changes",
+     "points": [
+      {
+       "b": "Constitutional route",
+       "t": "Article 243M keeps Part IX out of Scheduled Areas but lets Parliament extend it with changes. PESA is that law."
+      },
+      {
+       "b": "Origin",
+       "t": "The Bhuria Committee of 1995 asked for the Gram Sabha to be the main centre of tribal self-government."
+      },
+      {
+       "b": "Village by custom",
+       "t": "A village is defined by a community that manages its affairs by tradition, and not only by revenue maps."
+      },
+      {
+       "b": "Gram Sabha at the centre",
+       "t": "It protects customs, community resources and the usual ways of settling disputes."
+      },
+      {
+       "b": "Approval of plans",
+       "t": "It approves plans and programmes and identifies those who should benefit from them."
+      },
+      {
+       "b": "Land",
+       "t": "The Gram Sabha or panchayat must be consulted before land is acquired and people are resettled."
+      },
+      {
+       "b": "Minor minerals and forest produce",
+       "t": "A prior recommendation is needed for minor mineral leases, and minor forest produce belongs to the village."
+      },
+      {
+       "b": "Control of harm",
+       "t": "Powers extend to money lending, village markets, intoxicants and the return of alienated land."
+      },
+      {
+       "b": "Reserved leadership",
+       "t": "Chairpersons at all levels in these areas are to be from the Scheduled Tribes."
+      }
+     ]
+    },
+    {
+     "h": "(b) Gaps and remedies",
+     "points": [
+      {
+       "b": "Late or missing rules",
+       "t": "Odisha has not notified rules even now, although a draft was ready in 2023."
+      },
+      {
+       "b": "Consultation as a formality",
+       "t": "Meetings are held to record agreement and not to seek it. Xaxa Committee, 2014, asked for penalties for forged consent."
+      },
+      {
+       "b": "Conflicting laws",
+       "t": "Forest, mining, revenue and excise laws often ignore the Gram Sabha."
+      },
+      {
+       "b": "Language and awareness",
+       "t": "The 2026 committee found that English-based systems keep tribal members away."
+      },
+      {
+       "b": "Union's duty",
+       "t": "The House panel of 2026 rejected the reply that land is a State subject. The Fifth Schedule itself gives the Union a role."
+      },
+      {
+       "b": "Model of success",
+       "t": "In the Niyamgiri case of 2013 the Court left the decision to Gram Sabhas, which refused mining."
+      },
+      {
+       "b": "What States should do",
+       "t": "Notify rules, amend other laws, record resolutions digitally and give each Gram Sabha a secretary and funds."
+      },
+      {
+       "b": "What the Union should do",
+       "t": "Set minimum standards, fund training in tribal languages and publish an independent yearly evaluation."
+      },
+      {
+       "b": "Women's presence",
+       "t": "Quorum rules, suitable timing and women's groups can make consent real for the whole village."
+      }
+     ]
+    }
+   ],
+   "approach": [
+    "Define PESA through Article 243M in one line.",
+    "Part (a): group the changes under identity, resources and leadership.",
+    "Part (b): pair each gap with a remedy where possible.",
+    "Use Bhuria, Xaxa, Niyamgiri and the 2026 panel once each.",
+    "End with the power to refuse as the test."
+   ],
+   "intro": "PESA became law on 24 December 1996 to give Fifth Schedule areas a form of self-rule that fits tribal custom. Thirty years later a parliamentary committee still finds its main powers weakly used.",
+   "close": "The Act will succeed when a Gram Sabha can refuse a project and be heard. Clear rules, honest records and shared duty between the Union and the States can turn consultation into real consent.",
+   "sources": [
+    {
+     "t": "Text of the PESA Act, 1996",
+     "u": "https://ncst.gov.in/uploads/general_documents/Provisions%20of%20the%20Panchayats-3.pdf"
+    },
+    {
+     "t": "PRS, committee report on PESA",
+     "u": "https://prsindia.org/policy/report-summaries/review-of-panchayats-extension-to-the-scheduled-areas-act-1996"
+    },
+    {
+     "t": "The Tribune on the PESA report",
+     "u": "https://www.tribuneindia.com/news/india/pesa-act-implementation-uneven-slow-in-tribal-areas-even-after-30-years-par-panel/"
+    }
+   ],
+   "issue": "pesa-30",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "fertiliser-10",
+   "paper": "GS3",
+   "topic": "Agriculture and energy",
+   "marks": 10,
+   "words": 150,
+   "q": "(a) How does India's dependence on imported energy affect its fertiliser supply and food security? (b) Suggest measures to reduce this risk.",
+   "case": null,
+   "parts": [
+    {
+     "h": "(a) The link",
+     "points": [
+      {
+       "b": "Gas makes urea",
+       "t": "Natural gas is both the raw material and the fuel for nitrogen fertiliser."
+      },
+      {
+       "b": "Falling output at home",
+       "t": "Natural gas output fell 11.0% and crude oil 4.3% in November 2026 (PIB)."
+      },
+      {
+       "b": "Shock passes through",
+       "t": "Fertiliser output fell 20.5% in November 2026, the ninth fall in a row, amid the West Asian conflict."
+      },
+      {
+       "b": "Imports of other nutrients",
+       "t": "India also buys much of its phosphate and potash abroad, so prices follow world markets."
+      },
+      {
+       "b": "Fiscal cost",
+       "t": "Extra spending cleared in December 2026 includes ₹21,700 crore for fertiliser subsidy."
+      },
+      {
+       "b": "Food prices",
+       "t": "Food inflation was already 9.04% in November 2026, so dearer inputs hurt the poor first."
+      },
+      {
+       "b": "Soil health",
+       "t": "Cheap urea is overused, which lowers response and raises future need."
+      }
+     ]
+    },
+    {
+     "h": "(b) Measures",
+     "points": [
+      {
+       "b": "Spread supply",
+       "t": "Use long-term gas and fertiliser contracts with several countries, and share risk with friendly producers."
+      },
+      {
+       "b": "Buffer stocks",
+       "t": "Hold strategic stocks of urea and phosphate before each sowing season."
+      },
+      {
+       "b": "Balanced use",
+       "t": "Soil health cards and nutrient-based support can shift demand away from excess urea."
+      },
+      {
+       "b": "Direct support",
+       "t": "Move step by step from product subsidy to cash per acre, with care for tenants."
+      },
+      {
+       "b": "Bio and organic inputs",
+       "t": "Scale up compost, pulses in rotation and natural farming where yields are proven, as Andhra Pradesh has tried."
+      },
+      {
+       "b": "Green ammonia",
+       "t": "Use renewable power to make ammonia and cut the need for gas over time."
+      },
+      {
+       "b": "Better farming",
+       "t": "Drip fertigation and nano or coated products can reduce loss, if tested independently."
+      }
+     ]
+    }
+   ],
+   "approach": [
+    "State the gas and urea link at once.",
+    "Part (a): follow the chain from energy to food price.",
+    "Part (b): separate short-term and long-term steps.",
+    "Use PIB data for November 2026.",
+    "Avoid a list without reasons."
+   ],
+   "intro": "Fertiliser is energy in the form of plant food. In 2026 a distant war reduced gas supply and showed how quickly an energy shock becomes a farm shock.",
+   "close": "Food security will be stronger when India needs less imported energy for each tonne of grain. Diversified supply buys time, and balanced nutrient use gives a lasting answer.",
+   "sources": [
+    {
+     "t": "PIB, Index of Core Industries, November 2026",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352445"
+    },
+    {
+     "t": "The Hindu, 24 December 2026",
+     "u": ""
+    }
+   ],
+   "issue": "core-fertiliser",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "child-online-10",
+   "paper": "GS4",
+   "topic": "Ethics of technology",
+   "marks": 10,
+   "words": 150,
+   "q": "(a) What ethical duties do technology companies, parents and the State owe to children who use social media? (b) Is a legal ban on use by children justified? Give reasons.",
+   "case": null,
+   "parts": [
+    {
+     "h": "(a) Duties",
+     "points": [
+      {
+       "b": "Companies: do no harm",
+       "t": "A design that holds a child's attention for profit treats the child as a means. Kant would object."
+      },
+      {
+       "b": "Companies: honesty",
+       "t": "They should share safety data and risks openly with parents and regulators."
+      },
+      {
+       "b": "Companies: care by design",
+       "t": "Safe settings should be the default and not a hidden choice."
+      },
+      {
+       "b": "Parents: guidance",
+       "t": "Talk, example and shared rules work better than secret checking."
+      },
+      {
+       "b": "Parents: respect",
+       "t": "Trust should grow with age, since a teenager needs some private space."
+      },
+      {
+       "b": "State: protection",
+       "t": "The Constitution asks the State in Article 39(f) to guard childhood against exploitation."
+      },
+      {
+       "b": "State: fairness",
+       "t": "Help should reach families with little time or digital skill, not only the well informed."
+      }
+     ]
+    },
+    {
+     "h": "(b) Is a ban justified?",
+     "points": [
+      {
+       "b": "Weight of harm",
+       "t": "In an Australian study bullying fell from 16.2% to 11.7% after an age limit. This supports action."
+      },
+      {
+       "b": "Limits of evidence",
+       "t": "The study compared two different groups of parents and cannot prove the cause."
+      },
+      {
+       "b": "Autonomy",
+       "t": "A child's freedom grows with capacity, so one line for ages 9 and 15 is rough."
+      },
+      {
+       "b": "Fair burden",
+       "t": "A ban is easier to defend if the duty falls on platforms and not on children."
+      },
+      {
+       "b": "Privacy",
+       "t": "Age checks for all may take more data than they protect. The Puttaswamy test of proportion applies."
+      },
+      {
+       "b": "Lesser step first",
+       "t": "India's draft of December 2026 begins with parental consent and safer design."
+      },
+      {
+       "b": "Judgement",
+       "t": "A ban is justified only if safer design fails, and then with review and support for isolated children."
+      }
+     ]
+    }
+   ],
+   "approach": [
+    "Name the values: care, autonomy, honesty, fairness.",
+    "Part (a): give each actor clear duties.",
+    "Part (b): weigh harm, evidence and freedom.",
+    "Take a position with a condition.",
+    "Use one thinker and one constitutional provision."
+   ],
+   "intro": "Children are neither small adults nor property. They need protection now and freedom in growing measure, and social media tests both.",
+   "close": "The stronger party should carry the heavier duty. Safe design by default, supported parents and a cautious law together respect the child better than either a free market or a simple ban.",
+   "sources": [
+    {
+     "t": "PS News on the Australian study",
+     "u": "https://psnews.com.au/under-16s-social-media-ban-is-protecting-kids-says-new-criminology-study/190087/"
+    },
+    {
+     "t": "NCPCR draft guidelines",
+     "u": "https://ncpcr.gov.in/public/viewPdf/17975890186b25081ac891f_draft-guidelines-social-media-gaming.pdf"
+    },
+    {
+     "t": "MediaNama on the draft guidelines",
+     "u": "https://www.medianama.com/2026/12/223-ncpcr-social-media-guidelines-children/"
+    }
+   ],
+   "issue": "child-online",
+   "date": "2026-12-24"
+  }
+ ],
+ "live": {
+  "case": {
+   "id": "live-ima-ccmp",
+   "kind": "case",
+   "title": "Indian Medical Association v. State of Maharashtra",
+   "meta": "Bombay High Court, 21 December 2026. Justices R.I. Chagla and Farhan P. Dubash",
+   "gs": [
+    "GS2"
+   ],
+   "issue": "homoeo-allopathy",
+   "why": "A clear and recent example of how courts decide whether a State has entered Parliament's field.",
+   "background": "Maharashtra changed two State laws in 2014 so that homoeopaths who passed a one-year certificate course in modern pharmacology could register and practise modern medicine. The State pointed to the shortage of doctors in rural health centres. The Indian Medical Association challenged the law the same year.",
+   "pointsTitle": "What the Court held",
+   "points": [
+    "Sections 2 to 5 of the 2014 amending Act are beyond the powers of the State legislature.",
+    "In its true nature the law fixed an educational standard for practising modern medicine and was not only a public health step.",
+    "Such standards fall in Parliament's field under Entry 66 of the Union List.",
+    "The State and the Maharashtra Medical Council must stop the registration scheme based on the course.",
+    "The practitioners' own registration in homoeopathy is not touched.",
+    "The ruling stays on hold until 31 January 2027 so that the State can approach the Supreme Court."
+   ],
+   "value": "Use it for the doctrine of pith and substance, division of powers, health standards and equal quality of care in villages.",
+   "limit": "It is a High Court ruling, it is on hold for now and an appeal is likely. It does not solve the shortage of doctors.",
+   "line": "A shortage of doctors is a reason to train more doctors, not to change the meaning of the word.",
+   "sources": [
+    {
+     "t": "Verdictum",
+     "u": "https://www.verdictum.in/bombay-high-court/indian-medical-association-v-state-of-maharashtra-homoeopathy-to-allopathy-law-1628258"
+    },
+    {
+     "t": "LiveLaw",
+     "u": "https://www.livelaw.in/high-court/bombay-high-court/bombay-high-court-strikes-down-maharashtra-law-allowing-homoeopaths-to-practise-allopathy-after-one-year-certificate-course-563563"
+    },
+    {
+     "t": "Bar and Bench",
+     "u": "https://www.barandbench.com/news/bombay-high-court-strikes-down-state-law-allowing-homeopaths-to-practice-allopathy-after-certificate-course"
+    },
+    {
+     "t": "Free Press Journal",
+     "u": "https://www.freepressjournal.in/mumbai/bombay-hc-strikes-down-maharashtra-law-allowing-homeopaths-to-practise-allopathy-after-ccmp-judgment-stayed-until-january-31"
+    }
+   ],
+   "verified": "Date, bench, provisions struck down and the stay were compared across four legal and news reports. The judgment itself was not read in full.",
+   "date": "2026-12-24"
+  },
+  "committee": {
+   "id": "live-pesa-panel",
+   "kind": "committee",
+   "title": "Standing Committee on Rural Development and Panchayati Raj on PESA",
+   "meta": "Chair: Saptagiri Sankar Ulaka. Review presented on 31 July 2026; follow-up reported on 23 December 2026",
+   "gs": [
+    "GS2",
+    "GS1"
+   ],
+   "issue": "pesa-30",
+   "why": "PESA completes thirty years today, and the panel says that much of its promise is still on paper.",
+   "background": "The Act of 1996 extends panchayats to Fifth Schedule areas in a form that respects tribal custom. The committee studied how the ten States concerned have carried it out, and later examined the Union government's replies.",
+   "pointsTitle": "What the committee recommended",
+   "points": [
+    "Operational guidelines for mandatory Gram Sabha consent in all cases of land acquisition, mining leases and rehabilitation.",
+    "Digital recording of Gram Sabha resolutions, followed up on a national PESA platform.",
+    "A detailed study of illegal transfers of tribal land, and Gram Sabha verification of land transactions.",
+    "PESA cells with staff and budgets at State, district and block level.",
+    "Training and awareness in tribal languages instead of English-based systems.",
+    "Quick notification of rules by Odisha, the only one of ten States without them."
+   ],
+   "value": "Useful for local self-government, tribal rights, land acquisition and Centre-State duties.",
+   "limit": "Committee reports are advisory. The Act itself speaks of consultation before land acquisition, so consent in every case would need a firmer legal base.",
+   "line": "In Scheduled Areas the Gram Sabha is meant to be the source of power and not the last to be informed.",
+   "sources": [
+    {
+     "t": "PRS, committee report on PESA",
+     "u": "https://prsindia.org/policy/report-summaries/review-of-panchayats-extension-to-the-scheduled-areas-act-1996"
+    },
+    {
+     "t": "The Tribune on the PESA report",
+     "u": "https://www.tribuneindia.com/news/india/pesa-act-implementation-uneven-slow-in-tribal-areas-even-after-30-years-par-panel/"
+    },
+    {
+     "t": "Text of the PESA Act, 1996",
+     "u": "https://ncst.gov.in/uploads/general_documents/Provisions%20of%20the%20Panchayats-3.pdf"
+    },
+    {
+     "t": "The Hindu, 24 December 2026",
+     "u": ""
+    }
+   ],
+   "verified": "The July recommendations were read in the PRS summary and compared with a news report. The follow-up of December rests on The Hindu's report, since the document itself could not be opened.",
+   "date": "2026-12-24"
+  }
+ }
+}

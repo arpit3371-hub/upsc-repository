@@ -1,6 +1,6 @@
 {
  "title": "Mimansa: The Well of Analysis",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "exam": [
   {
    "label": "Prelims 2027",
@@ -12,9 +12,30 @@
   }
  ],
  "days": [
+  "2026-12-24",
   "2026-12-23"
  ],
  "log": [
+  {
+   "date": "2026-12-24",
+   "text": "PESA completes 30 years: what a House panel now wants",
+   "ref": "i-pesa-30"
+  },
+  {
+   "date": "2026-12-24",
+   "text": "Bombay High Court on homoeopaths and modern medicine",
+   "ref": "i-homoeo-allopathy"
+  },
+  {
+   "date": "2026-12-24",
+   "text": "GST officers may lose the power to arrest",
+   "ref": "i-gst-arrest"
+  },
+  {
+   "date": "2026-12-24",
+   "text": "Farm fires that satellites miss",
+   "ref": "i-farm-fires"
+  },
   {
    "date": "2026-12-23",
    "text": "A quote or shloka of the day now appears on the Today page and changes every midnight.",

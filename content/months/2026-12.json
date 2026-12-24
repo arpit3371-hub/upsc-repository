@@ -346,14 +346,14 @@
   },
   {
    "id": "delhi-colonies",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "subject": "Polity",
    "gs": [
     "GS2",
     "GS1"
    ],
-   "title": "Rajya Sabha extends protection for Delhi's unauthorised colonies",
-   "text": "The Bill moves the protection from demolition to 31 December 2030. It delays action and does not make the colonies regular. The Lok Sabha's approval had not been reported when this was written.",
+   "title": "Parliament extends protection for Delhi's unauthorised colonies",
+   "text": "The Lok Sabha passed the Bill on 23 December, a day after the Rajya Sabha. It protects certain unauthorised developments in Delhi, including slums, hawkers and unauthorised colonies, from punitive action for four more years.",
    "from": "Official or news source",
    "src": [
     {
@@ -363,6 +363,423 @@
     {
      "t": "UNI",
      "u": "https://www.uniindia.com/national/rs-delhis-unauthorised-colonies-slums-till-2030/285990"
+    },
+    {
+     "t": "The Hindu, 24 December 2026",
+     "u": ""
+    }
+   ]
+  },
+  {
+   "id": "budget-path",
+   "date": "2026-12-24",
+   "subject": "Economy",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Can the deficit fall to 4% of GDP in the next Budget?",
+   "text": "C. Rangarajan and D.K. Srivastava expect the Union's fiscal deficit to be close to the target of 4.3% of GDP in 2026-27, with a small slip possible. They think 4% is within reach in 2027-28 if tax revenue keeps pace with growth. They remind readers that the fiscal responsibility norm is still 3%.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Hindu, 24 December 2026",
+     "u": ""
+    }
+   ]
+  },
+  {
+   "id": "extra-spending",
+   "date": "2026-12-23",
+   "subject": "Economy",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "title": "Parliament clears extra spending for 2026-27",
+   "text": "The Rajya Sabha cleared the Appropriation Bill for additional spending of ₹1,10,426.60 crore, a day after the Lok Sabha. It includes ₹21,700 crore for fertiliser subsidy. This is the supplementary grants procedure under Article 115.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Hindu, 24 December 2026",
+     "u": ""
+    }
+   ]
+  },
+  {
+   "id": "tn-drought",
+   "date": "2026-12-23",
+   "subject": "Geography and disasters",
+   "gs": [
+    "GS1",
+    "GS3"
+   ],
+   "title": "Tamil Nadu declares 24 districts drought-affected",
+   "text": "The State acted after a poor northeast monsoon and ordered ₹1,000 crore as first relief for farmers. The Manual for Drought Management looks at rainfall, dry spells, satellite indices of crop condition and soil moisture. The other districts will be reviewed when the season ends.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Hindu, 24 December 2026",
+     "u": ""
+    },
+    {
+     "t": "The South First",
+     "u": "https://thesouthfirst.com/tamilnadu/tamil-nadu-declares-24-districts-drought-hit-allocates-rs-1000-crore-for-relief/"
+    }
+   ]
+  },
+  {
+   "id": "christian-quota-hc",
+   "date": "2026-12-23",
+   "subject": "Polity",
+   "gs": [
+    "GS2",
+    "GS1"
+   ],
+   "title": "High Court strikes down backward class quota for some Christian groups",
+   "text": "The Madurai Bench of the Madras High Court struck down ten entries in a Tamil Nadu law of 2016 that gave reservation to several Christian communities and converts. It said that the State had not shown data on backwardness or poor representation. Past appointments are safe, and the State will go to the Supreme Court.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Hindu, 24 December 2026",
+     "u": ""
+    },
+    {
+     "t": "Scroll",
+     "u": "https://scroll.in/latest/1097947/madras-hc-strikes-down-backward-class-reservation-for-christian-communities-in-tamil-nadu"
+    }
+   ]
+  },
+  {
+   "id": "foreigners-protest",
+   "date": "2026-12-21",
+   "subject": "Polity",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "title": "Foreigners and OCI cardholders barred from protests",
+   "text": "An order of the Home Ministry that took effect on 21 December 2026 bars foreign nationals, including Overseas Citizens of India, from protests against the State or its projects. Breaking the rule can affect their entry or stay. Article 19 freedoms belong to citizens only, while Articles 14 and 21 protect every person.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Hindu, 24 December 2026",
+     "u": ""
+    },
+    {
+     "t": "Business Standard",
+     "u": "https://www.business-standard.com/india-news/centre-bars-foreigners-oci-cardholders-from-protests-what-has-changed-126122200151_1.html"
+    }
+   ]
+  },
+  {
+   "id": "jpc-130",
+   "date": "2026-12-23",
+   "subject": "Polity",
+   "gs": [
+    "GS2"
+   ],
+   "title": "More time for the panel on ministers held in custody",
+   "text": "The Lok Sabha gave the joint committee on the Constitution (130th Amendment) Bill, 2025 until the end of the Budget Session of 2027. The Bill would remove a Prime Minister, Chief Minister or minister who is held for 30 days in a row on serious charges, even without conviction.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Hindu, 24 December 2026",
+     "u": ""
+    },
+    {
+     "t": "Asia News Network",
+     "u": "https://asianews.network/india-joint-panel-gets-more-time-to-examine-bill-on-removal-of-pm-cms-ministers-held-in-custody-for-30-days/"
+    }
+   ]
+  },
+  {
+   "id": "gharial-nests",
+   "date": "2026-12-22",
+   "subject": "Environment",
+   "gs": [
+    "GS3"
+   ],
+   "title": "510 gharial nests, and 470 of them on one river",
+   "text": "The Wildlife Institute of India counted 510 nests and 9,449 hatchlings between 24 May and 27 June 2026. The Chambal had 470 nests, and the rest were on the Girwa, Kuno and Mahanadi. Dependence on one river is a risk, and sand mining is a leading threat.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Hindu, 24 December 2026",
+     "u": ""
+    },
+    {
+     "t": "Open magazine",
+     "u": "https://openthemagazine.com/india/india-counted-510-gharial-nests-why-were-470-of-them-on-the-chambal"
+    }
+   ]
+  },
+  {
+   "id": "indas-118",
+   "date": "2026-12-16",
+   "subject": "Economy",
+   "gs": [
+    "GS3"
+   ],
+   "title": "New accounting standard for company profits",
+   "text": "Ind AS 118 will replace Ind AS 1 for financial years starting on or after 1 April 2027. Income and expenses must be shown in five fixed groups, with a common operating profit line. Investors will find it easier to compare companies, though firms may still publish measures of their own with explanations.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Hindu, 24 December 2026",
+     "u": ""
+    },
+    {
+     "t": "KPMG India",
+     "u": "https://kpmg.com/in/en/insights/2026/12/firstnotes-ind-as-118-presentation-and-disclosure-in-financial-statements.html"
+    }
+   ]
+  },
+  {
+   "id": "fdi-land-border",
+   "date": "2026-12-23",
+   "subject": "Economy",
+   "gs": [
+    "GS3",
+    "GS2"
+   ],
+   "title": "Fewer disclosures for some investors linked to neighbours",
+   "text": "The government has eased the reporting rules for foreign investment that comes through overseas entities with small ownership from countries sharing a land border with India, including China. The change covers cases already exempt from prior approval. Security screening for larger stakes remains.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Hindu, 24 December 2026",
+     "u": ""
+    },
+    {
+     "t": "Business Standard",
+     "u": "https://www.business-standard.com/economy/news/govt-eases-fdi-norms-for-investors-linked-to-land-border-countries-126122301326_1.html"
+    }
+   ]
+  },
+  {
+   "id": "rooftop-solar",
+   "date": "2026-12-23",
+   "subject": "Economy",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Rooftop solar scheme: 75 lakh households, says the minister",
+   "text": "The government told the Lok Sabha that its rooftop solar scheme has reached 75 lakh households with ₹39,522 crore of central support. The newspaper notes that the scheme website shows a little over 64 lakh installations, so quote the figure with its source.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Hindu, 24 December 2026",
+     "u": ""
+    }
+   ]
+  },
+  {
+   "id": "sewer-deaths",
+   "date": "2026-12-23",
+   "subject": "Society",
+   "gs": [
+    "GS1",
+    "GS2"
+   ],
+   "title": "1,429 deaths in sewers and septic tanks since 1993",
+   "text": "The government told the Rajya Sabha that full compensation was paid in 1,259 of these cases. It reported 70 deaths in 2023, 59 in 2024 and 51 in 2025. Manual scavenging is banned under an Act of 2013, and hazardous cleaning without protection is an offence.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Hindu, 24 December 2026",
+     "u": ""
+    }
+   ]
+  },
+  {
+   "id": "chinakuri-mine",
+   "date": "2026-12-13",
+   "subject": "Geography and disasters",
+   "gs": [
+    "GS3",
+    "GS2"
+   ],
+   "title": "Mine disaster at Asansol raises questions of safety",
+   "text": "An accident on 13 December 2026 at Chinakuri Colliery in West Bengal killed at least 42 workers, and some were still missing. The Calcutta High Court has asked the Union, the State and Coal India when the promised compensation will be paid. Families allege excess blasting; the causes are not yet established.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Hindu, 24 December 2026",
+     "u": ""
+    }
+   ]
+  },
+  {
+   "id": "defence-park-hc",
+   "date": "2026-12-21",
+   "subject": "Polity",
+   "gs": [
+    "GS2"
+   ],
+   "title": "Land for a defence park must follow the law, says Gauhati High Court",
+   "text": "The Court told Assam to use proper legal procedure before taking private land at Nellie for a proposed Defence Park. The State assured that no petitioner's land would be taken by force or without compensation. The right to property is a constitutional right under Article 300A, though no longer a Fundamental Right.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Hindu, 24 December 2026",
+     "u": ""
+    }
+   ]
+  },
+  {
+   "id": "allied-health",
+   "date": "2026-12-24",
+   "subject": "Governance",
+   "gs": [
+    "GS2"
+   ],
+   "title": "Registration of allied health workers begins to take shape",
+   "text": "Rules notified in 2026 under the National Commission for Allied and Healthcare Professions Act, 2021 create registers and unique numbers for groups such as physiotherapists, optometrists and laboratory staff. Two legal writers argue that success depends on jobs, mobility between States and fair recognition of past experience.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Hindu, 24 December 2026",
+     "u": ""
+    }
+   ]
+  },
+  {
+   "id": "ai-elections",
+   "date": "2026-12-24",
+   "subject": "Governance",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "title": "AI-made content and the voter",
+   "text": "The Election Commission's advisory of October 2025 asks parties to label AI-made or altered campaign content and to name who made it. An explainer in the paper notes cloned voices, holograms and videos of dead leaders in recent campaigns. It asks for tools that help voters check claims themselves.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Hindu, 24 December 2026",
+     "u": ""
+    }
+   ]
+  },
+  {
+   "id": "science-academies",
+   "date": "2026-12-24",
+   "subject": "Science and technology",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Should India merge its three science academies?",
+   "text": "A member of NITI Aayog and a scientist argue that India's three national science academies share about half their fellows and rarely shape policy. They suggest one United Academy that can give independent advice. The case against, not made in the article, is that several bodies may allow more freedom and debate.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Hindu, 24 December 2026",
+     "u": ""
+    }
+   ]
+  },
+  {
+   "id": "ongc-tura",
+   "date": "2026-12-23",
+   "subject": "Economy",
+   "gs": [
+    "GS3",
+    "GS1"
+   ],
+   "title": "Oil in Assam and gas in Tripura",
+   "text": "ONGC reported commercial oil from the Tura Formation at Rudrasagar in Assam, a first for that rock layer in the field, and natural gas at Baramura in Tripura. Both lie in the Assam-Arakan Basin. Such finds help, though India still imports almost 90% of its crude oil.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Hindu, 24 December 2026",
+     "u": ""
+    }
+   ]
+  },
+  {
+   "id": "coal-stocks",
+   "date": "2026-12-23",
+   "subject": "Economy",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Coal stocks at power plants recover",
+   "text": "Stocks at plants using domestic coal rose to 25.1 million tonnes on 16 December from 20.7 million a month earlier. They had been 55.3 million at the end of March. On 22 December 56 plants still had critical stocks, meaning less than a quarter of the normal need.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Hindu, 24 December 2026",
+     "u": ""
+    }
+   ]
+  },
+  {
+   "id": "poland-court",
+   "date": "2026-12-24",
+   "subject": "International relations",
+   "gs": [
+    "GS2"
+   ],
+   "title": "Poland: a quarrel over who sits in the constitutional court",
+   "text": "A dispute over oaths and appointments has divided Poland's Constitutional Tribunal, its President and its government. The Venice Commission said in October 2026 that the President's role in taking the oath is not a power to veto judges chosen by the lower house. It is a useful comparison with India's NJAC debate.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Hindu, 24 December 2026",
+     "u": ""
+    }
+   ]
+  },
+  {
+   "id": "ukraine-truce",
+   "date": "2026-12-23",
+   "subject": "International relations",
+   "gs": [
+    "GS2"
+   ],
+   "title": "Heavy strikes on Ukraine before a Christmas ceasefire",
+   "text": "A Russian attack with missiles and drones killed 17 people in Ukraine just before a 48-hour ceasefire brokered by the United States. Two more short pauses are planned, for the New Year and for Orthodox Christmas in January.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Hindu, 24 December 2026",
+     "u": ""
+    }
+   ]
+  },
+  {
+   "id": "pak-afghan",
+   "date": "2026-12-23",
+   "subject": "International relations",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "title": "Pakistan strikes inside Afghanistan again",
+   "text": "Pakistan said that it killed at least 21 militants in Paktika province. The Taliban government said that 12 civilians died and called it a war crime. Neither claim could be checked independently. It is the second such strike this month and affects regional security and trade.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Hindu, 24 December 2026",
+     "u": ""
+    }
+   ]
+  },
+  {
+   "id": "kenya-ebola",
+   "date": "2026-12-23",
+   "subject": "Science and technology",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "title": "Kenya is free of Ebola; Congo is not",
+   "text": "Kenya was declared Ebola-free after 42 days without a new case, which is twice the longest incubation period of 21 days. The outbreak remains severe in Congo, where the government counts more than 13,000 infections since May 2026 and about half have died.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Hindu, 24 December 2026",
+     "u": ""
     }
    ]
   }

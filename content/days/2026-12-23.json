@@ -265,7 +265,8 @@
     "Bilateral goods trade was $149 billion in 2025; the aim is $500 billion in trade by 2030. India also intends to buy US products worth $500 billion over five years.",
     "Either side may rebalance if the other changes its tariffs.",
     "The Diplomat cites a 17% additional US tariff on Indian goods. The Associated Press reported that neither side disclosed the rate, so quote it with care.",
-    "Fresh US action under Section 301 remains possible, according to The Diplomat."
+    "Fresh US action under Section 301 remains possible, according to The Diplomat.",
+    "Apple growers fear a duty of 25% on a fixed quota, against 50% now, and want a higher minimum import price than the ₹50 a kg they say was indicated. The full terms are not public (The Hindu, 24 December 2026)."
    ],
    "thesis": "An imperfect deal is better than an open tariff war with a leading export market. It gives labour-intensive exporters some certainty, uses quotas to limit farm exposure, and creates a base for a full agreement.",
    "antithesis": "The deal is unequal if Indian exports still face a high additional tariff while India lowers its own. It leaves the United States free to raise duties again. Quotas can expand over time, and apple and oilseed growers bear the cost for exporters elsewhere.",
@@ -321,6 +322,10 @@
     {
      "t": "Associated Press via WTOP",
      "u": "https://wtop.com/world/2026/12/india-and-the-us-ink-an-interim-trade-deal-in-a-bid-to-repair-ties-strained-by-trumps-tariffs"
+    },
+    {
+     "t": "The Hindu, 24 December 2026",
+     "u": ""
     }
    ],
    "image": {
@@ -892,19 +897,22 @@
   },
   {
    "id": "anti-doping",
-   "title": "A Bill proposes criminal penalties in anti-doping law",
+   "title": "The Rajya Sabha passes a Bill to punish doping suppliers",
    "gs": [
     "GS4",
     "GS2"
    ],
    "subject": "Ethics",
-   "date": "2026-12-21",
-   "summary": "The National Anti-Doping (Amendment) Bill, 2026 is listed for the Winter Session. It would add penal provisions to the 2022 Act and bring it in line with the revised World Anti-Doping Code of 2027.",
+   "date": "2026-12-23",
+   "summary": "The National Anti-Doping (Amendment) Bill, 2026, passed by the Rajya Sabha on 23 December, makes supplying or giving banned substances to athletes a crime. It does not make an athlete a criminal for failing a test. It still has to complete its passage through Parliament.",
    "syllabus": "Ethics in public and private life; integrity; government policies",
    "facts": [
-    "The Winter Session runs from 21 to 30 December 2026, with seven sittings (PRS).",
-    "The Bill amends the National Anti-Doping Act, 2022.",
-    "The aims listed by PRS are penal provisions and alignment with the World Anti-Doping Code, 2027."
+    "Trafficking, selling or giving a banned substance to an athlete can bring up to 5 years in jail, a fine of ₹2 lakh, or both (PRS).",
+    "The limit rises to 10 years and ₹5 lakh where the athlete is below 18 or an organised crime group is involved.",
+    "Advertising banned substances can bring up to 1 year. Genuine medical treatment is exempt.",
+    "The offences are cognisable and non-bailable, and are tried by a Sessions Court or above. A court acts only on a complaint by NADA or an authorised officer.",
+    "The aim is to match the World Anti-Doping Code that applies from 2027.",
+    "Opposition members asked whether small players and doctors could be hurt, and one objected to searches by the Centre without the States' consent (The Hindu)."
    ],
    "thesis": "Doping is organised, not only personal. Coaches, suppliers and doctors profit while the athlete carries the ban. Criminal penalties aimed at supply can reach people whom sports sanctions never touch.",
    "antithesis": "Punishment falls on the easiest target. Young athletes from poor families often do not know what they are given. Criminal law may discourage them from speaking, and in sport they already face strict liability and long bans.",
@@ -949,8 +957,16 @@
    },
    "sources": [
     {
-     "t": "PRS session alert, Winter Session 2026",
-     "u": "https://prsindia.org/sessiontrack/winter-session-2026/session-alert"
+     "t": "PRS, National Anti-Doping (Amendment) Bill, 2026",
+     "u": "https://prsindia.org/billtrack/the-national-anti-doping-amendment-bill-2026"
+    },
+    {
+     "t": "The Tribune",
+     "u": "https://www.tribuneindia.com/news/sports/rajya-sabha-clears-anti-doping-bill-targets-drug-suppliers-not-athletes"
+    },
+    {
+     "t": "The Hindu, 24 December 2026",
+     "u": ""
     }
    ],
    "image": {

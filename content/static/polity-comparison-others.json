@@ -81,6 +81,196 @@
    "paras": [
     "Do not list facts by country. Choose **one principle**, such as stability, rights or federal balance. Show how two countries handle it and say what would fit Indian conditions. End with a reason and not with admiration."
    ]
+  },
+  {
+   "h": "France",
+   "points": [
+    {
+     "b": "Fifth Republic",
+     "t": "1958, shaped by Charles de Gaulle."
+    },
+    {
+     "b": "President",
+     "t": "Elected directly for five years; may dissolve the lower house and call referendums."
+    },
+    {
+     "b": "Prime Minister",
+     "t": "Appointed by the President, answers to the National Assembly."
+    },
+    {
+     "b": "Article 49.3",
+     "t": "Government may pass a Bill without a vote unless it loses a no-confidence motion."
+    },
+    {
+     "b": "Constitutional Council",
+     "t": "Review before promulgation, and since 2010 on questions sent by courts."
+    },
+    {
+     "b": "Contrast with India",
+     "t": "Unitary, semi-presidential and strict secularism."
+    }
+   ]
+  },
+  {
+   "h": "Germany",
+   "points": [
+    {
+     "b": "Basic Law",
+     "t": "1949, for a federal republic of 16 Länder."
+    },
+    {
+     "b": "Bundesrat",
+     "t": "Made up of State governments, so States share directly in law-making."
+    },
+    {
+     "b": "Chancellor",
+     "t": "Strong head of government; the President is ceremonial."
+    },
+    {
+     "b": "Constructive vote",
+     "t": "Article 67."
+    },
+    {
+     "b": "Eternity clause",
+     "t": "Article 79(3)."
+    },
+    {
+     "b": "Mixed-member proportional voting",
+     "t": "Two votes and a 5% threshold."
+    },
+    {
+     "b": "Constitutional Court",
+     "t": "A specialised court. Individuals can file complaints."
+    },
+    {
+     "b": "Party ban",
+     "t": "The Court can ban parties hostile to democracy."
+    }
+   ]
+  },
+  {
+   "h": "Canada and Australia",
+   "points": [
+    {
+     "b": "Canada",
+     "t": "Federation of 1867 with Quebec's distinct identity."
+    },
+    {
+     "b": "Secession reference, 1998",
+     "t": "No right to leave alone, but a duty to negotiate."
+    },
+    {
+     "b": "Senate",
+     "t": "Appointed."
+    },
+    {
+     "b": "Australia",
+     "t": "Federation of 1901. Six States with 12 senators each."
+    },
+    {
+     "b": "Referendum",
+     "t": "Needs a national majority and a majority in four of six States."
+    },
+    {
+     "b": "Double dissolution",
+     "t": "Both Houses can be dissolved in a deadlock."
+    },
+    {
+     "b": "Commonwealth Grants Commission",
+     "t": "A model for sharing funds."
+    }
+   ]
+  },
+  {
+   "h": "Switzerland, Japan and China",
+   "points": [
+    {
+     "b": "Switzerland",
+     "t": "26 cantons, collegial government, yearly rotation of the President."
+    },
+    {
+     "b": "Referendum",
+     "t": "Compulsory for amendments; 50,000 signatures for laws; 100,000 for an initiative."
+    },
+    {
+     "b": "Japan",
+     "t": "Emperor as symbol, parliament as the highest organ, Article 9 on peace."
+    },
+    {
+     "b": "Amendment in Japan",
+     "t": "Two-thirds of both houses and a referendum."
+    },
+    {
+     "b": "China",
+     "t": "National People's Congress of nearly 3,000; Standing Committee; State Council."
+    },
+    {
+     "b": "Party's lead",
+     "t": "Written in Article 1 since 2018."
+    }
+   ]
+  },
+  {
+   "h": "South Africa and others",
+   "points": [
+    {
+     "b": "Constitution of 1996",
+     "t": "Made by an elected assembly and certified by the Constitutional Court."
+    },
+    {
+     "b": "Chapter Nine bodies",
+     "t": "Public Protector, Human Rights Commission, Electoral Commission and others."
+    },
+    {
+     "b": "Cases",
+     "t": "Soobramoney (1997), Grootboom (2000), Treatment Action Campaign (2002)."
+    },
+    {
+     "b": "Brazil",
+     "t": "Multi-member court, a detailed constitution and social rights."
+    },
+    {
+     "b": "Nepal",
+     "t": "Constitution of 2015 with seven provinces and mixed electoral system."
+    },
+    {
+     "b": "Sri Lanka",
+     "t": "Executive presidency since 1978; the 21st Amendment of 2022 reduced some powers."
+    },
+    {
+     "b": "Bangladesh",
+     "t": "Constitution under review after the political change of August 2024."
+    }
+   ]
+  },
+  {
+   "h": "Themes for a quick comparison",
+   "points": [
+    {
+     "b": "Secularism",
+     "t": "United States: wall. France: strict public neutrality. India: principled distance."
+    },
+    {
+     "b": "Judicial review",
+     "t": "United States: any court. Germany: special court. Britain: declaration only. India: High Courts and Supreme Court."
+    },
+    {
+     "b": "Second chamber",
+     "t": "United States and Australia: equal. Canada: appointed. Germany: governments of States. India: by population."
+    },
+    {
+     "b": "Emergency",
+     "t": "United States: habeas corpus may be suspended. Germany: detailed rules. India: Articles 352, 356 and 360."
+    },
+    {
+     "b": "Amendment",
+     "t": "Rigid: United States, Australia, Japan. Flexible: Britain. Mixed: India."
+    },
+    {
+     "b": "Head of State",
+     "t": "Monarch: Britain, Japan. Elected indirectly: India, Germany. Elected directly: France."
+    }
+   ]
   }
  ],
  "traps": [

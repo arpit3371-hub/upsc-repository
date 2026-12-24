@@ -104,6 +104,101 @@
    "paras": [
     "The **Dinesh Goswami Committee** and the **255th Law Commission report** support wider consultation in appointments to the Election Commission. All Election Commissioners should have the **same security of tenure** as the CEC. Reports should be tabled within a **fixed period** with an action-taken note, and each body needs its own secretariat and budget. Constitutional status is therefore **necessary but not sufficient**. Independence rests on design, resources and political restraint together."
    ]
+  },
+  {
+   "h": "All constitutional bodies: quick list",
+   "points": [
+    {
+     "b": "Attorney General",
+     "t": "Article 76."
+    },
+    {
+     "b": "CAG",
+     "t": "148 to 151."
+    },
+    {
+     "b": "Advocate General",
+     "t": "165."
+    },
+    {
+     "b": "Inter-State Council",
+     "t": "263, when set up by the President."
+    },
+    {
+     "b": "GST Council",
+     "t": "279A."
+    },
+    {
+     "b": "Finance Commission",
+     "t": "280."
+    },
+    {
+     "b": "Public service commissions",
+     "t": "315 to 323."
+    },
+    {
+     "b": "Election Commission",
+     "t": "324."
+    },
+    {
+     "b": "SC, ST and BC Commissions",
+     "t": "338, 338A, 338B."
+    },
+    {
+     "b": "Linguistic minorities officer",
+     "t": "350B."
+    },
+    {
+     "b": "State Finance and Election Commissions",
+     "t": "243I and 243K."
+    },
+    {
+     "b": "Planning committees",
+     "t": "243ZD and 243ZE."
+    }
+   ]
+  },
+  {
+   "h": "Often confused: not constitutional",
+   "points": [
+    {
+     "b": "Statutory",
+     "t": "NHRC, CIC, CVC, Lokpal, NCW, NCM, NCPCR, SEBI, NGT, NDMA, UIDAI and NIA."
+    },
+    {
+     "b": "Executive resolution",
+     "t": "NITI Aayog, CBI, Law Commission, Staff Selection Commission and National Development Council."
+    },
+    {
+     "b": "Law Commission",
+     "t": "First in 1955 under M.C. Setalvad after independence; the 23rd began in September 2024."
+    }
+   ]
+  },
+  {
+   "h": "Terms and retirement ages",
+   "points": [
+    {
+     "b": "Six years or 65",
+     "t": "CAG, UPSC members and Election Commissioners."
+    },
+    {
+     "b": "Six years or 62",
+     "t": "Members of State commissions."
+    },
+    {
+     "b": "Five years or 70",
+     "t": "Lokpal."
+    },
+    {
+     "b": "Three years or 70",
+     "t": "NHRC."
+    },
+    {
+     "b": "Pleasure of the President",
+     "t": "Attorney General and Governors."
+    }
+   ]
   }
  ],
  "traps": [
@@ -137,5 +232,5 @@
    "u": "https://cag.gov.in/"
   }
  ],
- "updated": "2026-12-23"
+ "updated": "2026-12-24"
 }

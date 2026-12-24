@@ -4,7 +4,7 @@
  "gs": "GS2",
  "subject": "Polity",
  "title": "The Governor",
- "summary": "Constitutional position, discretion, the quarrel over Bills and proposals for reform.",
+ "summary": "Appointment, powers, discretion, Bills and reform of the Governor's office in a full chapter.",
  "intro": "The Governor is the head of a State and also a link with the Union. The office works well when the first role is stronger than the second.",
  "sections": [
   {
@@ -266,5 +266,135 @@
    "u": "https://interstatecouncil.gov.in/"
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-24",
+ "concepts": [
+  {
+   "h": "The Governor: position, powers and discretion",
+   "q": "\"The Governor is the linchpin of the constitutional apparatus of the State.\" Discuss the controversies surrounding the office.",
+   "paras": [
+    "No constitutional office has been discussed so often, and with so little result, as that of the Governor. The Governor has a double position. He or she is the constitutional head of the State, bound like the President by the advice of ministers, and at the same time a link between the State and the Union, appointed by the President and holding office during the President's pleasure. As long as the two roles do not conflict, the office is hardly noticed. When different parties govern in Delhi and in the State, the conflict comes to the surface.",
+    "The Constituent Assembly first intended that Governors should be **elected** by the people of the State. It changed its mind in 1949 for reasons that are still worth reading. An elected Governor would have a mandate of his own and become a rival of the Chief Minister. The election would cost much and would be fought on personal lines. A person without local ties would be more useful as a neutral adviser. And after partition the Assembly wanted an office through which the Union could keep in touch with the States. Critics such as H.N. Kunzru warned that a nominated Governor might become an agent of the Centre. Ambedkar answered that the Governor would have no functions which he could discharge by himself, only duties, namely to see that the ministry has the confidence of the House and to advise, warn and suggest an alternative.",
+    "Under **Article 155** the Governor is appointed by the President by warrant. The only conditions are citizenship and the age of thirty-five years. Two **conventions** were added: that the person should come from another State and that the Chief Minister should be consulted. The first has mostly been kept, the second often not. The normal term is five years, but **Article 156** makes it subject to the **pleasure** of the President, which means of the Union government. New governments at the Centre have repeatedly replaced Governors in groups, as in 1977, 1980, 1989, 2004 and 2014. In **B.P. Singhal (2010)** the Supreme Court held that a Governor cannot be removed because his views differ from those of the Union government or because the government has changed. The reasons need not be stated, but if the removal is challenged and appears arbitrary, the court can call for them. In practice Governors who are asked to go have usually resigned.",
+    "The **powers** resemble those of the President, without the diplomatic, military and emergency ones. The Governor appoints the Chief Minister and on the Chief Minister's advice the other ministers, the Advocate General, the State Election Commissioner and the members of the State Public Service Commission. He or she summons and prorogues the legislature, dissolves the Assembly, addresses it at the beginning of the year, assents to Bills, and issues ordinances under Article 213. Money Bills need a recommendation. The power of mercy under **Article 161** extends to offences against State laws. The Governor may suspend, remit or commute a sentence of death but cannot pardon it, and has no power over courts-martial.",
+    "The decisive difference is found in **Article 163**. The Council of Ministers is to aid and advise the Governor except in so far as he is required by the Constitution to act in his **discretion**, and if a question arises whether a matter is one of discretion, the decision of the Governor is final. No such words are used about the President. The text requires discretion in a few cases: reservation of a Bill for the President, the report on the breakdown of constitutional government under Article 356, the administration of a neighbouring Union Territory, and certain matters of tribal areas in the Sixth Schedule. For some States special responsibilities exist under Article 371. Other situations create a discretion by circumstances, such as the choice of a Chief Minister when nobody has a majority. The Supreme Court has kept the field narrow. In **Shamsher Singh (1974)** seven judges held that the Governor acts on advice in all but these exceptional matters. In **Nabam Rebia (2016)**, a case from Arunachal Pradesh, it held that the Governor could not summon or advance a session of the Assembly on his own. In **Perarivalan (2022)** it held that he is bound by the advice of the Cabinet on remission and ordered release after a delay of more than two years.",
+    "The first field of conflict is the **formation and dismissal of governments**. In 1952 Sri Prakasa in Madras invited C. Rajagopalachari, although an alliance of other parties claimed more members. In 1984 the government of N.T. Rama Rao was dismissed in Andhra Pradesh and had to be reinstated within a month. In 2005 the Bihar Assembly was dissolved before it had met. In 2017 in Goa and Manipur the largest party was passed over in favour of coalitions formed after the election, while in Karnataka in 2018 the largest party was invited although a coalition with a majority had already been formed. The Supreme Court sat through the night and shortened the fifteen days given for the proof of a majority to about a day. In the **Shiv Sena case of 2023** it held that a Governor may not call for a vote of confidence on the ground of a quarrel inside a party. Since **Bommai** the principle is clear that majorities are to be counted on the floor of the House. The order in which claimants should be invited has remained open, although the **Sarkaria Commission** proposed one: an alliance formed before the election, then the largest party with the support of others, then a coalition formed after the election.",
+    "The second field is **assent to Bills**. Article 200 gives a choice between assent, withholding, return of a Bill other than a Money Bill, and reservation for the President. The first proviso says that the Bill should be returned as soon as possible. In Tamil Nadu, Kerala, Punjab, Telangana and West Bengal, Bills nevertheless remained without a decision for one, two or three years. In the case of **Punjab in November 2023** the Supreme Court held that a Governor who withholds assent has to return the Bill to the Assembly, since otherwise an unelected head could defeat the legislature by doing nothing. In **April 2025** two judges set limits of one and three months and treated ten Bills of Tamil Nadu as having received assent. The President referred fourteen questions to the Court, and on **20 November 2025** five judges gave their opinion. Fixed time limits and a deemed assent cannot be created by a court. The Governor has a real choice between assent, return with comments and reservation, but cannot simply withhold a Bill without returning it. A prolonged, unexplained and indefinite inaction can be brought before a court, which may direct the Governor to decide without telling him how.",
+    "The third field is the **universities**. By State laws the Governor is chancellor of most State universities and in this capacity appoints vice-chancellors, often without the advice of ministers. This has produced disputes in Kerala, Tamil Nadu and West Bengal, and several Assemblies have passed Bills to transfer the post. The Punchhi Commission had recommended in 2010 that Governors should not be burdened with this position at all. The fourth is the **public conduct** of some Governors, who criticise their governments before the press or omit parts of the address prepared by the ministers.",
+    "The recommendations agree to a remarkable degree. The **Sarkaria Commission** wanted an eminent person from outside the State, detached from its politics and not too closely linked with the ruling party, chosen after consulting the Chief Minister, and in future barred from other office except a second term or election as President or Vice-President. The **Venkatachaliah Commission** proposed selection by a committee of the Prime Minister, the Home Minister, the Speaker and the Chief Minister. The **Punchhi Commission** proposed a fixed term of five years, removal by a resolution of the State legislature, a limit of six months for decisions on Bills, and clear guidelines for hung Assemblies.",
+    "Some parties want the office to be abolished. The question would then be who invites a leader when no party has a majority, who signs the laws and who warns a government that has lost its way. Canada and Australia, federations with parliamentary governments in their units, have kept such an office, and it rarely appears in the newspapers there. The difference lies in the way in which the holder is chosen and in the conduct expected of him. **An office that is meant to be neutral cannot be filled as a reward for party service.** If the Chief Minister had a voice in the appointment, if removal required reasons, and if every Bill had to be decided within a known time, most of the case law of the last ten years would have been unnecessary."
+   ],
+   "src": "Text of Articles 153 to 167, 174, 200, 201 and 213; earlier checked notes on the cases and commissions"
+  }
+ ],
+ "qa": [
+  {
+   "q": "(a) Why does the office of the Governor cause repeated friction between the Union and the States? (b) Suggest reforms in the light of commissions and recent judgments.",
+   "marks": 15,
+   "words": 250,
+   "intro": "The Governor is the constitutional head of the State and also a link with the Union. Appointment by the Union and a field of discretion under Article 163 make this double role a source of dispute.",
+   "parts": [
+    {
+     "h": "(a) Sources of friction",
+     "points": [
+      {
+       "b": "Appointment without consent",
+       "t": "The custom of consulting the Chief Minister is often ignored, so the State sees the Governor as an outsider."
+      },
+      {
+       "b": "Pleasure of the Union",
+       "t": "New Union governments replaced Governors in groups in 1977, 1980, 1989, 2004 and 2014."
+      },
+      {
+       "b": "Hung Assemblies",
+       "t": "The largest party was passed over in Goa in 2017 but invited first in Karnataka in 2018."
+      },
+      {
+       "b": "Dismissal of governments",
+       "t": "N.T. Rama Rao was removed in 1984 and had to be reinstated within a month."
+      },
+      {
+       "b": "Delay on Bills",
+       "t": "Bills in Tamil Nadu, Kerala and Punjab waited for up to three years without a decision."
+      },
+      {
+       "b": "Reservation of Bills",
+       "t": "Article 200 lets a Governor send a Bill to the President, where no time limit applies."
+      },
+      {
+       "b": "Summoning the House",
+       "t": "Nabam Rebia (2016) held that a Governor cannot call a session without ministerial advice."
+      },
+      {
+       "b": "Universities",
+       "t": "The chancellor's post, given by State laws, has led to disputes over vice-chancellors in Kerala and Tamil Nadu."
+      },
+      {
+       "b": "Public criticism",
+       "t": "Open remarks against an elected ministry weaken the neutral image of the office."
+      }
+     ]
+    },
+    {
+     "h": "(b) Reforms",
+     "points": [
+      {
+       "b": "Wider selection",
+       "t": "The Venkatachaliah Commission proposed a committee of the Prime Minister, Home Minister, Speaker and Chief Minister."
+      },
+      {
+       "b": "Suitable persons",
+       "t": "Sarkaria asked for an eminent person from outside the State who has kept away from recent active politics."
+      },
+      {
+       "b": "Secure tenure",
+       "t": "Punchhi recommended a fixed five-year term and removal by a resolution of the State legislature."
+      },
+      {
+       "b": "Reasons for removal",
+       "t": "B.P. Singhal (2010) held that the power to remove cannot be used in an arbitrary way."
+      },
+      {
+       "b": "Rule for hung Houses",
+       "t": "The Sarkaria order should be followed: pre-poll alliance, largest party with support, then post-poll alliance."
+      },
+      {
+       "b": "Floor test",
+       "t": "Bommai (1994) requires majorities to be counted in the House and not in Raj Bhavan."
+      },
+      {
+       "b": "Time for Bills",
+       "t": "The opinion of November 2025 refused court-made limits, so a law or convention could fix a period such as Punchhi's six months."
+      },
+      {
+       "b": "Reasons in writing",
+       "t": "Every return or reservation of a Bill should carry reasons that the Assembly can answer."
+      },
+      {
+       "b": "No extra roles",
+       "t": "Ending the chancellor's role, as Punchhi advised, would remove a major cause of conflict."
+      }
+     ]
+    }
+   ],
+   "close": "The office can be useful as a neutral guide in a crisis. Consultation in appointment, reasons for every decision and a known time for Bills would restore its standing.",
+   "plus": [
+    {
+     "b": "Case",
+     "t": "Punjab (November 2023): a Governor who withholds assent must return the Bill to the Assembly."
+    },
+    {
+     "b": "Case",
+     "t": "Perarivalan (2022): the Governor is bound by the Cabinet's advice on remission."
+    },
+    {
+     "b": "Update",
+     "t": "Presidential reference (20 November 2025): no fixed limits and no deemed assent, but unexplained long delay can be reviewed."
+    },
+    {
+     "b": "Comparison",
+     "t": "Canada and Australia keep similar offices in their units with far less dispute."
+    }
+   ]
+  }
+ ]
 }

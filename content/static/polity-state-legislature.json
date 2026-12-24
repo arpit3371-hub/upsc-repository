@@ -283,5 +283,96 @@
    ],
    "src": "Text of Articles 168 to 213; earlier checked notes on the assent judgment of November 2025 and PRS studies"
   }
+ ],
+ "qa": [
+  {
+   "q": "(a) Why do State legislatures play a weak role in law-making? (b) Should Legislative Councils be retained?",
+   "marks": 10,
+   "words": 150,
+   "intro": "State legislatures decide on police, health, land and agriculture. Their short sittings and uncertain second chambers raise questions about the quality of State laws.",
+   "parts": [
+    {
+     "h": "(a) Weak role",
+     "points": [
+      {
+       "b": "Short sittings",
+       "t": "State legislatures met for only 24 days on average in 2025, according to PRS."
+      },
+      {
+       "b": "Wide variation",
+       "t": "Odisha met for 43 days and Nagaland for seven."
+      },
+      {
+       "b": "Hurried Bills",
+       "t": "About a third of Bills in 2025 passed in a single sitting."
+      },
+      {
+       "b": "Few committees",
+       "t": "In six States with data only 5 per cent of Bills went to committees."
+      },
+      {
+       "b": "Dominant executive",
+       "t": "A Chief Minister who controls the party has little need of debate."
+      },
+      {
+       "b": "Delay in assent",
+       "t": "Bills in several States waited long with Governors after passage."
+      },
+      {
+       "b": "Remedy",
+       "t": "A fixed calendar, subject committees as in Kerala and research staff would improve scrutiny."
+      }
+     ]
+    },
+    {
+     "h": "(b) Legislative Councils",
+     "points": [
+      {
+       "b": "Second look",
+       "t": "A Council can point out errors in a hurried Bill."
+      },
+      {
+       "b": "Special voices",
+       "t": "Teachers, graduates and local bodies elect a part of its members."
+      },
+      {
+       "b": "Continuity",
+       "t": "One third of members retire every two years."
+      },
+      {
+       "b": "Limited power",
+       "t": "It can delay an ordinary Bill for about four months at most."
+      },
+      {
+       "b": "Uneven presence",
+       "t": "Only six States have one at present."
+      },
+      {
+       "b": "Political use",
+       "t": "Andhra Pradesh abolished, revived and again sought to abolish its Council."
+      },
+      {
+       "b": "Way forward",
+       "t": "A national policy should fix purpose and composition, or States should invest in stronger committees."
+      }
+     ]
+    }
+   ],
+   "close": "A second chamber cannot replace a working Assembly. Longer sittings and real committees would improve State laws more surely.",
+   "plus": [
+    {
+     "b": "Article",
+     "t": "Article 169 lets Parliament create or abolish a Council after a resolution of the Assembly."
+    },
+    {
+     "b": "Recommendation",
+     "t": "The NCRWC advised at least 90 days of sittings for larger States and 50 for smaller ones."
+    },
+    {
+     "b": "Opinion",
+     "t": "In November 2025 the Supreme Court declined to set fixed time limits for assent to Bills."
+    }
+   ]
+  }
  ]
 }

@@ -389,5 +389,116 @@
    ],
    "src": "Text of the Constitution; earlier checked notes on Berubari, Kesavananda and later cases"
   }
+ ],
+ "qa": [
+  {
+   "q": "(a) Discuss the salient features that make the Indian Constitution distinctive. (b) How has the Preamble guided constitutional interpretation?",
+   "marks": 15,
+   "words": 250,
+   "intro": "The Indian Constitution joined ideas from several countries to local needs. Its Preamble states the source, aims and values of the whole document.",
+   "parts": [
+    {
+     "h": "(a) Distinctive features",
+     "points": [
+      {
+       "b": "Length with reason",
+       "t": "It covers both Union and States and adds administrative details to protect a young democracy."
+      },
+      {
+       "b": "Mixed amendment",
+       "t": "Some parts need a simple majority, others a special majority or consent of half the States."
+      },
+      {
+       "b": "Parliamentary form",
+       "t": "The executive answers to the Lok Sabha every day."
+      },
+      {
+       "b": "Federal with a strong centre",
+       "t": "Powers are divided, but the Union can act firmly in an emergency."
+      },
+      {
+       "b": "Rights with limits",
+       "t": "Liberties are enforceable, and reasonable restrictions are written in the text."
+      },
+      {
+       "b": "Directive Principles",
+       "t": "Part IV sets social and economic goals for every government."
+      },
+      {
+       "b": "Universal franchise",
+       "t": "All adults could vote from the first general election."
+      },
+      {
+       "b": "Single citizenship and courts",
+       "t": "One citizenship and one chain of courts support unity."
+      },
+      {
+       "b": "Independent bodies",
+       "t": "The Election Commission, CAG and UPSC stand outside daily politics."
+      }
+     ]
+    },
+    {
+     "h": "(b) The Preamble in interpretation",
+     "points": [
+      {
+       "b": "Early view",
+       "t": "In Berubari (1960) the Court said that the Preamble was not part of the Constitution."
+      },
+      {
+       "b": "Change",
+       "t": "Kesavananda Bharati (1973) held that it is a part and may guide interpretation."
+      },
+      {
+       "b": "Basic structure",
+       "t": "The values in the Preamble helped judges identify features that cannot be destroyed."
+      },
+      {
+       "b": "Secularism",
+       "t": "Bommai (1994) treated secularism as basic even apart from the word added in 1976."
+      },
+      {
+       "b": "Words of 1976",
+       "t": "The 42nd Amendment added socialist, secular and integrity."
+      },
+      {
+       "b": "Balram Singh",
+       "t": "In November 2024 the Supreme Court refused to remove the words socialist and secular."
+      },
+      {
+       "b": "Fraternity and dignity",
+       "t": "Courts use these ideas in cases on caste, privacy and social exclusion."
+      },
+      {
+       "b": "Limits",
+       "t": "The Preamble gives no independent power and cannot be enforced by itself."
+      },
+      {
+       "b": "Civic use",
+       "t": "It offers a short standard by which citizens can judge public action."
+      }
+     ]
+    }
+   ],
+   "close": "The Constitution is distinctive because it combines government, liberty and social change. The Preamble keeps these aims together when judges and citizens read its details.",
+   "plus": [
+    {
+     "b": "Case",
+     "t": "LIC of India (1995) also treated the Preamble as an integral part of the Constitution."
+    },
+    {
+     "b": "Source",
+     "t": "The Objectives Resolution moved by Nehru on 13 December 1946 is the base of the Preamble."
+    },
+    {
+     "b": "Value",
+     "t": "Ambedkar called liberty, equality and fraternity a union of trinity."
+    },
+    {
+     "b": "Example",
+     "t": "Cooperative federalism is visible in the working of the GST Council."
+    }
+   ]
+  }
  ]
 }

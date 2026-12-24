@@ -160,3 +160,5 @@ footer{background:#f2f2f2;border-top:1px solid var(--line)}.foot{padding-block:2
 .stt thead{position:absolute;clip-path:inset(50%);height:1px;overflow:hidden}.stt,.stt tbody,.stt tr,.stt td,.stt tbody th{display:block}.stt tr{padding:12px 0;border-bottom:1px solid var(--line)}.stt th,.stt td{border:0;padding:3px 0}.stt td::before{content:attr(data-h) ": ";font-weight:600;color:var(--soft)}.stt tbody th{font-size:18px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.tw{overflow-x:auto}#tstop,[data-hold]{display:none}}
 @media print{.trk,.top nav,.tick,.row{display:none}}
+
+.qas h3{font-size:18px;margin:18px 0 8px}.qp{margin:0 0 16px;padding-left:20px}.qp li{margin:0 0 8px;font-size:17px;line-height:1.65}

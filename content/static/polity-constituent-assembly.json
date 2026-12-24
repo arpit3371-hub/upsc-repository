@@ -355,5 +355,96 @@
    ],
    "src": "Constituent Assembly Debates, 4 and 25 November 1948 and 1949; reference summaries of Granville Austin"
   }
+ ],
+ "qa": [
+  {
+   "q": "(a) Was the Constituent Assembly a representative body? (b) How did it build agreement on difficult questions?",
+   "marks": 10,
+   "words": 150,
+   "intro": "The Assembly first met on 9 December 1946 and adopted the Constitution on 26 November 1949. It worked during partition, violence and the integration of States.",
+   "parts": [
+    {
+     "h": "(a) Representative character",
+     "points": [
+      {
+       "b": "Indirect election",
+       "t": "Members were chosen by provincial Assemblies elected on a limited franchise, not by all adults."
+      },
+      {
+       "b": "Absence of the League",
+       "t": "The Muslim League stayed away from the beginning, and partition removed most of its members."
+      },
+      {
+       "b": "Dominance of the Congress",
+       "t": "One party held a very large majority after partition."
+      },
+      {
+       "b": "Diversity within",
+       "t": "The Congress brought in persons of other views, including Ambedkar and Syama Prasad Mookerjee."
+      },
+      {
+       "b": "Women members",
+       "t": "Hansa Mehta, Durgabai Deshmukh, Dakshayani Velayudhan and others shaped the debates on equality."
+      },
+      {
+       "b": "Social groups",
+       "t": "Members from Scheduled Castes, tribes, Christians, Sikhs and Anglo-Indians took part, among them Jaipal Singh Munda."
+      },
+      {
+       "b": "Later approval",
+       "t": "The election of 1951-52 on universal franchise gave the Constitution popular acceptance."
+      }
+     ]
+    },
+    {
+     "h": "(b) Methods of agreement",
+     "points": [
+      {
+       "b": "Committees first",
+       "t": "Smaller committees under Nehru, Patel and others settled principles before the full debate."
+      },
+      {
+       "b": "Open debate",
+       "t": "The draft was published, comments were invited and thousands of amendments were proposed."
+      },
+      {
+       "b": "Consensus",
+       "t": "Granville Austin found that leaders preferred agreement to a narrow majority."
+      },
+      {
+       "b": "Accommodation",
+       "t": "On language, the Munshi-Ayyangar formula gave Hindi official status and kept English for fifteen years."
+      },
+      {
+       "b": "Two-part structure",
+       "t": "Enforceable rights and guiding principles were separated to reconcile liberty with limited means."
+      },
+      {
+       "b": "Minority trust",
+       "t": "The advisory committee under Patel persuaded minority members to give up reserved seats based on religion."
+      },
+      {
+       "b": "Selective borrowing",
+       "t": "Members adopted foreign ideas after testing them against Indian needs."
+      }
+     ]
+    }
+   ],
+   "close": "The Assembly was limited in its election but broad in its outlook. Its patient method explains why groups with different aims could accept one document.",
+   "plus": [
+    {
+     "b": "Data",
+     "t": "The Assembly held eleven sessions over about two years, eleven months and eighteen days."
+    },
+    {
+     "b": "Scholar",
+     "t": "Granville Austin described its methods as consensus and accommodation."
+    },
+    {
+     "b": "Speech",
+     "t": "On 25 November 1949 Ambedkar warned of the contradiction between political equality and social inequality."
+    }
+   ]
+  }
  ]
 }

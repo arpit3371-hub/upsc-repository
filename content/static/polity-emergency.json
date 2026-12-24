@@ -327,5 +327,116 @@
    ],
    "src": "Text of Articles 355 to 357, 360 and 365; earlier checked notes on Bommai, Rameshwar Prasad and Manipur"
   }
+ ],
+ "qa": [
+  {
+   "q": "(a) How did the 44th Amendment change the law of national emergency? (b) Examine the use of Article 356 before and after Bommai.",
+   "marks": 15,
+   "words": 250,
+   "intro": "Emergency powers protect the State in extreme danger. The experience of 1975 to 1977 and the frequent use of President's rule showed how easily they can be misused.",
+   "parts": [
+    {
+     "h": "(a) Changes made by the 44th Amendment",
+     "points": [
+      {
+       "b": "New ground",
+       "t": "Armed rebellion replaced the vague words internal disturbance."
+      },
+      {
+       "b": "Written advice",
+       "t": "The President can act only on a written decision of the Cabinet."
+      },
+      {
+       "b": "Shorter time",
+       "t": "Approval is required within one month in place of two."
+      },
+      {
+       "b": "Special majority",
+       "t": "Each House must approve by a majority of its total and two thirds of those voting."
+      },
+      {
+       "b": "Regular renewal",
+       "t": "Every extension lasts six months and needs the same majority."
+      },
+      {
+       "b": "Power of the Lok Sabha",
+       "t": "One tenth of members can seek a special sitting to end it."
+      },
+      {
+       "b": "Protected rights",
+       "t": "Enforcement of Articles 20 and 21 cannot be suspended."
+      },
+      {
+       "b": "Freedom of speech",
+       "t": "Article 19 is suspended automatically only in war or external aggression."
+      },
+      {
+       "b": "Courts",
+       "t": "Removal of the bar on review allows a challenge for bad faith."
+      }
+     ]
+    },
+    {
+     "h": "(b) Article 356 before and after Bommai",
+     "points": [
+      {
+       "b": "Original hope",
+       "t": "Ambedkar hoped that the Article would remain a dead letter."
+      },
+      {
+       "b": "Frequent use",
+       "t": "It has been used more than a hundred times since 1950."
+      },
+      {
+       "b": "Party motives",
+       "t": "Nine State governments were dismissed at once in 1977 and again in 1980."
+      },
+      {
+       "b": "Judicial review",
+       "t": "Bommai (1994) allowed courts to examine whether relevant material existed."
+      },
+      {
+       "b": "Floor test",
+       "t": "A majority must be tested in the House and not by the Governor's opinion."
+      },
+      {
+       "b": "Restoration",
+       "t": "A court may revive a dismissed government and Assembly."
+      },
+      {
+       "b": "Later control",
+       "t": "Rameshwar Prasad (2006) held the dissolution of the Bihar Assembly unconstitutional."
+      },
+      {
+       "b": "Real need",
+       "t": "Manipur was under President's rule from February 2025 to February 2026 after long violence."
+      },
+      {
+       "b": "New methods",
+       "t": "Resignations and defections now remove governments more often than Article 356."
+      }
+     ]
+    }
+   ],
+   "close": "The law is much safer than it was in 1975. Its real protection lies in courts that ask for reasons and citizens who remember why the limits were added.",
+   "plus": [
+    {
+     "b": "Case",
+     "t": "ADM Jabalpur (1976) denied a remedy for detention, and Puttaswamy (2017) overruled it."
+    },
+    {
+     "b": "Commission",
+     "t": "The Shah Commission recorded the excesses of the emergency."
+    },
+    {
+     "b": "Report",
+     "t": "Sarkaria advised a warning to the State and use only as a last resort."
+    },
+    {
+     "b": "Fact",
+     "t": "Financial emergency under Article 360 has never been declared."
+    }
+   ]
+  }
  ]
 }

@@ -395,5 +395,116 @@
    ],
    "src": "Text of Articles 112 to 117 and 266; earlier checked notes on committees and PRS data"
   }
+ ],
+ "qa": [
+  {
+   "q": "(a) How does Parliament hold the executive accountable? (b) Why has parliamentary scrutiny declined, and how can it be restored?",
+   "marks": 15,
+   "words": 250,
+   "intro": "Under Article 75 the government is responsible to the Lok Sabha. Questions, motions, money votes and committees turn this rule into daily practice.",
+   "parts": [
+    {
+     "h": "(a) Tools of accountability",
+     "points": [
+      {
+       "b": "Question Hour",
+       "t": "Ministers answer in public, and Feroze Gandhi used it to expose the Mundhra affair."
+      },
+      {
+       "b": "Zero Hour",
+       "t": "Members raise urgent matters without notice in this Indian practice."
+      },
+      {
+       "b": "No-confidence motion",
+       "t": "It can remove a government and forces a full defence of policy."
+      },
+      {
+       "b": "Adjournment motion",
+       "t": "It interrupts normal work for a definite and urgent matter."
+      },
+      {
+       "b": "Budget control",
+       "t": "No money leaves the Consolidated Fund without authority of law."
+      },
+      {
+       "b": "Cut motions",
+       "t": "Members can question a policy or a wasteful demand."
+      },
+      {
+       "b": "Public Accounts Committee",
+       "t": "It studies CAG reports and is chaired by the opposition by convention."
+      },
+      {
+       "b": "Department committees",
+       "t": "Twenty-four committees examine demands, Bills and annual reports."
+      },
+      {
+       "b": "Law-making stages",
+       "t": "Clause-by-clause debate allows members to improve a Bill."
+      }
+     ]
+    },
+    {
+     "h": "(b) Decline and restoration",
+     "points": [
+      {
+       "b": "Fewer sittings",
+       "t": "The Lok Sabha met more than 120 days a year in the 1950s and far less now."
+      },
+      {
+       "b": "Fewer Bills in committee",
+       "t": "About 22 per cent of Bills in the present Lok Sabha went to committees by the Monsoon Session of 2026."
+      },
+      {
+       "b": "Guillotine",
+       "t": "Large parts of the budget pass without debate, and in 2018 and 2023 all of it did."
+      },
+      {
+       "b": "Strict whip",
+       "t": "The Tenth Schedule makes members cautious even on ordinary Bills."
+      },
+      {
+       "b": "Disruption",
+       "t": "Protest replaces debate when the opposition feels unheard."
+      },
+      {
+       "b": "Fixed calendar",
+       "t": "The NCRWC advised at least 120 days for the Lok Sabha and 100 for the Rajya Sabha."
+      },
+      {
+       "b": "Committee by default",
+       "t": "A Bill should skip committee only with reasons."
+      },
+      {
+       "b": "Budget office",
+       "t": "Independent experts would help members test figures."
+      },
+      {
+       "b": "Opposition days",
+       "t": "A regular day with an agenda set by the opposition would encourage debate."
+      }
+     ]
+    }
+   ],
+   "close": "Parliament is strongest when the government must explain and the opposition can question. More sittings and stronger committees are the simplest way back.",
+   "plus": [
+    {
+     "b": "Data",
+     "t": "PRS: 71 per cent of Bills in the 15th Lok Sabha went to committees, and 16 per cent in the 17th."
+    },
+    {
+     "b": "Case",
+     "t": "D.C. Wadhwa (1987): repeated ordinances were called a fraud on the Constitution."
+    },
+    {
+     "b": "Scholar",
+     "t": "Woodrow Wilson described Congress in its committee rooms as Congress at work."
+    },
+    {
+     "b": "Case",
+     "t": "Krishna Kumar Singh (2017): an ordinance must be laid before the legislature."
+    }
+   ]
+  }
  ]
 }

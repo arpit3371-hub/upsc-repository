@@ -718,5 +718,116 @@
    ],
    "src": "Texts of the Government of India Act 1935, the Cabinet Mission Plan and the Indian Independence Act 1947"
   }
+ ],
+ "qa": [
+  {
+   "q": "(a) Trace the growth of representative institutions from 1861 to 1935. (b) How did colonial Acts shape the Constitution of 1950, and where did it break with them?",
+   "marks": 15,
+   "words": 250,
+   "intro": "British rule created institutions for its own needs. Indian demands widened them step by step, and the Constituent Assembly later used some of their machinery for a new purpose.",
+   "parts": [
+    {
+     "h": "(a) Growth from 1861 to 1935",
+     "points": [
+      {
+       "b": "Act of 1861",
+       "t": "It added non-official members to the Governor General's council for law-making, and a few Indians were nominated."
+      },
+      {
+       "b": "Return of provincial legislation",
+       "t": "The same Act restored law-making power to Bombay and Madras."
+      },
+      {
+       "b": "Act of 1892",
+       "t": "Councils could discuss the budget and ask questions, with a hidden element of election."
+      },
+      {
+       "b": "Act of 1909",
+       "t": "Elections were openly accepted, but separate electorates for Muslims divided voters by religion."
+      },
+      {
+       "b": "Act of 1919",
+       "t": "It separated central and provincial subjects and introduced dyarchy in the provinces."
+      },
+      {
+       "b": "Two Houses",
+       "t": "The Act of 1919 also gave the centre a bicameral legislature and direct elections on a narrow franchise."
+      },
+      {
+       "b": "Limits of dyarchy",
+       "t": "Governors kept finance and police among reserved subjects, so Indian ministers had duties without money."
+      },
+      {
+       "b": "Act of 1935",
+       "t": "Provincial autonomy replaced dyarchy, and popular ministries took office in 1937."
+      },
+      {
+       "b": "Narrow base",
+       "t": "Even in 1935 only about a tenth of the population could vote."
+      }
+     ]
+    },
+    {
+     "h": "(b) Continuity and break",
+     "points": [
+      {
+       "b": "Division of powers",
+       "t": "The three lists of 1935 became the model for the Seventh Schedule."
+      },
+      {
+       "b": "Administrative machinery",
+       "t": "The Governor, public service commissions and a strong centre came largely from the Act of 1935."
+      },
+      {
+       "b": "Emergency idea",
+       "t": "Section 93 of 1935 is the ancestor of Article 356."
+      },
+      {
+       "b": "Federal Court",
+       "t": "The court of 1937 prepared the way for the Supreme Court."
+      },
+      {
+       "b": "Universal franchise",
+       "t": "In 1950 every adult gained the vote, against the property and education tests of earlier Acts."
+      },
+      {
+       "b": "Fundamental Rights",
+       "t": "No colonial Act gave enforceable rights against the State."
+      },
+      {
+       "b": "Joint electorates",
+       "t": "Separate electorates were rejected in favour of reserved seats for Scheduled Castes and Tribes."
+      },
+      {
+       "b": "Source of authority",
+       "t": "The colonial Acts came from the British Parliament, while the Constitution speaks in the name of the people."
+      },
+      {
+       "b": "Social purpose",
+       "t": "Directive Principles gave government a duty of justice that colonial rule had never accepted."
+      }
+     ]
+    }
+   ],
+   "close": "The Constitution kept useful tools of administration and changed their owner and purpose. The break lies in universal franchise, rights and the authority of the people.",
+   "plus": [
+    {
+     "b": "Report",
+     "t": "The Simon Commission report of 1930 and the White Paper of 1933 preceded the Act of 1935."
+    },
+    {
+     "b": "Indian effort",
+     "t": "The Nehru Report of 1928 proposed rights and joint electorates."
+    },
+    {
+     "b": "Resolution",
+     "t": "The Karachi Resolution of 1931 linked civil liberty with economic rights."
+    },
+    {
+     "b": "Act",
+     "t": "The Indian Independence Act of 1947 ended the authority of the British Parliament on 15 August 1947."
+    }
+   ]
+  }
  ]
 }

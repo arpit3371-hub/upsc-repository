@@ -378,5 +378,116 @@
    ],
    "src": "Text of Articles 32 to 35 and 226; earlier checked notes on writs and public interest litigation"
   }
+ ],
+ "qa": [
+  {
+   "q": "(a) Examine the Indian approach to freedom of religion and minority rights. (b) Discuss the importance of the right to constitutional remedies.",
+   "marks": 15,
+   "words": 250,
+   "intro": "Articles 25 to 30 protect belief, worship, culture and education. Article 32 gives citizens a direct way to defend these rights.",
+   "parts": [
+    {
+     "h": "(a) Religion and minority rights",
+     "points": [
+      {
+       "b": "Individual freedom",
+       "t": "Article 25 protects conscience and the right to profess, practise and propagate religion."
+      },
+      {
+       "b": "Clear limits",
+       "t": "Public order, morality, health and other rights come before religious freedom."
+      },
+      {
+       "b": "Social reform",
+       "t": "The State may open Hindu temples to all sections and regulate secular activities linked with religion."
+      },
+      {
+       "b": "Denominations",
+       "t": "Article 26 protects management of religious affairs by a denomination."
+      },
+      {
+       "b": "Essential practices",
+       "t": "Shirur Mutt (1954) began a test that asks judges to decide what is essential to a faith."
+      },
+      {
+       "b": "Principled distance",
+       "t": "Rajeev Bhargava describes a State that may intervene in religions for equality and dignity."
+      },
+      {
+       "b": "Culture",
+       "t": "Article 29 protects language, script and culture of any section of citizens."
+      },
+      {
+       "b": "Education",
+       "t": "Article 30 lets religious and linguistic minorities run institutions of their choice."
+      },
+      {
+       "b": "Fair regulation",
+       "t": "T.M.A. Pai (2002) allows rules on quality without destroying minority management."
+      }
+     ]
+    },
+    {
+     "h": "(b) Constitutional remedies",
+     "points": [
+      {
+       "b": "Fundamental Right itself",
+       "t": "Ambedkar called Article 32 the heart and soul of the Constitution."
+      },
+      {
+       "b": "Habeas corpus",
+       "t": "This writ tests the legality of detention."
+      },
+      {
+       "b": "Mandamus",
+       "t": "It orders a public authority to perform a legal duty."
+      },
+      {
+       "b": "Prohibition and certiorari",
+       "t": "They keep courts and tribunals within their powers."
+      },
+      {
+       "b": "Quo warranto",
+       "t": "It asks by what authority a person holds a public office."
+      },
+      {
+       "b": "Wider High Courts",
+       "t": "Article 226 covers legal rights as well as Fundamental Rights."
+      },
+      {
+       "b": "Public interest cases",
+       "t": "Relaxed standing brought prisoners, workers and children before the Court."
+      },
+      {
+       "b": "Basic structure",
+       "t": "Chandra Kumar (1997) placed judicial review beyond the reach of amendment."
+      },
+      {
+       "b": "Practical access",
+       "t": "Delay, cost and distance still keep many people from using this right."
+      }
+     ]
+    }
+   ],
+   "close": "Rights of faith and culture protect diversity, and remedies make those rights real. Both need restraint by the State and quick access to courts.",
+   "plus": [
+    {
+     "b": "Case",
+     "t": "Bijoe Emmanuel (1986): children could not be expelled for silently declining to sing the anthem."
+    },
+    {
+     "b": "Status",
+     "t": "The nine-judge reference linked to Sabarimala was reserved in May 2026, and no judgment had been found by December."
+    },
+    {
+     "b": "Case",
+     "t": "Aligarh Muslim University (November 2024): the Court changed the test for minority character of an institution."
+    },
+    {
+     "b": "Case",
+     "t": "PUDR (1982): work below the minimum wage can be forced labour under Article 23."
+    }
+   ]
+  }
  ]
 }

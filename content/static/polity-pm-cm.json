@@ -4,7 +4,7 @@
  "gs": "GS2",
  "subject": "Polity",
  "title": "Prime Minister, Chief Minister and Councils of Ministers",
- "summary": "Real executive power at both levels, collective responsibility and prime ministerial government.",
+ "summary": "The Prime Minister, Chief Ministers, collective responsibility and the 130th Amendment Bill in full chapters.",
  "intro": "In a parliamentary system the head of government leads because the lower House trusts him or her. Everything else follows from this.",
  "sections": [
   {
@@ -289,5 +289,148 @@
    "u": "https://prsindia.org/"
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-24",
+ "concepts": [
+  {
+   "h": "The Prime Minister and the Council of Ministers",
+   "q": "Discuss the position of the Prime Minister in the Indian system. Has cabinet government given way to prime ministerial government?",
+   "paras": [
+    "The Constitution of India mentions the Prime Minister in only a few Articles and says hardly anything about what the holder of the office does. This silence was deliberate. The makers took over the British system of cabinet government, which had grown out of practice and not out of a text, and they trusted that the practice would come with it. Whoever studies the office has therefore to look at three things together: the law, the conventions and the strength of the person's party.",
+    "**Article 74** provides that there shall be a Council of Ministers with the Prime Minister at the head to aid and advise the President. According to **Article 75** the Prime Minister is appointed by the President and the other ministers are appointed on the Prime Minister's advice. Ministers hold office during the pleasure of the President, and the Council is collectively responsible to the House of the People. The Constitution does not say that the leader of the majority must be appointed, since this follows from collective responsibility. The Prime Minister may belong to either House. Indira Gandhi in 1966, H.D. Deve Gowda and I.K. Gujral in the 1990s, and Manmohan Singh were members of the Rajya Sabha. A person who belongs to neither House can be appointed but must become a member within **six months**. In **S.R. Chaudhuri (2001)** the Supreme Court held that such a person may not be appointed again and again during the life of the same House without being elected. In the same year it held in the case of **Jayalalithaa** that somebody who is disqualified from being a member cannot become Chief Minister even for six months.",
+    "The **91st Amendment of 2003** limited the total number of ministers, including the Prime Minister, to fifteen per cent of the strength of the Lok Sabha. Before that, ministries had been swollen by the need to satisfy coalition partners. The Council has three ranks: **Cabinet ministers**, who head the important ministries, **ministers of State**, who either have independent charge or assist a Cabinet minister, and **deputy ministers**, a rank rarely used today. The whole Council seldom meets. Decisions are taken by the **Cabinet**, a smaller body of fifteen to thirty members, which was mentioned in the Constitution only when the 44th Amendment required its written advice for a proclamation of emergency. Much of the work is done in **Cabinet Committees**, on security, appointments, economic affairs, political affairs and parliamentary affairs. The most sensitive decisions, such as nuclear tests or military strikes, are taken by the small committee on security and are made known to the others afterwards.",
+    "The powers of the **Prime Minister** flow from this structure. He or she chooses the ministers, distributes the departments, may ask a minister to resign or advise the President to dismiss him, presides over the Cabinet and decides what is placed before it. The resignation or death of the Prime Minister dissolves the whole Council, whereas that of another minister only leaves a vacancy. Under **Article 78** the Prime Minister is the channel between the President and the ministers. He or she advises the President on the summoning and dissolution of Parliament and on all important appointments, and is the chairperson of NITI Aayog and of the National Security Council. In foreign policy the Prime Minister speaks for the country. Ambedkar said in the Assembly that if any functionary under the Constitution is to be compared with the President of the United States, it is the Prime Minister and not the President of the Union. He called him the **keystone of the arch of the cabinet**.",
+    "Two forms of responsibility hold the system together. **Collective responsibility** under Article 75(3) means that the ministers stand and fall together. A defeat of the government on a motion of confidence is the defeat of all of them. It also means that a decision, once taken, has to be defended by every minister in public, whatever he said in private. One who cannot do so has to resign. Ambedkar resigned in 1951 because of the delay of the Hindu Code Bill and other differences, C.D. Deshmukh in 1956 because of the policy on Bombay, and Harsimrat Kaur Badal in 2020 on account of the farm laws. **Individual responsibility** under Article 75(2) means that the Prime Minister can remove a single minister, and by convention a minister answers for serious failures of his department. Lal Bahadur Shastri resigned as Railway Minister after an accident in 1956. Legal responsibility in the British sense, by which a minister signs each act of the Crown and answers for it in court, does not exist in India, and courts may not inquire what advice was given. In **Kaushal Kishor (2023)** the Supreme Court held that a statement made by a minister cannot be attributed to the whole government by means of collective responsibility.",
+    "Is the government of India then still a government by cabinet? In the theory of the nineteenth century the Prime Minister was the first among equals. Richard Crossman, a British minister, wrote in 1963 that the period after the war had seen the final transformation of **cabinet government into prime ministerial government**. In India one can observe several periods. Nehru dominated by his stature, but he had colleagues such as Patel, Azad and Ambedkar who contradicted him, and he wrote letters to the Chief Ministers every fortnight in order to explain his policy. Under **Indira Gandhi**, after 1971, decisions moved to a small circle around her and to a secretariat headed by P.N. Haksar and later P.N. Dhar. The emergency of 1975 was decided without the Cabinet. Between **1989 and 2014** no party had a majority of its own. Prime Ministers had to share their power with leaders of allied parties, coordination committees and, from 2004, a party president who led an advisory council. Since **2014** a single leader has again stood at the centre. In 2024 the ruling party lost its own majority and governs with allies, without a visible change in the way of working.",
+    "The **Prime Minister's Office** is the instrument of this concentration. It began in 1947 as a small secretariat, grew under Shastri and Indira Gandhi, and received its present name in 1977. It is not mentioned in the Constitution. It examines files from all ministries, follows up important projects, and prepares appointments. Beside it stand the **Cabinet Secretariat**, which serves the Cabinet as a whole, and since 1998 the National Security Adviser. A strong office can end quarrels between ministries. It can also turn ministers into persons who announce what others have decided.",
+    "The forces behind this development exist in all democracies. Elections are fought around persons. Television and social media need a face. Summits of heads of government have taken the place of ambassadors. A strong Prime Minister can carry out reforms and is clearly responsible for them. The danger is that nobody inside the government dares to say that a plan is mistaken. A Cabinet of able persons who disagree in private is not an obstacle to leadership. It is the **cheapest warning system** a leader can have. Collective responsibility presupposes collective decision, and a system that asks every minister to share the blame should also ask for his opinion in time."
+   ],
+   "src": "Text of Articles 74, 75, 77, 78 and 352; earlier checked notes on the cases and committees"
+  },
+  {
+   "h": "The Chief Minister and the question of ministers in custody",
+   "q": "Compare the position of the Chief Minister with that of the Prime Minister. Examine the 130th Amendment Bill.",
+   "paras": [
+    "The arrangement at the Centre is repeated in each State. **Article 163** provides for a Council of Ministers with the Chief Minister at the head to aid and advise the Governor, and **Article 164** for appointment, collective responsibility to the Assembly, the oath, and the period of six months for a person who is not a member. The number of ministers may not exceed fifteen per cent of the strength of the Assembly and may not be less than **twelve**. In Chhattisgarh, Jharkhand, Madhya Pradesh and Odisha there has to be a minister in charge of tribal welfare. Under **Article 167** the Chief Minister has to keep the Governor informed, in the same way as the Prime Minister informs the President.",
+    "In relation to the ministers, the legislature and the party the Chief Minister has the same powers as the Prime Minister. Two circumstances make the position different. The first is the **Governor**, who has a field of discretion and is appointed by another government. The second is the **Union**. A Chief Minister can be dismissed together with the Assembly under Article 356, needs central funds, and works with senior officers whose service is finally controlled by the Union. For a Chief Minister, therefore, relations with Delhi are a part of daily work. At the national level Chief Ministers take part in the Inter-State Council, the Zonal Councils and the Governing Council of NITI Aayog, while finance ministers usually represent the States in the GST Council.",
+    "The actual weight of the office depends on **politics**. In the first years many Chief Ministers were leaders of the freedom movement in their provinces, for instance B.C. Roy in West Bengal, Govind Ballabh Pant in Uttar Pradesh and K. Kamaraj in Madras. They could speak to Nehru as equals. After 1969 the central leadership of the Congress appointed and removed Chief Ministers at will, and some States saw four of them in a single term. In parties that exist in one State only, the position is the opposite. The Chief Minister is usually the founder or heir of the party, and there is no authority above him. Jyoti Basu governed West Bengal for twenty-three years, Pawan Kumar Chamling Sikkim for more than twenty-four, and Naveen Patnaik Odisha for twenty-four. Such continuity permitted long-term programmes, for example in disaster management in Odisha. It also produced governments in which cabinet meetings were a formality.",
+    "Good administration in the States has often been connected with the person at the top. Midday meals were made a State-wide programme by M.G. Ramachandran in Tamil Nadu in 1982, land records were computerised in Karnataka, and cooking gas, bicycles for schoolgirls in Bihar and direct procurement of grain in Chhattisgarh became models for the whole country. The **States are the place where Indian policy is invented**, and the Union has often taken over what one of them had tried. On the other side, the same concentration leads to the personal use of the police, to frequent transfers of officers, and to budgets that are arranged around the next election.",
+    "The ministers themselves have become a subject of constitutional debate because of **criminal cases**. Under the Representation of the People Act a person loses the seat on conviction with a sentence of two years or more, but not on being charged or arrested. In **Manoj Narula (2014)** the Supreme Court refused to add a disqualification which the Constitution does not contain. It said, however, that the Constitution places its trust in the Prime Minister and the Chief Ministers, and that they should not choose persons against whom charges of serious offences have been framed. In 2024 the Chief Minister of Delhi remained in office while he was in custody for several months, whereas the Chief Minister of Jharkhand had resigned shortly before his arrest. The first case raised the practical question of whether a government can be led from a cell.",
+    "On **20 August 2025** the Union government introduced the **Constitution (130th Amendment) Bill**. It would change Articles 75, 164 and 239AA. A minister who is arrested and kept in custody for thirty consecutive days on an allegation of an offence punishable with imprisonment of five years or more would have to be removed by the thirty-first day on the advice of the Prime Minister or Chief Minister, or would cease to hold office automatically. The same would apply to a Prime Minister or a Chief Minister. After release the person could be appointed again. The Bill was referred to a **Joint Committee** under Aparajita Sarangi, which several parties of the opposition refused to join. In July 2026 the committee postponed the adoption of its draft report, which according to press reports would replace removal by suspension. It now has time until the end of the Budget Session of 2027.",
+    "The arguments on both sides deserve a fair statement. In **favour** of the Bill it is said that public servants are suspended after forty-eight hours in custody, that a minister should not be judged by a milder standard, that files cannot be dealt with in prison, and that constitutional morality requires a high example. **Against** it stands the principle that a person is innocent until proved guilty. An arrest is a decision of the police. Under laws such as that on money laundering bail is difficult to obtain, so that thirty days in custody say little about guilt. Agencies controlled by the Union could bring down a State government without a vote in the Assembly, which would weaken both federalism and collective responsibility, both of which belong to the basic structure. The few convictions in cases of this kind compared with the number of cases registered add to the distrust.",
+    "A middle course is conceivable. The trigger could be the **framing of charges by a court** and not arrest by an agency. The case could be tried from day to day in a special court within six months. A minister in custody could be suspended without losing the office for good. The same rule should apply to members of the party in power at the Centre, and the consent of a judge of the High Court could be required. The strongest safeguard would remain a political one. Parties that decline to give tickets to persons with serious charges would make such a Bill superfluous. **The voter may forgive a leader who has been acquitted. A constitution should not have to guess which of those in custody will be.**"
+   ],
+   "src": "Text of Articles 163, 164 and 167; earlier checked notes and reports on the Joint Committee, December 2026"
+  }
+ ],
+ "qa": [
+  {
+   "q": "(a) Has cabinet government in India turned into prime ministerial government? (b) Examine the Constitution (130th Amendment) Bill, 2025 on ministers in custody.",
+   "marks": 15,
+   "words": 250,
+   "intro": "Article 75 makes the Council of Ministers collectively responsible to the Lok Sabha. The balance inside the Council depends on conventions, party strength and the person who leads it.",
+   "parts": [
+    {
+     "h": "(a) The changing balance",
+     "points": [
+      {
+       "b": "Constitutional position",
+       "t": "The Prime Minister chooses ministers, allots work, and ends the whole ministry by resigning."
+      },
+      {
+       "b": "Era of colleagues",
+       "t": "Nehru worked with strong ministers such as Patel, Azad and Ambedkar who could disagree with him."
+      },
+      {
+       "b": "Centralised phase",
+       "t": "The emergency of June 1975 was advised without the Cabinet, which learned of it the next morning."
+      },
+      {
+       "b": "Safeguard added",
+       "t": "The 44th Amendment of 1978 now requires the written decision of the Cabinet for a proclamation."
+      },
+      {
+       "b": "Coalition years",
+       "t": "From 1989 to 2014 allies, coordination committees and regional leaders limited the Prime Minister."
+      },
+      {
+       "b": "Return of the centre",
+       "t": "Clear majorities from 2014, and leader-based campaigns, again increased the weight of one office."
+      },
+      {
+       "b": "Growth of the PMO",
+       "t": "An office unknown to the Constitution now follows files and projects across ministries."
+      },
+      {
+       "b": "Gains",
+       "t": "Strong leadership can settle disputes between ministries and make responsibility clear."
+      },
+      {
+       "b": "Risks",
+       "t": "A Cabinet that does not debate loses its warning function, although all its members share the blame."
+      }
+     ]
+    },
+    {
+     "h": "(b) The 130th Amendment Bill",
+     "points": [
+      {
+       "b": "Content",
+       "t": "A Prime Minister, Chief Minister or minister held for thirty days in a row on a serious charge would lose office."
+      },
+      {
+       "b": "Threshold",
+       "t": "The offence must carry a punishment of five years or more, and reappointment after release is possible."
+      },
+      {
+       "b": "Case for it",
+       "t": "A public servant is treated as suspended after forty-eight hours in custody, and ministers should set a higher standard."
+      },
+      {
+       "b": "Practical need",
+       "t": "In 2024 a Chief Minister of Delhi stayed in office while in custody for several months."
+      },
+      {
+       "b": "Presumption of innocence",
+       "t": "Arrest is an act of the police and not a finding of guilt by a court."
+      },
+      {
+       "b": "Federal concern",
+       "t": "Central agencies could bring down a State government without a vote in the Assembly."
+      },
+      {
+       "b": "Bail under special laws",
+       "t": "Bail is hard to get under the money laundering law, so thirty days prove little."
+      },
+      {
+       "b": "Judicial view",
+       "t": "Manoj Narula (2014) left such choices to the constitutional trust placed in the Prime Minister."
+      },
+      {
+       "b": "Better trigger",
+       "t": "Framing of charges by a court, with trial in a fixed time, would be a fairer test than arrest."
+      }
+     ]
+    }
+   ],
+   "close": "Strong leadership and collective decision can live together if disagreement is allowed inside the Cabinet. Clean government needs quick trials more than automatic removal on arrest.",
+   "plus": [
+    {
+     "b": "Status",
+     "t": "The Joint Committee on the Bill has time until the end of the Budget Session of 2027."
+    },
+    {
+     "b": "Case",
+     "t": "Kaushal Kishor (2023): a minister's personal statement is not a statement of the government."
+    },
+    {
+     "b": "Scholar",
+     "t": "Richard Crossman wrote in 1963 of the passage from cabinet to prime ministerial government."
+    },
+    {
+     "b": "Example",
+     "t": "Ministers who resigned on policy: Ambedkar (1951), C.D. Deshmukh (1956)."
+    }
+   ]
+  }
+ ]
 }

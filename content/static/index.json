@@ -186,7 +186,8 @@
    "Company rule and the growth of parliamentary control, 1773 to 1853",
    "From the Crown to dyarchy, 1858 to 1919",
    "The Act of 1935 and the coming of independence"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "polity-constituent-assembly",
@@ -198,7 +199,8 @@
   "concepts": [
    "The idea, composition and working of the Constituent Assembly",
    "Criticism of the Assembly and its defence"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "polity-features-preamble",
@@ -210,7 +212,8 @@
   "concepts": [
    "Salient features of the Constitution",
    "The Preamble: philosophy, terms and legal status"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "polity-union-citizenship",
@@ -222,7 +225,8 @@
   "concepts": [
    "The Union and its territory: Articles 1 to 4 and the making of the map",
    "Citizenship: constitutional provisions, the Act of 1955 and the debate after 2019"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "polity-fr-equality",
@@ -235,7 +239,8 @@
    "Nature of Fundamental Rights; the State and laws under Articles 12 and 13",
    "Equality before the law: Article 14",
    "Reservation, untouchability and titles: Articles 15 to 18"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "polity-fr-freedom",
@@ -248,7 +253,8 @@
    "The six freedoms: Article 19",
    "Protection in respect of conviction, and of life and personal liberty: Articles 20 and 21",
    "Arrest and preventive detention: Article 22"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "polity-fr-other",
@@ -261,7 +267,8 @@
    "The right against exploitation and freedom of religion: Articles 23 to 28",
    "Cultural and educational rights, and the right to property",
    "The right to constitutional remedies: Article 32 and the writs"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "polity-dpsp-duties",
@@ -274,7 +281,8 @@
    "Directive Principles of State Policy",
    "Fundamental Rights and Directive Principles: conflict and harmony",
    "Fundamental Duties and the uniform civil code"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "constitution-basic-structure",
@@ -286,7 +294,8 @@
   "concepts": [
    "Amendment of the Constitution: Article 368",
    "The doctrine of basic structure"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "polity-federalism",
@@ -299,7 +308,8 @@
    "The nature of Indian federalism",
    "Legislative and administrative relations between the Union and the States",
    "Inter-State relations, reform commissions and present tensions"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "polity-fiscal-federalism",
@@ -311,7 +321,8 @@
   "concepts": [
    "Division of revenue and the Finance Commission",
    "GST and the present strains of fiscal federalism"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "polity-emergency",
@@ -323,7 +334,8 @@
   "concepts": [
    "National emergency under Article 352",
    "President's rule and financial emergency: Articles 355 to 360"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "polity-special-provisions",
@@ -335,7 +347,8 @@
   "concepts": [
    "Union Territories, Delhi and Jammu and Kashmir",
    "Articles 371 to 371J, the Fifth and the Sixth Schedule"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "polity-local-government",
@@ -347,7 +360,8 @@
   "concepts": [
    "Panchayati Raj: evolution, constitutional scheme and performance",
    "Urban local government and cooperatives"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "polity-separation-review",
@@ -359,7 +373,8 @@
   "concepts": [
    "Separation of powers and judicial review",
    "Public interest litigation, judicial activism and overreach"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "polity-tribunals-adr",
@@ -371,7 +386,8 @@
   "concepts": [
    "Tribunals in India",
    "Alternative dispute resolution, legal aid and Lok Adalats"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "polity-parliament",
@@ -383,7 +399,8 @@
   "concepts": [
    "Composition of Parliament and election of members",
    "Presiding officers and the place of the Rajya Sabha"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "polity-parliament-work",
@@ -395,7 +412,8 @@
   "concepts": [
    "Sessions, devices and the making of laws",
    "Financial control, committees and the decline of Parliament"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "polity-privileges-defection",
@@ -407,7 +425,8 @@
   "concepts": [
    "Parliamentary privileges",
    "The anti-defection law"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "polity-state-legislature",
@@ -418,7 +437,8 @@
   "summary": "Composition, powers and working of State legislatures, assent to Bills and second chambers, in a full chapter.",
   "concepts": [
    "The State legislature: composition, powers and working"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "polity-president",
@@ -426,7 +446,12 @@
   "gs": "GS2",
   "subject": "Polity",
   "title": "The President and the Vice-President",
-  "summary": "Election, powers, veto, pardon and real discretion."
+  "summary": "Office, election, powers, veto, mercy and discretion of the President, and the Vice-President, in full chapters.",
+  "qa": 1,
+  "concepts": [
+   "The office of the President: election, position and powers",
+   "Veto, mercy and discretion; the Vice-President"
+  ]
  },
  {
   "id": "polity-governor",
@@ -434,7 +459,11 @@
   "gs": "GS2",
   "subject": "Polity",
   "title": "The Governor",
-  "summary": "Constitutional position, discretion, the quarrel over Bills and proposals for reform."
+  "summary": "Appointment, powers, discretion, Bills and reform of the Governor's office in a full chapter.",
+  "qa": 1,
+  "concepts": [
+   "The Governor: position, powers and discretion"
+  ]
  },
  {
   "id": "polity-pm-cm",
@@ -442,7 +471,12 @@
   "gs": "GS2",
   "subject": "Polity",
   "title": "Prime Minister, Chief Minister and Councils of Ministers",
-  "summary": "Real executive power at both levels, collective responsibility and prime ministerial government."
+  "summary": "The Prime Minister, Chief Ministers, collective responsibility and the 130th Amendment Bill in full chapters.",
+  "qa": 1,
+  "concepts": [
+   "The Prime Minister and the Council of Ministers",
+   "The Chief Minister and the question of ministers in custody"
+  ]
  },
  {
   "id": "polity-ministries-civil-services",
@@ -450,7 +484,12 @@
   "gs": "GS2",
   "subject": "Polity",
   "title": "Ministries, departments and the civil services",
-  "summary": "How government is organised, Articles 308 to 323 and the debate on neutrality and reform."
+  "summary": "How ministries work and the place of the civil services in a democracy, in full chapters.",
+  "qa": 1,
+  "concepts": [
+   "Ministries and departments: how the Government of India works",
+   "The civil services in a democracy"
+  ]
  },
  {
   "id": "polity-judiciary",
@@ -458,7 +497,12 @@
   "gs": "GS2",
   "subject": "Polity",
   "title": "The Supreme Court, High Courts and subordinate courts",
-  "summary": "Structure, jurisdiction and the challenge of pendency."
+  "summary": "The Supreme Court, High Courts, lower courts and the problem of delay, in full chapters.",
+  "qa": 1,
+  "concepts": [
+   "The Supreme Court of India",
+   "High Courts, subordinate courts and the problem of delay"
+  ]
  },
  {
   "id": "polity-judicial-appointments",
@@ -466,7 +510,12 @@
   "gs": "GS2",
   "subject": "Polity",
   "title": "Appointment, transfer and accountability of judges",
-  "summary": "The collegium, the NJAC case, removal of judges and ideas for reform."
+  "summary": "Appointment, transfer, removal and accountability of judges, in full chapters.",
+  "qa": 1,
+  "concepts": [
+   "Appointment of judges: from executive choice to collegium",
+   "Transfer, removal and accountability of judges"
+  ]
  },
  {
   "id": "polity-parties-pressure",
@@ -474,7 +523,12 @@
   "gs": "GS2",
   "subject": "Polity",
   "title": "Political parties, pressure groups and associations",
-  "summary": "Recognition, party democracy, money and the role of organised interests."
+  "summary": "Political parties, pressure groups and social movements in full chapters.",
+  "qa": 1,
+  "concepts": [
+   "Political parties in India",
+   "Pressure groups, associations and social movements"
+  ]
  },
  {
   "id": "polity-rpa",
@@ -482,7 +536,11 @@
   "gs": "GS2",
   "subject": "Polity",
   "title": "The Representation of the People Acts, 1950 and 1951",
-  "summary": "Rolls and seats, qualifications, disqualification, corrupt practices and election disputes."
+  "summary": "The Acts of 1950 and 1951: rolls, disqualification, corrupt practices and disputes, in a full chapter.",
+  "qa": 1,
+  "concepts": [
+   "The Representation of the People Acts"
+  ]
  },
  {
   "id": "polity-electoral-reforms",
@@ -490,7 +548,11 @@
   "gs": "GS2",
   "subject": "Polity",
   "title": "Electoral reforms",
-  "summary": "Money, crime, media, simultaneous elections and the voting system."
+  "summary": "Money, crime, voting system, simultaneous elections and technology, in a full chapter.",
+  "qa": 1,
+  "concepts": [
+   "Electoral reforms in India"
+  ]
  },
  {
   "id": "polity-eci",
@@ -498,7 +560,11 @@
   "gs": "GS2",
   "subject": "Polity",
   "title": "Election Commission of India and State Election Commissions",
-  "summary": "Article 324, appointment, powers and the question of trust."
+  "summary": "Powers, record and independence of the Election Commission, in a full chapter.",
+  "qa": 1,
+  "concepts": [
+   "The Election Commission of India"
+  ]
  },
  {
   "id": "constitutional-bodies",
@@ -506,7 +572,11 @@
   "gs": "GS2",
   "subject": "Polity",
   "title": "Constitutional bodies",
-  "summary": "Articles, appointment, removal and the real test of independence, in one table."
+  "summary": "Purpose, independence and performance of constitutional bodies, in a full chapter.",
+  "qa": 1,
+  "concepts": [
+   "Constitutional bodies: purpose, independence and performance"
+  ]
  },
  {
   "id": "polity-cag-psc-law-officers",
@@ -514,7 +584,12 @@
   "gs": "GS2",
   "subject": "Polity",
   "title": "CAG, Public Service Commissions, Attorney General and national commissions",
-  "summary": "Audit, merit, legal advice and safeguards for SCs, STs and backward classes."
+  "summary": "The CAG, public service commissions, law officers and commissions for weaker sections, in full chapters.",
+  "qa": 1,
+  "concepts": [
+   "The Comptroller and Auditor General",
+   "Public Service Commissions, law officers and the commissions for weaker sections"
+  ]
  },
  {
   "id": "polity-rights-commissions",
@@ -522,7 +597,11 @@
   "gs": "GS2",
   "subject": "Polity",
   "title": "Human rights, women, children, minorities and disability commissions",
-  "summary": "Statutory watchdogs for rights: powers, limits and reform."
+  "summary": "The NHRC and commissions for women, minorities, children and disability, in a full chapter.",
+  "qa": 1,
+  "concepts": [
+   "The National Human Rights Commission and other rights bodies"
+  ]
  },
  {
   "id": "polity-watchdogs",
@@ -530,7 +609,12 @@
   "gs": "GS2",
   "subject": "Polity",
   "title": "Lokpal, CVC, CBI and the Information Commissions",
-  "summary": "Institutions against corruption and secrecy, and why they often fall silent."
+  "summary": "Lokpal, CVC, CBI, and the right to information, in full chapters.",
+  "qa": 1,
+  "concepts": [
+   "Lokpal, Central Vigilance Commission and Central Bureau of Investigation",
+   "The right to information and the Information Commissions"
+  ]
  },
  {
   "id": "polity-regulators",
@@ -538,7 +622,11 @@
   "gs": "GS2",
   "subject": "Polity",
   "title": "Regulators, NITI Aayog and quasi-judicial bodies",
-  "summary": "SEBI, RBI, TRAI, CCI, NGT and others: why they exist and who watches them."
+  "summary": "Independent regulators, quasi-judicial bodies and NITI Aayog, in a full chapter.",
+  "qa": 1,
+  "concepts": [
+   "Independent regulators, quasi-judicial bodies and NITI Aayog"
+  ]
  },
  {
   "id": "polity-comparison-us-uk",
@@ -546,7 +634,12 @@
   "gs": "GS2",
   "subject": "Polity",
   "title": "Comparing constitutions I: forms of government, the United States and the United Kingdom",
-  "summary": "Parliamentary and presidential, federal and unitary, with India beside the two oldest models."
+  "summary": "India compared with the United Kingdom and the United States, in full chapters.",
+  "qa": 1,
+  "concepts": [
+   "India and the United Kingdom: parliamentary government compared",
+   "India and the United States: two large federal democracies"
+  ]
  },
  {
   "id": "polity-comparison-others",
@@ -554,7 +647,12 @@
   "gs": "GS2",
   "subject": "Polity",
   "title": "Comparing constitutions II: France, Germany, Canada, Australia, South Africa, Japan, Switzerland and China",
-  "summary": "What each model does differently and one lesson from each."
+  "summary": "France, Germany, Canada, Australia, South Africa, Japan, Switzerland, China and neighbours, in full chapters.",
+  "qa": 1,
+  "concepts": [
+   "France, Germany, Canada and Australia",
+   "South Africa, Japan, Switzerland, China and the neighbours"
+  ]
  },
  {
   "id": "economy-growth-planning-employment",

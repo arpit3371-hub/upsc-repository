@@ -316,5 +316,116 @@
    ],
    "src": "Text of Article 39A; Legal Services Authorities Act 1987; Mediation Act 2023; earlier checked notes"
   }
+ ],
+ "qa": [
+  {
+   "q": "(a) Why were tribunals created, and what threatens their independence? (b) How can legal aid and alternative dispute resolution widen access to justice?",
+   "marks": 15,
+   "words": 250,
+   "intro": "Specialised tribunals and alternative methods were meant to reduce delay and cost. Their success depends on fair appointments and equal bargaining power.",
+   "parts": [
+    {
+     "h": "(a) Tribunals",
+     "points": [
+      {
+       "b": "Technical disputes",
+       "t": "Tax, telecom, environment and company cases need specialised knowledge."
+      },
+      {
+       "b": "Constitutional base",
+       "t": "Articles 323A and 323B were added by the 42nd Amendment in 1976."
+      },
+      {
+       "b": "Simple procedure",
+       "t": "Tribunals follow natural justice without the full rules of civil courts."
+      },
+      {
+       "b": "High Court review",
+       "t": "Chandra Kumar (1997) kept their decisions under a Division Bench."
+      },
+      {
+       "b": "Government as party",
+       "t": "The same government that appears in cases has controlled posts, pay and offices."
+      },
+      {
+       "b": "Short terms",
+       "t": "The four-year term and minimum age of fifty in the law of 2021 were struck down in 2025."
+      },
+      {
+       "b": "Vacancies",
+       "t": "Empty posts stop benches from sitting and add to delay."
+      },
+      {
+       "b": "New commission",
+       "t": "The Act of August 2026 creates a National Tribunals Commission for selection and review."
+      },
+      {
+       "b": "Remaining test",
+       "t": "Prompt appointments and real distance from ministries will show whether the reform works."
+      }
+     ]
+    },
+    {
+     "h": "(b) Legal aid and ADR",
+     "points": [
+      {
+       "b": "Duty of the State",
+       "t": "Article 39A promises equal justice and free legal aid."
+      },
+      {
+       "b": "Large coverage",
+       "t": "The Act of 1987 covers women, children, SCs, STs, prisoners and people of low income."
+      },
+      {
+       "b": "Lok Adalats",
+       "t": "They settle cases by consent, with no court fee and no appeal."
+      },
+      {
+       "b": "Mediation",
+       "t": "The Act of 2023 sets 120 days, extendable by 60, for mediation."
+      },
+      {
+       "b": "Community mediation",
+       "t": "Local mediators can calm neighbourhood disputes before they enter court."
+      },
+      {
+       "b": "Arbitration",
+       "t": "Commercial parties can choose expert decision-makers, though challenges still cause delay."
+      },
+      {
+       "b": "Village courts",
+       "t": "The law of 2008 on Gram Nyayalayas has been used only in part."
+      },
+      {
+       "b": "Unequal parties",
+       "t": "A poor victim may accept too little, so consent must be free and informed."
+      },
+      {
+       "b": "Clear limits",
+       "t": "Violence, caste atrocities and serious crime should not be settled in private."
+      }
+     ]
+    }
+   ],
+   "close": "Alternative forums should stand beside courts and not excuse empty posts in them. Independence and fair consent are what make quick justice real justice.",
+   "plus": [
+    {
+     "b": "Case",
+     "t": "Madras Bar Association (November 2025): Parliament cannot repeat provisions already struck down without removing the defect."
+    },
+    {
+     "b": "Scholar",
+     "t": "Marc Galanter and Jayanth Krishnan warned that settlements can become bread for the poor."
+    },
+    {
+     "b": "Case",
+     "t": "Hussainara Khatoon (1979): legal aid is part of fair procedure."
+    },
+    {
+     "b": "Fact",
+     "t": "The new tribunals commission has a chairperson, two judicial and two technical members."
+    }
+   ]
+  }
  ]
 }

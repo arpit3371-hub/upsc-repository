@@ -4,7 +4,7 @@
  "gs": "GS2",
  "subject": "Polity",
  "title": "The Representation of the People Acts, 1950 and 1951",
- "summary": "Rolls and seats, qualifications, disqualification, corrupt practices and election disputes.",
+ "summary": "The Acts of 1950 and 1951: rolls, disqualification, corrupt practices and disputes, in a full chapter.",
  "intro": "The Constitution promises free elections in a few lines. These two Acts turn the promise into rules.",
  "sections": [
   {
@@ -321,5 +321,115 @@
    "u": "https://www.scobserver.in/cases/challenge-to-the-eci-special-intensive-revision-of-electoral-rolls/"
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-24",
+ "concepts": [
+  {
+   "h": "The Representation of the People Acts",
+   "q": "Discuss the salient features of the Representation of the People Act, 1951, with special reference to disqualification and corrupt practices.",
+   "paras": [
+    "The Constitution lays down that elections shall be held on the basis of adult suffrage and that an independent commission shall conduct them. Everything else, from the size of the deposit to the hour at which the loudspeakers have to fall silent, it left to Parliament under **Article 327**. The provisional Parliament had to act fast, since seventeen crore voters, most of whom had never held a ballot paper, were to vote in the winter of 1951 to 1952. It passed two laws. The **Act of 1950** deals with what comes before an election: the allocation of seats, the constituencies, the qualifications of voters and the preparation of rolls. The **Act of 1951** deals with the election itself: the qualifications of candidates, the procedure, corrupt practices, offences and disputes. A clear way to remember the difference is that the first concerns the voter and the second the candidate.",
+    "Under the **Act of 1950** a person is entitled to be registered in a constituency who is a citizen, not less than **eighteen** years of age and **ordinarily resident** there. Since 2021 there have been four qualifying dates in the year, so that a young person need not wait until January. Nobody may be registered in more than one place. Persons of unsound mind declared by a court and those barred for corrupt practices are excluded. Indians living abroad may be registered at the address in their passport but must come in person to vote. The Chief Electoral Officer of the State, the District Election Officers and the registration officers are officials of the State, but for the time of their election work they are deemed to be on deputation to the Commission.",
+    "The **roll** is the foundation of everything. A person whose name is missing cannot vote, whatever the Constitution says. The Commission therefore revises it every year and from time to time prepares it anew. The **Special Intensive Revision**, begun in Bihar in June 2025 and extended to other States, required voters to submit forms and those not traceable to the roll of 2003 to submit documents. Critics feared that the poor, migrants and married women would be removed. On **27 May 2026** the Supreme Court upheld the exercise. The Commission may carry out such a revision under Article 324 and Section 21 of the Act, and Article 327 does not extinguish its constitutional authority. Deletion from the roll, however, does not decide a person's citizenship, and those affected must have notice, reasons and an appeal.",
+    "The **Act of 1951** regulates the course of an election. The President or the Governor issues the notification, on the recommendation of the Commission. There follow nomination, scrutiny, withdrawal, the campaign, the poll and the count. A candidate may stand in at most **two** constituencies. The deposit is 25,000 rupees for the Lok Sabha and 10,000 for an Assembly, half of that for members of the Scheduled Castes and Tribes, and it is lost by those who receive less than one sixth of the valid votes. In the last **forty-eight hours** before the end of the poll public meetings and the display of election matter on television are forbidden, and exit polls may not be published during the period notified. The electronic media and social networks have made this silence difficult to enforce.",
+    "The rules on **disqualification** are the most important part of the Act for the quality of the legislatures. **Section 8** distinguishes three groups of offences. For the first, which includes promotion of enmity between groups, bribery, rape, untouchability, terrorism and corruption, a conviction with a mere fine is enough and disqualifies for six years. For the second, hoarding, adulteration of food and drugs and dowry offences, a sentence of at least six months is needed. For all others a sentence of **two years or more** is required. The disqualification lasts for the period of the sentence and **six years after release**. Further grounds are corrupt practices, dismissal from service for corruption or disloyalty, contracts with the government, and failure to submit an account of election expenses.",
+    "Sub-section 4 had allowed sitting members to remain in office if they appealed within three months. In **Lily Thomas (2013)** the Supreme Court struck this down, because Parliament has no power to postpone the effect of a disqualification for one class of persons. Lalu Prasad Yadav was among the first to lose his seat. In March 2023 **Rahul Gandhi** lost his after a sentence of exactly two years for defamation, and it was restored in August when the Supreme Court stayed the conviction. A mere suspension of the sentence is not enough for this. The framing of charges has no effect on the right to contest. In **Public Interest Foundation (2018)** five judges refused to add such a bar and left it to Parliament, but ordered that candidates and parties publish pending cases. In **2020** and **2021** the Court demanded that parties state within forty-eight hours of the selection why they had not chosen a person without a criminal record, and fined several of them for disregarding this.",
+    "**Section 123** lists the **corrupt practices**: bribery, undue influence, the appeal to vote or refrain from voting on the ground of religion, race, caste, community or language, the promotion of enmity, the publication of false statements about the personal character of a candidate, free transport of voters, excessive expenditure, the use of government servants and the capture of booths. An election can be declared void and the person concerned disqualified for up to six years. The highest court has several times had to interpret the prohibition of religious appeals. In 1995 a judgment described Hindutva as a way of life, which has been much criticised. In **Abhiram Singh (2017)** seven judges held by four to three that not only the religion of the candidate but also that of the voters may not be appealed to, since an election is a secular exercise. The minority feared that this would silence legitimate speech about the injustice suffered by a caste or a community.",
+    "Courts may not interfere while an election is in progress. **Article 329** permits an election to be questioned only by an **election petition**, and in **Ponnuswami (1952)** the word election was understood to cover the entire process from the notification to the result. The petition has to be filed in the High Court within forty-five days. The Act says that it should be decided within six months. In reality many are decided after the term of the House has ended, so that the winner has served for five years and the loser receives a moral victory. The most famous petition, that of **Raj Narain** against Indira Gandhi, led to the emergency.",
+    "The **right of the voter to know** was developed by the courts. In **Association for Democratic Reforms (2002)** and **PUCL (2003)** the Supreme Court derived it from the freedom of expression and struck down an attempt by Parliament to limit it. Every candidate now has to state on oath his criminal cases, assets, debts and education. In 2013 the Court introduced the option **none of the above**, which expresses rejection but does not alter the result. In April 2024 it refused to order that all paper slips of the voting machines be counted and left it at five polling stations in each Assembly segment, while allowing the runners-up to ask for the examination of a part of the machines.",
+    "How do the Acts look after three quarters of a century? They have carried eighteen general elections, and governments that lost them have gone home. That is no small achievement in a world in which it is becoming rarer. Their weakness is the distance between rule and reality. The limit on a candidate's expenses is fictitious as long as the party may spend without limit. The prohibition of hate speech is applied to small speakers more readily than to great ones. A disqualification that depends on a conviction means little where a trial lasts twenty years. Three amendments would have the greatest effect: **trial of legislators within one year** of the framing of charges, disqualification for the gravest offences once a court has framed charges at least a year before the poll, and decision of election petitions within six months by judges who are freed for it. The rest is a matter of the officers who apply the law, and of the voters, who apply the last sanction themselves."
+   ],
+   "src": "Texts of the Acts of 1950 and 1951; reports on the judgment of 27 May 2026 on the revision of rolls; earlier checked notes on the cases"
+  }
+ ],
+ "qa": [
+  {
+   "q": "(a) Explain the main grounds of disqualification under the Representation of the People Act, 1951. (b) Why has the law not kept crime out of politics, and what should be done?",
+   "marks": 10,
+   "words": 150,
+   "intro": "The Act of 1951 governs the conduct of elections and the fitness of candidates. Its rules on disqualification protect the House, but they depend heavily on conviction.",
+   "parts": [
+    {
+     "h": "(a) Grounds of disqualification",
+     "points": [
+      {
+       "b": "Listed offences",
+       "t": "Under Section 8(1) conviction for offences such as bribery, rape or terrorism disqualifies even if only a fine is imposed."
+      },
+      {
+       "b": "Social offences",
+       "t": "Section 8(2) covers hoarding, food adulteration and dowry with a sentence of six months or more."
+      },
+      {
+       "b": "Other offences",
+       "t": "Section 8(3) applies to any sentence of two years or more."
+      },
+      {
+       "b": "Period",
+       "t": "The bar covers the sentence and six years after release."
+      },
+      {
+       "b": "Corrupt practice",
+       "t": "Section 8A allows disqualification for up to six years."
+      },
+      {
+       "b": "Public office and contracts",
+       "t": "Sections 9 and 9A cover dismissal for corruption or disloyalty and existing government contracts."
+      },
+      {
+       "b": "Election accounts",
+       "t": "Section 10A allows a bar of three years for failure to file election expenses."
+      }
+     ]
+    },
+    {
+     "h": "(b) Why crime persists and the remedy",
+     "points": [
+      {
+       "b": "Slow trials",
+       "t": "Disqualification follows conviction, and a trial may last longer than a political career."
+      },
+      {
+       "b": "Winning ability",
+       "t": "Parties prefer candidates who can pay for themselves and command local influence."
+      },
+      {
+       "b": "Weak local State",
+       "t": "Voters may support a strong man where police and courts do not help them."
+      },
+      {
+       "b": "Lily Thomas",
+       "t": "Since 2013 a convicted member loses the seat at once, which closed one important escape."
+      },
+      {
+       "b": "Disclosure",
+       "t": "The Supreme Court ordered in 2020 that parties publish cases and reasons, but the reasons remain formal."
+      },
+      {
+       "b": "Charges stage",
+       "t": "The 244th report of the Law Commission advised a bar when charges are framed, with safeguards against false cases."
+      },
+      {
+       "b": "Speed",
+       "t": "Special courts should finish cases against legislators within one year."
+      }
+     ]
+    }
+   ],
+   "close": "A clean House needs quick courts, responsible parties and informed voters together. Disqualification works only when judgment comes in time.",
+   "plus": [
+    {
+     "b": "Example",
+     "t": "Rahul Gandhi lost his seat in March 2023 and regained it when the conviction was stayed in August."
+    },
+    {
+     "b": "Case",
+     "t": "Abhiram Singh (2017): appeals to the religion or caste of voters are also a corrupt practice."
+    },
+    {
+     "b": "Data",
+     "t": "In 2024 thirty-one per cent of winning candidates had declared serious criminal cases (ADR)."
+    }
+   ]
+  }
+ ]
 }

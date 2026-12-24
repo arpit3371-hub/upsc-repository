@@ -4,7 +4,7 @@
  "gs": "GS2",
  "subject": "Polity",
  "title": "Constitutional bodies",
- "summary": "Articles, appointment, removal and the real test of independence, in one table.",
+ "summary": "Purpose, independence and performance of constitutional bodies, in a full chapter.",
  "intro": "A constitutional body draws its existence from the Constitution, so an ordinary law cannot abolish it. Its independence depends on four things: how members are appointed, how long they serve, how they are removed and who controls their money and staff.",
  "sections": [
   {
@@ -232,5 +232,116 @@
    "u": "https://cag.gov.in/"
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-24",
+ "concepts": [
+  {
+   "h": "Constitutional bodies: purpose, independence and performance",
+   "q": "What distinguishes a constitutional body from a statutory one? Examine how far constitutional status has secured independence.",
+   "paras": [
+    "A constitution that relied only on elections would leave the majority to judge its own conduct. The makers of the Indian Constitution therefore placed beside the legislature, the executive and the judiciary a number of bodies which serve all three and belong to none. Some scholars call them the **fourth branch** or the guardian institutions. They count the votes, audit the accounts, recruit the officials, divide the revenue and watch over the rights of weaker groups. What they have in common is that the party in power would be tempted to do these things in its own favour.",
+    "A body is **constitutional** if it draws its existence from an Article of the Constitution. An ordinary law can regulate details but cannot abolish it. A **statutory** body, such as the National Human Rights Commission or the Central Information Commission, owes its existence to an Act and can be changed or dissolved by another. An **executive** body, such as NITI Aayog or the Central Bureau of Investigation, rests on a mere resolution of the government. The distinction is important in examinations and also in life, because the easier it is to abolish an institution, the more careful its members will be.",
+    "The bodies can be arranged by **function**. The integrity of elections is entrusted to the **Election Commission** (Article 324) and the State Election Commissions (Articles 243K and 243ZA). The integrity of public money is the concern of the **Comptroller and Auditor General** (Articles 148 to 151). Recruitment by merit is the task of the **Public Service Commissions** (Articles 315 to 323). The distribution of resources belongs to the **Finance Commission** (Article 280), the State Finance Commissions (Article 243I) and the **GST Council** (Article 279A). The interests of groups are watched over by the National Commissions for **Scheduled Castes** (Article 338), **Scheduled Tribes** (Article 338A) and **Backward Classes** (Article 338B) and by the special officer for **linguistic minorities** (Article 350B). Legal advice is given by the **Attorney General** (Article 76) and the Advocates General (Article 165). For coordination there is the **Inter-State Council** (Article 263).",
+    "The list shows how the Constitution has grown. The first bodies protected the State against abuse. Later amendments added others which respond to demands of society or of the federation. The officer for linguistic minorities came in 1956 with the reorganisation of States, the bodies for local government in 1992, the separate commission for tribes in 2003, the GST Council in 2016 and the constitutional commission for backward classes in 2018.",
+    "**Independence** is not a feeling but the result of certain rules, and one can test each body by five questions. Who **appoints** the members? How long is the **term**, and can it be renewed? Who can **remove** them, and on what grounds? Where does the **money** come from? What may they do **afterwards**? By this test the Comptroller and Auditor General comes out best. The office has a fixed term of six years or up to the age of sixty-five, can be removed only like a judge of the Supreme Court, draws a salary charged on the Consolidated Fund, and is excluded from further office under the government. The Chief Election Commissioner has equal protection against removal, but the Constitution sets no bar on later offices, and the other commissioners are less secure. The members of the **Union Public Service Commission** can be removed for misbehaviour only after an inquiry by the Supreme Court, and the chairperson cannot be employed again by the government. The commissions for Scheduled Castes, Tribes and Backward Classes stand at the lower end, for the President determines their term and conditions by rules.",
+    "The Constitution uses also the tool of **publicity**. The reports of nearly all these bodies have to be laid before Parliament or the State legislature, together with a memorandum on the action taken and the reasons for not accepting advice. The idea is that a government which rejects advice should have to say so in public. In practice reports of the commissions for castes and tribes have been laid years late, when the facts they describe are history. No provision fixes a date.",
+    "The **weaknesses** can be grouped in the same way. In matters of appointment the executive has the first and mostly the last word. There is no prescribed procedure at all for the selection of the Comptroller and Auditor General, who audits the government that has chosen him. In matters of authority the advice is not binding, with the partial exception of the Finance Commission, whose shares are accepted by convention, and of the Election Commission on disqualification. In matters of time the audit comes after the expenditure and the Finance Commission is dissolved after its report. In the States the situation is worse. Many appoint State Finance Commissions late, leave their reports unanswered, and treat the State Public Service Commission as a place for deserving friends. Repeated leaks of examination papers have destroyed the confidence of young people in several of them.",
+    "There is also a danger of the opposite kind. Bodies that are answerable to nobody can overstep their task. When the Comptroller and Auditor General estimated the loss from the allocation of the 2G spectrum at 1.76 lakh crore rupees in 2010, critics said that he had judged policy instead of accounts. When the Election Commission acts without law, the question of its limits arises. The Supreme Court has said that nobody holding power under the Constitution possesses unlimited discretion. Independence means freedom from the government and not from **reasons**.",
+    "Comparison helps to see what might be improved. **South Africa** collected its guardian institutions in 1996 in a separate chapter of the constitution, declared them independent and subject only to the constitution and the law, obliged other organs to assist them, and gave parliament and not the government the right to nominate. In 2016 its Public Protector could compel a sitting President to repay public money. In **Britain** the Comptroller and Auditor General is an officer of the House of Commons, and the chair of the Public Accounts Committee takes part in the choice.",
+    "For India five **reforms** would be sufficient, and most of them need no amendment. A committee with the participation of the opposition and of one neutral person should select the heads of all such bodies from a published list. All members of a body should enjoy the same security as its head. A waiting period should apply before any later appointment by the government. Reports should be made public automatically if they have not been laid within ninety days. And each body should have a budget voted directly by Parliament and staff of its own.",
+    "Ambedkar expected much from these institutions, but he did not regard them as a substitute for political morality. The working of a Constitution, he said in his last great speech in the Assembly, does not depend wholly upon the nature of the Constitution, which can provide only the organs of State. **A watchdog can be given teeth by an Article. Whether it barks depends on who was allowed to choose the dog.**"
+   ],
+   "src": "Text of the Articles listed; earlier checked table of bodies"
+  }
+ ],
+ "qa": [
+  {
+   "q": "(a) How does the Constitution protect the independence of constitutional bodies? (b) Why do they still fall short, and what reforms are needed?",
+   "marks": 10,
+   "words": 150,
+   "intro": "Constitutional bodies count votes, audit accounts, recruit officials and guard weaker groups. They need distance from the government whose work they examine.",
+   "parts": [
+    {
+     "h": "(a) Protective features",
+     "points": [
+      {
+       "b": "Source of authority",
+       "t": "An ordinary law cannot abolish a body created by the Constitution."
+      },
+      {
+       "b": "Fixed tenure",
+       "t": "The CAG, UPSC members and Election Commissioners serve six years or up to 65."
+      },
+      {
+       "b": "Hard removal",
+       "t": "The CAG and the Chief Election Commissioner can be removed only like a Supreme Court judge."
+      },
+      {
+       "b": "Charged expenses",
+       "t": "The costs of the CAG and the UPSC are charged on the Consolidated Fund."
+      },
+      {
+       "b": "Limits on later posts",
+       "t": "The CAG cannot hold further office under the Union or a State."
+      },
+      {
+       "b": "Reports to Parliament",
+       "t": "Annual or special reports must be laid with an explanation of action taken."
+      },
+      {
+       "b": "Powers of inquiry",
+       "t": "The commissions for Scheduled Castes, Tribes and Backward Classes have powers of a civil court."
+      }
+     ]
+    },
+    {
+     "h": "(b) Shortcomings and reforms",
+     "points": [
+      {
+       "b": "Executive appointment",
+       "t": "No procedure is prescribed for choosing the CAG, and the government dominates other choices."
+      },
+      {
+       "b": "Advice without force",
+       "t": "Governments may ignore the advice of most bodies without political cost."
+      },
+      {
+       "b": "Late reports",
+       "t": "Reports of commissions for weaker groups are often laid years after the events."
+      },
+      {
+       "b": "Weak State bodies",
+       "t": "Many States delay State Finance Commissions, and some recruitment boards face paper leaks."
+      },
+      {
+       "b": "Broad selection",
+       "t": "A committee with the opposition and a neutral member should choose from a published list."
+      },
+      {
+       "b": "Automatic publication",
+       "t": "A report not laid within ninety days should become public by itself."
+      },
+      {
+       "b": "Own staff and budget",
+       "t": "Each body should have its own secretariat and funds voted directly by Parliament."
+      }
+     ]
+    }
+   ],
+   "close": "Constitutional status gives these bodies a strong beginning. Fair selection, resources and prompt publication decide whether they use it.",
+   "plus": [
+    {
+     "b": "Comparison",
+     "t": "Chapter Nine of South Africa's constitution gathers and protects its watchdog institutions."
+    },
+    {
+     "b": "Case",
+     "t": "T.N. Seshan (1995): the multi-member Election Commission was upheld, with equal powers for all."
+    },
+    {
+     "b": "Example",
+     "t": "Statutory bodies such as the NHRC and executive bodies such as NITI Aayog lack this protection."
+    }
+   ]
+  }
+ ]
 }

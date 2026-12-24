@@ -328,5 +328,116 @@
    ],
    "src": "Text of Articles 89 to 98, 108 to 110, 249 and 312; earlier checked notes"
   }
+ ],
+ "qa": [
+  {
+   "q": "(a) Examine how the 106th and 107th Amendments will change the Lok Sabha. (b) Is the Rajya Sabha an effective second chamber?",
+   "marks": 15,
+   "words": 250,
+   "intro": "Parliament must represent both people and States. The recent amendments change the size and composition of the Lok Sabha, while the role of the Rajya Sabha remains debated.",
+   "parts": [
+    {
+     "h": "(a) Changes to the Lok Sabha",
+     "points": [
+      {
+       "b": "Larger House",
+       "t": "The ceiling rises to 850, with up to 815 members from States and 35 from Union Territories."
+      },
+      {
+       "b": "Equal growth",
+       "t": "Every State gains one half more seats at the first delimitation."
+      },
+      {
+       "b": "Protected share",
+       "t": "The share of each State stays linked to the Census of 1971 until 2051."
+      },
+      {
+       "b": "Fairer constituencies",
+       "t": "Boundaries inside a State will follow the latest published census figures."
+      },
+      {
+       "b": "Women's seats",
+       "t": "One third of seats, including those reserved for SCs and STs, will be reserved for women."
+      },
+      {
+       "b": "Low starting point",
+       "t": "Only 74 women were elected in 2024, about 14 per cent of the House."
+      },
+      {
+       "b": "Rotation",
+       "t": "Changing reserved seats spreads opportunity but may weaken ties with voters."
+      },
+      {
+       "b": "Working of a larger House",
+       "t": "More members will need more sittings, staff and committee work to have a real voice."
+      },
+      {
+       "b": "Dates",
+       "t": "The laws take effect on dates to be notified, and the present House continues unchanged."
+      }
+     ]
+    },
+    {
+     "h": "(b) The Rajya Sabha",
+     "points": [
+      {
+       "b": "Continuity",
+       "t": "One third of members retire every two years, so the House is never dissolved."
+      },
+      {
+       "b": "Second look",
+       "t": "It can slow hasty Bills and suggest changes."
+      },
+      {
+       "b": "Federal powers",
+       "t": "Articles 249 and 312 give it a special role on State subjects and all-India services."
+      },
+      {
+       "b": "Equal in amendments",
+       "t": "No constitutional amendment can pass without its consent."
+      },
+      {
+       "b": "Weak in finance",
+       "t": "It can hold a Money Bill for only fourteen days and cannot vote on grants."
+      },
+      {
+       "b": "Unequal seats",
+       "t": "Large States have many more seats than small ones."
+      },
+      {
+       "b": "Domicile rule",
+       "t": "Kuldip Nayar (2006) upheld removal of the residence condition for candidates."
+      },
+      {
+       "b": "Avoidance",
+       "t": "Use of the Money Bill route can bypass the House, a question pending before seven judges."
+      },
+      {
+       "b": "Reform",
+       "t": "A residence rule, State-focused committees and careful nominations would restore its character."
+      }
+     ]
+    }
+   ],
+   "close": "A larger and more diverse Lok Sabha will help only if it debates. The Rajya Sabha remains useful when it speaks for States and reviews laws with care.",
+   "plus": [
+    {
+     "b": "Source",
+     "t": "PIB explains that three connected Acts of December 2026 carry out the change."
+    },
+    {
+     "b": "Fact",
+     "t": "Joint sittings have passed Bills only three times: 1961, 1978 and 2002."
+    },
+    {
+     "b": "Speaker",
+     "t": "The V.S. Page Committee advised returning an impartial Speaker unopposed."
+    },
+    {
+     "b": "Data",
+     "t": "The Rajya Sabha has 245 members at present against a maximum of 250."
+    }
+   ]
+  }
  ]
 }

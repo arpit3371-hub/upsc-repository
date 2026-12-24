@@ -4,7 +4,7 @@
  "gs": "GS2",
  "subject": "Polity",
  "title": "The Supreme Court, High Courts and subordinate courts",
- "summary": "Structure, jurisdiction and the challenge of pendency.",
+ "summary": "The Supreme Court, High Courts, lower courts and the problem of delay, in full chapters.",
  "intro": "India has one integrated system of courts, with the Supreme Court at the top. Law declared by it binds every other court under Article 141.",
  "sections": [
   {
@@ -370,5 +370,153 @@
    "u": "https://www.scobserver.in/journal/ordinance-lifts-sc-strength-to-38-collegium-likely-to-begin-deliberations/"
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-24",
+ "concepts": [
+  {
+   "h": "The Supreme Court of India",
+   "q": "Discuss the jurisdiction of the Supreme Court. Has the wide use of Articles 136 and 142 affected its role as a constitutional court?",
+   "paras": [
+    "The Supreme Court of India was inaugurated on 28 January 1950, two days after the Constitution came into force, in the Chamber of Princes in the old Parliament building. It succeeded the Federal Court of 1937 and took over the powers of the Privy Council in London, to which Indian appeals had gone for two centuries. It has been called the most powerful court in the world, because it is at once the final court of appeal in all civil and criminal matters, the interpreter of the Constitution, the guardian of Fundamental Rights and the umpire of the federation. In the United States State law is finally decided by the States' own courts. In India a single integrated pyramid of courts applies both Union and State law, and the Supreme Court stands at its top.",
+    "It began with eight judges. Parliament has increased the number several times: to eleven in 1956, fourteen in 1960, eighteen in 1977, twenty-six in 1986, thirty-one in 2008 and thirty-four in 2019. In **August 2026** an Act raised it to **thirty-eight**, including the Chief Justice. A judge must be a citizen and must have been a judge of a High Court for five years or an advocate for ten years, or be in the opinion of the President a distinguished jurist. No jurist has so far been appointed under the last heading. Judges retire at sixty-five. They sit in benches of two or three. A substantial question on the interpretation of the Constitution and a reference by the President must be heard by at least **five** judges under Article 145. The largest bench so far, of thirteen, decided Kesavananda Bharati in 1973.",
+    "The **original jurisdiction** under **Article 131** is confined to disputes between the Union and States or between States, in so far as they involve a legal right. The Court alone may hear them. Disputes on inter-State rivers and on treaties made before the Constitution are excluded. Under **Article 32** the Court is also approached directly for the enforcement of Fundamental Rights, a jurisdiction which it shares with the High Courts.",
+    "The **appellate jurisdiction** covers constitutional, civil and criminal matters. An appeal normally requires a certificate of the High Court that the case involves a substantial question of law. In criminal cases there is an appeal as of right if the High Court has reversed an acquittal and sentenced the accused to death, and Parliament later extended this to imprisonment for life or for ten years or more. Beyond this stands **Article 136**, by which the Court may in its discretion grant **special leave** to appeal from any judgment of any court or tribunal except those of the armed forces. The makers regarded it as a reserve for exceptional injustice. It has become the main entrance. Most of the cases that reach the Court come through it, and most of them are dismissed after a few minutes. A Constitution Bench declined in 2016 to lay down guidelines.",
+    "Under **Article 143** the President may ask for an **opinion** on a question of law or fact of public importance. The Court may decline to answer such a question, as it did in 1994 on whether a temple had stood at Ayodhya. If the reference concerns treaties made before the Constitution, it must answer. The opinion does not bind the President and is not a judgment, but it is treated with great respect. More than a dozen references have been made, among them those on the Kerala Education Bill in 1958, on the collegium in 1998 and on assent to Bills in 2025.",
+    "As a **court of record** under Article 129 the Supreme Court can punish for contempt. Its judgments bind all courts in India under Article 141. It can review its own judgments under Article 137, and since **Rupa Ashok Hurra (2002)** it also hears a **curative petition** after a review has failed, if natural justice was violated or a judge had an undisclosed interest. In 2024 the Court used it in a dispute over the metro of Delhi to set aside its own earlier decision on an award of several thousand crores.",
+    "The provision that has aroused most discussion is **Article 142**, by which the Court may pass such order as is necessary for doing **complete justice** in any cause or matter pending before it. With it the Court approved the settlement for the victims of the Bhopal gas disaster in 1989 and maintained it in 1991, allotted land for a mosque in the Ayodhya judgment of 2019, released a prisoner in the case of the murder of Rajiv Gandhi in 2022, granted divorces when a marriage had irretrievably broken down as in **Shilpa Sailesh (2023)**, and corrected a falsified count in the election of the mayor of Chandigarh in 2024. In the case of the Bar Association in 1998 it had stated the limit: the power supplements the law and does not supplant it. Critics fear a jurisdiction without a rule. Defenders answer that there will always be cases in which the correct application of the law leads to a plain wrong, and that a final court should be able to prevent it.",
+    "From these wide doors follows the chief problem of the institution. At the beginning of 2026 more than **ninety-two thousand** cases were pending. A court which decides tens of thousands of cases a year is something different from one that decides a few dozen, like that of the United States. Property disputes, bail and service matters occupy the time that is lacking for great constitutional questions, some of which have waited for many years. Since each case is heard by two or three judges out of more than thirty, different benches occasionally say different things, and lawyers speak of the Supreme Courts in the plural. In addition the Chief Justice as **master of the roster** alone decides which bench hears which case. Four senior judges criticised in January 2018, in an unprecedented press conference, the way in which sensitive cases were assigned.",
+    "What remedies are there? The Law Commission recommended in its report of 2009 a **Constitution Bench in Delhi and four regional benches** for appeals, so that a litigant from Manipur or Tamil Nadu need not travel two thousand kilometres. Article 130 would allow it, with the approval of the President. The Court has so far refused, because it fears for its unity. Others propose a separate National Court of Appeal. More modest and quickly possible would be stricter admission under Article 136, permanent Constitution Benches sitting on fixed days, a published system for the listing of cases, and a period within which reserved judgments have to be delivered. Live broadcast since 2022 and the translation of judgments into Indian languages have brought the Court closer to the people.",
+    "The authority of a court rests, as Alexander Hamilton wrote, neither on the sword nor on the purse but merely on judgment. In the seven and a half decades of its existence the Supreme Court has once failed the citizen gravely, in 1976, and has often helped him where nobody else would. It has given the poor the right to a lawyer, the voter the right to know, and the Constitution a core which no majority can remove. **To preserve this authority it should do less, and do it sooner.**"
+   ],
+   "src": "Text of Articles 124 to 147; reports on the Act of 2026 raising the strength; earlier checked notes on the cases"
+  },
+  {
+   "h": "High Courts, subordinate courts and the problem of delay",
+   "q": "\"Justice delayed is justice denied.\" Examine the causes of pendency in Indian courts and suggest remedies.",
+   "paras": [
+    "For most Indians justice does not come from the Supreme Court. It comes, if it comes, from a crowded room in a district town where a judge has more than sixty matters on the list of the day. About nine tenths of all pending cases lie in these courts. Whoever wishes to reform the judiciary has to begin at the bottom.",
+    "The **High Courts** are older than the Republic. Those of Calcutta, Bombay and Madras were established in 1862. Today there are **twenty-five**. Article 214 provides for one in each State, but Parliament may establish a common one for several, as in the case of the Gauhati High Court for four States or that of Punjab and Haryana. A judge must have held a judicial office for ten years or have been an advocate of a High Court for ten years, and retires at **sixty-two**. The number of judges is fixed by the President. Judges can be transferred after consultation with the Chief Justice of India under Article 222. In principle this protects them from local ties, but a transfer has at times been understood as a punishment, most notoriously during the emergency.",
+    "In one respect the High Court is more powerful than the Supreme Court. Under **Article 226** it may issue writs not only for the enforcement of Fundamental Rights but **for any other purpose**. A pensioner whose claim is ignored, a student who has been refused admission without reason, and a firm that has lost a contract can approach it. Article 227 gives it superintendence over all courts and tribunals in its territory. It hears appeals in civil and criminal matters, has to confirm every sentence of death, and is a court of record. In cases such as those on conditions in prisons, on pollution or on the rights of women the High Courts have often been ahead of the Supreme Court. It was the High Court of Delhi which in 2009 first held that consensual relations between adults of the same sex are not a crime.",
+    "Below them stands the **subordinate judiciary**, regulated by Articles 233 to 237. District judges are appointed by the Governor in consultation with the High Court, from among advocates of seven years' standing or from the service. In October 2025 a Constitution Bench held that judicial officers who have a combined experience of seven years as advocate and judge may also compete for the posts filled directly. Other judicial officers are appointed under rules made after consulting the State Public Service Commission and the High Court. In May 2025 the Supreme Court restored the condition that candidates for the lowest level must have practised for three years. The **control** over all subordinate courts, including postings, promotion and leave, lies with the High Court under Article 235. This separation from the executive was completed only by the Code of Criminal Procedure of 1973.",
+    "More than **five crore** cases are pending in all courts together. Some have outlived those who filed them. About three quarters of the prisoners in India have not been convicted but are waiting for trial, so that delay is not only an inconvenience but a deprivation of liberty. For the economy it means that contracts are difficult to enforce and capital is tied up. In society it means that people turn to strong men, caste councils or the police for quick solutions. What are the causes?",
+    "The first is the lack of **judges and buildings**. India has about twenty-two judges for each million people. The Law Commission had recommended fifty in 1987. Even the sanctioned posts are not filled. On 1 December 2026 some 816 of 1,122 posts in the High Courts were occupied, and in the lower courts about a fifth is usually vacant. Many courts have no waiting room, no toilet for women and no library. The States, which bear most of the expenditure, mostly spend only about one per cent of their budgets or less on the judiciary.",
+    "The second lies in **procedure and habits**. The law allows not more than three adjournments to a party during the hearing. In practice there are dozens, because a lawyer has another case, a witness has not been summoned or a policeman has been transferred. Judgments are appealed as a matter of course. Interim orders halt a case for years. The third is the **State** itself, which is a party in about half of all cases. Officials prefer to appeal rather than to take the responsibility for accepting a defeat. A national litigation policy of 2010 was announced and not applied. Laws that are badly drafted, or that turn private problems into crimes, bring in new masses. When the dishonoured cheque was made a criminal offence in 1989, lakhs of cases followed.",
+    "The **remedies** have to correspond to the causes. Vacancies should be filled by a calendar in which recruitment begins before a judge retires. An **All India Judicial Service** under Article 312 has been discussed since 1958. It could attract talented young people and make the bench more diverse. Several High Courts and States object that a judge must know the local language and customs, and that the service would weaken federalism. A test could be made on a voluntary basis. Professional **court managers** could relieve judges of administration. Cases should be scheduled in advance, adjournments should cost money, and old cases should have fixed days. The project of **electronic courts**, whose third phase from 2023 has a budget of 7,210 crore rupees, digitises records and allows filing and hearing online. The National Judicial Data Grid shows in real time what is pending where, and thus makes comparison possible. **Fast-track courts** have been set up for sexual offences and for crimes against children.",
+    "Not every quarrel needs a judge. Mediation, arbitration, Lok Adalats and village courts can take over a part, provided that the weaker side is not pushed into accepting less than its due. The removal of small offences from the criminal law, begun by the Jan Vishwas Act of 2023, helps as well. And the government could set an example by a simple rule that no appeal is filed against a judgment that follows a settled decision of the Supreme Court.",
+    "There remains an aspect which is often forgotten in the talk of numbers, that of **understanding**. A proceeding in English about a loan contract in English is a foreign play to a farmer in Bundelkhand. The use of Hindi in the High Courts of four States is allowed under Article 348, and others have asked for their own languages. Translation by machine under human supervision has made progress. Legal aid lawyers are paid little and arrive late.",
+    "Delay is not a fate. Districts with the same laws and similar numbers of judges differ widely in the time they need, as the data grid shows. The difference is made by a principal judge who plans, a bar that cooperates and a police force which brings its witnesses. **The sentence that justice delayed is justice denied is quoted in every speech at the opening of a court building. It would be a greater tribute to it if the date of the next hearing were kept.**"
+   ],
+   "src": "Text of Articles 214 to 237; earlier checked figures on vacancies and pendency, December 2026"
+  }
+ ],
+ "qa": [
+  {
+   "q": "(a) Analyse the causes of pendency in Indian courts. (b) What reforms can make justice faster without making it unfair?",
+   "marks": 15,
+   "words": 250,
+   "intro": "More than five crore cases are pending in Indian courts, about nine tenths of them in the districts. Delay affects liberty, business and trust in law.",
+   "parts": [
+    {
+     "h": "(a) Causes",
+     "points": [
+      {
+       "b": "Few judges",
+       "t": "India has about 22 judges for each million people, against the 50 advised by the Law Commission in 1987."
+      },
+      {
+       "b": "Vacancies",
+       "t": "On 1 December 2026 only about 816 of 1,122 High Court posts were filled."
+      },
+      {
+       "b": "Government as litigant",
+       "t": "The State is a party in about half of all cases and often appeals as a matter of routine."
+      },
+      {
+       "b": "Adjournments",
+       "t": "The law limits them to three for a party during hearing, but the limit is rarely applied."
+      },
+      {
+       "b": "Poor facilities",
+       "t": "Many courts lack courtrooms, trained staff, libraries and basic amenities."
+      },
+      {
+       "b": "Police and witnesses",
+       "t": "Trials stop when witnesses are not brought or investigating officers have been transferred."
+      },
+      {
+       "b": "New offences",
+       "t": "Laws that criminalise private disputes, such as cheque dishonour, bring in lakhs of cases."
+      },
+      {
+       "b": "Wide appeals",
+       "t": "Easy use of Article 136 turns the Supreme Court into a regular court of appeal."
+      },
+      {
+       "b": "Weak management",
+       "t": "Lists are overloaded and judges spend time on administration."
+      }
+     ]
+    },
+    {
+     "h": "(b) Reforms",
+     "points": [
+      {
+       "b": "Recruitment calendar",
+       "t": "Selection should begin before a judge retires, with fixed dates for each stage."
+      },
+      {
+       "b": "Trained managers",
+       "t": "Court managers can handle lists, staff and buildings, leaving judges free to judge."
+      },
+      {
+       "b": "Real limits on adjournment",
+       "t": "Costs should follow every unnecessary adjournment by a party or lawyer."
+      },
+      {
+       "b": "Fair government policy",
+       "t": "No appeal should be filed against a judgment that follows settled law."
+      },
+      {
+       "b": "Technology",
+       "t": "e-Courts Phase III, with 7,210 crore rupees, supports digital records and online filing."
+      },
+      {
+       "b": "Data",
+       "t": "The National Judicial Data Grid can identify old cases and compare districts openly."
+      },
+      {
+       "b": "Mediation",
+       "t": "The Mediation Act of 2023 offers a voluntary route within 120 days, extendable by 60."
+      },
+      {
+       "b": "Constitution Benches",
+       "t": "Regular benches and stricter admission would free the Supreme Court for major questions."
+      },
+      {
+       "b": "Guard fairness",
+       "t": "Speed must not cut legal aid, hearing or reasons, since most prisoners are poor undertrials."
+      }
+     ]
+    }
+   ],
+   "close": "Speed and fairness support each other when courts have judges, staff and discipline. The first reforms should be made in the district courts, where most citizens meet the law.",
+   "plus": [
+    {
+     "b": "Update",
+     "t": "The Supreme Court's strength was raised from 34 to 38 judges in 2026."
+    },
+    {
+     "b": "Case",
+     "t": "Hussainara Khatoon (1979): speedy trial is part of Article 21."
+    },
+    {
+     "b": "Report",
+     "t": "The 229th report of the Law Commission advised regional benches for appeals."
+    },
+    {
+     "b": "Example",
+     "t": "Fast-track special courts deal with rape and POCSO cases since 2019."
+    }
+   ]
+  }
+ ]
 }

@@ -317,5 +317,116 @@
    ],
    "src": "Earlier checked notes on Hussainara, S.P. Gupta, Vishaka, Vineet Narain, Chaufal and Aravali Golf Club"
   }
+ ],
+ "qa": [
+  {
+   "q": "(a) How does India apply the separation of powers? (b) Has public interest litigation strengthened democracy or encouraged judicial overreach?",
+   "marks": 15,
+   "words": 250,
+   "intro": "India separates functions but allows overlap in a parliamentary system. Judicial review keeps each organ within constitutional limits.",
+   "parts": [
+    {
+     "h": "(a) Separation in India",
+     "points": [
+      {
+       "b": "Functional division",
+       "t": "Ram Jawaya Kapur (1955) said that functions are separated though not in a rigid way."
+      },
+      {
+       "b": "Shared executive and legislature",
+       "t": "Ministers sit in Parliament and answer to it."
+      },
+      {
+       "b": "Separate judiciary",
+       "t": "Article 50 asks the State to separate judges from the executive."
+      },
+      {
+       "b": "Mutual respect",
+       "t": "Articles 121 and 122 protect judges from debate and proceedings of Parliament from procedural challenge."
+      },
+      {
+       "b": "Delegated law",
+       "t": "Rules made by ministries exceed the number of Acts, so review is necessary."
+      },
+      {
+       "b": "Ordinances",
+       "t": "The executive can make temporary laws, subject to approval by the legislature."
+      },
+      {
+       "b": "Judicial review",
+       "t": "Courts can strike down laws that violate rights or the division of powers."
+      },
+      {
+       "b": "Basic structure",
+       "t": "Raj Narain (1975) used the principle to protect decisions on election disputes."
+      },
+      {
+       "b": "Self-restraint",
+       "t": "In BALCO (2001) the Court refused to judge the wisdom of an economic policy."
+      }
+     ]
+    },
+    {
+     "h": "(b) Public interest litigation",
+     "points": [
+      {
+       "b": "Access for the poor",
+       "t": "Hussainara Khatoon (1979) helped undertrial prisoners who could not come to court."
+      },
+      {
+       "b": "Wider standing",
+       "t": "S.P. Gupta (1981) allowed a citizen to act for those unable to do so."
+      },
+      {
+       "b": "Filling a gap",
+       "t": "Vishaka (1997) gave rules on harassment until Parliament passed a law in 2013."
+      },
+      {
+       "b": "Social rights",
+       "t": "PUCL's food case brought cooked school meals to crores of children."
+      },
+      {
+       "b": "Clean administration",
+       "t": "Vineet Narain (1997) improved the independence of investigation."
+      },
+      {
+       "b": "Misuse",
+       "t": "Chaufal (2010) set rules against cases filed for publicity or private gain."
+      },
+      {
+       "b": "Limited knowledge",
+       "t": "Judges depend on affidavits and may miss the side effects of technical orders."
+      },
+      {
+       "b": "Democratic limit",
+       "t": "Aravali Golf Club (2007) warned judges against running the government."
+      },
+      {
+       "b": "Test",
+       "t": "Court action is strongest when a right is at stake, other organs have failed and the order can be enforced."
+      }
+     ]
+    }
+   ],
+   "close": "Public interest cases serve democracy when they give a voice to the unheard. They weaken it when courts take over choices that voters and legislatures should make.",
+   "plus": [
+    {
+     "b": "Thinker",
+     "t": "Montesquieu held that power should be arranged so that power checks power."
+    },
+    {
+     "b": "Case",
+     "t": "Coelho (2007): laws in the Ninth Schedule after April 1973 can be reviewed."
+    },
+    {
+     "b": "Scholar",
+     "t": "Upendra Baxi preferred the term social action litigation."
+    },
+    {
+     "b": "Example",
+     "t": "The highway liquor order of December 2016 had to be modified several times."
+    }
+   ]
+  }
  ]
 }

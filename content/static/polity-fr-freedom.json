@@ -340,5 +340,116 @@
    ],
    "src": "Text of Article 22; National Security Act; earlier checked notes on Pankaj Bansal and Prabir Purkayastha"
   }
+ ],
+ "qa": [
+  {
+   "q": "(a) How has the Supreme Court widened Article 21? (b) Discuss the balance between liberty and security with reference to Articles 19 and 22.",
+   "marks": 15,
+   "words": 250,
+   "intro": "Articles 19 to 22 protect speech, movement, life and liberty. Courts have widened these rights, while the State claims strong powers in the name of security.",
+   "parts": [
+    {
+     "h": "(a) Expansion of Article 21",
+     "points": [
+      {
+       "b": "Gopalan",
+       "t": "In 1950 the Court read each right separately and asked only for a law."
+      },
+      {
+       "b": "Maneka Gandhi",
+       "t": "In 1978 it required procedure to be fair, just and reasonable."
+      },
+      {
+       "b": "Prisoners",
+       "t": "Hussainara Khatoon (1979) recognised speedy trial and legal aid."
+      },
+      {
+       "b": "Livelihood",
+       "t": "Olga Tellis (1985) linked livelihood with life while allowing removal after notice."
+      },
+      {
+       "b": "Workplace safety",
+       "t": "Vishaka (1997) used the right to dignity to frame rules on sexual harassment."
+      },
+      {
+       "b": "Privacy",
+       "t": "Puttaswamy (2017) held privacy to be a fundamental right with a test of proportionality."
+      },
+      {
+       "b": "Dying with dignity",
+       "t": "Common Cause (2018) accepted passive euthanasia and living wills."
+      },
+      {
+       "b": "Environment",
+       "t": "Ranjitsinh (2024) recognised protection from harmful effects of climate change."
+      },
+      {
+       "b": "Limits",
+       "t": "A wide right has meaning only if governments provide courts, clinics and clean water."
+      }
+     ]
+    },
+    {
+     "h": "(b) Liberty and security",
+     "points": [
+      {
+       "b": "Freedom of speech",
+       "t": "Romesh Thappar (1950) placed it at the foundation of democratic organisation."
+      },
+      {
+       "b": "Listed grounds",
+       "t": "Restrictions must fall within Article 19(2) and be reasonable."
+      },
+      {
+       "b": "Online speech",
+       "t": "Shreya Singhal (2015) struck down Section 66A for vagueness."
+      },
+      {
+       "b": "Internet shutdowns",
+       "t": "Anuradha Bhasin (2020) required published and reviewable orders."
+      },
+      {
+       "b": "Preventive detention",
+       "t": "Article 22 permits detention for three months before an advisory board must support more."
+      },
+      {
+       "b": "Bail",
+       "t": "Under strict laws bail becomes difficult, and process can turn into punishment."
+      },
+      {
+       "b": "Grounds of arrest",
+       "t": "Pankaj Bansal (2023) required grounds in writing in money laundering cases."
+      },
+      {
+       "b": "Real threats",
+       "t": "Terrorism and cybercrime need capable agencies and lawful surveillance."
+      },
+      {
+       "b": "Test",
+       "t": "Every limit should be lawful, necessary, proportionate and open to review."
+      }
+     ]
+    }
+   ],
+   "close": "Security protects the space in which liberty is used. A limit is legitimate only when it is clear, necessary and answerable to a court.",
+   "plus": [
+    {
+     "b": "Case",
+     "t": "ADM Jabalpur (1976) failed liberty in the emergency and was overruled in Puttaswamy."
+    },
+    {
+     "b": "Data",
+     "t": "About three quarters of India's prisoners are awaiting trial."
+    },
+    {
+     "b": "Case",
+     "t": "K.A. Najeeb (2021): long custody can justify bail even under a strict law."
+    },
+    {
+     "b": "Comparison",
+     "t": "American courts allow limits on speech mainly for incitement to imminent lawless action."
+    }
+   ]
+  }
  ]
 }

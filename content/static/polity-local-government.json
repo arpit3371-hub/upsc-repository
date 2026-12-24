@@ -373,5 +373,116 @@
    ],
    "src": "Text of Parts IXA and IXB; earlier checked notes on Rajendra Shah and municipal finance"
   }
+ ],
+ "qa": [
+  {
+   "q": "(a) Assess the achievements and failures of the 73rd Amendment. (b) Why do Indian cities remain weakly governed after the 74th Amendment? Suggest reforms.",
+   "marks": 15,
+   "words": 250,
+   "intro": "The amendments of 1992 gave constitutional status to panchayats and municipalities. They created elected bodies everywhere but left most powers to State laws.",
+   "parts": [
+    {
+     "h": "(a) Panchayats",
+     "points": [
+      {
+       "b": "Regular elections",
+       "t": "A five-year term and State Election Commissions replaced uncertain local polls."
+      },
+      {
+       "b": "Women leaders",
+       "t": "About 46 per cent of panchayat members are women, and many States reserve half the seats."
+      },
+      {
+       "b": "Evidence of change",
+       "t": "Chattopadhyay and Duflo found more investment in drinking water where women led villages."
+      },
+      {
+       "b": "Social inclusion",
+       "t": "Reserved seats and chairs gave Dalits and tribal people public authority."
+      },
+      {
+       "b": "Kerala's example",
+       "t": "The People's Plan of 1996 passed more than a third of plan funds to local bodies."
+      },
+      {
+       "b": "Incomplete functions",
+       "t": "Many subjects remain with State departments and parallel agencies."
+      },
+      {
+       "b": "Few staff",
+       "t": "Teachers, engineers and health workers mostly answer to departments."
+      },
+      {
+       "b": "Weak finance",
+       "t": "Gram Panchayats raise only about a tenth of their receipts, according to the RBI."
+      },
+      {
+       "b": "Inactive Gram Sabhas",
+       "t": "Meetings often collect signatures and not decisions."
+      }
+     ]
+    },
+    {
+     "h": "(b) Cities and reform",
+     "points": [
+      {
+       "b": "Many agencies",
+       "t": "Water, land, roads, buses and police often answer to different authorities."
+      },
+      {
+       "b": "Weak mayors",
+       "t": "A State-appointed commissioner usually holds executive power."
+      },
+      {
+       "b": "Low revenue",
+       "t": "Municipal income is about one per cent of GDP or less."
+      },
+      {
+       "b": "Delayed polls",
+       "t": "Mumbai had no elected council from 2022 until the election of January 2026."
+      },
+      {
+       "b": "State control",
+       "t": "Article 243W leaves the transfer of powers to the legislature."
+      },
+      {
+       "b": "Empowered mayor",
+       "t": "A mayor with a full term and real authority would make responsibility clear."
+      },
+      {
+       "b": "Own money",
+       "t": "Better property tax, user charges and a fixed share of State revenue would help planning."
+      },
+      {
+       "b": "Ward committees",
+       "t": "Small budgets for wards would bring decisions close to residents."
+      },
+      {
+       "b": "Single plan",
+       "t": "Metropolitan Planning Committees should coordinate transport, housing and water."
+      }
+     ]
+    }
+   ],
+   "close": "Elections gave local government a body. Functions, staff and money under local control will give it strength.",
+   "plus": [
+    {
+     "b": "Index",
+     "t": "Karnataka, Kerala and Tamil Nadu led the Devolution Index of 2024."
+    },
+    {
+     "b": "Example",
+     "t": "Pune issued municipal bonds in 2017 to raise funds for water supply."
+    },
+    {
+     "b": "Report",
+     "t": "The CAG found in 2024 that few of the eighteen municipal functions had been fully transferred."
+    },
+    {
+     "b": "Case",
+     "t": "Rajendra Shah (2021): rules on cooperatives within one State needed ratification by States."
+    }
+   ]
+  }
  ]
 }

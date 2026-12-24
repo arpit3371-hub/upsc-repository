@@ -249,5 +249,96 @@
    ],
    "src": "Text of the Tenth Schedule; earlier checked notes on Kihoto Hollohan, Rajendra Rana, Subhash Desai and the committees"
   }
+ ],
+ "qa": [
+  {
+   "q": "(a) Should parliamentary privileges be codified? (b) How has the judiciary limited the misuse of privilege?",
+   "marks": 10,
+   "words": 150,
+   "intro": "Articles 105 and 194 protect the freedom of legislatures. Most privileges are still not listed in any law and refer back to older practice.",
+   "parts": [
+    {
+     "h": "(a) Codification",
+     "points": [
+      {
+       "b": "Clear notice",
+       "t": "A citizen should know which act can lead to punishment by a House."
+      },
+      {
+       "b": "Press freedom",
+       "t": "Unclear limits encourage newspapers to avoid criticism."
+      },
+      {
+       "b": "Fair process",
+       "t": "A House acts as accuser and judge when it punishes for contempt."
+      },
+      {
+       "b": "Example abroad",
+       "t": "Australia passed a Privileges Act in 1987 without losing the strength of Parliament."
+      },
+      {
+       "b": "Case against",
+       "t": "Members fear that a code would be rigid and invite court cases."
+      },
+      {
+       "b": "Protection of speech",
+       "t": "Any law must keep full freedom for members to speak and vote."
+      },
+      {
+       "b": "Middle path",
+       "t": "A short law could define privileges, procedure and maximum penalties."
+      }
+     ]
+    },
+    {
+     "h": "(b) Judicial limits",
+     "points": [
+      {
+       "b": "Existence of privilege",
+       "t": "In 1965 the Keshav Singh reference held that courts can ask whether a privilege exists."
+      },
+      {
+       "b": "Life and liberty",
+       "t": "The same opinion required respect for Article 21."
+      },
+      {
+       "b": "Expulsion",
+       "t": "Raja Ram Pal (2007) upheld expulsion of members but allowed review for grave illegality."
+      },
+      {
+       "b": "Suspension",
+       "t": "Ashish Shelar (2022) struck down a one-year suspension of twelve Maharashtra members."
+      },
+      {
+       "b": "Bribery",
+       "t": "Sita Soren (2024) held that a bribe for a vote or speech is not protected."
+      },
+      {
+       "b": "Vandalism",
+       "t": "In the Kerala case of 2021 damage to property in the House was not treated as privilege."
+      },
+      {
+       "b": "Functional test",
+       "t": "Privilege must be necessary for legislative work and linked to the House as a body."
+      }
+     ]
+    }
+   ],
+   "close": "Privilege exists so that legislators can serve voters without fear. A narrow code would protect that purpose and also the citizen.",
+   "plus": [
+    {
+     "b": "Contrast",
+     "t": "The 1998 judgment in the JMM bribery case had protected members who took money and voted."
+    },
+    {
+     "b": "Example",
+     "t": "In 2017 the Karnataka Assembly sentenced two editors for articles on its members."
+    },
+    {
+     "b": "History",
+     "t": "The five members whom Charles I tried to arrest in 1642 are a well-known origin of the principle."
+    }
+   ]
+  }
  ]
 }

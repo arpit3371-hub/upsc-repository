@@ -4,7 +4,7 @@
  "gs": "GS2",
  "subject": "Polity",
  "title": "Ministries, departments and the civil services",
- "summary": "How government is organised, Articles 308 to 323 and the debate on neutrality and reform.",
+ "summary": "How ministries work and the place of the civil services in a democracy, in full chapters.",
  "intro": "Ministers decide and civil servants advise and carry out. Good government needs both a clear political direction and officials who can say no in time.",
  "sections": [
   {
@@ -262,5 +262,151 @@
    "u": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-24",
+ "concepts": [
+  {
+   "h": "Ministries and departments: how the Government of India works",
+   "q": "Explain the structure of a ministry and the role of the Cabinet Secretariat and the Prime Minister's Office in coordination.",
+   "paras": [
+    "A citizen who reads that the government has decided something seldom asks who the government is. **Article 77** gives the formal answer. All executive action of the Government of India is expressed to be taken in the name of the President, and the President makes rules for the convenient transaction of business and for its allocation among ministers. Two sets of rules were made under this Article in 1961. The **Allocation of Business Rules** say which subject belongs to which ministry. The **Transaction of Business Rules** say how decisions are taken, which matters a minister may decide alone, which require consultation with other ministries, and which have to go to a Cabinet Committee or to the full Cabinet. For the States Article 166 contains the same arrangement.",
+    "The origins reach back to the East India Company. The secretariat, that is, the office of the secretaries to the Governor General, existed before there were ministers. Lord Canning introduced in 1859 the **portfolio system**, by which each member of his council became responsible for certain departments and could issue orders in the name of the Governor General in Council. At Independence there were eighteen departments. Today there are more than fifty ministries and a still larger number of departments. The growth reflects the welfare State, but also the needs of coalitions and the wish to give attention to a subject by giving it a name.",
+    "A **ministry** consists of one or more departments. At its head stands the **minister**, a politician who decides on policy and answers for it in Parliament. The administrative head of a department is the **secretary**, normally an officer of the Indian Administrative Service with more than thirty years of experience. The secretary is the chief adviser of the minister and the chief accounting authority, who has to appear before the Public Accounts Committee. Below the secretary come additional and joint secretaries, who head wings, then directors and deputy secretaries for divisions, under secretaries for branches and section officers for sections. The section is the lowest unit, in which files are opened and kept. A paper may thus pass through six or seven hands on its way up and the same number on its way down.",
+    "Outside the secretariat stand the bodies that carry out policy. **Attached offices** give executive direction and technical information. **Subordinate offices** work in the field. Autonomous bodies such as the All India Institute of Medical Sciences, statutory corporations and public companies have a legal existence of their own. The division between those who make policy and those who carry it out has been defended with the argument that policy requires distance. Its critics, from **Paul Appleby** in 1953 to the Second Administrative Reforms Commission, have observed that the secretariat constantly interferes in details, while the officer in the field, who knows the facts, waits for permission.",
+    "Because most problems do not respect the borders of ministries, **coordination** is the central difficulty. The nutrition of a child depends on the ministries of women and child development, health, food, water and education. Several institutions try to bring them together. The **Cabinet Secretariat** under the Cabinet Secretary, the most senior civil servant of the country, prepares the agenda and minutes of the Cabinet, watches the execution of its decisions, settles disputes between ministries through committees of secretaries, and manages crises. The **Prime Minister's Office** serves the Prime Minister personally and has become the strongest centre of coordination. The **Ministry of Finance** controls through the budget, and the **Department of Personnel** through postings. Groups of ministers, empowered groups of secretaries as in the pandemic of 2020, and the online platform Pragati, on which the Prime Minister reviews projects with secretaries and chief secretaries, are newer forms.",
+    "In the **States** the Chief Secretary heads the secretariat and coordinates all departments. Below the secretariat stand the directorates, then the divisions, and finally the **district**. The Collector or District Magistrate, an office created in 1772 by Warren Hastings for the collection of revenue, combines revenue, law and order, disaster relief, elections and the coordination of development. More than fifty subjects may come together on one desk. The office has survived every reform because in an emergency people want to know whom to call. Its strength is also the reason why panchayats have remained weak, for a district with a powerful collector has less room for an elected district council.",
+    "What are the main **weaknesses** of this structure? Work is divided into so many units that nobody feels responsible for the result. Decisions are pushed upwards because an officer can be punished for a wrong decision but hardly ever for a delay. The fear of the vigilance agencies, of audit and of courts leads to what has been called decision paralysis. Procedures are preferred to outcomes. Senior posts are held for short periods, so that a secretary of health may have been a secretary of shipping the year before. And the citizen, for whom all this exists, appears in the process only as an applicant.",
+    "Many **reforms** have been tried. The electronic office has made files visible, so that one can see where they are waiting. In 2020 to 2021 the government began to reduce the number of levels through which a file passes to not more than four and to let officers of the same rank clear matters directly. The outcome budget connects expenditure with results. The Second Administrative Reforms Commission recommended in its reports of 2005 to 2009 that ministries be fewer and larger, that they confine themselves to policy, that executive agencies with clear targets and managerial freedom take over execution, as in Britain since 1988, and that each decision should pass through not more than three levels. The idea of agencies has been taken up only in part.",
+    "Structure alone does not explain why the same department works well in one State and badly in another. The passport service improved greatly after 2010 with the same officials, because time limits were published, appointments could be booked, and the front office was reorganised. In disaster management Odisha transformed itself after 1999 by drills, shelters and a clear chain of command. **The lesson of both is modest and encouraging.** A government changes less by redrawing its chart than by asking at every step who is waiting, for what, and since when."
+   ],
+   "src": "Text of Article 77; earlier checked notes on the structure of ministries"
+  },
+  {
+   "h": "The civil services in a democracy",
+   "q": "Discuss the constitutional protection of civil servants and the relationship between ministers and civil servants. What reforms are required?",
+   "paras": [
+    "In April 1947 Sardar Patel addressed the first batch of trainees of the Indian Administrative Service at Metcalfe House in Delhi. He told them that their predecessors had been brought up in traditions in which they felt out of touch with the common run of the people, and that it would be their duty to treat the common men in India as their own. He advised them to maintain to the utmost the impartiality and incorruptibility of administration, and to take no part in politics. Two years later, when members of the Constituent Assembly attacked the old services, he defended them. You will not have a united India, he said, if you have not a good all-India service which has the independence to speak out its mind.",
+    "The Constitution gives the services a place of their own in **Part XIV**. **Article 309** allows Parliament and the State legislatures to regulate recruitment and conditions of service. Under **Article 310** members of the defence services, of the civil services of the Union and of the All India Services hold office during the **pleasure** of the President, and those of the States during the pleasure of the Governor. This is the English doctrine that a servant of the Crown can be dismissed at any time. **Article 311** takes away its sting. No member of a civil service may be dismissed or removed by an authority subordinate to that by which he was appointed, and none may be dismissed, removed or reduced in rank except after an **inquiry** in which he has been informed of the charges and given a reasonable opportunity of being heard. Three exceptions exist: when the punishment follows a criminal conviction, when it is not reasonably practicable to hold an inquiry, and when the President or the Governor is satisfied that in the interest of the security of the State it is not expedient. In **Tulsiram Patel (1985)** the Supreme Court upheld the exceptions as serving the public interest. **Article 312** provides for All India Services common to the Union and the States.",
+    "How protection should be balanced against performance is a matter of dispute. Without it an honest officer would be helpless before an angry minister. With it a lazy or corrupt one can prolong proceedings for decades. The rules allow the government to retire an officer in the public interest after a certain age or length of service, and in recent years this has been used more frequently. The Second Administrative Reforms Commission wanted intensive reviews after fourteen and after twenty years of service and the repeal of Article 311, replaced by adequate protection in an ordinary law.",
+    "The theory of the relationship between **minister and civil servant** is simple. The civil servant gives frank advice, the minister decides, and the civil servant carries out the decision loyally even if the advice was rejected. This presupposes **permanence**, so that officials outlast governments, **neutrality**, so that every government can trust them, and **anonymity**, so that the minister takes the praise and the blame. **Max Weber** had described bureaucracy as the rational form of administration, based on rules, files, hierarchy and appointment by merit. He had also feared that it might become an iron cage.",
+    "Practice has moved away from the theory. The strongest weapon of a politician is not dismissal but the **transfer**. An officer who refuses an illegal order cannot easily be punished, but can be sent in a week to a post without work. Ashok Khemka in Haryana was transferred more than fifty times in some three decades. Officers who know this have a choice between resistance and adjustment, and many choose the second. In the years around the emergency the word **committed bureaucracy** came into use. It had been meant as commitment to social aims and was understood as commitment to the ruling party. The Shah Commission remarked that many officials had crossed the line between what was lawful and what was convenient.",
+    "Two judgments tried to intervene. In **Prakash Singh (2006)** the Supreme Court ordered security commissions, a fixed tenure of two years for police chiefs, the separation of investigation from law and order, and complaints authorities. In **T.S.R. Subramanian (2013)**, on the petition of eighty-three retired officers, it asked for **Civil Services Boards** to advise on transfers, a minimum tenure, and the recording of oral orders in writing. Rules were changed, and practice has changed little. Officers in the All India Services stand in addition between the State and the Union, as the disputes over central deputation in 2021 and 2022 showed.",
+    "A second debate concerns **expertise**. The generalist, chosen at twenty-five by an examination, moves from agriculture to textiles and from textiles to defence. The defenders of the system say that he brings knowledge of the field and an eye for connections. The first Administrative Reforms Commission already recommended specialisation. Since 2018 the government has recruited some joint secretaries, directors and deputy secretaries directly from outside, a practice called **lateral entry**. An advertisement for forty-five such posts in August 2024 was withdrawn after three days, because no reservation had been provided. Earlier examples such as Manmohan Singh, M.S. Swaminathan and Montek Singh Ahluwalia show that outsiders can enrich the government. For a regular scheme transparent selection by the Union Public Service Commission, attention to social justice, rules on conflicts of interest and a sufficient number of persons are necessary, for a single newcomer is soon isolated.",
+    "**Training** has been reorganised by **Mission Karmayogi**, approved in September 2020. It wishes to move from rules to roles. For each post the necessary competences are described, and courses are offered on the platform iGOT to every official down to the lowest level. A Capacity Building Commission draws up plans. Whether it succeeds will depend on whether what has been learnt influences the posting.",
+    "The third and most important relationship is that between the official and the **citizen**. Citizens' charters since 1997, the Right to Information Act of 2005, laws on the right to services, beginning with Madhya Pradesh in 2010, social audit and the online portal for grievances have given people instruments with which they can ask questions. Where they are used, as in Rajasthan under the influence of the workers' organisation MKSS, manners change. An official who knows that his file may be read writes it differently.",
+    "Reforms have been described in so many reports that the difficulty can hardly be a lack of ideas. The **Hota Committee** of 2004, the Second Commission and others agree on the main points: a minimum tenure guaranteed by law, transfers only on the recommendation of an independent board, written orders, a code of ethics, evaluation by results and by citizens, specialisation in the middle of the career, protection of honest mistakes, and quick punishment of dishonest acts. Each of these would reduce the power of those who would have to introduce it. Patel's address closed the gap between service and freedom in a sentence that still holds. **An officer who can speak his mind is of more use to a minister than one who has none to speak.**"
+   ],
+   "src": "Text of Articles 309 to 312; earlier checked notes on Tulsiram Patel, T.S.R. Subramanian and the reform commissions"
+  }
+ ],
+ "qa": [
+  {
+   "q": "(a) What weakens the neutrality and performance of the civil services in India? (b) Suggest reforms with examples.",
+   "marks": 15,
+   "words": 250,
+   "intro": "Sardar Patel defended an all-India service that could speak its mind. Articles 309 to 312 give the services protection, yet pressure and procedure often limit what they achieve.",
+   "parts": [
+    {
+     "h": "(a) Causes of weakness",
+     "points": [
+      {
+       "b": "Transfers as pressure",
+       "t": "Dismissal needs an inquiry, but a transfer needs none, and so it becomes the usual tool of control."
+      },
+      {
+       "b": "Short tenure",
+       "t": "An officer moved every few months cannot complete a scheme or be judged on its result."
+      },
+      {
+       "b": "Two masters",
+       "t": "Officers of All India Services stand between the State they serve and the Union that finally controls them."
+      },
+      {
+       "b": "Oral orders",
+       "t": "Instructions that are not recorded leave the officer to carry the blame alone."
+      },
+      {
+       "b": "Generalist postings",
+       "t": "Frequent movement between unrelated departments prevents real subject knowledge."
+      },
+      {
+       "b": "Fear of decisions",
+       "t": "Audit, vigilance and court cases make delay look safer than action."
+      },
+      {
+       "b": "Many levels",
+       "t": "Files pass through several officers, and no single person feels responsible."
+      },
+      {
+       "b": "Weak evaluation",
+       "t": "Reports reward loyalty and seniority more than results for citizens."
+      },
+      {
+       "b": "Distance from people",
+       "t": "Citizens still meet the State through repeated visits, middlemen and unclear rules."
+      }
+     ]
+    },
+    {
+     "h": "(b) Reforms",
+     "points": [
+      {
+       "b": "Fixed tenure",
+       "t": "T.S.R. Subramanian (2013) asked for Civil Services Boards and a minimum tenure, which need real enforcement."
+      },
+      {
+       "b": "Written orders",
+       "t": "The same judgment asked that oral instructions be recorded, a simple protection for honest officers."
+      },
+      {
+       "b": "Police reform",
+       "t": "Prakash Singh (2006) gave a two-year tenure and separate investigation, a model for other services."
+      },
+      {
+       "b": "Training by role",
+       "t": "Mission Karmayogi (2020) links learning to the skills each post requires through the iGOT platform."
+      },
+      {
+       "b": "Specialisation",
+       "t": "Officers could choose a field such as health or finance in mid-career, as the Second ARC advised."
+      },
+      {
+       "b": "Fair lateral entry",
+       "t": "Entry through the UPSC, with clear rules on reservation and conflict of interest, can add expertise."
+      },
+      {
+       "b": "Fewer levels",
+       "t": "Limiting a file to four levels and using e-Office reduces delay and leaves a record."
+      },
+      {
+       "b": "Right to services",
+       "t": "Madhya Pradesh's law of 2010 set time limits and penalties, and many States followed."
+      },
+      {
+       "b": "Protection and penalty",
+       "t": "Honest mistakes need legal cover, while proved corruption needs a quick and certain punishment."
+      }
+     ]
+    }
+   ],
+   "close": "Reform should give officers both security and responsibility. A service that can advise freely and must deliver on time serves the minister and the citizen alike.",
+   "plus": [
+    {
+     "b": "Case",
+     "t": "Tulsiram Patel (1985): the three exceptions to an inquiry under Article 311 were upheld."
+    },
+    {
+     "b": "Example",
+     "t": "Odisha's cyclone management after 1999 shows what clear command and regular drills can do."
+    },
+    {
+     "b": "Committee",
+     "t": "Hota Committee (2004): domain knowledge, technology and reform of the disciplinary system."
+    },
+    {
+     "b": "Thinker",
+     "t": "Max Weber valued rule-based bureaucracy but feared that it could become an iron cage."
+    }
+   ]
+  }
+ ]
 }

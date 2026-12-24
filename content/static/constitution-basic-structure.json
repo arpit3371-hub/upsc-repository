@@ -311,5 +311,116 @@
    ],
    "src": "Earlier checked notes on Shankari Prasad, Golaknath, Kesavananda, Indira Gandhi, Minerva Mills, Coelho and the NJAC judgment"
   }
+ ],
+ "qa": [
+  {
+   "q": "(a) Trace the evolution of the basic structure doctrine. (b) Is the doctrine a protection of democracy or a limit on it?",
+   "marks": 15,
+   "words": 250,
+   "intro": "Article 368 gives Parliament the power to amend the Constitution. The doctrine of basic structure asks whether that power can destroy what gives Parliament its authority.",
+   "parts": [
+    {
+     "h": "(a) Evolution",
+     "points": [
+      {
+       "b": "Shankari Prasad",
+       "t": "In 1951 the Court allowed amendment of Fundamental Rights."
+      },
+      {
+       "b": "Sajjan Singh",
+       "t": "In 1965 two judges expressed doubt about unlimited power."
+      },
+      {
+       "b": "Golaknath",
+       "t": "In 1967 a majority of six to five held that rights could not be reduced."
+      },
+      {
+       "b": "Reply of Parliament",
+       "t": "The 24th Amendment of 1971 restored full amending power."
+      },
+      {
+       "b": "Kesavananda",
+       "t": "On 24 April 1973 seven of thirteen judges accepted amendment but protected the basic structure."
+      },
+      {
+       "b": "First use",
+       "t": "In 1975 the Court struck down part of the 39th Amendment on the Prime Minister's election."
+      },
+      {
+       "b": "Minerva Mills",
+       "t": "In 1980 limited amending power and judicial review were themselves held to be basic."
+      },
+      {
+       "b": "Ninth Schedule",
+       "t": "Coelho (2007) opened laws added after 24 April 1973 to review."
+      },
+      {
+       "b": "NJAC",
+       "t": "In 2015 the 99th Amendment was struck down to protect judicial independence."
+      }
+     ]
+    },
+    {
+     "h": "(b) Protection or limit",
+     "points": [
+      {
+       "b": "Lesson of the emergency",
+       "t": "Amendments of 1975 and 1976 showed how a majority can protect itself from law."
+      },
+      {
+       "b": "Delegated power",
+       "t": "Parliament acts under the Constitution and cannot use that power to replace its foundation."
+      },
+      {
+       "b": "Protection of federalism",
+       "t": "Bommai (1994) treated federalism and secularism as basic features."
+      },
+      {
+       "b": "Rare use",
+       "t": "Only a few amendments have failed, so ordinary change remains open."
+      },
+      {
+       "b": "No basis in text",
+       "t": "Critics say that judges added a limit which the makers did not write."
+      },
+      {
+       "b": "Uncertain list",
+       "t": "The Court decides features case by case, which leaves doubt."
+      },
+      {
+       "b": "Democratic objection",
+       "t": "Unelected judges can defeat an amendment supported by almost all members."
+      },
+      {
+       "b": "Reply",
+       "t": "Elections, courts and rights are the conditions that make later majorities possible."
+      },
+      {
+       "b": "Restraint",
+       "t": "The doctrine should be used only when the identity of the Constitution is at stake."
+      }
+     ]
+    }
+   ],
+   "close": "The doctrine limits a temporary majority in order to protect the choices of future ones. Its legitimacy depends on rare and well-reasoned use.",
+   "plus": [
+    {
+     "b": "Comparison",
+     "t": "Article 79(3) of the German Basic Law states such limits in the text itself."
+    },
+    {
+     "b": "Data",
+     "t": "The Kesavananda bench had thirteen judges and heard the case for 68 days."
+    },
+    {
+     "b": "Case",
+     "t": "Janhit Abhiyan (2022): the 103rd Amendment on economic reservation did not violate the basic structure."
+    },
+    {
+     "b": "Scholar",
+     "t": "Dietrich Conrad's ideas on implied limits influenced the argument in Indian courts."
+    }
+   ]
+  }
  ]
 }

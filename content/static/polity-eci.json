@@ -4,7 +4,7 @@
  "gs": "GS2",
  "subject": "Polity",
  "title": "Election Commission of India and State Election Commissions",
- "summary": "Article 324, appointment, powers and the question of trust.",
+ "summary": "Powers, record and independence of the Election Commission, in a full chapter.",
  "intro": "An election is fair when the loser accepts it. The Election Commission exists to earn that acceptance.",
  "sections": [
   {
@@ -261,5 +261,136 @@
    "u": "https://prsindia.org/billtrack/the-chief-election-commissioner-and-other-election-commissioners-appointment-conditions-of-service-and-term-of-office-bill-2023"
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-24",
+ "concepts": [
+  {
+   "h": "The Election Commission of India",
+   "q": "Discuss the role of the Election Commission of India and examine the debate on its independence.",
+   "paras": [
+    "On 25 January 1950, one day before the Republic was born, the Election Commission came into existence. Its first head, **Sukumar Sen**, a mathematician and civil servant from Bengal, had to organise a vote of seventeen crore people, of whom about eighty-five per cent could not read. He gave each party a picture as a symbol, had two million steel boxes made, and dealt with the problem that many women did not wish to be registered under their own names but only as the wife or daughter of someone. An experienced editor had called the undertaking the biggest gamble in history. It succeeded, and the Commission has lived on the trust earned at that time.",
+    "The Constituent Assembly had originally thought of regulating the matter under Fundamental Rights, so important did it consider free elections. **Article 324** vests in one Commission the superintendence, direction and control of the preparation of rolls and of the conduct of all elections to Parliament, to the State legislatures and to the offices of President and Vice-President. At first separate commissions had been planned for the States. Ambedkar explained the change by reports that some provincial governments were keeping people of other languages and races off the rolls. Elections to panchayats and municipalities are, by contrast, in the hands of **State Election Commissions** under Articles 243K and 243ZA.",
+    "The Commission consists of the Chief Election Commissioner and such number of others as the President may fix. For nearly forty years there was only one. In October 1989 two more were added, in January 1990 removed again, and in **October 1993**, in reaction to the independence of T.N. Seshan, appointed once more. The Supreme Court upheld this in **T.N. Seshan (1995)**. All three are equal and decide by majority. The Chief is the chairman and not the superior.",
+    "The **powers** can be arranged in three groups. **Administratively** the Commission prepares the rolls, fixes the dates, supervises nomination, poll and count, registers and recognises parties, allots symbols, appoints observers and can cancel a poll. It has no large staff of its own. During elections more than a crore of officials of the Union and the States work under its direction. In an **advisory** capacity it gives the President and the Governors an opinion on the disqualification of members, which they have to follow. In a **quasi-judicial** capacity it decides disputes over recognition and symbols. In **Mohinder Singh Gill (1978)** the Court described Article 324 as a **reservoir of power** to act where the law is silent. Where a valid law exists, the Commission must follow it. In the decision of **27 May 2026** on the revision of the rolls the Court again relied on this wide reading.",
+    "The **Model Code of Conduct** is its best-known instrument and has no basis in any law. It arose in Kerala in 1960 by agreement among the parties and was adopted throughout the country in 1968. It comes into force with the announcement of the dates. The ruling party may then announce no new schemes, use no official vehicles and make no transfers without permission. Speeches may not appeal to caste or religion. The sanctions consist of a warning, a prohibition of campaigning for some days, and publicity. Whether the Code should be given statutory force is disputed. A law could be enforced, but it would drag every violation before courts that decide after the election. The Commission itself has therefore preferred speed to certainty.",
+    "The decisive question is that of **independence**. The Constitution protects the Chief Election Commissioner, who can be removed only in the manner of a judge of the Supreme Court. The other two can be removed on his recommendation. It prescribes no qualifications, no term and no procedure of selection, but says that the President appoints subject to any law made by Parliament. For seventy-three years no such law was made and the government chose alone. The Tarkunde and Goswami committees, the Law Commission and the Second Administrative Reforms Commission all recommended a broader committee.",
+    "In **Anoop Baranwal on 2 March 2023** five judges filled the gap. Until Parliament acted, the appointments were to be made on the advice of the Prime Minister, the Leader of the Opposition and the Chief Justice of India. In December of the same year Parliament passed the **Act of 2023**. A search committee under the Law Minister prepares a list of five names. The selection committee consists of the Prime Minister, a Union minister nominated by him and the Leader of the Opposition. The commissioners must be or have been officers of the rank of secretary. They serve six years or up to the age of sixty-five, with the salary of a judge of the Supreme Court, and they are protected against proceedings for official acts. The place of the Chief Justice has thus been taken by a member of the government, which always has two votes against one. The petitioners see in this an attack on free and fair elections, a part of the basic structure. The government answers that the judgment had expressly been an interim arrangement and that the independence of an institution does not depend on the presence of a judge in the committee. On **23 September 2026** two judges could not agree on whether a Constitution Bench should hear the matter, and it was laid before the Chief Justice. A hearing has been listed for January 2027.",
+    "How does the **record** look? In the general election of 2024 there were nearly ninety-seven crore registered voters, more than ten lakh polling stations and a turnout of about sixty-six per cent. A polling station was set up for a single voter in Arunachal Pradesh. The number of women voters was nearly equal to that of men. On the other side stand reproaches which have become louder in recent years. Complaints against leading politicians of the ruling party were treated with hesitation, complaints against others more quickly. The figures of the turnout in 2024 were published late and not in absolute numbers until a court case was pending. Requests for data on rolls in a form that machines can read have been refused. During the Special Intensive Revision many people had to prove within a few weeks something that nobody had doubted for decades. The Commission has rejected the reproaches and pointed to the safeguards of the procedure. Surveys nevertheless show that trust, once its greatest capital, has declined.",
+    "The **State Election Commissions** suffer from more elementary difficulties. Governments delay the drawing of wards and the provision of staff, so that local elections are postponed for years. In **Kishansing Tomar (2006)** the Supreme Court held that they have the same status within their field as the national Commission and that elections must be held before the term ends. In **Suresh Mahajan (2022)** it repeated this for Madhya Pradesh. A single roll for all elections would save money and confusion.",
+    "The **reforms** that would strengthen the Commission have been known for a long time. The selection committee should have a member who is neither government nor opposition, or it should decide unanimously. All three members should enjoy the same protection against removal. The expenditure should be charged on the Consolidated Fund. The Commission should have a permanent secretariat of its own. Retired commissioners should not accept any office from the government. And on its own initiative the Commission can publish all data immediately, give reasons for each decision on complaints and record dissenting votes. When Ashok Lavasa disagreed in five cases in 2019, his opinion was not mentioned in the orders.",
+    "An umpire is judged by the loser. The winner of an election always finds it fair. **The Commission has done its duty when the party that has lost everything says that it has lost to the voters.** For seven decades this has been the rule in India. To preserve it is a greater task than any new machine."
+   ],
+   "src": "Text of Articles 324 to 329, 243K and 243ZA; reports on the judgments of May and September 2026; earlier checked notes on Seshan and Baranwal"
+  }
+ ],
+ "qa": [
+  {
+   "q": "(a) How has the Election Commission protected free and fair elections? (b) Examine the concerns about its independence and suggest safeguards.",
+   "marks": 15,
+   "words": 250,
+   "intro": "Article 324 gives the Commission superintendence, direction and control of national and State elections. Its strength has rested on wide powers and on public trust.",
+   "parts": [
+    {
+     "h": "(a) Contribution",
+     "points": [
+      {
+       "b": "Universal franchise",
+       "t": "Sukumar Sen conducted the first election for about seventeen crore voters, most of whom could not read."
+      },
+      {
+       "b": "Wide powers",
+       "t": "Mohinder Singh Gill (1978) described Article 324 as a reservoir of power where law is silent."
+      },
+      {
+       "b": "Model Code",
+       "t": "A voluntary code begun in Kerala in 1960 now restrains ruling parties during campaigns."
+      },
+      {
+       "b": "Seshan years",
+       "t": "From 1990 to 1996 strict enforcement and photo identity cards changed election conduct."
+      },
+      {
+       "b": "Technology",
+       "t": "Voting machines were used nationwide from 2004 and paper slips were added after 2013."
+      },
+      {
+       "b": "Inclusion",
+       "t": "Voters above 85 and persons with severe disabilities can vote at home."
+      },
+      {
+       "b": "Voter education",
+       "t": "SVEEP has worked since 2009 to raise informed participation."
+      },
+      {
+       "b": "Party disputes",
+       "t": "The Commission decides claims to party names and symbols under the Symbols Order of 1968."
+      },
+      {
+       "b": "Scale",
+       "t": "In 2024 it managed about 97 crore registered voters with turnout near 66 per cent."
+      }
+     ]
+    },
+    {
+     "h": "(b) Concerns and safeguards",
+     "points": [
+      {
+       "b": "Government majority in selection",
+       "t": "The Act of 2023 gives two of three places on the panel to the government."
+      },
+      {
+       "b": "Unequal protection",
+       "t": "Only the Chief can be removed like a judge, while others depend on the Chief's recommendation."
+      },
+      {
+       "b": "Even-handedness",
+       "t": "Complaints against powerful leaders are said to move slowly."
+      },
+      {
+       "b": "Data",
+       "t": "Late release of turnout figures in 2024 created avoidable doubt."
+      },
+      {
+       "b": "Rolls",
+       "t": "Critics fear loss of names of migrants and the poor during intensive revision."
+      },
+      {
+       "b": "Wider panel",
+       "t": "A neutral member or a rule of unanimity would improve confidence in appointments."
+      },
+      {
+       "b": "Equal security",
+       "t": "All members should have the same protection against removal."
+      },
+      {
+       "b": "Financial freedom",
+       "t": "A charged budget and a permanent secretariat would reduce dependence on the government."
+      },
+      {
+       "b": "Openness",
+       "t": "Reasons, dissenting notes and machine-readable data should be published quickly."
+      }
+     ]
+    }
+   ],
+   "close": "The Commission's greatest asset is the acceptance of results by those who lose. Fair appointment and full openness are the surest ways to keep it.",
+   "plus": [
+    {
+     "b": "Case",
+     "t": "Anoop Baranwal (2023): a panel with the Chief Justice until Parliament made a law."
+    },
+    {
+     "b": "Update",
+     "t": "On 23 September 2026 two judges differed on referring the challenge to the Act of 2023 to a larger bench."
+    },
+    {
+     "b": "Update",
+     "t": "On 27 May 2026 the Supreme Court upheld the Special Intensive Revision with procedural safeguards."
+    },
+    {
+     "b": "Case",
+     "t": "Kishansing Tomar (2006): local elections must be held before the term of a body ends."
+    }
+   ]
+  }
+ ]
 }

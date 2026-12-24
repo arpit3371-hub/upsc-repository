@@ -4,7 +4,7 @@
  "gs": "GS2",
  "subject": "Polity",
  "title": "Electoral reforms",
- "summary": "Money, crime, media, simultaneous elections and the voting system.",
+ "summary": "Money, crime, voting system, simultaneous elections and technology, in a full chapter.",
  "intro": "India's elections are widely trusted for the vote and widely doubted for what happens before it. Reform is mostly about that second part.",
  "sections": [
   {
@@ -286,5 +286,136 @@
    "u": "https://www.adrindia.org/"
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-24",
+ "concepts": [
+  {
+   "h": "Electoral reforms in India",
+   "q": "Examine the major areas of electoral reform. Is holding simultaneous elections desirable?",
+   "paras": [
+    "In no other country do so many people vote, and few countries conduct their elections with so little violence and such general acceptance of the result. The subject of electoral reform should begin with this fact, because it is often treated as if everything had to be invented anew. The machinery works. The complaint concerns what happens before the voter reaches it: who can afford to be a candidate, who pays, what may be said, and what the votes are turned into.",
+    "Much has already **changed**. In 1989 the voting age was reduced from twenty-one to eighteen by the 61st Amendment. Under **T.N. Seshan**, Chief Election Commissioner from 1990 to 1996, the Model Code of Conduct, until then a pious document, was enforced, photo identity cards were introduced, and elections were postponed where officials had not obeyed. Electronic voting machines replaced paper throughout the country in 2004, and slips that the voter can see have been added since 2013. Candidates have to disclose their cases and their property. Voters above eighty-five and persons with severe disabilities can vote at home. It is worth noting who introduced these changes. Most came from the Commission or the Supreme Court. Parliament, which consists of those who have won under the existing rules, acted chiefly when it was compelled to.",
+    "The **committees** have described the remaining problems for half a century. The committee of citizens under V.M. **Tarkunde**, set up by Jayaprakash Narayan in 1974, proposed an independent selection of the Election Commission. The **Dinesh Goswami** Committee of 1990 recommended State assistance in kind, a limitation of the defection law and an end to contests in more than two seats. The **Vohra** Committee of 1993 found that criminal networks, officials and politicians were running a parallel government in some places. Its report has never been published in full. The **Indrajit Gupta** Committee of 1998 supported partial funding in kind by the State. The Law Commission dealt with the subject in its 170th report of 1999, its 244th of 2014 and its 255th of 2015.",
+    "The first field is **money**. The limits for candidates are regularly exceeded and never proved to be, because the expenditure of the party is not counted. After the end of the electoral bonds in February 2024 donations again flow through electoral trusts, which at least publish names, and by direct transfer. A small donation may still be anonymous, and it is easy to divide a large one into many small ones. Reform would mean a ceiling for parties, disclosure of every donation above a small sum on the internet within days, payment only by bank, and an audit by independent accountants. **State funding** is often suggested as a cure. Without limits on private money it would merely be an addition. With them it could help new and small parties. In countries such as Germany it is tied to the votes received and to the amounts that a party collects itself.",
+    "The second field is **crime**. The Law Commission recommended in 2014 that persons be disqualified as soon as a court has framed charges for an offence punishable with five years or more, with the safeguard that charges framed within a year before the election do not count. Opponents point to the ease with which false cases can be brought against political rivals. The Supreme Court ordered in 2015 and 2017 that trials of legislators be concluded within a year and that special courts be established. The number of pending cases has nevertheless remained in the thousands.",
+    "The third is the **voting system**. Under the rule of the simple majority a party can obtain an absolute majority of seats with less than two fifths of the votes. In 2014 the Bharatiya Janata Party won 282 seats with thirty-one per cent, and in the same election the Bahujan Samaj Party won none with more than four. The system produces clear results and gives every place its own member. Proportional representation would be more just to small parties and would probably make coalitions permanent. The Law Commission suggested in 1999 a mixture, in which a quarter of the seats would be added and filled from party lists.",
+    "The fourth and at present most discussed question is that of **simultaneous elections**. From 1951 to 1967 the Lok Sabha and the Assemblies were elected together. The cycle was broken when Assemblies were dissolved prematurely in 1968 and 1969 and the Lok Sabha in 1970. Today elections take place somewhere every year. The committee under former President **Ram Nath Kovind** recommended in March 2024 a return in two steps, first for the Lok Sabha and the Assemblies, then within a hundred days for local bodies. The **129th Amendment Bill**, introduced in December 2024, contains the first step. A new Article 82A would let the terms of all Assemblies elected after an appointed date end together with that of the Lok Sabha. If a house were dissolved early, the new one would be elected only for the **remainder** of the term. The Bill is before a **Joint Committee**, whose time has been extended several times. Consultations in the States were still planned for January 2027.",
+    "**In favour** it is said that the country would save money and the time of security forces, teachers and officials, that the Model Code would no longer interrupt development, and that governments could think for five years instead of for five months. **Against** it one hears that State issues would disappear behind national ones, a concern supported by a study which found a high probability that people vote for the same party when both elections are held on the same day. A government elected for the remaining eighteen months would hardly be able to do anything, and voters would have to vote more often and not less. Frequent elections also make governments listen. And a State whose Assembly falls would lose the right to a full term for the sake of a national calendar, which touches the federal structure. A compromise mentioned by the Law Commission is to hold elections in two blocks in the middle and at the end of the term of the Lok Sabha.",
+    "**Technology** opens a fifth field. In 2024 deceased leaders spoke in videos produced by artificial intelligence, and voices were cloned in many languages, sometimes for translation and sometimes for deception. The Commission asked in an advisory of October 2025 that such material be labelled. The larger question is who sees which message. Advertisements on social networks can promise one thing to one group and the opposite to another without anybody noticing. A public archive of all political advertisements with their sponsors would be a simple remedy.",
+    "A sixth concerns the **umpire**. The law of 2023 on the appointment of Election Commissioners has given the government two of three seats in the selection committee. In September 2026 two judges of the Supreme Court differed on whether the challenge should be decided by a larger bench, and the matter went to the Chief Justice. No reform will be trusted if the body that applies it is not.",
+    "In which order should one proceed? Not everything needs an amendment of the Constitution. Transparent accounts, quick trials and an archive of advertisements require ordinary laws or merely rules. They would harm no honest party. The great redesign of the calendar, by contrast, changes the relationship between voter, State and Union, and should only be made with the broad agreement of the States. **Reforms that make it easier for citizens to judge should come before those that make it easier for governments to govern.** An election is an inconvenience to those who hold power. That is its purpose."
+   ],
+   "src": "Earlier checked notes on the committees; reports on the Joint Committee on the 129th Amendment Bill, 2026"
+  }
+ ],
+ "qa": [
+  {
+   "q": "(a) Discuss the case for and against simultaneous elections. (b) Which other electoral reforms deserve priority?",
+   "marks": 15,
+   "words": 250,
+   "intro": "The Lok Sabha and Assemblies voted together from 1951 to 1967. The 129th Amendment Bill of 2024 seeks to restore a common cycle, while older reforms on money and crime remain pending.",
+   "parts": [
+    {
+     "h": "(a) Simultaneous elections",
+     "points": [
+      {
+       "b": "Lower cost",
+       "t": "One large exercise could save repeated spending on staff, transport and security."
+      },
+      {
+       "b": "Governance time",
+       "t": "The Model Code would interrupt new schemes less often."
+      },
+      {
+       "b": "Free staff",
+       "t": "Teachers and police would spend less time on election duty."
+      },
+      {
+       "b": "Kovind plan",
+       "t": "The committee of March 2024 proposed two steps, with local bodies voting within a hundred days."
+      },
+      {
+       "b": "Local issues at risk",
+       "t": "State questions may be lost behind national leaders and themes."
+      },
+      {
+       "b": "Unexpired term",
+       "t": "A House elected in mid-term would serve only the remaining period, which weakens the vote."
+      },
+      {
+       "b": "Federal concern",
+       "t": "A State's political calendar would depend on that of the Union."
+      },
+      {
+       "b": "Fewer checks",
+       "t": "Regular elections make governments listen, and a single date reduces this pressure."
+      },
+      {
+       "b": "Middle path",
+       "t": "The Law Commission and a parliamentary committee have considered two groups of elections in five years."
+      }
+     ]
+    },
+    {
+     "h": "(b) Other priorities",
+     "points": [
+      {
+       "b": "Party spending",
+       "t": "A ceiling on parties would give meaning to the limit on candidates."
+      },
+      {
+       "b": "Donor disclosure",
+       "t": "All donations above a small sum should be online within days, following the bonds judgment of 2024."
+      },
+      {
+       "b": "Quick trials",
+       "t": "Cases against legislators should end within a year of framing charges."
+      },
+      {
+       "b": "Selection of commissioners",
+       "t": "A broad panel would raise trust in the umpire, as Anoop Baranwal argued in 2023."
+      },
+      {
+       "b": "Clean rolls with care",
+       "t": "The judgment of May 2026 upheld intensive revision but required notice, reasons and appeal."
+      },
+      {
+       "b": "Synthetic media",
+       "t": "The advisory of October 2025 asks for labels on content made by artificial intelligence."
+      },
+      {
+       "b": "Election petitions",
+       "t": "They should be decided within six months and not after the term is over."
+      },
+      {
+       "b": "Inner-party polls",
+       "t": "Supervised internal elections would widen the choice of candidates."
+      },
+      {
+       "b": "State funding",
+       "t": "Support in kind, as Indrajit Gupta proposed in 1998, should come only with open accounts."
+      }
+     ]
+    }
+   ],
+   "close": "A common calendar changes the federal balance and needs wide agreement. Reforms that open up money, speed up trials and strengthen the umpire can begin at once.",
+   "plus": [
+    {
+     "b": "Status",
+     "t": "The Joint Committee on the 129th Amendment Bill planned State consultations for January 2027."
+    },
+    {
+     "b": "Data",
+     "t": "In 2014 one party won 282 seats with about 31 per cent of the votes."
+    },
+    {
+     "b": "Committee",
+     "t": "Vohra Committee (1993) described a nexus of criminals, politicians and officials."
+    },
+    {
+     "b": "Report",
+     "t": "The 170th report of the Law Commission suggested adding seats from party lists."
+    }
+   ]
+  }
+ ]
 }

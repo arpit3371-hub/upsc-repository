@@ -1008,13 +1008,101 @@
   ]
  },
  {
+  "id": "psir-comparative-politics",
+  "opt": "psir",
+  "topic": "p2a1",
+  "gs": "Paper II",
+  "subject": "Comparative politics",
+  "title": "Comparative politics: nature, approaches and limits",
+  "summary": "How the field grew, its main approaches, political economy and political sociology, and the limits of comparison.",
+  "concepts": [
+   "Nature and evolution of comparative politics",
+   "Major approaches: traditional, systems and structural-functional",
+   "The political economy approach",
+   "Political sociology, State and new institutionalism",
+   "Limitations of the comparative method"
+  ]
+ },
+ {
+  "id": "psir-state-comparative",
+  "opt": "psir",
+  "topic": "p2a2",
+  "gs": "Paper II",
+  "subject": "Comparative politics",
+  "title": "The State in comparative perspective",
+  "summary": "The State in capitalist, socialist and developing societies, and the developmental State.",
+  "concepts": [
+   "The State in advanced capitalist societies",
+   "The State in socialist economies and after",
+   "The post-colonial State in developing societies",
+   "The developmental State: East Asia and its lessons"
+  ]
+ },
+ {
+  "id": "psir-representation-participation",
+  "opt": "psir",
+  "topic": "p2a3",
+  "gs": "Paper II",
+  "subject": "Comparative politics",
+  "title": "Politics of representation and participation",
+  "summary": "Parties, pressure groups and social movements in advanced and developing societies, and the crisis of representation.",
+  "concepts": [
+   "Political parties: types and theories",
+   "Pressure groups: pluralism, corporatism and the problem of power",
+   "Social movements: from class to identity and back",
+   "Participation, representation and the crisis of democracy"
+  ]
+ },
+ {
+  "id": "psir-globalisation",
+  "opt": "psir",
+  "topic": "p2a4",
+  "gs": "Paper II",
+  "subject": "Comparative politics",
+  "title": "Globalisation and its responses",
+  "summary": "Meanings of globalisation, responses of rich and developing countries, and the changing nation-State.",
+  "concepts": [
+   "What is globalisation? Meanings and debates",
+   "Responses from developed societies: from promoters to doubters",
+   "Responses from developing societies",
+   "Globalisation and the nation-State"
+  ]
+ },
+ {
   "id": "psir-ir-approaches",
   "opt": "psir",
   "topic": "p2a5",
   "gs": "Paper II",
   "subject": "International relations",
   "title": "Approaches to international relations",
-  "summary": "Idealist, Realist, Marxist, Functionalist and Systems theory, with newer approaches and a common test case."
+  "summary": "Idealist, Realist, Marxist, Functionalist and Systems theory, with newer approaches and a common test case.",
+  "concepts": [
+   "Idealism and the liberal tradition",
+   "Classical realism: Thucydides to Morgenthau",
+   "Neorealism and after: Waltz, Mearsheimer and neoclassical realism",
+   "The Marxist approach: imperialism, dependency, world-system and Gramsci",
+   "Functionalism, neofunctionalism and regional integration",
+   "Systems theory: Kaplan and the science of world politics",
+   "Newer voices: constructivism, English School, feminism and the Global South"
+  ]
+ },
+ {
+  "id": "psir-ir-key-concepts",
+  "opt": "psir",
+  "topic": "p2a6",
+  "gs": "Paper II",
+  "subject": "International relations",
+  "title": "Key concepts in international relations",
+  "summary": "National interest, security, power, balance of power, deterrence, transnational actors, collective security and the world economy.",
+  "concepts": [
+   "National interest",
+   "Security: from the State to the human being",
+   "Power: hard, soft, smart and structural",
+   "Balance of power",
+   "Deterrence and nuclear weapons",
+   "Transnational actors and collective security",
+   "The capitalist world economy and hegemony"
+  ]
  },
  {
   "id": "psir-nuclear-question",

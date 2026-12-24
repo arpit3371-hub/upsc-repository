@@ -102,7 +102,7 @@
   "gs": "GS1",
   "subject": "Indian society",
   "title": "Indian society: features, women, population, poverty, cities",
-  "summary": "Salient features, diversity, women, population, poverty and urbanisation in six detailed chapters.",
+  "summary": "Features of Indian society, diversity, women, population, poverty and cities, in full chapters.",
   "concepts": [
    "Salient features of Indian society",
    "Diversity of India and unity in diversity",
@@ -110,7 +110,8 @@
    "Population and associated issues",
    "Poverty and developmental issues",
    "Urbanisation, its problems and remedies"
-  ]
+  ],
+  "qa": 3
  },
  {
   "id": "globalisation-social-issues",
@@ -122,14 +123,15 @@
   "gs": "GS1",
   "subject": "Indian society",
   "title": "Globalisation, empowerment, communalism, regionalism, secularism",
-  "summary": "Effects of globalisation and the four social issues of the syllabus in five detailed chapters.",
+  "summary": "Globalisation, empowerment, communalism, regionalism and secularism, in full chapters.",
   "concepts": [
    "Effects of globalisation on Indian society",
    "Social empowerment of weaker sections",
    "Communalism",
    "Regionalism",
    "Secularism in Indian society"
-  ]
+  ],
+  "qa": 2
  },
  {
   "id": "plates-and-monsoon",
@@ -137,14 +139,15 @@
   "gs": "GS1",
   "subject": "Physical geography",
   "title": "Physical geography of the world and the Indian monsoon",
-  "summary": "Earth's interior, plate tectonics, landforms, atmosphere, monsoon and oceans in five detailed chapters.",
+  "summary": "The earth's interior and plates, landforms, atmosphere, the monsoon and the oceans, in full chapters.",
   "concepts": [
    "The earth's interior and plate tectonics",
    "Landforms and geomorphic processes",
    "Atmosphere, winds and climates of the world",
    "The Indian monsoon and climate of India",
    "Oceans: relief, currents, tides and corals"
-  ]
+  ],
+  "qa": 2
  },
  {
   "id": "resources-and-industry",
@@ -155,13 +158,14 @@
   "gs": "GS1",
   "subject": "Resources and industry",
   "title": "Resources and location of industries",
-  "summary": "World minerals and energy, natural resources of India, factors and theory of location, and sectors.",
+  "summary": "World and Indian resources, and why industries stand where they do, in full chapters.",
   "concepts": [
    "Mineral and energy resources of the world",
    "Natural resources of India: minerals, energy, water, soil and forest",
    "Factors of industrial location",
    "Location of industries in the world and India: primary, secondary and tertiary"
-  ]
+  ],
+  "qa": 2
  },
  {
   "id": "geophysical-phenomena",
@@ -172,13 +176,14 @@
   "gs": "GS1",
   "subject": "Physical geography",
   "title": "Earthquakes, volcanoes, cyclones and changing features",
-  "summary": "Earthquakes and tsunamis, volcanoes, cyclones, floods and landslides, and changes in ice, water, flora and fauna.",
+  "summary": "Earthquakes, tsunamis, volcanoes, cyclones, floods, landslides and changing ice, water and life, in full chapters.",
   "concepts": [
    "Earthquakes and tsunamis",
    "Volcanoes",
    "Cyclones, storms, floods and landslides",
    "Changes in critical features: water bodies, ice caps, flora and fauna"
-  ]
+  ],
+  "qa": 2
  },
  {
   "id": "polity-background",

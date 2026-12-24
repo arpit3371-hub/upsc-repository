@@ -1186,12 +1186,123 @@
   ]
  },
  {
+  "id": "psir-indian-foreign-policy",
+  "opt": "psir",
+  "topic": "p2b1",
+  "gs": "Paper II",
+  "subject": "India and the world",
+  "title": "Indian foreign policy",
+  "summary": "Determinants, institutions of policy-making, and continuity and change from Nehru to the present.",
+  "concepts": [
+   "Determinants of Indian foreign policy",
+   "Institutions of policy-making",
+   "Phases of policy: from Nehru to Indira Gandhi and Rajiv Gandhi",
+   "Change after 1991: from non-alignment to multi-alignment"
+  ]
+ },
+ {
+  "id": "psir-india-nam",
+  "opt": "psir",
+  "topic": "p2b2",
+  "gs": "Paper II",
+  "subject": "India and the world",
+  "title": "India and the Non-Aligned Movement",
+  "summary": "India as architect, the phases of its role, and its position today.",
+  "concepts": [
+   "India as architect: ideas and early role, 1946-1961",
+   "Phases from 1962 to 1991: trials and leadership",
+   "India and NAM after the Cold War: current role"
+  ]
+ },
+ {
+  "id": "psir-india-south-asia",
+  "opt": "psir",
+  "topic": "p2b3",
+  "gs": "Paper II",
+  "subject": "India and the world",
+  "title": "India and South Asia",
+  "summary": "Neighbourhood policy, SAARC and SAFTA, Look East and Act East, and the obstacles: rivers, borders, migration and ethnic conflict.",
+  "concepts": [
+   "India and its neighbours: the regional policy",
+   "SAARC and South Asia as a free trade area",
+   "From Look East to Act East",
+   "Impediments I: river water disputes",
+   "Impediments II: borders, migration, ethnic conflict and insurgency"
+  ]
+ },
+ {
+  "id": "psir-india-global-south",
+  "opt": "psir",
+  "topic": "p2b4",
+  "gs": "Paper II",
+  "subject": "India and the world",
+  "title": "India and the Global South",
+  "summary": "Relations with Africa and Latin America, the demand for a new economic order, and WTO negotiations.",
+  "concepts": [
+   "India and Africa",
+   "India and Latin America",
+   "Leadership in the demand for NIEO",
+   "India in WTO negotiations"
+  ]
+ },
+ {
+  "id": "psir-india-powers",
+  "opt": "psir",
+  "topic": "p2b5",
+  "gs": "Paper II",
+  "subject": "India and the world",
+  "title": "India and the global centres of power",
+  "summary": "Relations with the United States, China, Russia, Japan and the European Union.",
+  "concepts": [
+   "India and the United States",
+   "India and China",
+   "India and Russia",
+   "India and Japan",
+   "India and the European Union"
+  ]
+ },
+ {
+  "id": "psir-india-un",
+  "opt": "psir",
+  "topic": "p2b6",
+  "gs": "Paper II",
+  "subject": "India and the world",
+  "title": "India and the UN system",
+  "summary": "India's contribution to the UN, its role in peacekeeping and the claim to a permanent seat.",
+  "concepts": [
+   "India and the United Nations: ideas and record",
+   "India in UN peacekeeping",
+   "India's claim to a permanent seat in the Security Council"
+  ]
+ },
+ {
   "id": "psir-nuclear-question",
   "opt": "psir",
   "topic": "p2b7",
   "gs": "Paper II",
   "subject": "India and the world",
   "title": "India and the nuclear question",
-  "summary": "From disarmament advocate to responsible nuclear power: phases, doctrine, debates and recent change."
+  "summary": "From disarmament advocate to responsible nuclear power: phases, doctrine, debates and recent change.",
+  "concepts": [
+   "From Bhabha to Pokhran I: the making of an option, 1944-1974",
+   "The road to 1998 and the debate after the tests",
+   "Doctrine, no first use and deterrence today",
+   "Civil nuclear cooperation, NSG and the question of disarmament"
+  ]
+ },
+ {
+  "id": "psir-india-recent",
+  "opt": "psir",
+  "topic": "p2b8",
+  "gs": "Paper II",
+  "subject": "India and the world",
+  "title": "Recent developments in Indian foreign policy",
+  "summary": "Afghanistan, Iraq and West Asia, Israel, and India's vision of a new world order.",
+  "concepts": [
+   "Afghanistan: from aid to the Taliban",
+   "Iraq and West Asia: energy, people and balance",
+   "India and Israel",
+   "India's vision of a new world order"
+  ]
  }
 ]

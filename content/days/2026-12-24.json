@@ -589,6 +589,71 @@
     "GS3",
     "GS2"
    ]
+  },
+  {
+   "id": "devolution-index",
+   "type": "report",
+   "title": "Panchayat Devolution Index 2024",
+   "meta": "Ministry of Panchayati Raj and IIPA, released February 2025",
+   "topics": [
+    "b02",
+    "b16"
+   ],
+   "gist": "Ranks States on six dimensions: framework, functions, finances, functionaries, capacity building and accountability. Karnataka came first, followed by Kerala and Tamil Nadu.",
+   "use": "Panchayati Raj, the three Fs, comparison between States.",
+   "line": "Elections gave villages a voice. Funds and staff will give them a government.",
+   "src": "Status of Devolution to Panchayats in States, 2024",
+   "link": {
+    "t": "PIB document on the ranking",
+    "u": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/feb/doc2025213501601.pdf"
+   },
+   "checked": "2026-12-24",
+   "gs": [
+    "GS2"
+   ]
+  },
+  {
+   "id": "state-laws-2025",
+   "type": "report",
+   "title": "How long State legislatures sit",
+   "meta": "PRS Annual Review of State Laws, 2025",
+   "topics": [
+    "b05"
+   ],
+   "gist": "State legislatures sat for 24 days on average in 2025, from 43 days in Odisha to seven in Nagaland. In six States with data, only 5% of Bills introduced were sent to committees.",
+   "use": "State legislatures, quality of law-making, federalism.",
+   "line": "A legislature that meets for 24 days cannot question a government that works for 365.",
+   "src": "PRS Legislative Research",
+   "link": {
+    "t": "PRS review",
+    "u": "https://prsindia.org/legislatures/states/annual-review-of-state-laws/annual-review-of-state-laws-2025"
+   },
+   "checked": "2026-12-24",
+   "gs": [
+    "GS2"
+   ]
+  },
+  {
+   "id": "tribunals-2026",
+   "type": "law",
+   "title": "Tribunals Reforms Act, 2026",
+   "meta": "Act 17 of 2026, assent on 13 August 2026",
+   "topics": [
+    "b03",
+    "b09"
+   ],
+   "gist": "Replaces the Act of 2021, whose main provisions the Supreme Court had struck down in November 2025. Sets up a National Tribunals Commission of a chairperson and four members, two judicial and two technical, covering sixteen tribunals.",
+   "use": "Independence of tribunals, separation of powers, judicial reform.",
+   "line": "A tribunal earns trust when its largest litigant does not choose its judges.",
+   "src": "Tribunals Reforms Act, 2026",
+   "link": {
+    "t": "SCC Online on the Bill",
+    "u": "https://www.scconline.com/blog/post/2026/08/11/lok-sabha-passes-tribunals-reforms-bill-2026/"
+   },
+   "checked": "2026-12-24",
+   "gs": [
+    "GS2"
+   ]
   }
  ],
  "quiz": [
@@ -743,6 +808,139 @@
     {
      "t": "The Hindu, 24 December 2026",
      "u": ""
+    }
+   ],
+   "issue": "",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "emergency-44",
+   "subject": "Polity",
+   "format": "Statements with code",
+   "q": "Which of the following statements about a Proclamation of Emergency under Article 352 is/are correct?",
+   "ask": "Select the answer using the code given below:",
+   "statements": [
+    "It can be issued only after the decision of the Union Cabinet is conveyed to the President in writing.",
+    "It must be approved by each House within one month, by a special majority.",
+    "Once approved, it continues for six months at a time unless renewed."
+   ],
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": 3,
+   "why": "All three statements are correct, and all three come from the 44th Amendment of 1978. Statement 1 answers what happened on the night of 25 June 1975, when the proclamation was signed on the advice of the Prime Minister alone and the Cabinet learned of it the next morning. Statement 2 reduced the time for approval from two months to one. It also asks for a majority of the total membership of each House and two thirds of the members present and voting. Statement 3 ended the earlier position, under which an approved emergency could run without any limit. Each renewal now needs the same special majority. Common traps: approval of President's rule under Article 356 needs only a simple majority and the time allowed there is two months. The ground of internal disturbance was replaced by armed rebellion in the same amendment. Revise also that the Lok Sabha alone can force an emergency to end, by a simple majority, and that Articles 20 and 21 stay enforceable throughout.",
+   "sources": [
+    {
+     "t": "Text of Article 352",
+     "u": "https://www.constitutionofindia.net/articles/article-352-proclamation-of-emergency/"
+    }
+   ],
+   "issue": "",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "rs-special",
+   "subject": "Polity",
+   "format": "Direct",
+   "q": "Under the Constitution, which one of the following can be done only if the Rajya Sabha first passes a resolution supported by not less than two thirds of its members present and voting?",
+   "options": [
+    "Creation of a new All India Service common to the Union and the States",
+    "Approval of a Proclamation of Emergency for a part of India",
+    "Alteration of the boundaries of a State",
+    "Formation of an Inter-State Council"
+   ],
+   "answer": 0,
+   "why": "Option (a) is correct. Article 312 allows Parliament to create a new All India Service only after the Rajya Sabha has declared by this majority that it is necessary or expedient in the national interest. The reason is federal. Officers of these services hold key posts in the States, and so the House that represents the States must agree first. A similar resolution under Article 249 lets Parliament make a law on a State List subject for a limited time. These two are the special powers of the Rajya Sabha that the Lok Sabha does not share. Option (b) is wrong because both Houses must approve an emergency. Option (c) is wrong because Article 3 needs an ordinary Bill recommended by the President and referred to the State legislature for its views. Option (d) is wrong because the President sets up the Council under Article 263. Revise the other side too: the Rajya Sabha can only delay a Money Bill for fourteen days and cannot vote on demands for grants.",
+   "sources": [
+    {
+     "t": "Text of Article 249",
+     "u": "https://www.constitutionofindia.net/articles/article-249-power-of-parliament-to-legislate-with-respect-to-a-matter-in-the-state-list-in-the-national-interest/"
+    }
+   ],
+   "issue": "",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "gst-council-vote",
+   "subject": "Economy",
+   "format": "Not correct",
+   "q": "Which of the following statements about the Goods and Services Tax Council is/are not correct?",
+   "ask": "Select the answer using the code given below:",
+   "statements": [
+    "The vote of the Union Government carries one third of the total weight of the votes cast.",
+    "A decision needs a majority of not less than three fourths of the weighted votes of members present and voting.",
+    "According to the Supreme Court, its recommendations bind Parliament and the State legislatures."
+   ],
+   "options": [
+    "1 only",
+    "2 only",
+    "3 only",
+    "1 and 3 only"
+   ],
+   "answer": 2,
+   "why": "Only statement 3 is not correct, so the answer is (c). In Union of India v. Mohit Minerals, decided in May 2022, the Supreme Court held that the recommendations of the Council have persuasive value and do not bind the legislatures. Article 246A gives Parliament and the States power over this tax at the same time, and a binding rule would disturb that balance. Statement 1 is correct. Article 279A gives the Union one third of the weight, while the votes of all the States together carry two thirds. Statement 2 is also correct, since three fourths of the weighted votes are needed. Put the two figures together and the design becomes clear. The Union cannot carry a proposal without wide support from the States, and the States cannot carry one without the Union. Both sides are therefore pushed towards agreement. The Union Finance Minister chairs the Council. Half of the total members form the quorum. Alcohol for human consumption remains outside this tax by the Constitution itself.",
+   "sources": [
+    {
+     "t": "Text of Article 279A",
+     "u": "https://www.constitutionofindia.net/articles/article-279a-goods-and-services-tax-council/"
+    }
+   ],
+   "issue": "",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "fc16-formula",
+   "subject": "Economy",
+   "format": "Statements with code",
+   "q": "Which of the following statements about the Sixteenth Finance Commission is/are correct?",
+   "ask": "Select the answer using the code given below:",
+   "statements": [
+    "It raised the share of the States in the divisible pool above 41 per cent.",
+    "It gave weight to the contribution of a State to the gross domestic product.",
+    "It continued revenue deficit grants for selected States."
+   ],
+   "options": [
+    "1 and 2 only",
+    "2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": 1,
+   "why": "Only statement 2 is correct. The Commission, chaired by Arvind Panagariya, covers the years 2026 to 2031. It introduced contribution to the gross domestic product as a new criterion with a weight of 10 per cent, in place of tax and fiscal effort. Statement 1 is wrong because the share of the States stays at 41 per cent, the same as under the Fifteenth Commission. Statement 3 is wrong because the Commission ended revenue deficit grants, along with grants for particular sectors and States. Its grants of about 9.47 lakh crore rupees are meant for local bodies and disaster management. The other weights are income distance 42.5 per cent, population 17.5, demographic performance 10, area 10 and forest 10. Income distance remains the largest, and so equity still leads the formula. A frequent trap is the base. The 41 per cent applies to the divisible pool, which leaves out cesses, surcharges and the cost of collection. The share of gross tax revenue is therefore lower.",
+   "sources": [
+    {
+     "t": "PRS summary, Sixteenth Finance Commission",
+     "u": "https://prsindia.org/policy/report-summaries/report-of-the-16th-finance-commission-for-2026-31"
+    }
+   ],
+   "issue": "",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "delim-107",
+   "subject": "Polity",
+   "format": "Conclusion",
+   "q": "Which one of the following conclusions based on the above statements is correct?",
+   "premises": [
+    "The 107th Amendment increases the Lok Sabha seats of every State by the same proportion at the first delimitation.",
+    "The share of each State remains linked to the Census of 1971 until 2051.",
+    "Constituencies inside a State will be redrawn on the latest published census figures."
+   ],
+   "options": [
+    "States with faster population growth since 1971 will gain a larger share of Lok Sabha seats.",
+    "The number of seats of the southern States will remain unchanged.",
+    "The relative weight of the States stays the same, while voters inside a State are spread more evenly among seats.",
+    "Delimitation will not affect constituency boundaries before 2051."
+   ],
+   "answer": 2,
+   "why": "Option (c) follows from the three statements taken together. If every State gains seats in the same proportion, its share of the House does not change. If the lines inside each State are drawn again on newer census figures, constituencies there become more equal in population. Option (a) goes against the second statement, because growth in population after 1971 brings no larger share before 2051. Option (b) confuses share with number. The southern States keep the same share, but their number of seats rises by one half like that of all others. Option (d) is wrong because the boundaries will be redrawn at the first delimitation. The ceiling of the Lok Sabha goes up to 850, with 815 from the States and 35 from the Union Territories. One third of the seats will be reserved for women once this delimitation takes effect. The Commission's orders have the force of law and cannot be questioned in court. The dates of commencement were still to be notified when this was written.",
+   "sources": [
+    {
+     "t": "PIB questions and answers on delimitation and women's reservation",
+     "u": "https://www.pib.gov.in/FaqDetails.aspx?NoteId=161090&ModuleId=4&reg=3&lang=1"
     }
    ],
    "issue": "",
@@ -1066,6 +1264,215 @@
     }
    ],
    "issue": "child-online",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "defection-15",
+   "paper": "GS2",
+   "topic": "Parliament and State legislatures",
+   "marks": 15,
+   "words": 250,
+   "q": "(a) How far has the anti-defection law achieved its purpose? (b) Suggest reforms that would check the sale of votes without silencing honest dissent.",
+   "case": null,
+   "approach": [
+    "Open with the year and the reason for the law.",
+    "In part (a) give credit first, then show the gaps with cases.",
+    "In part (b) name the committee behind each reform.",
+    "Close on the balance between stability and conscience."
+   ],
+   "intro": "The Tenth Schedule was added by the 52nd Amendment in 1985, after nearly two decades in which legislators changed parties for office and money. It brought stability, but it also moved power from the member to the party leader and the Speaker.",
+   "parts": [
+    {
+     "h": "(a) What the law has and has not achieved",
+     "points": [
+      {
+       "b": "End of easy defection",
+       "t": "Between 1967 and 1971 there were about two thousand cases of defection in the legislatures. Individual floor-crossing of that kind has now become rare."
+      },
+      {
+       "b": "Stable governments",
+       "t": "Coalitions between 1999 and 2014 could complete full terms, because small groups of members could no longer be bought away one by one."
+      },
+      {
+       "b": "Closing of the split route",
+       "t": "The 91st Amendment of 2003 removed the protection for a split by one third of a party and barred disqualified members from ministerial office."
+      },
+      {
+       "b": "Upheld by the Court",
+       "t": "In Kihoto Hollohan (1992) the Supreme Court accepted the law by three to two and made the decision of the Speaker open to judicial review."
+      },
+      {
+       "b": "Mass defection remains",
+       "t": "Two thirds of the members can still claim protection as a merger. The law therefore punishes a single member and spares a large group."
+      },
+      {
+       "b": "The resignation route",
+       "t": "In Karnataka in 2019 and Madhya Pradesh in 2020 members resigned, brought down the government and later contested on the ticket of the other party."
+      },
+      {
+       "b": "Partisan delay",
+       "t": "The Speaker belongs to a party. In the Manipur case of Keisham Meghachandra (2020) the Court had to say that petitions should be decided within three months."
+      },
+      {
+       "b": "Loss of dissent",
+       "t": "A member must obey the whip even on an ordinary Bill. Debate loses its value when every vote is known in advance."
+      },
+      {
+       "b": "Whip confusion",
+       "t": "During the Maharashtra crisis rival groups issued rival whips. Subhash Desai (2023) held that the political party, and not the legislature party, appoints the whip."
+      }
+     ]
+    },
+    {
+     "h": "(b) Reforms that protect both stability and dissent",
+     "points": [
+      {
+       "b": "Limit the whip",
+       "t": "As the Dinesh Goswami Committee advised in 1990, disqualification should follow only votes on confidence or no-confidence."
+      },
+      {
+       "b": "Neutral authority",
+       "t": "The decision should go to the President or Governor on the binding advice of the Election Commission, as in other cases of disqualification."
+      },
+      {
+       "b": "Or a tribunal",
+       "t": "The Supreme Court suggested in 2020 that Parliament consider a permanent tribunal headed by a retired judge in place of the Speaker."
+      },
+      {
+       "b": "Fixed time limit",
+       "t": "A period of three months should be written into the Schedule itself, so that a case cannot outlive the term of the House."
+      },
+      {
+       "b": "End the merger clause",
+       "t": "The Law Commission recommended in 1999 that the exception for mergers be deleted, because it rewards defection in bulk."
+      },
+      {
+       "b": "Fresh mandate",
+       "t": "The National Commission to Review the Working of the Constitution (2002) wanted every defector to resign and face the voters again."
+      },
+      {
+       "b": "Bar on office",
+       "t": "A member who defects or resigns to topple a government should hold no paid public office for the rest of that term."
+      },
+      {
+       "b": "Open whips",
+       "t": "Whips should be published with reasons, so that voters can see what their member was ordered to do and by whom."
+      },
+      {
+       "b": "Democracy inside parties",
+       "t": "Regular internal elections and free discussion before a vote would reduce the anger that ends in defection."
+      }
+     ]
+    }
+   ],
+   "close": "The law was written against the seller of votes and should not strike the thinking member as well. A narrow whip, a neutral judge and a quick decision would serve both stability and conscience.",
+   "sources": [
+    {
+     "t": "Kihoto Hollohan judgment, Casemine",
+     "u": "https://www.casemine.com/judgement/in/5609ac6ae4b014971140ecdf"
+    },
+    {
+     "t": "Text of Article 102",
+     "u": "https://www.constitutionofindia.net/articles/article-102-disqualifications-for-membership/"
+    }
+   ],
+   "issue": "",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "fc16-10",
+   "paper": "GS3",
+   "topic": "Government budgeting",
+   "marks": 10,
+   "words": 150,
+   "q": "(a) How has the Sixteenth Finance Commission tried to balance equity with efficiency? (b) What concerns remain about the fiscal position of the States?",
+   "case": null,
+   "approach": [
+    "Name the Article, the chair and the period.",
+    "Use the weights as evidence in part (a).",
+    "In part (b) cover both the Union's and the States' share of the problem."
+   ],
+   "intro": "A Finance Commission under Article 280 has to divide central taxes between governments whose needs and capacities differ widely. The Sixteenth, chaired by Arvind Panagariya, covers the years 2026 to 2031.",
+   "parts": [
+    {
+     "h": "(a) Equity and efficiency in the award",
+     "points": [
+      {
+       "b": "Stable share",
+       "t": "The States continue to receive 41 per cent of the divisible pool, the figure set by the Fifteenth Commission, which gives them certainty."
+      },
+      {
+       "b": "Income distance leads",
+       "t": "With a weight of 42.5 per cent, the gap from the average of the three richest large States remains the main criterion, and poorer States gain from it."
+      },
+      {
+       "b": "Population",
+       "t": "The weight of the population of 2011 rises from 15 to 17.5 per cent, which reflects the number of people who need services today."
+      },
+      {
+       "b": "Reward for growth",
+       "t": "Contribution to the gross domestic product enters the formula with 10 per cent, an answer to the complaint of the stronger States."
+      },
+      {
+       "b": "Softened by a square root",
+       "t": "The square root of each State output is used, so that very large economies do not take the whole benefit of the new criterion."
+      },
+      {
+       "b": "Population control respected",
+       "t": "Demographic performance keeps 10 per cent and is now measured by growth between 1971 and 2011, which helps States that slowed growth early."
+      },
+      {
+       "b": "Green effort",
+       "t": "Forest cover has 10 per cent, and both its size and its increase between 2015 and 2023 are counted."
+      }
+     ]
+    },
+    {
+     "h": "(b) Concerns that remain",
+     "points": [
+      {
+       "b": "Cesses and surcharges",
+       "t": "These stay outside the divisible pool, so the States receive less than 41 per cent of the gross tax revenue of the Union."
+      },
+      {
+       "b": "End of deficit grants",
+       "t": "Revenue deficit grants have stopped. Hill and small States with few taxes of their own will have to adjust quickly."
+      },
+      {
+       "b": "Tied money",
+       "t": "Half of the basic grant to local bodies is tied to sanitation and water, which limits local choice."
+      },
+      {
+       "b": "Conditions at the entry",
+       "t": "Local grants depend on elected bodies, published accounts and a State Finance Commission formed on time. Weak States may lose money meant for citizens."
+      },
+      {
+       "b": "Less freedom to tax",
+       "t": "Since 2017 most indirect tax rates are settled in the GST Council, and a State cannot change them alone in a crisis."
+      },
+      {
+       "b": "Borrowing limits",
+       "t": "The Union counts some loans of State companies against the ceiling. The suit of Kerala on Article 293 was referred to a Constitution Bench in 2024."
+      },
+      {
+       "b": "Spending habits at home",
+       "t": "Unpaid power subsidies, cash promises and rising pensions leave many States with little for roads, schools and health."
+      }
+     ]
+    }
+   ],
+   "close": "A fair award is only the first step. Limits on cesses, honest accounts in the States and a timely share for local bodies would carry the benefit to the citizen.",
+   "sources": [
+    {
+     "t": "PRS summary, Sixteenth Finance Commission",
+     "u": "https://prsindia.org/policy/report-summaries/report-of-the-16th-finance-commission-for-2026-31"
+    },
+    {
+     "t": "Text of Article 279A",
+     "u": "https://www.constitutionofindia.net/articles/article-279a-goods-and-services-tax-council/"
+    }
+   ],
+   "issue": "",
    "date": "2026-12-24"
   }
  ],

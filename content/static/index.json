@@ -294,7 +294,12 @@
   "gs": "GS2",
   "subject": "Polity",
   "title": "Federalism and Centre-State relations",
-  "summary": "Legislative and administrative relations, commissions, inter-State disputes and today's points of tension."
+  "summary": "The nature of Indian federalism, Union and State relations, and relations between States, in three full chapters.",
+  "concepts": [
+   "The nature of Indian federalism",
+   "Legislative and administrative relations between the Union and the States",
+   "Inter-State relations, reform commissions and present tensions"
+  ]
  },
  {
   "id": "polity-fiscal-federalism",
@@ -302,7 +307,11 @@
   "gs": "GS2",
   "subject": "Polity",
   "title": "Fiscal federalism: taxes, grants, GST and the Finance Commission",
-  "summary": "Who taxes, who spends and how the money is shared."
+  "summary": "Division of revenue, the Finance Commission, GST and present strains, in full chapters.",
+  "concepts": [
+   "Division of revenue and the Finance Commission",
+   "GST and the present strains of fiscal federalism"
+  ]
  },
  {
   "id": "polity-emergency",
@@ -310,7 +319,11 @@
   "gs": "GS2",
   "subject": "Polity",
   "title": "Emergency provisions",
-  "summary": "National emergency, President's Rule and financial emergency, with the lessons of 1975 and Bommai."
+  "summary": "National emergency, President's rule and financial emergency, with the history of their use, in full chapters.",
+  "concepts": [
+   "National emergency under Article 352",
+   "President's rule and financial emergency: Articles 355 to 360"
+  ]
  },
  {
   "id": "polity-special-provisions",
@@ -318,7 +331,11 @@
   "gs": "GS2",
   "subject": "Polity",
   "title": "Union Territories, scheduled areas and special provisions for States",
-  "summary": "Asymmetric federalism: Articles 239 to 241, 371 to 371J and the Fifth and Sixth Schedules."
+  "summary": "Union Territories, Delhi, Jammu and Kashmir, Articles 371 to 371J and the tribal Schedules, in full chapters.",
+  "concepts": [
+   "Union Territories, Delhi and Jammu and Kashmir",
+   "Articles 371 to 371J, the Fifth and the Sixth Schedule"
+  ]
  },
  {
   "id": "polity-local-government",
@@ -326,7 +343,11 @@
   "gs": "GS2",
   "subject": "Polity",
   "title": "Panchayats, municipalities and co-operatives",
-  "summary": "The 73rd, 74th and 97th Amendments: structure, money, performance and reform."
+  "summary": "Panchayats, municipalities and cooperatives: evolution, law and performance, in full chapters.",
+  "concepts": [
+   "Panchayati Raj: evolution, constitutional scheme and performance",
+   "Urban local government and cooperatives"
+  ]
  },
  {
   "id": "polity-separation-review",
@@ -334,7 +355,11 @@
   "gs": "GS2",
   "subject": "Polity",
   "title": "Separation of powers, judicial review and public interest litigation",
-  "summary": "How the three organs check one another and when activism becomes overreach."
+  "summary": "Separation of powers, judicial review, public interest litigation and activism, in full chapters.",
+  "concepts": [
+   "Separation of powers and judicial review",
+   "Public interest litigation, judicial activism and overreach"
+  ]
  },
  {
   "id": "polity-tribunals-adr",
@@ -342,7 +367,11 @@
   "gs": "GS2",
   "subject": "Polity",
   "title": "Tribunals and alternative ways to settle disputes",
-  "summary": "Administrative justice, the 2026 Tribunals Act, Lok Adalats, arbitration, mediation and Gram Nyayalayas."
+  "summary": "Tribunals and their independence, legal aid, Lok Adalats and mediation, in full chapters.",
+  "concepts": [
+   "Tribunals in India",
+   "Alternative dispute resolution, legal aid and Lok Adalats"
+  ]
  },
  {
   "id": "polity-parliament",
@@ -350,7 +379,11 @@
   "gs": "GS2",
   "subject": "Polity",
   "title": "Parliament I: composition, members and presiding officers",
-  "summary": "Lok Sabha, Rajya Sabha, seats after the 107th Amendment, qualifications, Speaker and Chairman."
+  "summary": "Composition of the two Houses, elections, presiding officers and the Rajya Sabha, in full chapters.",
+  "concepts": [
+   "Composition of Parliament and election of members",
+   "Presiding officers and the place of the Rajya Sabha"
+  ]
  },
  {
   "id": "polity-parliament-work",
@@ -358,7 +391,11 @@
   "gs": "GS2",
   "subject": "Polity",
   "title": "Parliament II: sessions, law-making, budget and committees",
-  "summary": "How a Bill becomes law, how money is controlled and why scrutiny is falling."
+  "summary": "Sessions, devices, law-making, financial control and committees, in full chapters.",
+  "concepts": [
+   "Sessions, devices and the making of laws",
+   "Financial control, committees and the decline of Parliament"
+  ]
  },
  {
   "id": "polity-privileges-defection",
@@ -366,7 +403,11 @@
   "gs": "GS2",
   "subject": "Polity",
   "title": "Parliamentary privileges and the anti-defection law",
-  "summary": "Articles 105 and 194, the Tenth Schedule and the need for reform."
+  "summary": "Parliamentary privileges and the anti-defection law, with the leading cases, in full chapters.",
+  "concepts": [
+   "Parliamentary privileges",
+   "The anti-defection law"
+  ]
  },
  {
   "id": "polity-state-legislature",
@@ -374,7 +415,10 @@
   "gs": "GS2",
   "subject": "Polity",
   "title": "State legislatures",
-  "summary": "Assembly and Council, differences from Parliament and why States legislate so little."
+  "summary": "Composition, powers and working of State legislatures, assent to Bills and second chambers, in a full chapter.",
+  "concepts": [
+   "The State legislature: composition, powers and working"
+  ]
  },
  {
   "id": "polity-president",

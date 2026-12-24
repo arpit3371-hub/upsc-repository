@@ -1,0 +1,182 @@
+{
+ "id": "soc-kinship",
+ "opt": "sociology",
+ "topic": "s1l32",
+ "gs": "Paper I",
+ "subject": "Society and institutions",
+ "title": "Systems of kinship",
+ "summary": "Family, household, marriage, descent, patriarchy and new trends.",
+ "intro": "Kinship turns birth into society. This chapter explains its vocabulary, its theories and the changes that people feel at home.",
+ "sections": [
+  {
+   "h": "Key terms",
+   "paras": [
+    "Definitions are asked directly and also needed in longer answers."
+   ],
+   "table": {
+    "head": [
+     "Term",
+     "Meaning",
+     "Example"
+    ],
+    "rows": [
+     [
+      "Household",
+      "Shared roof and hearth",
+      "Students in a flat"
+     ],
+     [
+      "Family",
+      "Bond of kinship",
+      "Migrant and wife in two places"
+     ],
+     [
+      "Patrilineal",
+      "Descent through men",
+      "Most of north India"
+     ],
+     [
+      "Matrilineal",
+      "Descent through women",
+      "Khasi, Garo"
+     ],
+     [
+      "Exogamy",
+      "Marriage outside a group",
+      "Gotra"
+     ],
+     [
+      "Endogamy",
+      "Marriage inside a group",
+      "Caste"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Two theories of kinship",
+   "paras": [
+    "**Descent theory** starts from groups and property. **Alliance theory** of Lévi-Strauss starts from marriage as exchange."
+   ]
+  },
+  {
+   "h": "Unpaid work",
+   "paras": [
+    "In 2024 women of 15 to 59 who did housework spent **305 minutes** a day on it, men **86**."
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "h": "Family, household and marriage",
+   "q": "Distinguish between family and household. Is the family universal?",
+   "paras": [
+    "Nothing seems more natural than the family, and nothing varies more.",
+    "A **household** is a group that lives under one roof and shares a **hearth** and a budget. A **family** is a group bound by **kinship**: blood, marriage, adoption. The two may coincide or not. Students in a flat are a household and no family. A man in Dubai and his wife in Kerala are a family in two households. The **Census** counts households. Much confusion about the decline of the joint family has come from mixing them.",
+    "**Is the family universal?** **George Murdock** compared **250 societies** in **Social Structure (1949)** and answered yes. The **nuclear family** is found everywhere, alone or as a building block of larger units, since it fulfils four functions: sexual, reproductive, economic and educational. **Kathleen Gough** put the **Nayars** of Kerala against him. In former times a Nayar woman went through a ritual marriage, received several visiting partners, and lived with her brothers and children. The husband-father as a member of the household did not exist. **Melford Spiro** discussed the **kibbutz**. In the Caribbean many homes consist of a mother, her mother and children. What seems to be universal is that **someone** is publicly made responsible for a child.",
+    "**Marriage** has been defined in many ways, and each definition breaks on some case. **Gough** proposed a minimum: a relation that gives a child full birth-status rights in its society. **Edmund Leach** listed a **bundle of rights**, over sex, labour, property and children, of which not all need be present.",
+    "**Rules** tell whom one may not and whom one should marry. **Incest** taboos forbid close kin. **Exogamy** requires marriage outside a group, such as the **gotra** or in the north the village. **Endogamy** requires it inside, such as the caste. **Hypergamy** gives a daughter to a man of higher rank. **Forms** are **monogamy** and **polygamy**, the latter as **polygyny**, one man with several wives, or **polyandry**, one woman with several husbands, as among the **Khasas** of Jaunsar-Bawar and in parts of the Himalaya, where brothers shared a wife and kept the land undivided. The **levirate** marries a widow to her husband's brother.",
+    "**Views.** **Functionalists** see the family as useful for society. **Parsons** reduced it to two remaining tasks: the first **socialisation** of children and the **stabilisation** of adult personalities. **Marxists** see it as a factory of cheap labour power and obedience. **Engels** wrote that the modern family contains slavery in germ. **Feminists** opened the door of the private house and found work, power and violence. **Michèle Barrett and Mary McIntosh** called the ideal family **anti-social**, since it takes warmth away from everything outside.",
+    "**In India** the subject is close to the skin. **Iravati Karve** defined the **joint family** as a group that lives under one roof, eats food cooked at one hearth, holds property in common and takes part in common worship. **I.P. Desai** answered that jointness is not a matter of roof and hearth but of **relations and obligations**. Money sent home every month may be a stronger beam than a shared kitchen.",
+    "Family is perhaps best understood as a **promise** that is made in different languages. Who may count on whom, for what and for how long? Societies differ in the answer. None has been able to do **without the question**."
+   ],
+   "src": "Reference entries on family, household, George Murdock and marriage; Stanford Encyclopedia of Philosophy, \"Feminist Perspectives on Reproduction and the Family\""
+  },
+  {
+   "h": "Types of family, and lineage and descent",
+   "q": "Explain the principles of descent and their social consequences.",
+   "paras": [
+    "**Types of family** can be sorted by several measures. By **size**: nuclear, extended, joint. By **marriage**: monogamous, polygynous, polyandrous. By **residence** after marriage: **patrilocal** with the husband's people, **matrilocal** with the wife's, **neolocal** in a new home, **avunculocal** with the mother's brother. By **authority**: patriarchal, matriarchal, egalitarian. By the person's place: the family of **orientation**, into which one is born, and of **procreation**, which one founds.",
+    "**Kinship** goes further. It turns biology into **society**. Everyone has a mother and a father, but only some relatives count, and counting is done by rules.",
+    "**Descent** is the rule that connects a person with ancestors and gives membership in a group, name, property and duty.",
+    "**Unilineal** descent follows one line. In **patrilineal** descent it runs from father to children. Most of north India, China and the Arab world follow it. In **matrilineal** descent it runs from mother to children, as among the **Khasi and Garo** of Meghalaya and formerly the Nayars. This is not **matriarchy**. Property passes through women, but decisions are often made by the mother's **brother**. **Audrey Richards** called the resulting tension between husband and brother the **matrilineal puzzle**.",
+    "**Double** descent uses both lines for different things, as among the **Yakö** of Nigeria. **Bilateral** or cognatic descent, as in modern Europe, counts both sides equally and therefore forms no clear groups.",
+    "**Groups.** A **lineage** can name the links to its founder. A **clan** believes in a common ancestor, often mythical, and cannot trace the steps. The **gotra** resembles a clan. Several clans form a **phratry**. When a society is divided into two halves, they are called **moieties**.",
+    "**Two theories** disputed for decades. **Descent theory**, by **Radcliffe-Brown, Evans-Pritchard and Meyer Fortes**, came from Africa. In societies without a State lineages keep order. Among the **Nuer** groups that quarrel at one level unite against a common enemy at the next. **Alliance theory**, by **Claude Lévi-Strauss** in **The Elementary Structures of Kinship (1949)**, starts from marriage. The incest taboo is the step from nature to culture. It forces men to give away sisters and to receive wives, and thus creates society by **exchange**. **Gayle Rubin** answered in **1975** that women are treated here as gifts and not as givers, and asked where this **traffic in women** comes from.",
+    "**Terminology.** **Lewis Henry Morgan**, who lived among the Iroquois, discovered that the words for relatives form **systems**. **Classificatory** terms put father and father's brother together, **descriptive** ones separate them. English says uncle and does not tell which. Hindi has **chacha, mama, phupha and mausa**, because each owes something different.",
+    "**Usages.** Joking is allowed with some, such as the wife's younger sister. **Avoidance** is required with others, such as the husband's father, before whom the head is covered. Radcliffe-Brown saw in both a way to handle tension.",
+    "**David Schneider** attacked the whole field in **1984**. Anthropologists had taken the Western idea that blood is thicker than water for a law of mankind. **Janet Carsten** now speaks of **relatedness** made by feeding, living together and care.",
+    "Kinship is thus the oldest **insurance**, land register and address book of mankind in one. The State has taken over many pages of it. But when somebody falls ill at night, the first call still follows **a line drawn long ago**."
+   ],
+   "src": "Reference entries on kinship, matrilineality, patrilineality, descent theory, alliance theory and kinship terminology; Morgan, Ancient Society (Project Gutenberg)"
+  },
+  {
+   "h": "Patriarchy and the sexual division of labour",
+   "q": "Critically examine the relationship between patriarchy and the sexual division of labour.",
+   "paras": [
+    "Everywhere there are tasks for men and tasks for women. This is the **sexual division of labour**. Which tasks they are is by no means everywhere the same. Weaving is women's work in the North-East and men's work in Varanasi. What hardly changes is the **value**. What men do counts for more.",
+    "**Patriarchy** literally means rule of the father. Today it means a system of social structures and practices in which men dominate, oppress and exploit women, in the definition of **Sylvia Walby**.",
+    "**Why is it so?** **Murdock** and functionalists pointed to strength and to childbirth. **Parsons** separated the **instrumental** role of the husband from the **expressive** role of the wife. **Ann Oakley** replied in **1974** that housework is work, and that the housewife is an invention of industry. She found many societies in which women carry the heavier loads.",
+    "**Engels** gave a historical answer. With herds and fields came property. Men wished to leave it to their own sons, and descent in the female line stood in the way. **\"The overthrow of mother-right was the world historical defeat of the female sex.\"** The first class oppression, he added, coincides with that of the female sex by the male. Anthropologists reject his early matriarchy. His link between **property** and control over women remains useful.",
+    "**Marxist feminists** showed that unpaid care keeps wages low, since someone cooks and washes for the worker without pay. **Radical feminists** such as **Kate Millett and Shulamith Firestone** saw the root in men's control over women's **bodies**. **Heidi Hartmann** spoke of an unhappy marriage of Marxism and feminism and wanted two systems, capitalism **and** patriarchy. **Black and Dalit feminists** reminded them that for many women the home was a refuge from the master, and that going out to work was no liberation.",
+    "**Women uphold it too.** **Deniz Kandiyoti** described the **patriarchal bargain (1988)**. The young bride at the bottom may hope to be mother-in-law one day. She keeps the rules that oppress her because they contain her pension.",
+    "**The household as an arena.** **Amartya Sen** spoke of **cooperative conflict**: husband and wife both gain from living together and yet disagree on shares. Who has another place to go to has the better voice. **Bina Agarwal**, in **A Field of One's Own (1994)**, showed that **land** in a woman's name strengthens her more than a job. The Hindu Succession Act gave daughters equal shares in **2005**. Many sign them away for the sake of peace with their brothers.",
+    "**Double burden.** **Arlie Hochschild** named the housework that waits after paid work **The Second Shift (1989)**. In India women of working age who do housework spent **305 minutes** a day on it in **2024**, men 86. In 2019 it had been 315 for women. At this speed equality is a matter of centuries.",
+    "**The Indian form.** **Uma Chakravarti** speaks of **Brahmanical patriarchy**: caste purity depends on guarding the sexuality of women, and therefore caste and gender must be fought together. **Leela Dube** showed how girls learn from childhood to regard their father's house as a temporary one, by songs, food and ways of sitting.",
+    "Change does not come by itself with wages. It begins where men take a **broom** without calling it help. The word help still assumes that the work belongs to someone else."
+   ],
+   "src": "Engels, The Origin of the Family, 1884; reference entries on patriarchy, the sexual division of labour, Ann Oakley and The Second Shift; MoSPI Time Use Survey 2024 as reported"
+  },
+  {
+   "h": "Contemporary trends in family and marriage",
+   "q": "Discuss the contemporary changes in the institution of family. Is the family in crisis?",
+   "paras": [
+    "Every generation has announced the end of the family. It has been buried so often that one may suspect it of good health.",
+    "**The great expectation.** **William J. Goode**, in **World Revolution and Family Patterns (1963)**, foresaw that industrial society would bring the **conjugal** family everywhere: small, mobile, based on the choice of the partners, more equal. **Friedrich Engels**, **Ogburn** and Parsons had also described loss of functions. School, hospital, factory and insurance take over what the family once did.",
+    "**Historians** made corrections. **Peter Laslett** found that English households were small long **before** the factories. In India too, **A.M. Shah** showed, large joint households were never the majority. People died early, brothers divided, and the poor had nothing to share.",
+    "**Trends in the West.** Fewer and later marriages, more **divorce**, partners who live together without a paper, children born outside marriage, **single parents**, people who live alone, **reconstituted** families with your, my and our children, and **same-sex** marriage, which the Netherlands were the first to allow in **2001**.",
+    "**Interpretations.** **Anthony Giddens**, in **The Transformation of Intimacy (1992)**, speaks of the **pure relationship**, which lasts as long as both are content with it, and of **confluent love** in place of romance for ever. **Ulrich Beck and Elisabeth Beck-Gernsheim** describe the **normal chaos of love**: two persons with two careers must negotiate everything that used to be settled. **Zygmunt Bauman** calls such ties **liquid**. **Conservatives** see selfishness and damaged children. **Judith Stacey** sees courage in the **postmodern** family. **Carol Smart** warns that people are still embedded in lasting ties and that theory exaggerates.",
+    "**India moves in its own way.** Marriage remains nearly **universal**. Age at marriage rises. Most marriages are still **arranged**, but the word covers a wide field, from the bride who sees her husband on the day to couples who choose each other on a **website** with their parents' password. Marriages between castes are few, about **one in twenty** in surveys. Divorce is rare, and separation without papers more common. The number of children has fallen to about **two** per woman, below replacement in most States. Households are becoming smaller, while the **elderly** live longer. **Patricia Uberoi** has shown how films celebrate the large family at the very moment when it becomes difficult.",
+    "**New questions** follow. Who cares for the old when the only daughter lives in Toronto? The law of **2007** obliges children to maintain parents, a sign that custom is no longer enough. **Migration** creates families held together by video calls. **Surrogacy and reproductive technology** separate genetic, bearing and social motherhood, and Indian laws of **2021** tried to regulate them. In **2018** the Supreme Court ended the punishment of same-sex relations, and in **2023** it left the question of marriage to Parliament. **Live-in** couples have some protection by courts and much trouble with landlords.",
+    "**Is the family in crisis?** If family means one man who commands, one wife who obeys and many sons, then yes, and there are people who do not weep. If it means the few on whom one can **count without a contract**, it is changing its clothes and not dying. What is truly in crisis is **care**. It was given free by women for a long time. Now that they have other plans, societies begin to notice what it was worth."
+   ],
+   "src": "Reference entries on William J. Goode, The Transformation of Intimacy, Ulrich Beck and cohabitation; earlier notes on this site"
+  }
+ ],
+ "traps": [
+  "Matrilineal does not mean matriarchal.",
+  "A nuclear household may belong to a joint family in I.P. Desai's sense.",
+  "The Hindu Succession Act was amended in 2005 to give daughters equal rights in ancestral property."
+ ],
+ "q": {
+  "text": "The joint family in India is not disappearing but changing its form. Discuss.",
+  "marks": 15,
+  "frame": [
+   "Introduction: definitions of Karve and Desai.",
+   "Historical correction: A.M. Shah.",
+   "Changes: migration, smaller households, longer lives.",
+   "Continuity: remittances, ceremonies, business.",
+   "Conclusion: from shared hearth to shared duty."
+  ]
+ },
+ "sources": [
+  {
+   "t": "UPSC Civil Services Examination 2026 notice (syllabus)",
+   "u": "https://www.upsc.gov.in/uploads/2026/05/Civil-Services-Preliminary-Examination-2026-Notice-E.pdf"
+  },
+  {
+   "t": "Kinship (reference entry)",
+   "u": "https://en.wikipedia.org/wiki/Kinship"
+  },
+  {
+   "t": "Engels, The Origin of the Family",
+   "u": "https://www.marxists.org/archive/marx/works/1884/origin-family/"
+  },
+  {
+   "t": "MoSPI, Time Use Survey 2024",
+   "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=2106113"
+  },
+  {
+   "t": "Stanford Encyclopedia of Philosophy, Feminist Perspectives on Reproduction and the Family",
+   "u": "https://plato.stanford.edu/entries/feminism-family/"
+  }
+ ],
+ "updated": "2026-12-24",
+ "topics": [
+  "s1l32",
+  "s1l33",
+  "s1l34",
+  "s1l35",
+  "s1l36"
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "id": "soc-religion",
+ "opt": "sociology",
+ "topic": "s1l29",
+ "gs": "Paper I",
+ "subject": "Society and institutions",
+ "title": "Religion and society",
+ "summary": "Theories, types of religious practice, secularisation, revivalism and fundamentalism.",
+ "intro": "Sociology leaves the truth of faith open and studies its social life. This chapter presents the theories, the forms and the modern changes.",
+ "sections": [
+  {
+   "h": "Three classics",
+   "paras": [
+    "They stood at three different places."
+   ],
+   "table": {
+    "head": [
+     "Author",
+     "Religion is",
+     "Question"
+    ],
+    "rows": [
+     [
+      "Durkheim",
+      "Society worshipping itself",
+      "How does it unite?"
+     ],
+     [
+      "Marx",
+      "Sigh and opium of the oppressed",
+      "Whom does it serve?"
+     ],
+     [
+      "Weber",
+      "An answer to suffering with practical results",
+      "What does it make people do?"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Forms of organisation",
+   "paras": [
+    "**Church**: by birth, at peace with the State. **Sect**: by decision, strict. **Denomination**: a sect grown respectable. **Cult** or new religious movement: small, around a teacher."
+   ]
+  },
+  {
+   "h": "Secularisation",
+   "paras": [
+    "Separate three claims: **differentiation**, **decline** and **privatisation**. The first is widespread, the second mainly European, the third often reversed."
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "h": "Sociological theories of religion",
+   "q": "Compare the views of Durkheim, Marx and Weber on religion.",
+   "paras": [
+    "Sociology does not ask whether God exists. It asks what people do when they believe, why, and with what results. **Peter Berger** called this attitude **methodological atheism**: the scholar leaves the question open, whatever he may think at home.",
+    "**The evolutionists** of the nineteenth century looked for the **origin**. **Edward Tylor**, in **Primitive Culture (1871)**, gave as a minimum definition of religion **\"the belief in Spiritual Beings\"**. Early man reflected on dreams and death and inferred a soul. **James Frazer** set magic, religion and science in a row. These were theories made in armchairs, and they treated others as our childhood.",
+    "**Marx** saw suffering behind religion. His sentence is usually cut short. It reads: **\"Religion is the sigh of the oppressed creature, the heart of a heartless world, and the soul of soulless conditions. It is the opium of the people.\"** It is both an **expression** of real distress and a **protest** against it. It eases pain and leaves the cause. Criticism of heaven must therefore turn into criticism of the earth. **Engels** noticed that early Christianity and the peasants of Thomas Müntzer drew rebellion from faith. **Liberation theology** in Latin America and Ambedkar's **Buddhism** confirm that the opium can also wake people up.",
+    "**Durkheim** saw **solidarity**. The line between sacred and profane is drawn by the group, and in its gods it honours itself. **Malinowski** corrected him from the field. The Trobrianders used no magic in the calm lagoon and much on the open sea. Religion and magic help in **uncertainty** and in the crisis of death. **Radcliffe-Brown** laid weight on rites that keep alive the feelings on which society depends. **Parsons** saw in religion the source of values and an answer to undeserved misfortune.",
+    "**Weber** saw **meaning** and its consequences. Why do the good suffer? This question of **theodicy** drives religions to work out systems. The answer has practical effects. He compared the **inner-worldly asceticism** of the Puritan, who changes the world, with the **other-worldly mysticism** that he found in Asia. **Prophets** break tradition, **priests** guard it.",
+    "**Later views.** **Clifford Geertz** defined religion as a **system of symbols** that creates powerful moods and motives by giving them an air of reality. **Peter Berger**, in **The Sacred Canopy (1967)**, called it a roof of meaning against chaos. **Thomas Luckmann** spoke of an **invisible** religion of the private person. **Rodney Stark** saw a **market** in which churches compete and lively competition raises demand. **Feminists** from **Mary Daly** on asked why God is a man, and others have shown how women find space in the very practices that bind them.",
+    "**Indian studies** deserve a place. **Srinivas** on the Coorgs, **T.N. Madan** on the householder, **Dumont** on the renouncer as the individual outside the world, **Ambedkar** on the difference between a religion of **rules** and a religion of **principles**.",
+    "**Which theory is right?** Each looks at another moment. Durkheim stands among the dancing crowd, Marx beside the sickbed of the poor, Weber at the desk of the preacher who cannot sleep. A temple festival contains **all three**, and the seller of balloons besides."
+   ],
+   "src": "Marx, Introduction to the Critique of Hegel's Philosophy of Right, 1844; Durkheim, The Elementary Forms (Project Gutenberg); Tylor, Primitive Culture (Project Gutenberg); Weber, The Protestant Ethic"
+  },
+  {
+   "h": "Types of religious practice: animism, monism, pluralism, sects and cults",
+   "q": "Distinguish between church, sect, denomination and cult with Indian examples.",
+   "paras": [
+    "**Animism** is the belief that things, plants, animals and places have a spirit or a will. For **Tylor** it was the first stage of religion. Missionaries and the colonial **Census** used the word for the faith of tribes, as if these had not yet arrived at a real one. Newer scholars such as **Nurit Bird-David**, who lived with the **Nayaka** in the Nilgiris, understand it as a way of being **related** to the world. The forest is not a thing with a ghost inside but a parent with whom one shares. Sacred groves in Meghalaya and the hills of the **Dongria Kondh** show what this can mean for nature.",
+    "**Totemism** connects a clan with an animal or plant.",
+    "**Polytheism** knows many gods, **monotheism** one. **Monism** holds that reality itself is one. In **Advaita Vedanta**, as **Shankara** taught it, the self and the absolute are not two. Monism can live in peace with many gods, which are seen as faces of the one. **Henotheism**, a word of **Max Müller**, describes the worship of one god at a time without denying others.",
+    "**Pluralism** has two senses. As a **fact** it means that several religions live side by side. As a **norm** it means that this is good, and that truth may have more than one road, as in the saying of the Rig Veda that the wise speak of the one in many ways. Shrines of saints visited by Hindus and Muslims alike, and villages where castes of three faiths share a festival, show pluralism in practice. Whether it is **tolerance** or only custom shows itself on the day of conflict. **Ashutosh Varshney** and **Peter van der Veer** have warned against romantic pictures.",
+    "**Forms of organisation.** **Ernst Troeltsch**, a friend of Weber, distinguished **church** and **sect**. The church is large, one is born into it, it makes peace with State and society, and grace is administered by officials. The sect is small, entry is by **decision**, demands on conduct are strict, and it stands in tension with the world. **H. Richard Niebuhr** saw in **1929** that sects do not remain sects. The children are born into them, prosperity comes, and after a generation or two a **denomination** has formed: respectable, tolerant, one among several. **Bryan Wilson** showed that some sects escape this fate, and sorted them by their answer to the world.",
+    "A **cult** is looser: a small group around a teacher, often with new or imported beliefs and without strict membership. Since the mass suicide of **Jonestown in 1978** the word sounds like an accusation, and scholars prefer **new religious movement**. **Eileen Barker**, who studied the followers of Moon, found no brainwashing. Most of those invited did not join, and most who joined later left.",
+    "**Do the terms fit India?** Only with care. **Hinduism** has no church. Nobody decides on doctrine, and one belongs by birth. A **sampradaya** or **panth** is often translated as sect, but it does not stand against a church, since there is none. The **Lingayats** began as a protest against caste and became something like a caste. **Kabirpanthis**, **Ramakrishna Mission**, **Radhasoami**, **Brahma Kumaris** and the great followings of modern **gurus** show many types, some with hospitals, universities and private guards.",
+    "**Why do people join?** Loneliness in the city, illness, search for certainty, a dignity refused by caste. The **deras** of Punjab have drawn many Dalits.",
+    "The labels tell us as much about the one who labels. What a majority calls a cult is often a religion that is **young, small and strange**. All great religions were once exactly that."
+   ],
+   "src": "Reference entries on animism, monism, religious pluralism, church-sect typology and new religious movements"
+  },
+  {
+   "h": "Religion and science; secularisation",
+   "q": "Is secularisation an inevitable result of modernity? Discuss.",
+   "paras": [
+    "**Religion and science** are often described as at war, with **Galileo** as the first prisoner. History is less simple. **Robert Merton** argued in **1938** that the Puritan spirit encouraged the new science in England: to study nature was to praise its maker, and hard, useful work was a duty. Comte and Frazer thought that science would **replace** religion. **Ian Barbour** distinguished four relations: conflict, independence, dialogue and integration. For **Stephen Jay Gould** the two have separate fields, facts here and values there. In daily life they are mixed without trouble. An Indian rocket engineer may break a coconut before the launch. Is that contradiction, or is it a way of dealing with a remainder of uncertainty that no formula removes?",
+    "**Secularisation** in the words of **Bryan Wilson** is the process whereby religious institutions, actions and consciousness lose their **social significance**. The classical thinkers expected it. **Weber** spoke of disenchantment. **Berger** explained in 1967 that where many faiths compete, none is any longer taken for granted.",
+    "**Three claims** should be separated, as **José Casanova** did in **Public Religions in the Modern World (1994)**. **Differentiation**: State, economy and science free themselves from religious control. This has happened widely. **Decline** of belief and practice: this is true for much of Europe and not for the United States or most of the world. **Privatisation**: religion becomes a private affair. Here the opposite can be seen, from the Iranian revolution and Solidarity in Poland to American evangelicals.",
+    "**Evidence** differs by region. In Britain churches are being sold. **Grace Davie** calls the attitude there **believing without belonging**. In many countries of the West the number of those without religion is rising even in America. In Africa, in South Asia and among migrants religion grows. **Pippa Norris and Ronald Inglehart** connect it with **insecurity**: where life is safe, prayer declines.",
+    "**Berger** withdrew his theory. In a volume of **1999** on the **desecularisation** of the world he wrote that the assumption that we live in a secularised world is false. **Steve Bruce** defends the old thesis for the West. **Talal Asad** asks a deeper question. The secular is not simply what is left when religion is taken away. It is itself a **formation** with a history and a power of its own, which decides what counts as religion.",
+    "**India.** **Srinivas** noted secularisation in the decline of **purity** rules: people eat in restaurants, sit beside anyone in the bus, shorten rituals to fit office hours. At the same time temples are fuller, festivals larger and gods are on the telephone. **Differentiation** is incomplete, since the State manages temples and family law follows religion. **T.N. Madan** doubted that secularism could take root among people for whom religion is the whole of life. Others point to a **religiosity** without fear of pollution, spread by television and money, that is quite modern.",
+    "Religion has not died, as some hoped, nor remained the same, as others claim. It has **moved**: from the calendar of the village into the choice of the person, and from there, in many places, onto the stage of politics."
+   ],
+   "src": "Reference entries on secularization, the Merton thesis, Bryan Wilson, Peter Berger, José Casanova and Grace Davie; Stanford Encyclopedia of Philosophy, \"Religion and Science\""
+  },
+  {
+   "h": "Religious revivalism and fundamentalism",
+   "q": "Account for the rise of religious revivalism and fundamentalism in modern society.",
+   "paras": [
+    "**Revival** means that a faith wakes again: more prayer, new schools, reform of habits. **Fundamentalism** is one kind of answer to modern life. **Communalism** uses religious identity for political gain and may be carried by people who hardly pray. The three can meet, but they are not the same.",
+    "**The word** fundamentalist was first a name chosen with pride. Between **1910 and 1915** a series of booklets called **The Fundamentals** was sent out in the United States by Protestants who defended the literal truth of the Bible against critical scholars and Darwin. Since the Iranian revolution of **1979** the word is used for movements in many religions, and mostly by their opponents.",
+    "**Marks.** The large **Fundamentalism Project** led by **Martin Marty and Scott Appleby** in the 1990s found family likeness: reaction to the loss of religion's place in the world, **selection** of certain teachings that are made absolute, a black and white picture of good and evil, belief that scripture is without error, sharp borders of membership, strong leaders and strict rules, above all for **women**.",
+    "**It is modern.** Fundamentalists use the newest technology, engineers are often among them, and the tradition to which they return is partly **invented**. **Giddens** put it briefly: fundamentalism is **beleaguered tradition**, tradition defended in the traditional way, by reference to ritual truth, in a world that asks for reasons.",
+    "**Causes.** **Social**: people leave the village and find neither work nor welcome in the city. **Cultural**: films and advertisements seem to insult what is sacred. **Political**: secular governments have failed or been cruel, and the mosque or the temple is the only place where one may speak. **International**: the feeling of humiliation by the West. **Psychological**: certainty in a time of too many choices. **Olivier Roy** adds that it flourishes where religion has been cut off from its native **culture**. **Manuel Castells** speaks of **resistance identities**.",
+    "**Functions** are not only dark. Such movements run clinics, give order to young lives, and help after floods. That is why they grow.",
+    "**Dangers** are the control of women, contempt for others and for doubters in one's own ranks, pressure on schools and science, and in some cases violence. Most fundamentalists are not violent. **Mark Juergensmeyer** has studied those who are, in five religions, and found the picture of a **cosmic war** in which compromise is betrayal.",
+    "**In India** the nineteenth century brought revival on all sides, partly in answer to missionaries and to one another. The **Arya Samaj** of **Dayananda Saraswati** (1875) called Hindus back to the Vedas, attacked idols and caste by birth, and brought converts back by **shuddhi**. The **Deoband** seminary (1866) and the **Tablighi Jamaat** (1920s) purified Muslim practice. The **Singh Sabha** drew a clear line between Sikhs and Hindus. **Harjot Oberoi** showed that this line had been much less sharp before. Reform and the making of **boundaries** went together. In the 1980s militant groups in Punjab and Kashmir and mass campaigns for a temple gave the subject its present heat. **T.N. Madan's Modern Myths, Locked Minds (1997)** compares the traditions.",
+    "**What follows?** Mockery helps fundamentalists, and so does repression without distinction. What takes away their ground is work, schools in which questions are allowed, and a public life in which believers need not **hide in order to be heard**, nor shout."
+   ],
+   "src": "Reference entries on fundamentalism, the Fundamentalism Project and religious revival"
+  }
+ ],
+ "traps": [
+  "Marx called religion both an expression of distress and a protest against it.",
+  "Secularisation is a social process. Secularism is a principle of the State.",
+  "Fundamentalism, revivalism and communalism are not the same.",
+  "Animism is not a synonym for tribal religion."
+ ],
+ "q": {
+  "text": "Does the Indian experience confirm or refute the theory of secularisation?",
+  "marks": 15,
+  "frame": [
+   "Introduction: Wilson's definition and Casanova's three claims.",
+   "For: decline of purity rules, new occupations.",
+   "Against: growth of pilgrimage, religion in politics.",
+   "Interpretations: Srinivas, Madan, Asad.",
+   "Conclusion: religion has moved and not vanished."
+  ]
+ },
+ "sources": [
+  {
+   "t": "UPSC Civil Services Examination 2026 notice (syllabus)",
+   "u": "https://www.upsc.gov.in/uploads/2026/05/Civil-Services-Preliminary-Examination-2026-Notice-E.pdf"
+  },
+  {
+   "t": "Marx, Introduction of 1844",
+   "u": "https://www.marxists.org/archive/marx/works/1843/critique-hpr/intro.htm"
+  },
+  {
+   "t": "Durkheim, The Elementary Forms (Project Gutenberg)",
+   "u": "https://www.gutenberg.org/ebooks/41360"
+  },
+  {
+   "t": "Secularization (reference entry)",
+   "u": "https://en.wikipedia.org/wiki/Secularization"
+  }
+ ],
+ "updated": "2026-12-24",
+ "topics": [
+  "s1l29",
+  "s1l30",
+  "s1l31"
+ ]
+}

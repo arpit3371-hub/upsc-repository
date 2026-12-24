@@ -1,0 +1,178 @@
+{
+ "id": "soc-weber",
+ "opt": "sociology",
+ "topic": "s1l14",
+ "gs": "Paper I",
+ "subject": "Sociological thinkers",
+ "title": "Max Weber",
+ "summary": "Social action, ideal types, authority, bureaucracy and the Protestant ethic.",
+ "intro": "Weber began with the acting person and ended with the iron cage. This chapter explains his method and his picture of the modern world.",
+ "sections": [
+  {
+   "h": "Types to remember",
+   "paras": [
+    "Weber thought in types. These two lists are asked most often."
+   ],
+   "table": {
+    "head": [
+     "Social action",
+     "Authority"
+    ],
+    "rows": [
+     [
+      "Instrumentally rational",
+      "Legal-rational"
+     ],
+     [
+      "Value-rational",
+      "No exact match; close to charisma of a cause"
+     ],
+     [
+      "Affectual",
+      "Charismatic"
+     ],
+     [
+      "Traditional",
+      "Traditional"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Rationalisation",
+   "paras": [
+    "Calculation spreads from the market to office, law and science. The world is **disenchanted**. We gain control and lose meaning."
+   ]
+  },
+  {
+   "h": "Marx and Weber",
+   "paras": [
+    "Weber did not refute Marx but completed the picture. Ideas can direct interests, and **status** and **party** stand beside class."
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "h": "Social action and Verstehen",
+   "q": "Explain Weber's concept of social action and its types.",
+   "paras": [
+    "**Max Weber** (1864-1920) was a jurist, historian, economist and politician, and only at the end of his life called himself a sociologist. He began from the opposite side to Durkheim. The real unit is not society. It is the **individual who acts** and gives a meaning to what he does. State, class and nation exist only insofar as people orient their acts by the thought of them.",
+    "**Sociology**, in his definition, is a science that wishes to **understand** social action through interpretation and thereby to **explain** it causally in its course and effects. **Action** is behaviour to which the actor attaches a meaning. It is **social** when it takes account of the behaviour of **others**. Two cyclists who collide by accident are a natural event. Their attempt to avoid each other, and the insults or the apology afterwards, are social action. If all open umbrellas at the first drops, that is not yet social.",
+    "**Four types** are distinguished.",
+    "**Instrumentally rational** action weighs ends, means and side effects. An engineer builds a bridge, a merchant opens a shop.",
+    "**Value-rational** action follows a conviction without regard to the result. The captain goes down with his ship. The satyagrahi accepts prison.",
+    "**Affectual** action springs from feeling. A mother slaps her child, a crowd storms the field.",
+    "**Traditional** action follows habit. One bows because one has always bowed.",
+    "The last two lie at the border of what is meaningful. Real acts are mostly **mixtures**. A marriage in an Indian town may contain calculation of dowry, duty to caste, affection and custom, all on one invitation card.",
+    "**Understanding** may be **direct**, when we see anger in a face, or **explanatory**, when we grasp the motive. Its evidence can deceive. Therefore meaning must be joined with **causal adequacy**: the course which we think plausible must also be shown to be probable by comparison and history.",
+    "**The large picture.** Weber used the types to describe the fate of the West. Instrumental rationality spreads from the market to the office, the law, science, even music. The world is **disenchanted**. No mysterious powers come into play any more, and in principle everything can be mastered by calculation. We gain control and lose **meaning**.",
+    "**Criticism.** **Alfred Schutz** found that Weber passed too quickly over the question how we understand another person at all. **Parsons** built the types into a system and lost some of their openness. **Durkheimians** ask where the values come from which the actor finds before him. **Habermas** missed **communicative** action, which aims neither at success nor at tradition, but at agreement. The scheme gives a high place to the Western form of reason. A farmer who refuses a new seed may be called traditional, though he calculates a **risk** that the officer has not seen.",
+    "**Use.** The approach is a good cure against speaking of society as if it were a person. India wants, the youth thinks, the market fears: Weber would ask **who**, exactly, and with what in mind.",
+    "To explain a riot, an election or a fast it is not enough to know the conditions. One must also know what those who took part **believed they were doing**. They may have been mistaken. But their mistake is one of the causes."
+   ],
+   "src": "Stanford Encyclopedia of Philosophy, \"Max Weber\"; reference entries on social action and Verstehen"
+  },
+  {
+   "h": "Ideal types",
+   "q": "What are ideal types? Discuss their use and limits in sociological analysis.",
+   "paras": [
+    "Reality, said Weber, is endless. In every moment of history more happens than any mind can hold. Whoever wants to say something about it must **choose** and sharpen. The tool for this is the **ideal type**.",
+    "In an essay of **1904** he described it: **\"An ideal type is formed by the one-sided accentuation of one or more points of view\"**, by which many single phenomena, scattered and sometimes absent, are arranged **\"into a unified analytical construct\"**. In its purity it is found nowhere in the world. It is a **utopia** in the sense of a thought picture.",
+    "**What it is not.** It is not an **ideal** in the sense of something to be wished. There are ideal types of brothels as well as of religions. It is not an **average**. Nor is it a **hypothesis**, though it helps to form one. It is a **ruler**. We lay it beside reality and see how far, and in which direction, reality departs from it. The deviation is the interesting part, for it asks for a cause.",
+    "**An example.** We construct how a stock exchange crisis would run if everyone acted with full information and pure calculation. Then we compare it with what really happened, and find where fear, rumour or habit came in.",
+    "**Kinds** may be distinguished, following **Raymond Aron**. Some refer to **historical individuals**, such as modern capitalism or the Protestant ethic. Some describe **general elements** found in many ages, such as bureaucracy or charisma. Some are reconstructions of **rational conduct**, as in economic theory.",
+    "**Merits.** The type makes concepts **clear**. It allows comparison between China, India and Europe without claiming that they are the same. It joins the particular of history with the general of theory. And it reminds the scholar that the concept is **his** and not a piece of reality.",
+    "**Criticism.** Who decides what is accentuated? Weber's own answer is the interest of the researcher, guided by values. Then two scholars can construct two types of the same thing, and neither can be proved wrong, only more or less **fruitful**. **Alvin Gouldner and Peter Blau** noted that his type of bureaucracy joins qualities that in fact disturb each other: expert knowledge and obedience. There is also the danger that the ruler is taken for the thing. Since the type of capitalism was drawn from the West, other societies appear as a list of what they **lack**. **Edward Said** and others have shown how such lists worked in the study of the East.",
+    "**In India** the method has been used openly and silently. **Louis Dumont's** opposition of **homo hierarchicus** and homo aequalis, the **joint family** of the textbooks, the **village republic**, the dominant caste of **Srinivas** can all be read as types. **I.P. Desai and A.M. Shah** showed how much confusion arose when people compared the real households of today with an ideal picture of the past, and called the difference decline.",
+    "One may call the ideal type a **caricature** in the service of truth. A good caricature exaggerates the nose so that we recognise the man. One must only not expect to meet that nose in the street."
+   ],
+   "src": "Weber as quoted in the Stanford Encyclopedia of Philosophy, \"Max Weber\"; reference entry on ideal type"
+  },
+  {
+   "h": "Authority",
+   "q": "Discuss Weber's types of authority with Indian examples.",
+   "paras": [
+    "Why do people obey when nobody holds a gun to their head? **Power**, in Weber's definition, is the chance to carry out one's own will even against resistance, whatever this chance rests on. **Domination** or **authority** is a special case: the chance that a command will find obedience in a given group. It needs a minimum of **willingness**, and this rests on belief in its **legitimacy**. There are three pure reasons for the belief.",
+    "**Traditional authority** rests on the sanctity of what has always been. One obeys the **person** whom custom has placed there: the patriarch, the chief, the king. The staff consists of relatives, servants and favourites. Where the ruler treats the State as his household, Weber speaks of **patrimonialism**. The limits are those of custom itself. The clan elder, the **khap** and the hereditary priest are Indian cases.",
+    "**Charismatic authority** rests on devotion to the exceptional quality of a person: the prophet, the war hero, the great demagogue. Followers and not officials surround him. He recognises no rules: it is written, but I say unto you. Such authority is **revolutionary** and also unstable. It must prove itself again and again by miracles, victories or success. If these fail, the gift seems to have gone. **Gandhi** is the usual example. **Ambedkar** for his followers, film stars who became Chief Ministers in the south, and many a guru can be added.",
+    "**Legal-rational authority** rests on belief in the legality of rules and in the right of those who have been appointed under them. One obeys not the person but the **office**. The collector may be young and unknown. His order counts until he is transferred. The purest form is **bureaucracy**.",
+    "**Movement between types.** Charisma cannot last. After the death of the founder comes its **routinisation**. Disciples need a successor, a treasury and rules. The gift becomes attached to blood, as in political **families**, or to an office, as in the papacy. The sect becomes a church, and the movement a party. Weber did not see a simple march towards the legal type. He hoped that elected leaders with charisma might bring life into the machine, and this hope looks darker after 1933.",
+    "**Mixtures** are the rule. An Indian Prime Minister holds office by law, is loved or hated for his person, and touches the feet of elders for the cameras. **Lloyd and Susanne Rudolph** described the **modernity of tradition**, in which caste councils learned to use petitions and elections.",
+    "**Criticism.** The scheme begins from above, from claims of rulers, and says less about **interest, fear and habit** of those below. People may obey because they see no way out. **Marxists** speak of **hegemony**: the belief itself is produced. **David Beetham** objects that legitimacy is not simply belief in legitimacy. Rules must be justified by shared values and confirmed by consent. **Peter Blau** noted that Weber does not explain how one type arises out of another. Where does authority by **knowledge** belong, that of the doctor or of the algorithm?",
+    "**Use.** The types help to diagnose quarrels. When a village refuses the order of a court because the elders have decided otherwise, two legitimacies collide. When a leader says that the people are above the rules, charisma attacks the law that has raised him. Weber would only remark that it has happened before, and what usually **comes next**."
+   ],
+   "src": "Stanford Encyclopedia of Philosophy, \"Max Weber\"; reference entry on the tripartite classification of authority"
+  },
+  {
+   "h": "Bureaucracy",
+   "q": "Critically examine Weber's theory of bureaucracy.",
+   "paras": [
+    "We complain about offices and cannot live a day without them. Weber was the first to explain why both are true.",
+    "**The type.** A bureaucracy has fixed areas of duty, ordered by rules. Offices form a **hierarchy** with supervision and appeal. Business is conducted by **written files**. Officials are chosen by **qualification**, trained, paid by salary, and have a career. Office and home, public money and private purse are **separated**. Decisions follow general rules **without regard for persons**, without anger and without favour.",
+    "**Its superiority** is technical. Precision, speed, clearness, continuity, secrecy and lower costs raise it above every other form, as the machine stands above work by hand. Capitalism needs calculable law and administration. Mass democracy needs equal treatment. Army, factory, party and hospital take the same road. Once established, it is among the social structures that are hardest to destroy.",
+    "**His fear.** Weber did not love what he admired. The official becomes a small cog in a ceaseless machine. At the end of The Protestant Ethic he spoke of an **\"iron cage\"** and of **\"specialists without spirit, sensualists without heart\"**. Who controls the apparatus? The minister is a **dilettante** beside the expert who keeps the files. Socialism would not free the worker, but make the officials masters of everything. The prediction came true.",
+    "**Later research** tested the type.",
+    "**Robert Merton** wrote in 1940 of **dysfunctions**. Rules become ends in themselves. The official is protected by obeying and punished for thinking. He called this **displacement of goals**. Training may become a **trained incapacity** to see what is new.",
+    "**Philip Selznick** showed how departments pursue their own aims. **Alvin Gouldner**, who studied a gypsum mine, separated **mock**, **representative** and **punishment-centred** bureaucracy. Rules work when those concerned have helped to make them. **Peter Blau** found that officials who broke the rules by consulting each other did better work. **Michel Crozier** described the vicious circle in which every failure produces a new rule. **Robert Michels** saw oligarchy in it, **Marx** had seen a caste that treats the State as its private property. **C. Northcote Parkinson** joked that work expands to fill the time available. **Zygmunt Bauman** gave the gravest warning in **Modernity and the Holocaust (1989)**. Division of tasks and obedience to rules made mass murder possible for ordinary men at desks.",
+    "**In India** the steel frame of the empire was taken over by the republic. The type is visible in examinations, grades and files with red tape. Reality adds other elements: **caste and connections**, transfers as punishment, the middleman at the gate. **Akhil Gupta**, in **Red Tape (2012)**, asks why a State full of programmes for the poor allows so many to die. His answer is not cruelty but **arbitrariness**, produced by procedure itself. For those who are poor the file that is missing is a wall. And yet reservation in this bureaucracy has given Dalits a dignity that no other institution offered, exactly because the office does **not ask who you are**.",
+    "**After Weber?** Networks, contracts and digital counters promise to replace the pyramid. The algorithm is in some respects his dream: no anger, no favour, no lunch break. It is also his nightmare, because one cannot even **ask it for a reason**."
+   ],
+   "src": "Reference entries on bureaucracy, Merton and Michels; Stanford Encyclopedia of Philosophy, \"Max Weber\""
+  },
+  {
+   "h": "The Protestant ethic and the spirit of capitalism",
+   "q": "Examine Weber's thesis on the Protestant ethic and the spirit of capitalism.",
+   "paras": [
+    "Greed is as old as mankind. What Weber wished to explain in his essays of **1904-05** was something else: the idea that the increase of one's capital is a **duty**. He let **Benjamin Franklin** speak: **\"Remember, that time is money.\"** The highest good of this ethic is **\"the earning of more and more money, combined with the strict avoidance of all spontaneous enjoyment of life\"**. To earlier ages this would have seemed perverse. A peasant who was paid more by the piece used to work less, since he wanted only to live as he was accustomed.",
+    "**The observation.** In mixed regions of Germany business leaders, owners of capital and skilled workers were mostly **Protestant**. Why?",
+    "**The argument.** **Luther** gave worldly work the dignity of a **calling**. The decisive step came with **Calvin**. In his doctrine of **predestination** God has decided from eternity who will be saved and who damned. No priest, no sacrament, no good work can change it. The believer is left in terrible **inner loneliness**. Am I among the chosen? Pastors advised two things: to have no doubt, and to work without rest in one's calling. **Success** could not buy salvation but could be read as a **sign**. Since pleasure was sinful, gains were not consumed but invested. Asceticism left the monastery and walked into the market. Capital was formed through the compulsion to save.",
+    "**The result was not intended.** The Puritan wanted to work in a calling. We are **forced** to. The care for outward goods should lie on the saint's shoulders **\"like a light cloak, which can be thrown aside at any moment\"**. **\"But fate decreed that the cloak should become an iron cage.\"** The spirit has escaped from it. Victorious capitalism no longer needs its support.",
+    "**What he did not claim.** He never said that Protestantism alone **caused** capitalism. He traced one causal line and spoke of an **elective affinity**. He did not wish to replace a one-sided materialism by an equally one-sided idealism. In later volumes he compared **China and India**, to see why rational capitalism had not arisen there in spite of trade and wealth. He believed that **karma and dharma** tied people to traditional duty and directed the search for salvation away from the world.",
+    "**Criticism.** **H.M. Robertson and R.H. Tawney** found capitalism before Calvin, in Italy and Flanders, and influence in the other direction as well. **Werner Sombart** pointed to Jews, others to colonies and coal. Catholic regions such as Belgium industrialised early, and Calvinist Scotland late. **Kurt Samuelsson** denied the statistical basis. **Marxists** see an ideology that justified what was already going on.",
+    "**On India** he relied on texts and on missionaries. **Milton Singer** met industrialists in Madras who were devout Hindus and separated temple and office without trouble. **Marwari, Chettiar, Parsi and Jain** merchants show that asceticism and business can go together in other faiths. **Surendra Munshi** and others have corrected his picture of Hinduism.",
+    "**Robert Bellah** looked for functional equivalents in Japan, others in Confucian East Asia.",
+    "The thesis has been refuted many times and does not die. The reason may be that its real subject is not the sixteenth century. It asks what drives people who have **enough** and cannot stop. Weber's answer was that a ghost of dead religious beliefs goes about in our lives as the idea of **duty in one's calling**."
+   ],
+   "src": "Weber, The Protestant Ethic and the Spirit of Capitalism (Marxists Internet Archive); Stanford Encyclopedia of Philosophy"
+  }
+ ],
+ "traps": [
+  "An ideal type is not an average and not something to be wished for.",
+  "Weber did not claim that Protestantism alone caused capitalism.",
+  "The iron cage stands at the end of The Protestant Ethic, not in his work on bureaucracy.",
+  "Power and authority are different. Authority is power that is believed to be legitimate."
+ ],
+ "q": {
+  "text": "How far is Weber's ideal type of bureaucracy useful for understanding Indian administration?",
+  "marks": 15,
+  "frame": [
+   "Introduction: features of the type.",
+   "Fit: examination, hierarchy, files, rules.",
+   "Deviation: caste, connections, transfers, middlemen.",
+   "Critics: Merton, Gouldner, Blau, Akhil Gupta.",
+   "Conclusion: a ruler for measuring, not a description."
+  ]
+ },
+ "sources": [
+  {
+   "t": "UPSC Civil Services Examination 2026 notice (syllabus)",
+   "u": "https://www.upsc.gov.in/uploads/2026/05/Civil-Services-Preliminary-Examination-2026-Notice-E.pdf"
+  },
+  {
+   "t": "Weber, The Protestant Ethic and the Spirit of Capitalism",
+   "u": "https://www.marxists.org/reference/archive/weber/protestant-ethic/"
+  },
+  {
+   "t": "Stanford Encyclopedia of Philosophy, Max Weber",
+   "u": "https://plato.stanford.edu/entries/weber/"
+  },
+  {
+   "t": "Ideal type (reference entry)",
+   "u": "https://en.wikipedia.org/wiki/Ideal_type"
+  }
+ ],
+ "updated": "2026-12-24",
+ "topics": [
+  "s1l14"
+ ]
+}

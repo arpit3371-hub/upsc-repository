@@ -1,0 +1,185 @@
+{
+ "id": "soc-methods",
+ "opt": "sociology",
+ "topic": "s1l9",
+ "gs": "Paper I",
+ "subject": "Fundamentals of sociology",
+ "title": "Research methods and analysis",
+ "summary": "Qualitative and quantitative methods, techniques of data collection, variables, hypothesis, sampling, reliability and validity.",
+ "intro": "Good questions fail with bad tools. This chapter explains how sociologists collect and test evidence, with the classic studies and with Indian examples.",
+ "sections": [
+  {
+   "h": "Which technique for which purpose",
+   "paras": [
+    "No technique is best for everything."
+   ],
+   "table": {
+    "head": [
+     "Technique",
+     "Strength",
+     "Weakness"
+    ],
+    "rows": [
+     [
+      "Survey",
+      "Many people, comparison",
+      "Shallow, answers may be polite and not true"
+     ],
+     [
+      "Interview",
+      "Depth, own words",
+      "Influence of the interviewer"
+     ],
+     [
+      "Participant observation",
+      "Sees what people do",
+      "Slow, few cases, risk of taking sides"
+     ],
+     [
+      "Case study",
+      "Whole picture",
+      "Hard to generalise"
+     ],
+     [
+      "Content analysis",
+      "Works on the past and on media",
+      "Texts were made for other purposes"
+     ],
+     [
+      "Secondary data",
+      "Cheap and wide",
+      "Definitions are not one's own"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Reliability and validity in one line",
+   "paras": [
+    "**Reliable**: the same result again. **Valid**: the right thing measured. A clock that is always ten minutes late is reliable and not valid."
+   ]
+  },
+  {
+   "h": "Sampling in one line",
+   "paras": [
+    "**Probability** samples (random, systematic, stratified, cluster) allow the error to be calculated. **Non-probability** samples (convenience, quota, purposive, snowball) do not."
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "h": "Qualitative and quantitative methods",
+   "q": "Compare qualitative and quantitative methods. Can they be combined?",
+   "paras": [
+    "**Quantitative** research turns the social world into numbers and looks for relations between them. **Qualitative** research stays with words, pictures and actions and looks for meaning. Behind the two stand two pictures of knowledge, the positivist and the interpretive. But in the workshop the difference is one of tools.",
+    "**The quantitative road** starts from a theory, draws a hypothesis, defines variables, takes a sample that represents many, asks everybody the same questions and tests the result with statistics. Its classic is **Durkheim's Suicide (1897)**. In India the **Census**, the National Sample Survey, the family health surveys and the election studies of **Lokniti** work in this way. It is strong in **breadth**, comparison and control. It can tell a minister how many children are not in school.",
+    "It has weak points. It measures only what has been thought of before. Boxes for answers may be foreign to those who answer. In a survey on violence at home a woman whose mother-in-law sits beside her will say that all is well. Correlation is easily taken for **cause**. Big tables look more certain than they are.",
+    "**The qualitative road** starts with a question and an open mind. The researcher enters a setting, stays, watches, listens and writes. The plan changes on the way. Cases are few and chosen because they can teach something. **William Foote Whyte's Street Corner Society (1943)** was based on life with young Italians in Boston, and its key informant **Doc** became almost a co-author. **Barney Glaser and Anselm Strauss** proposed in **1967** that theory should grow out of the data and not be brought to it, which they called **grounded theory**. The strength is **depth**, process and surprise. The weakness is that the reader has to trust the writer, and that nobody knows how typical the case is.",
+    "**Are they enemies?** The argument has been fierce. Some hold that the philosophies behind them cannot be mixed. Most working researchers think otherwise.",
+    "**Triangulation**, a word from surveying land, means looking at the same thing from several points. **Norman Denzin** distinguished four kinds: of data, of investigators, of theories and of methods. If a survey, a set of interviews and court records point the same way, we may believe more firmly. If they differ, we have found something interesting.",
+    "**Mixed methods** combine them in an order. One may begin with talk in order to write a better questionnaire. One may begin with a survey and then visit the strange cases. The economists of **missing women** counted the girls who were not born, but why families decided so was found by those who sat in kitchens.",
+    "**New data** blur the line. Millions of messages and phone records are numbers and words at once. They are large, but not representative, because those without a telephone are missing. They also raise new questions about privacy.",
+    "**How to choose?** The question must decide. How many, how often, with what: count. How, why, what does it mean: listen. **Srinivas** pleaded for the view from the field against the view from the book. He did not mean that the book should be closed.",
+    "Numbers without stories are blind to people. Stories without numbers are blind to **proportion**. A society as large and varied as India's needs researchers who can do both, or at least can **read** both."
+   ],
+   "src": "Reference entries on quantitative and qualitative research, mixed methods, triangulation and grounded theory"
+  },
+  {
+   "h": "Techniques of data collection",
+   "q": "Evaluate the main techniques of data collection in sociological research.",
+   "paras": [
+    "Data are not lying about like stones. They are **made** in a meeting between a researcher with a question and people with their own purposes. Each technique shapes what is found.",
+    "**Observation** is the oldest. In **non-participant** observation the researcher stands aside, as in a classroom. In **participant** observation he joins in. **Bronisław Malinowski** set the standard during the First World War among the **Trobriand** islanders: live there, learn the language, note the imponderable things of daily life and grasp the native's point of view. When his private diary was published in 1967, it showed boredom and contempt, and started a long discussion on honesty. Observation shows what people **do** and not only what they say. It takes years, covers little ground, and the observer may change the scene or become one of the group.",
+    "**Covert** observation raises the question of ethics. **Laud Humphreys** watched secret sexual meetings of men in public toilets, noted the numbers of their cars and later visited them at home under another pretext. His book **Tearoom Trade (1970)** corrected many prejudices, and broke the rule of **informed consent**.",
+    "**The questionnaire** is filled in by the respondent, the **schedule** by the interviewer. Both allow large numbers. **Closed** questions are easy to count, **open** ones easier to answer honestly. In a country with many languages and people who cannot read the schedule is the usual form. Bad questions are leading, double or full of long words. The answer may be what the respondent thinks **proper**.",
+    "**The interview** may be structured, half structured or free. It is a conversation with a purpose. **Feminists** such as **Ann Oakley** objected to the rule that the interviewer must give nothing of herself. Women who were asked about childbirth asked back, and it was right to answer. Caste, sex and age of both persons matter. A Dalit labourer will not tell a landlord's son everything.",
+    "**Focus groups** bring eight or ten people together and show how opinions are formed in talk. Loud voices may silence the others.",
+    "**The case study** and the **life history** follow one unit in depth. **W.I. Thomas and Florian Znaniecki** used letters and a life story in **The Polish Peasant in Europe and America (1918-20)**. In India autobiographies of Dalit writers have a similar value.",
+    "**Documents and content analysis.** Newspapers, films, court files and matrimonial advertisements can be counted and interpreted. They were not made for the researcher, which is both an advantage and a danger.",
+    "**Secondary data**, such as the **Census**, are cheap and wide. But one has to ask who counted, why, and what was left out. For a long time the work of women at home appeared nowhere.",
+    "**Experiments** are rare in sociology. **Field experiments** with random choice of villages have become common among economists. Letters of application that differ only in the **surname** have revealed discrimination by caste and religion on the Indian labour market.",
+    "**Ethics** bind all techniques: consent, no harm, protection of names, honesty about purpose, giving something back. The studied can read today.",
+    "No technique is the best. A wise researcher asks of each what it is likely to **hide**, and uses a second one to look exactly there."
+   ],
+   "src": "Reference entries on participant observation, Malinowski, Tearoom Trade, survey methodology, focus groups and content analysis"
+  },
+  {
+   "h": "Variables, hypothesis and sampling",
+   "q": "Explain the importance of hypothesis and sampling in social research.",
+   "paras": [
+    "A **concept**, such as poverty, lives in the mind. To study it one needs something that can be seen. A **variable** is a quality that can take different values: age, income, caste, attitude. The step from concept to variable is called **operationalisation**. It is the point where much is won or lost. If literacy is defined as the ability to sign one's name, the country looks better educated than it is.",
+    "**Kinds.** The **independent** variable is the supposed cause, the **dependent** one the effect. **Intervening** variables stand between, **extraneous** ones disturb. Education of mothers (independent) reduces the death of infants (dependent), partly through better use of clinics (intervening). But both may depend on wealth. To keep wealth constant is called **control**. Variables may also be **qualitative**, like religion, or **quantitative**, like number of children.",
+    "**A hypothesis** is a statement about the relation between variables which can be tested. Girls whose mothers have been to school marry later. It has sources in theory, in earlier studies, in daily observation, in contradiction between two findings. A good one is **clear, specific, testable** and connected with theory. The **null** hypothesis says that there is no relation, and the test asks whether the data allow us to reject it. **Two errors** threaten: to see a relation that is not there, and to miss one that is.",
+    "Its **use** is direction. Without it one collects everything and finds nothing. **Its danger** is a closed mind. Qualitative researchers often begin without one and let hypotheses grow in the field.",
+    "**Sampling.** Nobody can ask a billion people, and nobody needs to. A cook tastes one spoon, provided that the pot has been **stirred**. The **population** is the whole about which we wish to speak, the **frame** the list from which we draw.",
+    "**Probability** samples give everyone a known chance. **Simple random** sampling is a lottery. **Systematic** sampling takes every tenth name. **Stratified** sampling first divides the population, for example by caste or region, and draws from each part, so that small groups are not lost. **Cluster** or multi-stage sampling draws districts, then villages, then houses, and saves travel. Only here can the possible error be calculated.",
+    "**Non-probability** samples are used where no list exists or where depth is wanted. **Convenience** takes who is at hand. **Quota** fills fixed numbers of men, women, young and old. **Purposive** sampling chooses those who know. **Snowball** sampling asks each person for the next and reaches hidden groups such as addicts, migrants without papers or the very rich.",
+    "**Size** matters less than people think, and **method** more. In 1936 the American magazine **Literary Digest** collected over two million answers and forecast the wrong president, because its addresses came from telephone books and car registers. **George Gallup** was right with a much smaller and better drawn sample.",
+    "**In India** the difficulties are of a special kind: old lists, locked houses, men who answer for women, tribes in the hills whom nobody visits. Those who are hardest to reach are often those for whose sake the study is made.",
+    "A hypothesis is a question put **sharply**. A sample is a promise to listen **fairly**. Both can be broken without anybody noticing, except the careful reader."
+   ],
+   "src": "Reference entries on hypothesis, dependent and independent variables, sampling and snowball sampling"
+  },
+  {
+   "h": "Reliability, validity and research ethics",
+   "q": "Distinguish between reliability and validity. How can both be ensured in social research?",
+   "paras": [
+    "If you step on a scale three times and it shows sixty, sixty and sixty kilograms, it is **reliable**. If your true weight is sixty-five, it is not **valid**. A measure can be exact in its error. This simple picture contains one of the most important distinctions in research.",
+    "**Reliability** means consistency. The same instrument, used again by others, gives the same result. It can be tested. In the **test-retest** method the same people are asked twice. **Parallel forms** use two versions. The **split-half** method compares one half of the questions with the other. **Inter-observer** agreement asks whether two people who watch the same scene write down the same thing. Training, clear wording and written rules raise it.",
+    "**Validity** means that we measure what we claim to measure. **Face** validity asks whether it looks right. **Content** validity asks whether all sides of the concept are covered. **Criterion** validity compares with an accepted standard or with what happens later. **Construct** validity asks whether the measure behaves as theory expects. **Internal** validity concerns cause: was it really this factor? **External** validity concerns range: does it hold elsewhere?",
+    "**Examples** show the difficulty. Number of crimes registered by the police is a reliable figure. As a measure of **crime** it is poor, since many victims do not go there. A rise in reported rape may mean more violence or more **courage**. School enrolment is not learning. Days of employment are not income.",
+    "**The two may pull apart.** A closed questionnaire is reliable and may be shallow. A long friendship in a village gives valid insight and cannot be repeated by anyone. Quantitative work tends to be stronger in the first, qualitative in the second. **Yvonna Lincoln and Egon Guba** proposed other words for qualitative work: credibility, transferability, dependability. In the 1950s **Robert Redfield** and **Oscar Lewis** described the same Mexican village, **Tepoztlán**, one as harmonious, the other as full of envy. Both had looked honestly, and with different questions.",
+    "**Threats** come from all sides. The **Hawthorne effect** takes its name from studies in a factory near Chicago from **1924** onwards, in which output seemed to rise whatever was changed, because the workers received attention. Later analysis has doubted the original story, but the warning remains. Respondents wish to **please**. Interviewers hear what they hope. Memory improves the past.",
+    "**Remedies** are pilot studies, triangulation, going back to the people with the result, looking on purpose for cases that do not fit, keeping a diary of one's own prejudices, and open data that others can test.",
+    "**Ethics** belongs here, since bad ethics makes bad data. People who feel used will not tell the truth. The basic rules are **informed consent**, freedom to withdraw, protection from harm, privacy, and honesty in publication. In small places a changed name protects little. Everyone knows who the only widow with two buffaloes is. In India consent is often given by the headman or the husband, and the researcher has to ask whether the woman herself has agreed. In many colonial studies nobody was asked at all.",
+    "Research is an act of **trust** in two directions. Reliability and validity are what the scholar owes to his readers. Ethics is what he owes to those **without whom he would have nothing to write**."
+   ],
+   "src": "Reference entries on reliability, validity, the Hawthorne effect and Tearoom Trade"
+  }
+ ],
+ "traps": [
+  "A large sample is not automatically a good one. The Literary Digest poll of 1936 is the classic proof.",
+  "Correlation is not cause.",
+  "Method means a tool. Methodology means the reasoning behind the choice of tools.",
+  "The questionnaire is filled in by the respondent, the schedule by the interviewer."
+ ],
+ "q": {
+  "text": "How can qualitative and quantitative methods be combined in a study of child marriage in India?",
+  "marks": 15,
+  "frame": [
+   "Introduction: a problem with numbers and meanings.",
+   "Quantitative: survey data, age at marriage, schooling, region.",
+   "Qualitative: interviews with girls, mothers, priests, officials.",
+   "Triangulation and ethics: consent, privacy, harm.",
+   "Conclusion: what each method adds."
+  ]
+ },
+ "sources": [
+  {
+   "t": "UPSC Civil Services Examination 2026 notice (syllabus)",
+   "u": "https://www.upsc.gov.in/uploads/2026/05/Civil-Services-Preliminary-Examination-2026-Notice-E.pdf"
+  },
+  {
+   "t": "Triangulation (social science) (reference entry)",
+   "u": "https://en.wikipedia.org/wiki/Triangulation_(social_science)"
+  },
+  {
+   "t": "Sampling (statistics) (reference entry)",
+   "u": "https://en.wikipedia.org/wiki/Sampling_(statistics)"
+  },
+  {
+   "t": "Street Corner Society (reference entry)",
+   "u": "https://en.wikipedia.org/wiki/Street_Corner_Society"
+  },
+  {
+   "t": "Hawthorne effect (reference entry)",
+   "u": "https://en.wikipedia.org/wiki/Hawthorne_effect"
+  }
+ ],
+ "updated": "2026-12-24",
+ "topics": [
+  "s1l9",
+  "s1l10",
+  "s1l11"
+ ]
+}

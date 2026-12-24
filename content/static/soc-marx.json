@@ -1,0 +1,173 @@
+{
+ "id": "soc-marx",
+ "opt": "sociology",
+ "topic": "s1l12",
+ "gs": "Paper I",
+ "subject": "Sociological thinkers",
+ "title": "Karl Marx",
+ "summary": "Historical materialism, mode of production, alienation and class struggle.",
+ "intro": "Marx asked who works, who owns and who explains to the others why it must be so. This chapter presents his four main ideas with his own words, his critics and Indian applications.",
+ "sections": [
+  {
+   "h": "Four ideas",
+   "paras": [
+    "Each idea answers a different question."
+   ],
+   "table": {
+    "head": [
+     "Idea",
+     "Question",
+     "Source"
+    ],
+    "rows": [
+     [
+      "Historical materialism",
+      "What moves history?",
+      "Preface of 1859"
+     ],
+     [
+      "Mode of production",
+      "How is work organised?",
+      "Preface; Capital"
+     ],
+     [
+      "Alienation",
+      "What does work do to people?",
+      "Manuscripts of 1844"
+     ],
+     [
+      "Class struggle",
+      "Who fights whom, and why?",
+      "Manifesto of 1848"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "From situation to action",
+   "paras": [
+    "A **class in itself** shares a position. A **class for itself** knows its interest and acts. Factories, communication and crises help. Isolation and false consciousness hinder."
+   ]
+  },
+  {
+   "h": "Indian use",
+   "paras": [
+    "**A.R. Desai** on nationalism, **D.D. Kosambi** on ancient history, the **mode of production debate** of the 1970s, and the argument about caste and class."
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "h": "Historical materialism",
+   "q": "Explain Marx's materialist conception of history.",
+   "paras": [
+    "Most historians before **Karl Marx** (1818-1883) told of kings and ideas. Marx began with bread. People must eat, drink and have a roof before they can make politics, art or religion. How they produce these things shapes all the rest.",
+    "From **Hegel** he took the idea that history moves through **contradictions**. Hegel had seen in it the development of spirit. Marx put the dialectic on its feet. From **Feuerbach** he took materialism, and found it too passive. **\"The philosophers have only interpreted the world, in various ways; the point is to change it.\"**",
+    "The clearest summary stands in the **Preface of 1859**. In producing their life people enter into **relations of production** which are independent of their will and which fit a certain stage of their **material forces of production**. **\"The totality of these relations of production constitutes the economic structure of society, the real foundation, on which arises a legal and political superstructure.\"** And then the sentence that has become famous: **\"It is not the consciousness of men that determines their existence, but their social existence that determines their consciousness.\"**",
+    "**Change** comes from inside. For a time the relations of production help the forces to grow. Then they become **fetters**. Feudal bonds hindered trade and factories. An era of social revolution begins, and with the base the superstructure is transformed.",
+    "**Meaning for sociology.** Institutions cannot be understood one by one. Law, family, school and religion have to be seen in connection with economy and property. What appears as natural turns out to be **historical**. What looks like a thing, such as capital, is a **relation** between people.",
+    "**Is this economic determinism?** Marx's own words sometimes sound so. His friend **Engels** protested in letters after his death. The economic side is decisive only **in the last instance**, and the elements of the superstructure act back. In his historical writings Marx left much room for leaders, memories and accidents. **Antonio Gramsci** later stressed ideas and consent, **Louis Althusser** spoke of **relative autonomy** and of overdetermination.",
+    "**Critics** go further. **Weber** did not want to replace a one-sided materialism by a one-sided idealism, but showed that religious ideas can switch the points of history. **Popper** saw a false prophecy dressed as law. **Feminists** ask where birth and care appear in the forces of production. The five stages, taken as a scheme for every country, do not fit Asia, as Marx himself half knew.",
+    "**In Indian sociology** the method has been fruitful. **D.D. Kosambi** rewrote ancient history from ploughs, coins and tribes. **A.R. Desai**, in **Social Background of Indian Nationalism**, explained nationalism by the economic changes under British rule. **R.S. Sharma and Irfan Habib** studied feudalism and the Mughal countryside. Others objected that **caste** is not only a mask of class.",
+    "One does not need to accept the prophecy in order to use the method. Whenever an institution presents itself as sacred, eternal or good for all, Marx teaches us to ask three plain questions: who **works**, who **owns**, and who explains to the others why it must be so."
+   ],
+   "src": "Marx, Preface to A Contribution to the Critique of Political Economy, 1859; Stanford Encyclopedia of Philosophy, \"Karl Marx\""
+  },
+  {
+   "h": "Mode of production",
+   "q": "Discuss Marx's concept of mode of production and its application to pre-capitalist societies.",
+   "paras": [
+    "The **mode of production** is the way in which a society organises the making of its material life. It has two sides.",
+    "**Forces of production** are labour power, tools, machines, land, knowledge and skill. **Relations of production** are those between the people involved, above all **who owns** the means and who must work for whom. The handmill, wrote Marx in 1847, gives you society with the feudal lord, the steam mill society with the industrial capitalist. The sentence is an exaggeration, but it makes the connection clear.",
+    "**In broad outline**, says the Preface, the **\"Asiatic, ancient, feudal and modern bourgeois modes of production\"** may be named as epochs in the economic development of society. Before them stands the early community without classes, and after them, he expected, a society without classes again.",
+    "**Ancient.** The basis is **slavery**. The slave is himself a means of production.",
+    "**Feudal.** The serf has land and tools for himself but must give labour, produce or money to a lord. Here exploitation is visible: three days for myself, three for the lord. Force and custom keep it going.",
+    "**Capitalist.** The worker is **free in a double sense**: free to sell his labour power and free of everything else he might sell. The capitalist buys it at its value, but labour creates more than it costs. The difference is **surplus value**. Exploitation is hidden, since the contract looks fair. Competition forces every owner to invest, to lengthen or intensify work and to replace people by machines.",
+    "**Asiatic.** In articles and notes of the 1850s Marx described India as a land without private property in soil, with self-sufficient villages and a State that looks after water and takes the surplus. Such a society seemed not to move by itself. The British, for the lowest motives, had been the **unconscious tool of history** in breaking it. The idea is based on poor reports. **Irfan Habib** and others have shown that private rights, money rent and markets existed in Mughal India. **Karl Wittfogel** made of it a theory of **oriental despotism**. **Edward Said** counted the passages on India as a part of Orientalism.",
+    "**Transitions** were studied in detail by later Marxists. **Maurice Dobb and Paul Sweezy** quarrelled in the 1950s about the end of feudalism: was it the struggle inside the village, or trade from outside? **Robert Brenner** gave new weight to class struggle.",
+    "**Several modes may live side by side.** The French Marxists spoke of an **articulation** of modes. In the 1970s Indian scholars held a long **mode of production debate**: is Indian agriculture feudal, semi-feudal or capitalist? **Ashok Rudra, Utsa Patnaik, Amit Bhaduri** and others looked at wage labour, debt and investment. Bhaduri saw landlords who gained more from loans to tenants than from better farming, and who therefore did not want improvement. Today few doubt that capitalism rules, although in clothes of caste and patronage.",
+    "**Criticism** says that the scheme gives too little room to trade, war, religion and gender. Its value lies in a question that is easily forgotten in talk of growth and technology. New machines are not enough to describe a society. The **platform** worker with a smartphone and the weaver at a handloom may both be asked: whose is the tool, and **where does the surplus go**?"
+   ],
+   "src": "Marx, Preface of 1859 and The Communist Manifesto; reference entries on the mode of production and the Asiatic mode of production"
+  },
+  {
+   "h": "Alienation",
+   "q": "Discuss Marx's theory of alienation. Is it relevant to work today?",
+   "paras": [
+    "In Paris in **1844** the young Marx filled notebooks that were printed only in **1932**. They contain his most human theme. The word **alienation** was known from Hegel and Feuerbach. Feuerbach had said that people place their best qualities in a God and then kneel before him. Marx found the same reversal in the factory.",
+    "**\"The more the worker spends himself, the more powerful becomes the alien world of objects which he creates over and against himself, the poorer he himself – his inner world – becomes.\"** Labour produces palaces for the rich and hovels for the worker.",
+    "He distinguishes **four** sides.",
+    "**From the product.** What the worker makes does not belong to him and faces him as a strange power.",
+    "**From the act of working.** **\"Labor is external to the worker\"**. In his work he **\"does not affirm himself but denies himself, does not feel content but unhappy\"**. It is forced labour. As soon as there is no compulsion, it is avoided like the plague. He feels human only in eating, drinking and sleeping, which are common to all animals.",
+    "**From his species-being.** People differ from animals because they produce freely, consciously and according to the laws of beauty. When work is only a means to stay alive, this human quality is lost.",
+    "**From other people.** If the product is alien to me, it belongs to another. Relations between people take the form of relations between owners and sellers.",
+    "**The cause** is not the machine and not human nature. It is **private property** in the means of production together with division of labour. The remedy is therefore not kindness but another society. In **Capital** the word becomes rare, and its place is taken by the **fetishism of commodities**, in which relations between people take the form of relations between things.",
+    "**Later use.** **Robert Blauner**, in **Alienation and Freedom (1964)**, turned the idea into something that can be measured: powerlessness, meaninglessness, isolation and self-estrangement. He compared printers, textile workers, car workers and chemical workers. Alienation was highest at the assembly line and fell again with automation. **Marxists** answered that he had measured feelings and forgotten ownership. A contented slave is still a slave. **Harry Braverman**, in **Labor and Monopoly Capital (1974)**, showed how management since **Taylor** separates planning from doing and takes skill away. **Erich Fromm and Herbert Marcuse** found alienation in **consumption**: people recognise themselves in their cars.",
+    "**Criticism.** The idea of a true human essence is hard to prove. Work in socialist factories was no less dull. **Weber** would say that the separation of the worker from the means is found in the army, the office and the university too, and belongs to rational organisation as such.",
+    "**Today** the theme has returned in new places. In a **call centre** of Gurugram young people take foreign names and voices. **Arlie Hochschild** described, in **The Managed Heart (1983)**, the **emotional labour** of flight attendants whose smile belongs to the company. A driver for a platform is directed and dismissed by an **algorithm** that he cannot see. The office worker who earns well and asks on Sunday evening what it is all for has understood a page of the manuscripts without having read it.",
+    "Marx measured a society not only by what people **have** in it, but by what they **become** in it. That measure is older than communism, and will outlive it."
+   ],
+   "src": "Marx, \"Estranged Labour\", 1844; Stanford Encyclopedia of Philosophy, \"Alienation\"; reference entries on Blauner and Braverman"
+  },
+  {
+   "h": "Class and class struggle",
+   "q": "\"The history of all hitherto existing society is the history of class struggles.\" Discuss.",
+   "paras": [
+    "**\"The history of all hitherto existing society is the history of class struggles.\"** So begins the first chapter of the **Manifesto** of 1848. Freeman and slave, lord and serf, guild-master and journeyman, in a word oppressor and oppressed, stood in constant opposition.",
+    "**What is a class?** Marx never finished the chapter in which he wished to define it. From his writings it is clear that class is not a matter of **income** or of prestige. It is a **relation**: the place of a group in production, above all whether it owns the means. Where one class lives by the labour of another, their interests are opposed, whether they know it or not.",
+    "**In capitalism** society splits more and more into **two great hostile camps, bourgeoisie and proletariat**. He knew other groups: small owners, peasants, landlords, the ragged poor. He expected most of them to sink into the working class.",
+    "**From situation to action.** Capital has created for the mass of workers a common situation and common interests. **\"This mass is thus already a class as against capital, but not yet for itself.\"** In struggle it becomes united and **\"constitutes itself as a class for itself\"**. What helps is concentration in factories, better communication, repeated crises, and the narrowing of differences between workers. What hinders is isolation, as among the French **peasants**, whom he compared with potatoes in a sack, and **false consciousness**, a term of Engels, in which the ideas of the ruling class are taken for one's own.",
+    "**The end** he foresaw. Profit tends to fall, crises grow, misery and organisation increase together, and the expropriators are expropriated.",
+    "**What happened?** Workers won the vote, unions and welfare. Real wages rose. A large **middle class** of employees appeared. Revolutions came in poor agrarian countries. Nation and religion often proved stronger than class, first of all in August 1914.",
+    "**Critics.** **Weber** added **status** and **party** and counted several classes by their chances on the market. **Ralf Dahrendorf**, in **Class and Class Conflict in Industrial Society (1959)**, noted that ownership and control had separated. Conflict is about **authority** and not only property, and in an open society it is regulated and need not become revolution. **Functionalists** thought that inequality rewards talent.",
+    "**Defenders** renewed the theory. **Erik Olin Wright** described **contradictory class locations**: a manager is exploited and exploits at once. **E.P. Thompson**, in **The Making of the English Working Class (1963)**, insisted that class is not a thing but something that **happens** when people share experience and feel their interests against others. **Bourdieu** added cultural capital.",
+    "**In India** class and caste cross. **B.R. Ambedkar** remarked that caste is a division not only of labour but of **labourers**. Landless workers of one caste have been set against those of another. **Béteille's** village study of **1965** showed how caste, class and power, once joined in the Brahmin landowner, were drifting apart.",
+    "The two camps did not form as expected. But where wealth and power are as unequally divided as they are today, it would be strange to declare the subject closed. Class struggle is seldom absent. Sometimes only **one side** is aware of it."
+   ],
+   "src": "The Communist Manifesto, 1848; The Poverty of Philosophy, 1847; reference entries on Dahrendorf and class consciousness"
+  }
+ ],
+ "traps": [
+  "The famous sentence speaks of social existence and consciousness, not of technology alone.",
+  "False consciousness is a term used by Engels, not by Marx.",
+  "Alienation is described most fully in the early manuscripts, which were published only in 1932.",
+  "For Marx class depends on ownership, not on income."
+ ],
+ "q": {
+  "text": "Discuss the relevance of Marx's theory of alienation to work in the platform economy.",
+  "marks": 15,
+  "frame": [
+   "Introduction: four sides of alienation.",
+   "Application: product, process, self, others in app-based work.",
+   "Later theory: Blauner, Braverman, Hochschild.",
+   "Limits: flexibility valued by workers, ownership still the issue.",
+   "Conclusion: labour codes and organisation."
+  ]
+ },
+ "sources": [
+  {
+   "t": "UPSC Civil Services Examination 2026 notice (syllabus)",
+   "u": "https://www.upsc.gov.in/uploads/2026/05/Civil-Services-Preliminary-Examination-2026-Notice-E.pdf"
+  },
+  {
+   "t": "Marx, Preface to A Contribution to the Critique of Political Economy",
+   "u": "https://www.marxists.org/archive/marx/works/1859/critique-pol-economy/preface.htm"
+  },
+  {
+   "t": "Marx, Estranged Labour",
+   "u": "https://www.marxists.org/archive/marx/works/1844/manuscripts/labour.htm"
+  },
+  {
+   "t": "Stanford Encyclopedia of Philosophy, Karl Marx",
+   "u": "https://plato.stanford.edu/entries/marx/"
+  },
+  {
+   "t": "Stanford Encyclopedia of Philosophy, Alienation",
+   "u": "https://plato.stanford.edu/entries/alienation/"
+  }
+ ],
+ "updated": "2026-12-24",
+ "topics": [
+  "s1l12"
+ ]
+}

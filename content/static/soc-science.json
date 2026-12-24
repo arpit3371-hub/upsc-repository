@@ -1,0 +1,206 @@
+{
+ "id": "soc-science",
+ "opt": "sociology",
+ "topic": "s1l4",
+ "gs": "Paper I",
+ "subject": "Fundamentals of sociology",
+ "title": "Sociology as science",
+ "summary": "Scientific method and its critics, research perspectives, positivism, value-freedom and interpretive approaches.",
+ "intro": "Can people be studied as stars and stones are studied? This chapter follows the argument from Comte and Durkheim to Weber, Popper, Kuhn, the Frankfurt School and the feminists.",
+ "sections": [
+  {
+   "h": "Two pictures of the science",
+   "paras": [
+    "Most debates in this unit come from the contrast in this table."
+   ],
+   "table": {
+    "head": [
+     "Question",
+     "Positivist answer",
+     "Interpretive answer"
+    ],
+    "rows": [
+     [
+      "What is society?",
+      "A reality outside us, with laws",
+      "A web of meanings made by people"
+     ],
+     [
+      "Aim",
+      "Explain and predict",
+      "Understand"
+     ],
+     [
+      "Method",
+      "Measurement, survey, comparison",
+      "Observation, conversation, texts"
+     ],
+     [
+      "Role of the researcher",
+      "Neutral observer",
+      "Part of what is studied"
+     ],
+     [
+      "Main names",
+      "Comte, Durkheim, Lazarsfeld",
+      "Dilthey, Weber, Schutz, Garfinkel"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Three philosophers of science",
+   "paras": [
+    "**Popper**: science is what can be refuted. **Kuhn**: science moves by paradigms and revolutions. **Feyerabend**: no single method has ever ruled science."
+   ]
+  },
+  {
+   "h": "Values",
+   "paras": [
+    "Weber separated **value-relevance** in choosing a question from **value-freedom** in analysing it. Myrdal asked for values to be **declared**, Gouldner for **reflexive** sociology."
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "h": "Science, scientific method and its critique",
+   "q": "Is sociology a science? Discuss with reference to the nature of scientific method.",
+   "paras": [
+    "A **science** is not a collection of facts. It is a way of obtaining knowledge that others can check. Its usual marks are observation, clear concepts, testable statements, search for general explanation, and openness to criticism.",
+    "**The method** is described in steps: choose a problem, read what is known, form a hypothesis, collect evidence, analyse, conclude, publish. Two directions are possible. **Induction**, praised by **Francis Bacon**, climbs from cases to laws. **Deduction** goes down from theory to cases.",
+    "**Karl Popper** attacked induction. A thousand white swans do not prove that all swans are white. One black swan proves that they are not. The mark of science is therefore not proof but **falsifiability**. A theory must say what would refute it. He reproached Marxism and psychoanalysis with explaining every possible event, and thus nothing. We learn by **conjectures and refutations**.",
+    "**Thomas Kuhn**, in **The Structure of Scientific Revolutions (1962)**, looked at what scientists really do. Most of the time they practise **normal science** within a **paradigm**, a shared example of good work, and do not try to refute it. Anomalies pile up, a crisis follows, and a revolution brings a new paradigm. The change resembles a conversion as much as a proof. If Kuhn is right, sociology, with many schools at the same time, is in a state without a single paradigm. **George Ritzer** has called it a **multiple-paradigm** science.",
+    "**Paul Feyerabend** in **Against Method (1975)** went to the end of this road. Great discoveries broke all the rules. The only principle that does not hinder progress is that **anything goes**.",
+    "**Can society be studied in this way?** Four doubts are raised. **Experiments** are seldom possible or permitted. People **know** that they are studied and change their behaviour. A forecast can fulfil or destroy itself: **Robert Merton** gave the example of a sound bank that fails because people believe it will. Human action has **meaning**, which a stone does not have. And the observer belongs to what he observes.",
+    "**Answers** can be given to each. Astronomy too makes no experiments. Comparison and statistics replace them in part. Even physics disturbs what it measures. Meaning can be studied with care, and its interpretation can be checked against other evidence. Prediction is weak, but so it is for earthquakes.",
+    "**Kinds of position** follow. **Positivists** say that sociology is a science in the same sense as biology. **Interpretivists** say that it is a science of another kind. **Critical** thinkers say that a science which only describes what is helps those who rule. **Postmodernists** such as **Lyotard** distrust every great story, including that of science.",
+    "A sober conclusion is possible. If science means laws like that of gravity, sociology has none. If it means **disciplined doubt**, public evidence and readiness to be corrected, it can be one, and is one where it is done well. What makes a study scientific is not its subject and not its numbers. It is the question that the researcher is obliged to answer: **how do you know, and what would change your mind?**"
+   ],
+   "src": "Stanford Encyclopedia of Philosophy, \"Karl Popper\" and \"Thomas Kuhn\"; reference entry on Against Method"
+  },
+  {
+   "h": "Major theoretical strands of research methodology",
+   "q": "Discuss the major theoretical perspectives that guide sociological research.",
+   "paras": [
+    "**Method** is a tool, such as an interview. **Methodology** is the reasoning about tools: what is real in society, what can we know of it, and which tool fits. Behind every research plan stands a picture of society, and it is better to know it than to be led by it without knowing.",
+    "**Functionalism** pictures society as a system of parts. **Durkheim, Malinowski, Radcliffe-Brown, Parsons and Merton** ask what an institution **contributes** to the whole. The researcher looks for the hidden use of strange customs. The approach is strong on order and connection and weak on conflict, power and change.",
+    "**Conflict theory** and **Marxism** see groups with opposed interests. The question is **who benefits**. The researcher studies ownership, exploitation and ideology, and mistrusts harmony. **Ralf Dahrendorf** moved the centre from property to **authority**. **Lewis Coser** showed that conflict can bind groups together. The weakness is a tendency to find what one has come to look for.",
+    "**Structuralism**, from **Claude Lévi-Strauss**, looks for deep patterns below what people say, as grammar lies below speech. **Louis Dumont's** study of caste as a system of ideas belongs here.",
+    "**Symbolic interactionism**, from **Mead** and **Herbert Blumer**, begins at the bottom. Blumer gave three premises: people act towards things on the basis of **meanings**, meanings arise in **interaction**, and they are changed by **interpretation**. The researcher must watch and listen in natural settings. **Erving Goffman** described daily life as a stage. The approach is rich in detail and has little to say about large structures.",
+    "**Phenomenology and ethnomethodology**, from **Schutz and Garfinkel**, ask how the feeling of a common reality is produced at all.",
+    "**Critical theory** of the Frankfurt School, with **Horkheimer, Adorno, Marcuse and Habermas**, combines explanation with the aim of **emancipation**. Knowledge that only counts and predicts serves administration. Habermas separated three interests that guide knowledge: technical control, understanding, and liberation.",
+    "**Feminist** methodology asks whose experience has been taken for human experience. **Dorothy Smith** started from the everyday world of women, and **Sandra Harding** spoke of **strong objectivity**. To begin from the lives of those below shows what is invisible from above. **Dalit** scholars such as **Gopal Guru and Sharmila Rege** have argued in a similar way in India, and asked who is allowed to be a theorist and who only supplies the experience.",
+    "**Structure or agency?** All these strands differ on this point. Newer authors tried to end the quarrel. For **Giddens** structures are both the medium and the result of action, which he called **structuration**. **Bourdieu** used **habitus, capital and field**.",
+    "**How to choose?** Not by loyalty. Different problems call for different eyes. A study of dowry deaths may count cases as a positivist does, listen to families as an interactionist, ask who gains with Marx and Engels, and whose word is believed with the feminists. Several strands may be combined, provided that their **assumptions** are stated. A theory is like a lamp. It lights one side of the object, and a researcher should know **on which side the shadow falls**."
+   ],
+   "src": "Reference entries on symbolic interactionism, critical theory, phenomenology and standpoint theory; Stanford Encyclopedia of Philosophy, \"Critical Theory\""
+  },
+  {
+   "h": "Positivism and its critique",
+   "q": "Critically examine positivism as a methodology of sociology.",
+   "paras": [
+    "**Positivism** is the belief that the methods of natural science are the only road to reliable knowledge, about society as well.",
+    "**Comte** gave the programme. The human mind passes through three stages. It explains events first by gods, then by abstract essences, and finally by **laws**, that is, constant relations between facts. In the positive stage it gives up asking for last causes. Knowledge has a practical purpose: to know in order to **foresee**, to foresee in order to act. Scientists of society would guide a peaceful industrial order. Late in life he founded a **Religion of Humanity** with himself as high priest, which embarrassed his followers.",
+    "**John Stuart Mill** and **Herbert Spencer** spread the idea in England. **Durkheim** disliked the word and made the best use of the thing: treat social facts as **things**, explain them by other social facts, use statistics.",
+    "In the twentieth century the **logical positivists** of Vienna declared that a sentence which cannot be verified is meaningless. In America survey research, scales and tables ruled sociology after 1940. **Paul Lazarsfeld** was its master.",
+    "**Principles** may be summed up. There is one scientific method for all sciences. Only what can be observed counts. The aim is laws of cause and effect. Facts and values are separate. The researcher is neutral.",
+    "**Criticism** came from several directions.",
+    "From **hermeneutics**: **Wilhelm Dilthey** said that nature we explain, the life of the mind we **understand**. A wink and a twitch look alike to the camera. Only one of them is a message.",
+    "From **Popper**, who called himself no positivist: observation is always guided by theory, and nothing is ever verified.",
+    "From the **Frankfurt School**: in the dispute that began at Tübingen in **1961 Theodor Adorno** met Popper. Adorno argued that a method which measures opinions takes for given what society has first made of people. Counting the world as it is helps to **keep** it as it is.",
+    "From **interactionists**: a questionnaire forces answers into boxes made at a desk. **Mills** made fun of **abstracted empiricism**, great technique applied to small questions.",
+    "From **feminists** and post-colonial scholars: the neutral observer has turned out to be a man, white and well paid. **Census** officers in India did not only count castes. They fixed them.",
+    "**Defence.** Without some of its virtues social science would be opinion. The demand for evidence, clear definitions and repeatable procedures protects the weak too. Statistics made visible the missing girls, deaths of infants and wage gaps. **Christopher Bryant** and others remind us that positivism is several things and that not all fall together.",
+    "Today few call themselves positivists, and many work like them, only more modestly. They speak of **probabilities** and not of laws, and call it post-positivism. The mistake of positivism was not that it wanted to measure. It was the belief that what cannot be measured **does not matter**."
+   ],
+   "src": "Stanford Encyclopedia of Philosophy, \"Auguste Comte\" and \"Critical Theory\"; reference entries on positivism and the positivism dispute; Comte, A General View of Positivism (Project Gutenberg)"
+  },
+  {
+   "h": "Fact, value and objectivity",
+   "q": "\"Value-neutrality is neither possible nor desirable in sociology.\" Comment.",
+   "paras": [
+    "A **fact** says what is the case. A **value** says what is good. Since **David Hume** it has been held that no number of facts leads to an ought. Yet sociologists study matters in which they have a stake. A man has a view on dowry, a Brahmin or a Dalit on caste. Can they be **objective**?",
+    "**Durkheim** thought so, if the researcher frees himself from all **preconceptions** and treats social facts like things unknown to him.",
+    "**Weber** gave the most careful answer. He separated two relations to values. In the **choice** of a problem values are unavoidable and useful. We study what seems important to us. He called this **value-relevance**. In the **analysis** and in the result they must be silent. This is **value-freedom**. If the evidence is against his own party, the scholar must say so. An empirical science, he held, cannot teach anyone what he **should** do, only what he can do and, in certain circumstances, what he wishes to do. In his lecture **Science as a Vocation** he told his students that the platform of a professor is not for prophets. Weber did not want scholars without convictions. He himself was a fierce politician. He wanted the two roles to be kept apart and honestly marked.",
+    "**Critics** doubt that the line can be held.",
+    "**Gunnar Myrdal**, who studied race in America, said that value-free social science has never existed. The right course is to put one's values **openly on the table**.",
+    "**Alvin Gouldner** wrote a famous essay with the title **Anti-Minotaur: The Myth of a Value-Free Sociology (1962)**. Neutrality had become an excuse for selling research to anybody and for having no opinion on war. He asked for a **reflexive** sociology, in which the researcher studies his own place too.",
+    "**Howard Becker** asked in 1967: **Whose side are we on?** One is always seen as taking sides, and the word of those above is believed more easily.",
+    "**Marxists and feminists** claim that some standpoints see more. The servant knows more about the master than the master about the servant.",
+    "**What can objectivity still mean?** Three meanings should be separated. It is not a **view from nowhere**. It can be a **procedure**: open data, stated methods, tests by others. And it can be a **community** in which people of different background criticise each other. **Popper** said that the objectivity of science is not a matter of the individual scientist but the social result of mutual criticism. For this reason a discipline with only upper-caste men in it is not only unjust. It is also **less objective**.",
+    "**In India** the question is alive. **Srinivas** was asked whether a Brahmin sees the village from the Brahmin street. He answered frankly that his caste had opened some doors and closed others. **Béteille** defended the calling of the scholar against that of the activist.",
+    "A good rule follows from Weber and his critics together. Choose your question with your **heart**, collect the evidence with your **head**, and tell the reader what your heart had wanted. The dangerous researcher is not the one who has values. It is the one who believes that he **has none**."
+   ],
+   "src": "Weber, \"Science and Sociology\" texts (Marxists Internet Archive); Stanford Encyclopedia of Philosophy, \"Scientific Objectivity\" and \"Max Weber\"; reference entry on Alvin Gouldner"
+  },
+  {
+   "h": "Non-positivist methodologies",
+   "q": "Examine the contribution of interpretive and phenomenological approaches to sociological research.",
+   "paras": [
+    "If a visitor from another planet saw people putting coloured papers into a box, he could count them exactly and would not know that they were **voting**. To know this he would have to understand what it means to them. This is the starting point of all non-positivist methods.",
+    "**Hermeneutics**, the art of interpreting texts, supplied the first model. **Dilthey** extended it to human expression in general. To understand a part we need the whole, and to understand the whole we need the parts. This is the hermeneutic **circle**.",
+    "**Weber** made it a method of sociology. **Verstehen**, understanding, may be **direct**, when we see that a man is chopping wood. It may be **explanatory**, when we grasp why he does so: for wages, for his own stove, or in anger. Weber did not stop at sympathy. An interpretation that is plausible must also be tested by **causal** evidence. For him the two belong together.",
+    "**Phenomenology** goes back to the philosopher **Edmund Husserl**. **Alfred Schutz** carried it into sociology. In the natural attitude we do not doubt the world. We handle it by **types**: postman, aunt, policeman. **Peter Berger and Thomas Luckmann**, in **The Social Construction of Reality (1966)**, showed how such types become institutions. People create a rule, the rule stands before their children as a hard fact, and the children take it into themselves. Society is a human product, an objective reality, and man is a social product.",
+    "**Ethnomethodology** is the study of the methods that ordinary people use to make sense. **Garfinkel** listened to juries and watched queues. Order is not simply there. It is **achieved** every moment.",
+    "**Symbolic interactionism** studied how a self and a career are formed. **Howard Becker** described how one learns to become a marijuana user, and how the **label** outsider makes a deviant.",
+    "**Ethnography** is the common craft. **Clifford Geertz** called its aim **thick description**: to make clear what a wink meant.",
+    "**In India** such work uncovered what tables had missed. **M.N. Srinivas** saw in Rampura that the order of castes was argued over daily, and was not the neat ladder of the books. **Veena Das** has written on suffering after the violence of 1947 and 1984, where silence itself had to be read.",
+    "**Strengths**: closeness to life, room for surprise, respect for those who are studied, a cure against false obviousness.",
+    "**Weaknesses**: Results depend on the person of the researcher. Small cases are hard to generalise. Meanings that people give may be **mistaken** or serve to cover interest. **Marxists** say that understanding what workers think does not tell us who owns the factory. **Giddens** adds that ethnomethodology describes how conversation works and forgets that some always have the last word.",
+    "The quarrel between explaining and understanding is now calmer. Most would agree with Weber that sociology needs both. Numbers tell us **how many**. Meanings tell us **what it was that we have counted**."
+   ],
+   "src": "Stanford Encyclopedia of Philosophy, \"Alfred Schutz\"; reference entries on Verstehen, ethnomethodology and symbolic interactionism; Internet Encyclopedia of Philosophy, \"George Herbert Mead\""
+  }
+ ],
+ "traps": [
+  "Popper did not call himself a positivist. He was a critic of the Vienna Circle.",
+  "Value-freedom does not mean that the sociologist has no values.",
+  "Durkheim's rule to treat social facts as things does not mean that they are material objects.",
+  "Weber joined understanding with causal explanation. He did not choose one of them."
+ ],
+ "q": {
+  "text": "Critically examine the view that sociology can be a value-free science.",
+  "marks": 15,
+  "frame": [
+   "Introduction: fact and value.",
+   "For: Durkheim, Weber's two steps.",
+   "Against: Myrdal, Gouldner, Becker, feminists.",
+   "Meanings of objectivity: procedure and criticism by others.",
+   "Conclusion: declared values and honest method."
+  ]
+ },
+ "sources": [
+  {
+   "t": "UPSC Civil Services Examination 2026 notice (syllabus)",
+   "u": "https://www.upsc.gov.in/uploads/2026/05/Civil-Services-Preliminary-Examination-2026-Notice-E.pdf"
+  },
+  {
+   "t": "Stanford Encyclopedia of Philosophy, Scientific Objectivity",
+   "u": "https://plato.stanford.edu/entries/scientific-objectivity/"
+  },
+  {
+   "t": "Stanford Encyclopedia of Philosophy, Karl Popper",
+   "u": "https://plato.stanford.edu/entries/popper/"
+  },
+  {
+   "t": "Stanford Encyclopedia of Philosophy, Thomas Kuhn",
+   "u": "https://plato.stanford.edu/entries/thomas-kuhn/"
+  },
+  {
+   "t": "Stanford Encyclopedia of Philosophy, Alfred Schutz",
+   "u": "https://plato.stanford.edu/entries/schutz/"
+  },
+  {
+   "t": "Max Weber on science and sociology (Marxists Internet Archive)",
+   "u": "https://www.marxists.org/reference/subject/philosophy/works/ge/weber.htm"
+  }
+ ],
+ "updated": "2026-12-24",
+ "topics": [
+  "s1l4",
+  "s1l5",
+  "s1l6",
+  "s1l7",
+  "s1l8"
+ ]
+}

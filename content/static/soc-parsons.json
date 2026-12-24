@@ -1,0 +1,139 @@
+{
+ "id": "soc-parsons",
+ "opt": "sociology",
+ "topic": "s1l15",
+ "gs": "Paper I",
+ "subject": "Sociological thinkers",
+ "title": "Talcott Parsons",
+ "summary": "The social system, AGIL and pattern variables.",
+ "intro": "Parsons tried to give sociology one general theory. This chapter explains his system in plain words, with the objections that brought it down and the parts that survived.",
+ "sections": [
+  {
+   "h": "AGIL",
+   "paras": [
+    "Every system has four problems to solve."
+   ],
+   "table": {
+    "head": [
+     "Letter",
+     "Function",
+     "Part of society"
+    ],
+    "rows": [
+     [
+      "A",
+      "Adaptation",
+      "Economy"
+     ],
+     [
+      "G",
+      "Goal attainment",
+      "Polity"
+     ],
+     [
+      "I",
+      "Integration",
+      "Law and community"
+     ],
+     [
+      "L",
+      "Latency, or pattern maintenance",
+      "Family, school, religion"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Pattern variables",
+   "paras": [
+    "Affectivity or neutrality. Diffuseness or specificity. Particularism or universalism. Ascription or achievement. The fifth, self or collectivity, was later dropped."
+   ]
+  },
+  {
+   "h": "Main criticisms",
+   "paras": [
+    "Grand theory without history (**Mills**), a utopia without conflict (**Dahrendorf**), an oversocialized picture of man (**Wrong**)."
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "h": "The social system and AGIL",
+   "q": "Explain Parsons's theory of the social system.",
+   "paras": [
+    "**Talcott Parsons** (1902-1979), a minister's son who taught at Harvard, tried to do for sociology what great theories had done for physics. For twenty years after the war his language was that of the subject itself.",
+    "**First step: action.** In **The Structure of Social Action (1937)** he read **Marshall, Pareto, Durkheim and Weber** and claimed that they had moved towards the same point without knowing it. Human beings are neither driven only by conditions, as positivists think, nor only by ideas. In every **unit act** there is an actor, an end, a situation with means and conditions, and **norms** that guide the choice. This he called a **voluntaristic** theory.",
+    "Behind it stood the question of **Hobbes**: why is there no war of all against all? Force and contract are not enough. Order is possible because people share **values**.",
+    "**Second step: system.** In **The Social System (1951)** single acts are joined in patterns. The unit is no longer the act but the **status-role**. Three systems meet in every action: the **personality** with its needs, the **social** system of roles, and the **cultural** system of values and symbols. Later he added the **organism**. They fit because of two processes. In **socialisation** the child takes the values of society into itself, so that it wants what it must do. **Social control** brings back those who depart from the line.",
+    "**Third step: functions.** With **Robert Bales** he found, about **1953**, that every system has four problems to solve. The initials form the word **AGIL**.",
+    "**Adaptation**: obtaining resources from the environment. In society this is the task of the **economy**.",
+    "**Goal attainment**: setting aims and moving people towards them. This is the task of the **polity**.",
+    "**Integration**: keeping the parts together. **Law** and community do this.",
+    "**Latency** or pattern maintenance: renewing motivation and values. **Family, school and religion** serve this need.",
+    "The systems exchange with each other as in a market. Money, power, influence and commitment are the media. **Information** controls from above, from culture downwards, while **energy** conditions from below. This is his **cybernetic hierarchy**.",
+    "**Change** is chiefly a moving **equilibrium**. A disturbance in one part leads to adjustment in the others. In the 1960s he added an **evolutionary** view: societies become more **differentiated**, adapt better, include more people and develop more general values. The family that was once workshop, school and hospital keeps only love and early education.",
+    "**Criticism** was as great as the theory. **C. Wright Mills** translated pages of his prose into a few plain sentences and called it **grand theory**, which floats above history. **Ralf Dahrendorf** spoke of a **utopia** without conflict, coercion or time. **Alvin Gouldner** heard the voice of a contented America. **Dennis Wrong** in **1961** criticised the **oversocialized** picture of man, who has no body and no revolt. **Feminists** were angry at a theory in which the father earns, the mother comforts, and this is called functional. Everything that exists seems to be needed, which is hard to test.",
+    "**Defence and return.** **Jeffrey Alexander** revived a **neofunctionalism** in the 1980s. **Niklas Luhmann** built his own theory of systems from Parsons. **Habermas** learned from him how money and administration steer without words.",
+    "**For India** the scheme was used in studies of modernisation, and it teaches one habit worth keeping. When one institution changes, look at what the **others** must now do. If young people leave for the city, who will care for the old, settle quarrels and teach songs? A society that leaves such a function without an answer will feel it, whatever its rate of growth."
+   ],
+   "src": "Reference entries on Talcott Parsons, The Structure of Social Action, action theory and the AGIL paradigm"
+  },
+  {
+   "h": "Pattern variables",
+   "q": "What are pattern variables? How do they help in analysing social change?",
+   "paras": [
+    "A stranger falls in the street. Shall I help because he is a human being, or only if he is one of ours? A teacher marks the paper of her nephew. In thousands of situations people have to **choose** between two directions before they can act. **Parsons** put these choices into a list, which he developed with **Edward Shils** around **1951**. He called them **pattern variables**.",
+    "**Affectivity or affective neutrality.** May feelings be shown at once, or must they be held back? The mother may, the judge may not.",
+    "**Diffuseness or specificity.** Does the relation concern the whole person or one purpose only? With a friend anything may come up, with the ticket clerk only the ticket.",
+    "**Universalism or particularism.** Is the other judged by a general standard or by his special relation to me? The examination is universalistic, the marriage advertisement particularistic.",
+    "**Ascription or achievement**, also called quality or performance. Does it matter who he **is** by birth, sex and age, or what he has **done**?",
+    "**Self-orientation or collectivity-orientation.** Do I pursue my own interest or that of the group? This fifth pair was later dropped.",
+    "The variables describe three things at once: needs of the person, expectations of a role, values of a culture. A **role** may be defined by a combination. The **doctor**, Parsons's favourite example, should be universalistic, achieved by training, specific, neutral in feeling and oriented to the good of the patient. This explains why it disturbs us if he asks about our caste or sells us shares.",
+    "**Societies** can be compared too. He built four types from two of the pairs. The **United States** stood for universalism with achievement, **classical China** for particularism with achievement, pre-war **Germany** for universalism with ascription, **Latin America** for particularism with ascription. Such portraits say as much about the painter as about the models.",
+    "**Use in the study of change.** Behind the list stands the older opposition of **Tönnies**, community and association. Theorists of **modernisation** such as **Bert Hoselitz** turned it into a ladder. Traditional societies are ascriptive, particularistic and diffuse, modern ones the reverse. To develop means to change sides.",
+    "**Criticism** aimed at this use. **Andre Gunder Frank** answered in 1967 that in America too the best posts are given by family and race, and in poor countries modern firms follow strict calculation when they exploit. **Joseph Gusfield** showed, with India as his example, that tradition and modernity are **not enemies** and often help each other. The pairs are ends of a scale and not boxes. Real roles contain **both**. A good nurse is neutral and warm. Whose pattern is called normal is a matter of power. The free, neutral, achieving person looks much like a middle-class man whose wife takes care of affectivity at home.",
+    "**In India** the list is a fine instrument for observation. **Reservation** asks for ascription in order to reach fairness that universalism had promised and not given. A bank clerk treats a customer by rule, until he discovers that they come from the same village. **Caste associations** use particular ties to win places in universal examinations. The matrimonial page wants a bride with an MBA, fair, and of a certain sub-caste: **achievement and ascription in one line**.",
+    "Parsons thought that modern people have made their choice. The daily life of a large Indian office suggests that they choose **again every morning**, and sometimes twice before lunch."
+   ],
+   "src": "Reference entries on Talcott Parsons and pattern variables"
+  }
+ ],
+ "traps": [
+  "The unit act belongs to the book of 1937, the social system to that of 1951.",
+  "Latency does not mean latent function. The second term is Merton's.",
+  "Pattern variables are choices that apply to persons, roles and cultures, not only to societies."
+ ],
+ "q": {
+  "text": "Do pattern variables help in understanding the change from tradition to modernity in India?",
+  "marks": 15,
+  "frame": [
+   "Introduction: the four or five pairs.",
+   "Use: caste to occupation, kin to contract.",
+   "Critique: Gusfield, Frank, mixture of both poles.",
+   "Indian examples: reservation, matrimonial advertisements, caste associations.",
+   "Conclusion: a scale and not a ladder."
+  ]
+ },
+ "sources": [
+  {
+   "t": "UPSC Civil Services Examination 2026 notice (syllabus)",
+   "u": "https://www.upsc.gov.in/uploads/2026/05/Civil-Services-Preliminary-Examination-2026-Notice-E.pdf"
+  },
+  {
+   "t": "Talcott Parsons (reference entry)",
+   "u": "https://en.wikipedia.org/wiki/Talcott_Parsons"
+  },
+  {
+   "t": "AGIL paradigm (reference entry)",
+   "u": "https://en.wikipedia.org/wiki/AGIL_paradigm"
+  },
+  {
+   "t": "Pattern variables (reference entry)",
+   "u": "https://en.wikipedia.org/wiki/Pattern_variables"
+  }
+ ],
+ "updated": "2026-12-24",
+ "topics": [
+  "s1l15"
+ ]
+}

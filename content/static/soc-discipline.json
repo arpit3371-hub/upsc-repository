@@ -1,0 +1,152 @@
+{
+ "id": "soc-discipline",
+ "opt": "sociology",
+ "topic": "s1l1",
+ "gs": "Paper I",
+ "subject": "Fundamentals of sociology",
+ "title": "Sociology: the discipline",
+ "summary": "How sociology was born, what it studies, how it differs from its neighbours and from common sense.",
+ "intro": "Sociology began when Europe's old order broke down and people had to ask what holds a society together. This chapter explains its birth, its field and its difficult relation to what everybody already knows.",
+ "sections": [
+  {
+   "h": "Three revolutions, one new science",
+   "paras": [
+    "Each revolution raised a question that the new science tried to answer."
+   ],
+   "table": {
+    "head": [
+     "Change",
+     "What it did",
+     "Question it raised"
+    ],
+    "rows": [
+     [
+      "Enlightenment and science",
+      "Showed that nature follows laws",
+      "Does society follow laws too?"
+     ],
+     [
+      "French Revolution of 1789",
+      "Broke an order that seemed eternal",
+      "What holds people together?"
+     ],
+     [
+      "Industrial Revolution",
+      "Created factories, cities and classes",
+      "What happens to family, faith and work?"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Sociology and its neighbours",
+   "paras": [
+    "**History** studies the single event, **economics** choice, **political science** the State, **psychology** the mind. Sociology studies **relations, groups and institutions**. It is defined by its point of view more than by a territory."
+   ]
+  },
+  {
+   "h": "Common sense",
+   "paras": [
+    "Common sense is practical and local. Sociology is **systematic, comparative and open to correction**. The two exchange ideas in both directions, which Giddens calls the **double hermeneutic**."
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "h": "Modernity, social change in Europe and the birth of sociology",
+   "q": "How did the intellectual and social changes in Europe lead to the emergence of sociology?",
+   "paras": [
+    "People have thought about society for as long as they have lived in it. **Kautilya, Plato and Ibn Khaldun**, whose Muqaddimah was written in the fourteenth century, asked how groups hold together and why they fall. Yet a separate science of society appeared only in nineteenth-century Europe. Something had to become a **question** that had not been one before.",
+    "Three revolutions made it so.",
+    "The **intellectual** revolution came first. The **scientific** discoveries of Galileo and Newton showed that nature obeys laws which human reason can find. The thinkers of the **Enlightenment**, among them **Montesquieu, Voltaire and Rousseau**, asked whether society too has laws. If kings and churches were made by people and not by God, they could be studied and changed.",
+    "The **political** revolution of **1789** in France turned the question into an experience. An order that had seemed eternal fell within months. Liberty and equality were declared, and terror, war and dictatorship followed. Conservatives such as **Bonald and de Maistre** answered that society is older and wiser than the individual, and that family, religion and community must not be torn out. **Robert Nisbet** showed how much sociology owes to them: community, authority, status and the sacred are conservative themes.",
+    "The **Industrial Revolution** changed daily life more deeply still. Peasants became wage workers. Villages emptied and cities grew without drains or schools. Work was ruled by the clock and the machine. Family, class and faith took new forms. There was more wealth than ever and a new kind of poverty in the middle of it.",
+    "**Modernity** is the name for the whole: industry, capitalism, the nation-State, science, the individual, and a belief that the future will differ from the past. Sociology is its child and its critic.",
+    "**Auguste Comte** (1798-1857), secretary to **Saint-Simon** for some years, gave the child its name. In his **Course on Positive Philosophy** he argued that knowledge passes through **three stages**, the theological, the metaphysical and the positive, and that society, the most complex subject, would be the last to become a science. He first spoke of **social physics** and then of **sociology**. **Social statics** was to study order, **social dynamics** progress. Order and progress was the motto of a man frightened by revolution.",
+    "The founders after him each took hold of one side of the change. **Marx** saw capitalism and class, **Durkheim** the danger to solidarity, **Weber** the advance of cold rationality, **Simmel** the money economy and the city. **Ferdinand Tönnies**, in a book of **1887**, set **community**, warm and given, against **association**, chosen and calculated.",
+    "Was Europe alone the birthplace? **Gurminder Bhambra** and others object that the usual story leaves out **colonies and slavery**, which paid for much of the change, and the knowledge gathered there.",
+    "The origin has left a mark. Sociology was born from a **crisis**, and it still speaks best when something that everybody took for granted begins to shake."
+   ],
+   "src": "Stanford Encyclopedia of Philosophy, \"Auguste Comte\"; reference entries on the history of sociology, the Industrial Revolution and Tönnies"
+  },
+  {
+   "h": "Scope of sociology and its relation to other social sciences",
+   "q": "Discuss the scope of sociology and distinguish it from history, economics, political science and social anthropology.",
+   "paras": [
+    "What belongs to a science that studies society, when everything human happens in society? Two answers have been given from the start.",
+    "The **formal** or specialist school wanted a small, clear field. **Georg Simmel** compared sociology with geometry. As geometry studies shapes and not the matter of which things are made, sociology should study **forms of association**: competition, subordination, division of labour, conflict, secrecy. These are found in a bank as in a monastery. **Leopold von Wiese** and Alfred Vierkandt followed him. The danger is that form without content becomes thin.",
+    "The **synthetic** school wanted a science of the whole. For **Durkheim** sociology connects the special sciences, since law, religion and economy are all social facts. **L.T. Hobhouse and Morris Ginsberg** held a similar view. The danger here is that of a science of everything, which is a master of nothing.",
+    "In practice the subject has settled between the two. It studies social **relations, groups and institutions**, how they are ordered, how they change, and what they do to individuals.",
+    "**Neighbours** share much of the ground and differ in the question.",
+    "**History** asks what happened once, at a certain place. Sociology looks for the **general** in the particular. It is said that history is the sociology of the past, and sociology the history of the present. **Weber, Barrington Moore and Theda Skocpol** wrote books that belong to both.",
+    "**Economics** studies choice under scarcity and often imagines a calculating individual. Sociology asks where the wishes of this individual come from. **Mark Granovetter** showed that markets are **embedded** in networks of friends and trust.",
+    "**Political science** begins with State and power, sociology with the social ground on which they stand. **Political sociology** is the common room.",
+    "**Psychology** looks inside the person. Durkheim insisted that a social fact cannot be explained by states of mind. **Social psychology**, in the line of **Mead**, works on the border.",
+    "**Social anthropology** is the closest relative. It began with small, distant and unwritten societies, studied as wholes by one person living among them, while sociology used surveys for its own large society. The line between the two was also that between colonisers and colonised. In **India** it has never made much sense. **M.N. Srinivas** and **André Béteille** worked as both, for here the village next door may be as strange as a distant island.",
+    "**Philosophy** asks what ought to be, sociology what is, though it cannot escape the first question entirely.",
+    "**Interdisciplinary** work grows because problems do not respect faculties. A famine is an event for the historian, a failure of entitlement for the economist, a failure of government for the political scientist. The sociologist asks why it was **these** people, of this caste and sex, who died.",
+    "The special mark of sociology is not a territory of its own. It is a **point of view**. It looks at the same things as the others and sees the invisible third party in every meeting of two people: the group, the rule, the expectation."
+   ],
+   "src": "Reference entries on sociology and social anthropology; Stanford Encyclopedia of Philosophy, \"Auguste Comte\""
+  },
+  {
+   "h": "Sociology and common sense",
+   "q": "\"Sociology is not refined common sense.\" Discuss the relationship between sociology and common sense.",
+   "paras": [
+    "Nobody lectures a physicist on electrons. But everyone has lived in a family and knows why marriages fail, why the poor are poor and what is wrong with the young. The sociologist speaks about things on which each listener is already an expert. Is the science then only common sense in difficult words?",
+    "**Differences** are clear. Common sense is **practical**, local and sure of itself. It takes the way things are here for the way things are. Sociology is **systematic**: it looks for evidence that could prove it wrong, compares places and times, and states its doubts. **André Béteille** wrote that common sense is not only confused but also bound to its place, and that comparison is the best cure.",
+    "**Findings** often contradict what everybody knows. It seems obvious that suicide is the most personal of acts. **Durkheim** showed that its rate depends on the strength of groups. It seems obvious that the poor stay away from elections. In India they have long voted in large numbers. It seems natural that men and women have certain tasks. **Margaret Mead** and later scholars found societies with quite other arrangements. **Pierre Bourdieu** showed that what teachers call talent is in large part the culture of the parents.",
+    "**C. Wright Mills**, in **The Sociological Imagination (1959)**, gave the best description of the gain. We learn to connect **personal troubles** with **public issues**, biography with history. When one man is out of work, that is his trouble. When millions are, no advice to single persons will help. **Peter Berger**, in **Invitation to Sociology (1963)**, spoke of the first wisdom of sociology: things are not what they seem.",
+    "**The relation is nevertheless close.** **Alfred Schutz** explained that the social scientist does not meet a dumb nature. People have already interpreted their world. The concepts of science are constructions of the **second degree**, built upon those of daily life. To study caste one must know what purity means to those who live by it. **Harold Garfinkel** went further and made common sense itself the subject: how do people manage to make everyday life look normal? In his **breaching** experiments students behaved as guests in their own homes, and the anger they met showed how many silent rules exist.",
+    "**Anthony Giddens** named the traffic in both directions the **double hermeneutic**. Words of the science return into daily speech and change it. Class, charisma, role, status and stress are examples. A society that knows its divorce rate marries differently.",
+    "**Antonio Gramsci** added a political side. Common sense is a heap of old beliefs, in which ideas of the rulers lie beside the good sense of the people. **Feminists** showed that much of the common sense in textbooks was that of men.",
+    "So the sociologist should treat common sense neither as an enemy nor as a judge. It is **raw material**. It supplies questions and meanings, and it has to be tested like any other witness. A good study often ends with the reader saying: I knew this all along. Usually he did not know it **before he read it**."
+   ],
+   "src": "Reference entries on C. Wright Mills, Peter Berger and the double hermeneutic; Stanford Encyclopedia of Philosophy, \"Alfred Schutz\""
+  }
+ ],
+ "traps": [
+  "Comte coined the name sociology, but Durkheim made it a university subject in France.",
+  "Simmel belongs to the formal school, Durkheim and Hobhouse to the synthetic school.",
+  "Personal troubles and public issues are terms of C. Wright Mills, not of Berger."
+ ],
+ "q": {
+  "text": "Sociology is the child of modernity and its critic. Discuss.",
+  "marks": 15,
+  "frame": [
+   "Introduction: three revolutions.",
+   "Child: science, progress, reform; Comte, Marx.",
+   "Critic: anomie, iron cage, alienation.",
+   "Limits of the story: colonies and slavery, Bhambra.",
+   "Conclusion: relevance to India's own modernity."
+  ]
+ },
+ "sources": [
+  {
+   "t": "UPSC Civil Services Examination 2026 notice (syllabus)",
+   "u": "https://www.upsc.gov.in/uploads/2026/05/Civil-Services-Preliminary-Examination-2026-Notice-E.pdf"
+  },
+  {
+   "t": "Stanford Encyclopedia of Philosophy, Auguste Comte",
+   "u": "https://plato.stanford.edu/entries/comte/"
+  },
+  {
+   "t": "History of sociology (reference entry)",
+   "u": "https://en.wikipedia.org/wiki/History_of_sociology"
+  },
+  {
+   "t": "The Sociological Imagination (reference entry)",
+   "u": "https://en.wikipedia.org/wiki/The_Sociological_Imagination"
+  },
+  {
+   "t": "André Béteille, essays on sociology and common sense",
+   "u": ""
+  }
+ ],
+ "updated": "2026-12-24",
+ "topics": [
+  "s1l1",
+  "s1l2",
+  "s1l3"
+ ]
+}

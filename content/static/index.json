@@ -1304,5 +1304,171 @@
    "India and Israel",
    "India's vision of a new world order"
   ]
+ },
+ {
+  "id": "soc-discipline",
+  "opt": "sociology",
+  "topic": "s1l1",
+  "topics": [
+   "s1l1",
+   "s1l2",
+   "s1l3"
+  ],
+  "gs": "Paper I",
+  "subject": "Fundamentals of sociology",
+  "title": "Sociology: the discipline",
+  "summary": "How sociology was born, what it studies, how it differs from its neighbours and from common sense.",
+  "concepts": [
+   "Modernity, social change in Europe and the birth of sociology",
+   "Scope of sociology and its relation to other social sciences",
+   "Sociology and common sense"
+  ]
+ },
+ {
+  "id": "soc-science",
+  "opt": "sociology",
+  "topic": "s1l4",
+  "topics": [
+   "s1l4",
+   "s1l5",
+   "s1l6",
+   "s1l7",
+   "s1l8"
+  ],
+  "gs": "Paper I",
+  "subject": "Fundamentals of sociology",
+  "title": "Sociology as science",
+  "summary": "Scientific method and its critics, research perspectives, positivism, value-freedom and interpretive approaches.",
+  "concepts": [
+   "Science, scientific method and its critique",
+   "Major theoretical strands of research methodology",
+   "Positivism and its critique",
+   "Fact, value and objectivity",
+   "Non-positivist methodologies"
+  ]
+ },
+ {
+  "id": "soc-methods",
+  "opt": "sociology",
+  "topic": "s1l9",
+  "topics": [
+   "s1l9",
+   "s1l10",
+   "s1l11"
+  ],
+  "gs": "Paper I",
+  "subject": "Fundamentals of sociology",
+  "title": "Research methods and analysis",
+  "summary": "Qualitative and quantitative methods, techniques of data collection, variables, hypothesis, sampling, reliability and validity.",
+  "concepts": [
+   "Qualitative and quantitative methods",
+   "Techniques of data collection",
+   "Variables, hypothesis and sampling",
+   "Reliability, validity and research ethics"
+  ]
+ },
+ {
+  "id": "soc-marx",
+  "opt": "sociology",
+  "topic": "s1l12",
+  "topics": [
+   "s1l12"
+  ],
+  "gs": "Paper I",
+  "subject": "Sociological thinkers",
+  "title": "Karl Marx",
+  "summary": "Historical materialism, mode of production, alienation and class struggle.",
+  "concepts": [
+   "Historical materialism",
+   "Mode of production",
+   "Alienation",
+   "Class and class struggle"
+  ]
+ },
+ {
+  "id": "soc-durkheim",
+  "opt": "sociology",
+  "topic": "s1l13",
+  "topics": [
+   "s1l13"
+  ],
+  "gs": "Paper I",
+  "subject": "Sociological thinkers",
+  "title": "Émile Durkheim",
+  "summary": "Social facts, division of labour, suicide and religion.",
+  "concepts": [
+   "Social facts and the rules of method",
+   "The division of labour and solidarity",
+   "Suicide",
+   "Religion and society"
+  ]
+ },
+ {
+  "id": "soc-weber",
+  "opt": "sociology",
+  "topic": "s1l14",
+  "topics": [
+   "s1l14"
+  ],
+  "gs": "Paper I",
+  "subject": "Sociological thinkers",
+  "title": "Max Weber",
+  "summary": "Social action, ideal types, authority, bureaucracy and the Protestant ethic.",
+  "concepts": [
+   "Social action and Verstehen",
+   "Ideal types",
+   "Authority",
+   "Bureaucracy",
+   "The Protestant ethic and the spirit of capitalism"
+  ]
+ },
+ {
+  "id": "soc-parsons",
+  "opt": "sociology",
+  "topic": "s1l15",
+  "topics": [
+   "s1l15"
+  ],
+  "gs": "Paper I",
+  "subject": "Sociological thinkers",
+  "title": "Talcott Parsons",
+  "summary": "The social system, AGIL and pattern variables.",
+  "concepts": [
+   "The social system and AGIL",
+   "Pattern variables"
+  ]
+ },
+ {
+  "id": "soc-merton",
+  "opt": "sociology",
+  "topic": "s1l16",
+  "topics": [
+   "s1l16"
+  ],
+  "gs": "Paper I",
+  "subject": "Sociological thinkers",
+  "title": "Robert K. Merton",
+  "summary": "Manifest and latent functions, conformity and deviance, and reference groups.",
+  "concepts": [
+   "Manifest and latent functions",
+   "Conformity and deviance: strain theory",
+   "Reference groups"
+  ]
+ },
+ {
+  "id": "soc-mead",
+  "opt": "sociology",
+  "topic": "s1l17",
+  "topics": [
+   "s1l17"
+  ],
+  "gs": "Paper I",
+  "subject": "Sociological thinkers",
+  "title": "George Herbert Mead",
+  "summary": "Self and identity: play, game, the generalized other, the I and the me.",
+  "concepts": [
+   "The self and its emergence",
+   "The I and the me, and the legacy of interactionism"
+  ]
  }
 ]

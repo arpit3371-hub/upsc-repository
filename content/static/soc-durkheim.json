@@ -1,0 +1,169 @@
+{
+ "id": "soc-durkheim",
+ "opt": "sociology",
+ "topic": "s1l13",
+ "gs": "Paper I",
+ "subject": "Sociological thinkers",
+ "title": "Émile Durkheim",
+ "summary": "Social facts, division of labour, suicide and religion.",
+ "intro": "Durkheim wanted to know what holds people together. This chapter follows the question through his four great books.",
+ "sections": [
+  {
+   "h": "Four books, one question",
+   "paras": [
+    "Solidarity is the thread."
+   ],
+   "table": {
+    "head": [
+     "Book",
+     "Subject",
+     "Key idea"
+    ],
+    "rows": [
+     [
+      "The Division of Labour in Society, 1893",
+      "Work and law",
+      "Mechanical and organic solidarity"
+     ],
+     [
+      "The Rules of Sociological Method, 1895",
+      "Method",
+      "Social facts as things"
+     ],
+     [
+      "Suicide, 1897",
+      "A private act with social rates",
+      "Integration and regulation"
+     ],
+     [
+      "The Elementary Forms, 1912",
+      "Religion",
+      "The sacred as society itself"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Types of suicide",
+   "paras": [
+    "**Egoistic**: too little integration. **Altruistic**: too much. **Anomic**: too little regulation. **Fatalistic**: too much."
+   ]
+  },
+  {
+   "h": "Main criticisms",
+   "paras": [
+    "Too much weight on order, too little on power and conflict. Official statistics are taken for facts. The single person almost disappears."
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "h": "Social facts and the rules of method",
+   "q": "What is a social fact according to Durkheim? How should it be studied?",
+   "paras": [
+    "**Émile Durkheim** (1858-1917), son of a rabbi from Lorraine, made sociology a university subject in France, first at Bordeaux and then in Paris. He had to answer a hard question: what does this science study that no other science studies already?",
+    "His answer, in **The Rules of Sociological Method (1895)**, is the **social fact**. Social facts are **\"manners of acting, thinking, and feeling external to the individual, which are invested with a coercive power by virtue of which they exercise control over him\"**. When I fulfil my duties as a brother, a husband or a citizen, I follow rules that I did not make. The language I speak, the money I use, the faith in which I was brought up existed before me and work without me.",
+    "**Three marks** help to recognise them. They are **external**, they exert **constraint**, and they are **general** in a group. The constraint is hidden as long as I obey. When I resist, I feel it, as punishment, laughter or failure. He distinguished **material** facts, such as the density of population, and **non-material** ones, such as morals and **collective representations**.",
+    "**Society is more than the sum of its members.** Life is not found in the separate atoms of a cell. In the same way, when people join, something new arises, a reality **of its own kind**.",
+    "**Rules for observation.** The first and most basic is to consider social facts **as things**. This does not mean that they are material. It means that we do not know them from inside and must study them from outside, by their signs. All **preconceptions** must be put away. One should define the subject at the beginning by visible marks, as he does with crime: an act that is punished.",
+    "**Normal and pathological.** A fact is normal for a type of society when it is found in the average of its cases and connected with its conditions. **Crime** is normal in this sense, since no society is without it. It marks the limits of what is allowed, unites honest people in anger, and sometimes prepares the morality of tomorrow, as **Socrates** did. Only an unusual rate is a sickness.",
+    "**Rules for explanation.** The **cause** of a social fact must be sought among earlier social facts and not in the individual mind. Its **function** is a separate question. That something is useful does not explain why it came about. The proof is by **comparison**, especially by concomitant variation.",
+    "**Criticism.** **Gabriel Tarde**, his rival, saw only individuals who imitate each other. **Weber** began with meaningful action. **Phenomenologists** say that he took for things what people constantly make: statistics of suicide are the work of doctors and police. The idea of normal and pathological mixes fact and value. **Steven Lukes** noted that he used constraint in too many senses.",
+    "**Yet** the central insight stands. **Peter Berger** compared society with a prison and then added that we have helped to build it. A young couple in a village who marry against the rules of caste do not need a definition. They know what a social fact is, because they **run against it**."
+   ],
+   "src": "Internet Encyclopedia of Philosophy, \"Émile Durkheim\"; reference entries on social facts and The Rules of Sociological Method"
+  },
+  {
+   "h": "The division of labour and solidarity",
+   "q": "Examine Durkheim's theory of the division of labour.",
+   "paras": [
+    "How can people become more independent and at the same time more closely bound to society? With this puzzle Durkheim opened his first great book, **The Division of Labour in Society (1893)**.",
+    "Economists since **Adam Smith** had praised the division of labour for its output. Durkheim saw its true function elsewhere. It creates **solidarity**.",
+    "**Mechanical solidarity** holds simple societies together. People do similar work, believe the same things and resemble one another. The **collective conscience**, the totality of beliefs and feelings common to the average members, covers almost the whole of the single mind. An offence against it hurts everyone. The law is therefore **repressive**: it punishes.",
+    "**Organic solidarity** belongs to complex societies. People differ and need each other, like the organs of a body. The collective conscience becomes weaker, more abstract, and gives room to the person. The law is mainly **restitutive**: contracts, trade, administration. It does not avenge, it restores. Since solidarity cannot be seen, he used **law** as its visible sign.",
+    "**Why did the change occur?** Not because people wished for more happiness. Suicide increases with civilisation. The cause is social. Growing **volume** and **density**, material and moral, bring more people into contact and sharpen the struggle for existence. Specialisation is a peaceful way out. The oculist does not compete with the dentist.",
+    "Against **Herbert Spencer** he argued that society cannot rest on contracts alone. Every contract presupposes rules that are **not in the contract**: good faith, courts, a sense of fairness.",
+    "**Abnormal forms.** Why then so much conflict in industry? The normal development has been disturbed. In the **anomic** form rules have not kept pace with change, as in crises and in the quarrel of capital and labour. In the **forced** form people do not hold the place that fits their talents, because of class, inheritance or caste. In a third form work is badly coordinated. The remedy lies in new rules, **occupational associations** and equality of outer chances, including limits on inheritance. In this sense he was a reformer near to socialism.",
+    "**Criticism.** Anthropologists found that simple societies know much restitution and exchange. **Malinowski** showed this for the Trobriand islands. Modern States punish more than ever. The line from one type to the other is too straight. **Marxists** say that he explains exploitation away as a childhood illness. **Merton** and others found his use of evidence careless.",
+    "**For India** the theory is suggestive. **Caste** is a division of labour that depends on **inequality by birth**. Durkheim named it an example of the forced type. The **jajmani** system united families of priests, potters and barbers in lasting exchange, with interdependence and domination together. City life brings contact with thousands on whom we depend and whom we do not know.",
+    "The question of the book is more alive than its answers. A modern society cannot return to likeness. Those who try to restore it by force produce hatred of all who differ. What can hold different people together? Durkheim thought: **justice**. Just as ancient peoples needed a common faith to live, he wrote, so we need justice."
+   ],
+   "src": "Internet Encyclopedia of Philosophy, \"Émile Durkheim\"; reference entries on The Division of Labour in Society and on mechanical and organic solidarity"
+  },
+  {
+   "h": "Suicide",
+   "q": "Critically examine Durkheim's theory of suicide.",
+   "paras": [
+    "**Suicide (1897)** is a masterpiece of strategy. Durkheim chose the act that looks most private and showed that it has a social side. If sociology could explain this, it could explain anything.",
+    "He did not ask why this person died. He asked why the **rate** is so constant within a group and so different between groups, year after year. He first rejected other explanations: madness, race, heredity, climate, imitation. The rates did not follow them. They followed **society**.",
+    "**Two forces** are at work. **Integration** is the strength of the ties that attach people to groups. **Regulation** is the strength of the rules that limit their wishes. Too little or too much of either is dangerous. This gives four types.",
+    "**Egoistic** suicide comes from too little integration. **Protestants** kill themselves more often than Catholics, and Catholics more than Jews, not because their doctrine permits it, but because Protestant churches leave the believer alone with his conscience. The unmarried are more at risk than the married, and those without children more than parents. In wars and political crises the rate falls, since people feel that they belong together.",
+    "**Altruistic** suicide comes from too much integration. The person counts for nothing. He mentioned old people in some societies, widows in India who followed their husbands to the fire, and soldiers.",
+    "**Anomic** suicide comes from too little regulation. Human wishes have no natural limit. Society must set it. In sudden **crises**, but also in sudden **prosperity**, the measure is lost. Divorce works in the same way. In trade and industry anomie has become chronic.",
+    "**Fatalistic** suicide, mentioned only in a footnote, comes from too much regulation, where futures are **pitilessly blocked**: slaves, very young husbands, childless wives.",
+    "**Merits.** The book united theory with statistics as nobody had done before. It warned against explaining the social by the individual. It gave a **diagnosis** of modern life, which frees people and leaves them alone.",
+    "**Criticism.** **Jack Douglas** in **1967** and **J. Maxwell Atkinson** later asked who decides that a death was a suicide. A Catholic family and a kind doctor have reasons to write accident. The figures may measure the attitude of officials. To conclude from groups to persons is known as the **ecological fallacy**. Integration was not measured independently. **Maurice Halbwachs**, his pupil, found that the difference between **town and country** explains much of that between religions. Durkheim's remarks on women, whom he thought less social by nature, show the prejudices of his time.",
+    "**In India** the framework is used and tested. Deaths of indebted **farmers** have been read as anomic, since the market has broken old securities, and as egoistic, since village solidarity has gone. **Students** in Kota and elsewhere suffer from pressure that is nearer to fatalism. Young married **women** were for long among those with a very high rate, which contradicts the belief that marriage protects everybody. It protected men more. Here too official figures hide much.",
+    "Doctors treat the single sufferer, and rightly. Durkheim adds something that no pill replaces. A community that listens, a school that does not humiliate, a rule that is fair are **medicine** as well. When many people give up, one should also examine **what they have been left alone with**."
+   ],
+   "src": "Internet Encyclopedia of Philosophy, \"Émile Durkheim\"; reference entry on Suicide"
+  },
+  {
+   "h": "Religion and society",
+   "q": "Discuss Durkheim's sociology of religion.",
+   "paras": [
+    "In his last great book, **The Elementary Forms of the Religious Life (1912)**, Durkheim asked what all religions have in common. He was himself not a believer, and he said at the start that no religion is **false**. Each answers in its own way to the conditions of human existence. A human institution cannot rest on an error and a lie.",
+    "He rejected older theories. **Tylor's animism** derived religion from dreams and souls, **Max Müller's naturism** from fear of storm and sun. How could an illusion have lasted for thousands of years?",
+    "**The definition.** Belief in gods is not essential, for early **Buddhism** does without. What is found everywhere is the division of the world into **sacred** and **profane**. **\"A religion is a unified system of beliefs and practices relative to sacred things, that is to say, things set apart and forbidden--beliefs and practices which unite into one single moral community called a Church, all those who adhere to them.\"** Magic has clients but no church.",
+    "**The case.** He chose the clans of **Central Australia**, which he knew from the reports of **Spencer and Gillen**, because he thought them the simplest society known. Each clan has a **totem**, an animal or a plant. The image of the totem is more sacred than the animal itself. It is a **flag**. What does it stand for? For the god, and for the clan. If it is the symbol of both, is it not because the god and the society are **one**? The clan worships itself without knowing it.",
+    "**How does the feeling arise?** For most of the year people live scattered and work. Then they gather, dance and sing. An electricity passes through the crowd. In this **collective effervescence** each feels raised above himself. He is not wrong in feeling a power outside him. He is wrong only about its name.",
+    "**Ritual** renews this force. Beliefs explain, rites **do**. The fast, the feast and the mourning bind the group and lift the single person.",
+    "**Even thought** has a social origin. Time, space, class and cause are categories first learned from the rhythm and division of social life. **\"Religion is something eminently social.\"**",
+    "**The modern age.** The old gods are growing old, and new ones are not yet born. Something eternal will remain, since no society can do without moments in which it renews its common feelings. National days, monuments and the sacredness of the **individual** are the beginning. **Robert Bellah** later spoke of **civil religion**.",
+    "**Criticism.** **Evans-Pritchard** and others showed that totemism is not the oldest religion and is found with clans and without. Durkheim never saw Australia. He says little of prophets, conflict, and of religion that **divides**. In a land of many faiths the same rite that unites one community may insult another. **Weber** asked about meaning and suffering, which are missing here. Believers do not recognise themselves in the theory.",
+    "**In India** it opens many doors. **M.N. Srinivas** used it in his study of the **Coorgs (1952)**, where rituals express the solidarity of household, village and caste. The **Kumbh**, Ganesh festivals and Muharram processions, cricket nights too, show effervescence at work.",
+    "Durkheim's thought may be turned into a test. Look at what a society **forbids itself to joke about**. There you will find what it holds sacred, whatever its scriptures say."
+   ],
+   "src": "Durkheim, The Elementary Forms of the Religious Life (Project Gutenberg); Internet Encyclopedia of Philosophy"
+  }
+ ],
+ "traps": [
+  "Organic solidarity belongs to modern societies, mechanical solidarity to simple ones. Many confuse the two.",
+  "Crime is normal for Durkheim, but not every rate of crime is.",
+  "Egoistic suicide concerns integration, anomic suicide regulation.",
+  "Durkheim's definition of religion does not require belief in a god."
+ ],
+ "q": {
+  "text": "Is Durkheim's theory of suicide useful for understanding farmers' suicides in India?",
+  "marks": 15,
+  "frame": [
+   "Introduction: rate and not single cases.",
+   "Integration: weakening of village and family ties.",
+   "Regulation: market shocks and aspiration.",
+   "Limits: debt, policy, quality of records, gender.",
+   "Conclusion: one lens among several."
+  ]
+ },
+ "sources": [
+  {
+   "t": "UPSC Civil Services Examination 2026 notice (syllabus)",
+   "u": "https://www.upsc.gov.in/uploads/2026/05/Civil-Services-Preliminary-Examination-2026-Notice-E.pdf"
+  },
+  {
+   "t": "Internet Encyclopedia of Philosophy, Émile Durkheim",
+   "u": "https://iep.utm.edu/emile-durkheim/"
+  },
+  {
+   "t": "Durkheim, The Elementary Forms of the Religious Life (Project Gutenberg)",
+   "u": "https://www.gutenberg.org/ebooks/41360"
+  },
+  {
+   "t": "Suicide (reference entry)",
+   "u": "https://en.wikipedia.org/wiki/Suicide_(Durkheim_book)"
+  }
+ ],
+ "updated": "2026-12-24",
+ "topics": [
+  "s1l13"
+ ]
+}

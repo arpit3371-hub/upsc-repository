@@ -1,1 +1,503 @@
-{"id": "sociology", "name": "Sociology", "intro": [], "papers": [{"name": "Paper I", "items": [{"h": "FUNDAMENTALS OF SOCIOLOGY"}, {"h": "1. Sociology - The Discipline"}, {"t": "(a) Modernity and social changes in Europe and emergence of Sociology."}, {"t": "(b) Scope of the subject and comparison with other social sciences."}, {"t": "(c) Sociology and common sense."}, {"h": "2. Sociology as Science"}, {"t": "(a) Science, scientific method and critique."}, {"t": "(b) Major theoretical strands of research methodology."}, {"t": "(c) Positivism and its critique."}, {"t": "(d) Fact value and objectivity."}, {"t": "(e) Non-positivist methodologies."}, {"h": "3. Research Methods and Analysis"}, {"t": "(a) Qualitative and quantitative methods."}, {"t": "(b) Techniques of data collection."}, {"t": "(c) Variables, sampling, hypothesis, reliability and validity."}, {"h": "4. Sociological Thinkers"}, {"t": "(a) Karl Marx - Historical materialism, mode of production, alienation, class struggle."}, {"t": "(b) Emile Durkhteim - Division of labour, social fact, suicide, religion and society."}, {"t": "(c) Max Weber - Social action, ideal types, authority, bureaucracy, protestant ethic and the spirit of capitalism."}, {"t": "(d) Talcolt Parsons - Social system, pattern variables."}, {"t": "(e) Robert K. Merton - Latent and manifest functions, conformity and deviance, reference groups."}, {"t": "(f) Mead - Self and identity."}, {"h": "5. Stratification and Mobility"}, {"t": "(a) Concepts - equality, inequality, hierarchy, exclusion, poverty and deprivation."}, {"t": "(b) Theories of social stratification - Structural func tionalist theory, Marxist theory, Weberian theory."}, {"t": "(c) Dimensions - Social stratification of class, status groups, gender, ethnicity and race."}, {"t": "(d) Social mobility - open and closed systems, types of mobility, sources and causes of mobility."}, {"h": "6. Works and Economic Life"}, {"t": "(a) Social organization of work in different types of society - slave society, feudal society, industrial capitalist society."}, {"t": "(b) Formal and informal organization of work."}, {"t": "(c) Labour and society."}, {"h": "7. Politics and Society"}, {"t": "(a) Sociological theories of power."}, {"t": "(b) Power elite, bureaucracy, pressure groups and political parties."}, {"t": "(c) Nation, state, citizenship, democracy, civil society, ideology."}, {"t": "(d) Protest, agitation, social movements, collective action, revolution."}, {"h": "8. Religion and Society"}, {"t": "(a) Sociological theories of religion."}, {"t": "(b) Types of religious practices: animism, monism, pluralism, sects, cults."}, {"t": "(c) Religion in modern society: religion and science, secularization, religious revivalism, fundamen talism."}, {"h": "9. Systems of Kinship"}, {"t": "(a) Family, household, marriage."}, {"t": "(b) Types and forms of family."}, {"t": "(c) Lineage and descent."}, {"t": "(d) Patriarchy and sexual division of labour."}, {"t": "(e) Contem porary trends."}, {"h": "10. Social Change in Modern Society"}, {"t": "(a) Sociological theories of social change."}, {"t": "(b) Development and dependency."}, {"t": "(c) Agents of social change."}, {"t": "(d) Education and social change."}, {"t": "(e) Science, technology and social change."}]}, {"name": "Paper II", "items": [{"h": "INDIAN SOCIETY: STRUCTURE AND CHANGE"}, {"h": "A. Introducing Indian Society"}, {"h": "(i) Perspectives on the Study of Indian Society"}, {"t": "(a) Indology (G.S. Ghure)."}, {"t": "(b) Structural functionalism (M. N. Srinivas)."}, {"t": "(c) Marxist sociology (A. R. Desai)."}, {"h": "(ii) Impact of colonial rule on Indian society"}, {"t": "(a) Social background of Indian nationalism."}, {"t": "(b) Modernization of Indian tradition."}, {"t": "(c) Protests and movements during the colonial period."}, {"t": "(d) Social reforms."}, {"h": "B. Social Structure"}, {"h": "(i) Rural and Agrarian Social Structure"}, {"t": "(a) The idea of Indian village and village studies."}, {"t": "(b) Agrarian social structure—"}, {"t": "evolution of land tenure system, land reforms."}, {"h": "(ii) Caste System"}, {"t": "(a) Perspectives on the study of caste systems: G. S. Ghurye, M. N. Srinivas, Louis Dumont, Andre Beteille."}, {"t": "(b) Features of caste system."}, {"t": "(c) Untouchability-forms and perspectives"}, {"h": "(iii) Tribal Communities in India"}, {"t": "(a) Definitional problems."}, {"t": "(b) Geographical spread."}, {"t": "(c) Colonial policies and tribes."}, {"t": "(d) Issues of integration and autonomy."}, {"h": "(iv) Social Classes in India"}, {"t": "(a) Agrarian class structure."}, {"t": "(b) Industrial class structure."}, {"t": "(c) Middle classes in India."}, {"h": "(v) Systems of Kinship in India"}, {"t": "(a) Lineage and descent in India."}, {"t": "(b) Types of kinship systems."}, {"t": "(c) Family and marriage in India."}, {"t": "(d) Household dimensions of the family."}, {"t": "(e) Patriarchy, entitlements and sexual division oflabour."}, {"h": "(vi) Religion and Society"}, {"t": "(a) Religious communities in India."}, {"t": "(b) Problems of religious minorities."}, {"h": "C. Social Changes in India"}, {"h": "(i) Visions of Social Change in India"}, {"t": "(a) Idea of development planning and mixed economy."}, {"t": "(b) Constitution, law and social change."}, {"t": "(c) Education and social change."}, {"h": "(ii) Rural and Agrarian Transformation in India"}, {"t": "(a) Programmes of rural development, Community Development Programme, cooperatives, poverty alleviation schemes."}, {"t": "(b) Green revolution and social change."}, {"t": "(c) Changing modes of production in Indian agriculture."}, {"t": "(d) Problems of rural labour, bondage, migration."}, {"h": "(iii) Industrialization and Urbanisation in India"}, {"t": "(a) Evolution of modern industry in India."}, {"t": "(b) Growth of urban settlements in India."}, {"t": "(c) Working class: structure, growth, class mobilization."}, {"t": "(d) Informal sector, child labour."}, {"t": "(e) Slums and deprivation in urban areas."}, {"h": "(iv) Politics and Society"}, {"t": "(a) Nation, democracy and citizenship."}, {"t": "(b) Political parties, pressure groups, social and political elite."}, {"t": "(c) Regionalism and decentralization of power."}, {"t": "(d) Secularization."}, {"h": "(v) Social Movements in Modern India"}, {"t": "(a) Peasants and farmers movements."}, {"t": "(b) Women’s movement."}, {"t": "(c) Backward classes & Dalit movements."}, {"t": "(d) Environmental movements."}, {"t": "(e) Ethnicity and Identity movements."}, {"h": "(vi) Population Dynamics"}, {"t": "(a) Population size, growth, composition and distribution."}, {"t": "(b) Components of population growth: birth, death, migration."}, {"t": "(c) Population Policy and family planning."}, {"t": "(d) Emerging issues: ageing, sex ratios, child and infant mortality, reproductive health."}, {"h": "(vii) Challenges of Social Transformation"}, {"t": "(a) Crisis of development: displacement, environmental problems and sustainability."}, {"t": "(b) Poverty, deprivation and inequalities."}, {"t": "(c) Violence against women."}, {"t": "(d) Caste conflicts."}, {"t": "(e) Ethnic conflicts, communalism, religious revivalism."}, {"t": "(f) Illiteracy and disparities in education."}]}]}
+{
+ "id": "sociology",
+ "name": "Sociology",
+ "intro": [],
+ "papers": [
+  {
+   "name": "Paper I",
+   "items": [
+    {
+     "h": "FUNDAMENTALS OF SOCIOLOGY"
+    },
+    {
+     "h": "1. Sociology - The Discipline"
+    },
+    {
+     "t": "(a) Modernity and social changes in Europe and emergence of Sociology.",
+     "id": "s1l1"
+    },
+    {
+     "t": "(b) Scope of the subject and comparison with other social sciences.",
+     "id": "s1l2"
+    },
+    {
+     "t": "(c) Sociology and common sense.",
+     "id": "s1l3"
+    },
+    {
+     "h": "2. Sociology as Science"
+    },
+    {
+     "t": "(a) Science, scientific method and critique.",
+     "id": "s1l4"
+    },
+    {
+     "t": "(b) Major theoretical strands of research methodology.",
+     "id": "s1l5"
+    },
+    {
+     "t": "(c) Positivism and its critique.",
+     "id": "s1l6"
+    },
+    {
+     "t": "(d) Fact value and objectivity.",
+     "id": "s1l7"
+    },
+    {
+     "t": "(e) Non-positivist methodologies.",
+     "id": "s1l8"
+    },
+    {
+     "h": "3. Research Methods and Analysis"
+    },
+    {
+     "t": "(a) Qualitative and quantitative methods.",
+     "id": "s1l9"
+    },
+    {
+     "t": "(b) Techniques of data collection.",
+     "id": "s1l10"
+    },
+    {
+     "t": "(c) Variables, sampling, hypothesis, reliability and validity.",
+     "id": "s1l11"
+    },
+    {
+     "h": "4. Sociological Thinkers"
+    },
+    {
+     "t": "(a) Karl Marx - Historical materialism, mode of production, alienation, class struggle.",
+     "id": "s1l12"
+    },
+    {
+     "t": "(b) Emile Durkheim - Division of labour, social fact, suicide, religion and society.",
+     "id": "s1l13"
+    },
+    {
+     "t": "(c) Max Weber - Social action, ideal types, authority, bureaucracy, protestant ethic and the spirit of capitalism.",
+     "id": "s1l14"
+    },
+    {
+     "t": "(d) Talcott Parsons - Social system, pattern variables.",
+     "id": "s1l15"
+    },
+    {
+     "t": "(e) Robert K. Merton - Latent and manifest functions, conformity and deviance, reference groups.",
+     "id": "s1l16"
+    },
+    {
+     "t": "(f) Mead - Self and identity.",
+     "id": "s1l17"
+    },
+    {
+     "h": "5. Stratification and Mobility"
+    },
+    {
+     "t": "(a) Concepts - equality, inequality, hierarchy, exclusion, poverty and deprivation.",
+     "id": "s1l18"
+    },
+    {
+     "t": "(b) Theories of social stratification - Structural functionalist theory, Marxist theory, Weberian theory.",
+     "id": "s1l19"
+    },
+    {
+     "t": "(c) Dimensions - Social stratification of class, status groups, gender, ethnicity and race.",
+     "id": "s1l20"
+    },
+    {
+     "t": "(d) Social mobility - open and closed systems, types of mobility, sources and causes of mobility.",
+     "id": "s1l21"
+    },
+    {
+     "h": "6. Works and Economic Life"
+    },
+    {
+     "t": "(a) Social organization of work in different types of society - slave society, feudal society, industrial capitalist society.",
+     "id": "s1l22"
+    },
+    {
+     "t": "(b) Formal and informal organization of work.",
+     "id": "s1l23"
+    },
+    {
+     "t": "(c) Labour and society.",
+     "id": "s1l24"
+    },
+    {
+     "h": "7. Politics and Society"
+    },
+    {
+     "t": "(a) Sociological theories of power.",
+     "id": "s1l25"
+    },
+    {
+     "t": "(b) Power elite, bureaucracy, pressure groups and political parties.",
+     "id": "s1l26"
+    },
+    {
+     "t": "(c) Nation, state, citizenship, democracy, civil society, ideology.",
+     "id": "s1l27"
+    },
+    {
+     "t": "(d) Protest, agitation, social movements, collective action, revolution.",
+     "id": "s1l28"
+    },
+    {
+     "h": "8. Religion and Society"
+    },
+    {
+     "t": "(a) Sociological theories of religion.",
+     "id": "s1l29"
+    },
+    {
+     "t": "(b) Types of religious practices: animism, monism, pluralism, sects, cults.",
+     "id": "s1l30"
+    },
+    {
+     "t": "(c) Religion in modern society: religion and science, secularization, religious revivalism, fundamentalism.",
+     "id": "s1l31"
+    },
+    {
+     "h": "9. Systems of Kinship"
+    },
+    {
+     "t": "(a) Family, household, marriage.",
+     "id": "s1l32"
+    },
+    {
+     "t": "(b) Types and forms of family.",
+     "id": "s1l33"
+    },
+    {
+     "t": "(c) Lineage and descent.",
+     "id": "s1l34"
+    },
+    {
+     "t": "(d) Patriarchy and sexual division of labour.",
+     "id": "s1l35"
+    },
+    {
+     "t": "(e) Contemporary trends.",
+     "id": "s1l36"
+    },
+    {
+     "h": "10. Social Change in Modern Society"
+    },
+    {
+     "t": "(a) Sociological theories of social change.",
+     "id": "s1l37"
+    },
+    {
+     "t": "(b) Development and dependency.",
+     "id": "s1l38"
+    },
+    {
+     "t": "(c) Agents of social change.",
+     "id": "s1l39"
+    },
+    {
+     "t": "(d) Education and social change.",
+     "id": "s1l40"
+    },
+    {
+     "t": "(e) Science, technology and social change.",
+     "id": "s1l41"
+    }
+   ]
+  },
+  {
+   "name": "Paper II",
+   "items": [
+    {
+     "h": "INDIAN SOCIETY: STRUCTURE AND CHANGE"
+    },
+    {
+     "h": "A. Introducing Indian Society"
+    },
+    {
+     "h": "(i) Perspectives on the Study of Indian Society"
+    },
+    {
+     "t": "(a) Indology (G.S. Ghurye).",
+     "id": "s2l1"
+    },
+    {
+     "t": "(b) Structural functionalism (M. N. Srinivas).",
+     "id": "s2l2"
+    },
+    {
+     "t": "(c) Marxist sociology (A. R. Desai).",
+     "id": "s2l3"
+    },
+    {
+     "h": "(ii) Impact of colonial rule on Indian society"
+    },
+    {
+     "t": "(a) Social background of Indian nationalism.",
+     "id": "s2l4"
+    },
+    {
+     "t": "(b) Modernization of Indian tradition.",
+     "id": "s2l5"
+    },
+    {
+     "t": "(c) Protests and movements during the colonial period.",
+     "id": "s2l6"
+    },
+    {
+     "t": "(d) Social reforms.",
+     "id": "s2l7"
+    },
+    {
+     "h": "B. Social Structure"
+    },
+    {
+     "h": "(i) Rural and Agrarian Social Structure"
+    },
+    {
+     "t": "(a) The idea of Indian village and village studies.",
+     "id": "s2l8"
+    },
+    {
+     "t": "(b) Agrarian social structure—",
+     "id": "s2l9"
+    },
+    {
+     "t": "evolution of land tenure system, land reforms.",
+     "id": "s2l10"
+    },
+    {
+     "h": "(ii) Caste System"
+    },
+    {
+     "t": "(a) Perspectives on the study of caste systems: G. S. Ghurye, M. N. Srinivas, Louis Dumont, Andre Beteille.",
+     "id": "s2l11"
+    },
+    {
+     "t": "(b) Features of caste system.",
+     "id": "s2l12"
+    },
+    {
+     "t": "(c) Untouchability-forms and perspectives",
+     "id": "s2l13"
+    },
+    {
+     "h": "(iii) Tribal Communities in India"
+    },
+    {
+     "t": "(a) Definitional problems.",
+     "id": "s2l14"
+    },
+    {
+     "t": "(b) Geographical spread.",
+     "id": "s2l15"
+    },
+    {
+     "t": "(c) Colonial policies and tribes.",
+     "id": "s2l16"
+    },
+    {
+     "t": "(d) Issues of integration and autonomy.",
+     "id": "s2l17"
+    },
+    {
+     "h": "(iv) Social Classes in India"
+    },
+    {
+     "t": "(a) Agrarian class structure.",
+     "id": "s2l18"
+    },
+    {
+     "t": "(b) Industrial class structure.",
+     "id": "s2l19"
+    },
+    {
+     "t": "(c) Middle classes in India.",
+     "id": "s2l20"
+    },
+    {
+     "h": "(v) Systems of Kinship in India"
+    },
+    {
+     "t": "(a) Lineage and descent in India.",
+     "id": "s2l21"
+    },
+    {
+     "t": "(b) Types of kinship systems.",
+     "id": "s2l22"
+    },
+    {
+     "t": "(c) Family and marriage in India.",
+     "id": "s2l23"
+    },
+    {
+     "t": "(d) Household dimensions of the family.",
+     "id": "s2l24"
+    },
+    {
+     "t": "(e) Patriarchy, entitlements and sexual division of labour.",
+     "id": "s2l25"
+    },
+    {
+     "h": "(vi) Religion and Society"
+    },
+    {
+     "t": "(a) Religious communities in India.",
+     "id": "s2l26"
+    },
+    {
+     "t": "(b) Problems of religious minorities.",
+     "id": "s2l27"
+    },
+    {
+     "h": "C. Social Changes in India"
+    },
+    {
+     "h": "(i) Visions of Social Change in India"
+    },
+    {
+     "t": "(a) Idea of development planning and mixed economy.",
+     "id": "s2l28"
+    },
+    {
+     "t": "(b) Constitution, law and social change.",
+     "id": "s2l29"
+    },
+    {
+     "t": "(c) Education and social change.",
+     "id": "s2l30"
+    },
+    {
+     "h": "(ii) Rural and Agrarian Transformation in India"
+    },
+    {
+     "t": "(a) Programmes of rural development, Community Development Programme, cooperatives, poverty alleviation schemes.",
+     "id": "s2l31"
+    },
+    {
+     "t": "(b) Green revolution and social change.",
+     "id": "s2l32"
+    },
+    {
+     "t": "(c) Changing modes of production in Indian agriculture.",
+     "id": "s2l33"
+    },
+    {
+     "t": "(d) Problems of rural labour, bondage, migration.",
+     "id": "s2l34"
+    },
+    {
+     "h": "(iii) Industrialization and Urbanisation in India"
+    },
+    {
+     "t": "(a) Evolution of modern industry in India.",
+     "id": "s2l35"
+    },
+    {
+     "t": "(b) Growth of urban settlements in India.",
+     "id": "s2l36"
+    },
+    {
+     "t": "(c) Working class: structure, growth, class mobilization.",
+     "id": "s2l37"
+    },
+    {
+     "t": "(d) Informal sector, child labour.",
+     "id": "s2l38"
+    },
+    {
+     "t": "(e) Slums and deprivation in urban areas.",
+     "id": "s2l39"
+    },
+    {
+     "h": "(iv) Politics and Society"
+    },
+    {
+     "t": "(a) Nation, democracy and citizenship.",
+     "id": "s2l40"
+    },
+    {
+     "t": "(b) Political parties, pressure groups, social and political elite.",
+     "id": "s2l41"
+    },
+    {
+     "t": "(c) Regionalism and decentralization of power.",
+     "id": "s2l42"
+    },
+    {
+     "t": "(d) Secularization.",
+     "id": "s2l43"
+    },
+    {
+     "h": "(v) Social Movements in Modern India"
+    },
+    {
+     "t": "(a) Peasants and farmers movements.",
+     "id": "s2l44"
+    },
+    {
+     "t": "(b) Women’s movement.",
+     "id": "s2l45"
+    },
+    {
+     "t": "(c) Backward classes & Dalit movements.",
+     "id": "s2l46"
+    },
+    {
+     "t": "(d) Environmental movements.",
+     "id": "s2l47"
+    },
+    {
+     "t": "(e) Ethnicity and Identity movements.",
+     "id": "s2l48"
+    },
+    {
+     "h": "(vi) Population Dynamics"
+    },
+    {
+     "t": "(a) Population size, growth, composition and distribution.",
+     "id": "s2l49"
+    },
+    {
+     "t": "(b) Components of population growth: birth, death, migration.",
+     "id": "s2l50"
+    },
+    {
+     "t": "(c) Population Policy and family planning.",
+     "id": "s2l51"
+    },
+    {
+     "t": "(d) Emerging issues: ageing, sex ratios, child and infant mortality, reproductive health.",
+     "id": "s2l52"
+    },
+    {
+     "h": "(vii) Challenges of Social Transformation"
+    },
+    {
+     "t": "(a) Crisis of development: displacement, environmental problems and sustainability.",
+     "id": "s2l53"
+    },
+    {
+     "t": "(b) Poverty, deprivation and inequalities.",
+     "id": "s2l54"
+    },
+    {
+     "t": "(c) Violence against women.",
+     "id": "s2l55"
+    },
+    {
+     "t": "(d) Caste conflicts.",
+     "id": "s2l56"
+    },
+    {
+     "t": "(e) Ethnic conflicts, communalism, religious revivalism.",
+     "id": "s2l57"
+    },
+    {
+     "t": "(f) Illiteracy and disparities in education.",
+     "id": "s2l58"
+    }
+   ]
+  }
+ ]
+}

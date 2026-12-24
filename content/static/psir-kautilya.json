@@ -105,8 +105,35 @@
    "u": "https://muse.jhu.edu/article/40432"
   }
  ],
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "concepts": [
+  {
+   "h": "The text, its author and the four sciences",
+   "q": "Discuss the date, authorship and method of the Arthashastra.",
+   "paras": [
+    "For centuries the **Arthashastra** was known only from quotations. In **1905** a manuscript reached the librarian **R. Shamasastry** in Mysore, who published the text in 1909 and an English translation in 1915. **R.P. Kangle's** critical edition followed in 1960. The discovery changed the picture of India as a land interested only in the other world.",
+    "The work has **fifteen books, a hundred and fifty chapters and a hundred and eighty topics**. The first five deal mainly with internal government: training of the king, departments, law, suppression of crime, secret conduct. Books six to thirteen are on foreign policy and war. The last treats of method and gives thirty-two technical devices of argument.",
+    "Who wrote it, and when? Tradition says **Kautilya**, also called **Chanakya** or Vishnugupta, the minister who helped **Chandragupta Maurya** to overthrow the Nandas in the late fourth century BC. Shamasastry, Kangle and many Indian historians accepted this. **Thomas Trautmann** measured the use of common words and found more than one hand. **Patrick Olivelle** dates the main compilation to the first centuries of our era, with older sources and later additions. Coins, materials and place names in the text support a later date. The careful answer is that the work preserves an **old tradition of statecraft**, linked to the name of Kautilya, in a form that was edited more than once. It should not be used as a simple description of the Maurya empire.",
+    "His **method** is noteworthy. He names earlier teachers, states their opinions, and then says, **\"No,\" says Kautilya**, and gives reasons. He was thus the heir of a debate that was already old.",
+    "The opening pages place politics among the **four sciences**. **Anvikshaki** is philosophy or critical reasoning, the lamp of all the others. **Trayi**, the three Vedas, teaches right and wrong. **Varta** covers **agriculture, cattle-breeding and trade**. **Dandaniti** is the science of government, on which the safety and progress of the rest depend. Some teachers had recognised fewer. Kautilya insists on four, and so gives reasoning and economics a place of their own.",
+    "What is **artha**? It is the livelihood of people, and so the earth inhabited by people. Arthashastra is the science of acquiring and protecting it. Of the three aims of life he says that **wealth is the most important**, because charity and pleasure depend on it. This is not a rejection of dharma. The king must uphold it, and the four orders must follow their duties. But politics has its **own field and its own reasoning**. In this sense he is the first to treat statecraft as a separate discipline in India."
+   ],
+   "src": "Arthashastra, Book I (Shamasastry); reference entry on the Arthashastra"
+  },
+  {
+   "h": "The king: training, duties and the ideal of welfare",
+   "q": "\"In the happiness of his subjects lies his happiness.\" How far does this describe Kautilya's ideal of kingship?",
+   "paras": [
+    "Why is there a king? Kautilya refers to a story told by spies among the people. Suffering from the law of the fishes, in which the large swallow the small, people **\"first elected Manu, the Vaivasvata, to be their king\"** and gave him **one-sixth of the grains grown and one-tenth of merchandise**. In return kings took upon themselves the safety and security of their subjects, and the responsibility for their sins. It is a theory of **exchange**, used here as propaganda, but not less interesting for that.",
+    "A king must be **made**. His education begins with writing and arithmetic and goes on to the four sciences, taught by scholars, officials and practical politicians. Mornings are for the use of elephants, horses and arms, afternoons for history. The real aim is **restraint of the organs of sense**, by giving up six enemies: **\"lust, anger, greed, vanity\"**, haughtiness and overjoy. He lists kings who perished because they did not. A prince who will not learn should not be placed on the throne, even if he is an only son.",
+    "He cannot rule alone. **\"Sovereignty is possible only with assistance. A single wheel can never move.\"** So he appoints ministers and listens to their opinion. Three or four are best for secret counsel.",
+    "His day is divided into **sixteen parts**, with hardly four or five hours of sleep. He looks into accounts, hears people, writes to ministers, reviews troops. When he sits in court he must never let petitioners wait at the door, for a king who is hard to approach causes confusion and disaffection. He should himself attend to the affairs of **minors, the aged, the afflicted, the helpless and women**.",
+    "Then comes the best-known verse. **\"In the happiness of his subjects lies his happiness; in their welfare his welfare; whatever pleases himself he shall not consider as good, but whatever pleases his subjects he shall consider as good.\"** The next line gives the reason: the root of wealth is activity, and of evil its reverse.",
+    "Is this a **welfare State**? The State does a great deal. It settles land, digs works for irrigation, supports orphans, helps in famine and regulates trade. But care for subjects is also **prudence**. Impoverished people become greedy, greedy people become disaffected, and the disaffected go over to the enemy. The subject has a claim on protection, not a right to share in power.",
+    "A balanced view is that in Kautilya the interest of the king and the welfare of the people are meant to **coincide**. Where they part, he does not leave the ruler free: his own ruin will follow. It is a check by consequences, and not by institutions."
+   ],
+   "src": "Arthashastra, Book I, chapters 4 to 19 (Shamasastry)"
+  },
   {
    "h": "The saptanga theory of the State",
    "q": "Critically examine Kautilya's saptanga theory of the State.",
@@ -119,6 +146,48 @@
     "Compared with the modern definition of population, territory, government and sovereignty, the saptanga gives a **richer and more concrete picture**, because it includes finance, defence and alliances. **Max Weber** defined the State by force. Kautilya would answer that force without treasury, competent officials and contented people does not last.",
     "Its value today lies in this sense of balance. **Comprehensive national power**, a favourite phrase of strategists, has the same elements: leadership, institutions, resources, economy, armed forces and partners. A country that is strong in one and weak in the others is, in his language, **a chariot with a missing wheel**."
    ]
+  },
+  {
+   "h": "Administration, corruption and the secret service",
+   "q": "\"Kautilya's administrative ideas are more modern than his politics.\" Examine.",
+   "paras": [
+    "Book II of the Arthashastra is the most detailed account of government that has come down to us from the ancient world. It describes a **bureaucracy** with some thirty superintendents, each with rules, records and penalties.",
+    "At the top stand the councillors and high officers. Two are central: the **collector-general**, who is in charge of revenue from forts, country, mines, forests, herds and trade routes, and the **chamberlain**, who looks after the treasury and stores. Below them are the superintendents of agriculture, weaving, commerce, tolls, weights and measures, mines, cows, ships, liquor and much else. The country is divided into units of villages under a **gopa**, who keeps a register of households, fields, castes, occupations, income and expenditure. It is close to a permanent census.",
+    "**Recruitment** is by qualification and by test. Four secret temptations, of **religion, money, love and fear**, show what a man is fit for. Those who pass the test of money go to revenue, those who pass the test of religion to the courts, and those who fail all of them to mines and forests. Officers should be **transferred** and work under several heads, so that they can neither combine nor quarrel.",
+    "On **corruption** he is without illusion. **\"Just as it is impossible not to taste the honey or the poison that finds itself at the tip of the tongue, so it is impossible for a government servant not to eat up, at least, a bit of the king's revenue. Just as fish moving under water cannot possibly be found out either as drinking or not drinking water, so government servants employed in the government work cannot be found out\"** while taking money. He lists **about forty ways of embezzlement**, among them false entries of time, amount and source. His remedies are written accounts with fixed dates, audit, rewards for informants, recovery of the loss, fines, and permanent posts for those who increase revenue honestly.",
+    "The **secret service** is the darkest part. Spies work as students, recluses, householders, merchants and ascetics, and others as fire-brands, poisoners and wandering nuns. They watch ministers and public opinion, spread rumours and test loyalty. Reports are trusted only when **three sources agree**.",
+    "**Evaluation** has to look at both sides. Division of work, written rules, audit and incentives point towards what **Max Weber** called rational administration. But the official serves the king and not an impersonal law, posts depend on trust, and the State watches everyone. There is no independent body to receive complaints.",
+    "For Indian administration his remarks on corruption have not aged. He knew that character alone is not enough and that **systems must make honesty the easier choice**. He also shows the price of relying on surveillance."
+   ],
+   "src": "Arthashastra, Books I and II (Shamasastry)"
+  },
+  {
+   "h": "Economy, treasury and the care of livelihood",
+   "q": "Discuss Kautilya's economic ideas.",
+   "paras": [
+    "\"All undertakings depend upon finance,\" Kautilya holds, and so the **treasury** is among the first concerns of the king. **\"A king with depleted treasury will eat into the very vitality of both citizens and country people.\"** Power comes from the treasury, and the earth is acquired by means of treasury and army.",
+    "How is it to be filled? Not by plunder but by **production**. New villages should be settled with farmers. Land may be taken from those who do not cultivate it and given to others. Settlers receive grain, cattle and money, to be paid back at their convenience. They are given **remission of taxes**, and when this period has passed the king should regard them **\"with fatherly kindness\"**. He must **protect agriculture from the molestation of oppressive fines, free labour, and taxes**. Irrigation works, roads, markets, pastures and forests are the State's business. He names rules for rainfall, seeds and crops.",
+    "**State enterprise** is large. Mines, salt, coins, liquor and much of weaving belong to the State or are run under its licence. In the workshops, widows, women who cannot leave their homes and those in need are given work to spin. Private trade is allowed but watched. Weights are checked, prices are fixed with a permitted **profit**, and combinations of merchants who hold back goods are fined. He calls merchants, artisans and others of this kind thieves without the name of thief.",
+    "**Taxation** follows clear principles. The normal share is a sixth of the produce, with other rates for irrigation and trade. Demands should be made in the right season and according to capacity. Whoever collects double the revenue eats up the country. In an emergency a king may ask for more, but **only once**.",
+    "**Relief** is part of policy. **\"During famine, the king shall show favour to his people by providing them with seeds and provision.\"** He may open works, share out his own stores or the hoards of the rich, or seek help from allies. Fire, flood and epidemic each have a plan.",
+    "On **labour** he gives rules about wages and contracts, and declares that **\"never shall an Arya be subjected to slavery\"**, though pledging a person for debt was allowed under conditions that made redemption possible.",
+    "Can this be called socialism? No. Its purpose is the strength of the State, varna remains, and profit is accepted. The better name is a **mixed and regulated economy** with a strong public sector. What is modern is the understanding that **revenue follows prosperity**. The dangers are also familiar: control invites corruption, and a treasury that aims first at conquest will sooner or later burden those it claims to protect."
+   ],
+   "src": "Arthashastra, Books II, IV and V (Shamasastry)"
+  },
+  {
+   "h": "Law, justice and war",
+   "q": "Explain Kautilya's views on law and on the types of war and conquest.",
+   "paras": [
+    "Kautilya begins his treatment of law with a striking statement. **\"Sacred law (Dharma), evidence (Vyavahara), history (Charitra), and edicts of kings (Rajasasana) are the four legs of Law. Of these four in order, the later is superior to the one previously named.\"** On its face the **king's order stands above sacred law**. Manu would not have said so.",
+    "Some scholars see here the birth of **sovereign legislation**. **Kangle** and others read it more narrowly, as an order of evidence for deciding a case. Kautilya himself says that where custom conflicts with sacred law the matter is decided by the latter, but that when a sacred text conflicts with **rational law**, reason shall be the authority. Either way, positive law gains a place beside tradition.",
+    "There are two kinds of courts. The **dharmasthiya**, with **three members acquainted with Sacred Law and three ministers of the king**, decides disputes about marriage, inheritance, debt, sale and labour. The **kantakasodhana**, the removal of thorns, deals with those who harm the public: dishonest artisans and traders, thieves, and corrupt officials.",
+    "His rule on **punishment** seeks a mean. **\"Whoever imposes severe punishment becomes repulsive to the people; while he who awards mild punishment becomes contemptible. But whoever imposes punishment as deserved becomes respectable.\"** Judges who misbehave are fined. Yet penalties vary by caste, torture is allowed, and fines often replace mutilation. In family law he is freer than Manu. **\"From mutual enmity, divorce may be obtained,\"** and women may remarry in certain cases.",
+    "On **war** he distinguishes open battle, concealed war, and **silent war** by secret agents while words of friendship are still spoken. War brings loss, expense and long absence, so peace is better where the result would be the same. Three kinds of conquerors are described. The **just** one is satisfied with submission. The **greedy** one takes land and money. The **demon-like** one takes land, money, wives and lives. The first is to be preferred, and the third must be bought off or resisted.",
+    "After victory the king should cover the enemy's faults with his own virtues, keep his promises, honour local gods, customs and dress, release prisoners and help the sick and helpless. Conquest must end in **consent**.",
+    "Is this moral? Treaties are kept while they are useful, and deceit is a normal tool. Some critics stress the harshness, while others point to the rules of restraint. What he offers is **realism with a purpose**: security first, and then the prosperity that makes security last. Modern readers may take the analysis and still refuse some of the means."
+   ],
+   "src": "Arthashastra, Books III, IV, VII and XII (Shamasastry); Laws of Manu"
   },
   {
    "h": "Mandala theory and foreign policy",

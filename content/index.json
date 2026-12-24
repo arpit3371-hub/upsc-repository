@@ -18,6 +18,11 @@
  "log": [
   {
    "date": "2026-12-24",
+   "text": "PSIR: full book-style chapters on Indian political thought, from the Dharmashastra to M.N. Roy, checked against the original texts.",
+   "ref": ""
+  },
+  {
+   "date": "2026-12-24",
    "text": "New clean look for the whole site.",
    "ref": ""
   },
@@ -159,11 +164,6 @@
    "date": "2026-12-23",
    "text": "Iceland has replaced equal pay certification with pay reporting.",
    "ref": "b-iceland-pay"
-  },
-  {
-   "date": "2026-12-18",
-   "text": "Supreme Court limits toll on unfinished highways.",
-   "ref": "i-toll-fee"
   }
  ],
  "months": [

@@ -110,8 +110,35 @@
    "u": "https://ccnmtl.columbia.edu/projects/mmt/ambedkar/web/section_20.html"
   }
  ],
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "concepts": [
+  {
+   "h": "The texts: sutras, smritis and epics",
+   "q": "Discuss the nature and sources of the Dharmashastra tradition.",
+   "paras": [
+    "The word **Dharmashastra** means the science or teaching of dharma. It is not one book but a large literature that grew over more than a thousand years. To call it \"Hindu law\" is misleading, because it speaks of ritual, education, marriage, penance and kingship together with crime and property.",
+    "Three layers can be separated. The oldest are the **Dharmasutras**, short prose manuals connected with Vedic schools and with the names of Gautama, Apastamba, Baudhayana and Vasishtha. Next come the metrical **smritis**, written in verse that could be remembered. The most famous is the **Manusmriti**, usually dated between the **second century BC and the second century AD**. The **Yajnavalkya Smriti** is shorter and better arranged, and the **Narada Smriti** deals almost only with legal procedure. The third layer consists of **commentaries and digests**, in which later scholars such as Medhatithi explained, limited and sometimes quietly changed the older rules.",
+    "The epics belong to the same world of ideas. In the **Shanti Parva** of the Mahabharata, the dying Bhishma teaches Yudhishthira the duties of kings. It is the fullest ancient discussion of **rajadharma** and is often more thoughtful than the law books.",
+    "What gives a rule its authority? Manu names four sources: the **Veda, tradition, the conduct of good people, and what is agreeable to one's own conscience**. The first is highest. Where two sacred texts conflict, both are held to be law. This left room for interpretation. Local, family and guild customs were also respected, and a king was told to study them before deciding a case.",
+    "Two points should be remembered in an answer. First, the texts were written by **Brahmin scholars** and state how society should be. They do not prove how it was. Inscriptions show kings, merchants and guilds behaving quite differently. Second, the texts **disagree** with one another, on remarriage, on women's property, on punishment, and even within Manu himself.",
+    "Their later history was shaped by colonial rule. **William Jones** translated Manu into English in the late eighteenth century, and the Company's courts used the text as the law of the Hindus. A flexible tradition was thus turned into a **fixed code** and applied to groups that had never lived by it. Modern criticism of Manu is directed partly at the ancient book and partly at this colonial afterlife."
+   ],
+   "src": "Laws of Manu (Bühler); Mahabharata, Shanti Parva (Ganguli); reference entries on Dharmashastra and Manusmriti"
+  },
+  {
+   "h": "The origin and office of the king",
+   "q": "Examine the theories of the origin of kingship in Manu and the Shanti Parva.",
+   "paras": [
+    "Why should there be a king at all? The texts give two kinds of answer, and they are not quite the same.",
+    "**Manu** stresses divine creation. When creatures, being without a king, scattered in fear in all directions, the Lord created a king for the protection of the world, taking **\"eternal particles of Indra, of the Wind, of Yama, of the Sun, of Fire\"**, of Varuna, of the Moon and of Kubera. So **\"even an infant king must not be despised\"**, for he is a great deity in human form.",
+    "This looks like divine right, but it differs from the European doctrine. The king is made of the gods because of his **functions**: like the sun he collects, like Yama he judges, like Varuna he binds the wicked. The office is sacred and not the person. Manu says at once that a king who is voluptuous, partial and deceitful will be destroyed by the very punishment he inflicts. The gods created **danda** before they created his right to use it.",
+    "The **Shanti Parva** gives two stories. In section 59 there was at first **\"no sovereignty, no king, no chastisement, and no chastiser. All men used to protect one another righteously.\"** Then error and greed clouded their minds, and virtue declined. Brahma composed a treatise of **a hundred thousand chapters** on virtue, profit and pleasure, and only then was a king appointed to carry it out. **Law is older than the king.** In the same section the tyrant **Vena** is killed by the sages, and his son **Prithu** is consecrated after promising to rule by the law and not by his own will.",
+    "In section 67 the account is closer to a **contract**. Without a king the strong devour the weak, and **\"in kingdoms torn by anarchy, righteousness cannot dwell\"**. People first made an agreement among themselves, and then asked for a ruler. Manu was unwilling, since ruling means bearing other people's sins. They promised him a **fiftieth part of their animals and precious metals and a tenth part of their grain**, and he accepted.",
+    "Scholars have read these passages in different ways. **K.P. Jayaswal** saw in them early constitutional monarchy. **R.S. Sharma** connected the stories with the rise of private property, family and varna, which made coercive power necessary. **John Spellman** stressed the ideas of sacred order and fear of chaos.",
+    "The comparison with Hobbes is natural, because both begin with fear of disorder. But here the people hand over **revenue and obedience in return for protection**. They do not give up judgement for ever, and the law they obey was not made by the ruler."
+   ],
+   "src": "Laws of Manu, chapter 7 (Bühler); Mahabharata, Shanti Parva, sections 59 and 67 (Ganguli)"
+  },
   {
    "h": "Dharma, danda and rajadharma",
    "q": "Examine the significance of dharma and danda in ancient Indian political thought.",
@@ -124,6 +151,46 @@
     "There is a useful comparison with the **natural law** of the West. Both place a law above rulers. But natural law ended in equal rights, while dharma remained a system of **unequal duties**.",
     "The ideas have left traces. The motto of the Supreme Court is **yato dharmastato jayah**, where there is dharma there is victory. They become acceptable to a modern republic only when dharma is read as **justice for equal citizens** and when its limits on power are given to **institutions** and not left to conscience."
    ]
+  },
+  {
+   "h": "Danda, law and justice",
+   "q": "\"Punishment alone governs all created beings.\" Discuss the place of danda in ancient Indian political thought.",
+   "paras": [
+    "If dharma is the aim of the State, **danda** is its instrument. The word means a staff, and so punishment, coercion and, in a wider sense, government itself. The science of politics was called **dandaniti**.",
+    "Manu's praise is famous. **\"Punishment alone governs all created beings, punishment alone protects them, punishment watches over them while they sleep; the wise declare punishment (to be identical with) the law.\"** If the king did not punish, **\"the stronger would roast the weaker, like fish on a spit\"**. This is the **matsya-nyaya**, the law of the fishes, which stands in Indian thought where the state of nature stands in Europe.",
+    "But the instrument is dangerous. Properly used **after due consideration**, it makes all people happy. Used without consideration, it destroys everything. It cannot be handled justly by one who is greedy, foolish, without helpers or addicted to pleasure. The first person to be disciplined is therefore the **king himself**. In one remarkable rule Manu says that **where a common man would be fined one karshapana, the king shall be fined one thousand**. No one, he adds, is exempt if he fails in duty, not a father, a teacher or a friend.",
+    "**Justice** is a personal duty of the king. He should enter the court in plain dress, with learned Brahmins and experienced councillors, or appoint a judge with three assessors. Disputes fall under **eighteen titles**, beginning with non-payment of debts and going on to deposits, partnership, wages, boundaries, assault, theft, adultery and gambling. This is one of the earliest attempts to **classify law**. A judge must discover the truth from voice, colour, look and gesture, and must respect the laws of castes, districts, guilds and families. When justice is wounded by injustice and the judges do not remove the dart, they too are wounded.",
+    "Set against this is a serious flaw. Punishment is not equal. For the same insult a Shudra is punished severely and a Brahmin lightly, and a Brahmin may not be put to death. In theft, on the other hand, guilt rises with rank: **eightfold for a Shudra, sixteenfold for a Vaishya, two-and-thirtyfold for a Kshatriya** and at least sixty-four fold for a Brahmin. The principle behind the second rule, that knowledge increases responsibility, is noble. The practice of the first contradicts it.",
+    "In modern terms the tradition has a strong idea of **rule by law and of royal responsibility**, but not of **equality before the law**. **Article 14** begins where Manu stops."
+   ],
+   "src": "Laws of Manu, chapters 7 and 8 (Bühler)"
+  },
+  {
+   "h": "Rajadharma: welfare, taxation, war and times of distress",
+   "q": "Explain the concept of rajadharma in the Shanti Parva.",
+   "paras": [
+    "**Rajadharma** is the sum of a ruler's duties. Bhishma tells Yudhishthira that all other duties rest on it, because if the king fails no one else can follow his own path in peace.",
+    "The first duty is **protection**. A king who does not protect is one of **\"six persons\"** who **\"should be avoided like a leaky boat on the sea\"**. The second is **self-control**, since a man who cannot conquer himself cannot conquer enemies. The third is **exertion**: a king without energy, though clever, is like a snake without poison. The fourth is **impartiality**. Section 90 states the purpose in a sentence: **\"One becomes a king for acting in the interests of righteousness and not for conducting himself capriciously.\"**",
+    "On **taxation** the texts are full of images. Manu says that as **the leech, the calf and the bee** take their food little by little, so the king should draw moderate annual taxes. The Shanti Parva adds that **if the cow be milked too much, the calf becomes lean** and fails to be of use. A kingdom that is drained cannot do anything great. Here is an early sense that revenue depends on the **prosperity of those who pay**.",
+    "There is a deep concern for the **weak**. **\"Take care that the eyes of the weak do not burn thee with thy kinsmen.\"** Power scorched by the tears of the helpless is destroyed to the root.",
+    "On **war** Manu forbids concealed, barbed or poisoned weapons. A soldier should not strike one who has surrendered, is asleep, is disarmed or is fighting someone else. Conquered lands should be treated with respect for their laws, and a member of the old royal line may be placed on the throne. War is the last means, after **conciliation, gifts and division**, since victory in battle is uncertain.",
+    "What if normal rules cannot be kept? A separate part of the Shanti Parva treats **apaddharma**, duty in distress. A king whose treasury is empty and whose enemies are strong may do what would otherwise be wrong. Dharma, Bhishma admits, is **subtle**. This makes the tradition more realistic than it is often thought to be, and closer to Kautilya.",
+    "And if the king is a tyrant? The Anushasana Parva says plainly that **subjects should arm themselves to slay the king who does not protect them** and simply plunders their wealth. **U.N. Ghoshal** and others warned that this is a moral warning and not a constitutional procedure, for no body is named that could judge the king. Still, the idea that **kingship is conditional** is clear, and it stands in contrast to Hobbes."
+   ],
+   "src": "Mahabharata, Shanti Parva, sections 57 to 95, and Anushasana Parva (Ganguli); Laws of Manu, chapter 7"
+  },
+  {
+   "h": "Varna, ashrama and women: a critical reading",
+   "q": "Critically examine the social philosophy of the Manusmriti.",
+   "paras": [
+    "The social theory of the Dharmashastra rests on two schemes, joined in the term **varnashrama dharma**. **Varna** divides society into four orders with different work. **Ashrama** divides life into four stages: student, householder, forest-dweller and renouncer. Duty depends on both. There is a common dharma for all, such as truth and non-injury, but most rules are particular.",
+    "The defenders of the scheme point to its strong side. It sees society as **interdependent**, puts learning above wealth and force, separates spiritual authority from political power, and binds even the highest with severe duties. The four aims of life, **dharma, artha, kama and moksha**, give wealth and pleasure their place, but under moral limits.",
+    "The other side cannot be softened. Manu says that the Creator prescribed **only one occupation** to the Shudra, **\"to serve meekly even these (other) three castes\"**. He may not collect wealth, even if he is able, since it would give pain to Brahmins. Mixed marriages are explained as the source of the lowest groups, who must live outside the village. Birth, not conduct, decides a person's worth. **Ambedkar** called this **graded inequality**: everyone has someone below him, and so no one wants to end the system. He had the book publicly burned at Mahad in December **1927**.",
+    "On **women** the text speaks with two voices. **\"Where women are honoured, there the gods are pleased; but where they are not honoured, no sacred rite yields rewards.\"** And also: **\"Her father protects (her) in childhood, her husband protects (her) in youth, and her sons protect (her) in old age; a woman is never fit for independence.\"** Honour is given within dependence. Yet Manu recognises six kinds of women's own property. **Uma Chakravarti** explains the link: if caste depends on pure descent, then women's sexuality must be controlled. Caste and patriarchy are **two sides of one structure**.",
+    "How should the text be judged? Three positions are common. The first defends it by context and says that all ancient societies were unequal. The second rejects it as a charter of oppression. The third, more helpful for an answer, **separates**: ideas of restraint on rulers, protection of the weak and moderate taxation can be kept, while hierarchy by birth must be refused.",
+    "The Constitution has already made this choice. **Article 15** forbids discrimination by caste and sex, **Article 17** abolishes untouchability, and duty in **Article 51A** belongs equally to every citizen. A tradition is respected most honestly when its best principles are used to criticise its worst rules."
+   ],
+   "src": "Laws of Manu, chapters 1, 3, 8, 9 and 10 (Bühler)"
   },
   {
    "h": "Varna, gender and the critique of the Dharmashastra",

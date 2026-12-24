@@ -4,7 +4,7 @@
  "gs": "GS1",
  "subject": "Modern history",
  "title": "The freedom struggle, 1885 to 1947",
- "summary": "Stages, methods, social groups and debates of the national movement, with a timeline.",
+ "summary": "Stages, methods, social groups and debates of the national movement in seven full chapters, with a timeline.",
  "intro": "The national movement grew from petitions by a small educated group into a mass movement of peasants, workers, women, students and tribal communities. The best way to remember it is in stages: each stage changed the demand, the method and the social base.",
  "sections": [
   {
@@ -155,7 +155,129 @@
   {
    "t": "Sekhar Bandyopadhyay, From Plassey to Partition",
    "u": ""
+  },
+  {
+   "t": "Wikipedia, Indian National Congress",
+   "u": "https://en.wikipedia.org/wiki/Indian_National_Congress"
+  },
+  {
+   "t": "Wikipedia, Jallianwala Bagh massacre",
+   "u": "https://en.wikipedia.org/wiki/Jallianwala_Bagh_massacre"
+  },
+  {
+   "t": "Wikipedia, Partition of India",
+   "u": "https://en.wikipedia.org/wiki/Partition_of_India"
   }
  ],
- "updated": "2026-12-23"
+ "updated": "2026-12-24",
+ "concepts": [
+  {
+   "h": "The Congress and the Moderates, 1885 to 1905",
+   "q": "Evaluate the contribution of the Moderates to the national movement.",
+   "paras": [
+    "**Why a nation at all?** The British had joined the country for their own use: one administration, railways, post, one language of the courts. A **middle class** of lawyers, teachers and journalists met in the same colleges and read the same papers. **Lord Lytton** helped against his will. He held a durbar in a famine, passed the **Vernacular Press Act of 1878** to silence Indian papers, and lowered the age for the civil service examination. The storm of Europeans against the **Ilbert Bill of 1883**, which would have let Indian judges try them, taught Indians what organisation can do.",
+    "**Before the Congress** there were the **British Indian Association (1851)**, the **Poona Sarvajanik Sabha (1870)**, the **Indian Association (1876)** of **Surendranath Banerjea** and the **Madras Mahajana Sabha (1884)**.",
+    "**The foundation.** On **28 December 1885** **72 delegates** met in Bombay under **W.C. Bonnerjee**. **A.O. Hume**, a retired official, had done much to bring them together. The story that the government wanted a **safety valve** for discontent was used by Lajpat Rai and later by Palme Dutt. **Bipan Chandra** examined the evidence and rejected it. If Hume was a tool, he argued, the Indian leaders used him as a **lightning conductor**.",
+    "**The Moderates.** **Dadabhai Naoroji, Pherozeshah Mehta, Gopal Krishna Gokhale, Badruddin Tyabji, Ranade** and Banerjea believed that Britain would be just if she were well informed. Their methods were resolutions, petitions, speeches and a committee in London. They asked for larger councils, Indians in high posts through examinations held in India too, lower military spending, separation of the judiciary from the executive, and freedom of speech.",
+    "**Their greatest work** was the **economic critique**. Naoroji's drain, Dutt's history and Ranade's essays destroyed the belief that foreign rule was good for the country. **Bipan Chandra** calls this the undermining of the moral foundation of the Raj.",
+    "**Results** looked small. The **Indian Councils Act of 1892** enlarged the councils a little and allowed questions. Naoroji sat in the House of Commons from **1892**. A commission on expenditure was appointed.",
+    "**Criticism.** **Tilak** said of such politics that we will not achieve any success if we croak once a year like a frog. The Congress hardly spoke for peasants, avoided quarrels with Indian mill owners over labour and did not reach the villages. Lord **Curzon** wrote in 1900 that it was tottering to its fall and that he wished to assist it to a peaceful end.",
+    "**A fairer judgment.** The Moderates worked when there were few newspapers, few voters and no example to follow. They trained a generation in public work and gave it an all-India platform **above religion and province**. They placed hard figures where there had been only complaint. They did not win freedom. They made it **thinkable**, and left to others a ground on which one could stand and shout."
+   ],
+   "src": "Reference entries on the Indian National Congress, the drain theory and the Vernacular Press Act"
+  },
+  {
+   "h": "Swadeshi, extremists and revolutionaries, 1905 to 1917",
+   "q": "How did the partition of Bengal change the character of the national movement?",
+   "paras": [
+    "In **1905** Lord **Curzon** divided **Bengal**. Officially the province was too large. Letters of his officials said that Bengal united is a power and that one main object was to **split** it. The new eastern province had a Muslim majority. Partition took effect on **16 October 1905**. People fasted, tied **rakhis** on one another's wrists and sang **Tagore's** Amar Sonar Bangla.",
+    "**Swadeshi.** On **7 August 1905** a meeting in the Calcutta Town Hall had resolved to **boycott** British goods. Foreign cloth was burned. Indian mills, soap and match factories, banks and national schools were founded. **P.C. Ray's** Bengal Chemicals and **V.O. Chidambaram Pillai's** steamship company at Tuticorin belong here. Women and students came into politics. Art took part as well: **Abanindranath Tagore** painted Bharat Mata.",
+    "**The Extremists.** **Lal, Bal, Pal** and **Aurobindo Ghose** wanted not better government but **Swaraj**. **Tilak** had used the festivals of **Ganapati (1893)** and **Shivaji (1895)** to reach the people. Swaraj is my birthright, he said, and I shall have it. Their programme was **passive resistance**: boycott of goods, courts, schools and office. In **1906** at Calcutta the Congress under Naoroji adopted Swaraj as its aim. In **1907** at **Surat** it split. The government jailed Tilak for six years at Mandalay and won the Moderates with the reforms of **1909**.",
+    "**The weakness of Swadeshi.** It was strongest in the towns and among upper castes. Poor Muslim peasants found swadeshi cloth dear, and Hindu symbols left many cold. In **1906** the **All-India Muslim League** was founded at **Dacca**. The Act of 1909 gave Muslims **separate electorates**. At the end of **1911** the partition was cancelled, and the capital moved to Delhi.",
+    "**Revolutionaries.** When open politics was crushed, some young men took to the pistol. **Khudiram Bose** was hanged in **1908** at the age of eighteen. **Anushilan** and **Jugantar** in Bengal and **Savarkar's** Abhinav Bharat in Maharashtra were secret societies. Abroad **Shyamji Krishnavarma**, **Madam Cama**, who unfurled a flag at Stuttgart in **1907**, and the **Ghadar** party of Punjabi emigrants at San Francisco from **1913** worked for a rising. The attempt of February 1915 was betrayed. The nineteen-year-old **Kartar Singh Sarabha** died on the gallows.",
+    "**The World War** brought hope and high prices. In **1916** **Tilak** and **Annie Besant** founded two **Home Rule Leagues**, which reached small towns by reading rooms and pamphlets. In the same year Congress reunited, and by the **Lucknow Pact** Congress and League agreed on common demands. The Congress accepted separate electorates for the sake of unity. On **20 August 1917** **Edwin Montagu** promised the gradual development of self-governing institutions.",
+    "**Assessment.** **Sumit Sarkar's** study of the Swadeshi movement shows that nearly every method later used by Gandhi was tried in these years, from boycott to village work. What was missing was the **village itself**, and someone who spoke in its tone. He had already returned from South Africa."
+   ],
+   "src": "Reference entries on the Home Rule movement, the Lucknow Pact and the Muslim League; text of the Indian Councils Act, 1909"
+  },
+  {
+   "h": "Gandhi and Non-Cooperation, 1915 to 1922",
+   "q": "What made Gandhi's method of struggle different? Illustrate from the period 1917 to 1922.",
+   "paras": [
+    "**Mohandas Gandhi** landed at Bombay on **9 January 1915**. In South Africa he had worked for twenty-one years and found **satyagraha**. On **Gokhale's** advice he travelled for a year with open eyes and closed mouth.",
+    "**Three local struggles** made him known. At **Champaran** in Bihar **(1917)** peasants had to plant indigo on three twentieths of their land. **Raj Kumar Shukla** persuaded him to come. He refused an order to leave, collected thousands of statements, and the system was abolished. At **Ahmedabad (1918)** he fasted for the first time in an industrial dispute, and the mill workers got a raise of 35 per cent. At **Kheda (1918)** peasants whose crop had failed withheld revenue. Here **Vallabhbhai Patel** joined him.",
+    "**What was new?** He began with **facts** and small, clear demands. He told the enemy beforehand what he would do. He lived like the poor. The law was broken **openly** and the punishment accepted. **Judith Brown** has stressed his skill in winning regional leaders. Others stress the meaning that he had for people who had never seen him. **Shahid Amin** showed how in Gorakhpur the peasants made of him their **own** Mahatma, who worked wonders and lowered rents.",
+    "**Rowlatt and Amritsar.** The **Rowlatt Act of March 1919** allowed imprisonment without trial. Gandhi called a hartal. In the Punjab leaders were arrested. On **13 April 1919**, Baisakhi day, a crowd assembled in the **Jallianwala Bagh**. General **Dyer** blocked the exit and had **1,650 rounds** fired without warning. The official count was **379 dead**, and Indian estimates are far higher. **Tagore** gave back his knighthood.",
+    "**Khilafat.** Indian Muslims were angry at the treatment of the Turkish Sultan, who was also **Caliph**. The brothers **Shaukat and Mohammad Ali** led the movement. Gandhi saw a chance for unity such as would not come in a hundred years.",
+    "**Non-Cooperation** was launched in **August 1920** and approved by the Congress at Calcutta and Nagpur. **Withdraw**: titles, schools, courts, councils, foreign cloth. **Build**: khadi, national schools such as **Jamia Millia** and Kashi Vidyapith, panchayats, unity, the end of untouchability. The **Tilak Swaraj Fund** collected a crore of rupees. The value of imported foreign cloth fell by about half within a year. Lawyers such as **C.R. Das and Motilal Nehru** gave up their practice.",
+    "Local anger used the great name for its own aims. Peasants in **Awadh** under **Baba Ramchandra** fought taluqdars. Tea workers in **Assam** left the gardens. **Alluri Sitarama Raju** led hill people from **1922**. In Malabar the **Mappila** rising of 1921 turned from landlords to Hindus and left deep wounds.",
+    "**The end.** On **4 February 1922** at **Chauri Chaura** near Gorakhpur a crowd that had been fired upon burned a police station with more than twenty policemen in it. Gandhi stopped the movement. Nehru and Bose were dismayed. Marxist critics have seen in it fear of the masses. Others answer that the movement was already tired, and that an **unarmed people** has only its discipline as a weapon.",
+    "Swaraj had not come in one year, as promised. But **fear had gone**, and a club of lawyers had become the movement of millions."
+   ],
+   "src": "Reference entries on the Rowlatt Act, Jallianwala Bagh and the Khilafat movement; earlier note on Gandhi's thought on this site"
+  },
+  {
+   "h": "Between the storms and Civil Disobedience, 1922 to 1939",
+   "q": "Examine the significance of the Civil Disobedience Movement and of the constitutional developments of the 1930s.",
+   "paras": [
+    "**Quiet years.** After 1922 **C.R. Das and Motilal Nehru** formed the **Swaraj Party (1 January 1923)** to enter the councils and to wreck them from inside. The **no-changers** worked in villages. Communal riots increased.",
+    "**New forces.** Workers and communists organised from the 1920s. The **Hindustan Socialist Republican Association** of **Chandrashekhar Azad and Bhagat Singh** threw harmless bombs in the Central Assembly on **8 April 1929**, to make the deaf hear. Bhagat Singh, who read more than he shot, was hanged with **Rajguru and Sukhdev** on **23 March 1931**. In Bengal **Surya Sen** raided the armoury at **Chittagong in April 1930**, and young women such as **Pritilata Waddedar** fought beside him.",
+    "**Simon, go back.** The commission that came in **1928** to study reform had no Indian member. **Lajpat Rai** died after a police beating. Indians answered with the **Nehru Report of 1928**, a draft constitution with dominion status, fundamental rights and joint electorates. **Jinnah** asked for changes and later made his fourteen points. At **Lahore** in **December 1929** the Congress under **Jawaharlal Nehru** declared **Purna Swaraj** its goal, and on **26 January 1930** the pledge was read all over the country.",
+    "**Salt.** On **12 March 1930** Gandhi left Sabarmati with **78** companions and walked to **Dandi**, which he reached on **5 April**. The next morning he picked up salt. Everybody eats salt, the poor pay the tax, and to boil sea water needs no training. At **Dharasana** in May marchers led by **Sarojini Naidu** and others walked in rows into the iron-tipped sticks of the police. In **Peshawar** the **Khudai Khidmatgars** of **Abdul Ghaffar Khan** showed non-violence among the Pathans, and soldiers of the Garhwal Rifles refused to shoot. Women took part in thousands. **Rani Gaidinliu** led Nagas and was jailed at sixteen.",
+    "**Pact and conferences.** The **Gandhi-Irwin Pact of 5 March 1931** freed prisoners and allowed salt making for private use. Gandhi went to the **second Round Table Conference** and returned with empty hands. The movement was resumed, crushed and given up in **1934**.",
+    "**The Communal Award** of August **1932** gave separate electorates to the Depressed Classes. Gandhi fasted. **Ambedkar** agreed in the **Poona Pact of 24 September 1932** to reserved seats in joint electorates, **148** in place of 71. The two great men differed on what freedom meant for those below, and the discussion is not closed.",
+    "**The Act of 1935** gave provinces **autonomy** and planned a federation that never came. In the elections of **1937** the Congress formed ministries in seven and later eight provinces. They released prisoners, eased debts and tenancy and opened schools. They also disappointed peasants, and in the United Provinces the refusal of a coalition embittered the **League**. When the Viceroy declared India at war in **September 1939** without asking anybody, the ministries resigned.",
+    "**Bipan Chandra** described the strategy as **struggle, truce, struggle**. Each wave reached further than the one before. The government could still suppress a movement. It could no longer **persuade** anyone."
+   ],
+   "src": "Reference entries on the Swaraj Party, the Simon Commission, the Nehru Report, the Gandhi-Irwin Pact, the Poona Pact and the 1937 elections"
+  },
+  {
+   "h": "Quit India, the INA and the last years, 1939 to 1946",
+   "q": "Why did the British leave India in 1947?",
+   "paras": [
+    "**War and offers.** The Congress would help against fascism if India were free. The **August Offer of 1940** promised dominion status some day and gave minorities a veto. Gandhi answered with **individual satyagraha**. **Vinoba Bhave** was the first, Nehru the second. After Singapore had fallen and the Japanese stood in Burma, **Sir Stafford Cripps** came in **March 1942**. He offered a constituent assembly **after the war** and the right of provinces to stay out. Gandhi is said to have called it a **post-dated cheque**.",
+    "**Quit India.** On **8 August 1942** at the Gowalia Tank in Bombay the Congress demanded the end of British rule. **\"Do or Die\"**, said Gandhi. By the morning the leaders were in prison. The movement went on without them. Students, peasants and railwaymen cut wires, blocked lines and hoisted flags. **Aruna Asaf Ali**, **Jayaprakash Narayan** and **Ram Manohar Lohia** worked underground. **Usha Mehta** ran a secret **Congress Radio**. **Parallel governments** arose at **Ballia**, **Tamluk** and **Satara**. The aged **Matangini Hazra** was shot with the flag in her hand. By the end of 1943 more than ninety thousand people had been arrested. The Muslim League, the Communists and Ambedkar stayed apart, each for reasons of their own.",
+    "**The INA.** **Subhas Chandra Bose** had been twice president of the Congress and left it after the quarrel of **1939**. In **1941** he escaped to Germany and in **1943** by submarine to the East. He took over the **Indian National Army**, first formed by **Mohan Singh** from prisoners of war, proclaimed a provisional government at **Singapore on 21 October 1943**, and formed a women's regiment under **Lakshmi Sahgal**. The army reached **Imphal and Kohima** in **1944** and was beaten by guns, monsoon and hunger. Its greatest victory came afterwards. When officers of the INA, a Hindu, a Muslim and a Sikh, were tried in the **Red Fort in November 1945**, the whole country stood behind them.",
+    "**The unrest of 1946.** On **18 February** the ratings of the **HMIS Talwar** in Bombay struck. The **naval mutiny** spread to 78 ships, and workers filled the streets. In Bengal sharecroppers demanded two thirds of the crop, **Tebhaga**, and in **Telangana** peasants fought landlords and the Nizam.",
+    "**Why did they go?** Nationalist historians point to the long struggle that had destroyed the prestige and the **steel frame** of the Raj: Indian officials and soldiers could no longer be trusted. Others look at **Britain**. She was bankrupt, owed India money, had a **Labour** government under **Attlee** and a tired people. Others look at the **world**: the United States and the Soviet Union had no love for European empires. **John Gallagher and Anil Seal** saw above all the logic of the empire itself. The causes do not exclude one another. A Britain that was poor and willing to hold on would have needed a country that **was willing to be held**.",
+    "**The Cabinet Mission of 1946** proposed a weak Union with three groups of provinces. Both sides accepted and each understood something different. On **16 August 1946** the League's **Direct Action Day** led to a massacre in Calcutta in which thousands died. The question was no longer whether the British would leave, but **what they would leave behind**."
+   ],
+   "src": "Reference entries on the August Offer, the Cripps Mission, Usha Mehta and the Cabinet Mission; archive text of the Cabinet Mission plan"
+  },
+  {
+   "h": "Communal politics and Partition",
+   "q": "\"Partition was neither inevitable nor the work of one man.\" Discuss.",
+   "paras": [
+    "In **August 1947** two States were born, and with them the greatest flight in modern history. **Twelve to twenty million** people crossed the new borders. The number of the dead is estimated between **200,000 and two million**. About seventy-five thousand women are believed to have been abducted.",
+    "**Long roots.** Hindus and Muslims had lived together, traded, quarrelled and shared saints. Politics made of two faiths two **camps**. The census counted people by religion, and the **separate electorates** of 1909 made leaders depend on their own community alone. Reform and revival drew lines. The **Lucknow Pact** and **Khilafat** showed that union was possible, the riots of the 1920s that it was fragile. On the other side the **Hindu Mahasabha** too spoke of Hindus as a nation. **V.D. Savarkar** said so in **1937**.",
+    "**The League.** In **1930** **Iqbal** proposed a Muslim State in the north-west. In 1933 students at Cambridge invented the name **Pakistan**. In the elections of 1937 the League did badly even among Muslims. **Muhammad Ali Jinnah**, once called ambassador of unity, rebuilt it on the cry that Islam was in danger. On **23 March 1940** at **Lahore** the League demanded that areas with a Muslim majority be grouped into **independent States**. The word Pakistan was not used, and what was meant remained unclear.",
+    "**The war years** made the League strong. The Congress was in jail, and the League ruled provinces and won the ear of the Viceroy. **Rajagopalachari's formula** and the talks between Gandhi and Jinnah in **1944** failed. In the elections of **1945 and 1946** the League won all thirty Muslim seats in the Central Assembly and most in the provinces.",
+    "**The last act.** After the Calcutta killings violence spread to **Noakhali**, **Bihar** and the **Punjab**. The interim government was paralysed. **Attlee** announced on **20 February 1947** that Britain would leave by June 1948. **Lord Mountbatten** arrived in March and pushed the date **forward** to August. By his plan of **3 June 1947** the assemblies of Bengal and Punjab voted for division. **Sir Cyril Radcliffe**, who had never been in India before, drew the borders in five weeks. They were made public only on **17 August**. Gandhi, against partition to the last, walked through burning villages, and calmed Calcutta by a fast.",
+    "**Who is responsible?** The older Indian answer is British **divide and rule** and Jinnah's ambition. **Ayesha Jalal**, in **The Sole Spokesman (1985)**, argued that Jinnah used Pakistan as a **bargaining counter** for a share of power in a loose union, and that the Congress preferred a strong centre in a smaller country. **Anita Inder Singh** disagrees. **Joya Chatterji** showed how Hindu landlords and professionals in **Bengal** came to demand division themselves. **Mushirul Hasan** recalled the many Muslims who opposed it, among them **Azad**. **Urvashi Butalia** gave voice to women and children in **The Other Side of Silence**.",
+    "**Why did the Congress agree?** **Nehru and Patel** saw a government that could not govern, and feared that all provinces would break loose. Patel compared it to cutting off a diseased limb.",
+    "Freedom was won with little violence against the ruler, and with terrible violence **among the ruled**. Of the two truths of 1947 the first is celebrated each year. The second is told in families, usually **late, and in a low voice**."
+   ],
+   "src": "Reference entries on the Muslim League, the Lahore Resolution, the Mountbatten Plan and the Partition of India; archive text of the Indian Independence Act, 1947"
+  },
+  {
+   "h": "Women, workers, regions and the wider struggle",
+   "q": "The national movement was a union of many streams. Illustrate with examples from different groups and regions.",
+   "paras": [
+    "The syllabus asks for contributions **from different parts of the country**. A national movement written only from Delhi and Bombay would be untrue.",
+    "**Women.** **Kasturba** had gone to jail in South Africa. **Sarojini Naidu** was the first Indian woman to preside over the Congress, in **1925**. **Kamaladevi Chattopadhyay** pressed Gandhi to open the salt satyagraha to women. In **Bardoli** women gave Patel his title Sardar, it is told. **Kalpana Datta** and **Bina Das** took up arms. The **All India Women's Conference (1927)** worked for education and laws. **Partha Chatterjee** and others note that the movement brought women into the street without always changing the house to which they returned.",
+    "**Peasants.** **Swami Sahajanand Saraswati** led the kisan movement in Bihar, and the **All India Kisan Sabha** was founded at Lucknow in **1936**. **N.G. Ranga** worked in Andhra. **Bardoli (1928)** forced the government to cut an increase in revenue.",
+    "**Workers.** The first great political strike was in Bombay in **1908** against Tilak's sentence. The **AITUC** was founded in **1920** with **Lajpat Rai** as president.",
+    "**Dalits and lower castes** fought two powers at once. **Ambedkar** led the march to the **Chavdar tank at Mahad in 1927** and asked whether the Congress wished freedom for all or only for the masters. At **Vaikom (1924 to 1925)** satyagrahis demanded the use of the roads around the temple. **T.K. Madhavan, K. Kelappan, Periyar** and Gandhi took part. The Temple Entry Proclamation of Travancore came in **1936**.",
+    "**The South.** **Subramania Bharati** sang freedom, **V.O.C.** set ships against the British, and **C. Rajagopalachari** marched to **Vedaranyam** for salt. In Andhra there were the Rampa hills, in Malabar **Kelappan** and the march to Payyanur.",
+    "**The East and North-East.** **Gopabandhu Das** built schools in Odisha, and **Laxman Naik** went to the gallows. In Assam **Kanaklata Barua**, a girl of seventeen, was shot at Gohpur in **1942** while carrying the flag. **Gaidinliu** spent about fourteen years in prison.",
+    "**The North-West** gave **Badshah Khan** and his Red Shirts.",
+    "**Princely States.** Two fifths of the land had Indian rulers and no councils. The **All India States' Peoples' Conference (1927)** and the Praja Mandals fought for responsible government, for example in **Rajkot, Mysore and Kashmir**.",
+    "**Business.** **G.D. Birla** and **Jamnalal Bajaj** gave money. The Federation of Indian Chambers supported boycott as long as it did not lead to strikes in their own mills. The **Bombay Plan of 1944** drew the outline of a planned economy.",
+    "**Indians abroad** raised funds and voices, from South Africa to California. **Foreign friends** such as **C.F. Andrews**, **Mirabehn** and **Sister Nivedita** took part.",
+    "**Art and press.** **Premchand's** stories, **Prabhat Pheri** songs at dawn and small papers that were banned and printed again carried the message where no leader came.",
+    "**Historians** of the **Subaltern Studies** group, led by **Ranajit Guha**, protested against a history of great men. They showed that ordinary people had joined with aims of their own. **Bipan Chandra** and his school insisted that the movement was nevertheless a real union of **all** against one enemy. Perhaps the river is the best picture. It has one name on the map, and **a hundred sources in the hills**, and anyone who wants to understand its water must go up there."
+   ],
+   "src": "Reference entries on Vaikom, Sarojini Naidu, Alluri Sitarama Raju and Rani Gaidinliu; earlier notes on this site"
+  }
+ ]
 }

@@ -1,0 +1,275 @@
+{
+ "id": "world-history",
+ "topic": "a05",
+ "gs": "GS1",
+ "subject": "World history",
+ "title": "World history from the eighteenth century",
+ "summary": "Industrial Revolution, revolutions, nationalism, imperialism, world wars, decolonisation and political philosophies.",
+ "intro": "The syllabus asks for the events that made the modern world. These seven chapters follow machines, rights, nations and empires, and connect each of them with India.",
+ "sections": [
+  {
+   "h": "Timeline",
+   "paras": [
+    "A frame of dates for quick revision."
+   ],
+   "table": {
+    "head": [
+     "Year",
+     "Event"
+    ],
+    "rows": [
+     [
+      "1776",
+      "American Declaration of Independence"
+     ],
+     [
+      "1789",
+      "French Revolution begins"
+     ],
+     [
+      "1815",
+      "Congress of Vienna, Waterloo"
+     ],
+     [
+      "1842",
+      "Treaty of Nanking"
+     ],
+     [
+      "1861",
+      "Kingdom of Italy"
+     ],
+     [
+      "1868",
+      "Meiji Restoration"
+     ],
+     [
+      "1871",
+      "German Empire"
+     ],
+     [
+      "1884 to 1885",
+      "Berlin Conference"
+     ],
+     [
+      "1914 to 1918",
+      "First World War"
+     ],
+     [
+      "1917",
+      "Bolshevik Revolution"
+     ],
+     [
+      "1929",
+      "Wall Street crash"
+     ],
+     [
+      "1939 to 1945",
+      "Second World War"
+     ],
+     [
+      "1949",
+      "People's Republic of China"
+     ],
+     [
+      "1960",
+      "Year of Africa"
+     ],
+     [
+      "1994",
+      "First free election in South Africa"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Four philosophies",
+   "paras": [
+    "The syllabus names capitalism, communism and socialism. Fascism is needed to understand the wars."
+   ],
+   "table": {
+    "head": [
+     "Philosophy",
+     "Property",
+     "State",
+     "Example"
+    ],
+    "rows": [
+     [
+      "Capitalism",
+      "Private",
+      "Limited or welfare",
+      "United States, Scandinavia"
+     ],
+     [
+      "Democratic socialism",
+      "Mixed",
+      "Elected, active",
+      "British Labour, Nehru's India"
+     ],
+     [
+      "Communism",
+      "Common or State",
+      "One party",
+      "Soviet Union, China"
+     ],
+     [
+      "Fascism",
+      "Private under command",
+      "Total, nation above all",
+      "Italy, Germany"
+     ]
+    ]
+   }
+  }
+ ],
+ "traps": [
+  "Italy fought on the side of the Allies in the First World War from 1915, although it had been allied with Germany and Austria.",
+  "Hitler was appointed Chancellor. His party never won a majority in a free election.",
+  "The February and October Revolutions fell in March and November by the modern calendar.",
+  "The United States did not join the League of Nations."
+ ],
+ "q": {
+  "text": "To what extent was the Second World War a result of the peace settlement of 1919?",
+  "marks": 15,
+  "frame": [
+   "Introduction: the Treaty of Versailles.",
+   "Its share: guilt clause, reparations, minorities.",
+   "Other causes: Depression, fascism, appeasement, weak League.",
+   "Weighing: the 1920s had shown recovery.",
+   "Conclusion: a condition, not a sufficient cause."
+  ]
+ },
+ "sources": [
+  {
+   "t": "Wikipedia, Industrial Revolution",
+   "u": "https://en.wikipedia.org/wiki/Industrial_Revolution"
+  },
+  {
+   "t": "Wikipedia, French Revolution",
+   "u": "https://en.wikipedia.org/wiki/French_Revolution"
+  },
+  {
+   "t": "Wikipedia, Treaty of Versailles",
+   "u": "https://en.wikipedia.org/wiki/Treaty_of_Versailles"
+  },
+  {
+   "t": "Wikipedia, Decolonisation of Africa",
+   "u": "https://en.wikipedia.org/wiki/Decolonisation_of_Africa"
+  }
+ ],
+ "concepts": [
+  {
+   "h": "Industrial Revolution",
+   "q": "Why did the Industrial Revolution begin in England, and what were its effects on society and on the colonies?",
+   "paras": [
+    "Between about **1760 and 1840** production moved from the hand to the **machine**, from the home to the **factory**, and from muscle, wind and water to **steam**. No change since the invention of farming has altered human life so deeply.",
+    "**Why England?** Several conditions met. **Coal and iron** lay close together and near water. The **enclosures** had driven peasants from the commons and made labour cheap. Farming had improved and could feed towns. Trade, banks and the **slave plantations** had collected capital. **Colonies** supplied raw cotton and bought cloth. Government was stable and protected property. Science and craft met in workshops. **Robert Allen** stresses that wages in England were high and coal cheap, so that it **paid** to replace men with machines. **Kenneth Pomeranz** compares it with the Yangzi delta in China and finds the difference in coal and in the lands of America. **India** had the skill, but not the power to protect her weavers.",
+    "**The machines.** **Hargreaves** built the **spinning jenny** in 1764, **Arkwright** the water frame, **Crompton** the mule. **James Watt** improved the **steam engine**, which went into business from **1776**. Iron was smelted with coke. **George Stephenson's** railway from Liverpool to Manchester opened in **1830**. A **second** revolution after 1870 brought steel, electricity, chemicals and the motor, with **Germany** and the **United States** in the lead.",
+    "**Society.** Towns such as **Manchester** grew within a lifetime. Families lived in one room beside open drains. Children of six or seven worked fourteen hours in mills and mines. Two **classes** faced each other, factory owners and workers. The **Luddites (1811 to 1817)** broke the machines that took their bread. The **Factory Act of 1833** set limits to the work of children and sent inspectors. **Trade unions**, the **Chartists** with their demand for the vote, and **socialism** were answers from below. Slowly real wages rose, and life became longer. Historians still dispute how early this improvement began.",
+    "**Women** were first drawn into the mill and then pushed back into the home by a new ideal of the housewife.",
+    "**Ideas.** **Adam Smith** explained the wealth of nations by the division of labour and free trade. **Marx and Engels**, who knew Manchester, saw in the same factories the end of capitalism in preparation.",
+    "**The world.** Britain became the **workshop of the world**. She needed markets, cotton and food, and therefore an empire. Indian cloth was driven from the market. **Egypt** and **the American South** became cotton fields, the latter with slaves. Later, investors looked for places to put their capital. The gap between **rich and poor countries**, small in 1750, became an abyss.",
+    "**Later comers** such as **Germany, Japan and Russia** did not follow the free English way. Their States built railways, banks and tariffs. India's planners studied them closely.",
+    "**The bill** arrives in our century. The smoke of 1800 still hangs in the air as **carbon dioxide**. That is why India speaks at climate conferences of **historical responsibility**.",
+    "The machine freed people from the burden of lifting and carrying. It also taught them to live by the **bell**. Whether it serves or commands has been the question of politics ever since."
+   ],
+   "src": "Reference entries on the Industrial Revolution, the Luddites and the Factory Acts"
+  },
+  {
+   "h": "American and French Revolutions",
+   "q": "Compare the American and French Revolutions in their causes, ideals and results.",
+   "paras": [
+    "Two revolutions at the end of the eighteenth century gave the modern world its political language.",
+    "**America.** Thirteen British colonies on the Atlantic had their own assemblies and were used to much freedom. After the **Seven Years' War** London wanted them to pay. The **Stamp Act of 1765** and other duties met the answer **no taxation without representation**. In December **1773** men dressed as Indians threw tea into the harbour of **Boston**. War began in **1775**. The **Declaration of Independence** of **4 July 1776**, drafted by **Thomas Jefferson**, said: **\"We hold these truths to be self-evident, that all men are created equal\"**. With French help **George Washington** won at **Yorktown in 1781**, and peace came in **1783**. The **Constitution of 1787** created a federal republic with separated powers and, soon after, a **Bill of Rights**.",
+    "**Its limits.** The author of the sentence on equality owned slaves. Women and Native Americans were not included. It needed a civil war **(1861 to 1865)** under **Lincoln** to end slavery, and a further century for the vote of Black citizens.",
+    "**France.** Society was divided into three **estates**. Clergy and nobility, a small part of the people, were largely free of taxes. The **third estate** carried the load. Philosophers such as **Voltaire, Montesquieu and Rousseau** had taken away the halo of the throne. The treasury was empty, also because of the American war. Harvests failed and bread became dear. **Louis XVI** called the **Estates-General** for **May 1789**. The third estate declared itself the **National Assembly**. On **14 July 1789** the people of Paris stormed the **Bastille**. Feudal rights were abolished in August, and the **Declaration of the Rights of Man** proclaimed: **\"Men are born and remain free and equal in rights.\"**",
+    "**Radical years.** Women marched to Versailles for bread. War with Austria and Prussia, and a king who tried to flee, led to the **Republic** in September **1792**. He was executed in **January 1793**. **Robespierre** and the **Jacobins** saved the republic from enemies by the **Terror** and ended under the guillotine themselves in July 1794. **Olympe de Gouges**, who had written a declaration of the rights of **woman**, was beheaded in 1793. In **Haiti** slaves led by **Toussaint Louverture** took the promise at its word. He died in a French prison, but under **Dessalines** the island became a free State in **1804**.",
+    "**Napoleon** seized power in **November 1799** and became emperor in **1804**. His **Civil Code** gave equality before the law, secure property and careers open to talent, and put wives under their husbands. His armies carried the end of serfdom and the idea of the nation through Europe, and awakened nations against him. **Waterloo** in **1815** ended his rule.",
+    "**Comparison.** The American revolution was made against a **distant** ruler, and left society much as it was. The French overturned **society** itself. The first ended in a lasting constitution, the second passed through terror and empire. **Hannah Arendt** thought that the Americans could found freedom because they were not driven by hunger.",
+    "**Effects.** Liberalism, nationalism, conservatism and socialism all grew from the debate on 1789. **Ram Mohan Roy** greeted French freedom with joy, and **Tipu** is said to have planted a tree of liberty. In the **Preamble** of India the words liberty, equality and fraternity stand together, with **justice** placed before them. The French had forgotten to ask who would **protect the weaker** of two equals."
+   ],
+   "src": "Reference entries on the American Revolution, the Declaration of Independence, the French Revolution, the Declaration of the Rights of Man and Napoleon"
+  },
+  {
+   "h": "Nationalism and the making of Germany and Italy",
+   "q": "How were Germany and Italy unified, and how did nationalism change its character in the process?",
+   "paras": [
+    "In **1815** the victors met in the **Congress of Vienna** under the Austrian Chancellor **Metternich**. They put kings back on thrones, moved frontiers as on a chessboard, and agreed to suppress liberty and nationality wherever they appeared. Europe had peace among the great powers for a generation. Peoples, however, had learned to **sing**.",
+    "**Outbreaks.** **Greece** became free around 1830, **Belgium** in 1830 and 1831. In **1848** revolutions ran from Paris to Vienna, Berlin, Budapest and Milan. Students and liberals demanded constitutions and nations. At **Frankfurt** a parliament offered the crown of Germany to the King of Prussia, who would not take it from the hands of the people. By 1849 all had failed. The lesson drawn by the next generation was hard: speeches do not make States, **armies** do.",
+    "**Italy** was, in Metternich's words, a geographical expression. Austria held the north, the Pope the centre, the Bourbons the south. Three men are remembered. **Giuseppe Mazzini** was the **soul**. His **Young Italy** (1831) taught that the nation is a sacred duty and should be a republic. **Count Cavour**, minister of **Piedmont-Sardinia**, was the **brain**. He built railways, won **Napoleon III** as an ally and defeated Austria in **1859**. **Giuseppe Garibaldi** was the **sword**. In **1860** he sailed with a **thousand** red-shirted volunteers to Sicily, conquered the south and gave it to the king. The kingdom was proclaimed in **1861** under **Victor Emmanuel II**. Venice followed in 1866 and **Rome in 1870**. We have made Italy, said a statesman, now we must make Italians. The poor south remained a problem.",
+    "**Germany** was a league of thirty-nine States, with Austria and Prussia as rivals. The customs union, the **Zollverein of 1834**, joined their economy without Austria. **Otto von Bismarck** became minister of Prussia in **1862**. The great questions, he said, are decided not by speeches and majority votes but by **iron and blood**. Three wars followed: against **Denmark in 1864**, against **Austria in 1866** and against **France in 1870**. On **18 January 1871** the German Empire was proclaimed, not in Germany but in the Hall of Mirrors at **Versailles**. France lost **Alsace and Lorraine** and did not forget.",
+    "**A change of character.** In 1789 and 1848 nationalism had been **liberal**, a sister of freedom and constitution. After 1871 it was in the hands of States, and turned to schools, uniforms, tariffs and pride. Minorities such as Poles and Jews were told that they did not belong. **Eric Hobsbawm** has described this turn from left to **right**. In the **Balkans** small nations fought the dying Turkish and Austrian empires, and here the match was lit in **1914**.",
+    "**Comparison.** Both were unified from above by the strongest State with an able minister, war and diplomacy. Italy owed more to volunteers and to foreign help, Germany to industry and the Prussian army. In Germany the new State had a parliament elected by all men, and ministers who were not answerable to it. This weakness mattered later.",
+    "**India** read these stories attentively. **Mazzini** was translated by **Lajpat Rai** and **Savarkar**, and Patel has been compared with Bismarck. But Gandhi, in **Hind Swaraj**, asked what the workers of Italy had gained from it. A nation that only changes its **rulers**, he meant, has not yet become free."
+   ],
+   "src": "Reference entries on the Congress of Vienna, the unification of Italy, the unification of Germany and Bismarck"
+  },
+  {
+   "h": "Imperialism and colonisation of Asia and Africa",
+   "q": "Account for the rise of new imperialism after 1870 and assess its impact on Asia and Africa.",
+   "paras": [
+    "In **1870** about a tenth of Africa was under European control. In **1914** only **Ethiopia** and **Liberia** were free. Seldom has so much land changed hands so quickly.",
+    "**Old and new.** The older colonialism since 1500 had looked for spices, silver, sugar and slaves, and had settled people in the Americas. The **new** imperialism from about 1870 was a race of industrial powers for whole territories.",
+    "**Causes.** **Economic**: raw materials such as rubber, copper, palm oil, and markets in a time of falling prices. **J.A. Hobson**, in **1902**, blamed surplus capital that found no use at home because workers were too poor to buy. **Lenin** made imperialism the **highest stage of capitalism (1917)**. **Political**: prestige and strategy. Britain took **Egypt in 1882** for the sake of the **Suez Canal**, the road to India. **Ronald Robinson and John Gallagher** stress events at the edge that drew the powers in. **Ideas**: a **civilising mission**, a white man's burden in the verse of **Kipling (1899)**, missionaries, and a misuse of Darwin. **Means**: the steamship, **quinine** against malaria, the telegraph and the **machine gun**.",
+    "**Africa.** The **Berlin Conference of 1884 and 1885** met without a single African. It laid down that a claim needed effective occupation. Lines were drawn with a ruler through peoples and pastures. **King Leopold** of Belgium made the **Congo** his private property. For rubber hands were cut off and millions died. In **South West Africa** the Germans drove the **Herero** into the desert in **1904**. Resistance was everywhere: **Ethiopia** beat the Italians at **Adwa in 1896**, the **Ashanti**, **Zulu** and **Maji Maji** fought long.",
+    "**China** was not made a colony but opened by force. When the Emperor's commissioner destroyed the opium that British merchants brought from India, the **First Opium War (1839 to 1842)** followed. By the **Treaty of Nanking** China gave up **Hong Kong** and opened five ports. The powers cut out **spheres of influence**. The **Taiping** and **Boxer** risings shook the dynasty, which fell in **1911**.",
+    "**South-East Asia.** The **Dutch** held Indonesia, the **French** Indo-China, the **British** Burma and Malaya, the **Americans** the Philippines after 1898.",
+    "**Japan** drew another conclusion. After the visit of American warships in 1853 a group of samurai restored the emperor in **1868**. The **Meiji** reforms brought schools, conscription, railways and a constitution in **1889**. Japan defeated China in 1895 and **Russia in 1905**, which gave courage to all of Asia. Then she built an empire herself, in **Korea** and Manchuria.",
+    "**Effects.** Colonies were tied to one or two crops or mines. Artificial borders and favoured groups left the seeds of civil wars, for example in **Rwanda** and **Nigeria**. Roads ran from the mine to the port. Schools produced clerks and, without intending it, **nationalists**. **Walter Rodney** wrote that Europe underdeveloped Africa. **Frantz Fanon**, in **The Wretched of the Earth (1961)**, described the wounds of the mind. **Edward Said**, in **Orientalism (1978)**, showed how knowledge served rule. Apologists speak of railways and medicine.",
+    "Rivalry for colonies poisoned relations in Europe. The powers who had divided the world at a green table in Berlin met again thirty years later **in the trenches**."
+   ],
+   "src": "Reference entries on New Imperialism, the Scramble for Africa, the Berlin Conference, the Opium Wars and the Meiji Restoration"
+  },
+  {
+   "h": "First World War, the peace and the Russian Revolution",
+   "q": "\"The Treaty of Versailles contained the seeds of the Second World War.\" Discuss.",
+   "paras": [
+    "On **28 June 1914** **Gavrilo Princip**, nineteen years old, shot the Austrian Archduke **Franz Ferdinand** at **Sarajevo**. Six weeks later nearly all Europe was at war.",
+    "**The deeper causes.** **Alliances**: Germany, Austria and Italy stood against France, Russia and Britain. **Militarism**: Germany built a fleet against Britain, and general staffs had railway timetables that could not be stopped. **Imperial rivalry**: Morocco, the Balkans, the road to Baghdad. **Nationalism**: revenge for Alsace, Slavs against Austria. **Fritz Fischer** argued in **1961** that Germany had wanted the war to become a world power. **Christopher Clark**, in **The Sleepwalkers (2012)**, sees all governments walking into it with open eyes that did not see.",
+    "**The war** was the first total one. Trenches ran from the sea to Switzerland. At **Verdun** and the **Somme** in 1916 hundreds of thousands died for a few kilometres. Poison gas, tanks, submarines and aeroplanes appeared. The **United States** entered in **April 1917**. On **11 November 1918** the guns were silent. **Fifteen to twenty-two million** people had died. More than a **million Indians** served, and over seventy thousand did not return.",
+    "**Peace.** President **Wilson** had promised fourteen points with self-determination and a league. The **Treaty of Versailles** of **28 June 1919** was dictated. Germany lost her colonies and about a tenth of her people, had to limit the army to 100,000 men, and by **Article 231** accepted responsibility for the war. Reparations were set at **132 billion gold marks** in 1921. **John Maynard Keynes** left the conference and warned that this would ruin Europe. Others think that the treaty was too hard to be forgiven and **too soft** to hold Germany down. The Austrian and Turkish empires fell to pieces, new States were born with new minorities, and Arab lands became **mandates**.",
+    "**The League of Nations** began in **1920**. It settled small quarrels and did good work on health, labour and refugees. It had no army, needed unanimity, and the **United States** never joined. When Japan took **Manchuria in 1931** and Italy **Ethiopia in 1935**, it failed.",
+    "**Russia.** Tsar **Nicholas II** ruled like his ancestors over hungry peasants and a small, angry class of workers. A first revolution in **1905** had brought a powerless parliament. War destroyed what trust was left. In **March 1917** (February in the old calendar) women in Petrograd demanded bread, soldiers joined, and the Tsar fell. The provisional government went on with the war. **Lenin** returned and promised **peace, land and bread**. On **7 November 1917** the **Bolsheviks** took power. They made peace, gave land to the peasants, nationalised industry and won a cruel **civil war (1918 to 1921)** with the **Red Army** of **Trotsky**. After famine and revolt Lenin allowed small trade again in the **New Economic Policy of 1921**. He died in 1924.",
+    "**Meaning.** For the first time a State called itself that of the workers. It frightened the rich and gave hope to many poor and colonised. **Nehru** visited in **1927** and was impressed.",
+    "The war had been fought, it was said, **to end war**. Marshal **Foch** is reported to have judged the peace more soberly. This is not peace, he said. **It is an armistice for twenty years.**"
+   ],
+   "src": "Reference entries on the causes of the First World War, the Treaty of Versailles, the League of Nations, the October Revolution and the New Economic Policy"
+  },
+  {
+   "h": "Depression, fascism and the Second World War",
+   "q": "Explain the rise of fascism and Nazism between the two wars.",
+   "paras": [
+    "**The crash.** In **October 1929** prices at the **New York** stock exchange collapsed. Banks failed, factories closed, and by 1933 about **one in four** American workers had no job. The crisis went around the world, since loans were called back and tariffs were raised. In **India** the price of crops fell by about half while revenue and debt stayed the same. **Franklin Roosevelt** answered from **1933** with the **New Deal**: relief, public works, social insurance, control of banks. **Keynes** gave the theory in **1936**. The Soviet Union had no unemployment. Under **Stalin** it had five-year plans, a **collectivisation** of farms in which millions starved, and terror.",
+    "**Italy.** She was among the victors and felt cheated. Strikes frightened the owners. **Benito Mussolini**, once a socialist, formed bands of **Blackshirts**. After the **March on Rome** in October **1922** the king made him prime minister. The **fascist** State stood above everything. **Corporations** joined workers and employers under its control, opposition was forbidden and war was glorified.",
+    "**Germany.** The **Weimar Republic**, born from defeat, had enemies from the first day. In **1923** money lost all value. Six million were unemployed in 1932. **Adolf Hitler's** **National Socialists** promised work, honour, an end of Versailles, and named the culprits: Jews, Marxists, the November criminals. In **July 1932** they won **37 per cent**. The left was split. Conservatives thought that they could use him, and on **30 January 1933** President Hindenburg made him **Chancellor**. After the fire of the Reichstag and the Enabling Act he had all the power within months. The **Nuremberg laws of 1935** took citizenship from Jews.",
+    "**Why?** **Marxists** saw the last defence of capital in danger. **Seymour Lipset** spoke of an extremism of the **centre**, the frightened lower middle class. **Erich Fromm** described an **escape from freedom**. **Hannah Arendt** saw totalitarianism grow from lonely masses. **Hitler was not elected by a majority. He was let in through a door that others held open.**",
+    "**To war.** Hitler rearmed, marched into the Rhineland in 1936 and took Austria in 1938. At **Munich** in September **1938** Britain and France gave him the borderlands of Czechoslovakia. This was **appeasement**. After the pact with **Stalin** in August 1939 he attacked **Poland on 1 September 1939**. France fell in six weeks. Britain under **Churchill** held out. In **June 1941** Germany invaded the Soviet Union, and in **December** Japan attacked **Pearl Harbor**. The turning point was **Stalingrad** in the winter of 1942 to 1943. The Allies landed in **Normandy** on **6 June 1944**. Germany surrendered on **8 May 1945**. On **6 and 9 August** atom bombs destroyed **Hiroshima and Nagasaki**, and Japan surrendered.",
+    "**The cost.** Perhaps **seventy million** or more died, most of them civilians, above all in the Soviet Union and China. In the **Holocaust** about **six million Jews** were murdered with the methods of an industry, and with them Roma, disabled people and others.",
+    "**Results.** The **United Nations**, the Universal Declaration of Human Rights, two superpowers, a divided Germany, and empires that could no longer be held.",
+    "Weimar had one of the best constitutions of its time. It lacked **people who would defend it**. This is the reason why its history is studied in every democracy."
+   ],
+   "src": "Reference entries on the Great Depression, the New Deal, Mussolini, Hitler's rise to power, the Second World War and the Holocaust"
+  },
+  {
+   "h": "Decolonisation, redrawn borders and the political philosophies",
+   "q": "How did decolonisation transform the world after 1945? What problems did the new States inherit?",
+   "paras": [
+    "In **1945** some fifty States signed the Charter of the United Nations. Today there are **193** members. Between the two numbers lies the end of the empires.",
+    "**Why then?** The war had made the masters poor and had destroyed their halo: Asians had seen them surrender at Singapore. Nationalist movements had matured. Both superpowers were against the old empires. The **United Nations** gave a stage, and its declaration of **1960** called colonialism a denial of human rights. **India's** freedom was a signal.",
+    "**Asia.** **Indonesia** under **Sukarno** fought the Dutch until **1949**. In **Vietnam** **Ho Chi Minh** beat the French at **Dien Bien Phu** in **1954**. The country was divided, the United States fought a long and cruel war, and Saigon fell on **30 April 1975**. In **China** **Mao Zedong** had led the Communists on the **Long March (1934 to 1935)**, won the peasants, and proclaimed the **People's Republic on 1 October 1949**. The **Great Leap** brought a famine with tens of millions of dead, the **Cultural Revolution** chaos. After 1978 **Deng Xiaoping** opened the economy.",
+    "**Africa.** **Ghana** became free in **1957** under **Kwame Nkrumah**. In **1960**, the year of Africa, seventeen States followed. **Algeria** paid with a war of eight years, until **1962**. In **1956** **Nasser** nationalised the **Suez Canal**. Britain, France and Israel attacked and had to withdraw under pressure from Washington and Moscow. Everyone could see who ruled the world now. The **Portuguese** colonies fought until **1975**. In **South Africa** the policy of **apartheid** from **1948** divided people by law in home, work and love. **Nelson Mandela** spent twenty-seven years in prison and became president after the free election of **1994**. **Desmond Tutu's** Truth and Reconciliation Commission exchanged truth for pardon.",
+    "**Borders redrawn.** India and Pakistan, **Palestine and Israel (1948)**, two Koreas, two Germanys until **1990**. After **1991** fifteen States took the place of the Soviet Union, and **Yugoslavia** broke up in blood.",
+    "**The inheritance.** Economies of one crop, few engineers, borders across peoples, armies stronger than parliaments. Many saw coups and wars, often fed by the Cold War. **Nkrumah** spoke of **neo-colonialism**. **Botswana** and **Mauritius** show that the inheritance is no fate.",
+    "**The philosophies** that competed for the new States:",
+    "**Capitalism** rests on private property, competition and profit. It has created unequalled wealth and unequalled inequality, and moves in crises. Its forms run from the free market to the **welfare State** of Scandinavia.",
+    "**Socialism** wants the main means of production, or at least their fruits, for all. The **democratic** kind goes by the ballot, as in the British Labour Party and in Nehru's India.",
+    "**Communism** in Marx's sense is the last stage without classes and State. In Lenin's form it meant rule by one party and planning. It industrialised backward countries and fought illiteracy, and it cost freedom and millions of lives. It collapsed in Europe between **1989 and 1991**. China combines the party with the market.",
+    "**Fascism** placed nation and race above all and ended in ruins.",
+    "**Effects on society.** Eight-hour days, votes for all, insurance and free schools came from the **competition** of these ideas. When one side disappeared, the other lost a reason to be modest.",
+    "History does not repeat itself. But whoever knows it will hear, in the speeches of the day, **old sentences in new voices**."
+   ],
+   "src": "Reference entries on decolonisation, the Chinese revolution, Vietnam, apartheid, Suez and Algeria"
+  }
+ ],
+ "updated": "2026-12-24"
+}

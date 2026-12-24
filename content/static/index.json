@@ -1,11 +1,68 @@
 [
  {
+  "id": "modern-history-1757-1885",
+  "topic": "a02",
+  "gs": "GS1",
+  "subject": "Modern history",
+  "title": "Modern India, 1707 to 1885",
+  "summary": "Decline of the Mughals, British conquest, land revenue, economy, 1857, early uprisings and reform.",
+  "concepts": [
+   "India in the eighteenth century",
+   "How the British conquered India",
+   "Land revenue and the ruin of the peasant",
+   "The economic impact of British rule",
+   "The Revolt of 1857",
+   "Tribal and peasant uprisings before Gandhi",
+   "Social and religious reform"
+  ]
+ },
+ {
   "id": "freedom-struggle",
   "topic": "a03",
   "gs": "GS1",
   "subject": "Modern history",
   "title": "The freedom struggle, 1885 to 1947",
-  "summary": "Stages, methods, social groups and debates of the national movement, with a timeline."
+  "summary": "Stages, methods, social groups and debates of the national movement in seven full chapters, with a timeline.",
+  "concepts": [
+   "The Congress and the Moderates, 1885 to 1905",
+   "Swadeshi, extremists and revolutionaries, 1905 to 1917",
+   "Gandhi and Non-Cooperation, 1915 to 1922",
+   "Between the storms and Civil Disobedience, 1922 to 1939",
+   "Quit India, the INA and the last years, 1939 to 1946",
+   "Communal politics and Partition",
+   "Women, workers, regions and the wider struggle"
+  ]
+ },
+ {
+  "id": "post-independence-consolidation",
+  "topic": "a04",
+  "gs": "GS1",
+  "subject": "Post-independence India",
+  "title": "India after independence",
+  "summary": "Integration of States, refugees and first elections, reorganisation, and the crises up to 1991.",
+  "concepts": [
+   "Integration of the princely States",
+   "Refugees, first elections and building the State",
+   "Reorganisation of States",
+   "Challenges to unity and democracy, 1962 to 1991"
+  ]
+ },
+ {
+  "id": "world-history",
+  "topic": "a05",
+  "gs": "GS1",
+  "subject": "World history",
+  "title": "World history from the eighteenth century",
+  "summary": "Industrial Revolution, revolutions, nationalism, imperialism, world wars, decolonisation and political philosophies.",
+  "concepts": [
+   "Industrial Revolution",
+   "American and French Revolutions",
+   "Nationalism and the making of Germany and Italy",
+   "Imperialism and colonisation of Asia and Africa",
+   "First World War, the peace and the Russian Revolution",
+   "Depression, fascism and the Second World War",
+   "Decolonisation, redrawn borders and the political philosophies"
+  ]
  },
  {
   "id": "plates-and-monsoon",

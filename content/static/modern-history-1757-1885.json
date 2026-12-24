@@ -1,0 +1,297 @@
+{
+ "id": "modern-history-1757-1885",
+ "topic": "a02",
+ "gs": "GS1",
+ "subject": "Modern history",
+ "title": "Modern India, 1707 to 1885",
+ "summary": "Decline of the Mughals, British conquest, land revenue, economy, 1857, early uprisings and reform.",
+ "intro": "How did a trading company come to rule India, what did its rule change, and how did Indians answer? These seven chapters cover the ground from the death of Aurangzeb to the eve of the Congress.",
+ "sections": [
+  {
+   "h": "Timeline",
+   "paras": [
+    "Learn these dates as a frame and hang the rest on them."
+   ],
+   "table": {
+    "head": [
+     "Year",
+     "Event"
+    ],
+    "rows": [
+     [
+      "1707",
+      "Death of Aurangzeb"
+     ],
+     [
+      "1757",
+      "Battle of Plassey"
+     ],
+     [
+      "1761",
+      "Third battle of Panipat"
+     ],
+     [
+      "1764",
+      "Battle of Buxar"
+     ],
+     [
+      "1765",
+      "Diwani of Bengal, Bihar and Orissa"
+     ],
+     [
+      "1793",
+      "Permanent Settlement"
+     ],
+     [
+      "1799",
+      "Fall of Seringapatam"
+     ],
+     [
+      "1818",
+      "End of the Peshwa's rule"
+     ],
+     [
+      "1829",
+      "Sati prohibited"
+     ],
+     [
+      "1835",
+      "Macaulay's minute"
+     ],
+     [
+      "1849",
+      "Punjab annexed"
+     ],
+     [
+      "1853",
+      "First passenger railway"
+     ],
+     [
+      "1857",
+      "The Revolt"
+     ],
+     [
+      "1858",
+      "Rule passes to the Crown"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Three revenue systems",
+   "paras": [
+    "The names differ. The cash demand and the sale of land for debt were common to all."
+   ],
+   "table": {
+    "head": [
+     "System",
+     "Settled with",
+     "Main areas",
+     "Persons"
+    ],
+    "rows": [
+     [
+      "Permanent, 1793",
+      "Zamindar",
+      "Bengal, Bihar, Orissa",
+      "Cornwallis"
+     ],
+     [
+      "Ryotwari",
+      "Cultivator",
+      "Madras, Bombay",
+      "Read, Munro"
+     ],
+     [
+      "Mahalwari, 1822",
+      "Village body",
+      "North-western provinces, later Punjab",
+      "Holt Mackenzie"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Reformers",
+   "paras": [
+    "Match the person with the body and the year."
+   ],
+   "table": {
+    "head": [
+     "Reformer",
+     "Work"
+    ],
+    "rows": [
+     [
+      "Ram Mohan Roy",
+      "Brahmo Sabha, 1828"
+     ],
+     [
+      "Dayananda Saraswati",
+      "Arya Samaj, 1875"
+     ],
+     [
+      "Jyotirao Phule",
+      "Satyashodhak Samaj, 1873"
+     ],
+     [
+      "Sir Syed Ahmad Khan",
+      "College at Aligarh, 1875"
+     ],
+     [
+      "Vivekananda",
+      "Ramakrishna Mission, 1897"
+     ],
+     [
+      "Narayana Guru",
+      "Aruvippuram temple, 1888"
+     ]
+    ]
+   }
+  }
+ ],
+ "traps": [
+  "Awadh was annexed in 1856 for alleged misgovernment, not under the doctrine of lapse.",
+  "The Diwani came after Buxar, not after Plassey.",
+  "Birsa Munda's rising belongs to 1899 and 1900. The Santhal rising was in 1855.",
+  "The Widows' Remarriage Act of 1856 is linked with Vidyasagar, the ban on sati with Ram Mohan Roy and Bentinck."
+ ],
+ "q": {
+  "text": "The British conquest of India was made possible by Indian resources and Indian divisions. Discuss.",
+  "marks": 15,
+  "frame": [
+   "Introduction: from Plassey to the annexation of Awadh.",
+   "Resources: revenue of Bengal, sepoys, bankers.",
+   "Divisions: court factions, Maratha rivalry, no common front.",
+   "British strengths: navy, discipline, diplomacy.",
+   "Conclusion: conquest was a process and not one plan."
+  ]
+ },
+ "sources": [
+  {
+   "t": "Wikipedia, Battle of Buxar",
+   "u": "https://en.wikipedia.org/wiki/Battle_of_Buxar"
+  },
+  {
+   "t": "Wikipedia, Permanent Settlement",
+   "u": "https://en.wikipedia.org/wiki/Permanent_Settlement"
+  },
+  {
+   "t": "Wikipedia, Indian Rebellion of 1857",
+   "u": "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857"
+  },
+  {
+   "t": "Wikipedia, Doctrine of lapse",
+   "u": "https://en.wikipedia.org/wiki/Doctrine_of_lapse"
+  }
+ ],
+ "concepts": [
+  {
+   "h": "India in the eighteenth century",
+   "q": "\"The eighteenth century in India was not a dark age but a period of change.\" Discuss.",
+   "paras": [
+    "**Aurangzeb** died in **1707**. Within fifty years the Mughal emperor ruled little beyond Delhi, and a trading company from London was preparing to rule in his name. What happened in between is the starting point of modern Indian history.",
+    "**Why the empire declined.** Historians have given different answers. **Jadunath Sarkar** pointed to Aurangzeb's religious policy and to the character of his successors. **Satish Chandra** saw a crisis of the **jagirdari** system: there were too many nobles and too few paying estates to support them. **Irfan Habib** stressed the pressure of revenue on peasants, who fled or rebelled, as the **Jats, Satnamis and Sikhs** did. The long war in the **Deccan** emptied the treasury. Weak emperors became tools of court factions. Invasions finished the work. **Nadir Shah** of Iran sacked Delhi in **1739** and carried away the Peacock Throne, and **Ahmad Shah Abdali** came several times after him.",
+    "**The new States** fall into three groups. The **successor States** were founded by Mughal governors who stopped obeying while keeping the emperor's name on their coins: **Bengal** under Murshid Quli Khan, **Awadh** under Saadat Khan, and **Hyderabad** under the Nizam, Asaf Jah. The **rebel or warrior States** were made by communities that had fought the empire: the **Marathas**, the **Sikhs** and the Jats of **Bharatpur**. The third group were old or new **kingdoms** outside Mughal control, such as **Mysore**, **Travancore** and the Rajput States.",
+    "**The Marathas** came nearest to replacing the Mughals. Under the **Peshwas** their armies reached Attock. They collected **chauth** and **sardeshmukhi** over wide lands but seldom governed them well. On **14 January 1761** they were defeated by Abdali in the **third battle of Panipat**. They recovered, but the great houses of **Scindia, Holkar, Gaekwad and Bhonsle** became rivals. Abdali himself went home. The gap was left open for others.",
+    "**Mysore** under **Haidar Ali** and **Tipu Sultan** was the most modern of the Indian States. Tipu used French advisers, iron-cased **rockets**, state trade and new industries, and sent embassies abroad. **Ranjit Singh** built a kingdom in the Punjab after **1799**, with an army trained by European officers and with Hindus, Muslims and Sikhs in high office.",
+    "**The debate.** Older books, following British writers, called the century an age of anarchy from which the Company saved India. **C.A. Bayly**, **Muzaffar Alam** and others showed another picture. Power moved from the centre to the regions. Many regions grew richer. New towns, bankers and traders flourished, and the courts of Lucknow, Hyderabad and Tanjore supported music, poetry and painting. Critics answer that wars, plunder and the loss of a wide market did real harm, above all after the middle of the century.",
+    "**The weakness** was elsewhere. The States did not combine, technology in artillery and ships fell behind, and rulers did not see that a **company of merchants** was a State in disguise. It was the wealth of the regions that drew the Company in, and their **quarrels** that let it stay."
+   ],
+   "src": "Reference entries on the Mughal Empire, the Maratha Empire, Mysore, the Sikh Empire and the third battle of Panipat"
+  },
+  {
+   "h": "How the British conquered India",
+   "q": "How did the East India Company become the paramount power in India between 1757 and 1856?",
+   "paras": [
+    "In a hundred years a trading company became master of a subcontinent. It did this with Indian soldiers, Indian money and Indian allies.",
+    "**Rivals from Europe.** The Portuguese, Dutch, English and French had factories on the coasts. The **three Carnatic Wars (1746 to 1763)** between English and French in the south decided which of them would remain. **Dupleix** had discovered that a small, drilled force could make and unmake Indian rulers. The English learned the lesson better. They had the stronger navy, the richer base in Bengal and steadier support from home. **Wandiwash (1760)** broke French hopes.",
+    "**Bengal.** **Siraj-ud-Daulah** objected to the misuse of trade permits and to the fortifying of Calcutta. On **23 June 1757** **Robert Clive** met him at **Plassey**. It was less a battle than a bargain, for the commander **Mir Jafar** stood aside as agreed. The real test came at **Buxar in October 1764**, where the Company defeated the joined forces of Mir Qasim, the Nawab of Awadh and the emperor **Shah Alam II**. By the **Treaty of Allahabad (August 1765)** the Company received the **Diwani**, the right to collect the revenue of Bengal, Bihar and Orissa, for a yearly payment of twenty-six lakh rupees. Indian revenue would now pay for Indian conquests and for goods sent to England.",
+    "**Mysore** resisted through **four wars (1767 to 1799)**. Haidar Ali reached the gates of Madras. Tipu lost half his land in 1792 and fell in the defence of **Seringapatam** in May **1799**.",
+    "**The Marathas** were defeated in **three wars (1775 to 1818)**. After the last the office of Peshwa was abolished.",
+    "**Sindh** was taken in **1843**, and the **Punjab** in **1849**, ten years after the death of Ranjit Singh, when court quarrels had weakened his State.",
+    "**Instruments other than war.** By the **ring of fence** policy the Company defended its neighbours' borders to protect its own. The **subsidiary alliance**, made systematic by **Lord Wellesley (1798 to 1805)**, required the ally to accept British troops, pay for them, keep a British Resident and give up independent foreign relations. The ruler lost the need and the means to defend himself. Hyderabad was the first to sign. Later the Company claimed **paramountcy**. **Dalhousie** applied the **doctrine of lapse**: if a dependent ruler died without a natural son, his State passed to the Company. **Satara (1848), Jhansi (1853) and Nagpur (1854)** were taken in this way. **Awadh (1856)** was annexed not by lapse, as is often written, but on the ground of **misgovernment**.",
+    "**Why did they succeed?** Regular pay and discipline, better guns, control of the sea, clever diplomacy, a line of able officers, and above all **money**: bankers lent more readily to a master who paid on time. The Indian side lacked unity and often settled its successions by civil war.",
+    "**Was it planned?** Some historians have spoken of conquest in a fit of absence of mind. The records show officers on the spot who acted first and explained later, and directors who scolded them and **kept the territory**. No one plan existed. A steady **appetite** did."
+   ],
+   "src": "Reference entries on Plassey, Buxar, the Treaty of Allahabad, the Mysore and Maratha wars, the subsidiary alliance and the doctrine of lapse"
+  },
+  {
+   "h": "Land revenue and the ruin of the peasant",
+   "q": "Compare the Permanent, Ryotwari and Mahalwari settlements and examine their effects on rural society.",
+   "paras": [
+    "The Company lived on land revenue. How it collected this changed the Indian village more than any battle.",
+    "**The first years** after 1765 were pure extraction under **dual government**: the Company had the income and the Nawab the responsibility. Then the rains failed. In the **famine of 1769 to 1770** a very large part of the people of Bengal died. The older estimate was **ten million, about one third**; recent scholars think the number was smaller. Revenue was nevertheless collected with hardly any relief.",
+    "**Permanent Settlement (1793).** **Lord Cornwallis** settled the revenue for ever with the **zamindars** of Bengal, Bihar and Orissa. They had to pass on about **89 per cent** of the rent and could keep 11. The demand was fixed, but it had to be paid by **sunset** on the due date or the estate was sold. Cornwallis hoped to create improving landlords on the English model. Instead many old houses lost their estates to merchants from Calcutta. Layers of middlemen grew up. The peasant became a tenant at will. The State gained a loyal class and lost any share in the later growth of rents.",
+    "**Ryotwari.** In Madras, **Alexander Read** and **Thomas Munro** settled directly with the cultivator, the **ryot**, who was recognised as holder as long as he paid. It spread to the Bombay Presidency. In theory there was no landlord. In practice the State itself became a hard one: rates were high, revised every twenty or thirty years, and due in cash even when the crop failed.",
+    "**Mahalwari.** In the north-western provinces, parts of central India and later the Punjab, following **Holt Mackenzie's** plan of **1822**, the unit was the **mahal**, a village or group of villages. The whole body of co-sharers was jointly responsible, usually through a headman.",
+    "**What they had in common** mattered more than the differences. Land became **private property that could be sold and mortgaged**. The demand was in **cash**, fixed in date and seldom lowered. The peasant therefore needed the **moneylender**, and the new courts enforced the bond. **Commercial crops** spread, sometimes by choice and sometimes by force: **indigo, opium, cotton, jute**. Their prices were set in Liverpool and not in the village.",
+    "**Resistance.** In **1859 and 1860** the ryots of Bengal refused to sow **indigo** and won an inquiry, and **Dinabandhu Mitra's** play **Nil Darpan** carried their story to the towns. In **1875** peasants of **Poona and Ahmednagar** attacked moneylenders' houses and burned the bonds. The **Deccan Agriculturists' Relief Act** followed in 1879.",
+    "**Long shadows.** Economists **Abhijit Banerjee and Lakshmi Iyer** found in **2005** that districts once under landlords had lower farm investment and yields after independence than districts under other systems. Tenancy without security, tiny plots and debt were the inheritance with which the **land reforms** of free India had to struggle.",
+    "The three systems had different names and one principle. **The State was sure of its share, and the risk belonged to the man behind the plough.**"
+   ],
+   "src": "Reference entries on the Permanent Settlement, Ryotwari, Mahalwari, the famine of 1770, the indigo revolt and the Deccan riots"
+  },
+  {
+   "h": "The economic impact of British rule",
+   "q": "Examine the economic impact of British rule on India, with reference to the drain of wealth and de-industrialisation.",
+   "paras": [
+    "In the early eighteenth century India produced perhaps a **quarter** of the world's goods. When the British left it was about **three or four per cent**. These figures, from the work of **Angus Maddison**, are estimates, and part of the change came from the growth of the West. But the direction is not in doubt.",
+    "**Three stages** were distinguished by **R. Palme Dutt** in **India Today**, following Marx. **Merchant** capital until 1813 took revenue and bought goods with it. **Industrial** capital after 1813 wanted a market for its cloth and a source of raw cotton. **Finance** capital after 1860 put money into railways, plantations and loans with safe returns.",
+    "**The end of handicrafts.** Indian muslin and calico had clothed the world. British laws kept them out, while the Charter Act of **1813** opened India to British cloth made by machines. Royal courts, the best customers, disappeared. Weavers and spinners fell back on the land, and the share of people living from agriculture grew. Scholars call this **de-industrialisation**. **Morris D. Morris** doubted its size, and **Bipan Chandra** and **Amiya Bagchi** answered him. Newer work by **Tirthankar Roy** shows that hand spinning collapsed while many weavers survived in finer or cheaper lines.",
+    "**The drain of wealth.** **Dadabhai Naoroji** explained in **Poverty and Un-British Rule in India (1901)** that part of the national product went to Britain each year without return: pensions, salaries sent home, interest, profits and the **Home Charges**. **R.C. Dutt's** Economic History gave the evidence. Defenders of the empire called these payments the price of good government. The theory became the moral foundation of nationalism, since it proved that poverty was **made** and could be ended.",
+    "**Railways.** The first passenger train ran from **Bombay to Thane on 16 April 1853**. **Marx** expected that the railway would become the forerunner of modern industry. British investors received a **guaranteed return** of five per cent from Indian taxes, engines were bought in Britain, and freight rates favoured traffic to the ports. Yet railways also joined markets, moved grain and people, and gave nationalists a **platform** in the literal sense.",
+    "**Famines** returned with terrible regularity. The **Great Famine of 1876 to 1878** killed several millions while grain was exported and Lord Lytton held a great durbar at Delhi. **Famine Codes** followed in the 1880s. In **1943** about **three million** people, by the usual estimate, died in **Bengal**. **Amartya Sen** showed that food was not so much missing as **out of reach** of rural labourers when war drove up the prices.",
+    "**Modern industry** came late: cotton mills at Bombay from the 1850s, jute in Calcutta, and the steel works of **Tata at Jamshedpur** from 1907. Indian owners had to fight for tariffs, credit and orders. The two wars and the protection given in the 1920s helped.",
+    "**Balance.** British rule left railways, canals in the Punjab, a legal code and a small modern industry. It also left life expectancy of about thirty years and a country where some five of six people could not read. The honest question is not whether anything was built. It is **what was built for whom**, and what India might have done with the wealth that sailed away."
+   ],
+   "src": "Reference entries on the economy of India under the British Raj, famine in India and Indian railways"
+  },
+  {
+   "h": "The Revolt of 1857",
+   "q": "\"The Revolt of 1857 was more than a sepoy mutiny and less than a war of national independence.\" Examine.",
+   "paras": [
+    "On **10 May 1857** the sepoys at **Meerut** broke open the jail, killed their officers and rode to Delhi. There they declared the old emperor **Bahadur Shah Zafar** their leader. In a few weeks British rule had vanished from much of the Ganga valley.",
+    "**Causes had been collecting for decades.** **Political**: the doctrine of lapse, the annexation of **Awadh** and the slight shown to the Mughal house frightened every ruler. **Economic**: heavy revenue, dispossessed taluqdars, ruined artisans. **Social and religious**: laws against sati and for widow remarriage, preaching by missionaries, and an Act of 1850 that let converts inherit were read as an attack on faith. **Military**: Indian soldiers were most of the army and had no prospect of rising, and since 1856 recruits had to agree to serve overseas. The **spark** was the cartridge of the new **Enfield rifle**, said to be greased with the fat of cows and pigs. **Mangal Pandey** had attacked officers at Barrackpore on **29 March** and was hanged.",
+    "**Leaders and centres.** **Bakht Khan** commanded at Delhi. **Nana Sahib**, with **Tantia Tope** and Azimullah Khan, led at Kanpur, **Begum Hazrat Mahal** at Lucknow, **Rani Lakshmibai** at Jhansi, **Kunwar Singh**, a man of nearly eighty, in Bihar, and **Maulvi Ahmadullah Shah** at Faizabad. Peasants joined in many districts and burned the moneylender's papers together with the revenue office.",
+    "**Why it failed.** It remained limited to the north and centre. **Madras, Bombay, Bengal proper and the Punjab** stayed quiet or helped the British. Most princes, moneylenders and the new educated class stood aside. Arms were poor and there was no common plan or picture of the future. The British had the **telegraph**, reinforcements and Sikh and Gurkha troops. Delhi fell in September 1857, and the last large centres were subdued during **1858**. The punishment of whole villages was merciless.",
+    "**What was it?** **Sir John Seeley** called it a selfish sepoy mutiny. **V.D. Savarkar**, in **1909**, called it the **Indian War of Independence**. **R.C. Majumdar** objected that it was neither the first, nor national, nor a war of independence. **S.N. Sen**, in the official history of 1957, wrote that what began as a fight for religion ended as a war of independence. **Eric Stokes** studied the villages and found that motives differed from one to the next. **Rudrangshu Mukherjee** showed how truly popular it was in Awadh. Its most striking feature was the **unity of Hindus and Muslims** under one symbol.",
+    "**Results.** The **Government of India Act of 1858** ended the Company. The Crown ruled through a **Secretary of State** in London, and the Governor-General became **Viceroy**. The Queen's Proclamation of **1 November 1858** promised to respect the princes and religion. The army was reorganised: more Europeans, artillery in their hands, and regiments mixed by caste and region so that they would not combine. Princes and landlords became the **breakwaters** of the empire. Suspicion and racial distance grew.",
+    "The rebels looked back to old kings, since they had no other language for freedom. But the memory of 1857 looked **forward**. Later generations needed it, and found in it what they were looking for."
+   ],
+   "src": "Reference entries on the rebellion of 1857, its causes and the Government of India Act, 1858"
+  },
+  {
+   "h": "Tribal and peasant uprisings before Gandhi",
+   "q": "Tribal and peasant movements of the nineteenth century were a response to the loss of a world. Discuss.",
+   "paras": [
+    "Before educated Indians founded associations, others had already fought. Hardly a decade of the first century of British rule passed without a rising in some hill, forest or district.",
+    "**Who rebelled?** First the **displaced** of the old order. Bands of **Sannyasis and Fakirs** in Bengal fought the Company in the last decades of the eighteenth century. **Bankim Chandra** later used them in **Anandamath**. The **Paikas** of Odisha rose in **1817** under Bakshi Jagabandhu, **Velu Thampi** in Travancore in 1808 and 1809, and the **poligars** in the south around 1800.",
+    "**Tribal risings** were the most stubborn. British rule brought three strangers into the forest: the **revenue officer**, the **contractor** and the **moneylender**. The Santhals called the outsider **diku**. Common land became private, shifting cultivation was forbidden and forest produce became the property of the State by the Forest Acts of **1865 and 1878**.",
+    "The **Kols** of Chota Nagpur rose in **1831** against the transfer of their villages to outsiders. The **Santhals**, under **Sidhu and Kanhu**, declared on **30 June 1855** the end of the Company's rule. Some ten thousand assembled. They fought guns with bows, thousands died, and a separate district, the **Santhal Parganas**, was created. In the Rampa hills the first rising came in 1879. **Birsa Munda (1875 to 1900)** joined religion and revolt. He called on his people to give up drink and spirits and announced a kingdom of their own. The **Ulgulan**, the great tumult, of **1899 and 1900** was crushed, and he died in the jail at Ranchi. The **Chota Nagpur Tenancy Act of 1908** recognised the common **khuntkatti** rights and limited the sale of tribal land. Few risings can show such a result. His birthday, **15 November**, is now observed as Janjatiya Gaurav Divas.",
+    "**Peasant movements.** The **Moplahs** of Malabar attacked landlords many times in the nineteenth century. The **indigo** strike of 1859, the agrarian leagues of **Pabna** in the 1870s and the **Deccan** riots of 1875 had limited and clear demands. The Pabna peasants wished to be tenants of the Queen and of the Queen only.",
+    "**Common features.** The leader was often a **prophet**. News travelled by rumour, drum or a branch passed from village to village. The enemy was the visible one, the landlord or the lender, and only later the government behind him. Women took part. Weapons were poor and the risings were local.",
+    "**How to read them.** Colonial officers wrote of criminals and fanatics. Nationalist historians made them a first chapter of the freedom struggle. **Ranajit Guha**, in **Elementary Aspects of Peasant Insurgency (1983)**, asked for a third reading: rebels had a **consciousness of their own**, with its own idea of justice, and did not need to be woken by others. **K.S. Singh** documented Birsa and other tribal leaders with care.",
+    "**Weakness and gift.** They had no programme beyond the return of a better past and no links with one another. But they proved that the poor would not simply obey. They forced laws on tenancy, debt and land that are still in use. When Gandhi came to **Champaran** in 1917, he did not teach peasants to resist. **He met people who had been doing it for a hundred years.**"
+   ],
+   "src": "Reference entries on the Sannyasi, Kol, Santhal and Munda risings, the indigo revolt and the Deccan riots"
+  },
+  {
+   "h": "Social and religious reform",
+   "q": "Assess the nature and limits of the socio-religious reform movements of the nineteenth century.",
+   "paras": [
+    "Conquest was also a shock to the mind. Why had a great civilisation been defeated by a few thousand foreigners? The reformers looked for the answer at home.",
+    "**Bengal.** **Ram Mohan Roy** founded the **Atmiya Sabha** and in **1828** the **Brahmo Sabha**, later Samaj. He worshipped one formless God, read the Upanishads against the priests, and campaigned against **sati**, which **Lord Bentinck** prohibited in **1829**. He wrote in newspapers and asked for modern science in schools. **Debendranath Tagore** and **Keshab Chandra Sen** carried the Samaj on and split it. **Derozio's** students at Hindu College shocked Calcutta by questioning everything. **Ishwar Chandra Vidyasagar** proved from the shastras that widows might marry, and the **Widows' Remarriage Act of 1856** followed.",
+    "**The West.** The **Prarthana Samaj (1867)** in Bombay, with **M.G. Ranade** and **R.G. Bhandarkar**, worked for women's education and inter-dining. **Pandita Ramabai** opened a home for widows.",
+    "**Revival and reform.** **Dayananda Saraswati** founded the **Arya Samaj in 1875**. Back to the Vedas was his call. He rejected idols, child marriage and caste by birth. The network of **DAV** schools joined Sanskrit and science. **Vivekananda** spoke at **Chicago in 1893**, founded the **Ramakrishna Mission in 1897**, and taught that God is to be served in the poor. **Annie Besant** made the **Theosophical** Society popular.",
+    "**From below.** **Jyotirao Phule** opened a school for girls with **Savitribai** in **1848**, wrote **Gulamgiri** in 1873 and founded the **Satyashodhak Samaj** in the same year. **Sri Narayana Guru** consecrated a temple at **Aruvippuram in 1888**, though he was born among the Ezhavas, and taught **\"one caste, one religion, and one god for all human beings\"**. The **Self-Respect Movement** began in Tamil Nadu in **1925** under **Periyar**. For these reformers caste was not a stain on the cloth. It was the **cloth**.",
+    "**Muslims, Sikhs, Parsis.** **Sir Syed Ahmad Khan** founded the college at **Aligarh in 1875** and tried to reconcile Islam with science. **Deoband** trained religious scholars who later stood with the Congress. The **Singh Sabhas** and the **Akali** movement freed gurdwaras from corrupt managers. The Parsi reformer **Behramji Malabari** fought child marriage.",
+    "**Education.** **Macaulay's** minute of **1835** wished to form **\"a class of persons, Indian in blood and colour, but English in taste, in opinions, in morals, and in intellect\"**. **Wood's Despatch of 1854** planned universities, and those of Calcutta, Bombay and Madras opened in **1857**. The new class did learn English. It also read Mill and Mazzini.",
+    "**Achievement.** Reform gave dignity, rational debate, newspapers and associations. It put the condition of **women** before the public and created a common vocabulary for all India.",
+    "**Limits.** Most movements remained within the upper castes of the towns. Women were the subject of reform more often than its authors. **Lata Mani** noted that in the debate on sati the women themselves were hardly heard. By turning to a golden age of scripture some groups drew sharper lines between Hindus, Muslims and Sikhs. **K.N. Panikkar** saw culture as the field where the struggle against colonialism began. Law and time have fulfilled much of their programme. The one demand still open is Phule's: that **no one be born above another**."
+   ],
+   "src": "Reference entries on Ram Mohan Roy, Vidyasagar, the Arya Samaj, Vivekananda, Phule, Narayana Guru, the Aligarh movement and Macaulay's minute"
+  }
+ ],
+ "updated": "2026-12-24"
+}

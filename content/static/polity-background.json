@@ -305,7 +305,7 @@
     },
     {
      "b": "Council of India",
-     "t": "A council of fifteen advised the Secretary of State."
+     "t": "A council of fifteen advised the Secretary of State: eight appointed by the Crown and seven elected by the Company's directors."
     },
     {
      "b": "Nature",
@@ -318,7 +318,7 @@
    "points": [
     {
      "b": "Indians in law-making",
-     "t": "The Viceroy could nominate Indians as non-official members. In 1862 Canning chose the Raja of Benares, the Maharaja of Patiala and Sir Dinkar Rao."
+     "t": "The Viceroy could nominate 6 to 12 additional members for law-making, and at least half had to be non-officials. In 1862 Canning chose the Raja of Benares, the Maharaja of Patiala and Sir Dinkar Rao."
     },
     {
      "b": "Decentralisation",
@@ -429,11 +429,11 @@
     },
     {
      "b": "Direct elections",
-     "t": "Members were mostly directly elected on a narrow franchise of property, tax and education."
+     "t": "Members were mostly directly elected on a narrow franchise of property, tax and education. In the provincial councils at least 70% of members had to be elected."
     },
     {
      "b": "Executive council",
-     "t": "Three of the six members of the Viceroy's council, besides the Commander-in-Chief, were to be Indian."
+     "t": "The Joint Committee of the British Parliament proposed that three members of the Viceroy's council should be Indians. The Act itself does not fix this number."
     },
     {
      "b": "Communal electorates",
@@ -644,6 +644,22 @@
  },
  "sources": [
   {
+   "t": "Indian Independence Act, 1947, UK legislation site",
+   "u": "https://www.legislation.gov.uk/ukpga/Geo6/10-11/30/contents"
+  },
+  {
+   "t": "Text of the Act of 1935",
+   "u": "https://www.constitutionofindia.net/historical-constitution/government-of-india-act-1935/"
+  },
+  {
+   "t": "Text of the Act of 1919",
+   "u": "https://www.constitutionofindia.net/historical-constitution/government-of-india-act-1919/"
+  },
+  {
+   "t": "Sir Courtenay Ilbert, The Government of India (Acts of 1773 to 1912)",
+   "u": "https://archive.org/details/governmentofind00ilbe"
+  },
+  {
    "t": "Constituent Assembly Debates, Parliament digital library",
    "u": "https://eparlib.sansad.in/"
   },
@@ -652,8 +668,8 @@
    "u": ""
   },
   {
-   "t": "The Constitution of India",
-   "u": "https://legislative.gov.in/constitution-of-india/"
+   "t": "The Constitution of India, official text",
+   "u": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
   }
  ],
  "updated": "2026-12-24"

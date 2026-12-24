@@ -91,10 +91,6 @@
     {
      "b": "Berubari, 1960",
      "t": "Giving territory to another country needs a constitutional amendment. The 9th Amendment followed."
-    },
-    {
-     "b": "Ram Kishore Sen, 1965",
-     "t": "Settling a boundary dispute with another country does not need an amendment."
     }
    ]
   },
@@ -260,12 +256,12 @@
  },
  "sources": [
   {
-   "t": "The Constitution of India",
-   "u": "https://legislative.gov.in/constitution-of-india/"
+   "t": "The Constitution of India, official text",
+   "u": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
   },
   {
    "t": "The Citizenship Act, 1955",
-   "u": "https://www.indiacode.nic.in/"
+   "u": "https://indiacode.gov.in/"
   }
  ],
  "updated": "2026-12-24"

@@ -169,7 +169,7 @@
     },
     {
      "b": "NALSA",
-     "t": "Began on 9 November 1995. The Chief Justice of India is patron-in-chief, and the next senior judge is executive chairman."
+     "t": "Began on 9 November 1995. The Chief Justice of India is patron-in-chief, and a serving or retired Supreme Court judge is executive chairman."
     },
     {
      "b": "Levels",
@@ -230,7 +230,7 @@
     },
     {
      "b": "Mediation Act, 2023",
-     "t": "Voluntary mediation before a suit, 120 days with an extension, confidentiality and community mediation."
+     "t": "Voluntary mediation before a suit, 120 days with up to 60 more, confidentiality and community mediation."
     },
     {
      "b": "Singapore Convention, 2019",
@@ -268,6 +268,10 @@
   ]
  },
  "sources": [
+  {
+   "t": "The Constitution of India, official text",
+   "u": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
+  },
   {
    "t": "PIB on tribunal reform, 2026",
    "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298157"

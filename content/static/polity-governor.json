@@ -186,7 +186,7 @@
     },
     {
      "b": "After reconsideration",
-     "t": "If the Assembly passes the Bill again the Governor shall not withhold assent."
+     "t": "If the Assembly passes the Bill again the Governor shall not withhold assent. The opinion of November 2025 says that it may still be reserved for the President."
     },
     {
      "b": "Punjab, November 2023",
@@ -198,7 +198,7 @@
     },
     {
      "b": "Reference, November 2025",
-     "t": "No fixed limits and no deemed assent. The Governor has discretion in choosing among the options, and limited review is open for prolonged inaction."
+     "t": "No fixed limits and no deemed assent. The Governor may assent, reserve the Bill, or return it with comments, and cannot simply withhold it. Limited review is open for prolonged and unexplained delay."
     }
    ]
   },
@@ -253,6 +253,10 @@
   ]
  },
  "sources": [
+  {
+   "t": "The Constitution of India, official text",
+   "u": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
+  },
   {
    "t": "Supreme Court Observer on the Presidential Reference",
    "u": "https://www.scobserver.in/"

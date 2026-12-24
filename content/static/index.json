@@ -1105,6 +1105,87 @@
   ]
  },
  {
+  "id": "psir-changing-world-order",
+  "opt": "psir",
+  "topic": "p2a7",
+  "gs": "Paper II",
+  "subject": "International relations",
+  "title": "Changing international political order",
+  "summary": "Cold War, bipolarity, arms race, Non-Aligned Movement, the Soviet collapse, American hegemony and the relevance of non-alignment.",
+  "concepts": [
+   "The Cold War: origins and the historians' debate",
+   "Bipolarity, crises and détente",
+   "Arms race and the nuclear threat",
+   "The Non-Aligned Movement: aims and achievements",
+   "The collapse of the Soviet Union",
+   "Unipolarity, American hegemony and the present order"
+  ]
+ },
+ {
+  "id": "psir-international-economy",
+  "opt": "psir",
+  "topic": "p2a8",
+  "gs": "Paper II",
+  "subject": "International relations",
+  "title": "Evolution of the international economic system",
+  "summary": "From Bretton Woods to the WTO, the socialist CMEA, the demand for a New International Economic Order, and globalisation.",
+  "concepts": [
+   "Bretton Woods: the IMF, the World Bank and the dollar order",
+   "From GATT to WTO: promise and paralysis",
+   "Socialist economies and the CMEA",
+   "The demand for a New International Economic Order",
+   "Globalisation of the world economy since 1980"
+  ]
+ },
+ {
+  "id": "psir-united-nations",
+  "opt": "psir",
+  "topic": "p2a9",
+  "gs": "Paper II",
+  "subject": "International relations",
+  "title": "The United Nations",
+  "summary": "Envisaged role, actual record, specialised agencies and the need for reform.",
+  "concepts": [
+   "The United Nations: envisaged role and structure",
+   "The actual record: peace and security",
+   "Specialised agencies: aims and functioning",
+   "The need for UN reform"
+  ]
+ },
+ {
+  "id": "psir-regionalisation",
+  "opt": "psir",
+  "topic": "p2a10",
+  "gs": "Paper II",
+  "subject": "International relations",
+  "title": "Regionalisation of world politics",
+  "summary": "Theories of regionalism, the European Union, ASEAN and APEC, SAARC, and NAFTA with its successor USMCA.",
+  "concepts": [
+   "Regionalism: theories and phases",
+   "The European Union",
+   "ASEAN and APEC",
+   "SAARC: promise and stagnation",
+   "From NAFTA to USMCA: North America"
+  ]
+ },
+ {
+  "id": "psir-global-concerns",
+  "opt": "psir",
+  "topic": "p2a11",
+  "gs": "Paper II",
+  "subject": "International relations",
+  "title": "Contemporary global concerns",
+  "summary": "Democracy, human rights, environment, gender justice, terrorism and nuclear proliferation.",
+  "concepts": [
+   "Democracy: waves, retreat and promotion",
+   "Human rights: universal or relative?",
+   "Environment and climate change",
+   "Gender justice in world politics",
+   "Terrorism as a global challenge",
+   "Nuclear proliferation as a global concern"
+  ]
+ },
+ {
   "id": "psir-nuclear-question",
   "opt": "psir",
   "topic": "p2b7",

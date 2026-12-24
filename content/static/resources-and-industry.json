@@ -1,0 +1,237 @@
+{
+ "id": "resources-and-industry",
+ "topic": "a14",
+ "topics": [
+  "a14"
+ ],
+ "gs": "GS1",
+ "subject": "Resources and industry",
+ "title": "Resources and location of industries",
+ "summary": "World minerals and energy, natural resources of India, factors and theory of location, and sectors.",
+ "intro": "Where do iron, coal, lithium and water lie, and why does a factory stand where it stands? Four chapters cover the world, South Asia and India.",
+ "sections": [
+  {
+   "h": "World resources",
+   "paras": [
+    "Leading countries by reserves or production."
+   ],
+   "table": {
+    "head": [
+     "Resource",
+     "Countries"
+    ],
+    "rows": [
+     [
+      "Iron ore",
+      "Australia, Brazil, China, India"
+     ],
+     [
+      "Copper",
+      "Chile, Peru, Congo"
+     ],
+     [
+      "Bauxite",
+      "Guinea, Australia, China"
+     ],
+     [
+      "Lithium",
+      "Chile, Australia, Argentina, Bolivia"
+     ],
+     [
+      "Cobalt",
+      "Congo"
+     ],
+     [
+      "Rare earths",
+      "China"
+     ],
+     [
+      "Uranium",
+      "Kazakhstan, Canada, Namibia"
+     ],
+     [
+      "Coal production",
+      "China, India"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Indian steel plants",
+   "paras": [
+    "The site explains the plant."
+   ],
+   "table": {
+    "head": [
+     "Plant",
+     "Reason for the site"
+    ],
+    "rows": [
+     [
+      "Jamshedpur",
+      "Ore, coal, Subarnarekha water, Kolkata port"
+     ],
+     [
+      "Bhilai",
+      "Ore of Dalli-Rajhara, coal of Korba"
+     ],
+     [
+      "Rourkela",
+      "Ore of Sundargarh, Hirakud power"
+     ],
+     [
+      "Durgapur",
+      "Coal of Raniganj, Damodar"
+     ],
+     [
+      "Visakhapatnam",
+      "Port, imported coal"
+     ],
+     [
+      "Vijayanagar",
+      "Ballari ore"
+     ]
+    ]
+   }
+  }
+ ],
+ "traps": [
+  "Weber's theory looks for least cost, Lösch's for greatest profit.",
+  "Reserves and production are different. Chile has the largest lithium reserves, Australia has led production.",
+  "India has much coal but imports coking coal."
+ ],
+ "q": {
+  "text": "Critical minerals are the new oil. Examine the implications for India.",
+  "marks": 15,
+  "frame": [
+   "Introduction: which minerals and why.",
+   "World pattern: concentration in mining and refining.",
+   "India's position: import dependence, Reasi, beach sands.",
+   "Measures: mission of 2025, partnerships, recycling.",
+   "Conclusion: refining and skill matter as much as ore."
+  ]
+ },
+ "sources": [
+  {
+   "t": "Wikipedia, Rare-earth element",
+   "u": "https://en.wikipedia.org/wiki/Rare-earth_element"
+  },
+  {
+   "t": "Wikipedia, Lithium",
+   "u": "https://en.wikipedia.org/wiki/Lithium"
+  },
+  {
+   "t": "Wikipedia, Coal in India",
+   "u": "https://en.wikipedia.org/wiki/Coal_in_India"
+  },
+  {
+   "t": "Wikipedia, Alfred Weber",
+   "u": "https://en.wikipedia.org/wiki/Alfred_Weber"
+  },
+  {
+   "t": "PIB, India State of Forest Report 2023",
+   "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=2086742"
+  }
+ ],
+ "concepts": [
+  {
+   "h": "Mineral and energy resources of the world",
+   "q": "Discuss the distribution of the key mineral and energy resources of the world and its geopolitical significance.",
+   "paras": [
+    "**Why are they unevenly spread?** Minerals are gifts of geological history. **Metals** are found mostly in old, hard **shields** such as Canada, Brazil, Africa, Western Australia and the Indian Peninsula, where ancient magma cooled. **Copper** and gold also follow young mountains with volcanoes, as in the **Andes**. **Coal, oil and gas** lie in **sedimentary** basins. **Bauxite** forms by strong weathering in the wet tropics. Heavy grains such as **monazite** collect in beach sand.",
+    "**Iron ore.** **Australia** (the **Pilbara**) and **Brazil** (**Carajás**, Minas Gerais) lead world exports. **China** has much ore of low quality and buys most of what is traded. India, Russia, Ukraine (**Krivoy Rog**), South Africa and the United States (**Mesabi**, Lake Superior) follow. **Haematite** and **magnetite** are the main ores. New mines at **Simandou** in Guinea are changing the map.",
+    "**Copper.** **Chile** is the largest producer, with **Chuquicamata** and Escondida. **Peru**, the **Democratic Republic of the Congo**, China and the United States follow. The **Copperbelt** runs through Congo and Zambia. Electric motors and grids need ever more of it.",
+    "**Bauxite**, the ore of aluminium. **Guinea** has the largest reserves. Australia, China, Brazil, India, Vietnam and **Jamaica** follow. Smelting needs very much electricity, so that aluminium has been called solid electricity. Countries with cheap water power such as Norway and Canada therefore smelt ore from elsewhere.",
+    "**Manganese**: South Africa, Gabon, Australia. **Chromite and platinum**: **South Africa**, with the Bushveld complex. **Tin**: China, Indonesia, Myanmar. **Gold**: China, Russia, Australia, Canada, and once the **Witwatersrand**. **Diamonds**: Russia, **Botswana**, Congo. **Mica**: India was long known for it. **Uranium**: **Kazakhstan** first, then Canada, Namibia, Australia.",
+    "**Critical minerals** are those on which modern technology depends and whose supply is at risk.",
+    "**Lithium**: the **Lithium Triangle** of **Chile, Argentina and Bolivia** has salt lakes with brine. **Australia** mines hard rock and has led production. **China** refines most.",
+    "**Cobalt**: over half comes from the **Congo**, partly from small mines with child labour.",
+    "**Rare earths**: seventeen elements for magnets, turbines and missiles. They are not so rare as difficult to separate. **China** has more than a third of reserves and dominates mining and even more the **refining**. It has used export controls as a political tool, since 2010 and again in 2025.",
+    "**Graphite**: China. **Nickel**: Indonesia.",
+    "**Energy.**",
+    "**Coal**: large reserves in the **United States, Russia, Australia, China and India**. China mines about half of the world's coal, and **India** is second. Indonesia and Australia are the great exporters.",
+    "**Oil**: about half of the known reserves lie around the **Persian Gulf**, in Saudi Arabia, Iran, Iraq, Kuwait and the Emirates. **Venezuela** has the largest on paper, mostly heavy oil. The **United States** became the largest producer through **shale**.",
+    "**Natural gas**: **Russia, Iran, Qatar**, and again the United States as producer.",
+    "**Water power**: China (**Three Gorges**), Brazil, Canada. **Sun**: deserts and the tropics. **Wind**: coasts and plains.",
+    "**Geopolitics.** Oil has shaped wars and alliances. **Chokepoints** such as **Hormuz, Malacca, Suez and Bab-el-Mandeb** can raise prices in a day. **OPEC** (1960) showed in **1973** that sellers can combine. Now the question shifts from wells to **mines and refineries**. The **Minerals Security Partnership**, which India joined in **2023**, tries to widen supply.",
+    "**The resource curse.** Rich ground often goes with poor people. Easy money feeds corruption, war and a strong currency that ruins other exports. The last is called **Dutch disease**. **Congo** and Nigeria are examples. **Norway** and **Botswana** saved and governed well, and show that the curse lies in politics and not in geology.",
+    "**South Asia.** **India** has iron, coal, bauxite and manganese and lacks oil. **Bangladesh** has gas, **Pakistan** gas, coal and copper (**Reko Diq**), **Nepal and Bhutan** water power, **Sri Lanka** graphite and gems, **Afghanistan** large untouched deposits.",
+    "**Sustainable use.** Recycling saves ore and energy: used aluminium needs about **one twentieth** of the energy of new. The other rules are longer life of goods, substitutes, fair contracts for local people, and closing mines properly.",
+    "The green transition does not free the world from digging. It **changes what is dug and where**. The next Hormuz may be a refinery, and the next oil sheikh a salt flat **four thousand metres above the sea**."
+   ],
+   "src": "Reference entries on iron ore, bauxite, copper, lithium, rare-earth elements, coal and oil reserves"
+  },
+  {
+   "h": "Natural resources of India: minerals, energy, water, soil and forest",
+   "q": "Give an account of the distribution of the major natural resources of India.",
+   "paras": [
+    "**The great belts.** Most minerals of India lie in the old rocks of the **Peninsula**.",
+    "**1. North-eastern plateau**: **Chota Nagpur**, Odisha, Chhattisgarh. Iron, coal, manganese, bauxite, mica, copper. It has been compared with the **Ruhr**.",
+    "**2. South-western belt**: Karnataka, Goa, Kerala. Iron, bauxite, manganese, and thorium sands.",
+    "**3. North-western belt**: **Rajasthan** and Gujarat along the Aravallis. Zinc, lead, copper, marble, gypsum, salt, oil.",
+    "**4. South**: lignite, magnesite, some iron in Tamil Nadu. The Himalaya has many minerals in small and difficult deposits.",
+    "**Iron ore** of good quality: **Odisha**, the largest producer (Keonjhar, Sundargarh), **Chhattisgarh** (**Bailadila**, Dalli-Rajhara), **Karnataka** (Ballari, **Kudremukh**, closed since 2005), **Jharkhand** (Singhbhum), Goa.",
+    "**Manganese**: Madhya Pradesh (Balaghat), Maharashtra, Odisha. **Bauxite**: **Odisha** (Koraput, Kalahandi) first by far, then Jharkhand, Gujarat, Chhattisgarh. **Copper**: Madhya Pradesh (**Malanjkhand**), Rajasthan (**Khetri**), Jharkhand (Singhbhum). India imports most of its need. **Zinc and lead**: Rajasthan (**Zawar**, Rampura Agucha). **Mica**: Andhra Pradesh, Jharkhand (**Koderma**), Rajasthan. **Chromite**: Sukinda in Odisha. **Gold**: **Hutti** in Karnataka, after Kolar closed in 2001. **Diamonds**: **Panna**. **Lithium** was reported at **Reasi** in Jammu in **2023**, still far from mining.",
+    "**Coal.** Nearly all is **Gondwana** coal in the valleys of **Damodar, Son, Mahanadi, Godavari and Wardha**. **Jharkhand** (Jharia, with the best coking coal, Bokaro), **Odisha** (Talcher), **Chhattisgarh** (Korba), West Bengal (**Raniganj**, where mining began in **1774**), Telangana (Singareni), Madhya Pradesh (Singrauli). Tertiary coal is found in Assam and Meghalaya, **lignite** at **Neyveli**. Production passed **one billion tonnes** in 2024 to 2025. The coal has much ash and little sulphur, and good coking coal must be imported.",
+    "**Oil and gas**: **Digboi** in Assam, the oldest, **Bombay High** (1974), Gujarat (Ankleshwar), Rajasthan (**Barmer**), **Krishna-Godavari** basin. India imports well over **four fifths** of its crude oil.",
+    "**Atomic minerals**: uranium at **Jaduguda** (Jharkhand) and Tummalapalle (Andhra Pradesh), **thorium** in the monazite sands of **Kerala**, Tamil Nadu and Odisha, among the largest deposits of the world.",
+    "**Renewables**: sun in **Rajasthan and Gujarat** (Bhadla, Khavda), wind in Tamil Nadu, Gujarat and Karnataka, water in the Himalaya. In **2025** half of the installed electric capacity came from sources other than fossil fuel, five years before the target.",
+    "**Water.** India has about **4 per cent** of the world's fresh water for nearly **18 per cent** of its people. **Himalayan** rivers flow all the year, **peninsular** ones by the season. India draws more **groundwater** than any other country, about a quarter of the world's total. In **Punjab, Haryana and Rajasthan** more is taken than returns. Agriculture uses four fifths and more.",
+    "**Soils.** **Alluvial**, about two fifths of the land, the plains and deltas, old **bangar** and new **khadar**. **Black** or regur, from Deccan lava, holds water, cracks in summer and is good for cotton. **Red and yellow**, on old crystalline rock, poor in nitrogen. **Laterite**, washed out by heavy rain, good for cashew, tea and as brick, first described by **Buchanan** in Kerala in 1807. **Arid**, saline, peaty (Kuttanad) and forest soils complete the list. Erosion by water, salt from overwatering and one-sided fertiliser are the main diseases. The **Chambal ravines** show the end stage.",
+    "**Forests.** The report of **2023** gives forest and tree cover of **8,27,357 square kilometres, 25.17 per cent** of the land, of which forest cover is **21.76 per cent**. The goal is a third. **Madhya Pradesh** has the largest area, **Lakshadweep and Mizoram** the highest share. Types: tropical evergreen (Western Ghats, North-East, Andamans), **moist and dry deciduous**, the largest group with **sal and teak**, thorn, montane, and **mangrove** (Sundarbans). Critics object that plantations and orchards are counted.",
+    "**Agricultural and marine** resources: one of the largest irrigated areas of the world, a place among the first two producers of rice, wheat, fish and fruit, a coastline of about **11,099 kilometres** by the new measurement.",
+    "**Problems.** Mines lie under forests and Adivasi villages. Royalties go to the capital of the State, dust remains. The **District Mineral Foundations (2015)** should return a part. Illegal mining, fires at **Jharia** burning for a century, and waste ponds are the darker side.",
+    "**Policy.** Auctions since 2015, the **National Critical Mineral Mission (2025)**, overseas assets through KABIL, exploration, recycling.",
+    "Resources are not. They **become**, said the economist **Erich Zimmermann**. Thorium sand is sand until someone builds the reactor. The greatest resource of India is therefore the one that stands in **the morning line before the school**."
+   ],
+   "src": "Reference entries on coal, iron ore and climate of India, laterite, black soil and groundwater; PIB on the India State of Forest Report 2023"
+  },
+  {
+   "h": "Factors of industrial location",
+   "q": "Discuss the factors responsible for the location of industries, with reference to theory.",
+   "paras": [
+    "Why does steel stand beside coal, bread beside the consumer, and software beside a pleasant climate and a good university?",
+    "**Geographical factors.**",
+    "**Raw materials.** If they lose weight in work, the factory goes to them: **sugar** mills stand among cane, since a hundred kilos of cane give about ten of sugar and the juice dries quickly. The same holds for copper, cement and pulp. **Cotton** loses little and can travel.",
+    "**Power.** Aluminium goes to cheap electricity (**Renukoot, Korba, Hirakud**).",
+    "**Labour.** Skilled hands kept glass in **Firozabad**, locks in **Aligarh**, silk in **Kanchipuram**. Cheap labour drew garments to **Bangladesh** and Vietnam.",
+    "**Transport.** Railways, motorways, and above all **ports**. Where goods are moved from ship to rail, there is a **break of bulk**, and a good site for refineries and steel.",
+    "**Market.** Bread, bricks and heavy furniture stay near the buyer.",
+    "**Water** for steel, paper, textiles and chips. **Site** and **climate**: the damp air of Mumbai once prevented threads from breaking. Now machines make the air.",
+    "**Non-geographical factors.** **Capital** and banks. **Government policy**: tax holidays, public steel plants in backward regions, special economic zones. **Entrepreneurs**: Tata, Ford, Honda, and communities such as **Marwaris and Chettiars**. **Inertia**: industry stays when the first reason has gone, as cutlery in Sheffield. **Agglomeration**: firms gain by being near each other, with common suppliers, workers and gossip. **Alfred Marshall** said that the secrets of the trade are **in the air**. **Peace and law. Technology. Environment rules.**",
+    "**Theory.** **Alfred Weber** (**1909**) looked for the place of **least cost**. First **transport**: his material index divides the weight of local raw materials by that of the product. Above one, the pull is to the material, below one to the market. Second **labour**: cheap labour can draw a factory away from the best transport point, if the saving is larger than the extra freight. Third **agglomeration**. His picture is the **location triangle**. **Criticism**: he assumed fixed demand, perfect competition and freight in proportion to weight and distance.",
+    "**August Lösch** (1940) looked for the greatest **profit** and not the lowest cost. **Harold Hotelling** showed why two ice cream sellers end side by side in the middle of the beach. **D.M. Smith** drew margins within which profit is possible. **Raymond Vernon** (1966) described the **product cycle**: invented in rich countries, standardised, then moved to cheap ones. **Paul Krugman** explained in the 1990s how small chances of history grow, by returns to scale, into **core and periphery**.",
+    "**Industrial regions of the world.** The **Ruhr** in Germany grew on coal and the Rhine and lives today on services and culture. The **English Midlands** and Lancashire were first. The **Great Lakes** and New England built America, and part of them became a **rust belt**, while **California** and Texas grew. **Tokyo-Yokohama** and Osaka import almost all materials and work beside the harbour. The **Pearl River Delta**, with **Shenzhen**, turned from fishing villages into the workshop of the world after 1980, by special zones near Hong Kong.",
+    "**Footloose industries** such as electronics, garments and software are not tied to raw materials. They look for skill, airports, power without interruption, and a place where engineers like to live. **Silicon Valley** and Bengaluru show it.",
+    "**Global value chains** cut production into slices. A telephone is designed in California, has chips from **Taiwan**, screens from Korea and is put together in China or **Tamil Nadu**. Since the pandemic and trade wars companies spread the risk, which is called **China plus one**. **Chips** need clean water, steady power, chemicals and huge subsidies. India's first plants are at **Sanand and Dholera** in Gujarat and in **Assam**, and three had begun commercial production by 2026.",
+    "**New factors** are green power, carbon border taxes, data centres near cold water and cables, and geopolitics.",
+    "**Effects of location.** Cities, jobs and regional pride, but also migration, slums, pollution and empty regions. Governments use **industrial corridors** (Delhi-Mumbai) and clusters to spread growth.",
+    "Weber's factory looked for the point where three carts would meet at the least cost. Today's factory looks for the place where **power, skill, trust and a treaty** meet. The arithmetic is the same, the **carts have changed**."
+   ],
+   "src": "Reference entries on Alfred Weber, industrial location, the Ruhr and the Pearl River Delta"
+  },
+  {
+   "h": "Location of industries in the world and India: primary, secondary and tertiary",
+   "q": "Examine the location of the major industries of India and the shift between the sectors.",
+   "paras": [
+    "**Sectors.** **Primary** activity takes from nature: farming, fishing, forestry, mining. **Secondary** changes materials. **Tertiary** serves. Some add **quaternary**, work with knowledge, and **quinary**, decisions at the top. **Colin Clark** and **Allan Fisher** observed that labour moves from the first to the second and then to the third as a country grows.",
+    "**World pattern, primary.** **Plantations** in the wet tropics: rubber in **Thailand and Indonesia**, coffee in **Brazil and Vietnam**, cocoa in **Ivory Coast**, tea in China, India and Kenya. **Extensive grain** in the prairies, the pampas, the steppes. **Dairy** in Denmark, the Netherlands and New Zealand. **Rice** in monsoon Asia. **Fishing** in the North Pacific and off Peru.",
+    "**Iron and steel in India.** The first modern works that lasted was that of **Tata at Jamshedpur**, founded in **1907**: ore from Mayurbhanj and Singhbhum, coal from Jharia, water of the **Subarnarekha and Kharkai**, manganese and limestone near, Kolkata's port and labour of the region. Others: **Burnpur**, **Bhadravati**. The public plants of the second plan were **Bhilai** (Soviet help), **Rourkela** (German) and **Durgapur** (British), then **Bokaro**. **Visakhapatnam** was the first on the coast, near imported coal and export. **Salem** makes special steel, **Vijayanagar** stands on Ballari ore. India passed Japan and has been the **second largest producer** of crude steel since 2018, after China. Small electric furnaces with scrap are found near markets, as in the Punjab.",
+    "**Cotton textiles** began in earnest in **Mumbai in 1854**: port, capital, humid air, cotton of the Deccan. **Ahmedabad** was nearer the cotton. The industry then spread to **Coimbatore**, with power from Pykara, **Kanpur**, **Tiruppur** for knitwear, **Surat** for synthetic cloth, and power looms at **Bhiwandi and Malegaon**. Handlooms still employ millions. New **PM MITRA** parks aim at the whole chain in one place.",
+    "**Jute** stands along the **Hooghly**: raw jute, water, cheap transport, port. Partition left the mills in India and much of the crop in East Bengal.",
+    "**Sugar**: long in **Uttar Pradesh and Bihar**, then moved south and west to **Maharashtra** and Karnataka, where the cane is sweeter, the crushing season longer and **cooperatives** run the mills. **Ethanol** from cane is the new product.",
+    "**Cement** near limestone (Rajasthan, Andhra Pradesh, Madhya Pradesh). **Aluminium** near bauxite and power. **Fertiliser** near gas and ports (Hazira-Vijaipur-Jagdishpur line). **Petrochemicals**: **Jamnagar**, the largest refinery complex of the world, Vadodara, Mumbai. **Paper**: bamboo and bagasse, first in Bengal.",
+    "**Cars**: **Gurugram-Manesar**, **Pune-Chakan**, **Chennai-Sriperumbudur**, **Sanand**. **Pharmaceuticals**: Hyderabad, Ahmedabad, Baddi. **Electronics**: **Noida**, Sriperumbudur. **Defence and aircraft**: Bengaluru, Hyderabad, Nashik. **Leather**: Kanpur, Chennai, Agra.",
+    "**Industrial regions**: Mumbai-Pune, Hooghly, Bengaluru-Tamil Nadu, Gujarat, Chota Nagpur, Visakhapatnam-Guntur, Gurugram-Delhi-Meerut, Kollam-Thiruvananthapuram.",
+    "**Services.** **Information technology** needs few materials. **Bengaluru** had public research institutes, engineers, a mild climate and English, then the network effect. **Hyderabad, Pune, Chennai and Gurugram** followed. A very large share of the world's **global capability centres**, the back offices and laboratories of big companies, is in India. Finance sits in **Mumbai** and **GIFT City**, tourism in Goa, Kerala and Rajasthan, film in Mumbai and Hyderabad.",
+    "**The Indian peculiarity.** The country went from farm to **services** and skipped much of industry. Services give more than half of the income, manufacturing about **one sixth to one fifth**. But agriculture, with less than a fifth of income, still holds more than **two fifths** of workers. **Dani Rodrik** calls this **premature deindustrialisation**. **Arthur Lewis** had expected factories to absorb the surplus labour of the village.",
+    "**Policies.** The **Mahalanobis** plan, licences until **1991**, then **Make in India (2014)**, **production linked incentives (2020)**, freight corridors, the **National Logistics Policy** and **Gati Shakti**.",
+    "**Problems.** Concentration in the west and south, dear logistics, small firms that never grow, pollution as at **Vapi**, and jobs of low quality.",
+    "**Footprints of the future.** Batteries, solar cells, **green hydrogen** at the ports, chips, and the processing of food where it grows.",
+    "A map of industry is a map of **decisions**. Some were made by geology, some by a railway of 1870, some by a minister. The next will be made for young people who have finished school in **Purnia and Kalahandi**. Whether they must travel two thousand kilometres to a machine, or the machine comes to them, is a question of **justice** as well as of cost."
+   ],
+   "src": "Reference entries on the iron and steel, textile, sugar, automotive, semiconductor and information technology industries in India"
+  }
+ ],
+ "updated": "2026-12-24"
+}

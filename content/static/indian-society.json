@@ -1,0 +1,310 @@
+{
+ "id": "indian-society",
+ "topic": "a06",
+ "topics": [
+  "a06",
+  "a07",
+  "a08",
+  "a09",
+  "a10"
+ ],
+ "gs": "GS1",
+ "subject": "Indian society",
+ "title": "Indian society: features, women, population, poverty, cities",
+ "summary": "Salient features, diversity, women, population, poverty and urbanisation in six detailed chapters.",
+ "intro": "These six chapters cover the first half of the society syllabus: what marks Indian society, what holds it together, and the four great questions of women, numbers, poverty and cities.",
+ "sections": [
+  {
+   "h": "Figures to remember",
+   "paras": [
+    "Give the source and the year with every number."
+   ],
+   "table": {
+    "head": [
+     "Indicator",
+     "Figure",
+     "Source"
+    ],
+    "rows": [
+     [
+      "Population",
+      "121 crore",
+      "Census 2011"
+     ],
+     [
+      "Urban share",
+      "31.16%",
+      "Census 2011"
+     ],
+     [
+      "Total fertility rate",
+      "2.0",
+      "NFHS-6, 2023-24"
+     ],
+     [
+      "Total fertility rate",
+      "1.9",
+      "SRS 2023"
+     ],
+     [
+      "Infant mortality",
+      "25 per 1,000",
+      "SRS 2023"
+     ],
+     [
+      "Sex ratio at birth",
+      "917",
+      "SRS 2021-23"
+     ],
+     [
+      "Female labour participation",
+      "40%",
+      "PLFS 2025"
+     ],
+     [
+      "Multidimensional poverty",
+      "11.28%",
+      "NITI Aayog, 2022-23, projected"
+     ],
+     [
+      "Extreme poverty, $3 a day",
+      "5.3%",
+      "World Bank, 2022-23"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Women's movement in three phases",
+   "paras": [
+    "Each phase had another question."
+   ],
+   "table": {
+    "head": [
+     "Phase",
+     "Question",
+     "Names"
+    ],
+    "rows": [
+     [
+      "From about 1850",
+      "Custom and education",
+      "Vidyasagar, Savitribai Phule, Ramabai"
+     ],
+     [
+      "From about 1917",
+      "Vote, law, freedom",
+      "WIA, AIWC, Sarojini Naidu"
+     ],
+     [
+      "From the 1970s",
+      "Violence, work, equality",
+      "SEWA, Chipko, Saheli"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Latest position",
+   "paras": [
+    "The **107th Amendment** received assent on **12 December 2026**. It ties women's reservation to the first delimitation after it comes into force. **Census 2027** is under way, with counting planned for February 2027."
+   ]
+  }
+ ],
+ "traps": [
+  "The Census has not been held since 2011. Later figures are estimates or surveys.",
+  "A town in the Census may be statutory or a census town.",
+  "Joint family is an ideal more than a statistical fact.",
+  "Women's reservation has been passed but does not yet apply to elections."
+ ],
+ "q": {
+  "text": "Census towns show the unrecognised urbanisation of India. Discuss the challenges they pose.",
+  "marks": 15,
+  "frame": [
+   "Introduction: definition and growth.",
+   "Why they arise: new roads, non-farm work.",
+   "Challenges: village government, no sewers, unplanned building.",
+   "Measures: timely recognition, funds, regional planning.",
+   "Conclusion: plan before the city arrives."
+  ]
+ },
+ "sources": [
+  {
+   "t": "PIB, Census 2027",
+   "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=2255461"
+  },
+  {
+   "t": "PIB, Delimitation and women's reservation, December 2026",
+   "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350310"
+  },
+  {
+   "t": "PIB, Time Use Survey 2024",
+   "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=2106113"
+  },
+  {
+   "t": "PIB, Multidimensional poverty, January 2024",
+   "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=1996271"
+  },
+  {
+   "t": "Wikipedia, Urbanisation in India",
+   "u": "https://en.wikipedia.org/wiki/Urbanisation_in_India"
+  }
+ ],
+ "concepts": [
+  {
+   "h": "Salient features of Indian society",
+   "q": "What are the salient features of Indian society? How are they changing?",
+   "paras": [
+    "The word **salient** means that which strikes the eye. Seven features strike every observer of India, and none of them has stood still.",
+    "**1. Diversity held together.** No other country has so many languages, faiths and ways of life under one constitution. It is treated in the next chapter.",
+    "**2. Caste.** Every Hindu is born into a **jati**, and castes are found among Muslims, Christians and Sikhs also. **G.S. Ghurye** named six marks: division into segments, **hierarchy**, limits on eating together, civil and religious **disabilities**, lack of free choice of work, and **marriage within** the caste. Work and food have changed much. Marriage has changed little: only about **one marriage in twenty** crosses the line in national surveys. Caste has at the same time gained a new life in **politics**, associations and networks for jobs.",
+    "**3. Family and kinship.** The **joint family**, with common house, kitchen, property and worship, is the ideal, though it was never the home of the majority. Households are becoming smaller. But obligations go on: money is sent home, grandparents bring up children, brothers pay for a sister's wedding. Respect for age and restraint between certain relatives are still taught early.",
+    "**4. Religion and spirituality.** Religion is not limited to a holy day. It accompanies the building of a house, the first lesson and the first drive of a new car. Pilgrimage draws a map of the country older than any administration. The **Kumbh** is the largest gathering of human beings on earth. **Tolerance** in daily life and **tension** in politics are found side by side.",
+    "**5. The village.** At the Census of **2011** nearly **69 per cent** of Indians lived in villages. The village was never the isolated little republic that **Charles Metcalfe** imagined. Marriage, trade and pilgrimage always linked it to others. Under the **jajmani** system castes exchanged services for grain. Cash and contract have replaced this. **M.N. Srinivas** showed the power of the **dominant caste**, strong by number, land and later by education.",
+    "**6. Patriarchy.** Descent, name, land and decision go mostly by the male line. Preference for sons is old, and technology made it deadly. The sex ratio at birth was still about **917 girls for 1,000 boys** in the official sample survey for 2021 to 2023. But there are matrilineal peoples such as the **Khasi and Garo**, and girls now attend school about as often as boys.",
+    "**7. Unequal and mobile at the same time.** Great wealth lives beside want. **Sanskritisation**, reservation, migration and schools have moved many upward.",
+    "**Further marks** are the coexistence of **tradition and modernity**, so that an engineer consults both the engineer's manual and the almanac, **collectivism**, in which the family decides on study and marriage, a large **young** population, and tribal communities with a life of their own, about **8.6 per cent** of the people.",
+    "**Forces of change** are industry, the city, law, education, films and telephones, movements of Dalits, women and farmers, reservation, and contact with the world. The **Constitution** itself is the most ambitious of them. It set equality against a thousand years of rank.",
+    "**How do they change?** **Milton Singer** saw that Indians **compartmentalise**: one rule at home and another at work. **Yogendra Singh** saw old forms take new tasks. **Dipankar Gupta** calls the result **mistaken modernity**, when people have new goods and old manners, consumption without respect for others as equals. **Yogendra Yadav** and others point to the vote as the most real change: the poor and the low castes use it more eagerly than the rich.",
+    "**Problems** grow from the same roots as strengths. Close families can choke the wish of the young. Strong communities can turn into vote banks and mobs. The village can shelter and can strangle. **Ambedkar** warned that the love of the intellectual Hindu for the village was endless and undeserved.",
+    "A balanced answer names the feature, gives the old form, the new form and the reason. Indian society is neither eternal nor in dissolution. It is like a house in which **several generations live**, and in which every one of them is rebuilding a different room."
+   ],
+   "src": "Earlier Sociology notes on this site; reference entries on demographics and family; Census of India 2011 figures as published"
+  },
+  {
+   "h": "Diversity of India and unity in diversity",
+   "q": "Describe the diversity of India. What binds it together?",
+   "paras": [
+    "**Physical ground.** Snow, desert, rain forest, coral islands and one of the widest plains of the world lie in one country. Food, dress and house follow. Rice, fish and coconut mark the wet coasts, wheat, millet and milk the dry north-west.",
+    "**People.** Older scholars, among them **B.S. Guha**, sorted Indians into racial types. Science no longer supports this. **Genetic** studies show old mixture almost everywhere, with later separation by marriage rules. The **People of India** project led by **K.S. Singh** described several thousand communities and found that most see themselves as having come from somewhere else.",
+    "**Language.** About **78 per cent** speak **Indo-Aryan** languages and nearly **20 per cent** **Dravidian** ones. **Austro-Asiatic** languages such as **Santhali and Khasi** and **Tibeto-Burman** ones such as **Bodo and Manipuri** are spoken by smaller numbers, and are very many. The Census of 2011 counted **121** languages with ten thousand speakers or more. The **Eighth Schedule** has **22**. Hindi with its dialects is the mother tongue of about **44 per cent**. The **People's Linguistic Survey** led by **G.N. Devy** counted some **780** and warned that many are dying.",
+    "**Religion.** In 2011 **Hindus** were 79.8 per cent, **Muslims** 14.2, **Christians** 2.3, **Sikhs** 1.7, **Buddhists** 0.7 and **Jainas** 0.4. There are Parsis, Jews, Baha'is and tribal faiths such as **Sarna**. Every religion is itself many. **Syncretic** traditions run across: Muslims and Hindus at **Ajmer**, all faiths at **Velankanni**, the **Bauls** of Bengal, the **Meos** of Mewat with their tales from the Mahabharata.",
+    "**Caste and tribe.** Some four thousand castes, and more than **seven hundred** notified tribes, from the millions of **Gonds, Bhils and Santhals** to the few hundreds of Andaman islanders, among them **75** Particularly Vulnerable Tribal Groups.",
+    "**Culture.** Eight classical dances, two classical musics, countless cuisines, calendars and scripts. Harvest is one feast with many names: **Pongal, Bihu, Lohri, Makar Sankranti, Onam**.",
+    "**What binds?**",
+    "**Geography**: mountain and sea draw a clear frame.",
+    "**Pilgrimage**: the four **dhams** at Badrinath, Puri, Rameswaram and Dwarka, the twelve jyotirlingas, the network of Sufi shrines. A priest from Kerala serves at Badrinath.",
+    "**Common stories**: the epics are told in every tongue, each time differently. **A.K. Ramanujan** wrote of **three hundred Ramayanas**.",
+    "**Exchange**: trade, fairs, marriage, migration, armies.",
+    "**History**: empires, the experience of foreign rule and the common struggle.",
+    "**Institutions**: Constitution, elections, federalism, railways, army, civil services.",
+    "**Mass culture**: cinema, cricket, television and food that travels. Idli is eaten in Delhi and samosa in Chennai.",
+    "**Politics of recognition**: linguistic States, the three-language formula, special provisions for the North-East, public holidays of all faiths.",
+    "**How should it be described?** **Herbert Risley** called it a certain underlying uniformity of life. **Nehru**, in **The Discovery of India**, compared India to an ancient **palimpsest** on which layer upon layer had been written, and no layer had completely hidden the one before. The older image of the **melting pot** does not fit, since nobody is asked to melt. **Salad bowl** or **mosaic** is better. **Amartya Sen** adds the tradition of **argument**. We have disagreed for a long time and have made a culture of it.",
+    "**Threats.** Regional imbalance, competition for jobs, politicians who live from fear, hurried imitation of one model of being Indian, rumours on the telephone, and simple ignorance, as when a citizen from Manipur is asked in Delhi for a passport.",
+    "**What helps?** Even development, respect in schoolbooks, mixed neighbourhoods, exchange programmes such as **Ek Bharat Shreshtha Bharat**, swift justice after riots, and languages learned **for pleasure**.",
+    "Unity in diversity is not a gift of nature. Yugoslavia had it too. It is a daily **work**. It succeeds as long as nobody has to become less of what he is in order to become **fully Indian**."
+   ],
+   "src": "Reference entries on the languages of India, classical languages and unity in diversity; Census of India 2011 figures as published"
+  },
+  {
+   "h": "Role of women and women's organisations",
+   "q": "Examine the role of women and women's organisations in Indian society and the problems that remain.",
+   "paras": [
+    "**In history** the position of women was never one and the same. Vedic tradition remembers **Gargi and Maitreyi** as debaters. Law books later made the woman dependent on father, husband and son. **Raziya** ruled in Delhi, **Ahilyabai Holkar** in Malwa, and the great majority had no name in any book. **Sati**, child marriage, seclusion and the hard life of widows were the target of reform in the nineteenth century.",
+    "**Three phases of organised effort.**",
+    "**First (from about 1850)**: reform by men for women, and then by women such as **Savitribai Phule, Tarabai Shinde**, whose **Stri Purush Tulana** of 1882 is a burning attack on double standards, and **Pandita Ramabai**.",
+    "**Second (from about 1917)**: women's own associations. The **Women's Indian Association** was founded at Madras in 1917. The **All India Women's Conference** followed in **1927**. It worked for education, the vote, the age of marriage and equal laws. Women entered politics in great numbers under Gandhi. Fifteen women sat in the **Constituent Assembly**.",
+    "**Third (from the 1970s)**: the report **Towards Equality of 1974** shocked the country with figures of decline. **Chipko** in the hills, the **anti-arrack** movement in Andhra, campaigns against **dowry deaths** and rape after the **Mathura** judgment followed. **SEWA**, founded by **Ela Bhatt** at Ahmedabad in **1972**, organised women without employers: vendors, bidi rollers, rag pickers. **Vina Mazumdar** and others brought women's studies into universities.",
+    "**Kinds of organisations today**: wings of political parties, such as AIDWA, autonomous groups such as **Saheli**, trade unions and cooperatives, **self-help groups** with around ten crore women under the national livelihoods mission, statutory bodies such as the **National Commission for Women (1992)**, and research centres. **Kudumbashree** in Kerala joined self-help with local government.",
+    "**Roles.** Women do most of farm work: sowing, weeding, transplanting, cattle. With men moving to towns agriculture is becoming **feminised**, though few own land. As **anganwadi** and **ASHA** workers they carry public health. More than fourteen lakh sit in **panchayats**. They fly fighter planes, lead banks and space projects.",
+    "**Law.** Equality in Articles 14 to 16, special provision in 15(3). Acts against dowry (1961), domestic violence (**2005**) and harassment at work (**2013**, after the **Vishaka** judgment of 1997), equal inheritance (**2005**), maternity leave of 26 weeks (**2017**). The **106th Amendment of 2023** reserves a third of seats in the Lok Sabha and Assemblies. The **107th Amendment**, which received assent on **12 December 2026**, removes the wait for a new census and ties the reservation to the **first delimitation** after it comes into force. The date is still to be notified.",
+    "**Where things stand.**",
+    "**Education**: girls enrol as often as boys, but fewer reach science and engineering at the top.",
+    "**Health**: births in hospitals have reached **90.6 per cent** in the sixth National Family Health Survey. Anaemia is still widespread.",
+    "**Marriage**: of women between 20 and 24, **20.1 per cent** had married before eighteen, as against 47.4 per cent in 2005 to 2006.",
+    "**Work**: the participation rate rose to **40 per cent** in 2025, much of it unpaid or on one's own account.",
+    "**Time**: women who do housework spend **305 minutes** a day on it, by the Time Use Survey of 2024.",
+    "**Politics**: 74 women in the Lok Sabha of 2024, about 14 per cent.",
+    "**Violence** remains daily, at home above all, and mostly unreported.",
+    "**Why does it persist?** Marriage as destiny, dowry, fear for honour, lack of property, unsafe streets, police and courts that are slow, and the custom of counting care as no work. **Caste and class** sharpen it. For a Dalit or Adivasi woman the danger comes also from outside.",
+    "**What works?** Schools near home, toilets and safe buses, cycles for girls as in Bihar, land and bank accounts in her name, crèches, women police, quick trials, **men who share the work**, and organisations that stand behind the one who complains.",
+    "**A last distinction.** **Empowerment** is not something that is handed over, like a gas cylinder. It is what a woman can **decide, refuse and claim**. The difference is seen when the scheme ends and she still has her place at the table."
+   ],
+   "src": "PIB on the 107th Amendment, December 2026, and on the Time Use Survey 2024; NFHS-6 and PLFS 2025 as reported; reference entries on AIWC and SEWA"
+  },
+  {
+   "h": "Population and associated issues",
+   "q": "Discuss the population trends of India and the associated issues. Is the demographic dividend slipping away?",
+   "paras": [
+    "**Size.** India passed China in **2023**, by the estimate of the United Nations, and is the most populous country, with more than **1.4 billion** people. The Census of **2011** counted **121 crore**. The next was due in 2021 and was put off because of the pandemic. **Census 2027** is under way: the listing of houses took place from April **2026**, and the counting of people is planned for **February 2027** with **1 March 2027** as reference date. It is the first **digital** one, and will count **caste** for all communities, for the first time since **1931**.",
+    "**Growth in four phases.** Until **1921** the population hardly grew, since births and deaths were both high. 1921 is called the **year of the great divide**. From 1921 to **1951** it grew steadily as deaths fell. From 1951 to **1981** it exploded, at more than two per cent a year. Since then growth has slowed.",
+    "**Theories.** **Malthus** (1798) feared that people multiply faster than food. **Marx** replied that poverty comes from the social order. The theory of **demographic transition** describes three or four stages from high births and deaths to low ones. India is in the late third stage, with **Kerala and Tamil Nadu** ahead by a generation of **Bihar and Uttar Pradesh**.",
+    "**Fertility.** The **total fertility rate** was near six in the 1950s. It is **2.0** in the sixth National Family Health Survey and **1.9** in the Sample Registration System for **2023**. The replacement level is about **2.1**. The extremes are **Bihar** with 2.8 and **Delhi** with 1.2. The population will still grow for some decades, because there are many young parents. This is called **population momentum**.",
+    "**Mortality.** Infant mortality was **25** per thousand births in **2023**. Life expectancy is around seventy years, against some thirty at independence.",
+    "**Sex ratio.** The Census of 2011 found **943** women for 1,000 men, and only **919** girls below seven. At birth it was about **917** in the latest sample survey. The **PCPNDT Act of 1994** forbids tests for sex.",
+    "**Age.** The median age is somewhat below **thirty**. Those of working age are about two thirds.",
+    "**The demographic dividend** is the chance of faster growth when workers are many and dependants few. **East Asia** used it with schools, health and jobs in factories. In India it is open until about the middle of the century, earlier in the south and later in the north. It is no automatic gift. Without **skills, health and jobs**, and with three of five women outside the labour force, a dividend becomes a **debt** of disappointed youth.",
+    "**Issues.**",
+    "**Regional imbalance**: young north, ageing south. **Migration** can balance it, if migrants are welcome. The question of **seats** in Parliament grew from here. The 107th Amendment keeps the shares of the States on the Census of **1971** until **2051**.",
+    "**Ageing**: about one in ten Indians is over sixty, and the share will double by 2050. Most have no pension. Women live longer and are poorer. The **Maintenance Act of 2007** and pensions help little.",
+    "**Pressure** on water, land, cities and schools.",
+    "**Child marriage, anaemia, stunting** and early motherhood.",
+    "**Policy.** India was the first developing country with an official programme of **family planning, in 1952**. The **Emergency** discredited it by force. The **National Population Policy of 2000** turned to choice, health and a stable population by 2045. **Sterilisation of women** still carries most of the burden, although that of men is easier and safer.",
+    "**Should the State punish large families?** Several States have barred parents of more than two children from local office, and some now rethink it. Evidence speaks against compulsion. Fertility has already fallen without it, in all religions and fastest where it was highest. **Kerala** did with girls' schools what **China** did by force, and China now has too few children and pays people to have more.",
+    "**Conclusion.** Development is the best contraceptive, said the Indian delegate at Bucharest in **1974**. One may add today: and **the education of girls is the best part of development**. The number of people is no longer the main problem. It is what waits for each of them at eighteen."
+   ],
+   "src": "PIB on Census 2027; Sample Registration System 2023 and NFHS-6 as reported; reference entries on demographic transition, demographic dividend and family planning"
+  },
+  {
+   "h": "Poverty and developmental issues",
+   "q": "Why does poverty persist in India despite rapid growth? Discuss the related developmental issues.",
+   "paras": [
+    "**What is measured?** The **poverty line** began with food. **Dadabhai Naoroji** calculated the cost of a jail diet. Later committees counted calories: 2,400 in villages and 2,100 in towns. The **Tendulkar** Committee (2009) included health and education, and by its line **21.9 per cent** were poor in 2011 to 2012. The **Rangarajan** Committee (2014) set it higher and found **29.5 per cent**. No official line has been adopted since.",
+    "**Multidimensional poverty** counts what people lack in **health, education and standard of living**, by twelve indicators in the Indian version. A paper of **NITI Aayog** estimated in January **2024** that the share fell from **29.17 per cent in 2013 to 2014** to **11.28 per cent in 2022 to 2023**, and that **24.82 crore** people escaped. The two end years are projections from surveys. The **World Bank** estimated in June **2025** that extreme poverty, at three dollars a day, fell from **27.1 per cent** in 2011 to 2012 to **5.3 per cent** in 2022 to 2023. **Critics** say that survey methods changed and that people just above the line are one illness away from falling below it.",
+    "**Who is poor?** Landless labourers, small farmers in dry areas, casual workers in towns. Among **Adivasis** and **Dalits** the share is well above the average. **Women, widows, the old, the disabled** and children are poorer than the household figure shows. In space it is concentrated in **Bihar, Jharkhand, Uttar Pradesh, Madhya Pradesh** and the hill and forest districts.",
+    "**Causes.**",
+    "**Historical**: the drain, ruined crafts, land in few hands.",
+    "**Economic**: slow growth of good jobs, low yields, unequal land, debt, prices.",
+    "**Social**: caste, which fixed work and closed doors, large families, dowry, expensive ceremonies.",
+    "**Human**: weak schools and ill health. A stay in hospital has driven millions into debt.",
+    "**Political**: leakages, poor targeting, and the weak voice of the poor between elections.",
+    "**Nature**: droughts, floods and a changing climate, which strikes first those with mud walls.",
+    "**Two views of the persistence.** One says that the poor lack **assets and skills**. The other says that they lack **power**. **Jean Drèze and Amartya Sen**, in **An Uncertain Glory (2013)**, compare India with Bangladesh, which did better on many social indicators with a lower income. **Jagdish Bhagwati and Arvind Panagariya** insist that growth came first and paid for everything else. Both are needed. Growth without schools is lame, and schools without growth send the educated to wait in queues.",
+    "**Developmental issues linked with poverty.**",
+    "**Hunger and nutrition**: more than a third of small children were too short for their age in recent surveys, though the share falls.",
+    "**Displacement**: dams, mines and industrial zones have moved tens of millions since 1947. Adivasis, less than a tenth of the people, are a very large part of them. The Land Acquisition Act of **2013** requires consent and social impact assessment.",
+    "**Regional imbalance**: Goa's income per head is many times that of Bihar.",
+    "**Inequality**: the top tenth holds the larger part of the wealth.",
+    "**Jobless growth and informality**.",
+    "**Policy.** First hope lay in growth trickling down. In the 1970s came direct attack by rural development programmes. Later came **rights**: work (**2005**), education (2009), food (**2013**). In recent years the State delivers **goods**: houses, toilets, gas, water, bank accounts, health insurance, free grain for about **eighty crore** people, and money directly into accounts. **Aspirational Districts** (2018) compete by figures.",
+    "**What has worked best?** Roads and electricity, school meals, the wage work programme in bad years, self-help groups, and States such as **Kerala, Tamil Nadu and Himachal** that served **everybody** and did not search long for the deserving. **Abhijit Banerjee and Esther Duflo** test measures by experiment and warn against grand answers. The graduation approach, which gives an animal, training and a small allowance together, had lasting effects.",
+    "**The way ahead** is known: labour-intensive industry, better schools in the first three classes, health without ruin, land records, cities that welcome workers, protection against climate.",
+    "Poverty is falling, and this should be said clearly. But to escape is not yet to be safe. The task has moved from **lifting people over a line** to building a floor below which **nobody can fall**."
+   ],
+   "src": "PIB and NITI Aayog on multidimensional poverty, January 2024; World Bank estimates of June 2025 as reported; reference entry on poverty in India"
+  },
+  {
+   "h": "Urbanisation, its problems and remedies",
+   "q": "What are the problems of urbanisation in India? Suggest remedies.",
+   "paras": [
+    "**How urban is India?** The Census of **2011** counted **37.7 crore** people in towns, **31.16 per cent**. In 1901 it had been 11 per cent. Estimates for today run around **36 per cent**, and official projections expect about **38 to 39 per cent by 2036**. The Census calls a place a **town** if it has a municipality, or if it has at least **5,000** people, **75 per cent** of its working men outside agriculture and **400** persons per square kilometre. Places of the second kind are **census towns**. Their number tripled between 2001 and 2011. They look like towns and are governed as villages.",
+    "**Features.** Growth is **top-heavy**: most live in cities with more than a lakh. There were **53** cities above a million in 2011. In the west and south urbanisation follows industry, in the east it is thin. It is sometimes called **pseudo-urbanisation**, a term used when people are pushed out by the village and not pulled by jobs. **Amitabh Kundu** speaks of **exclusionary** urbanisation: cities have become less friendly to the poor.",
+    "**Causes.** Natural increase, migration, and villages that become towns. **Push**: small plots, debt, drought, caste. **Pull**: wages, schools, freedom. Marriage moves women, work moves men.",
+    "**Problems.**",
+    "**Housing and slums.** In 2011 **6.5 crore** people lived in slums, about one in six townspeople, and in **Mumbai** over forty per cent of households. A slum is not only bad walls. It is uncertain title, shared taps and the fear of the bulldozer. At the same time a crore of flats stood empty.",
+    "**Water and sewage.** Taps run a few hours a day. Most sewage enters rivers untreated or half treated.",
+    "**Waste.** Mountains such as **Ghazipur** in Delhi burn in summer.",
+    "**Transport.** Private vehicles take the road from the many who walk and ride buses.",
+    "**Air.** Of the most polluted cities of the world many are Indian.",
+    "**Floods and heat.** Lakes and wetlands were built over, as **Chennai in 2015** and **Bengaluru in 2022** learned. Concrete makes **heat islands**.",
+    "**Work.** Four of five workers are informal. Street vendors are chased although a law of **2014** protects them.",
+    "**Society.** Loneliness, crime, segregation by religion and caste in housing, few parks, unsafe streets for women.",
+    "**Governance.** The **74th Amendment** foresaw strong municipalities with eighteen functions. In fact States, development authorities and special companies hold power and money. The property tax yields about a fifth of one per cent of national income. Mayors have short terms and little authority. In several big cities elections were not held for years.",
+    "**Programmes.** The **JNNURM (2005)** joined money to reforms. The **Smart Cities Mission (2015)** chose **100** cities and closed on **31 March 2025**. It gave control centres and good single projects, on a small part of each city's area. **AMRUT** is for water and sewers, **PMAY-Urban** for houses, **Swachh Bharat** for toilets and waste, **metro** lines run in more than twenty cities, **PM SVANidhi** lends to vendors, **DAY-NULM** worked for livelihoods.",
+    "**Remedies.**",
+    "**Govern**: real power, own revenue, trained planners and an elected mayor who can be held to account.",
+    "**Plan** with nature: keep wetlands, make the city a **sponge**, plant trees along streets.",
+    "**House**: rent as well as ownership, upgrading where people live, as in **Odisha's Jaga Mission**, which gave land rights to slum dwellers.",
+    "**Move**: buses, footpaths and cycles first. Mixed use near stations.",
+    "**Clean**: separate waste at source, as **Indore** does.",
+    "**Spread**: strengthen middle towns, connect village and town. **PURA**, urban amenities in rural areas, was President **Kalam's** idea.",
+    "**Include**: portable rations and health cards for migrants, crèches, night shelters, participation in ward committees.",
+    "**A view of the whole.** Cities produce the greater part of national income on a very small part of the land. Women marry later there, castes mix more, and ideas travel. **B.R. Ambedkar** advised Dalits to leave the village. **Gandhi** feared the city, and both had their reasons.",
+    "More than half of the towns of 2050 are still to be built. That is a rare chance. They can repeat what we complain about, or be planned for the woman who **walks to work with a child on her arm**. If the street is right for her, it is right for everybody."
+   ],
+   "src": "Reference entries on urbanisation, slums and the Smart Cities Mission; Census of India 2011 figures as published; NIUA and committee names from standard texts"
+  }
+ ],
+ "updated": "2026-12-24"
+}

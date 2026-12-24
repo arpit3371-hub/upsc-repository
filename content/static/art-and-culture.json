@@ -1,0 +1,340 @@
+{
+ "id": "art-and-culture",
+ "topic": "a01",
+ "topics": [
+  "a01"
+ ],
+ "gs": "GS1",
+ "subject": "Art and culture",
+ "title": "Indian art and culture",
+ "summary": "Architecture, temples, Indo-Islamic buildings, painting, dance, music, literature, Bhakti and Sufi.",
+ "intro": "The syllabus names art forms, literature and architecture from ancient to modern times. These seven chapters follow each of them from its beginning to the present.",
+ "sections": [
+  {
+   "h": "Nagara and Dravida",
+   "paras": [
+    "This comparison is asked again and again."
+   ],
+   "table": {
+    "head": [
+     "Feature",
+     "Nagara",
+     "Dravida"
+    ],
+    "rows": [
+     [
+      "Region",
+      "North",
+      "South"
+     ],
+     [
+      "Tower",
+      "Curved shikhara with amalaka",
+      "Stepped vimana"
+     ],
+     [
+      "Gateway",
+      "Small or none",
+      "High gopuram"
+     ],
+     [
+      "Boundary wall",
+      "Usually none",
+      "Present"
+     ],
+     [
+      "Tank",
+      "Not regular",
+      "Regular"
+     ],
+     [
+      "Guardians",
+      "Ganga and Yamuna",
+      "Dvarapalas"
+     ],
+     [
+      "Example",
+      "Kandariya Mahadeva, Khajuraho",
+      "Brihadisvara, Thanjavur"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Classical dances",
+   "paras": [
+    "Eight are recognised by the Sangeet Natak Akademi."
+   ],
+   "table": {
+    "head": [
+     "Dance",
+     "State",
+     "Mark"
+    ],
+    "rows": [
+     [
+      "Bharatanatyam",
+      "Tamil Nadu",
+      "Bent knees, sculptured poses"
+     ],
+     [
+      "Kathak",
+      "North India",
+      "Footwork and turns"
+     ],
+     [
+      "Kathakali",
+      "Kerala",
+      "Painted faces, drama"
+     ],
+     [
+      "Mohiniyattam",
+      "Kerala",
+      "Gentle swaying"
+     ],
+     [
+      "Kuchipudi",
+      "Andhra Pradesh",
+      "Dance on a brass plate"
+     ],
+     [
+      "Odissi",
+      "Odisha",
+      "Tribhanga"
+     ],
+     [
+      "Manipuri",
+      "Manipur",
+      "Ras Lila"
+     ],
+     [
+      "Sattriya",
+      "Assam",
+      "Monastery tradition"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Three schools of sculpture",
+   "paras": [
+    "All three flourished in the first centuries of our era."
+   ],
+   "table": {
+    "head": [
+     "School",
+     "Stone",
+     "Mark"
+    ],
+    "rows": [
+     [
+      "Gandhara",
+      "Grey schist",
+      "Greek and Roman influence"
+     ],
+     [
+      "Mathura",
+      "Red sandstone",
+      "Native, smiling, powerful"
+     ],
+     [
+      "Amaravati",
+      "White limestone",
+      "Stories in movement"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "World Heritage",
+   "paras": [
+    "India has **45** World Heritage Sites. The latest is **Sarnath**, inscribed on **25 July 2026**. The Maratha Military Landscapes were added in 2025."
+   ]
+  }
+ ],
+ "traps": [
+  "The paintings of Ajanta are tempera on dry plaster, not true fresco.",
+  "Eleven languages have classical status since October 2024.",
+  "Kailasa at Ellora is Rashtrakuta, Kailasanatha at Kanchipuram is Pallava.",
+  "Chhau is not on the Akademi's usual list of eight classical dances."
+ ],
+ "q": {
+  "text": "Temples were centres of social and economic life, not only of worship. Discuss with examples.",
+  "marks": 15,
+  "frame": [
+   "Introduction: temple as an institution.",
+   "Economy: land, employment, loans, crafts.",
+   "Society and culture: dance, schools, assemblies, inscriptions.",
+   "Limits: exclusion by caste, link to royal power.",
+   "Conclusion: a source for social history."
+  ]
+ },
+ "sources": [
+  {
+   "t": "Wikipedia, Hindu temple architecture",
+   "u": "https://en.wikipedia.org/wiki/Hindu_temple_architecture"
+  },
+  {
+   "t": "Wikipedia, Indo-Islamic architecture",
+   "u": "https://en.wikipedia.org/wiki/Indo-Islamic_architecture"
+  },
+  {
+   "t": "Wikipedia, Natya Shastra",
+   "u": "https://en.wikipedia.org/wiki/Natya_Shastra"
+  },
+  {
+   "t": "Wikipedia, Classical languages of India",
+   "u": "https://en.wikipedia.org/wiki/Classical_languages_of_India"
+  },
+  {
+   "t": "Wikipedia, Bhakti movement",
+   "u": "https://en.wikipedia.org/wiki/Bhakti_movement"
+  }
+ ],
+ "concepts": [
+  {
+   "h": "Architecture and sculpture from Harappa to the Guptas",
+   "q": "Trace the development of Indian architecture and sculpture from the Harappan period to the Gupta age.",
+   "paras": [
+    "**Harappan beginnings (mature phase about 2600 to 1900 BCE).** Indian architecture begins not with a palace or a temple but with a **well-planned town**. At **Harappa, Mohenjo-daro, Kalibangan, Lothal and Dholavira** streets crossed at right angles. Houses of **burnt brick** in a fixed ratio opened on a courtyard, with a bathroom and a covered drain that ran into the street. Most cities had a raised **citadel** and a lower town. The **Great Bath** of Mohenjo-daro was made watertight with gypsum mortar and bitumen. **Dholavira** in Kutch, a World Heritage Site since **2021**, was built largely of stone, was divided into three parts and saved every drop in a chain of **reservoirs**.",
+    "Harappan art is small in size and great in quality. The bronze **Dancing Girl** was cast by the **lost-wax** method, in which molten metal takes the place of a wax model. The same method is still used by Dhokra craftsmen. The bearded **priest-king** is of steatite, the red torso from Harappa of stone. **Seals** show bulls, the unicorn and a seated horned figure. **Terracotta** gives us carts, toys and mother figures.",
+    "**The Mauryan age (from the end of the fourth to the second century BCE)** turned from wood and brick to **stone**. Court art and popular art can be distinguished.",
+    "**Court art:** Ashoka's **pillars** are tall single shafts with a mirror-like **polish** and carry animal capitals. The **Lion Capital of Sarnath**, with four lions standing back to back on a drum with wheel, elephant, bull, horse and lion, is India's emblem. **Stupas** were built over relics. The **Lomas Rishi** cave in the Barabar hills, cut for the Ajivikas, has the first rock-cut façade that copies a wooden hut. The rock elephant at **Dhauli** belongs here too.",
+    "**Popular art:** the large stone **yakshas and yakshis**, for example the yakshi of **Didarganj**, and northern black polished pottery.",
+    "**Mauryan and Achaemenid pillars compared.** The Persian pillar was made of pieces, stood on a base and carried a roof. The Mauryan pillar was one stone, mostly without a base, and stood free to carry a **message**.",
+    "**After the Mauryas** stupa and cave grew. The parts of a **stupa** are the dome or **anda**, the small railing on top or **harmika**, the umbrella or **chhatra**, the path for walking round or **pradakshina patha**, the railing or **vedika**, and the gateways or **toranas**. **Sanchi** was enlarged by the Shungas and received its four toranas under the Satavahanas. The Buddha is shown there only by **symbols**: an empty throne, footprints, a wheel, the Bodhi tree. **Bharhut** in the north and **Amaravati** in the south, with its crowded marble-like limestone reliefs, are the other great names.",
+    "**Rock-cut caves** were of two kinds. The **chaitya** is a prayer hall with a stupa at its end, as at **Karle**. The **vihara** is a monastery with cells around a hall, as at **Nashik**. Jaina caves were cut at **Udayagiri and Khandagiri** in Odisha under Kharavela.",
+    "**Three schools of sculpture** flourished in the first centuries of our era, chiefly under the **Kushanas** and Satavahanas. **Gandhara** in the north-west used grey schist and later stucco. Its Buddha has wavy hair, a sharp nose and a robe in heavy folds, and shows Greek and Roman influence. **Mathura** used spotted **red sandstone**. Its Buddha grew from the yaksha figures, is powerful and smiling and wears a thin robe over one shoulder. The school also carved Jaina and Hindu images. **Amaravati** used white limestone and preferred **stories** in movement to single images.",
+    "**The Gupta age (fourth to sixth century)** brought balance. The Buddha of **Sarnath** looks inward with lowered eyes, in a transparent robe. The free-standing **temple** began: a square sanctum with a flat roof at **Sanchi (Temple 17)**, then a tower, as in the **Dashavatara temple at Deogarh** and in brick at **Bhitargaon**. The **iron pillar** now standing at Mehrauli shows the skill of the metal workers. **Ajanta** has **thirty** caves, all Buddhist, made in two phases. Its later caves were painted chiefly under the **Vakatakas**.",
+    "**The line of development** leads from the drain to the pillar, from the pillar to the relic mound and from there to the house of a god. Materials were local, themes came from the people, and foreign forms were taken in and **changed until they were at home**."
+   ],
+   "src": "Reference entries on the Indus Valley Civilisation, Dholavira, the pillars of Ashoka, Sanchi, Mathura and Gandhara art, Amaravati and Ajanta"
+  },
+  {
+   "h": "Temple architecture: Nagara, Dravida and Vesara",
+   "q": "Compare the main features of the Nagara and Dravida styles of temple architecture. Discuss the regional schools.",
+   "paras": [
+    "**The basic plan** is the same everywhere. The **garbhagriha**, the womb-house, is a small dark cell for the deity. Above it rises the tower. In front is the **mandapa**, a hall for the worshippers, joined by a vestibule or **antarala**. The **vahana**, the mount of the god, faces the shrine. The path around it is for circumambulation. The temple is a picture of the cosmic mountain, and the way inward leads from light and many forms to darkness and one.",
+    "**Nagara** is the style of the north. The temple stands on a high **platform**. The tower, the **shikhara**, curves inward and carries a ribbed stone disc, the **amalaka**, and a pot, the **kalasha**. There is normally no great boundary wall and no large gateway. **River goddesses** Ganga and Yamuna guard the door. Of the tower there are several types: the curved **latina** or rekha-prasada, the broader and lower **phamsana**, and the barrel-roofed **valabhi**. In **shekhari** towers many small spires climb the main one.",
+    "**Dravida** is the style of the south. The temple stands within a **compound wall**. The tower, the **vimana**, rises in clear storeys like a stepped pyramid. The word **shikhara** is used only for its crowning piece. The entrance is the **gopuram**, which in later centuries became much higher than the tower itself. **Dvarapalas**, fierce doorkeepers, stand at the entrance. A **tank** is part of the complex, and halls with many pillars served for dance, marriage of the gods, schooling and even for storing grain.",
+    "**Vesara** arose in the Deccan under the **Chalukyas** and later Hoysalas and mixes both. **Pattadakal** has temples of both kinds side by side, among them the **Virupaksha** temple. **Aihole** was the workshop where forms were tried out.",
+    "**Regional schools of the north.**",
+    "**Odisha or Kalinga**: the tower is called **rekha deul**, the hall **jagamohana**, and outer walls are richly carved while the inside is plain. Examples are the **Lingaraja** at Bhubaneswar, the **Jagannath** at Puri and the **Sun Temple at Konark**, built by **Narasimhadeva I** around **1250** as a chariot of the sun with great wheels.",
+    "**Khajuraho** in central India was the work of the **Chandelas** between about 885 and 1000. The **Kandariya Mahadeva** rises like a chain of peaks. Hindu and Jaina temples stand together. The erotic figures, which are only a small part, have been explained by fertility, tantra and the wholeness of life.",
+    "**Western India**: the **Solanki** kings built the Sun Temple of **Modhera** with its stepped tank. The **Dilwara** temples at Mount Abu, the first by **Vimal Shah in 1031**, are famous for lace-like **marble**.",
+    "**Schools of the south.**",
+    "**Pallavas** (sixth to ninth century) began at **Mahabalipuram** with caves, went on to **rathas** cut from single rocks, to the great relief known as the Descent of the Ganga, and to built temples such as the **Shore Temple** of Narasimhavarman II.",
+    "**Cholas** (ninth to thirteenth century) perfected the style. The **Brihadisvara at Thanjavur**, completed by **Rajaraja I about 1010**, has a tower of some sixty-six metres. **Gangaikondacholapuram** by Rajendra I and **Darasuram** followed. Their bronze **Nataraja** joins creation, protection, destruction, veiling and grace in one dance.",
+    "**Rashtrakutas**: **Krishna I** had the **Kailasa** temple at **Ellora** cut from the top downwards out of one hill. **Ellora** has **34** caves of three faiths. **Elephanta** has the three-headed **Sadashiva**, often called Trimurti.",
+    "**Hoysalas**: star-shaped plans, several shrines around one hall, and soft **soapstone** carved like ivory at **Belur, Halebidu and Somanathapura**, World Heritage Sites since **2023**.",
+    "**Vijayanagara** (fourteenth to sixteenth century): tall gopurams, the **kalyana mandapa** for the divine wedding, pillars with rearing horses, hard granite. **Vitthala** and **Virupaksha** at Hampi are the chief examples, and its secular buildings use Islamic arches. **Nayakas** of Madurai completed the **Meenakshi** temple with long corridors.",
+    "**The temple in society** was landlord, employer, bank, school and theatre. Inscriptions record gifts of villages, village assemblies and dancers by name. **It was also closed to those who had carried its stones.** This too is part of its history."
+   ],
+   "src": "Reference entries on Hindu temple architecture, Nagara, Dravidian and Vesara styles, Mahabalipuram, Thanjavur, Khajuraho, Konark, Hoysala and Vijayanagara monuments"
+  },
+  {
+   "h": "Indo-Islamic and colonial architecture",
+   "q": "How did Indo-Islamic architecture develop from the Sultanate to the Mughals? What followed under the British?",
+   "paras": [
+    "**What was new.** Indian builders had spanned space with beams and brackets, the **trabeate** method. The newcomers from the end of the twelfth century brought the true **arch, vault and dome**, the **arcuate** method, and good **lime mortar**. New types of building appeared: mosque, tomb, minaret, madrasa, sarai. Living beings were seldom shown in religious buildings. Decoration was made of **arabesque**, **geometry** and **calligraphy**, with lotus, bell and swastika from Indian craftsmen. A mosque needs an open court, a prayer hall and a niche, the **mihrab**, pointing to Mecca.",
+    "**The Delhi Sultanate.**",
+    "**Early Turks** used pillars from older temples for the **Quwwat-ul-Islam** mosque. The **Qutb Minar** was begun by **Qutb-ud-din Aibak in 1199**, continued by **Iltutmish** and repaired by Firuz Shah. It is about **72.5 metres** high. **Balban's** tomb has perhaps the first true arch in India.",
+    "**Khaljis**: the **Alai Darwaza** of **1311** has a well-built dome, horseshoe arches and red sandstone with marble.",
+    "**Tughlaqs** built strong and plain, with sloping walls called **batter** and grey stone, as in **Tughlaqabad**.",
+    "**Lodis**: tombs in gardens, eight-sided or square, and the **double dome**.",
+    "**The provinces** mixed the new with the local. **Bengal** used brick, terracotta and the curved roof of the bamboo hut (**Adina mosque** at Pandua). **Jaunpur** has high arched screens before the prayer hall (**Atala mosque**). **Malwa** at **Mandu** has large, airy buildings such as the **Jahaz Mahal**. **Gujarat** used the pillared halls and stone lattices of its Jaina builders. In the Deccan **Bijapur's Gol Gumbaz**, tomb of **Muhammad Adil Shah**, has one of the largest domes of the world and a **whispering gallery**. **Hyderabad** has the **Charminar** of **1591**.",
+    "**Mughals.** **Babur** loved gardens in four parts, the **charbagh**. **Humayun's tomb** in Delhi (about 1565 to 1572), ordered by his widow **Bega Begum**, is the first great garden tomb: high platform, red sandstone with white marble, double dome. **Sher Shah's** tomb at **Sasaram** stands in a lake.",
+    "**Akbar** built in red sandstone, and at **Fatehpur Sikri**, founded in **1571**, brought together Gujarati brackets, Rajput balconies and Persian arches. Its **Panch Mahal**, **Diwan-i-Khas** with the single great pillar, **Salim Chishti's** white tomb and the **Buland Darwaza** should be known.",
+    "**Jahangir's** time saw the tomb of **Itimad-ud-Daula** at Agra, covered with marble and inlay of coloured stones, **pietra dura**.",
+    "**Shah Jahan** preferred **marble**. The **Taj Mahal**, for **Mumtaz Mahal** who died in **1631**, was largely complete by the middle of the century. It places the tomb at the end of the garden above the river, with four slender minarets, and is perfect in proportion. The **Red Fort** and **Jama Masjid** in Delhi and the Moti Masjid at Agra are his as well. Under **Aurangzeb** little was built. The **Bibi ka Maqbara** at Aurangabad imitates the Taj.",
+    "**Rajput palaces** and **Sikh gurdwaras** with their fluted domes took from the Mughals and gave to them. The **Golden Temple** opens to all four sides.",
+    "**Europeans.** The **Portuguese** built churches in **Goa** such as **Bom Jesus** in the Baroque style. The **British** brought first the **neo-classical** style with columns, for example the Government House in Calcutta. In the later nineteenth century **Victorian Gothic** with pointed arches ruled in Bombay, where the station now called **Chhatrapati Shivaji Terminus** is the best example. **Indo-Saracenic** mixed domes and chhatris with Gothic plans: the **Gateway of India**, the Madras High Court, the **Mysore Palace**. **New Delhi** by **Edwin Lutyens and Herbert Baker**, opened in **1931**, joins classical columns with a dome that recalls Sanchi.",
+    "**After 1947** **Le Corbusier** planned **Chandigarh**. **Laurie Baker** built cheap and beautiful brick houses in Kerala. **Charles Correa** and **B.V. Doshi** joined modern form to Indian climate and life.",
+    "**The meaning of the whole.** Sultans demolished some temples, and some mosques show it. But hands do not ask for the faith of the patron. The same masons carved the lotus on a mihrab and the arch on a temple hall. From the thirteenth century onward it is no longer possible to say which part is **Hindu or Muslim**. One can say only that it is Indian."
+   ],
+   "src": "Reference entries on Indo-Islamic architecture, Qutb Minar, Humayun's Tomb, Fatehpur Sikri, Taj Mahal, Gol Gumbaz and Indo-Saracenic architecture"
+  },
+  {
+   "h": "Painting: walls, miniatures and folk traditions",
+   "q": "Trace the evolution of Indian painting from Ajanta to the Bengal School.",
+   "paras": [
+    "**Prehistoric.** In the rock shelters of **Bhimbetka** in Madhya Pradesh hunters painted animals, dances and hunts in red, white and green, some of them in the Mesolithic age.",
+    "**Walls.** At **Ajanta** the artists covered the rough rock with a layer of clay, cow dung and straw, then with fine plaster, and painted on the **dry** surface. This is tempera and not true fresco, though the word fresco is often used. The subjects are the life of the Buddha and the **Jatakas**. The **Bodhisattva Padmapani** in Cave 1 shows compassion by a mere bend of body and eye. The tradition continued at **Bagh**, **Badami**, **Sittanavasal** (Jaina), **Ellora**, in the Chola paintings of **Thanjavur** and at **Lepakshi**. The theory was written down as **shadanga**, the six limbs of painting: form, proportion, feeling, grace, likeness and use of colour.",
+    "**Manuscripts.** Under the **Palas** of Bengal Buddhist texts were painted on **palm leaf** with flowing lines. In western India **Jaina** manuscripts, above all the **Kalpasutra**, show angular faces with the farther eye standing out beyond the cheek.",
+    "**Mughal miniatures.** **Humayun** brought two masters from Persia, **Mir Sayyid Ali** and **Abd al-Samad**. **Akbar's** workshop of more than a hundred painters, Hindus and Muslims, among them **Basawan and Daswanth**, made the large pages of the **Hamzanama**, and illustrated the **Razmnama**, the Persian Mahabharata. Movement, crowds and Indian colours are typical. Under **Jahangir**, a true connoisseur, painting reached its height with portraits, birds and animals by **Ustad Mansur** and portraits by **Abul Hasan**. European prints taught shading and the halo. **Shah Jahan's** pictures are splendid and cooler. Under **Aurangzeb** the artists left and carried their art to other courts.",
+    "**The Deccan** at **Ahmadnagar, Bijapur and Golconda** loved gold, deep colours and dream-like landscapes. **Ibrahim Adil Shah II** of Bijapur was himself painter and musician.",
+    "**Rajasthani schools** kept closer to story and song. Themes are Krishna, the seasons (**Barahmasa**) and musical modes (**Ragamala**), in strong flat colours. **Mewar** is robust, **Bundi** green and wet with rain, **Kota** known for hunting scenes, **Bikaner** close to the Mughals. **Kishangarh** under **Sawant Singh** and the painter **Nihal Chand** created **Bani Thani** with her long lotus eye.",
+    "**Pahari schools** of the hills: **Basohli** with hot reds and yellows and beetle wings for jewels, **Guler** gentler, and **Kangra** under **Sansar Chand** with soft greens, slender women and scenes from the **Gita Govinda**.",
+    "**South**: **Tanjore** painting uses gold leaf and stones on wood. **Mysore** painting is finer in line.",
+    "**Company painting** was made for British officials, with plants, castes and monuments. **Kalighat** pictures were cheap and quick brush drawings for pilgrims in Calcutta, and mocked the fashionable gentleman.",
+    "**Modern art.** **Raja Ravi Varma** joined European oil technique with Indian gods, and his **press** carried them into every home. The **Bengal School** revolted against this as too Western. **Abanindranath Tagore**, encouraged by **E.B. Havell**, went back to Ajanta, the Mughals and Japan. His **Bharat Mata** is of **1905**. **Nandalal Bose** decorated the Congress session at Haripura and the handwritten Constitution. **Rabindranath Tagore** began to paint at more than sixty. **Jamini Roy** found his line in the village. **Amrita Sher-Gil**, half Hungarian, showed the quiet sadness of Indian women. In **1947** the **Progressive Artists' Group** of **F.N. Souza, S.H. Raza and M.F. Husain** opened the door to modernism.",
+    "**Folk painting** is made mostly by women and tribal people. **Madhubani** or Mithila art from Bihar fills the whole surface. It was once done on the walls of the bridal room. **Warli** from Maharashtra uses white rice paste, circles and triangles, and became known by **Jivya Soma Mashe**. **Pattachitra** comes from Odisha and Bengal, **Phad** scrolls from Rajasthan, **Gond** art from Madhya Pradesh, **Kalamkari** from Andhra, painted by pen at **Srikalahasti** and printed by block at **Machilipatnam**, **Pithora** from Gujarat, **Thangka** from the Himalaya.",
+    "**Themes of the whole history** are a love of line more than of light and shade, of story more than of the single moment, and of nature as a partner of human feeling. Many folk painters today live by their art, protected by a **geographical indication**. Others see it copied by machines **while their names are forgotten**."
+   ],
+   "src": "Reference entries on Ajanta, Mughal, Rajput, Pahari and Deccan painting, Madhubani, Warli, Kalamkari, the Bengal School, Ravi Varma and Amrita Sher-Gil"
+  },
+  {
+   "h": "Classical and folk dance, music and theatre",
+   "q": "Discuss the classical dances and the two traditions of classical music in India.",
+   "paras": [
+    "**The root.** The **Natya Shastra**, ascribed to **Bharata** and composed around the turn of our era, treats theatre, dance and music as one in **36** chapters. Its central idea is **rasa**, the taste or mood that arises in the spectator: love, laughter, sorrow, anger, heroism, fear, disgust and wonder. **Abhinavagupta** later argued fully for a ninth, peace. Dance has three sides: **nritta**, pure movement, **nritya**, movement with meaning, and **natya**, drama. **Tandava** is its strong side and **lasya** the gentle one. The means of expression, **abhinaya**, are body, voice, costume and inner feeling.",
+    "**The eight classical dances** recognised by the Sangeet Natak Akademi.",
+    "**Bharatanatyam** (Tamil Nadu) grew from **sadir**, danced by **devadasis** in temples. **E. Krishna Iyer** and **Rukmini Devi Arundale** gave it a new name and stage in the 1930s, when temple dancing was being abolished. Marks: bent knees, straight upper body, sculptured poses, a solo programme from alarippu to tillana.",
+    "**Kathak** (north India) comes from the storyteller. It has upright posture, fast **footwork** with many bells, and whirling turns. The gharanas are **Lucknow, Jaipur and Banaras**. Wajid Ali Shah was a great patron.",
+    "**Kathakali** (Kerala) is a dance drama by men with huge costumes and painted faces: **green** for the noble, beards for others. The actors do not speak. **Vallathol** founded the **Kalamandalam** in 1930.",
+    "**Mohiniyattam** (Kerala), the dance of the enchantress, is soft and swaying, in white and gold.",
+    "**Kuchipudi** (Andhra) began as a drama played by Brahmin men in the village of that name. **Siddhendra Yogi** formed it. The dancer may stand on the rim of a brass plate.",
+    "**Odissi** (Odisha) is recognised by the threefold bend of the body, the **tribhanga**, and the square stance **chowk**. Its poses are in the temples. **Maharis** and boy dancers called gotipuas kept it alive, and it dances the **Gita Govinda**.",
+    "**Manipuri** (Manipur) is round, gentle and devotional, without strong facial play. Its heart is the **Ras Lila**.",
+    "**Sattriya** (Assam) was created in the monasteries, **sattras**, by **Sankardev** in the fifteenth and sixteenth centuries and recognised in **2000**.",
+    "**Chhau**, a masked martial dance, has three schools: **Seraikella** in Jharkhand, **Purulia** in Bengal and **Mayurbhanj** in Odisha, the last without masks.",
+    "**Folk dances** belong to season and work: **Bhangra** and Giddha in the Punjab, **Garba** in Gujarat, **Ghoomar** in Rajasthan, **Bihu** in Assam, **Lavani** in Maharashtra, **Cheraw**, the bamboo dance, in Mizoram.",
+    "**Music.** The seven notes are the **swaras**. **Raga** is a frame of notes with a mood, often a time of day. **Tala** is the cycle of rhythm. Both great traditions share these.",
+    "**Hindustani** music of the north took much from Persia and Central Asia and lives in **gharanas**. **Amir Khusrau (1253 to 1325)** is honoured for qawwali and much else. **Dhrupad** is grave and old. **Tansen**, at Akbar's court, was its master. **Khayal**, imagination, leaves more freedom and is now the main form. **Thumri**, tappa, ghazal and qawwali are lighter. Instruments are sitar, sarod, tabla, shehnai, bansuri. Improvisation takes most of the time.",
+    "**Carnatic** music of the south is built around the composed song, the **kriti**. **Purandara Dasa** arranged the exercises with which every child begins. The **trinity** of **Tyagaraja, Muthuswami Dikshitar and Syama Sastri** lived around 1800. Instruments are veena, violin, mridangam, ghatam. It has fewer schools and a more fixed form.",
+    "**Theatre.** Classical Sanskrit drama mixed Sanskrit for kings with Prakrit for women and servants and avoided a tragic end. **Kutiyattam** of Kerala keeps something of it alive and was recognised by UNESCO in **2001**. Folk forms: **Yakshagana** (Karnataka), **Jatra** (Bengal), **Nautanki** (Uttar Pradesh), **Tamasha** (Maharashtra), **Bhavai** (Gujarat), **Therukoothu** (Tamil Nadu), **Ramlila**. **Puppets** are of four kinds: string, shadow, rod and glove. **Bhand Pather** of Kashmir laughs at the powerful.",
+    "**Martial arts** stand near: **Kalaripayattu** in Kerala, **Thang-Ta** in Manipur, **Silambam** in Tamil Nadu, **Gatka** in the Punjab.",
+    "**Change.** From temple and court these arts came to the stage, the school and the screen. **T.M. Krishna** and others ask who was left outside when the devadasi's art became respectable. The question honours the art. **It asks for the names of those who carried it through the dark.**"
+   ],
+   "src": "Reference entries on the Natya Shastra, the classical dances, Carnatic music, Amir Khusrau, Kutiyattam, Yakshagana and Chhau"
+  },
+  {
+   "h": "Literature from the Vedas to modern times",
+   "q": "Give an account of the development of Indian literature and its importance as a source of history.",
+   "paras": [
+    "**Vedic literature** was heard and not written, and is therefore called **shruti**. The four **Vedas** are the **Rig**, hymns to the gods, the **Sama**, melodies, the **Yajur**, formulas of sacrifice, and the **Atharva**, charms and daily life. Each has **Samhitas**, **Brahmanas** on ritual, **Aranyakas** or forest texts and **Upanishads**. The Upanishads turn from sacrifice to knowledge and teach that the self and the absolute are one. The words **Satyameva Jayate** in the emblem come from the **Mundaka Upanishad**. The **Vedangas**, six auxiliary sciences, include grammar, metre and astronomy.",
+    "**Epics and tradition** are **smriti**. The **Ramayana** of Valmiki and the **Mahabharata**, ascribed to Vyasa and with the **Bhagavad Gita** in it, grew over centuries. The eighteen great **Puranas** tell of creation, dynasties and pilgrimages. The **Dharmashastras**, such as **Manu**, set down duties, and also the inequality of caste and gender.",
+    "**Buddhist and Jaina texts** chose the speech of the people. The **Tripitaka** in **Pali** has three baskets: **Vinaya** for monks, **Sutta** with the sayings, **Abhidhamma** with philosophy. The **Jatakas** and the **Therigatha**, songs of the first nuns, belong to it. The Jaina **Agamas** are in **Ardhamagadhi Prakrit**. **Milindapanha** gives the talk between King Menander and the monk Nagasena.",
+    "**Secular Sanskrit.** **Panini's Ashtadhyayi** is a grammar so exact that modern linguists admire it. **Kautilya's Arthashastra** on government was rediscovered in **1905** by **R. Shamasastry**. **Kalidasa** wrote **Abhijnanashakuntalam**, Meghaduta and Raghuvamsha. **Shudraka's** Mrichchhakatika shows a city with thieves, gamblers and a poor hero. **Vishakhadatta's** Mudrarakshasa tells of Chanakya. **Bana's Harshacharita** is an early biography, **Kalhana's Rajatarangini** (twelfth century) the first Indian work close to history in the modern sense. **Panchatantra** travelled to Persia, Arabia and Europe. **Aryabhata**, **Varahamihira**, **Charaka** and **Sushruta** wrote on science and medicine.",
+    "**Tamil.** The **Sangam** collections hold **2,381** poems by **473** poets. Poems of the inner world, **akam**, speak of love in five landscapes, those of the outer, **puram**, of war and giving. **Tolkappiyam** is the grammar. **Tiruvalluvar's Tirukkural** treats virtue, wealth and love in couplets. The twin epics are **Silappatikaram**, by **Ilango Adigal**, whose heroine **Kannagi** burns Madurai for an unjust verdict, and **Manimekalai**.",
+    "**Persian and Urdu.** Chronicles of the court, such as **Barani's**, **Abul Fazl's Akbarnama** and Ain-i-Akbari, and **Babur's** frank memoirs in Turki. **Dara Shukoh** had the Upanishads translated as **Sirr-i-Akbar**. **Urdu** was born in the camp and market from Khari Boli and Persian. **Mir and Ghalib** are its great poets.",
+    "**Regional languages** grew from about the tenth century, much through devotion. **Kannada**: Pampa and the vachanas. **Telugu**: Nannaya, and **Krishnadevaraya's** Amuktamalyada. **Malayalam**: Ezhuthachan. **Marathi**: **Jnaneshwar's** commentary on the Gita. **Bengali**: the Mangal poems. **Assamese**: Sankardev. **Awadhi**: Jayasi's **Padmavat** and **Tulsidas's Ramcharitmanas**. **Braj**: Surdas.",
+    "**Modern times.** Print and prose came with the nineteenth century. **Bankim Chandra** gave the novel and **Vande Mataram**, **Rabindranath Tagore** received the **Nobel Prize in 1913** for **Gitanjali**, **Premchand** wrote **Godan** on the peasant's debt, **Subramania Bharati** new Tamil verse. The **Progressive Writers' Association** met in **1936**. **Dalit literature**, from **Baburao Bagul** and **Namdeo Dhasal** to **Omprakash Valmiki's Joothan** and **Bama's Karukku**, forced the reader to look at what the classics had not mentioned.",
+    "**Classical languages.** There are now **eleven**: Tamil (2004), Sanskrit (2005), Kannada, Telugu, Malayalam, Odia, and since October **2024** **Marathi, Pali, Prakrit, Assamese and Bengali**.",
+    "**As a source of history** literature must be read with care. It was mostly written by men of the upper castes, for patrons, and dates are uncertain. Yet no inscription tells us how people joked, loved and lost at dice. For that we need **Shudraka's gamblers and the Therigatha's nuns**."
+   ],
+   "src": "Reference entries on the Vedas, Upanishads, Sangam literature, Silappatikaram, Arthashastra, Tamil and Sanskrit authors and the classical languages of India"
+  },
+  {
+   "h": "Bhakti and Sufi movements",
+   "q": "Assess the contribution of the Bhakti and Sufi movements to Indian society and culture.",
+   "paras": [
+    "**What bhakti is.** Bhakti means loving devotion to a personal God. It needs no sacrifice, no Sanskrit and no priest. The idea is old and found in the **Gita**. As a movement it began in the **Tamil** country from about the sixth century and travelled north over a thousand years.",
+    "**The South.** The **twelve Alvars** sang to Vishnu, the **sixty-three Nayanars** to Shiva. Among them were men of low birth and women: **Andal**, and **Karaikkal Ammaiyar**. They contested the influence of Buddhists and Jainas. Their songs, the **Divya Prabandham** and the **Tevaram**, are called a Tamil Veda.",
+    "**The philosophers** gave bhakti a system. **Shankara** taught **Advaita**: only Brahman is real. **Ramanuja** (eleventh to twelfth century) answered with **Vishishtadvaita**: souls and world are real as the body of God. **Madhva** taught **Dvaita**: God and soul are for ever two. **Nimbarka** and **Vallabha** gave other solutions.",
+    "**Karnataka.** **Basava** in the twelfth century, a minister at Kalyana, founded the community of the **Lingayats** or Virashaivas. In the **Anubhava Mantapa** men and women of all castes debated. **Akka Mahadevi** and **Allama Prabhu** wrote **vachanas** in plain Kannada. Work is worship, he taught. He rejected caste, pollution and temple ritual, and a marriage across castes is said to have led to a bloody end.",
+    "**Maharashtra.** The **Varkaris** walk to **Vithoba** at **Pandharpur**. **Jnaneshwar**, **Namdev** the tailor, **Janabai** the maid, **Chokhamela** the Mahar, who had to stay outside the temple, **Eknath**, and **Tukaram**, whose **abhangas** every villager knows. **Ramdas** is linked with Shivaji's time.",
+    "**The North** divided into two streams.",
+    "**Nirguna**: God has no form. **Kabir** the weaver mocked pandit and mullah alike. His verses are in the **Bijak**, the **Adi Granth** and other collections. **Ravidas** the leather worker sang of **Begumpura**, a city without sorrow, tax or rank. **Guru Nanak (1469 to 1539)** taught one God, honest work, sharing and equality. The common kitchen, **langar**, is his sermon in bread. His successors formed a new religion, and **Guru Arjan** compiled the Adi Granth in **1604**.",
+    "**Saguna**: God with form. **Tulsidas** told the story of Rama in Awadhi and accepted social order more than Kabir did. **Surdas** sang of the child Krishna. **Mirabai**, a Rajput princess, left palace and family honour for her Lord. **Chaitanya** (1486 to 1534) danced through Bengal and Odisha with **kirtan**. **Sankardev** brought a simple Vaishnavism to Assam. **Lal Ded** in Kashmir, in the fourteenth century, joined Shaiva thought to the speech of the people. **Narsinh Mehta** in Gujarat wrote **Vaishnava Jana To**, which Gandhi loved.",
+    "**Sufis** sought God by love, and gathered around a master, the **pir**, in a hospice, the **khanqah**. Their orders are **silsilas**. The **Chishti** order came with **Muinuddin Chishti** to **Ajmer**. **Qutbuddin Bakhtiyar Kaki**, **Baba Farid**, whose verses are in the Adi Granth, and **Nizamuddin Auliya** of Delhi kept away from the court, served the poor and loved music, **sama**. The **Suhrawardis** in Multan accepted office and wealth. The **Qadiris** influenced Dara Shukoh. The **Naqshbandis**, with **Shaikh Ahmad Sirhindi**, were stricter and opposed Akbar's experiments. Many took from yoga the control of breath.",
+    "**What they shared**: love above ritual, the teacher, the speech of the people, song, and doubt about birth and wealth. Neither copied the other. They drank from neighbouring wells.",
+    "**Achievements.** Regional languages became literatures. Music gained **bhajan, kirtan and qawwali**. Women and low castes found a voice. The shrine of the saint became a place where communities meet to this day. Rulers such as Akbar found in it a ground for **sulh-i-kul**, peace with all.",
+    "**Limits.** The saints made people equal **before God** and seldom in the village. Movements turned into sects and castes. Many saints accepted the lower place of women. **Ambedkar** remarked that the struggle of the saints had no effect on caste, since they did not say that all men are equal but that they are equal **in the eyes of God**.",
+    "**Today** Kabir is sung in concert halls, by Dalit groups in the villages of Malwa and at protests. A song that has served weavers, scholars and rebels for six hundred years has passed every test there is, **except that of being followed**."
+   ],
+   "src": "Reference entries on the Bhakti movement, Alvars, Nayanars, Basava, Kabir, Ravidas, Mirabai, Tulsidas, Chaitanya, Tukaram, Guru Nanak and Sufism in India"
+  }
+ ],
+ "updated": "2026-12-24"
+}

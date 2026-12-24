@@ -1,0 +1,231 @@
+{
+ "id": "geophysical-phenomena",
+ "topic": "a15",
+ "topics": [
+  "a15"
+ ],
+ "gs": "GS1",
+ "subject": "Physical geography",
+ "title": "Earthquakes, volcanoes, cyclones and changing features",
+ "summary": "Earthquakes and tsunamis, volcanoes, cyclones, floods and landslides, and changes in ice, water, flora and fauna.",
+ "intro": "The syllabus lists the violent events of nature and the slow changes in water, ice and life. Each chapter gives the cause, the map, India's position and the preparation.",
+ "sections": [
+  {
+   "h": "Events to quote",
+   "paras": [
+    "One example with a date makes an answer concrete."
+   ],
+   "table": {
+    "head": [
+     "Event",
+     "Date",
+     "Lesson"
+    ],
+    "rows": [
+     [
+      "Bhuj earthquake",
+      "26 January 2001",
+      "Peninsula is not safe; good rebuilding"
+     ],
+     [
+      "Indian Ocean tsunami",
+      "26 December 2004",
+      "Need for warning"
+     ],
+     [
+      "Odisha super cyclone",
+      "1999",
+      "About ten thousand dead"
+     ],
+     [
+      "Phailin",
+      "2013",
+      "Few dead after evacuation"
+     ],
+     [
+      "Kedarnath",
+      "June 2013",
+      "Lake burst and building in river beds"
+     ],
+     [
+      "Chamoli",
+      "7 February 2021",
+      "Rock and ice fall"
+     ],
+     [
+      "Wayanad",
+      "30 July 2024",
+      "Slopes of the Western Ghats"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Boundaries and events",
+   "paras": [
+    "Plate boundaries explain most of the map."
+   ],
+   "table": {
+    "head": [
+     "Boundary",
+     "Result",
+     "Example"
+    ],
+    "rows": [
+     [
+      "Divergent",
+      "Ridges, quiet volcanoes",
+      "Iceland"
+     ],
+     [
+      "Ocean under continent",
+      "Trench, volcanoes, strong shocks",
+      "Andes"
+     ],
+     [
+      "Continent against continent",
+      "High mountains, shocks, no volcanoes",
+      "Himalaya"
+     ],
+     [
+      "Transform",
+      "Shocks",
+      "San Andreas"
+     ]
+    ]
+   }
+  }
+ ],
+ "traps": [
+  "Magnitude measures energy, intensity measures effects.",
+  "One step of magnitude means about 32 times more energy.",
+  "The seismic map with Zone VI of November 2025 was reported withdrawn in March 2026.",
+  "A tsunami is not a tidal wave."
+ ],
+ "q": {
+  "text": "Disasters are natural in origin but social in their effects. Discuss with Indian examples.",
+  "marks": 15,
+  "frame": [
+   "Introduction: hazard, exposure, vulnerability.",
+   "Same hazard, different result: 1999 and 2013.",
+   "Social causes: buildings, river beds, poverty.",
+   "Measures: codes, warning, land use, community.",
+   "Conclusion: risk is a matter of choice."
+  ]
+ },
+ "sources": [
+  {
+   "t": "Wikipedia, Tropical cyclone",
+   "u": "https://en.wikipedia.org/wiki/Tropical_cyclone"
+  },
+  {
+   "t": "Wikipedia, 2004 Indian Ocean earthquake and tsunami",
+   "u": "https://en.wikipedia.org/wiki/2004_Indian_Ocean_earthquake_and_tsunami"
+  },
+  {
+   "t": "Wikipedia, Types of volcanic eruptions",
+   "u": "https://en.wikipedia.org/wiki/Types_of_volcanic_eruptions"
+  },
+  {
+   "t": "Wikipedia, Aral Sea",
+   "u": "https://en.wikipedia.org/wiki/Aral_Sea"
+  },
+  {
+   "t": "Wikipedia, Sea level rise",
+   "u": "https://en.wikipedia.org/wiki/Sea_level_rise"
+  }
+ ],
+ "concepts": [
+  {
+   "h": "Earthquakes and tsunamis",
+   "q": "Explain the causes and distribution of earthquakes and tsunamis. How vulnerable is India and how well is it prepared?",
+   "paras": [
+    "**What happens.** Plates push, rocks bend and store energy like a spring. When friction is overcome they snap along a **fault**. This is the theory of **elastic rebound** of **H.F. Reid**, drawn from the San Francisco earthquake of 1906. The point inside the earth is the **focus**, that above it on the surface the **epicentre**. Shallow shocks do most harm. Other causes are volcanoes, collapse of caves and mines, large **reservoirs** (**Koyna, 1967**) and the pumping of waste water.",
+    "**Waves.** **P waves** arrive first, pushing and pulling, through solid and liquid. **S waves** follow, shaking sideways, only through solids. **Surface waves**, Love and Rayleigh, are slowest and most destructive. Between about 103 and 142 degrees from the focus no direct P waves arrive. This is the **shadow zone**, which revealed the core.",
+    "**Measurement.** **Magnitude** is the energy released. The **Richter** scale of 1935 has been replaced by **moment magnitude**. One step means about **32 times** more energy, two steps a thousand times. **Intensity**, on the **Mercalli** scale from I to XII, is what people feel and what breaks, and differs from place to place.",
+    "**Where.** About **90 per cent** of earthquakes occur around the Pacific, in the **Ring of Fire**. The second belt runs from the Mediterranean through Iran and the **Himalaya** to Indonesia. The third follows the ocean ridges, with weaker shocks.",
+    "**India.** The Himalaya is a plate boundary with several **seismic gaps**, where strain has gathered for long without a great shock, above all in the **central** part. History knows **Shillong 1897**, **Kangra 1905**, **Bihar-Nepal 1934** and **Assam 1950**. The Peninsula is not immune: **Latur 1993**, **Jabalpur 1997** and **Bhuj on 26 January 2001**, of magnitude **7.6**, with about **20,000** dead.",
+    "**Zones.** The map in force has **four** zones, II to **V**. About **59 per cent** of the land is prone to shocks of some strength. Zone V includes the North-East, parts of Jammu and Kashmir, Himachal, Uttarakhand, north Bihar, **Kutch** and the Andamans. In November **2025** the Bureau of Indian Standards published a new map with a **Zone VI** along the whole Himalaya. It was reported **withdrawn** in **March 2026** after objections, and the older code of 2016 applies. Check this before the examination.",
+    "**Effects.** Collapse of buildings, fire, **landslides**, **liquefaction**, in which wet sand behaves like soup, as at Bhuj and in Bihar, broken dams, and tsunamis. It is well said that **earthquakes do not kill, buildings do**. An earthquake of the same size kills dozens in Japan and tens of thousands elsewhere.",
+    "**Tsunami** is Japanese for harbour wave. It arises when a large area of the sea floor is suddenly lifted or lowered, mostly by an undersea earthquake of about magnitude **7** or more in a **subduction** zone, and also by volcanoes (**Krakatoa 1883**), landslides or, rarely, meteorites. In the open ocean the wave is hardly a metre high, up to hundreds of kilometres long, and faster than **800 kilometres per hour**, like an aeroplane. In shallow water it slows down, shortens and **rises** to ten metres and more. This is **shoaling**. Often the sea first **draws back**. The first wave need not be the highest.",
+    "**26 December 2004.** An earthquake of magnitude about **9.1** off **Sumatra** sent waves around the Indian Ocean and killed about **227,000** people in fourteen countries, in India above all in **Tamil Nadu and the Andaman and Nicobar Islands**. There was no warning. Some island peoples, who knew by tradition what a falling sea means, went to high ground. Mangroves and shelter belts softened the blow in places.",
+    "**Preparation.** The **Indian Tsunami Early Warning Centre** at **INCOIS, Hyderabad**, works since **2007** with seismometers, pressure gauges on the sea floor and tide gauges. It can warn within minutes. Villages in Odisha have been recognised as **tsunami ready**. For earthquakes there is no **prediction** of day and hour, only probability. **Early warning** of some seconds is possible, since electric signals are faster than waves, and is being tried in Uttarakhand.",
+    "**What must be done.** Enforce the **building code**. Strengthen (**retrofit**) hospitals, schools and bridges. Map cities by soil, **microzonation**. Train masons. Use lessons of old building styles such as **Kath-Kuni** in Himachal, **Dhajji Dewari** in Kashmir and the round **Bhunga** of Kutch. Hold drills. Insure. **Gujarat** after 2001 rebuilt with the help of owners, passed the first State Act on disasters (**2003**) and became a model.",
+    "**A sober look.** Most buildings in the northern towns were made without an engineer. In a great Himalayan earthquake at night the number of dead could be terrible.",
+    "The earth will move again. We do not know when. We know quite well **where**, and we know which walls will fall. **To know and not to act is no natural disaster.**"
+   ],
+   "src": "Reference entries on earthquakes, seismic waves, moment magnitude, the 2001 Gujarat earthquake, the 2004 tsunami and the earthquake zones of India; reports of March 2026 on the BIS map"
+  },
+  {
+   "h": "Volcanoes",
+   "q": "Explain the causes, types and distribution of volcanoes and their effects.",
+   "paras": [
+    "A volcano is an opening through which **magma**, gas and ash reach the surface. Magma that has come out is called **lava**.",
+    "**Why does rock melt?** Not only by heat. At **ridges** pressure falls and hot rock melts. Over **sinking plates** water from the slab lowers the melting point. Over **hot spots** a column of hot rock rises.",
+    "**Two kinds of lava.** **Basic**, or basaltic, lava has little silica. It is hot and thin, flows far and lets gas escape quietly. **Acid** lava is rich in silica, thick and sticky, holds back the gas and **explodes**.",
+    "**Products.** Gases, mostly **steam**, with carbon dioxide and sulphur dioxide. Solid pieces, **pyroclasts**: ash, lapilli, bombs. **Pyroclastic flows** are glowing clouds that rush down at hundreds of kilometres an hour and leave no time to flee. **Lahars** are mud flows of ash and water. That of **Nevado del Ruiz** in Colombia buried Armero in **1985** with more than twenty thousand people.",
+    "**Types by form.** **Shield**: broad and flat, basalt, as **Mauna Loa** in Hawaii. **Composite** or stratovolcano: steep, layers of ash and lava, as **Fuji, Vesuvius, Mayon**. **Cinder cone**: small and steep, as **Parícutin** in Mexico, which began in a farmer's field in **1943**. **Caldera**: a huge basin after collapse, as **Toba** in Sumatra and Yellowstone. **Flood basalt**: lava from long cracks, as the **Deccan Traps** and the Columbia Plateau.",
+    "**Types by eruption**, from quiet to violent: **Hawaiian, Strombolian, Vulcanian, Peléan, Plinian**. The strength is measured by the **Volcanic Explosivity Index** from 0 to 8.",
+    "**By activity**: active, dormant, extinct. The word dormant has cost lives, for example at Vesuvius in the year 79.",
+    "**Forms inside the earth**: **batholith**, a large mass that often forms the core of mountains, **laccolith**, a dome, **sill**, a horizontal sheet, and **dyke**, a vertical wall. **Related**: hot springs, **geysers** (Old Faithful, Iceland), **fumaroles**.",
+    "**Distribution.** About two thirds of the active ones on land stand in the **Ring of Fire**: Andes, Cascades, Alaska, Japan, Philippines, Indonesia, New Zealand. Others lie in the Mediterranean (**Etna, Stromboli**), along the **Mid-Atlantic Ridge** (Iceland), in the **East African Rift** (**Kilimanjaro**) and over hot spots. The Himalaya has none, since there two continents collide and no ocean plate sinks into the melting depth. Most eruptions of all happen unseen on the ocean floor.",
+    "**India.** **Barren Island** in the Andaman Sea is the only confirmed **active** volcano of South Asia. It awoke in **1991** after about a century and a half and has erupted several times since. **Narcondam** is considered dormant. The **Deccan Traps** once covered more than half a million square kilometres and still are up to two kilometres thick. Their gases came at the time when the **dinosaurs** died, though a great meteorite is held to be the main cause. **Mud volcanoes** are found in the Andamans.",
+    "**Harmful effects.** Lives, fields, houses. **Ash** stops aeroplanes, as **Eyjafjallajökull** in Iceland did in **2010**. In November **2025** ash from **Hayli Gubbi** in Ethiopia drifted as far as north India and disturbed flights. **Climate**: sulphur in the stratosphere reflects sunlight. **Pinatubo** (**1991**) cooled the earth by about half a degree for a year or two. After **Tambora** (**1815**) Europe had a year without a summer and a famine.",
+    "**Useful effects.** Fertile soil: **Java** and the black soil of the Deccan. **Minerals** and building stone, sulphur, diamonds from volcanic pipes. **Geothermal** energy in Iceland, the Philippines, Kenya. In India **Puga** in Ladakh and Manikaran are being explored. New land, tourism. In the beginning volcanoes gave the earth much of its **air and water**.",
+    "**Forecast.** Unlike earthquakes volcanoes give signs: small shocks, swelling ground, changes of gas and temperature. Satellites help. The evacuation before Pinatubo saved tens of thousands. Many dangerous volcanoes in poor countries have few instruments or none.",
+    "**Risk** grows because people live there. The slopes are green, and the last eruption was in grandfather's time. **Naples** has some three million people near Vesuvius and the Phlegraean Fields.",
+    "A volcano is patient. It feeds a hundred generations, and it **sends the bill to one**."
+   ],
+   "src": "Reference entries on volcanoes, types of volcanic eruptions, the Ring of Fire, Barren Island and the Deccan Traps"
+  },
+  {
+   "h": "Cyclones, storms, floods and landslides",
+   "q": "Explain the formation of tropical cyclones and why the Bay of Bengal has more of them. Discuss other weather disasters in India.",
+   "paras": [
+    "**Tropical cyclones** are great wheels of wind and rain around a warm centre of low pressure. They are called **cyclones** in the Indian Ocean, **typhoons** in the western Pacific, **hurricanes** in the Atlantic and willy-willies in Australia.",
+    "**Conditions.** Sea surface of about **27 °C** or more to some depth. Enough **Coriolis** force, so not within five degrees of the Equator. A small low already present. Damp air to great height. Little change of wind with height, that is low **wind shear**. Outflow above.",
+    "**How it works.** Warm damp air rises, vapour condenses and gives off **latent heat**. The air becomes lighter, pressure falls, more air rushes in and is turned into a spiral. The sea is the fuel. In the middle is the calm **eye**, where air sinks, 20 to 50 km wide. Around it the **eye wall** has the strongest winds and rain. Over land or cold water the engine dies.",
+    "**Three weapons**: wind, rain and **storm surge**. The last is water pushed upon the coast and kills most.",
+    "**Classes of the IMD** by wind speed: depression, deep depression, **cyclonic storm** (from 62 km per hour), severe, very severe, extremely severe, and **super cyclonic storm** (above 221). Names come in turn from a list of **thirteen** countries.",
+    "**Why more in the Bay of Bengal?** It is warmer and is fed by rivers with fresh light water, which keeps the heat at the surface. Remains of Pacific typhoons enter it. The Arabian Sea is cooler and saltier and has stronger shear. The usual proportion is about **four to one**. The Arabian Sea is now warming quickly, and strong storms such as **Tauktae (2021)** and **Biparjoy (2023)** have become more frequent. Seasons are April to June and October to December.",
+    "**The great lesson.** The cyclone of **1970** killed some three lakh people in what is now Bangladesh. The super cyclone of **1999** killed about ten thousand in **Odisha**. In **2013** **Phailin**, nearly as strong, killed a few dozen, since more than half a million people, by some counts a million, had been moved. Forecasts, shelters, telephones, and village volunteers made the difference. Odisha works for **zero casualties**.",
+    "**Temperate cyclones** are larger and slower, are formed at fronts and occur also in winter. **Tornadoes** are small and extremely violent funnels, most frequent in the American plains. **Thunderstorms and lightning** kill between two and three thousand people a year in India, more than cyclones do. The **Damini** application warns.",
+    "**Cloudburst**: about **100 millimetres of rain in an hour** over a small area, mostly in hills. **Leh** was struck in **2010**, **Dharali** in Uttarkashi in August **2025**, where the exact cause was disputed.",
+    "**Floods.** Twelve per cent of the land, some **four crore hectares**, is prone to them, above all the plains of **Brahmaputra and Ganga**. The **Kosi**, sorrow of Bihar, moved more than a hundred kilometres west in about two centuries. In **2008** it broke its embankment and took an old bed. **Causes**: heavy monsoon, silt, removed forests, embankments that hold water in, encroached floodplains, badly timed dams (**Kerala 2018**). **Flash floods** and **urban floods** increase.",
+    "**Himalayan disasters.** In June **2013** early monsoon rain and the burst of the lake **Chorabari** above **Kedarnath** killed more than five thousand. On **7 February 2021** a mass of rock and ice fell in **Chamoli** and destroyed two power projects. In October **2023** a glacial lake in **Sikkim** (South Lhonak) burst and swept away a dam. **Glacial lake outburst floods** become more likely as ice retreats.",
+    "**Landslides** need a slope, weak rock, water and a trigger. The Himalaya, the **Western Ghats** and the Nilgiris are most in danger. On **30 July 2024** slopes above **Mundakkai and Chooralmala** in **Wayanad** came down at night and killed over **250**, some counts say more than 400. The **Gadgil** panel had asked in **2011** for restraint in such areas.",
+    "**Heat waves.** The IMD declares one when the plains reach **40 °C** and the temperature is **4.5 degrees** or more above normal, or at **45** in any case. **Humidity** makes it deadly. **Ahmedabad** introduced the first **Heat Action Plan** of South Asia in **2013**.",
+    "**Drought** comes more slowly. It is **meteorological**, **hydrological**, **agricultural** or socio-economic. About a third of the country is prone to it.",
+    "**Management.** The Act of **2005** and the NDMA, the plan of 2016, the **Sendai Framework (2015 to 2030)**, the **Coalition for Disaster Resilient Infrastructure** founded by India in 2019. See the note on disaster management.",
+    "**Common principle.** Risk is **hazard multiplied by exposure and vulnerability**. We cannot forbid the first. The second we decide by building in river beds. The third we decide by leaving people poor. The storm of 1999 and that of 2013 were almost equal. **The society they met was not.**"
+   ],
+   "src": "Reference entries on tropical cyclones, cloudbursts, heat waves, landslides, the 2013 and 2021 Uttarakhand floods and the Wayanad landslides of 2024"
+  },
+  {
+   "h": "Changes in critical features: water bodies, ice caps, flora and fauna",
+   "q": "Discuss the changes in critical geographical features such as water bodies and ice caps and in flora and fauna, and their effects.",
+   "paras": [
+    "The syllabus asks for geographical features and their **location**, for **changes** in them, and for the **effects**. The changes of the last century are faster than most in the earth's history, and the main actor is known.",
+    "**Ice.**",
+    "**Arctic**: sea ice has lost some **twelve per cent of its September area each decade** since satellites began in 1979, and in volume much more. White ice throws sunlight back, dark water takes it in. This **albedo feedback** makes the Arctic warm about four times as fast as the world. Results: polar bears and seals lose their ground, coasts erode, **permafrost** thaws and gives off **methane**, and new sea routes such as the **Northern Sea Route** and new quarrels open. India has a station, **Himadri**, at Svalbard and an Arctic policy (**2022**).",
+    "**Greenland** and **Antarctica** hold ice for more than **sixty metres** of sea level. Both lose mass. The **Thwaites** glacier in West Antarctica worries scientists most. India's stations there are **Maitri and Bharati**.",
+    "**Himalaya**, the third pole, feeds ten great rivers. **Gangotri** has been shrinking for more than a century, by over **a kilometre** in the sixty years before 1996. A few glaciers in the **Karakoram** have been stable. Rivers may swell until about the middle of the century and then have less in the dry season. New lakes behind loose moraines threaten the valleys.",
+    "**Sea level** rose by **15 to 25 centimetres** between 1901 and 2018. The speed has more than doubled since the 1990s, to over **four millimetres a year**. Half comes from the **expansion** of warm water. By 2100 half a metre is likely and a metre possible. **Maldives, Tuvalu**, Bangladesh, **Mumbai, Kolkata** and Kochi are at risk. In the **Sundarbans** islands such as **Lohachara** have gone under. Salt enters fields and wells.",
+    "**Lakes and rivers.**",
+    "**Aral Sea**, between Kazakhstan and Uzbekistan, once the **fourth largest lake** of the world. From the 1960s its two rivers were led to cotton fields. About a tenth remained. Fishing died, ships lie in the desert, and salt storms carry poison. A dam has saved the small **northern** part, a sign that repair is possible.",
+    "**Lake Chad** has lost most of its surface since the 1960s, with some recovery. Herdsmen and farmers fight there. The **Dead Sea** falls by about a metre a year. The **Caspian** is falling. **Lake Urmia** in Iran has almost dried up.",
+    "**India**: **Wular** in Kashmir and **Loktak** in Manipur, with its floating **phumdis**, are shrinking and choked. **Bengaluru** has lost most of its tanks, and **Bellandur** lake has burned. **Chilika** was healed by a new mouth to the sea in **2000**. There are nearly **a hundred Ramsar sites**. **East Kolkata** cleans the city's sewage by fishponds. Many small rivers no longer reach the next one.",
+    "**Oceans** become warmer, more **acid**, by about 0.1 pH unit since industry began, and poorer in oxygen. **Dead zones** lie before river mouths. **Coral** bleaches.",
+    "**Land.** **Desertification** is loss of fertility in dry lands, by overgrazing, felling and salt, and not simply the march of dunes. By the satellite atlas of ISRO nearly **30 per cent** of India's area is degraded, most of it in Rajasthan, Gujarat, Maharashtra and Ladakh. India promised to restore **26 million hectares by 2030**. Africa plants a **Great Green Wall** across the Sahel.",
+    "**Flora.** The world lost some ten million hectares of forest a year in the last decade, mostly in the **Amazon**, Congo and Indonesia, for cattle, soya and palm oil. If too much of the Amazon falls, the rest may turn to grassland. Trees move **uphill**: **apple** orchards in Himachal have climbed several hundred metres, and **rhododendrons** flower earlier. **Invasive** plants such as **Lantana, Prosopis juliflora** and water hyacinth spread. **Mangroves** have been cut for shrimp and hotels. India has nearly **5,000 square kilometres** and plants more under **MISHTI (2023)**.",
+    "**Fauna.** A UN report of **2019** warned that about **a million** species are threatened. Vultures in India fell by more than nine tenths because of the cattle medicine **diclofenac**, and rabies and rotting carcasses followed. The **Great Indian Bustard** has perhaps 150 left. Insects, frogs and bees decline. Animals change their range, and **conflict** with people grows, with elephants and leopards above all. Some come back: **tigers** were **3,682** in the count of 2022, the **one-horned rhino** is over four thousand worldwide, and **cheetahs** were brought from Africa in **2022**.",
+    "**Effects on people.** Water and food, fishery, health, **migration**, conflict and lost culture, as when a sacred spring dries.",
+    "**Causes** are climate change, land use, pollution, overuse and invasive species, with consumption behind them all.",
+    "**Responses.** Paris Agreement, the **Kunming-Montreal** framework (**2022**) with 30 per cent protected by 2030, the Convention against desertification, **Mission LiFE**, **Namami Gange**, Amrit Sarovar, rights of forest communities, and pricing of damage.",
+    "**Tipping points** are the reason for haste. Ice, coral and forest do not change evenly. They bend for a long time, **and then they break**. The North Aral and Chilika teach the other half of the lesson. Where people stop the harm **in time**, nature is a generous patient."
+   ],
+   "src": "Reference entries on the retreat of glaciers, Arctic sea ice, sea level rise, the Aral Sea, desertification, coral bleaching and mangroves"
+  }
+ ],
+ "updated": "2026-12-24"
+}

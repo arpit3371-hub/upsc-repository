@@ -1,5 +1,25 @@
 [
  {
+  "id": "art-and-culture",
+  "topic": "a01",
+  "topics": [
+   "a01"
+  ],
+  "gs": "GS1",
+  "subject": "Art and culture",
+  "title": "Indian art and culture",
+  "summary": "Architecture, temples, Indo-Islamic buildings, painting, dance, music, literature, Bhakti and Sufi.",
+  "concepts": [
+   "Architecture and sculpture from Harappa to the Guptas",
+   "Temple architecture: Nagara, Dravida and Vesara",
+   "Indo-Islamic and colonial architecture",
+   "Painting: walls, miniatures and folk traditions",
+   "Classical and folk dance, music and theatre",
+   "Literature from the Vedas to modern times",
+   "Bhakti and Sufi movements"
+  ]
+ },
+ {
   "id": "modern-history-1757-1885",
   "topic": "a02",
   "gs": "GS1",
@@ -65,12 +85,95 @@
   ]
  },
  {
+  "id": "indian-society",
+  "topic": "a06",
+  "topics": [
+   "a06",
+   "a07",
+   "a08",
+   "a09",
+   "a10"
+  ],
+  "gs": "GS1",
+  "subject": "Indian society",
+  "title": "Indian society: features, women, population, poverty, cities",
+  "summary": "Salient features, diversity, women, population, poverty and urbanisation in six detailed chapters.",
+  "concepts": [
+   "Salient features of Indian society",
+   "Diversity of India and unity in diversity",
+   "Role of women and women's organisations",
+   "Population and associated issues",
+   "Poverty and developmental issues",
+   "Urbanisation, its problems and remedies"
+  ]
+ },
+ {
+  "id": "globalisation-social-issues",
+  "topic": "a11",
+  "topics": [
+   "a11",
+   "a12"
+  ],
+  "gs": "GS1",
+  "subject": "Indian society",
+  "title": "Globalisation, empowerment, communalism, regionalism, secularism",
+  "summary": "Effects of globalisation and the four social issues of the syllabus in five detailed chapters.",
+  "concepts": [
+   "Effects of globalisation on Indian society",
+   "Social empowerment of weaker sections",
+   "Communalism",
+   "Regionalism",
+   "Secularism in Indian society"
+  ]
+ },
+ {
   "id": "plates-and-monsoon",
   "topic": "a13",
   "gs": "GS1",
   "subject": "Physical geography",
-  "title": "Plate tectonics and the Indian monsoon",
-  "summary": "Two ideas that explain most of India's relief, earthquakes, rainfall and farming."
+  "title": "Physical geography of the world and the Indian monsoon",
+  "summary": "Earth's interior, plate tectonics, landforms, atmosphere, monsoon and oceans in five detailed chapters.",
+  "concepts": [
+   "The earth's interior and plate tectonics",
+   "Landforms and geomorphic processes",
+   "Atmosphere, winds and climates of the world",
+   "The Indian monsoon and climate of India",
+   "Oceans: relief, currents, tides and corals"
+  ]
+ },
+ {
+  "id": "resources-and-industry",
+  "topic": "a14",
+  "topics": [
+   "a14"
+  ],
+  "gs": "GS1",
+  "subject": "Resources and industry",
+  "title": "Resources and location of industries",
+  "summary": "World minerals and energy, natural resources of India, factors and theory of location, and sectors.",
+  "concepts": [
+   "Mineral and energy resources of the world",
+   "Natural resources of India: minerals, energy, water, soil and forest",
+   "Factors of industrial location",
+   "Location of industries in the world and India: primary, secondary and tertiary"
+  ]
+ },
+ {
+  "id": "geophysical-phenomena",
+  "topic": "a15",
+  "topics": [
+   "a15"
+  ],
+  "gs": "GS1",
+  "subject": "Physical geography",
+  "title": "Earthquakes, volcanoes, cyclones and changing features",
+  "summary": "Earthquakes and tsunamis, volcanoes, cyclones, floods and landslides, and changes in ice, water, flora and fauna.",
+  "concepts": [
+   "Earthquakes and tsunamis",
+   "Volcanoes",
+   "Cyclones, storms, floods and landslides",
+   "Changes in critical features: water bodies, ice caps, flora and fauna"
+  ]
  },
  {
   "id": "polity-background",

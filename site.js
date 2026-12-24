@@ -141,13 +141,13 @@ const SN={GS1:'History, society, geography',GS2:'Polity, governance, world',GS3:
 const ncard=(n,q)=>`<a class="stn" href="#s-${E(n.id)}">${q===1?'':`<small>${E(n.subject)}</small>`}<b>${E(n.title)}</b><span>${E(n.summary)}</span>${n.concepts?`<em>${n.concepts.length} section${n.concepts.length==1?'':'s'} in detail</em>`:''}</a>`;
 // One syllabus line, with a link to every note written on it
 const sline=(i,ns)=>i.h?`<li class="sh"><h4>${E(i.h)}</h4></li>`:`<li>${E(i.t)}${ns.map(n=>` <a href="#s-${E(n.id)}">Read note: ${E(n.title)}</a>`).join('')}</li>`;
-const sblock=(p,open)=>`<details class="syb" ${open?'open':''}><summary>Full syllabus: ${E(p.title)}</summary>${p.sub?`<p><strong>${E(p.sub)}</strong></p>`:''}${p.lead?`<p>${E(p.lead)}</p>`:''}<ul>${p.items.map(i=>sline(i,stat.filter(n=>!n.opt&&i.topics.includes(n.topic)))).join('')}</ul></details>`;
+const sblock=(p,open)=>`<details class="syb" ${open?'open':''}><summary>Full syllabus: ${E(p.title)}</summary>${p.sub?`<p><strong>${E(p.sub)}</strong></p>`:''}${p.lead?`<p>${E(p.lead)}</p>`:''}<ul>${p.items.map(i=>sline(i,stat.filter(n=>!n.opt&&i.topics.some(x=>(n.topics||[n.topic]).includes(x))))).join('')}</ul></details>`;
 const UPSC='https://www.upsc.gov.in/uploads/2026/05/Civil-Services-Preliminary-Examination-2026-Notice-E.pdf';
 const usrc=`<p class="usrc">Syllabus from the <a href="${UPSC}" target="_blank" rel="noopener">UPSC notice for the Civil Services Examination, 2026</a>.</p>`;
 function staticView(){
   const q=$('q-static').value.trim(),all=stat.filter(n=>!n.opt);
   $('stp').innerHTML=[['','All papers'],...gsy.map(p=>[p.id,p.id])].map(([k,t])=>`<button data-sp="${E(k)}" aria-pressed="${sp===k}">${E(t)}</button>`).join('');
-  const inp=(n,p)=>n.gs==p.id||(p.id=='Prelims'&&sp=='Prelims'&&p.items.some(i=>i.topics.includes(n.topic)));
+  const inp=(n,p)=>n.gs==p.id||(p.id=='Prelims'&&sp=='Prelims'&&p.items.some(i=>i.topics.some(x=>(n.topics||[n.topic]).includes(x))));
   const rows=gsy.filter(p=>!sp||p.id==sp).map(p=>{
     const a=all.filter(n=>inp(n,p)&&(!q||has([n,syl.find(t=>t.id==n.topic)?.name],q)));
     const f=x=>q?{...x,items:x.items.filter(i=>has(i.t,q))}:x,sb=[p,p.more].filter(Boolean).map(f).filter(x=>x.items.length);
@@ -173,7 +173,7 @@ const rich=t=>E(t).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>');
 const stTable=t=>`<div class="scroll"><table class="stt"><thead><tr>${t.head.map(h=>`<th scope="col">${E(h)}</th>`).join('')}</tr></thead><tbody>${t.rows.map(r=>`<tr>${r.map((c,i)=>i?`<td data-h="${E(t.head[i])}">${E(c)}</td>`:`<th scope="row">${E(c)}</th>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 function noteBody(x){
   if(!x.sections)return'<h1>This note did not load</h1><p>Check your connection and reload the page. <a href="#static">Go to all static notes</a></p>';
-  const vs=bank.filter(b=>(b.topics||[]).includes(x.topic)),nx=stat.filter(n=>n.gs==x.gs&&n.opt==x.opt&&n.id!=x.id).sort((a,b)=>(b.subject==x.subject)-(a.subject==x.subject)).slice(0,3),t=x.opt?opd[x.opt]?.papers.flatMap(p=>p.items).find(i=>i.id==x.topic):syl.find(s=>s.id==x.topic),on=x.opt?ON(x.opt):'',lab=x.opt?on+' '+x.gs:x.gs,tl=x.opt&&x.topics?opd[x.opt]?.papers.flatMap(p=>p.items).filter(i=>x.topics.includes(i.id)).map(i=>i.t):null;
+  const vs=bank.filter(b=>(b.topics||[]).some(q=>(x.topics||[x.topic]).includes(q))),nx=stat.filter(n=>n.gs==x.gs&&n.opt==x.opt&&n.id!=x.id).sort((a,b)=>(b.subject==x.subject)-(a.subject==x.subject)).slice(0,3),t=x.opt?opd[x.opt]?.papers.flatMap(p=>p.items).find(i=>i.id==x.topic):syl.find(s=>s.id==x.topic),on=x.opt?ON(x.opt):'',lab=x.opt?on+' '+x.gs:x.gs,tl=x.opt&&x.topics?opd[x.opt]?.papers.flatMap(p=>p.items).filter(i=>x.topics.includes(i.id)).map(i=>i.t):x.topics?.length>1?[syl.filter(s=>x.topics.includes(s.id)).map(s=>s.name).join(', ')]:null;
   return`<a class="back" href="#${x.opt?'optional-'+x.opt:'static'}">${x.opt?'All '+on+' notes':'All static notes'}</a><div class="m"><b>${E(lab)}</b><span>${E(x.subject)}</span></div><h1>${E(x.title)}</h1><p class="lead">${E(x.intro)}</p>${tl?.length?`<p><strong>Syllabus:</strong> ${E(tl.map(q=>q.replace(/^\([a-z]\) /,'')).join(' '))}</p>`:t?`<p><strong>Syllabus:</strong> ${E(t.name||t.t.replace(/^\d+\. /,''))}</p>`:''}<div class="row">${save('s-'+x.id)}<button class="quiet" data-copy="s-${E(x.id)}">Copy as notes</button></div>
   ${x.concepts?`<div class="cxn" role="group" aria-label="Contents"><strong>In this chapter</strong><div>${x.concepts.map((c,i)=>`<button data-cx="${i}">${E(c.h)}</button>`).join('')}</div></div>`:''}
   ${!x.concepts&&x.sections.length>6?`<div class="cxn" role="group" aria-label="Contents"><strong>Jump to a part of this note</strong><div>${x.sections.map((c,i)=>`<button data-sec="${i}">${E(c.h)}</button>`).join('')}</div></div>`:''}

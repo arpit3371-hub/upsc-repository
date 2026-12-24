@@ -3,8 +3,8 @@
  "topic": "a13",
  "gs": "GS1",
  "subject": "Physical geography",
- "title": "Plate tectonics and the Indian monsoon",
- "summary": "Two ideas that explain most of India's relief, earthquakes, rainfall and farming.",
+ "title": "Physical geography of the world and the Indian monsoon",
+ "summary": "Earth's interior, plate tectonics, landforms, atmosphere, monsoon and oceans in five detailed chapters.",
  "intro": "The movement of plates built India's mountains and still causes its earthquakes. The monsoon, partly shaped by those mountains, decides its rivers, crops and droughts. Learn the two together.",
  "sections": [
   {
@@ -96,7 +96,136 @@
   {
    "t": "India Meteorological Department, monsoon reports",
    "u": "https://mausam.imd.gov.in/"
+  },
+  {
+   "t": "Wikipedia, Plate tectonics",
+   "u": "https://en.wikipedia.org/wiki/Plate_tectonics"
+  },
+  {
+   "t": "Wikipedia, Monsoon of South Asia",
+   "u": "https://en.wikipedia.org/wiki/Monsoon_of_South_Asia"
+  },
+  {
+   "t": "Wikipedia, Thermohaline circulation",
+   "u": "https://en.wikipedia.org/wiki/Thermohaline_circulation"
   }
  ],
- "updated": "2026-12-23"
+ "updated": "2026-12-24",
+ "concepts": [
+  {
+   "h": "The earth's interior and plate tectonics",
+   "q": "Describe the structure of the earth and explain how plate tectonics accounts for the major features of its surface.",
+   "paras": [
+    "**How do we know the interior?** The deepest hole reaches about twelve kilometres, and the radius is **6,371**. Our knowledge comes mostly from **earthquake waves**. **P waves** pass through solid and liquid. **S waves** pass only through solids. Since they do not arrive on the far side of the earth, there must be a **liquid outer core**. Other hints are volcanoes, meteorites, density, gravity and the magnetic field.",
+    "**Layers by composition.**",
+    "**Crust**: thin and brittle. Under continents it is **30 to 50 km** thick, and more below the Himalaya. It is made mainly of granite-like rock rich in silica and aluminium. Under oceans it is about 5 to 10 km thick, of heavier **basalt**, and young. The boundary below is the **Mohorovičić discontinuity**, or **Moho**.",
+    "**Mantle**: to a depth of about **2,890 km**, more than four fifths of the volume, of iron and magnesium silicates.",
+    "**Core**: mostly **iron and nickel**. The outer core is liquid and its motion creates the magnetic field. The inner core, below about **5,150 km**, is solid, because of the pressure.",
+    "**Layers by behaviour.** The **lithosphere**, crust and uppermost mantle, is rigid and about 100 km thick. Below it the **asthenosphere** is hot and weak and can creep.",
+    "**Isostasy** means balance. Light crust floats on heavier mantle, as ice in water. Mountains have deep **roots**. When ice melts, land rises, as Scandinavia does today.",
+    "**Continental drift.** **Alfred Wegener**, in **1912**, held that all land had once formed **Pangaea**, surrounded by the ocean **Panthalassa**. It broke into **Laurasia** in the north and **Gondwanaland** in the south. His evidence was good: the fit of **Brazil and Africa**, the same rocks on both sides, fossils of **Mesosaurus** and the fern **Glossopteris** in southern lands, and signs of ice in what is now hot India. His forces, tides and flight from the poles, were far too weak. Geologists laughed.",
+    "**Sea-floor spreading.** After the war oceans were mapped. **Harry Hess** suggested in the early 1960s that magma rises at **mid-ocean ridges**, makes new crust and pushes the old aside. Proof came from **magnetic stripes** that are the same on both sides, from the age of the floor, which is youngest at the ridge and nowhere much above **200 million years**, and from the thin sediments. Old crust sinks in trenches.",
+    "**Plate tectonics (about 1967)** united the ideas. The lithosphere is broken into **seven large plates**, Pacific, North American, South American, Eurasian, African, Indo-Australian and Antarctic, and several smaller ones, among them Nazca, Cocos, Philippine, Arabian and Caribbean. They move a few centimetres a year, as fast as fingernails grow. The motor is heat: **convection** in the mantle, **ridge push** and above all **slab pull**, the weight of the sinking plate.",
+    "**Three kinds of boundary.**",
+    "**Divergent**: plates part. Examples are the **Mid-Atlantic Ridge**, which rises above the sea in **Iceland**, and the **East African Rift**, where a new ocean may begin.",
+    "**Convergent**: plates meet. **Ocean under continent**: a trench and a chain of volcanoes, as in the **Andes**. **Ocean under ocean**: trench and **island arc**, as in Japan and the **Mariana Trench**. **Continent against continent**: neither sinks easily, and rocks are folded high, as in the **Himalaya**.",
+    "**Transform**: plates slide past each other. Crust is neither made nor lost, and earthquakes are strong. The **San Andreas Fault** in California is the best-known case.",
+    "**Hot spots** lie within plates. **Hawaii** was built as the plate moved over a rising column.",
+    "**India's journey.** India was part of Gondwanaland, separated from Madagascar and moved north quickly. On the way it passed over a hot spot, and lava built the **Deccan Traps** about **66 million years** ago. It met Asia around **50 million** years ago. The bed of the **Tethys Sea** was squeezed into the three ranges: the Greater Himalaya, the Lesser and the **Shiwaliks**. The hollow in front was filled by rivers and became the **Ganga plain**. The push continues at some **five centimetres** a year, less where part of it is absorbed. The mountains still rise, and the ground still shakes.",
+    "**What the theory explains**: the pattern of earthquakes and volcanoes, of mountains and trenches, the place of ores and oil, the kinship of animals on distant shores, and changes of climate over ages.",
+    "**Open questions** remain on the start of plate motion and on earthquakes far from boundaries, such as **Latur in 1993**. A theory that was mocked in 1912 became the frame of the whole science by 1970. It shows that good **evidence** may have to wait for its **explanation**."
+   ],
+   "src": "Reference entries on the internal structure of the Earth, continental drift, seafloor spreading and plate tectonics"
+  },
+  {
+   "h": "Landforms and geomorphic processes",
+   "q": "Explain the landforms made by rivers, glaciers, wind, waves and underground water.",
+   "paras": [
+    "The face of the earth is a truce between two forces. **Endogenic** forces from inside lift and fold. **Exogenic** forces, driven by the sun and gravity, wear down and fill up. The second work is called **gradation**.",
+    "**Weathering** breaks rock in its place. **Physical**: frost in cracks, heat and cold, release of pressure, salt. **Chemical**: solution, **carbonation** of limestone, oxidation, which makes the red of tropical soils, hydration. **Biological**: roots, burrows, humans. It is quickest where it is warm and wet, and prepares **soil**.",
+    "**Mass movement** is transport by gravity alone: slow **creep**, mudflow, **landslide**, rockfall.",
+    "**Running water** is the strongest sculptor.",
+    "**Upper course**: steep slope, cutting downward. **V-shaped valleys, gorges** (Indus at Gilgit), **canyons**, **rapids and waterfalls** (**Jog**), potholes, river capture.",
+    "**Middle course**: cutting sideways. **Alluvial fans** where the river leaves the hills, **meanders**, **river cliffs**, terraces, floodplains.",
+    "**Lower course**: slow flow, deposition. **Natural levees**, **ox-bow lakes**, braided channels, and at the mouth a **delta** if the river brings more than waves can remove. Deltas may be **arcuate** (Nile), **bird's foot** (Mississippi) or **estuarine**. **Narmada and Tapi** reach the sea through estuaries, since they flow through rift valleys with hard rock and a short plain.",
+    "**Theory.** **W.M. Davis** described a **cycle of erosion** with youth, maturity and old age, ending in a nearly flat **peneplain** with single hills called **monadnocks**. **Walther Penck** objected that uplift and erosion go on together. **L.C. King** saw slopes retreat in parallel in dry lands and leave **pediplains** with **inselbergs**.",
+    "**Glaciers** pluck and grind. **Erosion**: **cirque**, the armchair hollow, **arête**, the sharp ridge, **horn**, such as the Matterhorn, **U-shaped valley**, **hanging valley** with a waterfall, **fjord**, a drowned glacial valley as in Norway. **Deposition**: **moraines**, lateral, medial, terminal and ground, **drumlins** like half eggs, **eskers**, winding ridges, and outwash plains. The **Karewas** of Kashmir, lake deposits, grow saffron.",
+    "**Wind** works in deserts by **deflation** and **abrasion**. **Erosion**: **mushroom rocks**, **yardangs**, deflation hollows, **zeugen**. **Deposition**: **barchans**, crescent dunes with horns pointing down the wind, long **seif** dunes, and **loess**, fine dust that made the fertile plateau of northern China. **Water** makes **wadis**, **bajadas** and **playas** even in deserts, by rare and violent rain. **Sambhar** is a salt lake of this kind.",
+    "**Waves** carve **cliffs** and platforms, **caves, arches and stacks**, and build **beaches, bars, spits** and **lagoons**. **Chilika** and **Pulicat** are lagoons behind bars. Kerala's **kayals** are backwaters. India's **west** coast is mostly narrow and in parts sunken, good for natural harbours such as Mumbai and Marmagao. The **east** coast is broad and rising, with the deltas of Mahanadi, Godavari, Krishna and Kaveri, and harbours there need dredging.",
+    "**Underground water** dissolves limestone and makes **karst**, named after a region on the Adriatic. **Sinkholes**, **dolines**, **uvalas** and **poljes** on the surface, **caves** with **stalactites** hanging down and **stalagmites** growing up, joined as **pillars**. In India we find it at **Borra** (Andhra Pradesh), **Meghalaya** and Kutumsar.",
+    "**Human beings** have become a geomorphic force. Mines, dams, roads and cities move more earth than all rivers. Dams keep back silt, and **deltas sink**. Sand mining deepens river beds and brings down bridges. Beaches vanish beside new harbours, as at Puducherry.",
+    "**Why it matters.** A road engineer who does not read slopes builds a landslide. A planner who does not read a floodplain builds a disaster. **Landforms are the memory of processes**, and the processes have not ended."
+   ],
+   "src": "Reference entries on weathering, fluvial, glacial, aeolian, coastal and karst landforms and the cycle of erosion"
+  },
+  {
+   "h": "Atmosphere, winds and climates of the world",
+   "q": "Explain the general circulation of the atmosphere and its influence on world climates.",
+   "paras": [
+    "**Composition.** Dry air holds about **78 per cent nitrogen, 21 per cent oxygen**, 0.9 per cent argon and only **0.04 per cent carbon dioxide**, which with water vapour, methane and others keeps the earth warm. **Water vapour** changes from place to place and is the fuel of weather.",
+    "**Layers.** The **troposphere**, up to about 8 km at the poles and 18 at the Equator, holds nearly all weather. Temperature falls by about **6.5 °C per kilometre**. The **stratosphere** carries the **ozone** layer and is calm. In the **mesosphere** meteors burn. The **thermosphere** with its ionosphere reflects radio waves and shows auroras.",
+    "**Heat budget.** Of 100 units of sunlight about 30 return to space at once. This is the **albedo**. The rest is absorbed and sent back as long waves. The tropics receive more than they lose, the poles less. **Winds and currents** carry the difference.",
+    "**Temperature** depends on latitude, height, distance from the sea, currents, slope, cloud and vegetation. **Inversion**, cold air below warm air, traps smoke, as over Delhi in winter.",
+    "**Pressure belts.** Hot air rises at the **equatorial low**, the **doldrums**. It sinks near 30° in the **subtropical highs**, the horse latitudes. Near 60° lie the **subpolar lows**, at the poles the **polar highs**. The belts move north and south with the sun.",
+    "**The Coriolis force**, due to the rotation of the earth, turns winds to the **right** in the northern hemisphere and to the **left** in the southern. It is zero at the Equator, and so cyclones do not form there.",
+    "**Planetary winds**: **trade winds** from the subtropical highs to the Equator, **westerlies** towards the subpolar lows, strongest in the south, where they are called the roaring forties, and **polar easterlies**.",
+    "**Three cells** turn over the earth: the **Hadley** cell from Equator to 30°, the **Ferrel** cell and the **polar** cell. Most hot **deserts** lie where Hadley air sinks, on the western sides of continents beside cold currents: **Sahara, Atacama, Namib, Kalahari, Western Australia**.",
+    "**Jet streams** are narrow, fast winds near the top of the troposphere. The polar jet steers storms of the middle latitudes. The **subtropical westerly jet** brings **western disturbances** to India in winter. The **tropical easterly jet** belongs to the monsoon.",
+    "**Periodic and local winds**: monsoon, land and sea breeze, mountain and valley breeze. **Hot**: **Loo** (north India), **Föhn** (Alps), **Chinook**, the snow-eater of the Rockies, **Sirocco** (Sahara), **Harmattan** (West Africa). **Cold**: **Mistral** (France), **Bora** (Adriatic), **Blizzard**.",
+    "**Rain** is of three kinds: **convectional**, afternoon rain of the Equator, **orographic**, where hills lift the air and leave a **rain shadow** behind, as Pune behind the Western Ghats, and **cyclonic** or frontal.",
+    "**Air masses and fronts.** Where warm and cold masses meet, **temperate cyclones** form and move with the westerlies. They are larger and weaker than tropical ones.",
+    "**El Niño and the Southern Oscillation.** Normally trade winds push warm water to Indonesia, and cold water rises off Peru. This is the **Walker circulation**. In an **El Niño** year the trades weaken, warm water flows back, Peru has floods and fish disappear, and India and Australia often have less rain. **La Niña** is the opposite. It comes every two to seven years.",
+    "**Climate types.** **Wladimir Köppen** used temperature, rain and vegetation. **A** tropical humid (rain forest **Af**, monsoon **Am**, savanna **Aw**), **B** dry (**BW** desert, **BS** steppe), **C** warm temperate (with the **Mediterranean** type, whose rain falls in winter), **D** cold with snowy winters, **E** polar. In India we find mainly Am on the west coast, Aw over most of the peninsula, Cwg in the northern plains, BWh in western Rajasthan and ET in the high mountains.",
+    "**Change.** The mean temperature is well over **one degree** above that before industry. **2024** was the warmest year on record until then, and the first above 1.5 degrees for a whole calendar year. Heat waves last longer, rain falls in fewer and harder bursts, and the jet streams may become more wavy.",
+    "The atmosphere has no borders. The warmth that a power station adds in one country is counted **in the monsoon of another**."
+   ],
+   "src": "Reference entries on the atmosphere, atmospheric circulation, the Coriolis force, jet streams, El Niño and the Köppen classification"
+  },
+  {
+   "h": "The Indian monsoon and climate of India",
+   "q": "Explain the mechanism of the Indian monsoon and the seasons and climatic regions of India.",
+   "paras": [
+    "The word comes from the Arabic **mausim**, season. A monsoon is a system of winds that **turns round** with the season and brings a wet and a dry half of the year.",
+    "**What shapes India's climate?** **Latitude**: the Tropic of Cancer passes through eight States. **The Himalaya** keeps out the cold winds of Central Asia and holds the monsoon in. **Distance from the sea**: Delhi knows frost and forty-five degrees, Kochi neither. **Height, relief**, and the **upper winds**.",
+    "**Theories.** **Edmond Halley (1686)** explained the monsoon as a giant sea breeze: land heats faster than water. **H. Flohn** pointed to the shift of wind belts and of the **ITCZ**. Newer work adds **jet streams**, the **Tibetan Plateau**, ocean temperatures, and the exchange with the southern hemisphere.",
+    "**How it works.** In April and May a **heat low** forms over the north-west. The **ITCZ** moves to about 25° north and is then called the **monsoon trough**. A high near the **Mascarene Islands** east of Madagascar sends out south-east trades. They cross the Equator, turn right and become the **south-west monsoon**. The **Somali jet** along East Africa speeds them up. The **westerly jet** leaves the plains and goes north of the Himalaya. Over the heated plateau of **Tibet** air rises and flows out as the **easterly jet**, which steers depressions into India. The sudden start is the **burst**. The normal date for Kerala is **1 June**, and by about **8 July** the whole country is covered.",
+    "**Two branches.** The **Arabian Sea** branch strikes the **Western Ghats**, where the windward side gets 250 centimetres and more and the lee side less than 60. A part goes up the Narmada, and a part passes along the **Aravallis**, which stand parallel to the wind, so that Rajasthan stays dry. The **Bay of Bengal** branch reaches **Meghalaya**, where funnel-shaped hills catch it. **Mawsynram** and Cherrapunji have the highest averages in the world, over **1,100 centimetres**. It then turns west along the Ganga, giving less as it goes: Kolkata, Patna, Delhi in falling order.",
+    "**Breaks** come when the trough moves to the foot of the Himalaya. The plains are dry and the hill rivers flood.",
+    "**Retreat** starts from the north-west around **17 September**. October is clear and sticky, the **October heat**. Winds turning over the Bay of Bengal bring rain to **Tamil Nadu** from October to December, the **north-east monsoon**. This is also the season of the worst cyclones.",
+    "**Four seasons** of the IMD. **Winter** (December to February): western disturbances give a little rain, precious for wheat, and snow to the hills. **Summer** (March to May): **loo**, dust storms (**andhi**), **mango showers** in Kerala and Karnataka, **Kalbaisakhi** or Nor'westers in Bengal and Assam. **Monsoon** (June to September). **Post-monsoon** (October and November).",
+    "**Distribution.** The season brings about **87 centimetres**, roughly three quarters of the year's rain. Over **200 cm**: west coast, North-East. **100 to 200**: east, lower Ganga plain. **50 to 100**: Deccan, western Uttar Pradesh. Under **50**: western Rajasthan, Ladakh, the rain shadow. The variation is greatest where the amount is least.",
+    "**Variability.** **El Niño** often weakens it, a positive **Indian Ocean Dipole**, found by scientists in 1999, may help, and **snow** in Eurasia and the **Madden-Julian Oscillation** play their parts. In **1997** a strong El Niño did no harm, and in **2002** a weak one brought drought.",
+    "**Importance.** About half the farmed land has no irrigation. The monsoon fills reservoirs and wells, drives water power, and moves prices, village demand and even elections. The budget of India has been called a gamble in the monsoon. It shapes **raga Malhar**, the poems of Kalidasa and the calendar of weddings.",
+    "**Change.** Total rain has no clear long-term trend for the whole country, but **heavy** falls have become more frequent in central India, dry spells longer, and the Arabian Sea warms. Models expect more rain and more uneven rain.",
+    "**Preparing.** Better forecasts under the **Monsoon Mission** and **Mission Mausam (2024)**, water harvesting, millets, drought codes, crop insurance, and dams operated by forecast.",
+    "Half the world has weather. India has the monsoon: a **guest** for whom everybody waits, whose lateness is discussed in every tea shop, and who sometimes **breaks the furniture**."
+   ],
+   "src": "Reference entries on the monsoon of South Asia, climate of India, Indian Ocean Dipole and western disturbances; IMD normals as given in the earlier note"
+  },
+  {
+   "h": "Oceans: relief, currents, tides and corals",
+   "q": "Explain ocean currents and their influence on climate, fishing and trade.",
+   "paras": [
+    "Oceans cover about **71 per cent** of the earth. They store heat, feed rain and take up around a quarter of the carbon dioxide that we emit and most of the extra heat.",
+    "**Relief of the floor.** The **continental shelf** is the shallow edge of the land, on average some 70 to 80 km wide, with most fish and much oil (**Bombay High**, the North Sea). The **continental slope** falls to the deep. The **abyssal plain** is among the flattest areas of the earth. **Ridges** run through all oceans. **Trenches** are the deepest places: the **Challenger Deep** in the Mariana Trench has nearly **11 kilometres**. **Seamounts**, flat-topped **guyots** and canyons complete the picture.",
+    "**Temperature and salinity.** Surface water is warmest somewhat north of the Equator. Temperature falls quickly in the **thermocline**. Mean **salinity** is **35 parts per thousand**. It is high where evaporation is strong and rivers few, as in the **Red Sea** and above all the closed **Dead Sea**, and low where rivers and ice bring fresh water, as in the **Baltic**. The **Bay of Bengal** is less salty than the Arabian Sea because of the great rivers.",
+    "**Currents** have primary causes: **heating, wind, gravity and the Coriolis force**, and secondary ones: density, coastline, floor. They move in great circles, **gyres**, clockwise in the north and anticlockwise in the south.",
+    "**Warm currents** flow from the Equator along the eastern shores of continents: **Gulf Stream** and North Atlantic Drift, **Kuroshio** (Japan), **Brazil**, **Agulhas**, East Australian.",
+    "**Cold currents** flow towards the Equator along western shores: **Labrador**, **Oyashio**, **Canary**, **California**, **Humboldt** or Peru, **Benguela**, West Australian.",
+    "**The Indian Ocean** is different. North of the Equator the currents **reverse with the monsoon**: clockwise in summer, with the strong Somali current, and anticlockwise in winter.",
+    "**Effects.**",
+    "**Climate**: the North Atlantic Drift keeps the ports of **Norway** open in winter while Labrador on the same latitude freezes. Cold currents beside coasts make deserts with fog, as at the **Atacama** and **Namib**.",
+    "**Fish**: where warm and cold waters meet, plankton is rich, as at the **Grand Banks** off Newfoundland and off Japan. **Upwelling** off Peru feeds the anchovy.",
+    "**Trade**: ships save fuel with the current. The meeting of the Gulf Stream and the Labrador current makes fog, and brings icebergs, as the **Titanic** learned.",
+    "**The great conveyor.** Cold, salty water sinks in the North Atlantic, creeps along the bottom through all oceans and rises again after centuries. This is the **thermohaline** circulation. Its Atlantic part, the **AMOC**, seems to be weakening as Greenland's ice melts and makes the water fresher. A collapse would cool Europe and disturb the monsoon. Scientists disagree on how near it is.",
+    "**Tides** are caused by the attraction of the **moon** and, less strongly, the **sun**, together with the rotation of the earth. **Spring tides** come at new and full moon, when the three stand in a line, **neap tides** at the quarters. Most coasts have two high tides a day, about 12 hours and 25 minutes apart. The **Bay of Fundy** in Canada has the highest. Tides let ships enter **Kolkata** and Kandla, clean harbours and can give power. The gulfs of **Khambhat and Kutch** offer the best sites in India.",
+    "**Waves** are made by wind. **Tsunamis** are treated in another chapter.",
+    "**Coral reefs** are built by tiny animals, **polyps**, that live with algae called **zooxanthellae**. They need warm water (about 20 to 29 °C), clear, salty and shallow enough for light. **Fringing** reefs touch the coast, **barrier** reefs lie off it, as the **Great Barrier Reef** of Australia, and **atolls** are rings around a lagoon, as in **Lakshadweep**. **Darwin** explained them by the sinking of an island. Reefs cover less than **0.1 per cent** of the sea floor and are home to about a **quarter** of marine species. In India they are found in the **Gulf of Mannar**, the Gulf of Kutch, Lakshadweep and the Andamans.",
+    "**Bleaching** happens when heat drives the algae out. In April **2024** scientists confirmed the **fourth** global event, the largest so far. **Acid** water weakens the skeleton.",
+    "**Resources and law.** Fish, oil, salt, **polymetallic nodules**, energy, cables for the internet. The Law of the Sea gives 12 nautical miles of territorial sea and an **exclusive economic zone of 200**. India's **Deep Ocean Mission** is building the submersible Matsya 6000. The **High Seas Treaty** came into force in January **2026**.",
+    "We have better maps of the moon than of the deep sea. What we do know is enough to say that the ocean has been **paying our bills**, in heat and carbon, for two hundred years. It has begun to send **reminders**."
+   ],
+   "src": "Reference entries on ocean currents, thermohaline circulation, tides and coral reefs"
+  }
+ ]
 }

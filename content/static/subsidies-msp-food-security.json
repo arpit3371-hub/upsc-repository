@@ -7,7 +7,7 @@
  "gs": "GS3",
  "subject": "Economy",
  "title": "Farm subsidies, MSP, PDS, food security, missions and animal rearing",
- "summary": "Direct and indirect subsidies, support prices, public distribution, buffer stocks, technology missions and livestock.",
+ "summary": "Farm subsidies, support prices, PDS and food security, missions and livestock, in full chapters.",
  "intro": "This is the most political part of the economy syllabus. Five chapters explain who pays, who receives, what it costs the land, and what could be done better.",
  "sections": [
   {
@@ -108,31 +108,16 @@
    "h": "Farm subsidies: direct and indirect",
    "q": "Critically examine the issues related to direct and indirect farm subsidies in India.",
    "paras": [
-    "A **subsidy** is money of the State that makes a good cheaper for the buyer or dearer for the seller. **Direct** subsidies are paid to the farmer: **PM-KISAN**, relief, support for drip systems. **Indirect** ones lie in the price of things: cheap fertiliser, power, water, credit, and support prices.",
-    "**Why at all?** Farmers are many, small and weak in the market. Weather and prices are a double gamble. New methods needed encouragement in the 1960s. Food must be cheap for the poor. Rich countries pay much more per farmer. And farmers vote.",
-    "**The main items.**",
-    "**Fertiliser.** For **urea** the price is fixed: a bag of 45 kilos costs about 242 to 267 rupees, a fraction of its cost. For phosphate and potash a fixed amount per **nutrient** is paid since **2010** (NBS). As a result urea is overused, soils lose balance and water collects **nitrates**. A part goes to factories that make glue, or across borders. Most of the raw material is imported. **Nano urea**, neem coating (2015) and **PM-PRANAM (2023)**, which gives States a share of what they save, are the remedies tried.",
-    "**Power.** Free or almost free in several States. It ruins the electricity companies and empties the wells. **Punjab** pays thousands of crores every year.",
-    "**Irrigation water.** Fees do not even cover the salaries of the canal staff.",
-    "**Credit.** Loans up to three lakh rupees at **4 per cent** to those who pay in time. Waivers of whole debts (**2008**, and several States since 2017) relieve the desperate and teach the others not to pay.",
-    "**Food** subsidy: it is mainly for the eater, but includes the price paid to the grower.",
-    "**Income support.** PM-KISAN pays **6,000 rupees** a year to landholding families, with a budget of **63,500 crore** in 2026-27. The amount has not changed since 2019. **Rythu Bandhu** in Telangana, from **2018**, paid by the acre, and thus most to the largest. **KALIA** in Odisha included tenants and landless labourers.",
-    "**Problems of indirect subsidies.**",
-    "**They reach the wrong ones**: who has more land uses more.",
-    "**They distort**: rice in a desert, water without price.",
-    "**They hurt nature**: soil, groundwater, air.",
-    "**They crowd out**: money that keeps urea cheap does not build roads, research and stores. Studies by **Ashok Gulati** and others found that a rupee for **research, roads or education** raises output and lowers poverty far more than a rupee of input subsidy.",
-    "**They leak.**",
-    "**Direct income support: the way out?** **For**: it does not tell the farmer what to grow, reaches him without loss and is allowed by the WTO. **Against**: it leaves out tenants, its value melts with prices, and it does not replace markets, water and advice. If fertiliser became dear overnight, small farmers would fall first. So the change must be slow and visible: first the money, then the price.",
-    "**The World Trade Organization.** The **Agreement on Agriculture** of 1995 sorts support into boxes. **Green**: does not distort trade, unlimited (research, income support). **Blue**: payments tied to limiting production. **Amber**: distorts trade, limited to **10 per cent** of the value of production for developing countries and 5 for the rich. Prices of **1986 to 1988** serve as reference, which makes India's support look larger than it is. India's rice support has gone beyond the limit. It is protected by the **peace clause** of **Bali (2013)**, which lasts until a permanent solution for public food stocks is found. **Article 6.2** allows input help to poor farmers. India argues that the rich countries hide enormous aid in the green box.",
-    "**Reform.**",
-    "**1.** One payment per farmer or per hectare up to a limit, in place of many cheap inputs.",
-    "**2.** Include **tenants**, by a simple certificate of cultivation.",
-    "**3.** Bring urea into the nutrient system step by step.",
-    "**4.** Power by meter with a fixed credit.",
-    "**5.** Pay for **services to nature**: trees, soil carbon, saved water.",
-    "**6.** More public investment. India spends well below one per cent of farm output on research.",
-    "**The politics.** Every subsidy was given for a good reason and lives on when the reason has died. Those who gain are organised, and those who pay do not know it. **To remove one, a government must show what comes in its place, and must be believed.** The farm protest of 2020 taught that the second is the more difficult part."
+    "A **subsidy** is a payment by the State which makes a good cheaper for the buyer or more profitable for the seller than it would be in the market. In agriculture two forms are distinguished. **Direct** subsidies are paid to the farmer himself, such as the income support under PM-KISAN, relief after a calamity, or a contribution to a drip system. **Indirect** subsidies are contained in the price of something the farmer buys or sells, such as cheap fertiliser, electricity, canal water and credit, or a support price above that of the market.",
+    "The **reasons** for supporting farmers are strong. Agriculture depends on the weather, and its many small producers face a few large buyers. A good harvest lowers the price, so that the farmer may lose in a good year as well as in a bad one. In the 1960s new seeds and fertilisers were a risk which nobody would have taken without help. Cheap food allows wages to remain low and protects the poor. Rich countries spend far more on each of their farmers than India can. And, as every politician knows, two fifths of all workers are engaged in agriculture.",
+    "**Fertiliser** absorbs the largest amount after food. The price of **urea** is fixed by the government. A bag of forty-five kilograms costs the farmer about 242 to 267 rupees, a small part of what it costs to produce or import. For phosphorus and potassium a fixed amount for each nutrient has been paid since 2010, and prices vary. The result is that farmers use too much of the cheap nitrogen and too little of the others. Soils lose their balance, yields stop increasing in spite of larger doses, and nitrates enter wells and rivers. Part of the urea is diverted to industry or smuggled over the borders. Because most of the gas and phosphate has to be imported, each crisis in the Gulf or in Ukraine raises the bill. Coating with neem oil since 2015, liquid nano urea, whose effect is disputed among scientists, and the PM-PRANAM scheme of 2023, which gives States a share in what they save, are attempts at correction.",
+    "**Electricity** is free or nearly free for pumps in several States. The distribution companies are thereby ruined and supply power of poor quality at night, while the groundwater sinks. The fees for **canal water** do not cover even the salaries of the staff. **Credit** up to three lakh rupees is available at four per cent to those who repay in time. More questionable are the waivers of entire debts, by the Centre in 2008 and by many States since 2017. They help families in despair, but not those who borrowed from a moneylender, and they teach others that it may be wise to wait. The **food subsidy** benefits mainly consumers, but a part of it pays for the support price.",
+    "Among direct payments **PM-KISAN** has given landholding families 6,000 rupees a year in three instalments since 2019. The budget for 2026-27 provides 63,500 crore rupees. The amount has never been adjusted to prices. **Rythu Bandhu** in Telangana, introduced in 2018, paid by the acre and thus gave most to those who had most. **KALIA** in Odisha was the first to include tenants and landless labourers.",
+    "What is wrong with **indirect** subsidies? They reach the wrong people, since those with more land use more fertiliser, power and water. They distort decisions, for rice is grown in semi-arid districts because water has no price. They damage the environment. They leak. Most important of all, they **displace investment**. Studies by **Ashok Gulati** and others found that an additional rupee spent on agricultural research, rural roads or education raises output and reduces poverty several times more than a rupee spent on input subsidies. India spends well below one per cent of its agricultural product on research. Money that keeps urea cheap this year is missing for the seeds of the next decade.",
+    "Is **direct income support** the solution? It does not influence what the farmer grows, involves little leakage and is permitted without limit by the rules on world trade. On the other hand it presupposes a list of farmers, and land records leave out tenants. Its value melts away with inflation. It does not replace markets, irrigation and advice. If the price of fertiliser were raised overnight, the smallest farmers would be the first to give up. A transition is possible only if the money comes **first** and the change of price later, step by step and in a way that people can see and trust.",
+    "The subject has an **international** side. The **Agreement on Agriculture** of the World Trade Organization, in force since 1995, sorts support into boxes. The **green box** contains measures that do not distort trade, such as research and income support, and is unlimited. The **blue box** covers payments connected with a limitation of production. The **amber box** includes support that influences prices. It is limited for developing countries to ten per cent and for developed ones to five per cent of the value of production. The calculation uses reference prices of the years 1986 to 1988, so that the support given by India appears larger than it is today. For rice India has exceeded the limit. It is protected by the **peace clause** agreed at Bali in 2013, by which members do not bring complaints against public stocks of food until a permanent solution has been found. India argues with good reason that rich countries have moved enormous sums into the green box, which influence production all the same.",
+    "A programme of **reform** might contain the following steps. The many cheap inputs should be replaced gradually by one payment for each cultivator, up to a limited area. Tenants should be included on the basis of a certificate of cultivation. Urea should be brought under the same system as the other nutrients. Electricity should be measured, with a fixed credit that the farmer may keep if he uses less. Farmers should be paid for services to nature, such as trees, soil carbon and saved water. The amounts released should visibly flow into research, irrigation and roads in the same districts.",
+    "The greatest obstacle is **political**. Every subsidy was introduced for a good reason and survives its reason. Those who receive it are organised and know exactly what they would lose. Those who pay for it, including the future users of the groundwater, do not know it or have not been born. The protest of 2020 and 2021 showed in addition how little farmers trust an announcement that a reform will be to their benefit. **A government that wishes to change subsidies must therefore first build trust**, by paying in time, by including those who have been left out, and by keeping smaller promises before making a large one."
    ],
    "src": "PRS on the Demand for Grants 2026-27, Agriculture and Food; reference entries on the Agreement on Agriculture and minimum support price"
   },
@@ -140,26 +125,16 @@
    "h": "Minimum support price",
    "q": "Explain the system of minimum support prices. Should it be made a legal right?",
    "paras": [
-    "**What it is.** A price announced by the government before sowing, at which it promises to buy. It protects against a crash at harvest and guides what is grown. It began for wheat in **1966 to 1967**.",
-    "**Who decides?** The **Commission for Agricultural Costs and Prices**, founded in **1965**, recommends. The **Cabinet Committee on Economic Affairs** decides. It covers **22** crops: 14 kharif, 6 rabi, jute and copra. For sugarcane there is a **fair and remunerative price**, which mills must pay by law.",
-    "**What is considered?** Cost of production, demand and supply, prices at home and abroad, balance between crops, terms of trade, effect on the consumer, and use of land and water.",
-    "**Costs** are counted in three ways. **A2**: what is paid out, seeds, fertiliser, hired labour. **A2+FL**: plus the work of the **family**. **C2**: plus rent for own land and interest on own capital. Since **2018 to 2019** the rule is at least **one and a half times A2+FL**. The **National Commission on Farmers** under **M.S. Swaminathan** (2004 to 2006) had asked for 50 per cent above the weighted average cost, and farmers understand by this **C2**. Here lies the core of the quarrel.",
-    "**Prices.** For the kharif of **2026-27** common **paddy** has **2,441 rupees** a quintal, 72 more than before. For the rabi season **2027-28** **wheat** has **2,610 rupees**, 25 more, gram 5,958 and mustard 6,613. Pulses and oilseeds were raised more, in order to draw farmers to them.",
-    "**How does it work?** For **rice and wheat** the Food Corporation and State agencies buy without limit. For pulses, oilseeds and copra there is **PM-AASHA (2018)**, with limited purchase and payment of price differences. For most other crops the price stands on paper.",
-    "**Achievements.** It gave farmers courage for the Green Revolution. It filled the stores and made the ration system possible. It sets a mark in the open market even where nobody buys for the State.",
-    "**Faults.**",
-    "**Few profit**: about **6 per cent** of farmers by the Shanta Kumar report, somewhat more by later data. **Punjab, Haryana**, and now Telangana, Chhattisgarh, Odisha and Madhya Pradesh receive most.",
-    "**Two crops** are favoured. Hence falling water tables, stubble smoke, and stocks of rice far above the norm.",
-    "**Cost to the State**: grain that nobody needs must be bought, stored and carried.",
-    "**Market**: when the price is high, private traders leave.",
-    "**Labourers and tenants** gain little.",
-    "**Should it be a legal right?** Farmers' unions demand it.",
-    "**For**: a price that is announced and not paid is a deceit. Farmers bear risks for the food security of all. Sugarcane has such a law. The amount to be bought would be much smaller than feared, since the market would move up to the price.",
-    "**Against**: if traders may not buy below the price, they may not buy at all when supply is high. The State would have to take everything. Cost, inflation, the rules of the WTO and even more rice speak against it. For perishable goods it is not possible.",
-    "**Middle ways.** **Price deficiency payment**: the farmer sells in the market and receives the difference, as in **Bhavantar** (Madhya Pradesh, 2017) and in Haryana. Danger: traders lower the price together. **Assured purchase of a limited amount** per farmer, for pulses, millets and oilseeds as well. **Decentralised** procurement for local ration shops and school meals: ragi in Karnataka, millet in Odisha. **Insurance of income**. **Producer companies** that can wait.",
-    "No law has been passed so far. In September **2024** the Supreme Court set up a committee on the grievances of farmers. Its interim report asked that a legal guarantee be seriously examined.",
-    "**The deeper cause.** Farmers ask for a guaranteed price because all other certainties are missing: water, insurance, a buyer, another job. In a country where 43 per cent of workers live from farming, **no price can make two acres feed five people well**.",
-    "**A fair conclusion.** Support prices should be kept as a safety net and widened beyond two crops, with limits per farmer. They should be joined with income support and water-saving rules. The net must hold those who fall. It should not become **the floor on which the whole economy of a region stands**."
+    "In the middle of the 1960s the government wanted farmers to try the new dwarf varieties of wheat. They required more fertiliser and water and thus more money than the old ones. If all farmers had a good harvest at the same time, the price would collapse and those who had borrowed would be ruined. The answer was a promise made before sowing: whatever happens, the State will buy at this price. This is the **minimum support price**, first announced for wheat for the season of 1966-67. It is an insurance against a fall in prices and at the same time a signal of what the country needs.",
+    "The price is recommended by the **Commission for Agricultural Costs and Prices**, set up in 1965 as the Agricultural Prices Commission, and decided by the Cabinet Committee on Economic Affairs. It covers **twenty-two crops**: fourteen of the kharif season, six of the rabi season, jute and copra. For sugarcane there is a separate fair and remunerative price which the mills are obliged by law to pay. The Commission considers the costs of production, supply and demand, prices at home and in the world, the balance between crops, the terms of trade between agriculture and industry, the effect on consumers, and the use of land and water.",
+    "**Costs** can be calculated in three ways, and the quarrel turns on the difference. **A2** includes what the farmer has actually paid for seeds, fertiliser, hired labour and machines. **A2 plus FL** adds the value of the work of the family. **C2** adds the rent of the farmer's own land and the interest on his own capital. Since 2018-19 the government has fixed prices at no less than one and a half times A2 plus FL. The National Commission on Farmers under **M.S. Swaminathan** had recommended in 2006 a price at least fifty per cent above the weighted average cost of production. Farmers' organisations understand this to mean C2, which would be considerably higher.",
+    "For the kharif season of **2026-27** the price of common paddy is 2,441 rupees for a quintal, 72 rupees more than the year before. For the rabi season of 2027-28 wheat has been fixed at 2,610 rupees, gram at 5,958 and mustard at 6,613. Larger increases for pulses and oilseeds are intended to draw farmers to these crops. The announcement does not mean that the State buys everything. For **rice and wheat** the Food Corporation and the agencies of the States purchase practically without limit in certain States. For pulses, oilseeds and copra the scheme PM-AASHA of 2018 allows limited purchases and the payment of price differences. For most other crops the figure remains on paper.",
+    "The **achievements** should not be underestimated. The assured price gave farmers the courage for the Green Revolution. It filled the granaries and thus made the ration system possible, by which the country came through the droughts of 1987 and 2002 and the pandemic without famine. Even where nobody buys on behalf of the State, the announced price serves as an orientation in negotiations.",
+    "The **defects** are equally important. The committee under **Shanta Kumar** found in 2015 that only about six per cent of farmers sold to government agencies at the support price. Later data give a somewhat higher share. The benefit is concentrated in Punjab, Haryana and, more recently, Telangana, Chhattisgarh, Madhya Pradesh and Odisha. Because two crops are preferred, water tables sink, straw is burnt, and the stocks of rice are far above what is needed. The State has to buy, store and transport grain for which it has no use. If the price lies above that of the market, private traders withdraw. Agricultural labourers gain little, and the majority of small farmers, who buy more grain than they sell, may even lose.",
+    "Should the support price become a **legal right**? This is the central demand of farmers' unions. In its **favour** they say that a price which is announced and not paid deceives those who relied on it. Farmers carry a risk for the food security of all and are entitled to protection, just as workers are entitled to a minimum wage. For sugarcane such an obligation has existed for decades. The quantity that the State would really have to buy is much smaller than the entire harvest, because the market price would rise to the guaranteed level.",
+    "**Against** it one hears that private traders who are forbidden to buy below a certain price will in years of plenty not buy at all, so that the State would have to take everything. This would be very expensive, would raise food prices and encourage even more rice and sugarcane. It would conflict with the rules of the World Trade Organization, and it cannot be applied to vegetables, which rot. The case of sugarcane also shows the dark side, for mills have owed growers thousands of crores for years.",
+    "Between these positions lie several **middle ways**. In a system of **price deficiency payments** the farmer sells in the market and receives the difference to the support price, as in the Bhavantar scheme of Madhya Pradesh in 2017 and in Haryana. Traders can abuse this by lowering their offers together. Purchase could be guaranteed for a **limited quantity** from each farmer, and extended to pulses, millets and oilseeds. **Decentralised procurement** of ragi, sorghum or pulses for local ration shops and school meals, as in Karnataka and Odisha, helps growers, children and the soil at once. Insurance of income and strong producer organisations would reduce the need for a guarantee.",
+    "So far no law has been passed. In September 2024 the Supreme Court appointed a committee under a former judge to examine the grievances of farmers, which recommended in its interim report that a legal guarantee be considered seriously. The debate will continue, because it stands for something larger. Farmers insist on a guaranteed price because so many other things are uncertain: the rain, the insurance, the buyer, and above all another occupation for their children. **No price can make two acres support a family of five.** The support price should be kept as a safety net, extended to more crops and States and limited for each farmer. But the net must not be mistaken for a ladder, and what most small farmers need in the long run is a way to earn a part of their income elsewhere."
    ],
    "src": "PIB on MSP for kharif 2026-27; reports on rabi MSP for 2027-28; reference entries on MSP and the CACP"
   },
@@ -167,25 +142,15 @@
    "h": "Public distribution system, buffer stocks and food security",
    "q": "Discuss the objectives, functioning and limitations of the PDS and suggest reforms. How far does it ensure food security?",
    "paras": [
-    "**Food security** has four sides: **availability** of food, **access** to it by income, **use** by the body, which needs health and clean water, and **stability** over time. Since the famine studies of **Amartya Sen** we know that stores can be full and stomachs empty.",
-    "**The public distribution system** gives grain at low prices through **fair price shops**. **Aims**: protect the poor from high prices, even out good and bad regions, support farmers and hold prices steady.",
-    "**History.** Rationing in Bombay in **1939** and after the Bengal famine. A system for towns in the 1960s with American wheat. **Universal** until **1992**, then **revamped** for remote blocks. In **1997** it became **targeted**, with cards for those below and above the poverty line. **Antyodaya Anna Yojana (2000)** for the poorest. After a case by the **People's Union for Civil Liberties (2001)** the Supreme Court turned schemes into rights.",
-    "**The National Food Security Act of 2013** gives a right to **67 per cent** of the people, three quarters in villages and half in towns. **Priority** households receive **5 kilos** a person each month, **Antyodaya** households **35 kilos**. There are also school meals, nutrition for mothers and small children, and maternity benefit of not less than 6,000 rupees. Women above eighteen are **heads** of the household for the card.",
-    "**Free since January 2023** under **PM Garib Kalyan Anna Yojana**, approved for five years. The ceiling is **81.35 crore** persons, and **80.6 crore** had been identified by August **2025**. In 2026-27 it costs **2.27 lakh crore** rupees.",
-    "**How it runs.** The **Food Corporation** buys, stores and moves grain to the States. The States choose families, license shops and bear the last stretch. More than **five lakh** shops. **One Nation One Ration Card** lets a migrant from Bihar draw his grain in Surat.",
-    "**Buffer stock** is grain held for emergencies and for steady prices, by norms for each quarter. **Strategic reserve** comes on top. **Open market sales** cool prices. In fact stocks, above all of **rice**, have been far above the norm, since purchase is without limit.",
-    "**Limitations.**",
-    "**Leakage**: a study by ICRIER estimated for **2022-23** that **28 per cent** did not reach the intended, against about 47 in 2011-12. The Department disputes the method.",
-    "**Errors of exclusion**: the numbers rest on the **Census of 2011**. Economists such as **Jean Drèze and Reetika Khera** estimate that some ten crore people are left out for this reason.",
-    "**Aadhaar** has removed false cards and also true old women whose fingers cannot be read.",
-    "**Quality** and short weight, **storage** losses, burden on a few surplus States.",
-    "**Nutrition**: rice and wheat fill and do not nourish. Pulses, oil and vegetables are missing. **Anaemia** is widespread. **Fortified rice** with iron is given everywhere since 2024. Experts debate its use and risk.",
-    "**Reforms.** **Chhattisgarh** gave shops to village councils and women's groups and painted lorries yellow. **Tamil Nadu** never gave up the universal system and leaks little. Computers from store to shop, scales linked to machines, messages on the telephone, **social audits**. **Decentralised** purchase saves transport.",
-    "**Grain or cash?** Cash is easy to send, gives choice and ends leakage of grain. But prices rise, shops may be missing, and men may drink it. In trials most women in remote places preferred **grain**. A mixed offer, by choice and by place, is reasonable.",
-    "**Shanta Kumar's** proposals: leave purchase to capable States, cut coverage to 40 per cent, start cash transfers in big cities. The government accepted few.",
-    "**How secure is India?** In grain, very much. In **nutrition**, less. In the last surveys about a third of small children were stunted, though the share has fallen. The **Global Hunger Index** ranks India low, and the government objects to its method. Behind both stands the same child, who needs more than calories: mother's health, toilets, vaccination, an egg.",
-    "**What next?** New lists after the **Census of 2027**. Millets and pulses in the shop. Eggs in school. Kitchen gardens. Smaller and moving stocks. Attention to the first **thousand days** of life.",
-    "In 1966 India lived from ship to mouth. Today it feeds eighty crore people free and still sells more rice abroad than any other country. That is one of the great achievements of the century. The next one will be measured **not in tonnes but in centimetres**, on the door frame where children are measured."
+    "In his book on poverty and famines **Amartya Sen** showed in 1981 that during the Bengal famine of 1943, in which about three million people died, there was not much less food than in other years. People starved because their wages could no longer buy it. Since then **food security** has been understood as more than full granaries. It has four sides. Food must be **available**, people must have **access** to it through income or entitlement, the body must be able to **use** it, for which health and clean water are necessary, and all this must be **stable** over time.",
+    "The **public distribution system** is the most important instrument for the second side. It supplies grain at low prices, and since 2023 free of charge, through fair price shops. It is intended to protect the poor against high prices, to balance surplus and deficit regions, to give farmers a market and to keep prices stable. It began as rationing in Bombay in 1939 and was extended after the famine in Bengal. In the 1960s it supplied the cities, largely with American wheat. After the Green Revolution it could rely on Indian grain. Until 1992 it was open to all. In **1997** it was changed into a **targeted** system with different prices for families below and above the poverty line, and many poor people fell out of the lists. The **Antyodaya** scheme of 2000 was added for the poorest. In the case brought by the People's Union for Civil Liberties in 2001 the Supreme Court turned the schemes into legal entitlements.",
+    "The **National Food Security Act of 2013** gave a right to subsidised grain to **67 per cent** of the population, three quarters in the countryside and half in towns. Priority households receive five kilograms for each person a month and Antyodaya families thirty-five kilograms. The Act also covers school meals, meals for small children and mothers, and a maternity benefit of not less than 6,000 rupees. The eldest woman is regarded as the head of the household. During the pandemic additional grain was given, and since January **2023** the whole ration has been free under the PM Garib Kalyan Anna Yojana, which was extended for five years. The upper limit is 81.35 crore persons, of whom 80.6 crore had been identified by August 2025. The cost in 2026-27 is 2.27 lakh crore rupees.",
+    "Centre and States **share the work**. The Food Corporation of India buys, stores and transports the grain to the States. The States identify the families, license more than five lakh shops and organise the last part of the way. Under **One Nation One Ration Card** a migrant from Bihar can draw his ration in Surat, while his family draws theirs at home. For emergencies and for the stabilisation of prices the government keeps **buffer stocks**, whose norms are fixed for each quarter. If prices rise, grain is sold on the open market. In reality the stocks, particularly of rice, have been far above the norm, because the purchase is unlimited while the consumption is not.",
+    "The **limitations** begin with **leakage**. A study by the institute ICRIER estimated that in 2022-23 about 28 per cent of the grain did not reach the intended persons, compared with some 47 per cent in 2011-12. The Department contested the method. The improvement is due to computerised records, portable cards and machines at the point of sale. The second is **exclusion**. The number of beneficiaries still depends on the Census of 2011. **Jean Drèze** and **Reetika Khera** have calculated that about ten crore people are left out for this reason alone. The third arises from technology. Authentication by Aadhaar removed false cards, but also excluded old people whose fingerprints cannot be read and villages without a network. The fourth is **quality** and short weight. The fifth is the most important. Rice and wheat fill the stomach and do not nourish. Pulses, oil and vegetables are missing. Rice fortified with iron has been distributed everywhere since 2024, and scientists disagree about its benefits and risks.",
+    "**Reforms** have succeeded where governments wanted them. **Chhattisgarh** took the shops away from private dealers after 2004 and gave them to village councils and women's groups, raised the commission, painted the lorries yellow and informed people by message when the grain was on its way. **Tamil Nadu** never abandoned the universal system and has the lowest leakage, because everybody watches. Decentralised purchase saves transport and allows local grains. Social audits, scales connected with the machine and a telephone number for complaints which is really answered complete the picture.",
+    "Should grain be replaced by **cash**? Cash is easier to send, gives a choice and ends the storage of enormous stocks. But prices rise while the amount remains the same, markets may be distant, and money in the household is often controlled by men. In trials in several Union Territories and States many people, above all women in remote places, preferred grain. A **choice** between the two in places with good markets seems more sensible than a general replacement. The committee under **Shanta Kumar** recommended in 2015 that the capable States should organise their own purchase, that coverage be reduced to forty per cent and that cash transfers begin in large cities. The government did not adopt the reduction.",
+    "How **secure** is India then? With regard to grain very secure. It feeds eighty crore people free of charge and is at the same time the largest exporter of rice in the world. With regard to nutrition the picture is less favourable. In the last national surveys about a third of the children under five were stunted, though the share has declined, and more than half of the women were anaemic. The government objects to the method of the Global Hunger Index, on which India ranks low, and some of the objections are justified. The children are nevertheless too short. Their growth depends on the health of the mother, on breast-feeding, vaccination, clean water and toilets, and on eggs, milk and pulses, of which they receive too little.",
+    "The next steps follow from this. The lists should be renewed after the Census of 2027. Pulses, oil and local millets should be added to the ration. Eggs should be offered in every school. The stocks should be smaller and move faster. The greatest attention should be given to the first thousand days of life, in which it is decided how a body and a brain will develop. In 1966 people said that India lived from ship to mouth, since it depended on the arrival of American wheat. **To have ended this is one of the great achievements of the Republic. The next will have to be measured not in tonnes but in centimetres**, on the wall of the anganwadi where the height of children is marked."
    ],
    "src": "PRS on the Demand for Grants 2026-27, Food and Public Distribution; reference entries on the PDS, the National Food Security Act and the FCI"
   },
@@ -193,25 +158,16 @@
    "h": "Technology missions in agriculture",
    "q": "Assess the role of technology missions in Indian agriculture.",
    "paras": [
-    "A **mission** is a programme with one clear goal, a time limit, its own leader and money, and all departments at one table. The idea came from space and dairy. **Sam Pitroda** led a set of six in the middle of the 1980s under Rajiv Gandhi, on water, immunisation, literacy, oilseeds, telephones and milk.",
-    "**The Green Revolution** was a mission before the word. New **dwarf** seeds of wheat (**Lerma Rojo, Sonora 64**, then **Kalyan Sona**) and rice (**IR-8**), irrigation, fertiliser, credit, and assured prices were brought together from **1966** in the best districts. Wheat production doubled in a few years. **Gains**: end of dependence, higher income, less pressure on forests. **Losses**: limited to some regions and crops, larger farmers first, falling water, poisoned soil and lost varieties.",
-    "**Technology Mission on Oilseeds (1986)** is the classic of its kind. Edible oil was the second largest import after petrol. The mission joined **four parts**: better seeds and methods, processing after harvest, services to farmers, and **prices with storage and marketing**. Production doubled within ten years, from about 11 to 22 million tonnes. This was the **Yellow Revolution**. India was nearly self-sufficient by **1993**. Then duties were lowered, cheap palm oil flowed in, and imports climbed to more than half of what we eat. The lesson is plain: **a mission can win the field and lose at the customs house.**",
-    "**Pulses** were added in 1990, palm oil and maize later.",
-    "**Technology Mission on Cotton (2000)**, in time with the arrival of **Bt cotton (2002)**. Production trebled and India became an exporter. Later the **pink bollworm** grew resistant, seed became dear, yields stagnated and farmers in dry areas took on debt.",
-    "**National Horticulture Mission (2005)**, now MIDH, for fruit, flowers and spices: planting material, green houses, cold stores. India stands second in fruits and vegetables.",
-    "**National Food Security Mission (2007)** for rice, wheat and pulses in districts with low yields.",
-    "**National Mission for Sustainable Agriculture (2014)** under the climate plan: soil cards, dry farming, organic clusters.",
-    "**The present generation.**",
-    "**National Mission on Edible Oils**: palm oil (**2021**), with the North-East and Andamans in view, criticised because of forests and water, and oilseeds (**2024**).",
-    "**Pulses mission (2025)**: self-sufficiency by about 2030, with assured purchase of tur, urad and masoor.",
-    "**Natural farming (2024)**. **Digital Agriculture (2024)**. **High-yielding seeds** and **cotton productivity** (budget of 2025). **Makhana Board** in Bihar. **Bamboo**, **honey**, **saffron**, **beekeeping**.",
-    "**Results.** In 2025-26 oilseeds reached a record of **43.3 million tonnes**, foodgrains **378.5**.",
-    "**Other coloured revolutions** for memory: **white** (milk), **blue** (fish), **golden** (fruit and honey), **silver** (eggs), **pink** (medicines, onions, prawns), **brown** (coffee or fertiliser), **round** (potato), **red** (meat and tomato). Books differ on some of them.",
-    "**Why do missions succeed?** One responsible person. **End-to-end** thinking from seed to sale. Money at the right moment. Scientists in the field. Fair price at the end.",
-    "**Why do they fade?** Too many at the same time, so that nothing is special any more. Targets of area and not of income. Imports against them. Weak **extension**: the village worker has forms and no time. Subsidised equipment that rusts. Little for **rainfed** areas, tenants and women. End of the money, end of the mission.",
-    "**What should the next ones aim at?** **Dryland** farming: millets, pulses, small ponds. **Water** and soil carbon. **Climate** proof seeds. **Residue** use against stubble smoke. **Small machines** for small plots. Processing in the village. **Research**: the State agricultural universities have a third or more of posts vacant.",
-    "**Genetic technology.** Bt cotton is the only genetically modified crop allowed for general cultivation. **GM mustard** (DMH-11) received environmental release in **2022**, and in **2024** two judges of the Supreme Court gave a split verdict. **Genome editing** changes a plant's own genes without adding foreign ones and is under easier rules since 2022. Two rice varieties so made were announced in **May 2025**.",
-    "**The balance.** **C. Subramaniam**, **Swaminathan** and **Verghese Kurien** had no better technology than others of their day. They had the freedom to decide, the ear of the Prime Minister and the patience to stay ten years at one task. **Today the technology is there**. What is rare is the ten years."
+    "Government departments divide a problem into parts, and each works on its own. Seeds belong to one, water to a second, credit to a third and imports to a fourth. A **mission** reverses this. It begins with one clearly defined aim, receives a time limit, a responsible head and its own money, and brings all those who are needed to one table. The method had proved itself in the space programme and in dairying. In the middle of the 1980s **Sam Pitroda** persuaded Rajiv Gandhi to start a set of technology missions, on drinking water, immunisation, literacy, oilseeds, telecommunications and dairying.",
+    "The model had existed earlier without the name. The **Green Revolution** was in effect a mission. From 1966 the minister **C. Subramaniam**, the scientist **M.S. Swaminathan** and the administrator B. Sivaraman brought together dwarf seeds of wheat developed by Norman Borlaug in Mexico, new varieties of rice, irrigation, fertiliser, credit and an assured price, and concentrated them on the districts with the best conditions. Wheat production doubled within a few years, and the dependence on American grain ended. The costs became visible later. The gains were limited to a few crops and regions, larger farmers profited first, groundwater sank, soils were exhausted and thousands of local varieties disappeared.",
+    "The **Technology Mission on Oilseeds** of May **1986** is regarded as the classical case. Edible oil had become the second most expensive import after petroleum. The mission combined four elements: better seeds and methods of cultivation, better processing, services and inputs for farmers, and support for prices, storage and marketing. Production doubled from about eleven million tonnes to about twenty-two within a decade, and by the early 1990s the country was nearly self-sufficient. This became known as the **Yellow Revolution**. Then, in the course of liberalisation and under the rules of world trade, tariffs were reduced. Cheap palm oil from Indonesia and Malaysia entered, and today more than half of the edible oil is imported again. The lesson is that a mission can win in the field and lose at the customs house, if trade policy and agricultural policy do not know of each other.",
+    "In **1990** pulses were included, and later oil palm and maize. The **Technology Mission on Cotton** of 2000 coincided with the introduction of the genetically modified **Bt cotton** in 2002. Production rose nearly threefold within some ten years, and India became a leading exporter. Afterwards yields stagnated. The pink bollworm had become resistant, seeds had become dearer, and farmers in rainfed districts such as Vidarbha carried a debt that one failed monsoon could make unbearable. The **National Horticulture Mission** of 2005 supported planting material, greenhouses and cold stores, and contributed to making India the second largest producer of fruits and vegetables. The **National Food Security Mission** of 2007 worked on rice, wheat and pulses in districts with low yields and exceeded its first targets. The mission for **sustainable agriculture** belongs to the climate plan and gave rise to the soil health card.",
+    "The **present generation** consists of missions on edible oils, with a part for oil palm approved in 2021 and one for oilseeds approved in 2024, on natural farming and on digital agriculture, both of 2024, and on **pulses** of 2025, which aims at self-sufficiency in pigeon pea, black gram and lentil by about 2030 and promises purchase for several years. The budget of 2025 added missions for high-yielding seeds and for the productivity of cotton, and a board for makhana in Bihar. The extension of oil palm in the North-East and in the Andaman Islands is criticised, because the tree needs much water and replaces forests rich in species. In 2025-26 the production of oilseeds reached a record of **43.3 million tonnes** and that of foodgrains 378.5 million.",
+    "For examinations it is customary to remember the **coloured revolutions**: green for grain, yellow for oilseeds, white for milk, blue for fish, golden for fruit and honey, silver for eggs and round for potatoes. For pink, red, brown and grey the books differ, so that one should not rely on them.",
+    "Why do some missions **succeed**? They have one responsible person who remains long enough. They think from the seed to the sale. Money arrives before sowing and not after. Scientists leave their institutes. And there is a fair price at the end, for without it no farmer repeats an experiment. Why do others **fade**? There are too many at the same time, so that a mission becomes an ordinary scheme with a more ambitious name. Targets are formulated in hectares and not in income. Imports work against them. The extension worker in the village has many forms and no time. Subsidised machines rust because nobody repairs them. Rainfed regions, tenants and women receive little. And when the money ends, the mission ends as well.",
+    "The most sensitive subject of the present is **genetic technology**. Bt cotton remains the only genetically modified crop that may be grown commercially. The mustard hybrid **DMH-11**, developed at the University of Delhi, received permission for environmental release in October 2022. In July 2024 two judges of the Supreme Court differed on whether this was lawful, and both asked for a national policy. **Genome editing** changes a gene of the plant itself without introducing a foreign one. It has been subject to easier rules since 2022, and the first two varieties of rice were announced in May 2025. The questions remain who owns the seed, how risks are examined independently and whether the consumer is informed.",
+    "What should **future missions** aim at? The greatest reserves lie in dryland farming, with millets, pulses, small ponds and soil carbon. Seeds that withstand heat, floods and salt are needed within a few years. Straw should be turned into fuel or fodder so that nobody has to burn it. Small machines have to be developed for small plots. Above all, the institutions of research must be repaired, since in the State agricultural universities a large part of the posts is vacant.",
+    "The persons who carried through the Green Revolution and Operation Flood possessed no better technology than their contemporaries in other countries. What distinguished them was that they were free to decide, had the support of the highest level of government, and remained at their task for a decade or longer. Verghese Kurien stayed at Anand all his life. **Technology can be bought, and money can be voted within a day. Continuity is the scarce resource**, and a State that transfers the director of a mission every eighteen months should not be surprised by the result."
    ],
    "src": "PIB on crop estimates 2025-26; reference entries on the Green Revolution and Operation Flood; earlier notes on this site"
   },
@@ -219,25 +175,219 @@
    "h": "Economics of animal rearing",
    "q": "Discuss the economics of animal rearing in India and its role in farmers' income.",
    "paras": [
-    "**The living bank.** For a small farmer a buffalo is a daily income, a goat is a savings account and a hen is pocket money for the wife. Crops pay twice a year, milk pays **every morning**.",
-    "**Size.** Livestock gave **24.84 per cent** of the value added of agriculture in **2024-25** and **4.8 per cent** of that of the whole economy. It has grown by some 5 to 7 per cent a year for a decade, faster and more steadily than crops. **Milk**: **253.81 million tonnes** in **2025-26**, a **quarter** of the world and the first place since 1998. Eggs: 111 per person a year. **Meat**: **10.63 million tonnes**. In fish India belongs to the first three countries, and **shrimp** is its star among exports. The livestock census of 2019 counted about 193 million cattle, 110 million buffaloes and **149 million goats**.",
-    "**Why is it good for the poor?** Animals are divided more equally than land. The landless and small farmers own most of them. **Women** do about three quarters of the work. They feed on straw and grass that nobody else uses, give dung for the field and the stove, and can be sold in need. In a drought they are the last insurance.",
-    "**The dairy model.** In **1946** farmers of **Kaira** in Gujarat struck against a private monopoly and formed a cooperative with the help of **Tribhuvandas Patel** and Sardar Patel. **Verghese Kurien** made **Amul** of it. **Operation Flood (1970 to 1996)** carried the **Anand pattern** through the land. Three tiers: village society, district union with its own dairy, State federation for the brand. The farmer owns the whole and receives up to **75 to 80 per cent** of what the consumer pays, more than in most countries. The first money came from the sale of European gift milk powder.",
-    "**The accounts of a cow.** **Feed** makes about **two thirds** of the cost. A dry cow eats as well. **Yield** is low, on average below half of that in Europe, although crossbreds and good buffaloes do better. Disease, heat and late calving eat the profit. A farmer with two animals counts no wages for his own family. If he did, he might often find a loss. **Gain comes with scale, green fodder and health.**",
-    "**Problems.**",
-    "**Fodder**: shortage of green fodder is estimated at more than a tenth, some say a third. The area under fodder has fallen, and common pastures have been encroached.",
-    "**Disease**: foot and mouth disease costs thousands of crores. **Lumpy skin** disease killed about two lakh cattle in **2022**. Vets are too few.",
-    "**Breeding**: artificial insemination reaches about a third. Native breeds such as **Gir, Sahiwal** and Tharparkar, strong in heat, were neglected.",
-    "**Unproductive cattle**: bans on slaughter in many States and fear on the roads have ended the market for old animals. Owners let them loose, and they eat the neighbours' crops.",
-    "**Climate**: cattle emit **methane**, and suffer from heat themselves.",
-    "**Markets**: most milk is still sold loose, and purity is uncertain. Credit goes to crops. Few animals are insured.",
-    "**Policy.** **Rashtriya Gokul Mission (2014)** for native breeds. **National Livestock Mission** for goats, poultry and fodder. **Vaccination** of all animals against foot and mouth disease since **2019**, free of charge. Ear tags with twelve digits (**Bharat Pashudhan**). **Animal Husbandry Infrastructure Fund** (2020). **Kisan Credit Cards** for herders and fishermen. **PM Matsya Sampada Yojana (2020)** for fish. **White Revolution 2.0 (2024)** for new cooperatives. **Sex-sorted** semen, so that more females are born.",
-    "**Other branches.** **Poultry** has changed from the backyard to an industry with **contract** farming: the company gives chicks and feed and buys at a fixed rate. The grower has less risk and little voice. **Goats** need small capital and multiply quickly. **Bees** raise the harvest of neighbours' fields. **Silk**: India is second in the world. **Pigs** matter in the North-East, where African swine fever struck. **Pastoral people** such as Raika, Gujjar and Bakarwal keep breeds and grasslands alive and are treated as trespassers.",
-    "**The way forward.** Fodder on fallow land and silage as a village business. Mobile clinics. Balanced feed from cheap local material. Dung for gas, as in **GOBARdhan**. Chilling near the village. Producer companies of women, as in **Shreeja** in Andhra Pradesh, which women alone own. Honest answers on stray cattle.",
-    "**Risk and dignity.** The committee on **doubling farmers' income** saw in animals the quickest way. A crop fails in one night of hail. A herd fails slowly, and warns. In dry districts families with animals have shown greater resilience than those with cotton alone. The cow has become a symbol in public speech. In the account book of the poor she was always something more modest and more useful: **a wage that comes home by itself in the evening**."
+    "For a small farmer the crop is like a lottery with two draws a year. A buffalo, on the other hand, pays every morning and every evening. A goat can be sold when a child falls ill, and the hens provide money that often belongs to the woman of the house. Animals are thus a wage, a savings bank and an insurance at the same time. This explains why livestock has become the most dynamic part of Indian agriculture.",
+    "According to the official review of December 2026 livestock contributed **24.84 per cent** of the value added of agriculture in 2024-25 and 4.8 per cent of that of the entire economy. For about a decade it has grown by some five to seven per cent a year, faster and more steadily than crops. **Milk** production reached 253.81 million tonnes in 2025-26, about a quarter of the world's total. India has held the first place since 1998. The availability of eggs is 111 for each person a year, and the production of meat 10.63 million tonnes. In fish the country is among the three largest producers, and shrimps are its most valuable seafood export. The census of 2019 counted about 193 million cattle, 110 million buffaloes and 149 million goats.",
+    "Why is this sector especially important for the **poor**? Livestock is distributed much more equally than land. Marginal farmers and the landless own the majority of the animals. **Women** perform about three quarters of the work. The animals live on straw, grass and residues that have no other use, give dung for the field and the hearth, and pull ploughs and carts where no tractor pays. Studies have shown that districts in which livestock provides a larger share of income have suffered less from agrarian distress. In a drought it is the last thing to be sold.",
+    "The most successful model of rural organisation in India was developed in **dairying**. In 1946 the farmers of Kaira in Gujarat refused to deliver their milk to a private company that had been given a monopoly. With the support of Sardar Patel, Morarji Desai and Tribhuvandas Patel they formed a cooperative, for which the young engineer **Verghese Kurien** built up the brand **Amul**. **Operation Flood**, from 1970 to 1996, extended the pattern of Anand to the country, financed at first by the sale of milk powder and butter oil given by Europe. It has three tiers. The village society collects the milk and pays according to its fat content, the district union processes it, and the State federation sells it. Since the farmers own all three, they receive seventy-five to eighty per cent of what the consumer pays, a larger share than in most countries.",
+    "The **economics of a single animal** is less favourable than the national totals. **Feed** makes up about two thirds of the cost of milk. A cow that is not in milk eats as well. The average yield is below half of that in Europe, though crossbreds and good buffaloes give much more than ordinary animals. Late calving, disease and heat consume the profit. A family with two animals does not count its own work. If it were valued at the minimum wage, many would discover that they are making a loss. The activity is nevertheless rational, since the family has labour for which nobody else would pay. A real profit arises with a somewhat larger number of animals, green fodder and regular health care.",
+    "Several **problems** limit further growth. The first is **fodder**. Estimates of the shortage of green fodder differ widely, from more than a tenth to about a third. The area under fodder crops is small, and the common pastures of the villages have been occupied. The second is **disease**. Foot and mouth disease costs thousands of crores each year, and the lumpy skin disease killed about two lakh cattle in 2022. There are too few veterinary doctors. The third is **breeding**. Artificial insemination reaches about a third of the animals, and indigenous breeds such as Gir, Sahiwal and Tharparkar, which tolerate heat and disease, were neglected for a long time.",
+    "The fourth is the question of **unproductive cattle**. In an ordinary economy a farmer sells an animal that no longer gives milk and buys a younger one with the proceeds. In many States the law prohibits the slaughter of cattle, and traders are afraid of violence on the road. The old animals have therefore lost their price, and owners let them loose. They wander along highways and destroy crops. Shelters are full and expensive. Whatever one thinks of the religious side, the economic consequence has to be faced, and many farmers have changed to buffaloes and goats. The fifth is the **climate**. Cattle emit methane, a powerful greenhouse gas, and themselves suffer from heat, which reduces the milk yield. The sixth is the **market**, since a large part of the milk is sold loose and its purity is uncertain, while banks and insurers know little about animals.",
+    "**Policy** has given more attention to the sector than formerly. The Rashtriya Gokul Mission of 2014 supports indigenous breeds and artificial insemination. The National Livestock Mission promotes goats, poultry, pigs and fodder. Since 2019 all cattle and buffaloes have been vaccinated free of charge against foot and mouth disease. Animals receive an ear tag with a twelve-digit number. A fund of 2020 supports dairies and feed plants, and Kisan Credit Cards have been opened to keepers of animals and to fishermen. The PM Matsya Sampada Yojana, also of 2020, promotes fisheries, and under the name White Revolution 2.0 new dairy cooperatives are being founded in villages that have none.",
+    "Other branches follow their own economics. **Poultry** has changed from the backyard into an industry in which companies deliver chicks and feed and take back the grown birds at a fixed rate. The grower is relieved of the market risk but has little influence on the terms. **Goats** multiply quickly and need little capital. **Bees** increase the harvest of the neighbour's mustard. In **silk** India occupies the second place in the world. **Pigs** are important in the North-East, where African swine fever caused heavy losses. **Pastoral communities** such as the Raika, the Gujjar and the Bakarwal maintain breeds and grasslands and manure the fields through which they pass, but administrations treat them as intruders.",
+    "The way **forward** is not mysterious. Fodder can be grown on fallow land and turned into silage as a village business. Mobile clinics should come to the animals. Balanced feed from local materials lowers costs. Dung can be converted into gas and manure. Milk must be chilled near the place where it is produced. Companies owned by women producers, such as Shreeja in Andhra Pradesh, show that the persons who do the work can also hold the shares. And a sincere answer has to be found to the question of stray cattle. The committee on **doubling farmers' income** under Ashok Dalwai regarded animals as one of the most promising sources. **They will not make anybody rich quickly. But a crop can be destroyed by one night of hail, while a herd gives an income on every day of the year**, and for a family without reserves regularity is worth more than a high average."
    ],
    "src": "PIB year-end review of Animal Husbandry and Dairying, December 2026; reference entries on Operation Flood and livestock in India"
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-24",
+ "qa": [
+  {
+   "q": "(a) Critically examine the present system of farm subsidies and minimum support prices. (b) How can the public distribution system move from food security to nutrition security?",
+   "marks": 15,
+   "words": 250,
+   "intro": "Support for farmers and cheap grain for consumers ended India's dependence on imports. The same policies now create problems of water, soil, cost and nutrition.",
+   "parts": [
+    {
+     "h": "(a) Subsidies and support prices",
+     "points": [
+      {
+       "b": "Protection from risk",
+       "t": "Support prices guard farmers against a crash at harvest."
+      },
+      {
+       "b": "Food security",
+       "t": "Assured purchase helped the Green Revolution and filled public stocks."
+      },
+      {
+       "b": "Uneven reach",
+       "t": "The Shanta Kumar Committee (2015) found that about 6 per cent of farmers sold at support price."
+      },
+      {
+       "b": "Two-crop bias",
+       "t": "Rice and wheat receive most purchase and discourage pulses and oilseeds."
+      },
+      {
+       "b": "Soil imbalance",
+       "t": "Cheap urea leads to excess nitrogen and lower soil health."
+      },
+      {
+       "b": "Falling water",
+       "t": "Free power for pumps lowers groundwater in the north-west."
+      },
+      {
+       "b": "Displaced investment",
+       "t": "Gulati and others found higher returns from research and roads than from input subsidies."
+      },
+      {
+       "b": "Legal guarantee",
+       "t": "It would give certainty, but unlimited purchase could be costly and distort crops."
+      },
+      {
+       "b": "Better design",
+       "t": "Limited purchase per farmer, wider crops and income support including tenants would be fairer."
+      }
+     ]
+    },
+    {
+     "h": "(b) From grain to nutrition",
+     "points": [
+      {
+       "b": "Wide cover",
+       "t": "About 80 crore people receive free grain, which prevents hunger on a large scale."
+      },
+      {
+       "b": "Outdated lists",
+       "t": "Use of the 2011 Census leaves out about ten crore people by some estimates."
+      },
+      {
+       "b": "Diverse basket",
+       "t": "Pulses, oil and local millets should join rice and wheat."
+      },
+      {
+       "b": "Early childhood",
+       "t": "The first thousand days need support for mothers, breastfeeding and health care."
+      },
+      {
+       "b": "School meals",
+       "t": "Eggs, milk and vegetables would improve protein intake."
+      },
+      {
+       "b": "Local purchase",
+       "t": "Ragi in Karnataka and millets in Odisha link farmers with nutrition programmes."
+      },
+      {
+       "b": "Less leakage",
+       "t": "Digital records and social audits helped States such as Chhattisgarh."
+      },
+      {
+       "b": "No denial",
+       "t": "A failed fingerprint should never stop a ration."
+      },
+      {
+       "b": "Clean surroundings",
+       "t": "Safe water and toilets help the body use the food it receives."
+      }
+     ]
+    }
+   ],
+   "close": "India has won the battle for grain. The next task is to use the same public effort for healthy soils, fair farm income and well-nourished children.",
+   "plus": [
+    {
+     "b": "Data",
+     "t": "Paddy (common) support price for kharif 2026-27 is 2,441 rupees a quintal."
+    },
+    {
+     "b": "Scholar",
+     "t": "Amartya Sen showed that famine can occur without a great fall in food supply."
+    },
+    {
+     "b": "Case",
+     "t": "PUCL (2001) turned food schemes into legal entitlements."
+    },
+    {
+     "b": "Rule",
+     "t": "The peace clause of Bali (2013) protects India's public food stocks at the WTO."
+    }
+   ]
+  },
+  {
+   "q": "(a) Why is livestock important for small farmers? (b) What limits its growth, and how can these limits be overcome?",
+   "marks": 10,
+   "words": 150,
+   "intro": "Livestock gave 24.84 per cent of the value added of agriculture in 2024-25. It provides regular income where crops pay only at harvest.",
+   "parts": [
+    {
+     "h": "(a) Importance",
+     "points": [
+      {
+       "b": "Daily income",
+       "t": "Milk brings money throughout the year."
+      },
+      {
+       "b": "Shared ownership",
+       "t": "Animals are spread more equally than land among poor families."
+      },
+      {
+       "b": "Women's work",
+       "t": "Women do about three quarters of the work and can gain direct income."
+      },
+      {
+       "b": "Insurance",
+       "t": "A goat or cow can be sold in sickness or drought."
+      },
+      {
+       "b": "Use of residues",
+       "t": "Animals turn straw and grass into milk, manure and energy."
+      },
+      {
+       "b": "Strong growth",
+       "t": "The sector has grown faster and more steadily than crops for a decade."
+      },
+      {
+       "b": "Cooperative strength",
+       "t": "Dairy cooperatives return 75 to 80 per cent of the consumer price to producers."
+      }
+     ]
+    },
+    {
+     "h": "(b) Limits and remedies",
+     "points": [
+      {
+       "b": "Fodder shortage",
+       "t": "Silage, better commons and fodder on fallow land would help."
+      },
+      {
+       "b": "Low yield",
+       "t": "Better breeding and balanced feed can raise output without more animals."
+      },
+      {
+       "b": "Disease",
+       "t": "Regular vaccination and mobile clinics should reach every village."
+      },
+      {
+       "b": "Stray cattle",
+       "t": "States need an honest and funded plan for unproductive animals."
+      },
+      {
+       "b": "Heat and methane",
+       "t": "Shade, improved feed and hardy breeds reduce both loss and emission."
+      },
+      {
+       "b": "Weak credit",
+       "t": "Kisan Credit Cards and insurance should cover animal keepers fully."
+      },
+      {
+       "b": "Loose market",
+       "t": "Village chilling and testing would improve quality and price."
+      }
+     ]
+    }
+   ],
+   "close": "Animals offer a steady path to higher farm income. Fodder, health and producer-owned markets would give the poorest keepers the largest benefit.",
+   "plus": [
+    {
+     "b": "Data",
+     "t": "Milk output reached 253.81 million tonnes in 2025-26, about a quarter of the world total."
+    },
+    {
+     "b": "Example",
+     "t": "Shreeja in Andhra Pradesh is a milk company owned by women."
+    },
+    {
+     "b": "Committee",
+     "t": "The Dalwai Committee treated livestock as a major source for raising farmers' income."
+    }
+   ]
+  }
+ ]
 }

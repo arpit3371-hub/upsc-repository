@@ -7,7 +7,7 @@
  "gs": "GS3",
  "subject": "Economy",
  "title": "Indian economy: growth, planning, resources and employment",
- "summary": "National income, planning, mobilisation of resources, employment, money and inflation, and the external sector.",
+ "summary": "National income, planning, resources, employment, money and inflation, and the external sector, in full chapters.",
  "intro": "The first line of the economy syllabus names planning, resources, growth, development and employment. These six chapters treat each of them, and add money and foreign trade, without which the rest cannot be understood.",
  "sections": [
   {
@@ -146,23 +146,14 @@
    "h": "Growth, development and national income",
    "q": "Distinguish between economic growth and development. How is national income measured in India?",
    "paras": [
-    "**Growth** is a rise in the output of goods and services. It is measured in one number and may be quick. **Development** is wider. It includes health, schooling, choice, better distribution and a change of structure, in which people move from low to high productivity. A country may grow without developing, if the gains stay with a few or if forests are sold as income. It can hardly develop for long without growing.",
-    "**The main measures.**",
-    "**GDP** is the money value of all **final** goods and services produced **within** a country in a year. Only final goods count, since the flour in the bread would otherwise be counted twice.",
-    "**GNP** adds net income from abroad: what Indians earn outside minus what foreigners earn here.",
-    "**NNP** subtracts depreciation, the wear of machines. At factor cost it is the traditional **national income**. Divided by the population it gives **income per head**.",
-    "**GVA** is output minus inputs, seen from the producer. **GDP equals GVA plus taxes on products minus subsidies on products.**",
-    "**Three ways of counting** should give the same result. The **production** method adds the value added by each sector. The **income** method adds wages, rent, interest and profit. The **expenditure** method adds private consumption, government consumption, investment and exports minus imports.",
-    "**Nominal** GDP uses the prices of the year. **Real** GDP uses the prices of a base year and shows true growth. The ratio of the two is the **GDP deflator**, a broad measure of prices.",
-    "**History of counting in India.** **Dadabhai Naoroji** made the first estimate for 1867 to 1868 and found about twenty rupees a head. **V.K.R.V. Rao** used scientific methods in the 1930s. The National Income Committee of **1949** had **P.C. Mahalanobis** as chairman. Today the **National Statistics Office** does the work.",
-    "**The new series.** On **27 February 2026** the base year was moved from 2011-12 to **2022-23**. It uses new data, among them those of the goods and services tax, better surveys of small firms, and separate price changes for inputs and outputs. A base year should be normal and recent, since the basket of a country changes.",
-    "**Latest figures.** Real GDP grew by **7.1 per cent in 2024-25** and by an estimated **7.6 per cent in 2025-26**. In **July to September 2026** it grew by **7.9 per cent**. Services rose by 8.8 per cent, while agriculture grew by only 2.1, because of bad weather. **Investment** rose by 10.4 per cent and private consumption by 7.1.",
-    "**Structure.** In value added agriculture has less than a fifth, industry a little more than a quarter and services more than half. In **employment** agriculture still held **43 per cent** in 2025. This gap is the central fact of the Indian economy.",
-    "**Growth theories.** The **Harrod-Domar** model says that growth equals the **savings rate divided by the capital-output ratio**. A country that saves 30 per cent and needs four rupees of capital for one of output grows at 7.5. **Robert Solow** showed that capital alone meets falling returns, and that lasting growth comes from **technology**. **Paul Romer** explained technology by investment in **ideas and people**. **W.W. Rostow** described five stages.",
-    "**What GDP does not see.** Unpaid work of women, black money, the condition of nature, the distribution of income and the peace of mind. It counts the repair after a flood as a gain. **Simon Kuznets**, who built the measure, warned that the welfare of a nation can hardly be read from it.",
-    "**Other measures.** The **Human Development Index** of **Mahbub ul Haq** and **Amartya Sen** (1990) joins life expectancy, schooling and income. There are further the inequality-adjusted index, the **Multidimensional Poverty Index**, **Green GDP**, **gross environment product**, which **Uttarakhand** has introduced, and the **Gross National Happiness** of Bhutan.",
-    "**Problems of Indian data.** The large informal sector must be estimated. The Census is late. Revisions change the picture after the debate is over. Experts have differed over the growth of the years after 2011.",
-    "A thermometer is needed by every doctor. But nobody is healthy only because the thermometer **has a new scale**."
+    "When newspapers report that the Indian economy has grown by seven or eight per cent, they are speaking about one thing only: the value of goods and services produced has risen by that proportion after removing the effect of prices. This is **economic growth**. It is a quantity, it can be expressed in a single number, and it can be achieved within a few years by adding labour, machines and land. **Economic development** is a wider idea. It includes growth, but it also asks whether people live longer, whether children learn, whether women can choose their work, and whether workers move from occupations of low productivity to occupations of higher productivity. A country that discovers oil may grow without developing, because the income goes to a few and the rest of the economy stays as it was. The opposite case, development without any growth over a long time, is hardly possible, since schools and hospitals have to be paid for out of a rising income.",
+    "The measurement of growth rests on the idea of **national income**. The starting point is the **gross domestic product**, which is the money value of all final goods and services produced within the borders of a country in one year. The word final is important. If the value of wheat, of flour and of bread were all added, the wheat would be counted three times, and so only the final product is taken, or, what amounts to the same thing, only the value added at each stage. If the net income that Indians earn abroad is added to the domestic product, the result is the **gross national product**. If the wear and tear of machines and buildings, called depreciation, is deducted, one arrives at the net national product, which at factor cost is the traditional national income. Divided by the population it gives **income per head**. The statistical office also publishes **gross value added**, which looks at the economy from the side of the producer. The two are connected by a simple relation: domestic product equals value added plus taxes on products minus subsidies on products.",
+    "The same total can be reached by **three methods**. The production method adds the value added by agriculture, industry and services. The income method adds the wages, rents, interest and profits which were earned in producing it. The expenditure method adds what was spent on it, that is, private consumption, government consumption, investment and exports minus imports. In theory all three agree. In practice they differ a little because the information comes from different sources, and the gap appears in the accounts as a discrepancy. A further distinction is that between **nominal** product, valued at the prices of the current year, and **real** product, valued at the prices of a base year. Only the second shows whether more has really been produced. The ratio between the two is called the **GDP deflator**, which is the broadest available measure of price changes.",
+    "India has a long tradition of such calculations. **Dadabhai Naoroji** estimated the income of a person for 1867 to 1868 at about twenty rupees a year and used the figure to show the poverty caused by British rule. **V.K.R.V. Rao** made the first estimates by scientific methods in the 1930s. After Independence the National Income Committee under **P.C. Mahalanobis**, appointed in 1949, laid the foundation of the present system, and the work is now done by the National Statistics Office. From time to time the **base year** has to be changed, because the structure of production changes and new industries appear while old ones lose their weight. On 27 February 2026 it was moved from 2011-12 to **2022-23**. The new series makes use of data from the goods and services tax and of better surveys of small enterprises, and corrects inputs and outputs separately for changes in prices, which had been demanded by critics of the earlier series.",
+    "According to these figures real domestic product grew by 7.1 per cent in 2024-25 and by an estimated 7.6 per cent in 2025-26. In the quarter from July to September 2026 the growth was 7.9 per cent. The details are more instructive than the total. Services grew by 8.8 per cent and investment by 10.4 per cent, but agriculture by only 2.1 per cent because of poor weather. The **structure** of the economy shows the central problem. Agriculture produces less than a fifth of the value added, industry somewhat more than a quarter and services more than half, yet agriculture still employed 43 per cent of all workers in 2025. A large part of the people thus shares a small part of the income, and this explains more about Indian poverty than any theory.",
+    "Economists have offered different explanations of **why** economies grow. In the model of Roy **Harrod** and Evsey **Domar** the rate of growth equals the share of income saved, divided by the amount of capital needed to produce one unit of output. A country that saves thirty per cent and needs four rupees of capital for one rupee of output would grow by 7.5 per cent. The First Five-Year Plan was built on this idea. Robert **Solow** showed in 1956 that adding capital alone brings smaller and smaller returns, and that lasting growth comes from technical progress. Paul **Romer** later explained technical progress itself as the result of investment in ideas and in educated people. W.W. **Rostow** described growth historically as a sequence of five stages, from traditional society through the take-off to the age of high mass consumption, a scheme which has been criticised because it takes one historical path as a rule for all.",
+    "Domestic product is a useful servant and a poor judge. It leaves out the unpaid work of women in the household, although without it no office or factory could open in the morning. It does not register the destruction of a forest as a loss, but counts the timber as a gain. The repair of houses after a flood increases it. It says nothing about distribution. Simon **Kuznets**, who developed the measure in the United States in the 1930s, warned that the welfare of a nation can scarcely be inferred from a measurement of national income. For India there is the additional difficulty that the large informal sector has to be estimated, and that the Census of 2021 was postponed. Economists have disagreed openly over the rates of growth after 2011.",
+    "For this reason other measures have been placed beside it. The **Human Development Index**, developed by **Mahbub ul Haq** with the help of **Amartya Sen** and published since 1990, combines life expectancy, schooling and income. The Multidimensional Poverty Index counts deprivations in health, education and living conditions. The idea of a green national product deducts the loss of natural wealth, and Uttarakhand has introduced a gross environment product of its own. Bhutan speaks of gross national happiness. For an examination answer the sensible conclusion is that growth should be regarded as a means. It gives a society the resources with which it can develop. Whether it does so depends on how the income is distributed, what the government does with its share, and whether the natural base is preserved for those who come later."
    ],
    "src": "PIB on the new GDP series (February 2026) and on GDP for July to September 2026; reference entry on the economy of India"
   },
@@ -170,23 +161,14 @@
    "h": "Planning in India: from five-year plans to NITI Aayog",
    "q": "Evaluate the achievements and failures of planning in India. How does NITI Aayog differ from the Planning Commission?",
    "paras": [
-    "**Why plan?** In 1947 India had little industry, few engineers and hungry villages. Private capital was weak and markets served those who could pay. The Soviet example impressed many. **M. Visvesvaraya** had published **Planned Economy for India** in **1934**. The **National Planning Committee** of the Congress met under Nehru from **1938**. Industrialists wrote the **Bombay Plan** in **1944**, **M.N. Roy** a People's Plan, and **S.N. Agarwal** a Gandhian one. There was more agreement than one might expect.",
-    "**The Planning Commission** was set up on **15 March 1950** by a resolution of the cabinet, not by the Constitution or by law. The Prime Minister was chairman. The **National Development Council (1952)** brought in the Chief Ministers. The type was **indicative** and democratic planning in a mixed economy.",
-    "**The plans.**",
-    "**First (1951 to 1956)**: agriculture, irrigation and power, on the Harrod-Domar model. Good harvests carried it beyond its target: 3.6 per cent against 2.1.",
-    "**Second (1956 to 1961)**: the **Mahalanobis** model. Build machines that build machines, and accept fewer consumer goods for a time. Steel plants at **Bhilai, Durgapur and Rourkela**. **C.N. Vakil and P.R. Brahmananda** objected that wage goods and jobs were neglected.",
-    "**Third (1961 to 1966)**: self-reliance. Two wars and drought broke it. Three years of **plan holiday** followed.",
-    "**Fourth (1969 to 1974)**: growth with stability, by the formula of **D.R. Gadgil** for aid to States. **Fifth (1974 to 1979)**: **removal of poverty** and minimum needs, ended early by the Janata government, which tried a **rolling plan**.",
-    "**Sixth and Seventh (1980 to 1990)**: poverty programmes, productivity, technology. Growth went above five per cent. Two **annual plans** bridged the crisis of 1990 to 1992.",
-    "**Eighth (1992 to 1997)**: planning for an open economy, with **human development** at the centre. **Ninth** and **Tenth**. The Tenth and the **Eleventh (2007 to 2012)**, which was to be **faster and more inclusive**, saw the highest growth, near eight per cent. **Twelfth (2012 to 2017)**: faster, more inclusive and **sustainable**. It was the last.",
-    "**Achievements.** A broad industrial base, dams, power, scientific institutes, the end of famine, growing literacy and life span, a middle class, and savings that rose from about a tenth of income to a third.",
-    "**Failures.** Growth of only about **3.5 per cent** a year until 1980, which **Raj Krishna** called the **Hindu rate of growth**. Controls turned into the licence raj. Public enterprises lost money. Land reform and primary schools were neglected. Targets of jobs were missed. States became petitioners, since about half of their aid depended on the Commission's discretion. **One size** was cut for all.",
-    "**The change.** The Commission was wound up in August **2014**. **NITI Aayog**, the National Institution for Transforming India, began on **1 January 2015**.",
-    "**Differences.** The Commission **gave money** to States, NITI does not. The Finance Ministry now does this. The Commission planned from above, and NITI is meant to work by **cooperative and competitive federalism**. All Chief Ministers sit in its **Governing Council**. It is a **think tank**, watches programmes and ranks States on health, water, schools and the global goals. The **Aspirational Districts** programme is its best-known field work.",
-    "**Criticism of NITI.** Without money it has little weight, and the voice of poorer States for extra funds has no longer a place. It is close to the government of the day. A planner who thinks for fifteen years is missing. Defenders reply that a market economy needs referees and ideas and not quotas.",
-    "**Present form of planning.** Medium-term budgets, missions with targets, **Viksit Bharat 2047**, the aim of a developed country in the hundredth year of freedom, **Gati Shakti** for infrastructure, State vision documents and **district** plans.",
-    "**Lessons.** Plans worked where they built what the market would not: canals, institutes, steel in 1955. They failed where officials decided how many scooters should be made. **East Asia** shows a third way, a State that plans exports and learns from failure.",
-    "The word plan has become old-fashioned. The need has not. A country that does not know where its workers of **2040** will find work has not become free of planning. It has only become **free of an answer**."
+    "At Independence almost everyone who thought about the Indian economy believed that it had to be planned. The country had little industry, few engineers and a population of which the great majority could not read. Private capital was scarce, and the market served those who could pay. The Soviet Union appeared to have become an industrial power within two decades by means of plans, while the capitalist countries had just passed through the depression. The engineer **M. Visvesvaraya** had published his Planned Economy for India in 1934, the Congress had set up a National Planning Committee under **Jawaharlal Nehru** in 1938, and in 1944 a group of leading industrialists drew up the **Bombay Plan**, which itself asked for a large role of the State. M.N. Roy proposed a People's Plan with emphasis on consumer goods, and S.N. Agarwal a Gandhian plan based on villages. They differed on what should be planned, but hardly on whether.",
+    "The **Planning Commission** was established by a resolution of the Cabinet on 15 March 1950. It had no basis in the Constitution or in a statute. The Prime Minister was its chairman. In 1952 the **National Development Council** was added, in which the Chief Ministers took part. The Indian method was described as democratic planning in a mixed economy. The State would build the basic industries, private enterprise would continue under regulation, and targets would be reached by investment, licences and persuasion and not by command as in the Soviet Union.",
+    "The **First Plan** (1951 to 1956) followed the Harrod-Domar model and gave priority to agriculture, irrigation and power. Helped by good harvests, it achieved a growth of 3.6 per cent a year against a target of 2.1. The **Second Plan** (1956 to 1961) was the boldest. It was based on the model of **P.C. Mahalanobis**, according to which a country that wishes to grow fast in the long run must first build the industries which produce machines, even if consumer goods remain scarce for a time. The steel plants of Bhilai, Durgapur and Rourkela belong to this period. **C.N. Vakil** and **P.R. Brahmananda** objected that a poor country needs food and cloth for its workers first, and that heavy industry creates few jobs. The **Third Plan** (1961 to 1966) aimed at self-reliance but was broken by two wars and by drought. For three years afterwards only annual plans were made.",
+    "The **Fourth Plan** (1969 to 1974) spoke of growth with stability and distributed central assistance to the States according to the formula of **D.R. Gadgil**. The **Fifth** (1974 to 1979) placed the removal of poverty and minimum needs in the foreground and was ended early by the Janata government, which experimented with a rolling plan. Under the **Sixth** and the **Seventh** (1980 to 1990) growth exceeded five per cent for the first time over a long period, but it was partly financed by debt. After the crisis of 1991 the **Eighth Plan** (1992 to 1997) changed the character of planning. The State was to concentrate on human development and infrastructure and to leave much else to the market. The **Eleventh Plan** (2007 to 2012), under the title faster and more inclusive growth, coincided with a growth of close to eight per cent. The **Twelfth** (2012 to 2017) was the last.",
+    "What did planning **achieve**? It created a broad industrial base at a time when private firms could not have done so. It built dams, power stations, laboratories, institutes of technology and agricultural universities. The rate of saving rose from about a tenth of income to about a third. Famines ended, literacy and the expectation of life increased, and a class of engineers and managers grew up who later carried the software industry. The **failures** are equally clear. Until 1980 the economy grew by only about three and a half per cent a year, which the economist **Raj Krishna** called the Hindu rate of growth, so that income per head rose by little more than one per cent. Regulation developed into a system of licences and permits which protected established firms. Many public enterprises made losses. Land reform and primary education, on which the East Asian countries had built their success, were neglected. And the States had to appear as petitioners before a body in Delhi that decided on a considerable part of their assistance.",
+    "The Commission was dissolved in August 2014, and on 1 January 2015 **NITI Aayog**, the National Institution for Transforming India, took its place. The most important difference concerns **money**. The Planning Commission allocated funds to ministries and States, while NITI Aayog has none to allocate, and this task has passed to the Finance Ministry. The second concerns the **direction** of work. The Commission planned from above, while the new body is meant to work with the States in what is called cooperative and competitive federalism. All Chief Ministers are members of its Governing Council. It serves as a think tank, evaluates programmes, and compares States in rankings on health, water, education and the sustainable development goals. Its best-known practical work is the programme for the **aspirational districts**.",
+    "Opinions on the new arrangement are divided. Its supporters say that uniform plans had long ceased to fit a large and diverse market economy, and that the States gained freedom through the larger share of taxes granted by the Fourteenth Finance Commission. Its critics point out that an adviser without money is easily ignored, that nobody now looks after the special needs of poorer States, and that the long view has been lost, because ministries think in budgets and governments in elections. The need for a long view has not disappeared. It has returned under other names, in the vision of a developed India by **2047**, in the Gati Shakti plan for infrastructure, in missions with targets and in the vision documents of the States.",
+    "On the whole the record suggests a distinction that is helpful in the examination. Planning was successful where the State built what the market would not have provided in time: irrigation, steel in the 1950s, research, technical education. It failed where officials tried to decide who should produce how many scooters. The experience of South Korea and Taiwan shows a third possibility, in which the State supports particular industries for a limited period and withdraws the support if they do not succeed in exporting. **The question for India today is therefore not whether to plan, but what.** The education of workers, water, the growth of cities and the change to clean energy need decisions whose results will be visible only after twenty years, and no market price tells anybody today what they should be."
    ],
    "src": "Reference entries on five-year plans, the Mahalanobis model, the Planning Commission and NITI Aayog"
   },
@@ -194,24 +176,15 @@
    "h": "Mobilisation of resources: savings, taxes, markets and foreign capital",
    "q": "Discuss the sources of resource mobilisation for development in India and their limits.",
    "paras": [
-    "Development costs money before it earns any. The question is from whom it is taken, in what form, and who pays it back.",
-    "**Domestic savings** are the base. They come from **households**, private **companies** and the **government**. Gross savings stand at about **thirty per cent** of income, and households give the largest part. In recent years households have saved less in **financial** form and borrowed more, for homes, cars and telephones, while the share of **gold and property** remains high. Money in a locker builds no bridge. The task is **financialisation**: bank deposits, insurance, provident funds, mutual funds. Small savers have come to the stock market in crores.",
-    "**Investment** was about **30 per cent** of GDP in 2025-26. If a country invests more than it saves, the gap appears as a **current account deficit** and must be filled from abroad.",
-    "**Government resources.**",
-    "**Tax revenue.** **Direct** taxes fall on income: personal income tax and corporation tax. They are **progressive**. The **Income-tax Act, 2025**, in force from **1 April 2026**, replaced that of 1961 with fewer sections and one **tax year**. **Indirect** taxes fall on goods: **GST**, customs, excise on fuel. They are **regressive**, since the poor man pays the same on soap. The **tax to GDP** ratio of Centre and States together is some 17 to 18 per cent, well below the rich countries. **Reasons**: a large informal sector, untaxed farm income, exemptions and evasion.",
-    "**Non-tax revenue**: dividends of public companies and of the **Reserve Bank**, interest, fees, spectrum.",
-    "**Capital receipts**: borrowing, recovery of loans, **disinvestment**, and **monetisation** of assets.",
-    "**Borrowing** is right for assets that earn. The Centre plans a fiscal deficit of **4.3 per cent** of GDP in 2026-27. Interest takes about **40 per cent of its revenue receipts**, according to PRS. This is money for the past and not for the future.",
-    "**Financial markets.** **Banks** lend for working capital. For long projects the **bond market** should serve, but in India it is thin below the best ratings. **Development finance institutions** such as **NABFID (2021)** try to fill the hole. **Municipal bonds** are few. **Green bonds** of the State exist since 2023. **InvITs** and REITs sell shares in roads and buildings.",
-    "**Foreign resources.**",
-    "**Direct investment** brings money, technology and management, and stays. Gross inflow in **2025-26** was reported at about **95 billion dollars**, the highest so far. **Net** inflow was much smaller, near 7 billion, since investors took home profits and Indian firms invested outside.",
-    "**Portfolio** investment in shares and bonds comes and goes with the mood of the world.",
-    "**Loans**: commercial borrowing, World Bank, ADB, Japan. **Deposits** of Indians abroad. **Remittances** are the largest received by any country and are no debt.",
-    "**Aid** has become small, and India now gives it.",
-    "**Limits and dangers.** High taxes can drive work underground. Large public borrowing can **crowd out** private firms. Foreign loans carry the risk of the currency. Easy bank credit left a mountain of bad loans after 2012. It has since been cleared, and bad loans were down to **2.2 per cent** in 2025.",
-    "**What can be done?** Widen the base by data and simplicity, and not by raids. Tax property in cities and large farm incomes at State level. Cut **exemptions**. Collect **user charges** from those who can pay for power and water. Sell or lease idle land. Deepen bonds through insurance and pension funds. Punish evasion with certainty.",
-    "**The question of justice.** **Nicholas Kaldor**, in his report on Indian taxes of **1956**, asked for taxes on wealth, gifts and expenditure. They were tried, evaded and abolished. The **wealth tax** ended in 2015. Whether a new form is possible is debated all over the world.",
-    "**Kautilya** advised the king to take taxes as the bee takes honey, without hurting the flower. The modern form of the advice is: take from **many flowers**, take a little, and let the people **taste the honey**."
+    "Development costs money long before it earns any. A canal, a railway or a school has to be paid for years before a farmer harvests, a train runs or a pupil begins to work. The mobilisation of resources means finding this money, and it raises three questions at once: from whom is it taken, in what form, and who will have to repay it? The sources can be divided into domestic savings, the revenue and borrowing of the government, the financial markets, and capital from abroad.",
+    "**Domestic savings** are the foundation. They amount to about thirty per cent of the national income. Households contribute the largest part, followed by private companies, while the government as a whole has often saved nothing or less than nothing. The form of saving matters as much as the amount. For generations Indian families have placed a large part of their savings in gold and land. These are safe for the family, but gold in a locker builds no factory. Economists therefore speak of the **financialisation** of savings, that is, of their movement into bank deposits, insurance, provident funds and shares. This movement has become visible in recent years, as crores of small investors have entered mutual funds. At the same time households have increased their borrowing for houses, vehicles and consumption, so that their net financial saving has fallen. **Investment** was about thirty per cent of domestic product in 2025-26. When a country invests more than it saves, the difference appears as a deficit in the current account and has to be covered by foreign capital.",
+    "The second source is the **government**. Its most important instrument is **taxation**. Direct taxes on the income of persons and companies are progressive, which means that the rate rises with the ability to pay. The Income-tax Act of **2025**, in force since 1 April 2026, replaced the much-amended law of 1961 by a shorter text. Indirect taxes, above all the goods and services tax, customs duties and the excise on fuel, are regressive, because a poor and a rich person pay the same tax on a piece of soap. The Centre and the States together collect some 17 to 18 per cent of the domestic product in taxes, well below the share in developed countries. The reasons are the size of the informal sector, the exemption of agricultural income, numerous concessions, and evasion. **Non-tax revenue** consists of dividends of public enterprises and of the Reserve Bank, interest, fees and the sale of licences for the radio spectrum.",
+    "**Borrowing** is legitimate where it finances assets that will yield an income. The Centre plans a fiscal deficit of 4.3 per cent of the domestic product for 2026-27. The burden of earlier borrowing can be seen in the fact that **interest** consumes about forty per cent of its revenue receipts, money that cannot be spent on anything new. Other capital receipts come from the sale of shares in public enterprises and from **asset monetisation**, in which roads, power lines or station buildings that already exist are leased to private operators, so that the State can build new ones with the proceeds.",
+    "The third source is the **financial system**. Banks collect deposits which can be withdrawn at short notice and are therefore suited to working capital rather than to projects that last twenty years. When they were pushed to finance highways and power stations before 2012, many loans turned bad. For long-term projects a **bond market** would be appropriate, but in India it is still limited to a small number of borrowers of the best quality. Since 2021 a National Bank for Financing Infrastructure and Development has tried to fill the gap. New instruments such as infrastructure investment trusts and real estate investment trusts allow savers to buy a share in a road or an office building. The Centre has issued green bonds since 2023. Municipal bonds are still rare.",
+    "The fourth source is **foreign capital**. Direct investment is the most desirable form, since it brings technology, management and access to markets, and cannot leave the country overnight. In 2025-26 the gross inflow was reported at about 95 billion dollars, the highest so far. The net inflow was only about 7 billion, because foreign firms took their profits home and Indian companies invested abroad. Portfolio investment in shares and bonds follows the mood of the world and can turn within days. Commercial loans have to be repaid in foreign currency and become dearer when the rupee falls. The World Bank, the Asian Development Bank and Japan provide long-term loans on favourable terms. **Remittances** of Indians working abroad, the largest received by any country, are strictly speaking not capital, but they support families and pay for a good part of the deficit in trade. Foreign aid, which was indispensable in the 1960s, has become insignificant.",
+    "Each source has its **limits**. High tax rates encourage evasion and discourage enterprise. Large government borrowing may take savings away from private firms, an effect known as crowding out. Foreign loans carry the risk of the exchange rate. Easy bank credit can leave behind bad loans, which had risen above eleven per cent of all advances by 2018 and could be brought down to 2.2 per cent by 2025 only with new laws and much public money. There is also a social limit. If the well-to-do escape their share, the burden falls on consumption and hence on those who consume their entire income.",
+    "What, then, can be done? The tax base should be widened by simplicity and by the use of data, and not by harassment. Property in cities is taxed lightly almost everywhere, and large agricultural incomes are not taxed at all, although the Constitution allows the States to do so. Exemptions which have lost their purpose should end. Those who can afford it should pay for water and electricity. Insurance and pension funds should be allowed to invest more in good bonds. **Nicholas Kaldor**, who examined the Indian tax system in 1956, recommended taxes on wealth, gifts and expenditure. They were introduced, evaded and abolished one after the other, the wealth tax in 2015. Whether such taxes can be made to work is being discussed again throughout the world, since great fortunes have grown faster than incomes.",
+    "In the last analysis the willingness of people to contribute depends on what they receive. A citizen who sees that the road is good and the school works pays with less resentment. Kautilya advised the king to collect taxes as one plucks fruit from a garden, when it is ripe, and not to take what is unripe, since this would injure the source. **Resource mobilisation is therefore a matter not only of technique but of trust**, and trust is the resource that a government can mobilise only by its own conduct."
    ],
    "src": "PIB on the Economic Survey 2025-26 and PRS on the Budget 2026-27; Income Tax Department on the Act of 2025; reports on FDI in 2025-26"
   },
@@ -219,53 +192,31 @@
    "h": "Employment and unemployment",
    "q": "Explain the nature and types of unemployment in India. Why has growth not created enough good jobs?",
    "paras": [
-    "**Terms.** The **labour force** is made of those who work and those who look for work. The **labour force participation rate** is its share in the population. The **worker population ratio** counts only those with work. The **unemployment rate** is the share of the **labour force** without work. A person who has given up looking is not counted as unemployed. So the rate can fall for a sad reason.",
-    "**Three ways of measuring** were proposed by the **Dantwala** and **Bhagwati** committees. **Usual status** looks at the year, **current weekly status** at the last week, **current daily status** at each half day. The **Periodic Labour Force Survey** has given yearly figures since 2017 and **monthly** ones since 2025.",
-    "**Figures for 2025**, usual status, from fifteen years: participation **59.3 per cent**, men 79.1, women **40.0**. Unemployment **3.1 per cent**. Among **youth** from 15 to 29 it was **9.9 per cent**, and **13.6** in towns. By the weekly measure unemployment stood at **4.7 per cent** in November **2026**.",
-    "**How do they work?** **Self-employed 56.2 per cent**, down from 58.2 in 2023. **Regular wage 23.6**, casual labour **20.2**. By sector: **agriculture 43.0 per cent**, manufacturing **12.1**, construction 12.0, trade and hotels 12.9.",
-    "**Types of unemployment.**",
-    "**Disguised**: more people on a farm than are needed. If two leave, output does not fall. **Arthur Lewis** built his theory of development on them.",
-    "**Seasonal**: between harvests, or in tourism and sugar mills.",
-    "**Structural**: skills do not fit the jobs, or capital is lacking.",
-    "**Cyclical**: demand falls in a recession.",
-    "**Frictional**: the time between two jobs. **Technological**: machines replace hands.",
-    "**Educated** unemployment is a mark of India. The poor cannot afford to be without work. They take anything. The graduate waits for a government post. Among women with education the rate is highest.",
-    "**Underemployment** and low pay are the wider problem. An engineer who delivers food appears in the statistics as employed.",
-    "**Causes.**",
-    "Growth came from **services** that need few and skilled people, and from capital-heavy industry. **Employment elasticity**, the rise in jobs for each per cent of growth, was low for long periods. Manufacturing never became the ladder that it was in East Asia. **Firms stay small**: laws, credit and custom keep them there. **Schools** teach for examinations. Only a small part of workers have had formal **vocational training**. Women are held back by care, safety and custom. Agriculture is burdened with those whom nobody else takes. **Artificial intelligence** now threatens beginners' posts in the offices.",
-    "**Policy.**",
-    "**Wage work.** The Employment Guarantee Scheme of **Maharashtra** was the model for the national Act of **2005**, which promised **100 days** to each rural household. It raised wages, gave women work and helped in bad years. It was replaced from **1 July 2026** by the **Viksit Bharat Guarantee for Rozgar and Ajeevika Mission (Gramin) Act**. This promises **125 days**, allows a pause of **60 days** at sowing and harvest, sets amounts for each State, and shares the cost **60 to 40** with most States. Supporters expect better assets. Critics fear that a right which depended on demand has become a scheme that depends on **money**.",
-    "**Self-employment.** **Mudra** loans, Stand-Up India, self-help groups.",
-    "**Private jobs.** **Production linked incentives**, the incentive for new employment (**PM Viksit Bharat Rozgar Yojana**, 2025), internships.",
-    "**Skills.** Skill India, apprenticeship, industrial training institutes.",
-    "**Law.** Four **labour codes** in force since **21 November 2025**.",
-    "**What would help most?** Sectors with many jobs: garments, food processing, footwear, tourism, building, care of children and the old, green energy. Clusters with housing for workers, above all for **women**. Primary schools that teach to read. Apprenticeship from the ninth class. Public posts, of which many lakhs are vacant, filled in time. Cheap power and logistics for small firms.",
-    "**A calculation.** For some years to come several million young people will enter the labour market each year. **A demographic dividend is paid out only at the factory gate, the office door and the clinic.** Those who find these closed do not vanish. They stand at the tea stall and **have time to listen to anyone**."
+    "In a poor country hardly anybody can afford to be without work. This simple fact explains why the rate of unemployment in India is low in the statistics while the lack of work is the first complaint of young people in every survey. To understand the contradiction one has to begin with the concepts. The **labour force** consists of those who work and those who are looking for work. Its share in the population is the **labour force participation rate**. The share of those who actually work is the **worker population ratio**. The **unemployment rate** is the proportion of the labour force that has no work. A person who has given up looking is not counted at all, so that the rate can fall because of discouragement as well as because of success.",
+    "How long must a person be without work in order to count as unemployed? Committees under M.L. Dantwala and B.S. Bhagwati dealt with this question around 1970, and three measures came into use. **Usual status** looks at the activity during most of the past year. **Current weekly status** counts a person as employed who has worked for at least one hour in the past week. **Current daily status** looks at each half day and captures underemployment best. Since 2017 the **Periodic Labour Force Survey** has provided annual figures and since 2025 monthly ones.",
+    "For the year **2025** the survey found, by usual status and for persons of fifteen years and above, a participation of 59.3 per cent. The gap between men with 79.1 and women with 40.0 per cent is one of the largest among big economies, although the share of women has risen considerably since 2018. Unemployment was 3.1 per cent, but among the young between fifteen and twenty-nine it was 9.9 per cent, and in towns 13.6. By the weekly measure it stood at 4.7 per cent in November 2026. More revealing is **how** people work. Some 56 per cent are self-employed, which includes the street vendor and the wife who helps on the farm without pay. Only 23.6 per cent receive a regular wage, and 20.2 per cent live by casual labour. Agriculture occupies 43.0 per cent of all workers, manufacturing only 12.1.",
+    "Several **types** of unemployment can be distinguished. In **disguised** unemployment more people work on a piece of land than are needed, so that some could leave without any loss of output. **Arthur Lewis** built his theory of development on this surplus labour, which could be moved into industry at a low wage. **Seasonal** unemployment follows the calendar of the harvest, of tourism or of the sugar mills. **Structural** unemployment arises when the skills of workers do not correspond to the available jobs or when capital is lacking to employ them. **Cyclical** unemployment comes with a recession and disappears with recovery. **Frictional** unemployment is the short period between two jobs, and **technological** unemployment is caused by machines. A speciality of India is the unemployment of the **educated**. It increases with the level of education, because the family of a graduate can support him for a few years while he prepares for an examination, whereas a labourer has to accept what is offered today.",
+    "Why has rapid growth created so few **good jobs**? The first reason lies in the pattern of growth. It was led by software, finance and telecommunications, which need few and highly educated workers, and in industry by refineries, steel and automobiles, which need much capital. The increase of employment for each per cent of growth, called the **employment elasticity**, has been low for long periods. Secondly, manufacturing never became the ladder by which people climb out of agriculture, as it did in East Asia and later in Bangladesh and Vietnam. Indian firms are mostly very small and remain so, because of regulations that become stricter with size, expensive credit, uncertain electricity and the wish to stay invisible. Thirdly, schools teach for examinations, and only a small part of the workforce has received formal vocational training. Fourthly, **women** are held back by the care of children, unsafe transport and the expectations of families. Agriculture absorbs those whom no other sector takes, and its share actually rose after the pandemic. Now artificial intelligence threatens simple tasks in offices, with which many graduates used to begin.",
+    "The government has intervened in several ways. The first is the direct provision of **wage work**. The Employment Guarantee Scheme of Maharashtra of the 1970s became the model for the national Act of **2005**, which gave every rural household a right to a hundred days of work. Studies found that it raised rural wages, attracted women and helped families through droughts and the pandemic, while critics pointed to delayed payments and assets of poor quality. On **1 July 2026** it was replaced by the Viksit Bharat Guarantee for Rozgar and Ajeevika Mission (Gramin) Act. It promises **125 days**, permits a pause of sixty days during sowing and harvest, fixes an allocation for each State, and divides the cost between the Centre and most States in the ratio of sixty to forty. Supporters expect better planned works. Opponents fear that a right which followed demand has been turned into a programme which follows the budget.",
+    "The second way is support for **self-employment** through Mudra loans and self-help groups. The third consists of **incentives** for private employers, such as those linked to production since 2020 and the scheme of 2025 which contributes to the wages of new employees. The fourth is **training** in industrial institutes, apprenticeships and the Skill India programme. The fifth is **labour law**. The four codes on wages, industrial relations, social security and occupational safety, which replaced twenty-nine laws, have been in force since 21 November 2025. They extend minimum wages and written appointments to all, and allow firms with up to three hundred workers to dismiss without permission. Whether this leads to more employment or only to less security will be seen after some years.",
+    "What would help **most** is well known. Industries and services which need many hands, such as garments, footwear, food processing, tourism, construction and the care of children and the aged, should receive the attention now given to capital-intensive ones. Workers' hostels near industrial areas, above all for women, would do more than many subsidies. Primary schools must teach children to read, for no training can replace this later. Apprenticeship should begin in the ninth class. The lakhs of vacant posts in schools, hospitals, courts and the police should be filled in time. Small firms need cheap power and prompt payment by their large customers.",
+    "India is said to enjoy a **demographic dividend**, since the share of people of working age will remain high until about the middle of the century. The expression is misleading if it suggests something that arrives by itself. Each year several million young persons look for work for the first time. If they find it, savings, demand and tax revenue increase together. If they do not, the same numbers appear in the records of the police and in the queues before examination centres. **The dividend is paid only to a country that has invested beforehand**, in the bodies and minds of children and in enterprises that will need them."
    ],
-   "src": "MoSPI, Periodic Labour Force Survey 2025, press note; reports of the monthly bulletin of November 2026 and of the VB-G RAM G Act; PIB on the labour codes"
+   "src": "MoSPI, Periodic Labour Force Survey 2025 and monthly bulletin of November 2026; reports on the VB-G RAM G Act; PIB on the labour codes"
   },
   {
    "h": "Money, banking and inflation",
    "q": "Explain how the Reserve Bank controls inflation. What are the causes and effects of inflation in India?",
    "paras": [
-    "**Money** is what everybody accepts. It is a medium of exchange, a measure and a store of value. The **Reserve Bank of India**, founded in **1935** and nationalised in **1949**, issues notes, is banker to the government and the banks, keeps the foreign reserves and guides interest rates.",
-    "**Banks create money.** When a bank gives a loan, it writes a deposit. Two rules limit this. The **cash reserve ratio** is the share of deposits kept with the RBI. The **statutory liquidity ratio** is the share held in safe bonds.",
-    "**Inflation** is a lasting rise of the general level of prices. **Disinflation** is a slower rise, **deflation** a fall. **Stagflation** joins rising prices with stagnation. **Core** inflation leaves out food and fuel.",
-    "**How it is measured.** The **Consumer Price Index** is the anchor of policy. A new series with base **2024** began in **February 2026**. The weight of food and beverages fell from **45.9 to about 36.8 per cent**, since people spend a smaller part on food. The **Wholesale Price Index** covers goods at the first stage and no services.",
-    "**Causes.**",
-    "**Demand-pull**: too much money for too few goods. **Milton Friedman** said that inflation is always and everywhere a monetary phenomenon.",
-    "**Cost-push**: oil, wages, a weak rupee.",
-    "**Structural**: poor storage, long chains of traders, monopolies. In India **food** drives prices. One bad monsoon makes onions a matter of State.",
-    "**Expectations**: people who expect higher prices demand higher wages, and so make them true.",
-    "**Effects.** The poor suffer first, since they hold cash and spend most on food. Savers lose and debtors gain. Exports become dear. Planning becomes a gamble. A **moderate** rate, on the other hand, oils the wheels. **Deflation** is worse, because everybody waits to buy.",
-    "**Inflation targeting.** Since **2016** the law sets a target of **4 per cent, with 2 per cent on either side**. A **Monetary Policy Committee** of six, three from the RBI and three from outside, decides by vote. If the rate stays outside the band for three quarters, the RBI has to explain itself.",
-    "**Tools.** The **repo rate** is the rate at which the RBI lends to banks. If it rises, loans become dearer and demand cools. The **standing deposit facility** forms the floor and the **marginal standing facility** the ceiling. **Open market operations** buy and sell bonds. **Qualitative** tools direct credit, for example the rule that **40 per cent** goes to **priority sectors**.",
-    "**Recent course.** Prices rose by only **1.7 per cent** on average from April to December 2025, thanks to cheap food, and the RBI lowered rates. In **2026** the wind turned with a weak monsoon and dearer imports. In October retail inflation was reported at **6.09 per cent**, above the band. On **4 December 2026** the RBI raised the repo rate by half a point to **6.00 per cent**. Quote such figures with their date.",
-    "**Limits.** The RBI can cool demand. It cannot grow tomatoes. **Transmission** is slow, since banks pass on cuts late. The **informal** lender does not follow the repo rate at all.",
-    "**What the government can do**: release buffer stocks, lower duties on edible oil and pulses, stop hoarding, build cold stores, and spend within limits.",
-    "**Banks: a short history.** **Nationalisation** of **14** banks in **1969** and six in **1980** brought branches to villages, and politics into loans. The **Narasimham** Committees (**1991 and 1998**) asked for lower reserves, competition and strict accounts. **Bad loans** reached more than eleven per cent in **2018**. Causes were a rush to build infrastructure, evergreening and fraud. The **4 R's**, recognition, resolution, recapitalisation and reform, the **Insolvency Code of 2016** and mergers brought them down to **2.2 per cent**.",
-    "**Digital money.** **UPI**, started in **2016**, makes more payments than any other system of its kind in the world. The **e-rupee** of the RBI is on trial. **Cryptocurrency** is taxed and not recognised as money.",
-    "Monetary policy has been compared with pulling a brick by a **rubber band**. Nothing moves for a long time, and then it **flies into one's face**. Hence the caution of central bankers, and their tiring language."
+    "Money is whatever people generally accept in payment. It saves them from having to find somebody who has what they need and needs what they have. It serves as a medium of exchange, as a measure of value and as a store of value. All three functions depend on confidence, and it is the task of a central bank to preserve it. The **Reserve Bank of India** began work in 1935 on the recommendation of the Hilton Young Commission and was nationalised in 1949. It issues notes, acts as banker to the government and to the banks, administers the reserves of foreign currency, supervises the banking system and conducts monetary policy.",
+    "Most money is not printed but **created by banks**. When a bank grants a loan of one lakh rupees, it credits the amount to the borrower's account, and thereby a new deposit comes into existence. Two rules set limits to this process. The **cash reserve ratio** is the part of its deposits that a bank must keep with the Reserve Bank without interest. The **statutory liquidity ratio** is the part it must hold in government bonds and similar safe assets. The higher these ratios are, the less can be lent.",
+    "**Inflation** is a persistent rise in the general level of prices. A slower rise is called disinflation, a fall deflation, and the unhappy combination of rising prices and stagnating output stagflation. In India the anchor of policy is the **Consumer Price Index**, which follows the prices of a basket bought by an average family. In February 2026 a new series with the base year 2024 was introduced. Because households spend a smaller part of their income on food than they did a decade earlier, the weight of food and beverages fell from 45.9 to about 36.8 per cent. The Wholesale Price Index measures prices at an earlier stage and contains no services. If food and fuel are left out because they fluctuate strongly, one obtains **core inflation**, which shows the underlying tendency.",
+    "As to the **causes**, textbooks distinguish two. In **demand-pull** inflation too much money is chasing too few goods, for instance after large deficits of the government. Milton **Friedman** maintained that inflation is always and everywhere a monetary phenomenon. In **cost-push** inflation the impulse comes from the side of production, through dearer oil, higher wages or a falling rupee. Indian economists have added a **structural** explanation. Food supply reacts slowly to demand, storage is inadequate, there are many intermediaries between the field and the kitchen, and a single bad monsoon can double the price of onions. Finally there are **expectations**. If everybody believes that prices will rise by ten per cent, wages and rents are raised accordingly, and the belief makes itself true.",
+    "The **effects** are unequal. The poor suffer most, because they keep their small savings in cash, have wages that are adjusted late and spend a large part on food. Those who have lent money lose and debtors gain, among whom the largest is the government. Exports become more expensive for foreigners, and firms cannot calculate. A moderate rise of prices is nevertheless considered useful, since it allows relative prices to change without cuts in wages. Falling prices are more dangerous, for people then postpone purchases and production shrinks.",
+    "In 2016 the law on the Reserve Bank was amended to introduce **inflation targeting**, as recommended by a committee under Urjit Patel. The target is **four per cent**, with a tolerance of two percentage points on either side, and it was renewed for the years 2026 to 2031. A **Monetary Policy Committee** of six members, three from the Bank and three appointed by the government from outside, decides by majority, the Governor having a casting vote. If inflation remains outside the band for three consecutive quarters, the Bank has to explain the reasons to the government in writing. The principal instrument is the **repo rate**, at which banks can borrow from the Reserve Bank against securities. If it is raised, loans for houses, cars and machines become dearer, demand falls and with it the pressure on prices. The rates for the standing deposit facility and the marginal standing facility form a corridor around it. By **open market operations** the Bank buys or sells bonds and thus increases or reduces liquidity.",
+    "The last two years show the instrument at work in both directions. Between April and December 2025 prices rose by only 1.7 per cent on average, thanks to cheap food, and the Bank lowered its rate. In 2026 a weak monsoon and dearer imports reversed the trend. In October retail inflation was reported at 6.09 per cent, above the upper limit. The Bank raised the repo rate in October and again, by half a percentage point, on **4 December 2026**, to **6.00 per cent**. The decision was taken although growth was strong, which made it easier, and it illustrates that the target is taken seriously.",
+    "There are **limits** to what a central bank can do. It can restrain demand but cannot grow tomatoes. Banks pass on reductions in the rate slowly, and the moneylender in the village does not follow it at all. When food is the cause, the **government** has more effective means: it can release grain from the stocks, reduce import duties on edible oil and pulses, act against hoarding and, in the long term, invest in irrigation, storage and transport. Some economists, among them members of the Economic Survey team in 2024, have therefore suggested that the target should exclude food. The objection is that people who pay food prices would find it hard to trust a target which ignores them.",
+    "Monetary policy works through **banks**, and their history is a part of the subject. The nationalisation of fourteen banks in **1969** and of six more in **1980** brought branches into villages and credit to agriculture and small industry. It also brought political influence on lending. Committees under **M. Narasimham** in 1991 and 1998 recommended lower compulsory reserves, competition, stricter accounting and stronger capital. After a boom in lending for infrastructure bad loans rose to more than eleven per cent of advances in 2018. By recognising them honestly, by the Insolvency Code of 2016, by new capital and by mergers they were reduced to about 2.2 per cent in 2025. The Unified Payments Interface, introduced in 2016, has in the meantime changed the daily use of money more than any reform before it. The Reserve Bank tests a digital rupee and has warned against private cryptocurrencies, which are taxed but not recognised as money. **A stable currency is one of the few things which a State can give to all its citizens at once**, and those who have least need it most."
    ],
    "src": "Reference entries on the Reserve Bank and monetary policy; reports on the RBI policy of December 2026 and on the new CPI series; PIB on the Economic Survey 2025-26"
   },
@@ -273,23 +224,219 @@
    "h": "External sector: trade, balance of payments and the rupee",
    "q": "Explain the components of the balance of payments and assess the external position of India.",
    "paras": [
-    "The **balance of payments** is the account book of a country with the rest of the world for one year.",
-    "**Current account.** **Goods**: exports minus imports, the **trade balance**. **Services**: software, tourism, transport. **Transfers**: money sent home. **Income**: interest and profits. The sum is the current account balance.",
-    "**Capital account.** Direct investment, portfolio investment, loans, deposits of Indians abroad.",
-    "**Reserves** move so that the whole is balanced.",
-    "**The Indian pattern** has been stable for decades. A large **deficit in goods**, since we buy oil, gold, electronics and machines. A large **surplus in services**. A stream of **remittances**. What remains is a small current account deficit, **0.8 per cent** of GDP in the first half of **2025-26**. Economists regard up to about two and a half per cent as safe for India.",
-    "**Exports** of goods and services reached a record of **825.3 billion dollars in 2024-25**, nearly half of them services. Main goods are engineering products, refined oil, **electronics**, medicines, gems and textiles. **Imports** are crude oil, electronics, gold, machines, coal. The **United States** is the largest buyer, **China** the largest seller of goods.",
-    "**Crisis and cure.** In **1991** the reserves covered about **three weeks** of imports. Gold was sent abroad as security. The rupee was devalued in two steps in July. Today the reserves cover many months.",
-    "**Exchange rate.** Until 1992 it was fixed by the State. In March **1993** the rate was left to the market. The RBI buys and sells to smooth it, a **managed float**. The rupee is **convertible on the current account since 1994** and only partly on the capital account. The **Tarapore** Committees (1997 and 2006) named conditions for more. The crisis of East Asia in **1997** showed the wisdom of patience.",
-    "**Depreciation** makes exports cheaper and imports dearer. It helps the software firm and hurts the refinery and the student in Boston. **REER**, the rate corrected by prices, shows whether a currency is over- or undervalued.",
-    "**Trade policy.** From 1950 to 1991 India replaced **imports** by home production behind high walls. After 1991 duties fell. Since about 2018 some have been raised again for the sake of home industry. **Free trade agreements** have been made with Japan, Korea, ASEAN, the **Emirates (2022)**, **Australia (2022)** and the EFTA countries (2024). India stayed out of **RCEP** in **2019**. An agreement with the **United Kingdom** was signed in July **2025**, and the talks with the **European Union** were concluded in **January 2026**.",
-    "**World Trade Organization.** Born in **1995**. Its rules are **most favoured nation** treatment, **national treatment**, bound duties and settlement of disputes. The appeal body has been without judges since **2019**. For India the questions are **food stocks**, fisheries, digital trade and medicines. In **2001** at **Doha** the right to make cheap medicines in an emergency was confirmed.",
-    "**Weak points.** Few goods and few markets. Small share in world exports of goods, about **two per cent**. High cost of transport and power. Dependence on China for inputs of medicines, solar cells and rare magnets. **Tariffs** of the United States in 2025 showed how quickly a door can close. **Gold** swallows savings.",
-    "**What to do?** Join **value chains** with low duties on parts. Give small exporters credit and testing laboratories. Win markets in Africa and Latin America. Use trade agreements, which Indian firms often fail to do. Cut oil imports by electric transport. Settle trade in **rupees** where it makes sense.",
-    "**A view of the whole.** Openness is a risk, and so is closure. A country that sold to nobody in 1965 had to beg for wheat. A country that is linked to all feels every fever. The answer is neither the wall nor the open field. It is a house with **many doors**, and with **reserves in the cellar**."
+    "In the summer of 1991 an aircraft carried gold from the vaults of the Reserve Bank to London, as security for a loan. India had foreign currency for about three weeks of imports. This memory has shaped the thinking of a generation of officials, and it explains why the external accounts are watched with such care. The record of all transactions between the residents of a country and the rest of the world during a year is called the **balance of payments**.",
+    "It consists of two main parts. The **current account** contains the trade in goods, the trade in services such as software, tourism and transport, transfers such as the money sent home by workers abroad, and income in the form of interest and profits. The **capital account** contains direct investment, portfolio investment, loans, and the deposits of Indians living abroad. If the current account shows a deficit, it has to be covered by an inflow on the capital account or by drawing on the **foreign exchange reserves**. In the accounting sense the whole is therefore always balanced. When people speak of a deficit in the balance of payments they mean that the reserves are falling.",
+    "The Indian pattern has hardly changed for decades. There is a large deficit in **goods**, since the country buys crude oil, gold, electronics, coal and machinery. There is a large surplus in **services**, and there are remittances, the highest in the world. What remains is a moderate deficit in the current account, 0.8 per cent of the domestic product in the first half of 2025-26. Economists generally regard a deficit of up to about two and a half per cent as sustainable for India, provided that it is financed by long-term investment and not by short-term loans. **Exports** of goods and services reached a record of 825.3 billion dollars in 2024-25, nearly half of them services. Among goods the leading items are engineering products, refined petroleum, electronics, medicines, gems and textiles. The United States is the largest customer and China the largest supplier.",
+    "The price at which one currency is exchanged for another is the **exchange rate**. Until the 1990s it was fixed by the government. In July 1991 the rupee was devalued in two steps. In March 1993 the rate was left to the market, though not entirely, because the Reserve Bank buys and sells dollars in order to prevent violent movements. The system is known as a **managed float**. Since 1994 the rupee has been convertible on the **current account**, so that anyone may obtain dollars for imports or studies. On the **capital account** convertibility is only partial. Two committees under **S.S. Tarapore**, in 1997 and 2006, named the conditions for going further: a low fiscal deficit, low inflation and healthy banks. The crisis in East Asia, which broke out weeks after the first report, showed how dangerous it can be to open the gates too early.",
+    "A **depreciation** of the rupee makes Indian exports cheaper abroad and imports dearer at home. It helps the software company and the exporter of garments, while it harms the oil refinery, the importer of medicines' ingredients and the student in Boston. Since many exports contain imported parts, the benefit is smaller than one might think. Whether a currency is overvalued can be judged better by the **real effective exchange rate**, which compares it with the currencies of several trading partners and corrects for differences in inflation.",
+    "**Trade policy** has moved through three phases. From the 1950s to 1991 India tried to replace imports by its own production behind high tariffs and licences. The policy created industries but also firms that had no reason to improve. After 1991 tariffs were reduced step by step. Since about 2018 some have been raised again, in order to protect domestic manufacturers and to reduce dependence on China. At the same time a series of **free trade agreements** has been concluded, with Japan, Korea and the countries of ASEAN before 2012, with the United Arab Emirates and Australia in 2022 and with the four EFTA countries in 2024. An agreement with the United Kingdom was signed in July 2025, and negotiations with the European Union were concluded in January 2026. In 2019 India decided at the last moment not to join the Regional Comprehensive Economic Partnership in Asia, because it feared a flood of Chinese goods and of dairy products from New Zealand.",
+    "On the multilateral level the **World Trade Organization**, founded in 1995, provides rules. Every member must grant to all others the best treatment that it grants to one of them, and must not discriminate against foreign goods once they are inside the country. Tariffs may not be raised above the level promised. Disputes were to be decided by panels and an appellate body, but the latter has had no judges since 2019, because the United States has blocked their appointment. For India the most important subjects are the purchase of food grains at support prices, subsidies to fishermen, electronic commerce and medicines. The declaration of **Doha** in 2001 confirmed that patents need not prevent a country from protecting public health.",
+    "The **strengths** of the external position today are large reserves, sufficient for many months of imports, a moderate foreign debt, a diversified export of services and steady remittances. The **weaknesses** are a share of only about two per cent in the world's trade in goods, concentration on few products and markets, high costs of transport and electricity, and dependence on China for pharmaceutical ingredients, solar cells, electronic components and rare earth magnets. When the United States imposed high tariffs in 2025, exporters of shrimps, garments and jewellery discovered within weeks how vulnerable they were.",
+    "A strategy follows from this analysis. India should take part in international **value chains**, which requires low duties on components, fast ports and predictable rules. Small exporters need credit, testing laboratories and information on standards, in particular on the carbon requirements of Europe. Trade agreements have to be used, for many firms do not even claim the lower duties to which they are entitled. The import of oil can be reduced by electric transport, and that of gold by trustworthy financial savings. Settlement in rupees may help in trade with some partners but cannot replace competitiveness.",
+    "Neither isolation nor complete openness has served developing countries well. In the 1960s India was closed and nevertheless had to ask for wheat. Countries that opened their capital markets without preparation were overrun by crises in the 1990s. **The successful economies of Asia chose the order carefully**: first education and infrastructure, then exports, and only at the end free movement of capital. India has gone a similar way more slowly. The reserves are its insurance, and an insurance is good if one does not need it."
    ],
    "src": "PIB on the Economic Survey 2025-26; reference entries on the balance of payments and the WTO; reports on FDI in 2025-26"
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-24",
+ "qa": [
+  {
+   "q": "(a) Why has rapid growth in India not created enough good jobs? (b) Suggest measures to make growth more employment-intensive.",
+   "marks": 15,
+   "words": 250,
+   "intro": "Real GDP grew by an estimated 7.6 per cent in 2025-26, yet agriculture still held 43 per cent of workers in 2025. The gap between output and work is the central challenge of the economy.",
+   "parts": [
+    {
+     "h": "(a) Why jobs lag behind growth",
+     "points": [
+      {
+       "b": "Service-led pattern",
+       "t": "Finance and software add much output but employ few and highly educated workers."
+      },
+      {
+       "b": "Capital-heavy industry",
+       "t": "Refining, steel and automobiles use machines more than labour."
+      },
+      {
+       "b": "Weak manufacturing",
+       "t": "It employed only 12.1 per cent of workers in 2025 and never became a ladder out of farming."
+      },
+      {
+       "b": "Small firms",
+       "t": "Costly credit, uneven power and rules that grow with size keep many firms tiny."
+      },
+      {
+       "b": "Skill gap",
+       "t": "Few workers have formal vocational training, so firms and job seekers do not match."
+      },
+      {
+       "b": "Low female participation",
+       "t": "Only 40.0 per cent of women were in the labour force against 79.1 per cent of men."
+      },
+      {
+       "b": "Informality",
+       "t": "More than half of workers are self-employed, often with low and uncertain income."
+      },
+      {
+       "b": "Educated unemployment",
+       "t": "Youth unemployment was 9.9 per cent in 2025, since graduates wait for secure posts."
+      },
+      {
+       "b": "New technology",
+       "t": "Automation and artificial intelligence reduce entry-level work in offices and factories."
+      }
+     ]
+    },
+    {
+     "h": "(b) Making growth employment-intensive",
+     "points": [
+      {
+       "b": "Labour-intensive sectors",
+       "t": "Garments, footwear, food processing and tourism can absorb people with modest schooling."
+      },
+      {
+       "b": "Care economy",
+       "t": "Crèches, nursing and elder care create work and also free women for employment."
+      },
+      {
+       "b": "Worker housing",
+       "t": "Hostels near industrial areas help migrants, above all women, to take factory jobs."
+      },
+      {
+       "b": "Credit and payment",
+       "t": "Timely payment by large buyers and loans based on cash flow would help small firms grow."
+      },
+      {
+       "b": "Apprenticeship",
+       "t": "Learning at work from secondary school would link training with real demand."
+      },
+      {
+       "b": "Foundational learning",
+       "t": "Children who read well by Class 3 can acquire later skills more easily."
+      },
+      {
+       "b": "Fair labour codes",
+       "t": "The four codes in force since November 2025 need simple compliance and real social security."
+      },
+      {
+       "b": "Rural work",
+       "t": "The Act of July 2026 promises 125 days, and funds must match actual demand."
+      },
+      {
+       "b": "Public posts",
+       "t": "Vacancies in schools, health, police and courts should be filled on a fixed calendar."
+      }
+     ]
+    }
+   ],
+   "close": "Jobs should become a direct aim of policy and not a result left to chance. A country gains its demographic dividend only by investing early in people and in firms that need them.",
+   "plus": [
+    {
+     "b": "Data",
+     "t": "Unemployment by weekly status stood at 4.7 per cent in November 2026 (MoSPI)."
+    },
+    {
+     "b": "Theory",
+     "t": "Arthur Lewis described how surplus farm labour could move into modern industry."
+    },
+    {
+     "b": "Example",
+     "t": "Vietnam and Bangladesh expanded garments to employ large numbers of women."
+    },
+    {
+     "b": "Scheme",
+     "t": "PM Viksit Bharat Rozgar Yojana (2025) supports new employment through incentives."
+    }
+   ]
+  },
+  {
+   "q": "(a) How does NITI Aayog differ from the Planning Commission? (b) Does India still need planning?",
+   "marks": 10,
+   "words": 150,
+   "intro": "The Planning Commission was created by a Cabinet resolution in March 1950. NITI Aayog replaced it on 1 January 2015, also by a resolution.",
+   "parts": [
+    {
+     "h": "(a) Main differences",
+     "points": [
+      {
+       "b": "Finance",
+       "t": "The Commission allocated plan funds, while NITI Aayog has no power to distribute money."
+      },
+      {
+       "b": "Method",
+       "t": "Five-year plans came largely from the centre, while NITI Aayog is meant to work with States."
+      },
+      {
+       "b": "State voice",
+       "t": "All Chief Ministers sit on its Governing Council."
+      },
+      {
+       "b": "Role",
+       "t": "It works as a think tank that advises, studies and evaluates."
+      },
+      {
+       "b": "Competition",
+       "t": "Rankings on health, water and SDGs encourage States to compare results."
+      },
+      {
+       "b": "Field focus",
+       "t": "The Aspirational Districts Programme tracks progress in weaker districts."
+      },
+      {
+       "b": "Shared limit",
+       "t": "Neither body was created by the Constitution or by an Act of Parliament."
+      }
+     ]
+    },
+    {
+     "h": "(b) Need for planning",
+     "points": [
+      {
+       "b": "Long projects",
+       "t": "Energy, cities and water need decisions whose results appear after decades."
+      },
+      {
+       "b": "Regional balance",
+       "t": "Markets do not by themselves carry investment to poorer districts."
+      },
+      {
+       "b": "Skills for the future",
+       "t": "Training must begin years before new industries need workers."
+      },
+      {
+       "b": "Past success",
+       "t": "Irrigation, steel and technical institutes were built when private capital was weak."
+      },
+      {
+       "b": "Past failure",
+       "t": "Detailed licensing protected inefficient firms and slowed growth until the 1980s."
+      },
+      {
+       "b": "New forms",
+       "t": "Gati Shakti, missions and the vision for 2047 are present forms of planning."
+      },
+      {
+       "b": "Better design",
+       "t": "Plans should set direction, publish data and leave firms free to decide production."
+      }
+     ]
+    }
+   ],
+   "close": "India has moved from controlling plans to guiding ones. The need is for a small, expert and trusted body that thinks beyond one budget and one election.",
+   "plus": [
+    {
+     "b": "Model",
+     "t": "P.C. Mahalanobis guided the Second Plan towards heavy industry."
+    },
+    {
+     "b": "Critics",
+     "t": "C.N. Vakil and P.R. Brahmananda argued for wage goods and employment."
+    },
+    {
+     "b": "Phrase",
+     "t": "Raj Krishna called the slow growth of about 3.5 per cent the Hindu rate of growth."
+    }
+   ]
+  }
+ ]
 }

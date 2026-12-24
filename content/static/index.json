@@ -663,7 +663,7 @@
   "gs": "GS3",
   "subject": "Economy",
   "title": "Indian economy: growth, planning, resources and employment",
-  "summary": "National income, planning, mobilisation of resources, employment, money and inflation, and the external sector.",
+  "summary": "National income, planning, resources, employment, money and inflation, and the external sector, in full chapters.",
   "concepts": [
    "Growth, development and national income",
    "Planning in India: from five-year plans to NITI Aayog",
@@ -671,7 +671,8 @@
    "Employment and unemployment",
    "Money, banking and inflation",
    "External sector: trade, balance of payments and the rupee"
-  ]
+  ],
+  "qa": 2
  },
  {
   "id": "inclusive-growth",
@@ -682,11 +683,12 @@
   "gs": "GS3",
   "subject": "Economy",
   "title": "Inclusive growth",
-  "summary": "Meaning, need and measures of inclusive growth, financial inclusion and social security.",
+  "summary": "Meaning and measures of inclusive growth, financial inclusion and social security, in full chapters.",
   "concepts": [
    "Inclusive growth: meaning, need and measures",
    "Financial inclusion and social security"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "government-budgeting",
@@ -694,12 +696,13 @@
   "gs": "GS3",
   "subject": "Economy",
   "title": "Government budgeting",
-  "summary": "Budget process, types of budgeting, deficits and debt, GST and the Sixteenth Finance Commission.",
+  "summary": "The budget process, deficits and debt, taxation, GST and the Finance Commission, in full chapters.",
   "concepts": [
    "The budget process and types of budgeting",
    "Deficits, debt and fiscal responsibility",
    "Taxation, GST and the Finance Commission"
-  ]
+  ],
+  "qa": 2
  },
  {
   "id": "crops-irrigation-marketing",
@@ -710,13 +713,14 @@
   "gs": "GS3",
   "subject": "Economy",
   "title": "Agriculture: crops, irrigation, marketing and e-technology",
-  "summary": "Cropping patterns, irrigation systems, storage, transport and marketing, and technology for farmers.",
+  "summary": "Cropping patterns, irrigation, storage and marketing, and digital tools for farmers, in full chapters.",
   "concepts": [
    "Major crops and cropping patterns",
    "Irrigation: types, systems and water use",
    "Storage, transport and marketing of agricultural produce",
    "E-technology in the aid of farmers"
-  ]
+  ],
+  "qa": 2
  },
  {
   "id": "subsidies-msp-food-security",
@@ -727,14 +731,15 @@
   "gs": "GS3",
   "subject": "Economy",
   "title": "Farm subsidies, MSP, PDS, food security, missions and animal rearing",
-  "summary": "Direct and indirect subsidies, support prices, public distribution, buffer stocks, technology missions and livestock.",
+  "summary": "Farm subsidies, support prices, PDS and food security, missions and livestock, in full chapters.",
   "concepts": [
    "Farm subsidies: direct and indirect",
    "Minimum support price",
    "Public distribution system, buffer stocks and food security",
    "Technology missions in agriculture",
    "Economics of animal rearing"
-  ]
+  ],
+  "qa": 2
  },
  {
   "id": "food-processing-land",

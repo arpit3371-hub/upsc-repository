@@ -44,16 +44,11 @@ const srcs=a=>`<ul class="src">${(a||[]).map(s=>/^https:\/\//.test(s.u)?`<li><a 
 const list=a=>`<ul>${(a||[]).map(x=>`<li>${E(x)}</li>`).join('')}</ul>`;
 const dia=(a,b,c,la='Thesis',lb='Antithesis')=>`<div class="dia"><div><h2>${la}</h2><p>${E(a)}</p></div><div><h2>${lb}</h2><p>${E(b)}</p></div><div><h2>Synthesis</h2><p>${E(c)}</p></div></div>`;
 
-// Photograph behind the tabs drifts slowly (CSS) and follows the pointer
+// Phone menu
 {
-  const im=$('hall');
-  const top=document.querySelector('.top');
-  top.addEventListener('pointermove',e=>{const r=top.getBoundingClientRect();if(calm)return;im.parentElement.style.transform=`translate(${(.5-(e.clientX-r.left)/r.width)*34}px,${(.5-(e.clientY-r.top)/r.height)*16}px)`});
-  top.addEventListener('pointerleave',()=>{im.parentElement.style.transform=''});
-  for(const a of document.querySelectorAll('nav a,.name')){
-    a.addEventListener('pointermove',e=>{if(calm||e.pointerType=='touch')return;const r=a.getBoundingClientRect();a.style.setProperty('--ry',((e.clientX-r.left)/r.width-.5)*26+'deg');a.style.setProperty('--rx',(.5-(e.clientY-r.top)/r.height)*22+'deg')});
-    a.addEventListener('pointerleave',()=>{a.style.removeProperty('--ry');a.style.removeProperty('--rx')});
-  }
+  const mb=$('menu'),nv=document.querySelector('.top nav'),set=o=>{nv.classList.toggle('open',o);mb.setAttribute('aria-expanded',o)};
+  mb.addEventListener('click',()=>set(!nv.classList.contains('open')));
+  nv.addEventListener('click',e=>{if(e.target.closest('a'))set(false)});
 }
 let at=0,flip=0,held=calm,timer;
 function spot(){
@@ -143,7 +138,7 @@ const note=(k,x)=>k[0]=='s'?[x.title,x.intro||x.summary,...(x.sections||[]).flat
 // Static notes: content/static/index.json lists them, content/static/<id>.json holds each full note
 async function loadNote(id){const n=stat.find(x=>x.id==id);if(n?.opt)await loadOpt(n.opt);if(n&&!n.sections)Object.assign(n,await get(`static/${id}.json`).catch(()=>({})));return n}
 const SN={GS1:'History, society, geography',GS2:'Polity, governance, world',GS3:'Economy, environment, security',GS4:'Ethics'};
-const ncard=(n,q)=>`<a class="stn" href="#s-${E(n.id)}">${q===1?'':`<small>${E(n.subject)}</small>`}<b>${E(n.title)}</b><span>${E(n.summary)}</span>${n.concepts?`<em>${n.concepts.length} concept${n.concepts.length==1?'':'s'} in detail</em>`:''}</a>`;
+const ncard=(n,q)=>`<a class="stn" href="#s-${E(n.id)}">${q===1?'':`<small>${E(n.subject)}</small>`}<b>${E(n.title)}</b><span>${E(n.summary)}</span>${n.concepts?`<em>${n.concepts.length} section${n.concepts.length==1?'':'s'} in detail</em>`:''}</a>`;
 // One syllabus line, with a link to every note written on it
 const sline=(i,ns)=>i.h?`<li class="sh"><h4>${E(i.h)}</h4></li>`:`<li>${E(i.t)}${ns.map(n=>` <a href="#s-${E(n.id)}">Read note: ${E(n.title)}</a>`).join('')}</li>`;
 const sblock=(p,open)=>`<details class="syb" ${open?'open':''}><summary>Full syllabus: ${E(p.title)}</summary>${p.sub?`<p><strong>${E(p.sub)}</strong></p>`:''}${p.lead?`<p>${E(p.lead)}</p>`:''}<ul>${p.items.map(i=>sline(i,stat.filter(n=>!n.opt&&i.topics.includes(n.topic)))).join('')}</ul></details>`;
@@ -179,11 +174,11 @@ function noteBody(x){
   if(!x.sections)return'<h1>This note did not load</h1><p>Check your connection and reload the page. <a href="#static">Go to all static notes</a></p>';
   const vs=bank.filter(b=>(b.topics||[]).includes(x.topic)),nx=stat.filter(n=>n.gs==x.gs&&n.opt==x.opt&&n.id!=x.id).sort((a,b)=>(b.subject==x.subject)-(a.subject==x.subject)).slice(0,3),t=x.opt?opd[x.opt]?.papers.flatMap(p=>p.items).find(i=>i.id==x.topic):syl.find(s=>s.id==x.topic),lab=x.opt?'PSIR '+x.gs:x.gs;
   return`<a class="back" href="#${x.opt?'optional':'static'}">${x.opt?'All PSIR notes':'All static notes'}</a><div class="m"><b>${E(lab)}</b><span>${E(x.subject)}</span></div><h1>${E(x.title)}</h1><p class="lead">${E(x.intro)}</p>${t?`<p><strong>Syllabus:</strong> ${E(t.name||t.t.replace(/^\d+\. /,''))}</p>`:''}<div class="row">${save('s-'+x.id)}<button class="quiet" data-copy="s-${E(x.id)}">Copy as notes</button></div>
-  ${x.concepts?`<div class="cxn" role="group" aria-label="Concepts in detail"><strong>Concepts in detail, 400 to 500 words each</strong><div>${x.concepts.map((c,i)=>`<button data-cx="${i}">${E(c.h)}</button>`).join('')}</div></div>`:''}
+  ${x.concepts?`<div class="cxn" role="group" aria-label="Contents"><strong>In this chapter</strong><div>${x.concepts.map((c,i)=>`<button data-cx="${i}">${E(c.h)}</button>`).join('')}</div></div>`:''}
   ${!x.concepts&&x.sections.length>6?`<div class="cxn" role="group" aria-label="Contents"><strong>Jump to a part of this note</strong><div>${x.sections.map((c,i)=>`<button data-sec="${i}">${E(c.h)}</button>`).join('')}</div></div>`:''}
   <div class="stb">${x.concepts?'<h2 class="ovh">Overview</h2>':''}${x.sections.map((c,i)=>`<section id="sec${i}"><h2 tabindex="-1">${E(c.h)}</h2>${(c.paras||[]).map(t=>`<p>${rich(t)}</p>`).join('')}${c.points?`<dl class="stp">${c.points.map(p=>`<div><dt>${E(p.b)}</dt><dd>${E(p.t)}</dd></div>`).join('')}</dl>`:''}${c.table?stTable(c.table):''}</section>`).join('')}
   ${x.timeline?`<section><h2>Timeline</h2><ol class="tml">${x.timeline.map(([y,e])=>`<li><b>${E(y)}</b><span>${E(e)}</span></li>`).join('')}</ol></section>`:''}
-  ${x.concepts?`<section class="cx"><h2>Concepts in detail</h2>${x.concepts.map((c,i)=>`<details id="cx${i}"><summary>${E(c.h)}</summary><p class="cq"><strong>Question it prepares you for:</strong> ${E(c.q)}</p>${c.paras.map(t=>`<p>${rich(t)}</p>`).join('')}</details>`).join('')}</section>`:''}
+  ${x.concepts?`<section class="cx"><h2>The chapter in detail</h2>${x.concepts.map((c,i)=>`<details id="cx${i}" open><summary>${E(c.h)}</summary><p class="cq"><strong>Question it prepares you for:</strong> ${E(c.q)}</p>${c.paras.map(t=>`<p>${rich(t)}</p>`).join('')}${c.src?`<p class="cs"><strong>Checked against:</strong> ${E(c.src)}</p>`:''}</details>`).join('')}</section>`:''}
   <section class="trap"><h2>${x.gs=='GS4'||x.opt?'Common mistakes':'Prelims traps'}</h2>${list(x.traps)}</section>
   <section class="ans"><h2>Write this answer</h2><p class="qt">${E(x.q.text)} (${E(x.q.marks)} marks)</p><ol>${x.q.frame.map(f=>`<li>${E(f)}</li>`).join('')}</ol></section>
   ${vs.length?`<section><h2>Value addition for this topic</h2><div class="stgrid">${vs.slice(0,6).map(b=>`<a class="stn" href="#b-${E(b.id)}"><small>${E(TY[b.type]?.[1])}</small><b>${E(b.title)}</b><span>${E(b.line)}</span></a>`).join('')}</div></section>`:''}

@@ -18,6 +18,16 @@
  "log": [
   {
    "date": "2026-12-24",
+   "text": "New clean look for the whole site.",
+   "ref": ""
+  },
+  {
+   "date": "2026-12-24",
+   "text": "PSIR: full book-style chapters on the nine Western thinkers, Plato to Arendt, checked against their own writings.",
+   "ref": ""
+  },
+  {
+   "date": "2026-12-24",
    "text": "PSIR notes: quotations, books, dates and events checked against original texts and reference works, and corrected.",
    "ref": ""
   },
@@ -154,16 +164,6 @@
    "date": "2026-12-18",
    "text": "Supreme Court limits toll on unfinished highways.",
    "ref": "i-toll-fee"
-  },
-  {
-   "date": "2026-12-14",
-   "text": "Retail inflation for November: 6.17%, up from 6.09%.",
-   "ref": "n-cpi"
-  },
-  {
-   "date": "2026-12-12",
-   "text": "107th Amendment receives the President's assent.",
-   "ref": "i-delimitation-107"
   }
  ],
  "months": [

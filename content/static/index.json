@@ -577,9 +577,14 @@
   "title": "Plato: justice and the philosopher-ruler",
   "summary": "Justice as harmony, rule by knowledge, communism, and the charge of totalitarianism.",
   "concepts": [
+   "Life, times and method of Plato",
+   "The origin of the State and its three classes",
    "Plato's theory of justice",
+   "Plato's theory of knowledge: the sun, the line and the cave",
    "The philosopher-king and education",
-   "Plato's communism and the charge of totalitarianism"
+   "Plato's communism and the charge of totalitarianism",
+   "Decline of constitutions and the critique of democracy",
+   "The Statesman and the Laws: from the ideal ruler to the rule of law"
   ]
  },
  {
@@ -591,9 +596,14 @@
   "title": "Aristotle: the polis, citizenship and constitutions",
   "summary": "The natural State, distributive justice, six constitutions, polity and revolution.",
   "concepts": [
+   "Life, method and the science of politics",
+   "Aristotle's critique of Plato: unity, family and property",
+   "The household: slavery, women and money-making",
    "Aristotle on the State and citizenship",
    "Aristotle's theory of justice",
-   "Aristotle on polity and revolution"
+   "Classification of constitutions and the best State",
+   "Aristotle on polity and revolution",
+   "Rule of law, the wisdom of the many and education"
   ]
  },
  {
@@ -605,8 +615,12 @@
   "title": "Machiavelli: power, virtù and the republic",
   "summary": "The autonomy of politics, The Prince and the Discourses, and competing readings.",
   "concepts": [
+   "Life, times and the new method",
+   "Human nature and the art of ruling",
    "Machiavelli on politics and ethics",
-   "Virtù, fortuna and republican liberty"
+   "Virtù, fortuna and republican liberty",
+   "Arms, founders and the making of a State",
+   "Republic, conflict, corruption and religion"
   ]
  },
  {
@@ -618,8 +632,13 @@
   "title": "Hobbes: fear, covenant and the sovereign",
   "summary": "State of nature, laws of nature, absolute sovereignty and the individualist foundation.",
   "concepts": [
+   "Life, civil war and the scientific method",
+   "Human nature, power and the causes of quarrel",
    "Hobbes on the state of nature and the social contract",
-   "Hobbes on sovereignty: absolutism and individualism"
+   "The laws of nature and the problem of obligation",
+   "Hobbes on sovereignty: absolutism and individualism",
+   "Law, liberty and the right to resist",
+   "Church and State, relations between States, and Hobbes's legacy"
   ]
  },
  {
@@ -631,8 +650,13 @@
   "title": "Locke: natural rights, property and limited government",
   "summary": "Consent, trust, the right of resistance, and the debate on property and empire.",
   "concepts": [
+   "Life, the Two Treatises and the reply to Filmer",
+   "State of nature, law of nature and state of war",
    "Locke's theory of property",
-   "Locke on consent, limited government and resistance"
+   "Locke on consent, limited government and resistance",
+   "The organisation of government: legislative, executive, federative and prerogative",
+   "Religious toleration",
+   "Locke, colonialism, slavery and his legacy"
   ]
  },
  {
@@ -644,9 +668,14 @@
   "title": "J.S. Mill: liberty, representation and equality of women",
   "summary": "The harm principle, higher pleasures, plural voting and the colonial limit.",
   "concepts": [
+   "Life, education and the revision of Bentham",
+   "Utility, justice and rights",
    "Mill's theory of liberty",
+   "Freedom of thought and discussion",
+   "Individuality and the harm principle in practice",
    "Mill on representative government",
-   "Mill on the equality of women and higher pleasures"
+   "Mill on the equality of women and higher pleasures",
+   "Empire, nationality and the limits of Mill's liberalism"
   ]
  },
  {
@@ -658,9 +687,14 @@
   "title": "Marx: alienation, history and class",
   "summary": "Humanist and scientific Marx, theories of the State, and what survives.",
   "concepts": [
+   "Life and the three sources of Marx's thought",
    "Marx's theory of alienation",
    "Historical materialism",
-   "Class struggle, surplus value and communism"
+   "Class struggle, surplus value and communism",
+   "Capital: commodity, fetishism and surplus value",
+   "Religion, rights and ideology",
+   "The State, the Paris Commune and the transition to communism",
+   "Marx on India and the non-Western world"
   ]
  },
  {
@@ -672,8 +706,13 @@
   "title": "Gramsci: hegemony and civil society",
   "summary": "Consent and coercion, war of position, intellectuals and passive revolution.",
   "concepts": [
+   "Life, prison and the break with determinism",
    "Gramsci's theory of hegemony and civil society",
-   "War of position, intellectuals and passive revolution"
+   "The integral State, historic bloc and relations of forces",
+   "War of position, intellectuals and passive revolution",
+   "Common sense, the subaltern and education",
+   "The modern prince: party, leadership and collective will",
+   "The philosophy of praxis and Gramsci's influence"
   ]
  },
  {
@@ -685,9 +724,13 @@
   "title": "Hannah Arendt: action, power and totalitarianism",
   "summary": "Vita activa, public space, power against violence, and the banality of evil.",
   "concepts": [
+   "Life, and thinking \"without a bannister\"",
    "Arendt on totalitarianism",
    "The vita activa: labour, work and action",
-   "Power, violence and the banality of evil"
+   "Modernity, the rise of the social and the loss of the world",
+   "Power, violence and the banality of evil",
+   "Citizenship, public space and the council system",
+   "Promise, forgiveness, thinking and judging"
   ]
  },
  {

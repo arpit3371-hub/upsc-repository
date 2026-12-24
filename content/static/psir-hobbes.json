@@ -66,8 +66,37 @@
    "u": "https://plato.stanford.edu/entries/hobbes-moral/"
   }
  ],
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "concepts": [
+  {
+   "h": "Life, civil war and the scientific method",
+   "q": "How did the English Civil War and the new science shape Hobbes's political thought?",
+   "paras": [
+    "**Thomas Hobbes** was born in **1588**, the year in which the Spanish Armada threatened England, and he died in **1679** at the age of ninety-one. The son of a poor vicar, he studied at Oxford and spent most of his life as tutor and companion in the household of the Cavendish family. This gave him books, travel, and the company of the best scientists in Europe.",
+    "Two experiences formed his thought. The first was the **breakdown of authority in England**. King and Parliament fought over taxes, religion and the army. When the conflict grew in **1640** he left for France and stayed there until **1651**. **Leviathan** appeared in that year, soon after the execution of Charles I. He blamed the war on opinions: that private conscience is above law, that sovereign power can be divided, and that Church and State are two powers.",
+    "The second was the **new science**. He was struck by the certainty of **geometry**, which begins with definitions and moves step by step to conclusions no one can deny. He wanted a civil philosophy of the same kind. He also accepted that everything real is **matter in motion**. Sensation is motion from outside pressing on the body. Desire is motion towards a thing, and aversion is motion away from it. The State, then, can be studied by taking it apart, as one studies a watch, and imagining its parts, human beings, without it. This is the purpose of the **state of nature**.",
+    "His materialism had bold results. There is no highest good on which all agree. Good and evil are names for what we desire and avoid. Society is not natural, as Aristotle believed. The commonwealth is **\"but an Artificiall Man\"**, made by human art for human protection, with sovereignty as its artificial soul.",
+    "He wrote the argument three times: in **The Elements of Law (1640), De Cive (1642) and Leviathan (1651)**. The last adds the theory of authorisation and a long treatment of religion.",
+    "Did the war or the science matter more? The war gave him his **problem**, and the science gave him his **form**. But his conclusions do not depend wholly on his physics. The argument from fear, pride and distrust stands on the experience of anyone who locks the door at night, as he himself says.",
+    "The weakness of the method is that people are not points and lines. Definitions of justice or liberty cannot settle disputes about which definitions to accept. **Leo Strauss** held that the true basis of his politics is a moral view of **vanity and the fear of violent death**, older than his science. In any case Hobbes was the first to give modern politics a theory that starts from **equal individuals** and asks why they should obey at all."
+   ],
+   "src": "Leviathan (1651 text); Internet and Stanford Encyclopedias of Philosophy"
+  },
+  {
+   "h": "Human nature, power and the causes of quarrel",
+   "q": "\"In the nature of man, we find three principal causes of quarrel.\" Discuss.",
+   "paras": [
+    "Hobbes builds his State on a description of human beings, and each step prepares the next.",
+    "People are moved by **appetite and aversion**. The strongest aversion is to death. Happiness is not a state of rest, for **\"Felicity is a continuall progresse of the desire, from one object to another; the attaining of the former, being still but the way to the later\"**. Since we wish to secure tomorrow as well as today, we need means, and these he calls **power**. Hence his famous claim about a general inclination of all mankind, a restless desire of power after power that ceases only in death. The reason is not always greed. A person cannot be sure of what he has without acquiring more.",
+    "The second premise is **equality**. **\"Nature hath made men so equall, in the faculties of body, and mind\"** that the weakest has strength enough to kill the strongest, by secret plan or by joining with others. Equality here is not a moral ideal but a dangerous fact. It gives rise to equal hope, and when two people want the same thing which they cannot both enjoy, they become enemies.",
+    "So there are **\"three principall causes of quarrel. First, Competition; Secondly, Diffidence; Thirdly, Glory\"**. Competition makes people attack for gain, diffidence, that is distrust, for safety, and glory for reputation. The second is the most important. Even moderate and peaceful people must strike first when they cannot trust others. The tragedy comes from the **situation** and not from wickedness.",
+    "Without a common power, the result is a war **\"of every man, against every man\"**. War does not mean constant fighting. As foul weather lies in a tendency to rain over many days, war lies in the known readiness to fight. In such a condition there is no industry, no agriculture, no arts and no society.",
+    "Modern scholars read this through game theory. The state of nature looks like a **prisoner's dilemma**, in which each acts reasonably and all lose. **David Gauthier** and **Jean Hampton** developed such readings. The Stanford Encyclopedia notes other possibilities: perhaps only a few proud and violent people are needed to make everyone unsafe.",
+    "Is the view too dark? **Locke** and **Rousseau** thought so. Rousseau said that Hobbes had placed in the natural man the passions of society. **C.B. Macpherson** saw in him the competitive man of the market. Defenders answer that Hobbes does not call people evil. The desires, he says, are in themselves no sin. He also asks the doubter why he locks his chests when he knows that there are laws and public officers.",
+    "In international politics and in States whose institutions have collapsed, his analysis of **distrust** is as sharp as ever."
+   ],
+   "src": "Leviathan, chapters 6, 10, 11 and 13"
+  },
   {
    "h": "Hobbes on the state of nature and the social contract",
    "q": "Examine Hobbes's account of the state of nature and the social contract.",
@@ -81,6 +110,21 @@
    ]
   },
   {
+   "h": "The laws of nature and the problem of obligation",
+   "q": "Why should we keep covenants? Examine Hobbes's theory of natural law.",
+   "paras": [
+    "In the state of nature everyone has a **right of nature**, the liberty to use his own power to preserve himself, and therefore a right to everything, even to another's body. Such a right is worthless, since all have it. Reason suggests a way out through the **laws of nature**.",
+    "The first law is **\"To seek Peace, and follow it\"**. Its other half is the right to defend ourselves by all means if peace cannot be had. The second law tells a man **\"to lay down this right to all things; and be contented with so much liberty against other men, as he would allow other men against himselfe\"**, when others are also willing. This mutual giving up of right is a **contract**, and when performance lies in the future it is a **covenant**.",
+    "The third law is **\"That Men Performe Their Covenants Made\"**. Here justice begins, for where there is no covenant there can be no injustice. Hobbes lists many more: gratitude, mutual accommodation, pardon, and treatment of others as equals. All can be summed up in the rule not to do to another what you would not have done to yourself.",
+    "But promises alone are weak. Covenants without the sword are only words. In the state of nature the laws of nature bind **in conscience**, as a desire that they should be followed, but not always in action, because a person who kept his word among those who did not would only make himself a prey. A **coercive power** is needed to make it safe to be just.",
+    "Hobbes also answers the \"Foole\", who says in his heart that there is no justice and that it may be reasonable to break a covenant when it pays. His reply is that such a person cannot count on the mistake of others. No society that seeks its own defence will keep him.",
+    "What kind of obligation is this? Three readings compete. The traditional one says **prudence**: the laws are advice of reason on how to survive. **A.E. Taylor and Howard Warrender** argued that they are true moral duties because they are **commands of God**. A third group, including **Gauthier**, sees a morality agreed for mutual advantage. Hobbes himself says that they are improperly called laws, being **theorems** of reason, but are properly laws when considered as the word of God.",
+    "Each reading has a cost. If obligation is only prudence, there is no reason to obey when one can safely break the law. If it rests on God's command, much of the argument about fear becomes unnecessary. A balanced view is that Hobbes wanted a morality that **even a self-interested person** would have reason to accept.",
+    "His theory changed the meaning of natural law. For Aquinas it had been a share in divine order. In Hobbes it becomes a set of **rational conditions for peace among equals**, on which later contract theory was built."
+   ],
+   "src": "Leviathan, chapters 14 and 15; Stanford Encyclopedia of Philosophy"
+  },
+  {
    "h": "Hobbes on sovereignty: absolutism and individualism",
    "q": "\"Hobbes begins as an individualist but ends as an absolutist.\" Comment.",
    "paras": [
@@ -91,6 +135,33 @@
     "The main objection is Locke's. Why should people who fear one another put themselves in the hands of a single man with the power of all? Hobbes replies that the worst government is better than the war of nature. The record of the twentieth century makes that hard to accept, for some States have killed more than any civil war.",
     "The charge of contradiction is therefore only half true. He is an absolutist **because** he is an individualist: isolated persons who share no common good can be held together only by a power above them. Emergency laws and preventive detention still use his logic. A democracy accepts his premise that **order comes first**, and adds what he refused: courts, elections and rights to judge the sovereign."
    ]
+  },
+  {
+   "h": "Law, liberty and the right to resist",
+   "q": "\"The liberties of subjects depend on the silence of the law.\" Examine Hobbes's idea of liberty.",
+   "paras": [
+    "Hobbes is remembered as the philosopher of absolute power. Yet he devotes a whole chapter to the **liberty of subjects**, and it contains some of his most modern ideas.",
+    "He defines liberty in physical terms: it **\"signifieth (properly) the absence of Opposition; (by Opposition, I mean externall Impediments of motion;)\"**. Water held in by a bank is not free, and neither is a man in chains. But a person who acts from fear acts freely: one who throws his goods into the sea to save the ship does so willingly. **Covenants entered into by fear** are therefore valid. This is the first clear account of what **Isaiah Berlin** later called negative liberty.",
+    "In the commonwealth people have made artificial chains, the civil laws. Where the sovereign has laid down no rule, the subject is free. **\"As for other Lyberties, they depend on the silence of the Law.\"** He mentions buying and selling, choice of home, diet and trade, and the raising of children. The sovereign has a strong reason to leave such matters alone, since laws are like hedges, set not to stop travellers but to keep them on the way. **\"A Law that is not Needfull, having not the true End of a Law, is not Good.\"**",
+    "**Law** itself is the command of the sovereign. It is not good or bad custom, nor the opinion of judges. Since the sovereign acts by the authority of all, **\"no Law can be Unjust\"**, though it may be unwise. This is an early form of legal positivism, which Bentham and Austin developed.",
+    "Some rights cannot be given up. The purpose of the covenant is life, so no one can promise not to defend himself. A man may refuse to kill, wound or accuse himself, and may resist those who come to take his life, even lawfully. Above all, **\"The Obligation of Subjects to the Soveraign is understood to last as long, and no longer, than the power lasteth, by which he is able to protect them\"**.",
+    "These exceptions have puzzled scholars. If each person may judge when his life is in danger, the absolute State has a door left open. Royalists of his time noticed it, and one called Leviathan a rebel's catechism. But he allows no **right of revolution**. A subject may save himself, but he may not join others to correct the ruler.",
+    "Liberals object that liberty by silence is no protection at all, for the sovereign may speak whenever he likes. For **Locke**, freedom is to live under a standing law and not under anyone's arbitrary will. Hobbes would reply that the evils of a harsh ruler are small beside those of civil war. The Indian Constitution takes Locke's side by placing **Fundamental Rights** above ordinary law, though the argument of security is Hobbes's own and returns in every debate on preventive detention."
+   ],
+   "src": "Leviathan, chapters 21, 26, 29 and 30"
+  },
+  {
+   "h": "Church and State, relations between States, and Hobbes's legacy",
+   "q": "Assess the place of Hobbes in the history of political thought.",
+   "paras": [
+    "Nearly half of Leviathan is about **religion**. The reason is political. If subjects fear eternal punishment more than death, then whoever controls that fear can overthrow the State. Hobbes argues from Scripture itself that Christ's kingdom is not of this world, that a Church is the same body as a Christian commonwealth, and that the civil sovereign must have the last word on public teaching and worship. Inner belief cannot be commanded and remains free. His sharpest line is aimed at Rome: the Papacy **\"is no other, than the Ghost of the deceased Romane Empire, sitting crowned upon the grave thereof\"**.",
+    "The result is the full **unity of sovereignty**. There can be no second power within the State, whether Church, university, city or Parliament. Among forms of government he prefers **monarchy**, since there **\"the private interest is the same with the publique\"**, and it is more constant and secret in counsel. But he is clear that sovereignty may also rest in an assembly. What matters is that it be undivided.",
+    "Between States there is no Leviathan. Kings are always **\"in the state and posture of Gladiators; having their weapons pointing, and their eyes fixed on one another\"**. This passage has made him a founder of **realism** in international relations, and the security dilemma is in essence his diffidence. He notes, however, that the anarchy of States is less miserable than that of individuals, because States protect the industry of their own subjects. For this reason he does not call for a world State.",
+    "His influence is wide and double-sided. **Locke** and **Rousseau** built contracts of their own in answer to him. **Spinoza** turned his premises towards democracy. **Bentham and Austin** took his theory of law. **Carl Schmitt** took the idea that the sovereign is the one who decides. Liberals took his equal individuals, his public power based on consent, and his view that the State exists for its members.",
+    "The main criticisms are these. He moves from the need for some authority to **unlimited authority**. He sees no danger from the ruler equal to the danger from anarchy. Locke said that this is to escape from **polecats and foxes** in order to be devoured by lions. He leaves no room for parties, associations or a loyal opposition. **Feminist critics** such as **Carole Pateman** ask how women, equal in the state of nature, came to disappear from the contract.",
+    "The question he raised is permanent. Freedom needs order, and order needs a power that can enforce it. Those who reject his answer still have to show **how power can be strong enough to protect and yet limited enough not to oppress**. Modern constitutionalism is one long reply to Hobbes."
+   ],
+   "src": "Leviathan, chapters 13, 18, 19 and 47; Stanford and Internet Encyclopedias of Philosophy"
   }
  ]
 }

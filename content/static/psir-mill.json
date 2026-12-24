@@ -71,8 +71,36 @@
    "u": "https://plato.stanford.edu/entries/mill-moral-political/"
   }
  ],
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "concepts": [
+  {
+   "h": "Life, education and the revision of Bentham",
+   "q": "How did Mill's life and education shape his revision of utilitarianism?",
+   "paras": [
+    "**John Stuart Mill** (1806 to 1873) was the subject of a famous experiment. His father **James Mill**, a follower of **Jeremy Bentham**, taught him at home from early childhood, so that he would become the perfect servant of the utilitarian cause. He began his career at seventeen in the **East India Company**, where his father also worked, and stayed for almost **thirty-five years**.",
+    "At twenty came what he called a **mental crisis**. He asked himself whether he would be happy if all the reforms he worked for were achieved, and the answer was no. He felt that analysis without feeling had dried up the sources of joy. Poetry, above all Wordsworth's, helped him to recover, and he began to read writers whom Benthamites despised, such as **Coleridge**. From this he learned that happiness has more sources than Bentham's list, that **character and feeling** matter, and that institutions are products of history.",
+    "The second great influence was **Harriet Taylor**, whom he met in **1830** and married many years later, after the death of her husband. He gave her a large share of the credit for his best ideas, especially on liberty and on women. How large that share was is still debated.",
+    "In **1865** he was elected to **Parliament** for Westminster. There he moved that the vote be given to women, supported Irish reform, and pressed for action against the governor who had put down a rising in Jamaica with great cruelty.",
+    "Bentham had said that all pleasures are equal in kind and can be measured by quantity, that human beings follow their interests, and that good government is a matter of joining the interest of rulers to that of the ruled. Mill kept the principle of utility, but changed almost everything around it. **\"It is quite compatible with the principle of utility to recognise the fact, that some kinds of pleasure are more desirable and more valuable than others.\"** The higher faculties count for more. Happiness is found by those who do not aim at it directly. And the test is **\"utility in the largest sense, grounded on the permanent interests of man as a progressive being\"**.",
+    "Critics say that he saved utilitarianism by destroying it. If quality matters apart from quantity, some standard other than pleasure is at work. The Stanford Encyclopedia calls this a **perfectionist** element, the idea that using and developing our powers is good in itself.",
+    "He belongs, therefore, to two worlds. From Bentham he took the demand that every institution should justify itself by its effects. From his crisis he took respect for the **inner growth of the person**. Most of his writing is an attempt to hold the two together."
+   ],
+   "src": "Stanford Encyclopedia of Philosophy (two entries on Mill); Utilitarianism"
+  },
+  {
+   "h": "Utility, justice and rights",
+   "q": "How does Mill reconcile justice and rights with the principle of utility?",
+   "paras": [
+    "The oldest charge against utilitarianism is that it has no place for justice. If the total of happiness is all that matters, why not punish an innocent man to calm a crowd? Mill takes up the challenge in the last chapter of **Utilitarianism**.",
+    "First he states the principle. Actions are right in proportion as they tend to promote happiness, and wrong as they tend to produce the reverse. The happiness meant is not the agent's own but that of **all concerned**, and he should be as impartial as a benevolent spectator. Mill finds the complete spirit of this ethics in the golden rule of Jesus.",
+    "Then he offers a **proof**. The only proof that a thing is visible is that people see it, and the only evidence that something is desirable is that people do desire it. Each person desires his own happiness, so the general happiness is a good to all. The argument is often criticised. \"Desirable\" means worthy of desire and not merely able to be desired. And from each seeking his own it does not follow that anyone seeks the happiness of all. Mill himself had warned that ultimate ends cannot be proved in the ordinary sense.",
+    "On **justice** he begins from common usage. We call it unjust to violate legal rights, to deny moral rights, to give people what they do not deserve, to break faith, or to be partial. What is common to all is the idea of a **right**: something society ought to defend me in possessing. Why ought it? His answer is **general utility**. The interest protected is **security**, which no human being can do without. That is why claims of justice feel so absolute.",
+    "So justice is not opposed to utility. It is the name for certain moral rules that concern the **essentials of human well-being** and are therefore more binding than others. Where rules of justice conflict, for example on wages or taxes, only utility can decide.",
+    "Does this work? A strict reading would test each act by its result, and then rights could fall whenever the sum was large enough. Many scholars therefore read Mill as holding that we should follow **rules** whose general observance promotes happiness. Another reading links wrongness with what deserves **punishment**, by law, opinion or conscience.",
+    "**John Rawls** was not satisfied. Utilitarianism, he said, does not take seriously the distinction between persons. The gains of some may still outweigh the losses of others. **Robert Nozick** treats rights as limits on action and not as goods to be maximised. Mill's defenders answer that rights without any purpose behind them are only claims, and that he gives a reason for them. In Indian policy the tension returns whenever displacement of a few is defended by the benefit of many. Mill's own chapter says that **security of person is not one interest among others**."
+   ],
+   "src": "Utilitarianism, chapters 2, 4 and 5; Stanford Encyclopedia of Philosophy"
+  },
   {
    "h": "Mill's theory of liberty",
    "q": "\"Mill was the prophet of an empty liberty and an abstract individual.\" Examine with reference to On Liberty.",
@@ -84,6 +112,36 @@
     "The defence is strong. Mill knew that no man is an island. By harm he meant injury to **interests that ought to be considered as rights**, and not every bad effect or offence. Nor is the liberty empty. It aims at the **growth of persons**, and Mill supported compulsory education, factory laws and cooperatives. **Isaiah Berlin** saw that he cared for freedom and variety more than for happiness. The real flaw is the exception he made for **\"backward states of society\"**, for which despotism was legitimate if it aimed at improvement.",
     "Today the harm principle guides many debates. The Supreme Court in **Navtej Johar (2018)** refused to punish private choices for the sake of majority morals. **Shreya Singhal (2015)** protected speech that annoys. Hate speech and false information online are harder cases, for the harm is real but spread out. Mill's own example helps: to say that corn dealers starve the poor may be printed freely, but not shouted to **an angry crowd before a dealer's house**. Context decides. His liberty is not empty. It asks society to give a **good reason** whenever it says no."
    ]
+  },
+  {
+   "h": "Freedom of thought and discussion",
+   "q": "\"If all mankind minus one were of one opinion...\" Examine Mill's defence of free speech.",
+   "paras": [
+    "The second chapter of **On Liberty** is probably the most influential defence of free expression ever written. It opens with an uncompromising statement: **\"If all mankind minus one, were of one opinion, and only one person were of the contrary opinion, mankind would be no more justified in silencing that one person, than he, if he had the power, would be justified in silencing mankind.\"**",
+    "The harm does not fall only on the speaker. **\"The peculiar evil of silencing the expression of an opinion is, that it is robbing the human race.\"** Mill goes through the possible cases one by one.",
+    "**The silenced opinion may be true.** Those who suppress it claim to be infallible. Yet ages have been as mistaken as individuals. Socrates and Jesus were put to death by the respectable opinion of their time, and a ruler as good as **Marcus Aurelius** persecuted Christians. We may act on our beliefs with confidence only because they stand open to challenge.",
+    "**It may be false.** Even then it is useful, because a truth that is never questioned is held as **\"a dead dogma, not a living truth\"**. People forget its reasons and then its meaning. Whoever knows only his own side of the case, knows little of that.",
+    "**It may be partly true.** This is the commonest case. Conflicting doctrines share the truth between them, and each needs the other, as a party of order and a party of progress do.",
+    "Mill then considers the common excuses. It is said that truth always defeats persecution. This, he replies, is a pleasant falsehood, for history is full of truths put down by force. It is said that an opinion may be useful even if it is not true. But its usefulness is itself a matter of opinion.",
+    "There is a **limit**. Opinions lose their protection when the circumstances make them a direct incitement to a harmful act. To say that **\"corn-dealers are starvers of the poor\"** should be free when printed in the press, but may be punished **\"when delivered orally to an excited mob assembled before the house of a corn-dealer\"**. The test is **incitement**, not offence.",
+    "Critics point to several problems. Discussion does not always favour truth, especially when money and algorithms decide who is heard. Hate speech may silence its victims without inciting anyone at once. Mill's case also rests on usefulness and not on a basic right, and so might fail where silence was more useful. **Herbert Marcuse** thought that tolerance of all views in an unequal society protects the powerful.",
+    "Indian law stands close to him. **Article 19(1)(a)** protects expression, Article 19(2) lists reasonable restrictions, and in **Shreya Singhal (2015)** the Supreme Court separated **discussion and advocacy** from **incitement**. That distinction is the corn-dealer example in legal form."
+   ],
+   "src": "On Liberty, chapter 2; Stanford Encyclopedia of Philosophy"
+  },
+  {
+   "h": "Individuality and the harm principle in practice",
+   "q": "Can the State restrain a person for his own good? Discuss with reference to Mill.",
+   "paras": [
+    "Mill feared a new kind of oppression. In a democracy the danger is not only the magistrate but society itself, whose rules enter more deeply into the details of life and enslave the soul. This is **\"the tyranny of the majority\"**. Against it he sets one simple principle and a picture of what human beings can be.",
+    "The picture comes in chapter 3. **\"Human nature is not a machine to be built after a model, and set to do exactly the work prescribed for it, but a tree, which requires to grow and develop itself on all sides, according to the tendency of the inward forces which make it a living thing.\"** People differ, and as there should be different opinions, so there should be **\"different experiments of living\"**. Whoever lets the world choose his plan of life for him needs no faculty but imitation. Against this stands **\"the despotism of custom\"**, which is **\"everywhere the standing hindrance to human advancement\"**.",
+    "The principle says that power may be used over anyone against his will only **\"to prevent harm to others\"**. His own good is not a sufficient reason. We may advise, persuade or avoid him, but not compel him.",
+    "In the last chapters he applies it. **Trade** is a social act and may be regulated, though free trade is usually wiser. Sale of **poisons** may be recorded, but not forbidden. **Drunkenness** as such is a private matter, but not in a soldier or policeman on duty, or in one who has been violent before. A person about to cross an unsafe bridge without knowing it may be seized, for he does not wish to fall into the river. A person may not **sell himself into slavery**, since by doing so he would give up the freedom that the principle protects. The State should require **education** of every child, but should not itself provide all of it, because uniform schooling moulds people into one pattern.",
+    "Does any act concern only oneself? Mill grants that no person is an entirely isolated being. He answers that we must separate damage to a **definite duty** or a definite person from the vague displeasure of society. The Stanford Encyclopedia points out that his own examples do not fit the simple rule perfectly. Some protect people from their own mistakes, and some rest on **offence to public decency**.",
+    "**James Fitzjames Stephen**, and later **Patrick Devlin**, held that society may defend its morals. **H.L.A. Hart** replied to Devlin with a modified Mill, accepting some paternalism but no enforcement of morality as such.",
+    "In India the principle was at work when the Court struck down the crime of consensual relations in **Navtej Johar (2018)**. The harder cases are helmets, tobacco and online gambling, where protection from oneself and from others can hardly be separated. Mill does not settle them, but he decides **who carries the burden of proof**: the one who wants to restrain."
+   ],
+   "src": "On Liberty, chapters 1, 3, 4 and 5; Stanford Encyclopedia of Philosophy"
   },
   {
    "h": "Mill on representative government",
@@ -108,6 +166,20 @@
     "Later feminists honour and criticise him. **Susan Moller Okin** and **Julia Annas** note that he expected most married women to choose the care of the home, as men choose a profession, and so left the **division of domestic work** untouched. **Socialist feminists** find little about working women.",
     "He was still far ahead of his age. His insight that supposed nature may be **the product of power** is the root of the modern idea of gender. It applies equally to **caste**, whose defenders also call it natural. In India, where many women remain outside paid work and legislatures are mostly male, his central question has not grown old: how can a society know what women are capable of, when it has **never left them free to show it**?"
    ]
+  },
+  {
+   "h": "Empire, nationality and the limits of Mill's liberalism",
+   "q": "\"Mill's liberalism stopped at the borders of Europe.\" Critically examine.",
+   "paras": [
+    "Mill spent most of his working life in the East India Company, drafting letters to the governments of India. The philosopher of liberty was also an official of empire. How did he join the two?",
+    "On the first pages of On Liberty he limits its range. The doctrine is meant for people in the maturity of their faculties. Children are excluded, and so are **\"backward states of society\"**. **\"Despotism is a legitimate mode of government in dealing with barbarians, provided the end be their improvement, and the means justified by actually effecting that end.\"** Liberty has no application until mankind have become **\"capable of being improved by free and equal discussion\"**.",
+    "The same reasoning appears in Representative Government. This form is ideally the best, but it needs a people that is willing to receive it, able to preserve it, and ready to do its duties. Where these are lacking, another people may rule, if the rule prepares them for a higher stage. He knew the dangers. Rulers from abroad do not understand the country, their countrymen come to make money, and the government of one people by another easily becomes the keeping of a **human cattle-farm**. He therefore preferred a body of trained officials like the Company to direct rule by politicians in London, and he opposed the end of the Company after 1857.",
+    "On **nationality** he held that free institutions are next to impossible in a country made up of different nationalities, especially if they read and speak different languages, for there can be no united public opinion. He thought that the boundaries of governments should in the main follow those of nationalities. India, with its many languages and one democracy, is perhaps the largest single piece of **evidence against this claim**.",
+    "The criticism is strong. **Uday Mehta** and **Bhikhu Parekh** argue that the exclusion was not a slip but grew out of a theory of progress with Europe at the top. The key terms, such as barbarian and backward, are never properly defined. No date is set, and the judge of fitness is the ruler himself. Indian nationalists used his own principle in reply: people learn self-government only by **practising** it, exactly as he said of English workers.",
+    "Some points may be said for him. He believed that differences between peoples were the result of **circumstances and education**, not of race, and he argued against writers who defended slavery by nature. He demanded that rule over dependencies be a trust for the governed.",
+    "His limits at home follow the same pattern: **extra votes for the educated** and no vote for those who cannot **\"read, write, and, I will add, perform the common operations of arithmetic\"**, or who receive poor relief. In both cases he valued **competence** above equal standing. The makers of the Indian Constitution took the opposite road. They gave the vote to every adult, most of them unable to read, and trusted participation itself to be the school."
+   ],
+   "src": "On Liberty, chapter 1; Considerations on Representative Government, chapters 4, 16 and 18; Stanford Encyclopedia of Philosophy"
   }
  ]
 }

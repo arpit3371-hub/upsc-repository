@@ -70,8 +70,35 @@
    "u": "https://plato.stanford.edu/entries/machiavelli/"
   }
  ],
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "concepts": [
+  {
+   "h": "Life, times and the new method",
+   "q": "\"Machiavelli was a child of his times.\" Discuss.",
+   "paras": [
+    "**Niccolo Machiavelli** was born in Florence on **3 May 1469**. Italy was rich in art and weak in politics. It was divided among **Florence, Venice, Milan, Naples and the Papal State**, and none of them could unite the country or keep out France and Spain. Rulers changed quickly, and armies were hired.",
+    "In **1498** he entered the service of the Florentine Republic. For fourteen years he travelled as an envoy, met the king of France, the Pope and **Cesare Borgia**, and organised a citizen militia. In **1512** the **Medici** family returned to power. He lost his post, was imprisoned and tortured on suspicion of conspiracy, and then went to live on his small farm. **The Prince** and the **Discourses on Livy** were written in this forced leisure, and both were printed only after his death in **1527**.",
+    "His books therefore come from experience as well as from reading. In the Prince he says that he will follow the real truth of the matter and not the imagination of it, **\"for many have pictured republics and principalities which in fact have never been known or seen\"**. The gap is dangerous, **\"because how one lives is so far distant from how one ought to live, that he who neglects what is done for what ought to be done, sooner effects his ruin than his preservation\"**. This is the break with Plato, with the medieval books of advice for good kings, and with the idea that politics is applied theology.",
+    "His method has three parts. He **compares** ancient history with recent events. He assumes that **human nature stays the same**, so that past examples can teach. And he draws **general rules** in the form of choices: either this or that must be done. The method is not scientific in the modern sense. He chooses examples that suit him, and he trusts Livy too much. But he examines power as a natural fact with causes of its own.",
+    "Is he a child of his times? **Dunning** and other historians have used the phrase because his problems were those of Italy: disunity, hired troops, and a Church strong enough to prevent union and too weak to achieve it. The last chapter of the Prince is a call to free Italy **from the barbarians**.",
+    "Yet the phrase is only half true. Many lived through the same events and drew no such conclusions. His separation of political judgement from religious morality, his attention to **founders, conflict and corruption**, and his republican ideas went far beyond Florence. **John Pocock** has traced his republican language through England to the makers of the American constitution. He began with the crisis of his city, and ended with questions about every city."
+   ],
+   "src": "The Prince (Marriott); Discourses (Thomson); Stanford and Internet Encyclopedias of Philosophy"
+  },
+  {
+   "h": "Human nature and the art of ruling",
+   "q": "Examine Machiavelli's view of human nature and its effect on his advice to the ruler.",
+   "paras": [
+    "Every theory of the State has a view of human beings. Machiavelli's is dark. **\"This is to be asserted in general of men, that they are ungrateful, fickle, false, cowardly, covetous, and as long as you succeed they are yours entirely\"**. They will offer everything when danger is far away and turn against you when it comes near. Desire is without limit and power to satisfy it is limited, so people are never content.",
+    "He does not explain this by sin, as the Church did, nor does he build a science of psychology, as Hobbes would. It is a **working rule for rulers**: one must prepare laws as if all men were bad.",
+    "Several pieces of advice follow. Since love is a bond that men break when it suits them, while fear is held by dread of punishment, it is **\"much safer to be feared than loved\"**, if a choice must be made. But fear must never become **hatred**. The way to avoid hatred is to leave the property and women of subjects alone, for men sooner forget the death of a father than the loss of an inheritance. Cruelty may be well used if it is done at one stroke out of necessity and then ended: **\"injuries ought to be done all at one time, so that, being tasted less, they offend less; benefits ought to be given little by little\"**.",
+    "A prince must know how to fight by law, which is proper to men, and by force, which is proper to beasts. Among beasts he should choose two: **\"it is necessary to be a fox to discover the snares and a lion to terrify the wolves\"**. So a wise ruler does not keep his word when it would harm him and the reasons for giving it have gone. He should **appear** merciful, faithful, humane and religious, and even be so, but be ready to change. For **\"in the actions of all men, and especially of princes, which it is not prudent to challenge, one judges by the result\"**.",
+    "He gives the same advice on money. A reputation for generosity soon empties the treasury and leads to taxes, so a prince should not mind being called mean.",
+    "The critics are many. If all men are bad, why would the ruler be better, and who will restrain him? The picture is one-sided, and he himself paints a better one in the Discourses, where a people under good laws is **\"wiser and more constant than a Prince\"**. A more careful reading is that people are not simply evil but **changeable**: bad under weak laws and capable of public spirit under good ones.",
+    "The advice still has uses. It reminds reformers that institutions should not depend on good intentions. It also explains modern **image politics**, where to appear honest may be valued more than to be so. The proper answer to it is not a kinder prince but **transparent and accountable power**."
+   ],
+   "src": "The Prince, chapters 15 to 19 (Marriott)"
+  },
   {
    "h": "Machiavelli on politics and ethics",
    "q": "\"Machiavelli separated politics from ethics.\" Critically examine.",
@@ -96,6 +123,35 @@
     "**Quentin Skinner** and **J.G.A. Pocock** have made him central to the history of **civic republicanism**, which passed from Florence to England and America. From this source **Philip Pettit** draws his idea of liberty as **non-domination**: a slave with a kind master is still a slave. **John McCormick** goes further and finds a **democratic populist** who wanted institutions through which ordinary people could control the rich.",
     "His republic had harsh features. It was armed, expansionist and little interested in the individual. Yet his insights are useful to any democracy. **Conflict is healthy when it runs through institutions.** Opposition, press and popular movements are the dykes built in quiet times. And no constitution can survive, however well written, if citizens lose the **habit of caring for what is common**."
    ]
+  },
+  {
+   "h": "Arms, founders and the making of a State",
+   "q": "\"Good laws and good arms are the foundation of all States.\" Comment.",
+   "paras": [
+    "Machiavelli wrote for those who must create order and not only inherit it. Hereditary States are easy to keep. The hard case is the **new principality**, for nothing is more difficult than to introduce a new order of things.",
+    "A State may be won by one's own arms and ability, by the arms of others and good fortune, by crime, or by the favour of citizens. The highest examples of ability are founders such as **Moses, Cyrus, Romulus and Theseus**. Fortune gave them only the opportunity. The armed prophets succeeded and the unarmed failed, like the friar **Savonarola** in his own Florence.",
+    "**Cesare Borgia** is his modern example. Borgia gained power through his father, Pope Alexander VI, but he worked to make it his own. He used a harsh minister to bring order to the Romagna, then had him executed to turn away the people's anger. He failed when his father died and he himself fell ill. Machiavelli admired his skill, not his character. With **Agathocles** of Syracuse, who gained power by murder, he draws a line: such methods may win empire but not glory.",
+    "On **arms** he is firm. **\"The chief foundations of all states, new as well as old or composite, are good laws and good arms; and as there cannot be good laws where the state is not well armed, it follows that where they are well armed they have good laws.\"** Hired soldiers are divided, ambitious and without discipline. They are brave among friends and cowards before enemies. Borrowed troops are worse, since victory with them makes you their prisoner. A State is safe only with **its own citizens in arms**. Here he looks forward to the national army and to the link between citizenship and defence.",
+    "In the Discourses he says that to found or fully reform a State must be **the work of one man**. But he adds at once that if it is to last, it should be left in the care of many. This explains how the author of the Prince could be a republican. **One man founds, and the people preserve.**",
+    "The last chapter of the Prince calls on the Medici to lead Italy against foreign rule. Some read it as proof that the whole book is a patriot's plan for unity. **Hegel** and later Italian nationalists thought so. Others see mainly a request for employment, or a literary ornament. It is safer to say that he saw a **strong, independent State with its own army** as the only cure, though he did not describe a nation-state in the modern sense.",
+    "His weakness is that he says little about economy, administration or international law. His strength is to see that law without power is a wish, and that power which rests on **other people's arms** is only borrowed."
+   ],
+   "src": "The Prince, chapters 6 to 14, 25 and 26 (Marriott); Discourses, Book I (Thomson)"
+  },
+  {
+   "h": "Republic, conflict, corruption and religion",
+   "q": "Was Machiavelli a republican? Discuss with reference to the Discourses.",
+   "paras": [
+    "Those who read only the Prince meet a teacher of rulers. In the **Discourses**, a commentary on Livy's history of Rome, they meet a friend of free States.",
+    "He begins with the old theory of a **cycle**. Monarchy turns into tyranny, aristocracy into oligarchy, and popular rule into licence, and then the circle starts again. Rome escaped for a long time because it mixed the three: **consuls, senate and tribunes of the people**.",
+    "His most original idea is about **conflict**. Earlier writers had blamed Rome for its quarrels. Machiavelli replies that in every republic there are two groups with opposite humours: the nobles, who wish to command, and the people, who wish not to be oppressed. **\"It is in this conflict that all laws favourable to freedom have their origin.\"** Conflict is healthy when it has legal outlets, such as public accusation, and ends in law. It is deadly when it turns into private factions with their own arms, as in Florence.",
+    "Who should guard freedom? The people, he answers, because they want only not to be dominated. A people that is ruled by law is **\"wiser and more constant than a Prince\"**. Republics also adapt better, since they can choose different leaders for different times.",
+    "The great danger is **corruption**, the condition in which citizens put private gain before the public good. Its cause is **inequality**. A well-ordered republic keeps the State rich and its citizens poor. A corrupt people that gains freedom can hardly keep it. The remedy is to bring a State back from time to time to its beginnings, through good laws or the example of a great citizen.",
+    "**Religion** matters for the same reason. He values it not for its truth but for its effect. In Rome it kept oaths and discipline, and **\"a kingdom without the fear of God must either fall to pieces, or must be maintained by the fear of some prince\"**. He accuses the Roman Church of having made Italians irreligious by bad example, and of having kept Italy divided.",
+    "Even here he is no liberal. When the safety of the country is at stake, **\"no consideration of what is just or unjust, merciful or cruel, praiseworthy or shameful, must intervene\"**.",
+    "How do the two books fit together? They share the same view of necessity, virtù and fortune. The Prince deals with founding or rescue in a corrupt age, and the Discourses with life in a healthy republic. **Quentin Skinner, Maurizio Viroli and Philip Pettit** have made him a source of modern republicanism, in which freedom means **not being under anyone's arbitrary will**. For India his lesson is that conflict among parties and groups is not a disease, as long as it passes through institutions."
+   ],
+   "src": "Discourses on Livy, Books I and III (Thomson); Stanford Encyclopedia of Philosophy"
   }
  ]
 }

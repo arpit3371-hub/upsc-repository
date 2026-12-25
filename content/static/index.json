@@ -2666,5 +2666,47 @@
    "The middle classes in India"
   ],
   "qa": 2
+ },
+ {
+  "id": "soc-kinship-india",
+  "opt": "sociology",
+  "topic": "s2l21",
+  "topics": [
+   "s2l21",
+   "s2l22",
+   "s2l23",
+   "s2l24",
+   "s2l25"
+  ],
+  "gs": "Paper II",
+  "subject": "Social structure in India",
+  "title": "Systems of kinship in India",
+  "summary": "Lineage and descent, the kinship map of India, family and marriage, the household, and the question of who works, who owns and who decides.",
+  "concepts": [
+   "Lineage and descent in India",
+   "Types of kinship systems: the regional map",
+   "Family and marriage in India",
+   "Household dimensions of the family",
+   "Patriarchy, entitlements and the sexual division of labour"
+  ],
+  "qa": 2
+ },
+ {
+  "id": "soc-religion-india",
+  "opt": "sociology",
+  "topic": "s2l26",
+  "topics": [
+   "s2l26",
+   "s2l27"
+  ],
+  "gs": "Paper II",
+  "subject": "Social structure in India",
+  "title": "Religion and society in India",
+  "summary": "The religious communities of India, their inner diversity and their life together, and the problems of minorities in education, work, law and security.",
+  "concepts": [
+   "Religious communities in India",
+   "Problems of religious minorities"
+  ],
+  "qa": 2
  }
 ]

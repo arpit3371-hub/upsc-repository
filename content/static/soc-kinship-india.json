@@ -1,0 +1,260 @@
+{
+ "id": "soc-kinship-india",
+ "opt": "sociology",
+ "topic": "s2l21",
+ "topics": [
+  "s2l21",
+  "s2l22",
+  "s2l23",
+  "s2l24",
+  "s2l25"
+ ],
+ "gs": "Paper II",
+ "subject": "Social structure in India",
+ "title": "Systems of kinship in India",
+ "summary": "Lineage and descent, the kinship map of India, family and marriage, the household, and the question of who works, who owns and who decides.",
+ "intro": "In India kinship decides more than whom one invites to a wedding. It gives a name, a caste, a claim to land, a duty towards parents and often a job. This note follows the rules of descent and marriage through the regions and then enters the household, where the same rules look different to a son and to a daughter.",
+ "concepts": [
+  {
+   "h": "Lineage and descent in India",
+   "q": "How do rules of descent shape membership, property and duty in India?",
+   "paras": [
+    "Every person has two parents, four grandparents and eight great-grandparents. No society treats all of them alike. **Descent** is the rule by which a society selects some of these ties and makes them the basis of membership in a group. The rule decides whose name a child bears, whose ancestors it honours, whose land it may claim and whose quarrels it inherits. Biology supplies the raw material, and society makes the choice.",
+    "In most of India descent is **patrilineal**. It runs from father to children, but only sons pass it on. The smallest group is the **lineage**, whose members can name the links to a common ancestor. In the north it is often called khandan or kutumb, and its members share certain rituals, observe birth and death pollution for each other and formerly held land side by side. Several lineages believe that they come from one distant founder and form a **clan**. The **gotra** of the higher castes resembles a clan and traces itself to a sage. Its main work today is negative. It tells people whom they may not marry.",
+    "Among cultivating castes such as the Jats of western Uttar Pradesh and Haryana the clan is also **political**. **Stig Toft Madsen** described how it holds a territory, joins with others in a khap and treats its members as brothers. The rule of four gotras forbids marriage into the clans of father, mother and both grandmothers. Its aim is to prevent small circles of families from closing themselves off and to keep the clans equal among each other. The same idea of brotherhood has a hard side. A couple that breaks the rule offends not only two families but a whole council of men who consider themselves guardians of the order.",
+    "**Matrilineal** descent runs through women. It is found among the **Khasis, Jaintias and Garos** of Meghalaya, in Lakshadweep, and formerly among the **Nayars** and some other communities of Kerala. Among the Khasis the youngest daughter, the **khadduh**, keeps the ancestral house and the greater part of the property. With it she receives the duty to care for her parents, for unmarried brothers and for the rites of the family. Among the Garos a chosen daughter is the heiress, and her husband comes to live with her. Clan names pass from mother to children.",
+    "Matriliny is **not matriarchy**. Property goes through women, while decisions about it were usually taken by the mother's brother. The village councils of the Khasis were long closed to women. The Nayar **tharavad** was a large house of brothers and sisters, the sisters' children and the daughters' children, managed by the eldest man, the **karanavar**. Women in such a system were nevertheless better placed than elsewhere. They were not sent away at marriage, the birth of a girl was welcome, and nobody could threaten them with homelessness. **Leela Dube** drew from her work in Lakshadweep, among Muslims with matrilineal descent, the lesson that kinship may matter more for women's lives than religion.",
+    "Descent rules **change with law and economy**. The Nayar system dissolved between the late nineteenth century and 1975. Young men wished to provide for their own children, new professions gave them income of their own, and a series of laws allowed the partition of the house. In 1975 Kerala abolished the joint family in law. In Meghalaya some men's groups now demand a share for sons, while others see in the old rule the heart of Khasi identity. Both sides know that more than custom is at stake, for land has become expensive.",
+    "In patrilineal communities the change has gone in the other direction, towards the **daughter**. The Hindu Succession Act of 1956 gave her a share in her father's own property, and the amendment of **2005** made her a member of the coparcenary by birth, with the same rights and debts as a son. In **Vineeta Sharma (2020)** the Supreme Court held that this right does not depend on whether the father was alive when the amendment came into force. Scheduled Tribes are outside this Act. In **Ram Charan v. Sukhram (17 July 2025)** the Court nevertheless gave the heirs of a tribal woman an equal share. Nobody had proved a custom that excluded daughters, and without proof exclusion would offend Article 14.",
+    "Descent thus answers an old question, who belongs to us, and a modern one, who gets what. For a long time the first answer was used to settle the second. A daughter belonged to another house in advance and therefore could claim little in this one. The law has cut this knot on paper. **In most families she is still expected to tie it again by her own hand, with a signature that gives up her share, for the love of her brothers and the peace of future visits.**"
+   ],
+   "src": "UGC e-PG Pathshala, Sociology of India, modules 21 (kinship) and 12 (Leela Dube); reference entries on Marumakkathayam and on Meghalaya; Supreme Court Observer and LiveLaw on Ram Charan v. Sukhram; SCC Online and Bar and Bench on Vineeta Sharma"
+  },
+  {
+   "h": "Types of kinship systems: the regional map",
+   "q": "How do the kinship systems of north and south India differ, and why does the difference matter?",
+   "paras": [
+    "**Irawati Karve**, in **Kinship Organization in India (1953)**, was the first to draw a map of the whole country. She joined her knowledge of Sanskrit texts with long journeys, collected kinship terms in many languages and distinguished four **zones**: the north, the centre, the south and the east. The zones follow the great language families only roughly. Karve's basic idea was that three things must be seen together, namely language, caste and the family, and that rules of marriage are the key to all three.",
+    "In the **north**, between the Himalaya and the Vindhya, marriage must join strangers. One may not marry within the clan or among relatives on the father's or the mother's side, and in many regions not within the village or its neighbours. A bride therefore travels to a place where nobody knows her. The family that gives a daughter is considered lower than the family that takes her, and gifts flow in one direction. Kinship terms separate the daughter of the village from its daughter-in-law, and the behaviour of the same woman changes at the border. In her father's village she walks with her head uncovered. In her husband's village she covers her face before older men.",
+    "In the **south** marriage returns to the known. In many castes a man may marry the daughter of his mother's brother or of his father's sister, and in some the daughter of his own elder sister. Families that have exchanged once exchange again. **Louis Dumont** showed that the kinship terms of the Dravidian languages express this logic. They divide relatives into two kinds, those who are like brothers and sisters and those whom one may marry. The word for mother's brother is also the word for father-in-law. Marriage is here a lasting **alliance** between two lines. **Thomas Trautmann** followed the system through two thousand years of texts and inscriptions.",
+    "The **central** zone, from Rajasthan and Gujarat to Maharashtra and Odisha, stands between. Cross-cousin marriage is known in some castes and forbidden in others. The Marathas and Rajputs arrange their clans in ranks and marry daughters upwards, which is called **hypergamy**. The **eastern** zone is a mosaic, mostly of communities speaking Mundari and Mon-Khmer languages, some patrilineal like the Santhals, some matrilineal like the Khasis. Bride price is common there, and women work and move more freely.",
+    "The scheme has **critics**. Zones are never pure, and caste cuts across them. **Anthony Good** went so far as to deny the existence of one Dravidian kinship system, since most speakers of these languages do not follow the rules which the textbooks give them. Terms, rules and behaviour are three different things. People may use the word for a marriageable cousin and marry somebody else. Karve's own picture also rests mainly on Hindu castes. Muslims in many regions permit marriage between cousins of both kinds, while keeping much of the regional pattern in gifts and visits.",
+    "Does the difference between north and south **matter for women**? The demographers **Tim Dyson and Mick Moore** argued in 1983 that it does. Where the bride is a stranger, far from her family and without a claim to land, she has little voice, and girls are neglected. Where she marries among relatives and near her home, she keeps support, and female survival and literacy are higher. The map of missing girls in the north-west fitted this thesis for a long time. **Lupin Rahman and Vijayendra Rao** tested it in 2004 and found economic conditions, State action and limits on mobility more important than kinship. Land, wages, schools and social reform in the south have also played their part, and sex selection has since appeared in southern districts too.",
+    "The systems are **moving towards each other**. In the south marriage between close relatives has become rarer, as education spreads and people hear of medical risks. Dowry, once foreign to many southern castes, has arrived with money and government posts. In the north village exogamy weakens in towns, while caste remains the outer fence nearly everywhere. The marriage website asks for region, sub-caste and gotra in one form, a small museum of all the zones.",
+    "Karve's map is thus best used as a map should be used. It helps the traveller to ask the right questions on arrival. Whom may one marry? Where does the bride live? In which direction do gifts flow? Who is called brother? **From four simple answers a sociologist can guess a good deal about property, honour and the chances of a girl who has just been born.**"
+   ],
+   "src": "UGC e-PG Pathshala, Sociology of India, module 21, and Anthropology module on kinship studies in India; search reports on Karve's Kinship Organization in India"
+  },
+  {
+   "h": "Family and marriage in India",
+   "q": "What is changing in the Indian family and in marriage, and what is not?",
+   "paras": [
+    "The Indian **joint family** has been praised as a school of sacrifice and blamed as a prison of the young. Before one takes sides, it is useful to know what is meant. **Irawati Karve** described it as a group of people who live under one roof, eat food cooked at one hearth, hold property in common, take part in common worship and are related to each other as kin. **I.P. Desai** put the weight on relations: families that live apart but fulfil duties towards each other are joint in feeling and function. **T.N. Madan** stressed property and studied among the Pandits of rural Kashmir how the hearth is divided. **M.S. Gore** pointed out that the core of the joint family is the bond between fathers, sons and brothers, not that between husband and wife.",
+    "**Marriage** in the Hindu tradition was a sacrament and a duty, for Muslims it is a contract with rights fixed in the document, for Christians a sacrament in church and for all of them an affair between families. Three rules frame the choice. One should marry within the caste or community (**endogamy**), outside the gotra or forbidden degrees (**exogamy**), and preferably so that the groom stands at least as high as the bride (**hypergamy**). The law has gone its own way. The Special Marriage Act of 1954 allows two adults of any religion to marry before an officer. The Hindu Marriage Act of 1955 introduced monogamy and divorce. The Act of 2006 prohibits child marriage.",
+    "**What persists** is impressive. Nearly everyone marries. In the India Human Development Survey only about **5 per cent** of married women had chosen their husband alone. For 35 per cent the parents had decided without asking them, and the rest had some part in the choice. The same survey found about one marriage in twenty across caste lines. Dowry has been a crime since 1961 and has spread to communities that did not know it. **M.N. Srinivas** saw in the modern dowry a new institution connected with salaried grooms, rather than a survival of old customs.",
+    "**What changes** is the content of the arrangement. Couples meet or telephone before the wedding. Young women with education ask questions, and some refuse. The age at marriage rises. Child marriage has declined, but in the National Family Health Survey of **2023-24** still **20.1 per cent** of women between 20 and 24 had married before eighteen, as against 23.3 per cent five years earlier. Studies speak of arranged love marriages, in which the couple chooses and the parents are allowed to believe that they have arranged. **Patricia Uberoi** found this compromise in popular films and magazines long before it reached the surveys.",
+    "**Conflicts** appear where choice meets caste or religion. The Supreme Court has said repeatedly that two adults need nobody's permission. In **Shakti Vahini (2018)** it ordered police protection against khap councils, and in **Hadiya (2018)** it defended the right of a woman to choose her faith and her husband. Several States have since passed laws against conversion by marriage, whose supporters speak of protection and whose opponents speak of control over women's choices. Same-sex relations are no longer a crime since 2018. The Court left the question of same-sex marriage to Parliament in 2023.",
+    "**Personal law** has become a field of reform and quarrel. The Act of 2019 made instant triple talaq a crime. **Uttarakhand** was the first State since independence to bring a uniform civil code into force, in January 2025, with common rules on marriage, divorce, inheritance and the registration of live-in relationships. In 2026 the assemblies of Gujarat, Assam and Madhya Pradesh passed codes of their own. Supporters see equality for women of all communities. Critics object to exceptions for tribes, to the pressure on couples who live together, and to the fear that uniformity means the custom of the majority. A sociologist will ask of every such law whether it strengthens the weaker person inside the family.",
+    "**Is the family breaking down?** Divorce is rare, although separation without papers is more common than statistics show. Old people live alone more often, children migrate, and the law of 2007 obliges them to pay maintenance. At the same time the family remains the main insurance against illness and unemployment, the bank for education and the office for finding jobs. It has given up some tasks and taken over new ones, such as the coaching of children for examinations.",
+    "The Indian family is therefore neither collapsing nor unchanged. It **negotiates**. Sons gain freedom through salaries, daughters through schooling, and parents keep influence by being useful with money, contacts and care of grandchildren. Whether the negotiation is fair depends on who can leave the table. **A marriage is modern not when the couple has met on the internet, but when both of them could say no before the wedding and speak afterwards.**"
+   ],
+   "src": "UGC e-PG Pathshala, Sociology of India, modules 20 and 22; IHDS on marriage choice; National Family Health Survey 2023-24 as reported by Scroll; Business Standard and LiveLaw on uniform civil codes of the States, 2026; checked notes on kinship and on judgments on this site"
+  },
+  {
+   "h": "Household dimensions of the family",
+   "q": "Why must the household be distinguished from the family, and what do studies of households show?",
+   "paras": [
+    "In daily speech we use one word for two things. The **family** is a circle of persons bound by kinship. The **household** is the group that lives together and eats from one kitchen. **A.M. Shah**, in his studies of Gujarat from the 1960s onwards, insisted that much confusion about the Indian family comes from mixing the two. Brothers who have divided their kitchens may still own land together, celebrate the same festivals and defend each other in court. They form two or three households and one family.",
+    "Shah used simple terms. A **simple household** consists of a married couple with unmarried children, or a part of this. A **complex** or joint household contains two or more married couples, or parts of them, for example a widow with her married son. He then showed that households **move**. A simple household becomes complex when the first son marries and brings his wife home. It becomes simple again when the brothers separate, usually after the death of the father. At any given time a village therefore contains small and large households. A photograph shows a mixture, and only a film shows the rule. To count the small ones and conclude that the joint family has died is to mistake a phase for a trend.",
+    "This leads to a correction of **history**. The large joint household of the past was never the general rule. Records from the early nineteenth century studied by Shah showed an average size not very different from the twentieth. People died young, the poor had nothing to keep them together, and quarrels are no modern invention. Large households were more frequent among higher castes, landowners and traders, and in towns more than is commonly believed. The belief in decline compares a real present with an **ideal past**, found in law books and grandmothers' stories.",
+    "What do **recent data** say? Households have become smaller, mainly because couples have fewer children. The share of nuclear households has grown in the national health surveys, and in most States they are now a little more than half. But a large part of the population still lives in households of other types, since these have more members. Sharing a home with a married son remains the usual way of life in old age. In the city high rents may even press married sons to stay. The tendency is towards smaller size more than towards the loneliness which Western textbooks predict.",
+    "Households are also places where things are **divided**. Economists once treated them as one person with one purse. **Amartya Sen** replaced this picture by that of cooperative conflict. Members gain by living together and have different interests in the distribution of food, rest, medicine and schooling. Who gets the egg, whose fever is taken to the doctor, whose fees are paid when money is short: such decisions are seldom discussed and nearly always follow a pattern. Studies of nutrition and of missing girls made the invisible pattern visible.",
+    "The household is not limited to **four walls** either. A worker who sleeps in a shared room in Surat and sends money to Ganjam belongs economically to a household a thousand kilometres away. When men migrate, their wives become heads of household in practice, take decisions about seed and school and are called temporary heads in the records. Others live in **transnational** families that meet on a screen. And there are those who fit into no form: widows sent to pilgrim towns, single women, hostels, homes for the aged, and transgender communities with their own households of teacher and disciples.",
+    "Why does the **distinction matter** for policy? Rations, houses, pensions and work are given to households. If a State defines the household by the ration card of the oldest man, a deserted wife or a widowed daughter-in-law disappears in it. A census that asks for the head of the household usually hears the name of a man, even if his mother owns the house and his wife earns the income. The way of counting decides who can knock at the door of the State in her own name.",
+    "The household is thus the place where the large categories of sociology, caste, class and gender, sit down to eat. It is small enough to be observed and important enough to explain why inequality is learned before school begins. **Whoever wants to know a society should look at who eats last. It is a better indicator than the size of the roof.**"
+   ],
+   "src": "UGC e-PG Pathshala, Sociology of India, module 20 (family and household); state reports of the National Family Health Survey 2019-21 on household composition; checked notes on kinship on this site"
+  },
+  {
+   "h": "Patriarchy, entitlements and the sexual division of labour",
+   "q": "How are women's work and women's claims connected, and why does work alone not bring equality?",
+   "paras": [
+    "**Patriarchy** is a system in which men as a group hold authority over women in the family and beyond. In India it has a special form. **Uma Chakravarti** calls it **Brahmanical patriarchy**: caste can remain pure only if the sexuality of women is guarded, and women who accept this are rewarded with respect. The guard is strictest at the top and becomes a model for groups that wish to rise. Many scholars have observed that families which improve their status withdraw their women from outside work. What appears as honour is also a loss of income and freedom. Below, the Dalit woman must work and is treated as if she were without honour. The two forms support each other.",
+    "How is a girl prepared for this? **Leela Dube** listened to songs, proverbs and rituals. A Telugu saying compares the bringing up of a daughter to watering a plant in another's courtyard. Bengali brides throw rice behind them and declare the debt to their parents repaid. Girls learn to sit, to serve, to eat after others and to regard their home as a waiting room. No single lesson is cruel. Together they produce a person who feels guilty when she asks for something. Dube also explained the metaphor of **seed and earth**, in which the man gives the seed and the woman is the field. Whoever thinks in this way will find it natural that children and land belong to the man.",
+    "The **sexual division of labour** continues the lesson. According to the Time Use Survey of **2024** women between 15 and 59 who did housework spent **305 minutes** a day on it, men **86**. This work keeps the labour force alive and does not appear in national income. In the fields women transplant, weed and carry, while ploughing, machines and selling belong to men. In towns they are domestic workers, teachers and nurses, paid extensions of what they do at home. **Maria Mies** described how the lace makers of Narsapur worked for the world market and were regarded, by the traders and by themselves, as housewives who use their spare time.",
+    "**Entitlements** are the claims which a person can really enforce. Sen used the word for famine: people starve not because there is no food but because they have lost the means to obtain it. Applied to the household, it asks what a woman can claim in her own right and not as the wife, mother or daughter of somebody. **Bina Agarwal**, in A Field of One's Own (1994), gave the central answer, **land**. A field in her own name improves her food, her bargaining position and her safety. The National Family Health Survey of 2023-24 found that in only **18.8 per cent** of households a female member owned a house or land. Five years earlier it had been 14 per cent.",
+    "Why does paid **work** not bring equality by itself? Women's share in the labour force has risen to 40 per cent, but mostly through unpaid help on the family farm and small self-employment. Wages may be taken by husbands. Employment outside adds a second shift to the first. It may also increase violence, when a man feels that his position is threatened. Income changes relations when three conditions are fulfilled: the woman controls it, it is regular, and she has other women beside her. Self-help groups, unions such as SEWA and the women of Kudumbashree show the effect of the third condition.",
+    "**Violence** guards the border of the system. In the survey of 2023-24 about **22 per cent** of married women reported violence by their husbands, as against 29 per cent before. Researchers warn that many do not speak, and that a lower figure may also mean less openness. The Act of 2005 on domestic violence recognised for the first time the right to stay in the shared home. This was a wise clause, since the threat to be thrown out is the strongest argument in many quarrels.",
+    "**Deniz Kandiyoti** has explained why women often defend the rules that bind them. The young bride has little power, but as a mother-in-law she will have some. She pays into the system in her youth and hopes for a pension in old age. When sons move to the city and daughters-in-law earn, the bargain breaks down, and the older woman loses twice. Reform must therefore offer her security as well, or it will find in her an opponent.",
+    "Change requires that **rights, resources and care** move together. Inheritance has to be registered automatically and not left to the courage of the daughter. Crèches, water taps and cooking gas save more hours than speeches. Boys must learn to cook before they learn to help. Men who care for children need leave and not jokes. **Patriarchy does not live only in khap councils and old texts. It lives in the sentence, spoken with real affection, that she need not worry about such things.**"
+   ],
+   "src": "UGC e-PG Pathshala, Sociology of India, module 12 (Leela Dube); NFHS 2023-24 as reported by Business Standard and Deccan Herald; Time Use Survey 2024 and PLFS 2025 as reported; checked notes on patriarchy on this site"
+  }
+ ],
+ "sections": [
+  {
+   "h": "Kinship in north and south India",
+   "paras": [],
+   "table": {
+    "head": [
+     "Question",
+     "North",
+     "South"
+    ],
+    "rows": [
+     [
+      "Whom does one marry?",
+      "Strangers, outside clan and often village",
+      "Relatives permitted, cross-cousins in many castes"
+     ],
+     [
+      "Relation of the families",
+      "Bride-takers rank above bride-givers",
+      "Repeated exchange between equals"
+     ],
+     [
+      "Position of the bride",
+      "A stranger far from her home",
+      "Often near her home, among known people"
+     ],
+     [
+      "Kinship terms",
+      "Separate blood relatives from relatives by marriage",
+      "Mother's brother and father-in-law share a term"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Family and household",
+   "paras": [],
+   "table": {
+    "head": [
+     "Family",
+     "Household"
+    ],
+    "rows": [
+     [
+      "Bound by kinship",
+      "Bound by common residence and kitchen"
+     ],
+     [
+      "May live in many places",
+      "Lives in one place"
+     ],
+     [
+      "Changes slowly",
+      "Passes through phases of growth and division"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Data to remember",
+   "paras": [
+    "About **5 per cent** of married women chose their husband alone (IHDS). **20.1 per cent** of women aged 20 to 24 had married before eighteen, and in **18.8 per cent** of households a woman owned a house or land (NFHS 2023-24)."
+   ]
+  }
+ ],
+ "traps": [
+  "Matrilineal descent does not mean rule by women.",
+  "Karve named four zones: north, centre, south and east.",
+  "Household and family are not the same. A.M. Shah stressed the difference."
+ ],
+ "q": {
+  "text": "Compare the kinship systems of north and south India.",
+  "marks": 15,
+  "frame": [
+   "Introduction: Karve's map.",
+   "North: exogamy, hypergamy, distance.",
+   "South: cross-cousin marriage, Dumont's alliance.",
+   "Effects on women: Dyson and Moore.",
+   "Critics and present changes.",
+   "Conclusion."
+  ]
+ },
+ "sources": [
+  {
+   "t": "UGC e-PG Pathshala: Kinship in India",
+   "u": "https://ebooks.inflibnet.ac.in/socp4/chapter/kinship-in-india/"
+  },
+  {
+   "t": "UGC e-PG Pathshala: Family and household",
+   "u": "https://ebooks.inflibnet.ac.in/socp4/chapter/125/"
+  },
+  {
+   "t": "Supreme Court Observer: Ram Charan v. Sukhram (2025)",
+   "u": "https://www.scobserver.in/supreme-court-observer-law-reports-scolr/tribal-woman-entitled-to-equal-share-in-ancestral-property-ram-charan-v-sukhram/"
+  },
+  {
+   "t": "Scroll: child marriage in the National Family Health Survey 2023-24",
+   "u": "https://scroll.in/article/1093632/indias-child-marriage-crisis-is-far-from-over-shows-latest-data"
+  },
+  {
+   "t": "India Human Development Survey: partner choice",
+   "u": "https://ihds.umd.edu/partner-choice-map"
+  },
+  {
+   "t": "Business Standard: One Uniform Civil Code, many State versions",
+   "u": "https://www.business-standard.com/india-news/ucc-state-laws-legal-challenge-uniform-civil-code-article-44-254-126091800789_1.html"
+  }
+ ],
+ "updated": "2026-12-25",
+ "qa": [
+  {
+   "q": "Compare the kinship systems of north and south India. How do kinship rules affect the position of women?",
+   "marks": 20,
+   "words": 400,
+   "paras": [
+    "Kinship rules decide whom a person may marry, where the couple will live and who will inherit. **Irawati Karve**, in Kinship Organization in India (1953), drew a map of four zones, the north, the centre, the south and the east. The contrast between north and south became the most discussed part of it. It matters because the same rules that arrange marriages also distribute land, support and respect between sons and daughters.",
+    "In the **north** marriage joins strangers. Clan and gotra are forbidden, and in many regions the village as well. The bride's family ranks below that of the groom, gifts flow in one direction, and the bride moves to a place where she has no allies. **Stig Toft Madsen** described how Jat clans use such rules to keep equality among themselves. Kinship terms separate blood relatives from relatives by marriage, and a woman behaves differently as a daughter and as a daughter-in-law.",
+    "In the **south** many castes prefer marriage between cross-cousins. **Louis Dumont** saw here a system of alliance. Two families exchange over generations, and the terms divide kin into those who are like siblings and those whom one may marry. The bride remains among known people. The system is not uniform, and **Anthony Good** doubted that a single Dravidian kinship system exists. Matrilineal groups, the Khasis and Garos in the North-East and formerly the Nayars, form a further type.",
+    "What are the **effects on women**? **Tim Dyson and Mick Moore** argued in 1983 that northern kinship goes together with low female autonomy, higher fertility and higher mortality of girls. **Lupin Rahman and Vijayendra Rao** tested the thesis with new data in 2004. They found economic conditions, State action and limits on mobility more important than kinship, and noted that village exogamy had become common in the south too. Kinship is thus one cause among several, though it helps to explain why a woman without support near her has less voice.",
+    "**Leela Dube** showed how rules enter the person. Songs, proverbs and rituals teach the girl that she is a guest in her father's house. The metaphor of seed and earth gives children and land to the man. **Bina Agarwal** draws the practical conclusion: land in her own name strengthens a woman more than a job. Matriliny offers security but no rule by women, since the mother's brother often decided about property.",
+    "**Law** has changed the frame. The amendment of 2005 made daughters coparceners by birth, and **Vineeta Sharma** (2020) confirmed this whether or not the father was then alive. In **Ram Charan** (2025) the Supreme Court gave the heirs of a tribal woman an equal share, since no custom of exclusion had been proved. Practice is slower. Many daughters renounce their share for the sake of peace with their brothers, and in only 18.8 per cent of households did a woman own a house or land in 2023-24.",
+    "North and south are **moving towards each other**, in dowry, in smaller families and in the weakening of cousin marriage. The old map still helps to ask the right questions. Where does the bride live, who stands beside her in a quarrel, and what does she own? **A kinship system is judged best by what happens to a daughter who comes back.**"
+   ],
+   "plus": [
+    {
+     "b": "Term",
+     "t": "The khadduh is the youngest daughter who keeps the ancestral house among the Khasis."
+    },
+    {
+     "b": "History",
+     "t": "Kerala abolished the joint family in law in 1975, including the matrilineal tharavad."
+    },
+    {
+     "b": "Concept",
+     "t": "Hypergamy means marriage of a daughter into a higher-ranking group."
+    }
+   ]
+  },
+  {
+   "q": "\"The joint family in India has changed its form more than its spirit.\" Discuss with reference to family, household and marriage.",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "The end of the joint family has been announced for a hundred years. The answer depends on what one counts. **A.M. Shah** separated the household, which shares a kitchen, from the family, which is bound by kinship. Small households have become more common. Obligations between parents, sons and brothers remain strong. The statement is therefore plausible, but the word spirit needs a critical look, since it was never the same for everybody.",
+    "The **definitions** differ. **Irawati Karve** spoke of one roof, one hearth, common property and worship. For **I.P. Desai** the core lay in relations and duties, so that families living apart may still be joint. **M.S. Gore** pointed out that the joint family rests on the bond between fathers, sons and brothers rather than on that of the couple. By Karve's measure it is declining, by Desai's it lives on in remittances, ceremonies and help during illness.",
+    "The **past** was not as joint as memory says. Shah found that the average household of the early nineteenth century was not very different in size from that of the twentieth. Households moved through phases: they grew when a son married and divided after the death of the father. Fewer children and migration now make them smaller. In most States nuclear households are a little more than half in the national health surveys, while old age is still mostly spent with a married son.",
+    "**Marriage** shows the same mixture. In the India Human Development Survey only about 5 per cent of women had chosen their husband alone, and about one marriage in twenty crossed caste. At the same time couples meet before the wedding, and **Patricia Uberoi** has described the arranged love marriage of films and magazines. Child marriage has fallen to 20.1 per cent of women aged 20 to 24. Law allows more freedom, from the Special Marriage Act to the judgments in Shakti Vahini and Hadiya, than many families do.",
+    "Whose **spirit** is it? For sons jointness means insurance, for daughters-in-law it has often meant service. **Amartya Sen** speaks of cooperative conflict inside the household. **Deniz Kandiyoti** explains why older women defend rules from which they once suffered. Young women often welcome the separate kitchen. When they do so, they are not destroying the family. They are asking for another distribution of work and voice.",
+    "The joint family has thus changed from a **house into a network**. It pays for education, finds jobs and cares for the sick, and it can still control marriage and property. Its future depends on whether affection can do without obedience. **A family remains joint in a good sense when people who are free to leave come back.**"
+   ],
+   "plus": [
+    {
+     "b": "Law",
+     "t": "The Act of 2007 obliges children to maintain their parents, a sign that custom is no longer enough."
+    },
+    {
+     "b": "Concept",
+     "t": "A simple household can become complex and then simple again in the course of one life."
+    },
+    {
+     "b": "Migration",
+     "t": "A worker in Surat who sends money to Ganjam belongs to a household in two places."
+    }
+   ]
+  }
+ ]
+}

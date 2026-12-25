@@ -156,5 +156,34 @@
    "u": ""
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-25",
+ "qa": [
+  {
+   "q": "From the Congress system to the dominance of the BJP: trace the changes in India's party system. Has the old system returned in a new form?",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "A party system is more than a list of parties. It describes how they compete, share power and connect society with the State. India has moved through at least four forms since 1952. The present dominance of one party has led many to ask whether the wheel has come back to its starting point.",
+    "**Rajni Kothari** described the first form in 1964. In the **Congress system** the ruling party was a party of consensus, a broad coalition of factions. Around it stood parties of pressure, which worked through sympathetic groups inside the Congress. Competition was real but took place largely within one house. Three supports held it up: the prestige of the freedom struggle, local leaders with patronage, and an electoral system that turned 45 per cent of votes into three quarters of seats.",
+    "The system **broke** in 1967, when the Congress lost power in many States. Indira Gandhi went past the local leaders and spoke directly to the poor. **James Manor** and **Atul Kohli** studied how the organisation then lost its power to respond. The Emergency and the election of 1977 showed that the party could be defeated at the Centre. From 1989 came what **Yogendra Yadav** calls the third electoral system. Mandal, Mandir and market reshaped politics, regional parties entered the Union cabinet, and coalitions became normal until 2014.",
+    "In **2014** the BJP won a majority alone, and in 2019 it reached 303 seats. It has a wide social coalition, dominance in many States and the power to define the national agenda. Its result of 2024, 240 seats and a government with allies, showed that dominance has limits. Observers speak of a new dominant party system, sometimes of a fourth party system.",
+    "The **differences** from the first system are important. The Congress governed by including many opinions and often remained vague. The BJP has a clear ideology of cultural nationalism and, through the RSS, a disciplined body of workers. **Pradeep Chhibber and Rahul Verma** show that Indian politics is structured by ideas about statism and recognition and not only by patronage. Opposition now works mainly outside the ruling party. Money, media and a national leader matter more than local notables.",
+    "The old system has therefore not returned. Its **shape** is similar, one large party and many smaller ones, but its method is different. Kothari's question remains the best test. Can the system still absorb protest and correct itself? States ruled by others, coalition partners, courts and surprising voters suggest that it can. **Dominance is healthy in a democracy only as long as it feels temporary to those who enjoy it.**"
+   ],
+   "plus": [
+    {
+     "b": "Data",
+     "t": "In 1951-52 the Congress won 364 of 489 seats with 45 per cent of the vote."
+    },
+    {
+     "b": "Law",
+     "t": "The 52nd Amendment (1985) and the 91st (2003) shape defection and party discipline."
+    },
+    {
+     "b": "Voters",
+     "t": "Mukulika Banerjee shows in Why India Votes? (2014) that people see voting as an act of citizenship and equality."
+    }
+   ]
+  }
+ ]
 }

@@ -128,5 +128,34 @@
    "u": ""
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-25",
+ "qa": [
+  {
+   "q": "\"The Constitution is a product of the national movement as much as of colonial experience.\" Discuss with reference to the Constituent Assembly.",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "A reader who compares the Constitution with the Government of India Act of 1935 finds much that is familiar: three lists, Governors, a Federal Court turned into a Supreme Court. Some scholars conclude that India merely changed the title page. This judgment overlooks what the colonial Act could not contain: the people as source of power, equal citizenship and the promise of social change.",
+    "The **colonial legacy** is undeniable. From 1773 to 1935 a chain of Acts created legislatures, courts and a civil service. The Act of 1935, with 321 sections, supplied a framework, and by some counts about 250 articles follow it closely. There was also a darker inheritance: preventive detention, sedition and emergency power. **Somnath Lahiri** remarked that many fundamental rights had been framed from the point of view of a police constable.",
+    "The **national movement** gave the spirit. The Nehru Report of 1928 and the Karachi Resolution of 1931 had asked for rights. M.N. Roy raised the demand for a constituent assembly in 1934, and the Congress adopted it. Even the reforms that Britain granted had been won by struggle, and each came too late and offered too little. Universal adult franchise, abolition of untouchability and the refusal of separate electorates belong to no British statute.",
+    "The **Assembly** joined the two. It was elected indirectly in 1946 on a limited franchise, and after partition the Congress held more than four-fifths of the seats. Critics rightly note this narrow basis. But **Granville Austin** observed that the Congress was itself a broad coalition and brought in outsiders such as Ambedkar and Alladi Krishnaswami Ayyar. Decisions were reached by consensus and accommodation. **Jaipal Singh Munda** spoke for tribal people, **Dakshayani Velayudhan** as the only Dalit woman, and Hansa Mehta for equal rights without special favour.",
+    "**Interpretations** differ. Austin saw a seamless web of national unity, democracy and social revolution. **Rajeev Bhargava** reads the text as a moral vision that joins individual freedom with the rights of excluded groups. **Madhav Khosla** sees a teaching text that was to create the democratic citizens it needed. **Uday Mehta** notes the emphasis on unity, order and the State, through which politics was to transform society from above. Gandhians missed the village, which entered only as a directive in Article 40.",
+    "The Constitution is thus neither a copy nor a creation from nothing. Its machinery came largely from the empire, and its purpose from those who had resisted the empire. **The old instruments were asked to serve a new master.** That the two do not always fit, for example when colonial powers of detention are used against citizens, is one of the lasting tensions of Indian democracy."
+   ],
+   "plus": [
+    {
+     "b": "Fact",
+     "t": "The Assembly met on 9 December 1946 and sat for eleven sessions."
+    },
+    {
+     "b": "Data",
+     "t": "About 7,635 amendments were tabled and 2,473 were moved."
+    },
+    {
+     "b": "Quote",
+     "t": "Ambedkar on Article 32: \"It is the very soul of the Constitution and the very heart of it.\""
+    }
+   ]
+  }
+ ]
 }

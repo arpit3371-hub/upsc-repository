@@ -143,5 +143,34 @@
    "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=2255461"
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-25",
+ "qa": [
+  {
+   "q": "\"It is not politics that gets caste-ridden; it is caste that gets politicised.\" Discuss with reference to changes since Mandal.",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "When Rajni Kothari edited Caste in Indian Politics in 1970, many educated Indians saw caste as a disease that politics had caught from society. He turned the sentence round. Democracy must organise people through the ties they have. In doing so it changes these ties. Caste enters politics as a ritual order and leaves it as an interest, an alliance and a claim.",
+    "**Early studies** support him. **M.N. Srinivas** gave the ideas of dominant caste and vote bank. **Lloyd and Susanne Rudolph**, in The Modernity of Tradition (1967), showed how caste associations worked like modern pressure groups with offices, newspapers and scholarships. Kothari described three steps. First the factions and councils of a caste are used. Then castes combine with others. Finally consciousness itself changes.",
+    "**Mandal** made the change visible. The report of 1980 recommended 27 per cent reservation in central posts for the backward classes, and its partial implementation in 1990 moved the north as earlier reforms had moved the south. **Christophe Jaffrelot** called the rise of the lower castes India's Silent Revolution (2003). **Yogendra Yadav** spoke of a second democratic upsurge. In Uttar Pradesh **Kanshi Ram** built first a federation of educated employees and then, in 1984, the Bahujan Samaj Party. Those who had been vote banks became parties.",
+    "**Recent developments** complicate the story. Large categories have broken into smaller ones. Lower backward castes ask what the dominant groups among them have received, and the Supreme Court in 2024 allowed States to sub-classify Scheduled Castes. The BJP has won many smaller backward and Dalit castes by joining recognition, welfare and a wider religious identity. Caste is thus less a fixed bloc than a material from which different majorities are built.",
+    "Critics find Kothari **too hopeful**. Politics has not only modernised caste but has also kept it useful. A party that gains from caste has little interest in ending it. **Ambedkar** wanted representation as a step to annihilation and not to a permanent balance of castes. Violence against Dalits who marry or prosper shows that the old hierarchy has not become mere interest. Representation in office, moreover, has moved faster than ownership of land, media and business.",
+    "Kothari's sentence remains true as a method: study how each changes the other. As a complete judgment it needs a second half. **Caste gets politicised, and politics also gets divided by caste.** Democracy has given the excluded dignity and bargaining power. It will have completed its work when a voter can forget his caste because nobody else remembers it."
+   ],
+   "plus": [
+    {
+     "b": "Data",
+     "t": "The Mandal Commission estimated backward classes at 52 per cent of the population."
+    },
+    {
+     "b": "Scholar chain",
+     "t": "Srinivas, Kothari, the Rudolphs, Jaffrelot and Yogendra Yadav."
+    },
+    {
+     "b": "Court",
+     "t": "The seven-judge ruling of August 2024 on sub-classification is a new stage of the debate."
+    }
+   ]
+  }
+ ]
 }

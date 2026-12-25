@@ -1,0 +1,1280 @@
+{
+ "updated": "2026-12-25",
+ "groups": [
+  {
+   "id": "economy",
+   "name": "Economy",
+   "gs": "GS3",
+   "items": [
+    {
+     "l": "GDP at current prices",
+     "v": "₹346.36 lakh crore",
+     "d": "2025-26, provisional",
+     "n": "Shows the size of the economy on the new base year 2022-23.",
+     "s": {
+      "t": "PIB, provisional estimates of GDP, 5 June 2026",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2269286&reg=48&lang=1"
+     }
+    },
+    {
+     "l": "Real GDP growth for the year",
+     "v": "7.7%",
+     "d": "2025-26, provisional",
+     "n": "Pair it with jobs or farm growth to discuss quality of growth.",
+     "s": {
+      "t": "PIB, provisional estimates of GDP, 5 June 2026",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2269286&reg=48&lang=1"
+     }
+    },
+    {
+     "l": "Fiscal deficit of the Union",
+     "v": "4.3% of GDP",
+     "d": "2026-27, budget estimate",
+     "n": "Down from 4.4% in the revised estimate for 2025-26. Use it for fiscal consolidation.",
+     "s": {
+      "t": "PIB, Budget highlights 2026-27",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2221455&reg=48&lang=2"
+     }
+    },
+    {
+     "l": "Central government debt",
+     "v": "55.6% of GDP",
+     "d": "2026-27, budget estimate",
+     "n": "The debt ratio is now the main guide of fiscal policy.",
+     "s": {
+      "t": "PIB, Budget highlights 2026-27",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2221455&reg=48&lang=2"
+     }
+    },
+    {
+     "l": "Union capital expenditure",
+     "v": "₹12.2 lakh crore",
+     "d": "2026-27, budget estimate",
+     "n": "Use it for infrastructure and crowding in of private investment.",
+     "s": {
+      "t": "PRS, Union Budget 2026-27 analysis",
+      "u": "https://prsindia.org/files/budget/budget_parliament/2026/Union_Budget_Analysis-2026-27.pdf"
+     }
+    },
+    {
+     "l": "Total exports, goods and services",
+     "v": "$862.8 billion",
+     "d": "2025-26",
+     "n": "Goods were almost flat, while services grew by 8.7%.",
+     "s": {
+      "t": "PIB, Department of Commerce, year-end review 2026",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353688&reg=3&lang=1"
+     }
+    },
+    {
+     "l": "Services exports",
+     "v": "$421.3 billion",
+     "d": "2025-26",
+     "n": "Nearly half of all exports. Use it for India's strength in services.",
+     "s": {
+      "t": "PIB, Department of Commerce, year-end review 2026",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353688&reg=3&lang=1"
+     }
+    },
+    {
+     "l": "Foreign exchange reserves",
+     "v": "$702.04 billion",
+     "d": "11 December 2026",
+     "n": "A cushion against oil and capital shocks. The record was $785.7 billion in September 2026.",
+     "s": {
+      "t": "DD India on RBI weekly data",
+      "u": "https://ddindia.co.in/2026/12/indias-forex-reserves-rise-3-45-billion-to-702-billion-end-four-week-decline/"
+     }
+    },
+    {
+     "l": "Total FDI inflow",
+     "v": "$94.8 billion",
+     "d": "2025-26",
+     "n": "Equity inflow alone was $58.8 billion. Say which figure you use.",
+     "s": {
+      "t": "India Briefing and DPIIT fact sheet",
+      "u": "https://www.india-briefing.com/news/india-fdi-inflows-fy-2025-26-top-countries-sectors-states-45422.html/"
+     }
+    },
+    {
+     "l": "Gross GST collection",
+     "v": "₹22.27 lakh crore",
+     "d": "2025-26",
+     "n": "Up 8.3% in a year. Use it for formalisation and tax reform.",
+     "s": {
+      "t": "PrepLiberty and other reports of official data",
+      "u": "https://prepliberty.com/upsc/economics/2026-04-01/gst-collections-grow-88-to-over-2-lakh-crore-in-march/"
+     }
+    },
+    {
+     "l": "Net direct tax collection",
+     "v": "₹23.40 lakh crore",
+     "d": "2025-26, provisional",
+     "n": "Direct taxes are more progressive than indirect ones.",
+     "s": {
+      "t": "Business Standard",
+      "u": "https://www.business-standard.com/economy/news/net-direct-tax-collection-rises-5-pc-to-rs-23-40-lakh-cr-fy26-126050401551_1.html"
+     }
+    },
+    {
+     "l": "Gross NPA of banks",
+     "v": "1.8%",
+     "d": "March 2026",
+     "n": "Far below the peak of 2018. Use it for banking reform and the IBC.",
+     "s": {
+      "t": "Kotak Neo on the RBI Financial Stability Report",
+      "u": "https://www.kotakneo.com/news/regulations/rbi-financial-stability-report-bank-npas-below-2-percent-fy28/"
+     }
+    },
+    {
+     "l": "UPI payments in a month",
+     "v": "24.72 billion, worth ₹31.13 lakh crore",
+     "d": "November 2026",
+     "n": "Shows the reach of digital public infrastructure.",
+     "s": {
+      "t": "Zee Business on NPCI data",
+      "u": "https://www.zeebiz.com/india/news-upi-transactions-november-2026-24-72-billion-transactions-406248"
+     }
+    },
+    {
+     "l": "MSME share",
+     "v": "31.1% of GDP, 48.58% of exports",
+     "d": "Economic Survey 2025-26",
+     "n": "Employs over 32.8 crore people. Use it for jobs and credit.",
+     "s": {
+      "t": "PIB, Economic Survey 2025-26",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219984&reg=3&lang=1"
+     }
+    }
+   ]
+  },
+  {
+   "id": "agriculture",
+   "name": "Agriculture and food",
+   "gs": "GS3",
+   "items": [
+    {
+     "l": "Foodgrain production",
+     "v": "378.54 million tonnes (3,785.38 lakh)",
+     "d": "2025-26, final estimate",
+     "n": "A record. Contrast it with nutrition and farm income.",
+     "s": {
+      "t": "PIB, final crop estimates, 26 November 2026",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2342093&reg=3&lang=1"
+     }
+    },
+    {
+     "l": "Rice production",
+     "v": "155.15 million tonnes (1,551.54 lakh)",
+     "d": "2025-26",
+     "n": "Use it for water use and crop diversification.",
+     "s": {
+      "t": "PIB, final crop estimates, 26 November 2026",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2342093&reg=3&lang=1"
+     }
+    },
+    {
+     "l": "Wheat production",
+     "v": "122.06 million tonnes (1,220.64 lakh)",
+     "d": "2025-26",
+     "n": "Heat in March is the main climate risk for this crop.",
+     "s": {
+      "t": "PIB, final crop estimates, 26 November 2026",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2342093&reg=3&lang=1"
+     }
+    },
+    {
+     "l": "Pulses production",
+     "v": "27.24 million tonnes",
+     "d": "2025-26",
+     "n": "Pulses give protein, save water and reduce imports.",
+     "s": {
+      "t": "Matrix News on ministry data",
+      "u": "https://web.matrixnews.in/news/vifow4eermgpw/india-records-378-53-million-tonnes-of-foodgrain-production-in-2025-26"
+     }
+    },
+    {
+     "l": "Growth of the primary sector",
+     "v": "1.2%",
+     "d": "July to September 2026",
+     "n": "Against total growth of 7.9%. Shows uneven growth.",
+     "s": {
+      "t": "MoSPI GDP press note, 30 November 2026",
+      "u": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1796034726977_7aa38d5e-44ef-4eda-9a1c-43e6f4666502_Press_Note_on_GDP_Estimates_for_Q2_2026-27.pdf"
+     }
+    },
+    {
+     "l": "Groundwater extraction",
+     "v": "60.63%",
+     "d": "2025 assessment",
+     "n": "730 of 6,762 units are over-exploited.",
+     "s": {
+      "t": "PIB, Dynamic Groundwater Resources Assessment 2025",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2220203&reg=3&lang=1"
+     }
+    },
+    {
+     "l": "Punjab's groundwater extraction",
+     "v": "163.76%",
+     "d": "Minister's reply",
+     "n": "More is taken out than is recharged. Links free power, rice and water.",
+     "s": {
+      "t": "The Tribune",
+      "u": "https://www.tribuneindia.com/news/punjab/overexploitation-of-groundwater-in-18-punjab-districts-union-minister/amp"
+     }
+    },
+    {
+     "l": "Coverage of the Food Security Act",
+     "v": "Up to 75% rural, 50% urban",
+     "d": "Act of 2013",
+     "n": "About 81 crore people receive free grain.",
+     "s": {
+      "t": "Public and Policy, guide to the scheme",
+      "u": "https://publicandpolicy.com/schemes/pradhan-mantri-garib-kalyan-anna-yojana-pmgkay/"
+     }
+    }
+   ]
+  },
+  {
+   "id": "energy",
+   "name": "Energy and infrastructure",
+   "gs": "GS3",
+   "items": [
+    {
+     "l": "Non-fossil power capacity",
+     "v": "318.48 GW",
+     "d": "30 November 2026",
+     "n": "About 56% of installed capacity. Share of electricity produced is much lower.",
+     "s": {
+      "t": "BioEnergy Times on the ministry's reply",
+      "u": "https://bioenergytimes.com/indias-non-fossil-power-capacity-reaches-318-48-gw-bio-energy-at-11-75-gw-minister/"
+     }
+    },
+    {
+     "l": "Solar capacity",
+     "v": "180.54 GW",
+     "d": "30 November 2026",
+     "n": "The largest renewable source. Needs storage and grid lines.",
+     "s": {
+      "t": "Nation Press on MNRE data",
+      "u": "https://www.nationpress.com/all/india-overtakes-brazil-now-3rd-in-renewables"
+     }
+    },
+    {
+     "l": "Wind capacity",
+     "v": "59.77 GW",
+     "d": "30 November 2026",
+     "n": "Offshore wind is still at the beginning.",
+     "s": {
+      "t": "Nation Press on MNRE data",
+      "u": "https://www.nationpress.com/all/india-overtakes-brazil-now-3rd-in-renewables"
+     }
+    },
+    {
+     "l": "Dependence on imported crude",
+     "v": "88.7%",
+     "d": "2025-26, provisional",
+     "n": "A record. Use it for energy security and electric mobility.",
+     "s": {
+      "t": "ThePrint",
+      "u": "https://theprint.in/economy/indias-crude-import-dependence-rises-to-record-88-7-as-domestic-output-continues-to-decline/2998114/"
+     }
+    },
+    {
+     "l": "National highways",
+     "v": "1,46,587 km",
+     "d": "30 June 2026",
+     "n": "91,287 km in 2014. Add quality and safety, not only length.",
+     "s": {
+      "t": "NHAI table of State-wise length",
+      "u": "https://nhai.gov.in/nhai/sites/default/files/mix_file/sw_NH_Details_20-06-26.pdf"
+     }
+    },
+    {
+     "l": "Railway electrification",
+     "v": "99.6% of broad gauge",
+     "d": "22 July 2026",
+     "n": "Lowers fuel imports. Emissions depend on the power mix.",
+     "s": {
+      "t": "Sarkaritel on Railways data",
+      "u": "https://www.sarkaritel.com/indian-railways-electrification-99-6-percent-broad-gauge/"
+     }
+    },
+    {
+     "l": "Airports in operation",
+     "v": "166",
+     "d": "August 2026",
+     "n": "74 in 2014. Small airports need steady passengers.",
+     "s": {
+      "t": "ANI",
+      "u": "https://aninews.in/news/national/general-news/74-airports-in-2014-to-166-in-2026-pm-modi-stresses-12-years-of-extraordinary-progress-in-aviation20260801140136/"
+     }
+    }
+   ]
+  },
+  {
+   "id": "environment",
+   "name": "Environment and climate",
+   "gs": "GS3",
+   "items": [
+    {
+     "l": "Forest and tree cover",
+     "v": "25.17% of area",
+     "d": "State of Forest Report 2023",
+     "n": "Forest 21.76% and trees 3.41%. The national goal is one third.",
+     "s": {
+      "t": "Forest Survey of India, ISFR 2023",
+      "u": "https://fsi.nic.in/uploads/isfr2023/isfr_book_eng-vol-1_2023.pdf"
+     }
+    },
+    {
+     "l": "Ramsar sites",
+     "v": "103",
+     "d": "October 2026",
+     "n": "26 in 2014. A label must be followed by protection.",
+     "s": {
+      "t": "Adda247 list of 2026 additions",
+      "u": "https://currentaffairs.adda247.com/rewind-2026-complete-list-of-7-new-ramsar-sites-added-in-2026-for-india/"
+     }
+    },
+    {
+     "l": "Tigers",
+     "v": "3,682",
+     "d": "Estimate of 2022",
+     "n": "The next national result is expected in July 2027.",
+     "s": {
+      "t": "Big Cats India",
+      "u": "https://bigcatsindia.com/tiger-census-2026/"
+     }
+    },
+    {
+     "l": "Tiger reserves",
+     "v": "58",
+     "d": "2026",
+     "n": "Use it for corridors and people living near reserves.",
+     "s": {
+      "t": "Big Cats India",
+      "u": "https://bigcatsindia.com/tiger-census-2026/"
+     }
+    },
+    {
+     "l": "Climate goal: emissions intensity",
+     "v": "47% below 2005",
+     "d": "Target for 2035",
+     "n": "The goal for 2030 is 45%.",
+     "s": {
+      "t": "India's NDC for 2031-35, UNFCCC",
+      "u": "https://unfccc.int/sites/default/files/2026-04/INDIA%20NDC%202031-35.pdf"
+     }
+    },
+    {
+     "l": "Climate goal: clean power capacity",
+     "v": "60% non-fossil",
+     "d": "Target for 2035",
+     "n": "Conditional on finance and technology support.",
+     "s": {
+      "t": "PIB, Cabinet approval of the NDC",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2245209&reg=3&lang=1"
+     }
+    },
+    {
+     "l": "Emissions per person",
+     "v": "3.1 tonnes",
+     "d": "UNEP, 2026 report",
+     "n": "Less than half the world average of 6.4 tonnes. Supports the equity argument.",
+     "s": {
+      "t": "Mongabay India on the Emissions Gap Report 2026",
+      "u": "https://india.mongabay.com/2026/11/indias-emissions-growth-slows-as-renewable-energy-begins-replacing-coal-unep-report-finds/"
+     }
+    },
+    {
+     "l": "Warming under present policies",
+     "v": "About 2.8°C by 2100",
+     "d": "Emissions Gap Report 2026",
+     "n": "The Paris goal is well below 2°C.",
+     "s": {
+      "t": "Mongabay India on the Emissions Gap Report 2026",
+      "u": "https://india.mongabay.com/2026/11/indias-emissions-growth-slows-as-renewable-energy-begins-replacing-coal-unep-report-finds/"
+     }
+    },
+    {
+     "l": "Climate Risk Index",
+     "v": "10th most affected",
+     "d": "1996 to 2025, report of 2026",
+     "n": "Over 78,000 deaths and about $170 billion of losses.",
+     "s": {
+      "t": "Down To Earth on the Climate Risk Index 2027",
+      "u": "https://www.downtoearth.org.in/climate-change/india-among-10-countries-hardest-hit-by-extreme-weather-since-1996-climate-risk-index-2027"
+     }
+    },
+    {
+     "l": "Deaths from extreme weather",
+     "v": "2,760",
+     "d": "2025, IMD",
+     "n": "Floods and rain killed 1,372, lightning 1,317.",
+     "s": {
+      "t": "Ground Report on the IMD statement",
+      "u": "https://www.groundreport.in/extreme-weather/india-weather-2025-8th-warmest-year-kills-2760-imd-reports/"
+     }
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "name": "Science, space and technology",
+   "gs": "GS3",
+   "items": [
+    {
+     "l": "Spending on research",
+     "v": "0.84% of GDP",
+     "d": "2023-24",
+     "n": "The long-term wish is 2%. Private share has risen.",
+     "s": {
+      "t": "PIB, reply in Parliament",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2291139&reg=3&lang=1"
+     }
+    },
+    {
+     "l": "Global Innovation Index",
+     "v": "38th of 139",
+     "d": "2026",
+     "n": "48th in 2020. Outputs rank better than inputs.",
+     "s": {
+      "t": "European Commission IP Helpdesk",
+      "u": "https://intellectual-property-helpdesk.ec.europa.eu/news-events/news/india-maintains-strong-innovation-performance-wipos-global-innovation-index-2026-2026-11-06_en"
+     }
+    },
+    {
+     "l": "Approved semiconductor projects",
+     "v": "12, worth about ₹1.64 lakh crore",
+     "d": "2026",
+     "n": "Use it for supply security and skilled work.",
+     "s": {
+      "t": "PIB, Semiconductor and AI Revolution",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298788&reg=3&lang=1"
+     }
+    },
+    {
+     "l": "Gaganyaan, first uncrewed flight",
+     "v": "Now aimed at early 2027",
+     "d": "Reply in Parliament, December 2026",
+     "n": "The crewed flight is planned for 2028.",
+     "s": {
+      "t": "The Federal",
+      "u": "https://thefederal.com/category/news/gaganyaan-delay-2027-267231"
+     }
+    },
+    {
+     "l": "DigiLocker users",
+     "v": "Over 72.43 crore",
+     "d": "31 July 2026",
+     "n": "Use it for digital public infrastructure.",
+     "s": {
+      "t": "PIB",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298116&reg=1&lang=1"
+     }
+    },
+    {
+     "l": "Common Service Centres",
+     "v": "Over 5.16 lakh",
+     "d": "June 2026",
+     "n": "The human layer of e-governance.",
+     "s": {
+      "t": "PIB, Empowering Governance through Digital Infrastructure",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298492&reg=48&lang=1"
+     }
+    }
+   ]
+  },
+  {
+   "id": "security",
+   "name": "Defence and internal security",
+   "gs": "GS3",
+   "items": [
+    {
+     "l": "Defence budget",
+     "v": "₹7.85 lakh crore",
+     "d": "2026-27",
+     "n": "Of this ₹2.19 lakh crore is capital spending.",
+     "s": {
+      "t": "PIB, defence in the Budget 2026-27",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2221612&reg=3&lang=1"
+     }
+    },
+    {
+     "l": "Defence production",
+     "v": "₹1.78 lakh crore",
+     "d": "2025-26",
+     "n": "A record. The private share is about 24%.",
+     "s": {
+      "t": "PIB",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2273854&reg=3&lang=1"
+     }
+    },
+    {
+     "l": "Defence exports",
+     "v": "₹38,424 crore",
+     "d": "2025-26",
+     "n": "₹686 crore in 2013-14.",
+     "s": {
+      "t": "PIB",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2273854&reg=3&lang=1"
+     }
+    },
+    {
+     "l": "Military spending",
+     "v": "5th in the world, $92.1 billion",
+     "d": "2025, SIPRI",
+     "n": "Compare with China and with social spending.",
+     "s": {
+      "t": "Business Today on SIPRI",
+      "u": "https://www.businesstoday.in/world/story/global-military-spending-hits-record-3-trillion-europe-re-arms-china-expands-india-spends-92-billion-551855-2026-08-27"
+     }
+    },
+    {
+     "l": "Arms imports",
+     "v": "2nd largest importer",
+     "d": "2021 to 2025, SIPRI",
+     "n": "About 8% of world imports. Shows limits of self-reliance.",
+     "s": {
+      "t": "IAS Gyan on SIPRI",
+      "u": "https://www.iasgyan.in/daily-current-affairs/sipri-trends-in-world-military-expenditure-2025"
+     }
+    },
+    {
+     "l": "Districts affected by Left-wing extremism",
+     "v": "None, according to the government",
+     "d": "Since 31 March 2026",
+     "n": "126 districts in 2014. 37 districts still receive special support.",
+     "s": {
+      "t": "PIB backgrounder, 2026",
+      "u": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc202681940501.pdf"
+     }
+    },
+    {
+     "l": "Cybercrime cases",
+     "v": "1,01,928",
+     "d": "2024, NCRB",
+     "n": "Up 17.9%. Fraud was about 73% of cases.",
+     "s": {
+      "t": "PIB on NCRB data, July 2026",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287039&reg=3&lang=1"
+     }
+    },
+    {
+     "l": "Money lost to cyber fraud",
+     "v": "About ₹19,813 crore",
+     "d": "2025, I4C",
+     "n": "Other official counts give a higher figure, so name the source.",
+     "s": {
+      "t": "The420 on I4C data",
+      "u": "https://the420.in/india-cyber-fraud-losses-i4c-data-statewise-investment-scams/"
+     }
+    }
+   ]
+  },
+  {
+   "id": "polity",
+   "name": "Polity, elections and justice",
+   "gs": "GS2",
+   "items": [
+    {
+     "l": "Limit of Lok Sabha seats",
+     "v": "850",
+     "d": "After the 107th Amendment, December 2026",
+     "n": "It was 550 before. Up to 815 from States and 35 from Union Territories.",
+     "s": {
+      "t": "PIB on the 107th Amendment",
+      "u": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2348852&reg=3&lang=1"
+     }
+    },
+    {
+     "l": "Voters on the rolls",
+     "v": "97.97 crore",
+     "d": "General election 2024",
+     "n": "The largest electorate in the world.",
+     "s": {
+      "t": "Deccan Herald on ECI data",
+      "u": "https://www.deccanherald.com/amp/story/india%2Funprecedented-compared-to-other-democracies-ec-shares-data-on-lok-sabha-polls-3332443"
+     }
+    },
+    {
+     "l": "Turnout",
+     "v": "65.79%",
+     "d": "2024, without postal votes",
+     "n": "67.4% in 2019. Turnout of women was 65.78%.",
+     "s": {
+      "t": "Business World on the Election Commission release",
+      "u": "https://businessworld.in/article/6579-turnout-recorded-in-2024-lok-sabha-elections-522284"
+     }
+    },
+    {
+     "l": "Women in the Lok Sabha",
+     "v": "74, or 13.6%",
+     "d": "2024",
+     "n": "78 in 2019. Use it for the women's reservation debate.",
+     "s": {
+      "t": "ADR, Women's political participation 2026",
+      "u": "https://adrindia.org/content/Womens-Political-Participation-and-Representation-in-India-2026"
+     }
+    },
+    {
+     "l": "Winners with declared criminal cases",
+     "v": "251, or 46%",
+     "d": "2024, ADR",
+     "n": "31% declared serious cases. A case is not a conviction.",
+     "s": {
+      "t": "ADR",
+      "u": "https://www.adrindia.org/content/record-46-of-indian-mps-face-criminal-cases"
+     }
+    },
+    {
+     "l": "Women in panchayats",
+     "v": "About 46% of elected members",
+     "d": "Ministry figure",
+     "n": "The Constitution asks for at least one-third.",
+     "s": {
+      "t": "Checked note on this site, Panchayati Raj",
+      "u": "#s-psir-grassroots-democracy"
+     }
+    },
+    {
+     "l": "Cases pending in district courts",
+     "v": "About 5.31 crore",
+     "d": "3 December 2026",
+     "n": "Delay harms prisoners awaiting trial most.",
+     "s": {
+      "t": "GetNyay archive of NJDG data",
+      "u": "https://getnyay.in/data/court-archive"
+     }
+    },
+    {
+     "l": "Cases pending in High Courts",
+     "v": "About 65.7 lakh",
+     "d": "3 December 2026",
+     "n": "306 of 1,122 judges' posts were vacant.",
+     "s": {
+      "t": "GetNyay archive of NJDG data",
+      "u": "https://getnyay.in/data/court-archive"
+     }
+    },
+    {
+     "l": "Prisoners still awaiting trial",
+     "v": "About 73%",
+     "d": "End of 2024",
+     "n": "Prisons held about 112.7 people for 100 places. Use it for bail reform.",
+     "s": {
+      "t": "ClearIAS on Prison Statistics India 2024",
+      "u": "https://www.clearias.com/prison-statistics-india-report-2024/"
+     }
+    },
+    {
+     "l": "Pending RTI appeals",
+     "v": "3.85 lakh",
+     "d": "30 June 2026",
+     "n": "In 28 commissions. A right delayed becomes weak.",
+     "s": {
+      "t": "Daily Excelsior on the SNS report",
+      "u": "https://www.dailyexcelsior.com/rti-at-21-3-85-lakh-cases-pending-procedural-hurdles-flagged-in-returned-appeals/"
+     }
+    },
+    {
+     "l": "IAS vacancies",
+     "v": "1,300 of 6,877 posts",
+     "d": "Reply of February 2026",
+     "n": "Use it for administrative reform.",
+     "s": {
+      "t": "Kashmir Reader on the Rajya Sabha reply",
+      "u": "https://kashmirreader.com/2026/02/13/over-2800-posts-vacant-in-ias-ips-and-ifos-govt-in-rs/"
+     }
+    },
+    {
+     "l": "States' share of central taxes",
+     "v": "41%",
+     "d": "2026 to 2031",
+     "n": "Cesses and surcharges stay outside the pool.",
+     "s": {
+      "t": "Checked note on this site, fiscal federalism",
+      "u": "#s-polity-fiscal-federalism"
+     }
+    }
+   ]
+  },
+  {
+   "id": "poverty",
+   "name": "Poverty and inequality",
+   "gs": "GS2",
+   "items": [
+    {
+     "l": "Multidimensional poverty",
+     "v": "11.28%",
+     "d": "2022-23, NITI Aayog estimate",
+     "n": "29.17% in 2013-14. Projected from earlier surveys.",
+     "s": {
+      "t": "NITI Aayog discussion paper",
+      "u": "https://www.niti.gov.in/sites/default/files/2024-01/MPI-22_NITI-Aayog20254.pdf"
+     }
+    },
+    {
+     "l": "Extreme poverty",
+     "v": "5.3%",
+     "d": "2022-23, World Bank, $3 a day",
+     "n": "27.1% in 2011-12.",
+     "s": {
+      "t": "Akashvani",
+      "u": "https://www.newsonair.gov.in/indias-extreme-poverty-falls-to-5-3-in-2022-2023-says-world-bank"
+     }
+    },
+    {
+     "l": "Undernourished people",
+     "v": "9.8%",
+     "d": "2023-25, SOFI 2026",
+     "n": "21.1% in 2004-06.",
+     "s": {
+      "t": "SOFI 2026",
+      "u": "https://data.unicef.org/wp-content/uploads/2026/07/SOFI-2026.pdf"
+     }
+    },
+    {
+     "l": "Income of the richest tenth",
+     "v": "58% of all income",
+     "d": "World Inequality Report 2026",
+     "n": "The richest 1% hold about 40% of wealth.",
+     "s": {
+      "t": "Deccan Herald",
+      "u": "https://www.deccanherald.com/india/inequality-in-india-among-highest-in-world-top-1-holds-40-national-wealth-says-report-3832824"
+     }
+    },
+    {
+     "l": "Rural work guarantee",
+     "v": "125 days a year",
+     "d": "Since 1 July 2026",
+     "n": "100 days under the earlier law of 2005.",
+     "s": {
+      "t": "ANI on the VB-G RAM G Act",
+      "u": "https://aninews.in/news/national/politics/centre-notifies-viksit-bharat-g-ram-g-act-rural-households-to-get-125-days-of-guaranteed-employment-from-july-1-shivraj-singh-chouhan20260511142917/"
+     }
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "name": "Health and nutrition",
+   "gs": "GS2",
+   "items": [
+    {
+     "l": "Infant mortality rate",
+     "v": "24 per 1,000 live births",
+     "d": "SRS 2024",
+     "n": "Rural 27, urban 17.",
+     "s": {
+      "t": "PIB factsheet on human development, 2026",
+      "u": "https://www.pib.gov.in/FactsheetDetails.aspx?id=151246&NoteId=151246&ModuleId=16&reg=3&lang=1"
+     }
+    },
+    {
+     "l": "Maternal mortality ratio",
+     "v": "87 per lakh live births",
+     "d": "SRS 2022-24",
+     "n": "The global goal for 2030 is below 70.",
+     "s": {
+      "t": "PIB factsheet on human development, 2026",
+      "u": "https://www.pib.gov.in/FactsheetDetails.aspx?id=151246&NoteId=151246&ModuleId=16&reg=3&lang=1"
+     }
+    },
+    {
+     "l": "Children under five who are stunted",
+     "v": "29.3%",
+     "d": "NFHS-6, 2023-24",
+     "n": "35.5% in NFHS-5. Shows long-term lack of nutrition.",
+     "s": {
+      "t": "NFHS-6 fact sheets",
+      "u": "https://www.nfhsiips.in/nfhsuser/assets/National%20Family%20Health%20Survey%20(NFHS-6)%202023-2024%20Fact%20Sheets.pdf"
+     }
+    },
+    {
+     "l": "Children under five who are wasted",
+     "v": "19.0%",
+     "d": "NFHS-6, used in GHI 2026",
+     "n": "Hardly changed. Shows recent and severe lack of food or illness.",
+     "s": {
+      "t": "Global Hunger Index: India",
+      "u": "https://www.globalhungerindex.org/india.html"
+     }
+    },
+    {
+     "l": "Births in institutions",
+     "v": "90.6%",
+     "d": "NFHS-6, 2023-24",
+     "n": "Access has improved. Now ask about quality.",
+     "s": {
+      "t": "Business Standard on NFHS-6",
+      "u": "https://www.business-standard.com/health/nfhs-6-child-malnutrition-vaccination-institutional-births-adequate-diet-india-126060101569_1.html"
+     }
+    },
+    {
+     "l": "Households' direct share of health spending",
+     "v": "42.7%",
+     "d": "2023-24",
+     "n": "64.2% in 2013-14.",
+     "s": {
+      "t": "ThePrint on National Health Accounts",
+      "u": "https://theprint.in/india/indias-health-spending-triples-to-rs-4-14l-cr-out-of-pocket-spending-drops-to-42-7-nha/3099390/"
+     }
+    },
+    {
+     "l": "Total health expenditure",
+     "v": "3.29% of GDP",
+     "d": "2023-24",
+     "n": "Government paid 43.5% of it.",
+     "s": {
+      "t": "ThePrint on National Health Accounts",
+      "u": "https://theprint.in/india/indias-health-spending-triples-to-rs-4-14l-cr-out-of-pocket-spending-drops-to-42-7-nha/3099390/"
+     }
+    },
+    {
+     "l": "Ayushman cards",
+     "v": "Over 50 crore",
+     "d": "December 2026",
+     "n": "A card helps only where a hospital and doctor exist.",
+     "s": {
+      "t": "PIB, 6 December 2026",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346163&reg=3&lang=1"
+     }
+    },
+    {
+     "l": "Rural homes with tap water",
+     "v": "82.73%",
+     "d": "15 December 2026",
+     "n": "16.72% in 2019. Ask about regular and safe supply.",
+     "s": {
+      "t": "ANI on the Jal Shakti Ministry",
+      "u": "https://www.aninews.in/news/national/general-news/over-1601-crore-rural-households-provided-tap-water-connections-under-jal-jeevan-mission20261222034405/"
+     }
+    }
+   ]
+  },
+  {
+   "id": "education",
+   "name": "Education and skills",
+   "gs": "GS2",
+   "items": [
+    {
+     "l": "Students in schools",
+     "v": "24.72 crore",
+     "d": "UDISE+ 2025-26",
+     "n": "Taught by 1.03 crore teachers.",
+     "s": {
+      "t": "PIB on UDISE+ 2025-26",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2300408&reg=48&lang=2"
+     }
+    },
+    {
+     "l": "Dropout at secondary level",
+     "v": "7.0%",
+     "d": "UDISE+ 2025-26",
+     "n": "8.2% a year earlier.",
+     "s": {
+      "t": "PIB on UDISE+ 2025-26",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2300408&reg=48&lang=2"
+     }
+    },
+    {
+     "l": "Gross enrolment at secondary level",
+     "v": "71.7%",
+     "d": "UDISE+ 2025-26",
+     "n": "68.5% a year earlier.",
+     "s": {
+      "t": "PIB on UDISE+ 2025-26",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2300408&reg=48&lang=2"
+     }
+    },
+    {
+     "l": "Class V children who read a Class II text",
+     "v": "48.8%",
+     "d": "ASER 2024, rural",
+     "n": "Shows the difference between schooling and learning.",
+     "s": {
+      "t": "Sutra India on ASER 2024",
+      "u": "https://sutraindia.org/insights/reading-by-class-3-what-aser-2024-tells-us/"
+     }
+    },
+    {
+     "l": "Gross enrolment in higher education",
+     "v": "30.0",
+     "d": "AISHE 2023-24",
+     "n": "Women 31.2, men 28.9. The goal for 2035 is 50.",
+     "s": {
+      "t": "PIB, AISHE 2022-23 and 2023-24",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2282525&reg=3&lang=1"
+     }
+    },
+    {
+     "l": "Public spending on education",
+     "v": "About 2.7% of GDP",
+     "d": "Economic Survey 2025-26, narrow measure",
+     "n": "The old goal is 6%. A wider measure gives about 4%.",
+     "s": {
+      "t": "Forbes India on the Economic Survey",
+      "u": "https://www.forbesindia.com/article/budget-2026/indias-health-education-spending-lags-brics-peers-despite-economic-growth/2990868/1"
+     }
+    }
+   ]
+  },
+  {
+   "id": "society",
+   "name": "Society, women and work",
+   "gs": "GS1",
+   "items": [
+    {
+     "l": "Population",
+     "v": "About 1.48 billion",
+     "d": "UN projection for 2026",
+     "n": "The largest in the world. Census 2027 will give a count.",
+     "s": {
+      "t": "Population Pyramid on UN projections",
+      "u": "https://www.populationpyramid.net/india/2026/"
+     }
+    },
+    {
+     "l": "Total fertility rate",
+     "v": "1.9",
+     "d": "SRS 2024",
+     "n": "Below the replacement level of 2.1. Rural 2.1, urban 1.5.",
+     "s": {
+      "t": "Insights on SRS 2024",
+      "u": "https://www.insightsonindia.com/2026/05/28/the-sample-registration-system-srs-statistical-report-2024/"
+     }
+    },
+    {
+     "l": "Census 2027, counting of people",
+     "v": "February 2027",
+     "d": "Schedule",
+     "n": "The first with caste data for all groups since independence.",
+     "s": {
+      "t": "PIB, Census 2027",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2255461&reg=3&lang=1"
+     }
+    },
+    {
+     "l": "Women in the labour force, yearly",
+     "v": "40.0%",
+     "d": "PLFS 2025, usual status",
+     "n": "Men 79.1%. The monthly figure uses another method.",
+     "s": {
+      "t": "PIB, PLFS annual report 2025",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246009&lang=1&reg=3"
+     }
+    },
+    {
+     "l": "Unemployment of youth",
+     "v": "9.9%",
+     "d": "PLFS 2025, ages 15 to 29",
+     "n": "Overall rate 3.1%. Urban youth 13.6%.",
+     "s": {
+      "t": "PIB, PLFS annual report 2025",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246009&lang=1&reg=3"
+     }
+    },
+    {
+     "l": "Self-employed workers",
+     "v": "56.2%",
+     "d": "PLFS 2025",
+     "n": "Regular paid work is only 23.6%. Shows quality of jobs.",
+     "s": {
+      "t": "PIB, PLFS annual report 2025",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246009&lang=1&reg=3"
+     }
+    },
+    {
+     "l": "Crimes against women",
+     "v": "About 4.41 lakh",
+     "d": "2024, NCRB",
+     "n": "4.48 lakh in 2023. Many cases are never reported.",
+     "s": {
+      "t": "Drishti IAS on NCRB",
+      "u": "https://www.drishtiias.com/daily-updates/daily-news-analysis/ncrbs-crime-in-india-2024-report"
+     }
+    },
+    {
+     "l": "Crimes against Scheduled Castes",
+     "v": "55,698",
+     "d": "2024, NCRB",
+     "n": "Down 3.6%. Speed of trial matters as much as the number.",
+     "s": {
+      "t": "Drishti IAS on NCRB",
+      "u": "https://www.drishtiias.com/daily-updates/daily-news-analysis/ncrbs-crime-in-india-2024-report"
+     }
+    },
+    {
+     "l": "Scheduled Castes in the population",
+     "v": "16.6%",
+     "d": "Census 2011",
+     "n": "Scheduled Tribes 8.6%. The new Census will update both.",
+     "s": {
+      "t": "Checked note on this site, vulnerable sections",
+      "u": "#s-vulnerable-sections"
+     }
+    },
+    {
+     "l": "Households in self-help groups",
+     "v": "Over 10 crore",
+     "d": "August 2026",
+     "n": "In nearly 92 lakh groups.",
+     "s": {
+      "t": "DD India",
+      "u": "https://ddindia.co.in/2026/08/over-10-crore-rural-households-mobilised-under-day-nrlm-government/"
+     }
+    }
+   ]
+  },
+  {
+   "id": "geography",
+   "name": "Geography of India",
+   "gs": "GS1",
+   "items": [
+    {
+     "l": "Length of the coast",
+     "v": "11,098.81 km",
+     "d": "Revised official figure, 2025",
+     "n": "The old figure was 7,516.6 km. The change comes from scale and method, not from new land.",
+     "s": {
+      "t": "Survey of India",
+      "u": "https://surveyofindia.gov.in/UserFiles/files/Length%20of%20Coastline%20of%20India.pdf"
+     }
+    },
+    {
+     "l": "Length of the land border",
+     "v": "15,106.7 km",
+     "d": "Home Ministry figure",
+     "n": "Shared with seven countries.",
+     "s": {
+      "t": "Cavalier on Home Ministry data",
+      "u": "https://www.cavalier.in/defence-gk/strategic-geography/borders-lac-loc"
+     }
+    },
+    {
+     "l": "Area of India",
+     "v": "About 3.28 million sq km",
+     "d": "Standard figure",
+     "n": "2.4% of the world's land. The seventh largest country.",
+     "s": {
+      "t": "Notes on NCERT geography",
+      "u": "https://bharatnotes.com/ncert/class-6/earth-our-habitat/our-country-india/"
+     }
+    },
+    {
+     "l": "Net sown area",
+     "v": "About 139 million hectares",
+     "d": "2023-24, provisional",
+     "n": "About 60% of the gross cropped area is irrigated.",
+     "s": {
+      "t": "Dataful on land use statistics",
+      "u": "https://dataful.in/datasets/21421/"
+     }
+    }
+   ]
+  },
+  {
+   "id": "culture",
+   "name": "History, art and culture",
+   "gs": "GS1",
+   "items": [
+    {
+     "l": "World Heritage Sites in India",
+     "v": "45",
+     "d": "2026",
+     "n": "37 cultural, 7 natural and 1 mixed. Sarnath was added on 25 July 2026.",
+     "s": {
+      "t": "PIB on the inscription of Sarnath",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2289399&reg=3&lang=1"
+     }
+    },
+    {
+     "l": "Elements of intangible heritage",
+     "v": "At least 16",
+     "d": "December 2025",
+     "n": "Deepavali was the 16th. A 17th was reported in December 2026 but we could not confirm it.",
+     "s": {
+      "t": "DD News on Deepavali",
+      "u": "https://ddnews.gov.in/en/deepavali-added-to-unesco-intangible-cultural-heritage-list-pm-modi-welcomes-global-recognition/"
+     }
+    },
+    {
+     "l": "Centrally protected monuments",
+     "v": "More than 3,600",
+     "d": "2026",
+     "n": "144 of them have an entry ticket. The plan is to raise this to 500.",
+     "s": {
+      "t": "Checked issue on this site, heritage policy",
+      "u": "#i-heritage-ppp"
+     }
+    },
+    {
+     "l": "Congress delegates at the first session",
+     "v": "72",
+     "d": "Bombay, December 1885",
+     "n": "Use it for the early phase of nationalism.",
+     "s": {
+      "t": "Checked note on this site, Indian nationalism",
+      "u": "#s-psir-indian-nationalism"
+     }
+    },
+    {
+     "l": "Length of the Dandi March",
+     "v": "About 240 miles, 78 followers",
+     "d": "12 March to 6 April 1930",
+     "n": "A small act with a mass effect.",
+     "s": {
+      "t": "Checked note on this site, Indian nationalism",
+      "u": "#s-psir-indian-nationalism"
+     }
+    },
+    {
+     "l": "Making of the Constitution",
+     "v": "11 sessions, 2,473 amendments moved",
+     "d": "1946 to 1949",
+     "n": "Shows discussion and consensus.",
+     "s": {
+      "t": "Checked note on this site, making of the Constitution",
+      "u": "#s-psir-making-constitution"
+     }
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "name": "India and the world",
+   "gs": "GS2",
+   "items": [
+    {
+     "l": "Overseas Indians",
+     "v": "About 37.3 million",
+     "d": "January 2026",
+     "n": "Largest groups: USA, UAE and Canada.",
+     "s": {
+      "t": "NewsMeter on MEA data",
+      "u": "https://newsmeter.in/data-stories/from-219-million-in-2012-to-373-million-in-2026-overseas-indian-population-grows-777222"
+     }
+    },
+    {
+     "l": "Largest source of remittances",
+     "v": "United States, 27.7%",
+     "d": "RBI survey, 2023-24",
+     "n": "Advanced economies have overtaken the Gulf.",
+     "s": {
+      "t": "Business Standard on the RBI survey",
+      "u": "https://www.business-standard.com/amp/economy/news/remittances-to-india-from-advanced-economies-surpass-gulf-inflows-rbi-125031901164_1.html"
+     }
+    },
+    {
+     "l": "Trade deficit with China",
+     "v": "About $112 billion",
+     "d": "2025-26",
+     "n": "Shows dependence on parts, solar panels and machines.",
+     "s": {
+      "t": "Checked note on this site, India and its neighbours",
+      "u": "#s-india-neighbourhood"
+     }
+    },
+    {
+     "l": "India's IMF quota",
+     "v": "About 2.75%",
+     "d": "Present share",
+     "n": "The eighth largest. Use it for reform of institutions.",
+     "s": {
+      "t": "PIB on the quota increase",
+      "u": "https://www.pib.gov.in/newsite/erelcontent.aspx?relid=76826&reg=3&lang=2"
+     }
+    },
+    {
+     "l": "Indians in UN peacekeeping",
+     "v": "About 3 lakh since 1950",
+     "d": "Count of 2026",
+     "n": "184 have lost their lives.",
+     "s": {
+      "t": "Checked note on this site, India and the UN",
+      "u": "#s-psir-india-un"
+     }
+    },
+    {
+     "l": "Members of the WTO rules on digital trade",
+     "v": "66",
+     "d": "March 2026",
+     "n": "India stayed out. Use it for plurilateral agreements.",
+     "s": {
+      "t": "European Commission on MC14",
+      "u": "https://policy.trade.ec.europa.eu/news/outcome-14th-wto-ministerial-conference-2026-03-30_en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ranks",
+   "name": "India in world rankings",
+   "gs": "GS2",
+   "items": [
+    {
+     "l": "Human Development Index",
+     "v": "127th of 193, value 0.700",
+     "d": "Report of 2026",
+     "n": "India entered the high group for the first time.",
+     "s": {
+      "t": "PIB factsheet on human development, 2026",
+      "u": "https://www.pib.gov.in/FactsheetDetails.aspx?id=151246&NoteId=151246&ModuleId=16&reg=3&lang=1"
+     }
+    },
+    {
+     "l": "Global Gender Gap Index",
+     "v": "131st of 145",
+     "d": "2026",
+     "n": "Score 64.5%. Weakest in the economic part.",
+     "s": {
+      "t": "Drishti IAS",
+      "u": "https://www.drishtiias.com/daily-updates/daily-news-analysis/global-gender-gap-index-2026"
+     }
+    },
+    {
+     "l": "Global Hunger Index",
+     "v": "100th of 122, score 24.1",
+     "d": "2026",
+     "n": "The government disputes the method.",
+     "s": {
+      "t": "Global Hunger Index: India",
+      "u": "https://www.globalhungerindex.org/india.html"
+     }
+    },
+    {
+     "l": "Corruption Perceptions Index",
+     "v": "91st of 182, score 39",
+     "d": "2025",
+     "n": "96th in 2024. It measures perception and not cases.",
+     "s": {
+      "t": "Current Affairs Pulse, list of ranks",
+      "u": "https://currentaffairspulse.com/important-current-affairs/indias-rank-in-global-indices-2026"
+     }
+    },
+    {
+     "l": "World Press Freedom Index",
+     "v": "157th of 180",
+     "d": "2026",
+     "n": "151st in 2025. The method is debated in India.",
+     "s": {
+      "t": "Current Affairs Pulse, list of ranks",
+      "u": "https://currentaffairspulse.com/important-current-affairs/indias-rank-in-global-indices-2026"
+     }
+    },
+    {
+     "l": "UN E-Government Survey",
+     "v": "Very high group",
+     "d": "2026",
+     "n": "India entered this group for the first time.",
+     "s": {
+      "t": "UN, press release on the survey",
+      "u": "https://www.un.org/sustainabledevelopment/blog/2026/11/e-government-survey-2026-press-release/"
+     }
+    }
+   ]
+  }
+ ]
+}

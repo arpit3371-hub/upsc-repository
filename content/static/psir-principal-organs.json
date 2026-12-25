@@ -170,5 +170,34 @@
    "u": ""
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-25",
+ "qa": [
+  {
+   "q": "\"Parliament has declined while the executive and the judiciary have grown.\" Critically examine.",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "The makers of the Constitution chose the parliamentary system because it offers daily responsibility. **Ambedkar** explained that it gives less stability than the presidential form but examines the government through questions, motions and debates. If Parliament grows weak, the reason for the choice itself becomes weak. The complaint about its decline should therefore be tested carefully.",
+    "The **evidence of decline** is strong. In the 1950s Parliament sat on average for more than 120 days a year. Today it is about half of that. PRS Legislative Research found that 71 per cent of Bills went to committees in the Lok Sabha of 2009 to 2014 and about a fifth in the present one. Large parts of the budget pass without discussion. The anti-defection law of 1985 brought stability and turned members into followers of the whip. A House that once cost a finance minister his post over the Mundhra affair now seldom surprises a government.",
+    "The **executive** has gained what Parliament lost. The office of the Prime Minister has grown since Lal Bahadur Shastri, and elections have become contests between leaders. Complex problems such as climate and digital policy cross all ministries and call for coordination. This is a world-wide trend and has practical reasons. Yet when Bills, ordinances and appointments come from a small circle, collective responsibility becomes a formula.",
+    "The **judiciary** has also moved into the space. After Maneka Gandhi (1978) judges such as Bhagwati and Krishna Iyer opened the Court to the poor. **Upendra Baxi** called this taking suffering seriously. Later the Court gave directions on environment, sexual harassment, police reform and food. The same Court took control of appointments through the collegium. Its critics ask who guards an institution that gives few reasons for its own choices.",
+    "The thesis needs **qualification**. Parliament is more representative of castes and regions than in 1952. Standing committees, when they are used, do serious work across party lines. Coalition years after 1989 gave the House new weight. The Court, too, has known weakness, above all in ADM Jabalpur (1976). The organs do not stand on a pair of scales on which one must rise when another falls. A strong Parliament would also give the executive better laws and the courts fewer gaps to fill.",
+    "What has declined is **deliberation** more than power. Remedies are known: a fixed number of sitting days, compulsory committee study of important Bills, a whip limited to confidence and money, and a regular hour for the Opposition's subjects. **Parliament remains the only organ that all citizens elect. If it does not ask questions, no other institution can ask them in the people's name.**"
+   ],
+   "plus": [
+    {
+     "b": "Case",
+     "t": "D.C. Wadhwa (1986) condemned repeated ordinances as a fraud on the Constitution."
+    },
+    {
+     "b": "Compare",
+     "t": "The Rajya Sabha was meant to delay laws made in the passion of the moment."
+    },
+    {
+     "b": "Data source",
+     "t": "PRS Legislative Research publishes figures on sittings and committee study."
+    }
+   ]
+  }
+ ]
 }

@@ -84,7 +84,7 @@
   }
  ],
  "opt": "psir",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "concepts": [
   {
    "h": "Nature of Indian federalism: from quasi-federal to holding together",
@@ -182,6 +182,40 @@
     "**Inter-State disputes** concern **water, borders and migration**. **Article 262** allows Parliament to keep water disputes away from the ordinary courts, and the Act of **1956** provides tribunals. They are slow. The **Cauvery** tribunal took seventeen years, and the Supreme Court gave its own judgment in **2018**. The **Ravi-Beas** quarrel between Punjab and Haryana continues, since Punjab refuses to complete a canal. The **Krishna** and **Mahadayi** disputes have become part of election campaigns. **Ramaswamy Iyer** argued that rivers should be treated as shared **ecological systems** and not as property to be divided. A Bill of 2019 for a single permanent tribunal with time limits has not become law. **Border** disputes such as Belagavi between Maharashtra and Karnataka, and the **Assam-Mizoram** clash of 2021 in which policemen were killed, show how raw the feelings can be. The agreement of **Assam and Meghalaya** on several sectors in 2022 shows that talks can work.",
     "The machinery for cooperation exists. **Zonal Councils**, set up in 1956, meet from time to time. The **Inter-State Council** could do much more with regular sessions and a proper secretariat, as Sarkaria and Punchhi advised.",
     "The general record is one of success with painful exceptions. The Union has survived because it treated most regional demands as **claims to belong in a different way**, and not as treason. A federation grows weak not when its parts speak loudly, but when they feel that no one is listening."
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Trace the changing nature of Indian federalism from quasi-federal to bargaining and competitive forms. Is it now moving towards centralisation?",
+   "marks": 20,
+   "words": 400,
+   "paras": [
+    "Article 1 calls India a Union of States and avoids the word federation. **Ambedkar** explained that the Union is indestructible and that the Constitution can be unitary or federal according to time and circumstances. This flexibility is the key to the subject. The text has changed less than the practice, and practice has followed parties, money and movements.",
+    "The first interpreters looked at the **text**. **K.C. Wheare**, with the American model in mind, called India quasi-federal: a unitary State with subsidiary federal features. He pointed to emergency powers, appointed Governors and Parliament's power to change State boundaries under Article 3. **Granville Austin** saw something new, a cooperative federalism made for Indian needs. **Alfred Stepan** later offered a better comparison. American States came together. India was a large polity that divided power in order to hold together.",
+    "Those who watched **politics** saw another picture. **W.H. Morris-Jones** spoke of bargaining federalism. Delhi needed the States to carry out its plans and had to persuade them. Under Nehru this happened largely inside the Congress party. After 1967 opposition governments met a Centre that used Article 356 freely. In all it has been used more than a hundred times. States answered with the Rajamannar Committee, the Anandpur Sahib Resolution and the memorandum of West Bengal. The Sarkaria Commission of the 1980s advised restraint.",
+    "After **1989** regional parties sat in the Union cabinet. The **S.R. Bommai** judgment of 1994 made President's Rule open to judicial review and required the majority to be tested on the floor of the House. Economic reform changed the relation again. **Lloyd and Susanne Rudolph** described a move from an interventionist to a regulatory Centre. Chief Ministers now competed for investment, and one spoke of **competitive federalism**. Richer coastal States gained more from it than the landlocked east.",
+    "Since **2014** a strong national party has returned, and the evidence points in two directions. The share of States in the divisible pool was raised to 42 and later fixed at 41 per cent. The GST Council gives them a formal voice. At the same time cesses that are not shared have grown, central schemes carry conditions, Governors have delayed Bills, and a former State became a Union Territory in 2019. States speak of a decline of autonomy. The Union answers that national markets, security and welfare need uniform action.",
+    "A further feature should not be forgotten, **asymmetry**. Article 371A protects Naga customs, 371G those of Mizoram, and the Sixth Schedule creates autonomous councils. **Louise Tillin** distinguishes such constitutional asymmetry from the political kind that follows from size and party strength. Unity in India has often been saved by unequal treatment openly agreed. Linguistic States, once feared, became, as **Ramachandra Guha** writes, a force for unity.",
+    "Is India then moving towards **centralisation**? In finance, law and political style the tendency is visible. It meets limits in State elections, courts, coalition needs and regional identity. The stages do not replace one another like kings. Quasi-federal powers, bargaining and competition exist side by side. A living Inter-State Council, fair devolution, time limits for Governors and early consultation on concurrent laws would restore the balance. **A strong Centre and strong States are not opposites. In a country of this size a Centre that weakens its States weakens its own hands.**"
+   ],
+   "plus": [
+    {
+     "b": "Cases",
+     "t": "S.R. Bommai (1994) on President's Rule and Mohit Minerals (2022) on the persuasive value of GST Council recommendations."
+    },
+    {
+     "b": "Data",
+     "t": "The Sixteenth Finance Commission kept the States' share at 41 per cent for 2026 to 2031."
+    },
+    {
+     "b": "Scholars",
+     "t": "Wheare, Austin, Morris-Jones, Stepan, the Rudolphs and Tillin each explain one side."
+    },
+    {
+     "b": "Current",
+     "t": "The seat-sharing debate after the 107th Amendment has brought representation of States back to the centre."
+    }
    ]
   }
  ]

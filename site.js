@@ -127,7 +127,20 @@ function bankView(){
   $('bcount').innerHTML=(cur?`<strong>${E(cur.gs)}: ${E(cur.name)}</strong> <button class="link" data-topic="">Show the whole syllabus</button><br>`:'')+(l.length?`${l.length} entr${l.length==1?'y':'ies'}`:'Nothing matches. Try a shorter word or clear a filter.');
   $('blist').innerHTML=l.slice(0,shown).map(card).join('');$('bmore').hidden=l.length<=shown;
 }
-const numbersView=()=>$('nlist').innerHTML=nums.map(n=>`<a href="#n-${E(n.id)}"><h3>${E(n.label)}</h3><div class="big">${E(n.value)}${E(n.unit)}</div><p>${E(n.asof)}</p>${bars(n)}</a>`).join('');
+const numbersView=()=>{$('nlist').innerHTML=nums.map(n=>`<a href="#n-${E(n.id)}"><h3>${E(n.label)}</h3><div class="big">${E(n.value)}${E(n.unit)}</div><p>${E(n.asof)}</p>${bars(n)}</a>`).join('');kfView()};
+// Key figures of every subject, loaded when the page is first opened
+let kf=null,kq='';
+const kfRow=x=>`<li><div><b>${E(x.l)}</b><small>${E(x.d)}</small></div><strong>${E(x.v)}</strong><p>${E(x.n)} <a href="${/^(https:\/\/|#)/.test(x.s.u)?E(x.s.u):'#'}"${x.s.u[0]=='#'?'':' target="_blank" rel="noopener"'}>${E(x.s.t)}</a></p></li>`;
+function kfList(){const w=kq.trim().toLowerCase(),g=kf.groups.map(g=>({...g,items:g.items.filter(x=>!w||[g.name,g.gs,x.l,x.v,x.n,x.d].join(' ').toLowerCase().includes(w))})).filter(g=>g.items.length);
+  $('kflist').innerHTML=g.map(g=>`<section id="kf-${E(g.id)}"><h2 tabindex="-1">${E(g.name)} <small>${E(g.gs)}</small></h2><ul class="kf">${g.items.map(kfRow).join('')}</ul></section>`).join('')||'<p>Nothing matches. Try a shorter word.</p>'}
+async function kfView(){let h=$('kfall');if(!h){h=document.createElement('div');h.id='kfall';$('nlist').after(h)}
+  if(!kf){h.innerHTML='<p>Loading all figures.</p>';try{kf=await get('figures.json')}catch{h.innerHTML='<p>The figures did not load. Check your connection and open this page again.</p>';return}}
+  if($('kflist'))return;
+  const n=kf.groups.reduce((a,g)=>a+g.items.length,0);
+  h.innerHTML=`<h2>Key figures for every subject</h2><p>${n} figures, last checked on ${E(fmt(kf.updated))}. Each one has its date, a hint for your answer and a source. Where the official release could not be opened, the link leads to a report that quotes it. Always write the year with a figure.</p><div class="kft"><label for="kfq">Search the figures</label><input id="kfq" type="search" placeholder="For example: women, forest, exports"></div><div class="kfj" role="group" aria-label="Subjects">${kf.groups.map(g=>`<button data-kf="${E(g.id)}">${E(g.name)}</button>`).join('')}</div><div id="kflist"></div>`;
+  $('kfq').addEventListener('input',e=>{kq=e.target.value;kfList()});
+  h.querySelector('.kfj').addEventListener('click',e=>{const b=e.target.closest('[data-kf]');if(!b)return;if(kq){kq='';$('kfq').value='';kfList()}const s=$('kf-'+b.dataset.kf);s.scrollIntoView({behavior:calm?'auto':'smooth'});s.querySelector('h2').focus({preventScroll:true})});
+  kq='';kfList()}
 const find=k=>({s:stat,i:issues,b:bank,n:nums,m:mains,l:lives})[k[0]]?.find(x=>x.id==k.slice(2));
 function savedView(){
   const l=saved.map(k=>[k,find(k)]).filter(x=>x[1]);

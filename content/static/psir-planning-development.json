@@ -143,5 +143,34 @@
    "u": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc20251222741501.pdf"
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-25",
+ "qa": [
+  {
+   "q": "Who dominates the Indian State? Examine the political economy approaches of Bardhan, the Rudolphs and Kohli.",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "In 1947 the new State promised to end poverty, build industry and remain democratic. Some goals were reached early, others remained behind for decades. Scholars of **political economy** asked for the reason. They looked behind plans and speeches to the classes, groups and parties that shape decisions. Three answers have become classic.",
+    "**Pranab Bardhan**, in The Political Economy of Development in India (1984), named three dominant proprietary classes: industrial capitalists, rich farmers, and professionals in the public sector, whose capital is their education. None can rule alone. Each asks for subsidies, protection or salaries. The State keeps peace among them by distributing resources, and little is left for investment. The slow growth of those years was for him the price of this uneasy coalition. **Sudipta Kaviraj** used Gramsci's idea of passive revolution for a similar pattern.",
+    "**Lloyd and Susanne Rudolph**, in In Pursuit of Lakshmi (1987), disagreed. The State itself is the third actor and stronger than capital and labour. They distinguished a **demand polity**, in which the short-term claims of voters rule, from a **command polity**, in which the State invests for the future. They also discovered the bullock capitalists, self-employed cultivators who could support both growth and the politics of backward castes. Class, in their view, is only one identity among several in India.",
+    "**Atul Kohli** looked at parties. In The State and Poverty in India (1987) he compared West Bengal, Karnataka and Uttar Pradesh. A disciplined party based on the lower classes could carry out reform where others failed. In Poverty amid Plenty in the New India (2012) his tone became darker. Since the 1980s he sees a narrow alliance of political and business elites, which explains high growth together with stubborn inequality.",
+    "The three can be used **together**. Bardhan explains the stalemate before 1991, the Rudolphs the independence and the electoral pressures of the State, and Kohli the turn towards business. All need to be extended by **caste and gender**. Land reform failed, as the task force of 1973 said plainly, for lack of political will, since those who made the laws belonged to the landed classes. That these classes were also dominant castes was no accident. The farm laws of 2020, repealed after a long protest, show that rich and middle farmers can still stop a government.",
+    "No group therefore owns the Indian State, but not everyone enters it by the same door. Voters gain food, houses and cash transfers, while influence on tax, credit and contracts remains with fewer people. **Elections give the poor a voice at the counter. The question of political economy is who sits in the back room.**"
+   ],
+   "plus": [
+    {
+     "b": "Concept",
+     "t": "Bullock capitalists is a term of the Rudolphs."
+    },
+    {
+     "b": "Scholar",
+     "t": "Rob Jenkins described economic reform by stealth in 1999."
+    },
+    {
+     "b": "Current idea",
+     "t": "New welfarism, a term of Arvind Subramanian and colleagues, means public delivery of private goods such as toilets and gas."
+    }
+   ]
+  }
+ ]
 }

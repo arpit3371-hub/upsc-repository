@@ -142,5 +142,34 @@
    "u": ""
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-25",
+ "qa": [
+  {
+   "q": "Examine the evolution of the relationship between Fundamental Rights and Directive Principles. Has a balance been found?",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "Part III of the Constitution tells the State what it may not do. Part IV tells it what it should try to do. **Granville Austin** called the two together the conscience of the Constitution. For three decades, however, courts and Parliament treated them as rivals. The history of this quarrel is also a history of the question whether liberty and equality can live in one house.",
+    "The **makers** separated them for a practical reason. B.N. Rau had learned from Ireland and from Felix Frankfurter to distinguish rights that courts can enforce from principles that guide policy. A poor State could not be sued for every school it had not built. Ambedkar defended the Directives as instruments of instruction. A government that ignores them would have to answer before the electorate.",
+    "The **first phase** gave rights priority. In Champakam Dorairajan (1951) the Supreme Court held that the Directives must run subsidiary to Fundamental Rights. Land reform met the right to property. Parliament answered with the First Amendment. In **Golaknath** (1967) the Court placed rights beyond the reach of amendment. The **second phase** brought the counter-attack. The 25th Amendment gave some Directives priority, and the 42nd in 1976 extended this to all.",
+    "The **balance** came in Minerva Mills (1980). The Court struck down the general priority and declared that the Constitution is founded on harmony between Parts III and IV. They are like two wheels of a chariot. After **Maneka Gandhi** (1978) Article 21 became the bridge. Livelihood, health, a clean environment and education entered the right to life, and education even became a separate right in Article 21A. The Directives thus gained force without losing their place.",
+    "**Critics** remain on both sides. Some fear that judges now write social policy without a budget or a mandate. Others find the progress uneven. A right to a clean environment does not clean a river by itself. Article 44 on a uniform civil code shows the hardest case. Equality of women, freedom of religion and the wish for one law pull in different directions. The 21st Law Commission advised in 2018 to reform each personal law from within.",
+    "A workable balance has therefore been found in doctrine and must be found again in each case. The two Parts correct each other. Rights without Directives may protect only those who already have much. Directives without rights may justify every sacrifice in the name of a better future. **The Constitution asks for social revolution by lawful means, and both halves of that sentence matter.**"
+   ],
+   "plus": [
+    {
+     "b": "Case chain",
+     "t": "Champakam Dorairajan, Golaknath, Kesavananda Bharati, Minerva Mills and Maneka Gandhi."
+    },
+    {
+     "b": "Classification",
+     "t": "Directives are often grouped as socialist, Gandhian and liberal."
+    },
+    {
+     "b": "Compare",
+     "t": "Rawls gives liberty priority. The Indian balance gives more direct weight to social change."
+    }
+   ]
+  }
+ ]
 }

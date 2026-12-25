@@ -150,5 +150,34 @@
    "u": "https://www.hrw.org/news/2026/10/01/joint-submission-to-ganhri-regarding-review-of-the-accreditation-status-of-the"
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-25",
+ "qa": [
+  {
+   "q": "\"Independent institutions are strong when governments are weak.\" Examine with reference to the Election Commission, the CAG and the National Human Rights Commission.",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "A democracy needs bodies that can say no to the majority of the day. The Indian Constitution and later laws created several of them. **Lloyd and Susanne Rudolph** saw regulatory institutions gaining strength in the period of weak and coalition governments. The observation is useful. It also raises a worrying question: does independence rest on law or on luck?",
+    "The **Election Commission** is the best example. Under Article 324 it holds the superintendence, direction and control of elections. **Sukumar Sen** organised the first general election for 173 million voters, which **Ramachandra Guha** calls the biggest gamble in history. In the 1990s **T.N. Seshan** used existing powers to enforce the Model Code. The Supreme Court had already called the article a reservoir of power in Mohinder Singh Gill (1978). High public trust was earned by performance. Since the appointment law of 2023 the question of neutral selection is again before the Court.",
+    "The **Comptroller and Auditor General** guards public money. Ambedkar thought the office probably the most important in the Constitution. Between 2010 and 2012 reports on 2G spectrum and coal blocks shook a coalition government. Critics said that an auditor should not question policy or calculate losses on assumptions, and the acquittal in the 2G case in 2017 strengthened their doubts. In times of strong majorities reports have received less attention, although the law has not changed.",
+    "The **National Human Rights Commission** began in 1993 under international criticism. **Upendra Baxi** and others watched with doubt. It made it a rule that every custodial death be reported within 24 hours, and after the violence of 2002 in Gujarat it went to the Supreme Court. But it can only recommend, cannot normally inquire after one year, and has limited power over the armed forces. Members are chosen largely by those whom it may have to criticise.",
+    "The three cases support the **thesis in part**. Weak governments leave space, but space must be used. Seshan and some auditors did so, others in the same period did not. Persons, courts, press and public trust matter as well. Strong governments, on the other hand, can work through appointments, transfers, delay and silence without changing a word of the law. The commissions for Scheduled Castes, women and minorities know this method well.",
+    "Independence should therefore be built so that it does not depend on the **weather of politics**. Broad selection committees, equal security of tenure, own staff and budget, a bar on rewards after office and a duty of Parliament to answer reports would help. **An institution is truly independent when even a popular government must wait for its answer.**"
+   ],
+   "plus": [
+    {
+     "b": "Case",
+     "t": "The ADR (2002) and PUCL (2013) cases brought disclosure by candidates and the NOTA option."
+    },
+    {
+     "b": "Article",
+     "t": "Articles 148 to 151 protect the CAG."
+    },
+    {
+     "b": "Commission history",
+     "t": "The 89th Amendment (2003) separated the commissions for Scheduled Castes and Scheduled Tribes, and the 102nd (2018) raised the Backward Classes Commission."
+    }
+   ]
+  }
+ ]
 }

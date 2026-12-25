@@ -154,5 +154,34 @@
    "u": ""
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-25",
+ "qa": [
+  {
+   "q": "\"Indian nationalism was a multi-class movement.\" Examine the Marxist, liberal and subaltern perspectives on this claim.",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "The national movement brought lawyers and labourers, mill owners and tenants, Khadi workers and socialists under one flag. Was this unity real, or did one group use the others? The answer depends on the perspective of the historian. Each of the great schools sees a part of the truth and leaves another in the shade.",
+    "The **liberal** view treats nationalism as the growth of a modern political community. **Surendranath Banerjea** spoke of a nation in the making. Railways, press, English education and representative ideas brought people together. The Moderates gave this community its first language of rights and, through **Naoroji's** drain theory, its first economic argument. The **Cambridge** historians Anil Seal and John Gallagher turned the picture into a sceptical one. For them politics was a contest among elites for jobs and patronage. They explain factions well and sacrifice badly.",
+    "**Marxists** begin from class. **Palme Dutt**, in India Today, saw a mass movement held back by a bourgeois leadership. **A.R. Desai**, in Social Background of Indian Nationalism, traced nationalism to the material changes of colonial capitalism. **Bipan Chandra** later revised this view. The primary contradiction lay between the Indian people as a whole and colonialism. A multi-class movement was therefore natural and progressive, and the Congress was its broad platform.",
+    "The **subaltern** historians question who is meant by the people. **Ranajit Guha** showed that peasant risings such as those of the Santhals and Mundas were not blind outbursts but politics with its own logic. Peasants often heard Gandhi's message in their own way and went further than the leaders wished. The Congress drew back where tenants turned against Indian landlords, as in Awadh in 1920 and 1921. For **Partha Chatterjee** the nation-state finally absorbed these energies without sharing power equally.",
+    "**Ambedkar** adds a perspective that none of the three fully contains. He distinguished the freedom of a country from the freedom of the people in it. For those whom caste excluded from the village well, the foreign ruler was not the only master. **Women**, too, entered the streets in great numbers and were often expected to return to the kitchen afterwards. A multi-class movement was not automatically a movement of equals.",
+    "The claim is therefore right in one sense. No single class could have defeated the empire, and the movement created a common political will that crossed region and religion to a remarkable degree. It is wrong if it suggests harmony. **Indian nationalism was an alliance under tension, and the Constitution, with its rights, reservations and directives, can be read as the settlement of the promises made to its different partners.**"
+   ],
+   "plus": [
+    {
+     "b": "Scholar",
+     "t": "Use Bipan Chandra, Ranajit Guha and Partha Chatterjee in one chain of argument."
+    },
+    {
+     "b": "Example",
+     "t": "Champaran, Kheda and Bardoli show peasants fighting planters or the government. Awadh shows tenants against landlords."
+    },
+    {
+     "b": "Organisation",
+     "t": "The All India Kisan Sabha was founded at Lucknow in 1936 under Swami Sahajanand Saraswati."
+    }
+   ]
+  }
+ ]
 }

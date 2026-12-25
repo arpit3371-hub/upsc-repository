@@ -131,5 +131,34 @@
    "u": ""
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-25",
+ "qa": [
+  {
+   "q": "Has the 73rd Amendment created self-government or only decentralised administration? Discuss with evidence.",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "On 24 April 1993 the 73rd Amendment came into force. It made the village council a constitutional body, elected every five years, with reserved seats for Scheduled Castes, Scheduled Tribes and women. In numbers it is among the largest changes in the history of representative government. The question is whether those elected may decide or only sign.",
+    "The gain in **representation** is real. India has over a million elected women in local bodies, about 46 per cent of the total. **Raghabendra Chattopadhyay and Esther Duflo** found in 2004 that women heads invested more in goods that women asked for, such as drinking water. **Lori Beaman** and others showed that after two terms of women leaders the prejudice of men declined and girls had higher aspirations. The husband who sits in the chair exists, but he is not the whole story.",
+    "Power depends on **functions, funds and functionaries**. Article 243G says only that the State legislature \"may\" give powers in the 29 subjects of the Eleventh Schedule. Panchayats raise little money of their own and depend on tied grants. Secretary, engineer and teacher belong to State departments. **Mani Shankar Aiyar** spoke of a conspiracy of the middle against the bottom. State politicians and officials do not wish to train their own rivals.",
+    "In **tribal areas** the law goes further and practice falls further behind. PESA (1996) begins with the community and its customs and makes the Gram Sabha the centre. A parliamentary committee said again in 2026 that much of the promise remains on paper. Yet **Niyamgiri** in 2013, where twelve Gram Sabhas voted against bauxite mining, shows what the idea can mean when it is respected. The cities are weaker still. Under the 74th Amendment a mayor often has a ceremonial term while a commissioner governs.",
+    "**Critics** of decentralisation have an argument that must be heard. Ambedkar feared the village as a den of localism. Local power can be captured by a dominant caste or a contractor. **Niraja Gopal Jayal** advises caution, for the result depends on literacy, land and support groups. But capture is also possible in a distant capital, where it is harder to see. The cure for bad local democracy is more openness, social audit and time.",
+    "The honest answer is that India has created **elected local bodies inside a decentralised administration**. Kerala, with its People's Plan, has come closer to self-government. Many States have stopped halfway. The next step needs no new idea: clear activity mapping, untied money, local staff and regular elections for cities as well. **People learn to govern by governing, and not by receiving a circular about participation.**"
+   ],
+   "plus": [
+    {
+     "b": "Committees",
+     "t": "Balwantrai Mehta (1957), Ashok Mehta (1978) and L.M. Singhvi (1986)."
+    },
+    {
+     "b": "Example",
+     "t": "Mendha Lekha in Gadchiroli is known for community self-rule and forest rights."
+    },
+    {
+     "b": "Data",
+     "t": "Municipal revenue in India is about one per cent of GDP."
+    }
+   ]
+  }
+ ]
 }

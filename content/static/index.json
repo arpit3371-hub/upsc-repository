@@ -2750,5 +2750,51 @@
    "Rural labour, bondage and migration"
   ],
   "qa": 2
+ },
+ {
+  "id": "soc-industry-urban",
+  "opt": "sociology",
+  "topic": "s2l35",
+  "topics": [
+   "s2l35",
+   "s2l36",
+   "s2l37",
+   "s2l38",
+   "s2l39"
+  ],
+  "gs": "Paper II",
+  "subject": "Social changes in India",
+  "title": "Industrialisation and urbanisation in India",
+  "summary": "The road from the first mills to the platforms of today, the growth of towns, the working class, informal and child labour, and the slum.",
+  "concepts": [
+   "Evolution of modern industry in India",
+   "Growth of urban settlements in India",
+   "The working class: structure, growth and mobilisation",
+   "Informal sector and child labour",
+   "Slums and deprivation in urban areas"
+  ],
+  "qa": 2
+ },
+ {
+  "id": "soc-politics-india",
+  "opt": "sociology",
+  "topic": "s2l40",
+  "topics": [
+   "s2l40",
+   "s2l41",
+   "s2l42",
+   "s2l43"
+  ],
+  "gs": "Paper II",
+  "subject": "Social changes in India",
+  "title": "Politics and society in India",
+  "summary": "Nation, democracy and citizenship, parties, pressure groups and elites, regionalism and decentralisation, and secularisation, seen from the side of society.",
+  "concepts": [
+   "Nation, democracy and citizenship",
+   "Political parties, pressure groups and the elite",
+   "Regionalism and decentralisation of power",
+   "Secularisation in India"
+  ],
+  "qa": 2
  }
 ]

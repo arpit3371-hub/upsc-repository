@@ -122,6 +122,23 @@ figure{margin:0;position:relative}figure img{width:100%;height:auto;aspect-ratio
 .ovh{margin:30px 0 -10px;font-size:26px}.cx>h2{font-size:26px}
 .cx details{border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:8px;scroll-margin-top:14px}.cx summary{cursor:pointer;font-size:22px;font-weight:700;line-height:1.35;padding:14px 0}.cx .cq{font-size:16px;line-height:1.6;color:var(--soft)}.cx .cs{font-size:15px;line-height:1.55;color:var(--soft)}
 
+/* diagrams */
+.nimg{max-width:900px;margin:14px 0 18px}
+.dg{margin:6px 0 24px;padding:16px 18px 20px;border:1px solid var(--line);border-top:4px solid var(--brand);background:#fffdf8}
+.dg figcaption{font-weight:700;font-size:18px;line-height:1.35;margin-bottom:14px}
+.dg ol,.dg ul{list-style:none;margin:0;padding:0}.dg li b,.dtree>p b{display:block;line-height:1.3}.dg li span,.dtree>p span{display:block;font-size:15.5px;line-height:1.45}
+.dg ol li,.dtree li{background:#fff;border:1.5px solid var(--link);border-radius:8px;padding:10px 12px}.dg ol li b{color:var(--link)}
+.dg ol{display:grid;gap:30px}.dg ol li{position:relative}.dg ol li+li:before{content:"";position:absolute;left:50%;top:-23px;width:11px;height:11px;margin-left:-6px;border:solid var(--brand);border-width:0 3px 3px 0;transform:rotate(45deg)}
+.dback{margin-top:10px!important;text-align:center;font-weight:600;color:var(--brand)}
+.dtree>p{max-width:360px;margin:0 auto 34px;padding:10px 14px;border-radius:8px;background:var(--brand);color:#fff;text-align:center;position:relative}.dtree>p:after{content:"";position:absolute;left:50%;top:100%;height:20px;border-left:2px solid var(--brand)}
+.dtree ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;position:relative}.dtree ul:before{content:"";position:absolute;top:-14px;left:8%;right:8%;border-top:2px solid var(--brand)}.dtree li{border-color:var(--brand)}
+.dbar{display:grid;grid-template-columns:200px minmax(0,1fr) 62px;gap:12px;align-items:center;padding:6px 0}.dbar b{line-height:1.3}.dbar i{height:22px;background:#ece9e2}.dbar u{display:block;height:100%;background:var(--link)}.dbar span{font-weight:700;text-align:right}
+.dcmp{display:grid;grid-template-columns:1fr 1fr;gap:14px}.dcmp>div{background:#fff;border:1.5px solid var(--link);border-radius:8px;overflow:hidden}.dcmp>div+div{border-color:var(--brand)}.dcmp b{display:block;padding:9px 12px;background:var(--link);color:#fff}.dcmp>div+div b{background:var(--brand)}.dcmp li{padding:9px 12px;border-top:1px solid var(--line);font-size:16px;line-height:1.45}
+.dg-pyramid ol{gap:5px;justify-items:center}.dg-pyramid ol li{width:calc(48% + 52%*var(--i)/(var(--n) - 1));text-align:center}.dg-pyramid ol li+li:before{display:none}
+@media(min-width:760px){.dg-flow ol{grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:26px}.dg-flow ol li+li:before{left:-19px;top:50%;margin:-6px 0 0;transform:rotate(-45deg)}
+.dg-cycle{position:relative}.dg-cycle ol{display:block;position:relative;width:640px;max-width:100%;height:480px;margin:0 auto}.dg-cycle ol:before{content:"";position:absolute;left:50%;top:50%;width:380px;height:330px;margin:-165px 0 0 -190px;border:3px dashed var(--brand);border-radius:50%}.dg-cycle ol li{position:absolute;width:196px;--a:calc(360deg*var(--i)/var(--n) - 90deg);left:calc(50% + 208px*cos(var(--a)));top:calc(50% + 178px*sin(var(--a)));transform:translate(-50%,-50%)}.dg-cycle ol li:before,.dg-cycle ol li+li:before{content:counter(c);position:absolute;counter-increment:c;left:-12px;top:-12px;margin:0;width:26px;height:26px;border:0;border-radius:50%;transform:none;background:var(--brand);color:#fff;font:700 15px/26px var(--sans);text-align:center}.dg-cycle ol{counter-reset:c}.dg-cycle .dback{position:absolute;left:50%;top:50%;width:150px;margin:0!important;transform:translate(-50%,-10%);line-height:1.35}}
+@media(max-width:560px){.dbar{grid-template-columns:minmax(0,1fr) 62px}.dbar i{grid-column:1/-1;grid-row:2}.dcmp{grid-template-columns:1fr}.dg{padding:14px 12px 18px}.dtree ul:before{display:none}}
+
 /* gentle movement */
 .arcade button,.card,.stn,.nums>a,.livehome a,.bows a,.explore a,.lv{transition:transform .25s,box-shadow .25s}
 .arcade button:hover,.card:hover,.stn:hover,.nums>a:hover,.livehome a:hover,.bows a:hover,.explore a:hover{transform:translateY(-4px);box-shadow:0 8px 20px #0000001f}

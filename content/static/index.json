@@ -680,6 +680,104 @@
   "qa": 2
  },
  {
+  "id": "government-policies",
+  "topic": "b10",
+  "gs": "GS2",
+  "subject": "Governance",
+  "title": "Government policies, schemes and evaluation",
+  "summary": "How a policy is made, why welfare schemes succeed or fail and how to judge them, in full chapters.",
+  "concepts": [
+   "How a public policy is made in India",
+   "Welfare schemes: design, targeting and delivery",
+   "Reading and judging a policy: a method for the examination"
+  ],
+  "qa": 2
+ },
+ {
+  "id": "civil-society-shg",
+  "topic": "b11",
+  "gs": "GS2",
+  "subject": "Governance",
+  "title": "NGOs, self-help groups and the development process",
+  "summary": "Civil society, foreign funding law, women's groups and partners in development, in full chapters.",
+  "concepts": [
+   "Civil society and non-governmental organisations",
+   "Self-help groups: from thrift to livelihood",
+   "Development as a partnership: donors, charities, cooperatives and the public"
+  ],
+  "qa": 2
+ },
+ {
+  "id": "role-of-civil-services",
+  "topic": "b17",
+  "gs": "GS2",
+  "subject": "Governance",
+  "title": "Role of civil services in a democracy",
+  "summary": "Constitutional position, neutrality, problems, reform and field work of the civil services, in full chapters.",
+  "concepts": [
+   "Civil services in a democracy: why they exist and how they are protected",
+   "Problems of the services and the reform debate",
+   "The civil servant in the field: coordination, crisis and change"
+  ],
+  "qa": 2
+ },
+ {
+  "id": "vulnerable-sections",
+  "topic": "b12",
+  "gs": "GS2",
+  "subject": "Social Justice",
+  "title": "Vulnerable sections: rights, laws and welfare schemes",
+  "summary": "Constitutional protection, laws, schemes and reform for weaker groups, in full chapters.",
+  "concepts": [
+   "Vulnerability and the constitutional promise of protection",
+   "Groups, laws and schemes: a closer look",
+   "How well do the schemes work? Performance and reform"
+  ],
+  "qa": 2
+ },
+ {
+  "id": "health",
+  "topic": "b13",
+  "gs": "GS2",
+  "subject": "Social Justice",
+  "title": "Health: rights, system and universal coverage",
+  "summary": "History, right to health, present challenges and universal coverage, in full chapters.",
+  "concepts": [
+   "Health as a public good: rights, system and history",
+   "The present picture: burden, money and people",
+   "Towards universal health coverage"
+  ],
+  "qa": 2
+ },
+ {
+  "id": "education",
+  "topic": "b14",
+  "gs": "GS2",
+  "subject": "Social Justice",
+  "title": "Education, skills and human resources",
+  "summary": "Right to education, learning in schools, higher education and NEP 2020, in full chapters.",
+  "concepts": [
+   "The right to education: from directive to fundamental right",
+   "School education and foundational learning",
+   "Higher education, skills and the National Education Policy"
+  ],
+  "qa": 2
+ },
+ {
+  "id": "poverty-hunger",
+  "topic": "b15",
+  "gs": "GS2",
+  "subject": "Social Justice",
+  "title": "Poverty, hunger and nutrition",
+  "summary": "Meaning and measurement of poverty, food security, malnutrition and strategies, in full chapters.",
+  "concepts": [
+   "Understanding poverty: meanings and measurement",
+   "Hunger and malnutrition in a land of full granaries",
+   "Fighting poverty: strategies, results and the way ahead"
+  ],
+  "qa": 2
+ },
+ {
   "id": "economy-growth-planning-employment",
   "topic": "c01",
   "topics": [

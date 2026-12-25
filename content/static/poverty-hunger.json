@@ -1,0 +1,410 @@
+{
+ "id": "poverty-hunger",
+ "topic": "b15",
+ "gs": "GS2",
+ "subject": "Social Justice",
+ "title": "Poverty, hunger and nutrition",
+ "summary": "Meaning and measurement of poverty, food security, malnutrition and strategies, in full chapters.",
+ "intro": "India has moved millions of people out of poverty and stores large quantities of grain. This chapter asks who still remains behind and why.",
+ "sections": [
+  {
+   "h": "Quick revision",
+   "paras": [],
+   "table": {
+    "head": [
+     "Idea",
+     "Main point",
+     "Example or date"
+    ],
+    "rows": [
+     [
+      "Tendulkar estimate",
+      "21.9% poor",
+      "2011-12"
+     ],
+     [
+      "Rangarajan estimate",
+      "29.5% poor",
+      "2011-12"
+     ],
+     [
+      "World Bank, $3 a day",
+      "5.3% extremely poor",
+      "2022-23"
+     ],
+     [
+      "Multidimensional poverty",
+      "11.28%, projected",
+      "NITI Aayog, 2022-23"
+     ],
+     [
+      "Undernourishment",
+      "9.8%",
+      "SOFI, 2023-25"
+     ],
+     [
+      "Global Hunger Index",
+      "100th of 122, score 24.1",
+      "2026"
+     ]
+    ]
+   }
+  }
+ ],
+ "concepts": [
+  {
+   "h": "Understanding poverty: meanings and measurement",
+   "q": "What is poverty and how should it be measured in India?",
+   "paras": [
+    "A person is poor when essential choices are closed. The most visible of these is food. **Seebohm Rowntree**, who studied the English town of York around 1900, drew a line based on the cost of a minimum diet and other needs. **Dadabhai Naoroji** had made a similar attempt for India even earlier. In Poverty and Un-British Rule in India he compared income with the cost of a bare living, and connected poverty with the drain of wealth under foreign rule. Measurement was political from the first day.",
+    "**Absolute poverty** means life below a fixed minimum. **Relative poverty** means falling far behind the ordinary standard of one's own society. A family with food but no way to send a child on a school trip may be poor in the second sense. As a country grows, the second becomes more important. **Peter Townsend** argued that poverty excludes people from the customs of their community. A phone was once a luxury. Today a worker without one may not be called to work.",
+    "Indian **official lines** changed with time. For many years experts began with calories, about 2,400 a day in rural and 2,100 in urban areas. The group led by **Suresh Tendulkar** in 2009 moved to a wider basket and estimated that 21.9 per cent of the population was poor in 2011-12. The group led by **C. Rangarajan** in 2014 used a higher line and found 29.5 per cent for the same year. Neither the people nor their meals had changed between the two reports. Only the line had moved.",
+    "The **World Bank** compares countries through a daily amount adjusted for prices. In June 2025 it raised its line for extreme poverty to three dollars in 2021 prices. On this line 5.3 per cent of Indians were extremely poor in 2022-23, against 27.1 per cent in 2011-12. The decline is large. Scholars debate its size, because the consumption survey changed its method between the two years. The line is also very low. Someone just above it is no longer counted as extremely poor and is certainly not safe.",
+    "**Multidimensional poverty** looks beyond income. The method of **Sabina Alkire and James Foster** counts deprivations that a household suffers together. India's national index uses twelve indicators in health, education and living standards. NITI Aayog estimated that the share of such poor fell from 29.17 per cent in 2013-14 to 11.28 per cent in 2022-23, and that 24.82 crore people escaped. The figures for these two years were projected from earlier surveys. They should be quoted together with that fact.",
+    "Which measure is **best**? Each answers a different question. A consumption line shows command over goods. The multidimensional index shows whether a toilet, a school or a cooking gas connection has arrived. It may improve while wages stand still. Income may rise while the river turns black. A good administrator reads several measures side by side and asks people themselves. Participatory studies in villages often name something no survey contains, such as having to borrow a proper shirt for a wedding.",
+    "Poverty also **moves**. Research by **Anirudh Krishna** in several States found that some families climb out while others fall in, often because of illness, debt or a costly social ceremony. A policy that helps people to climb must therefore also prevent the fall. Health insurance, crop insurance, a pension and a ration shop work like a railing at the edge of the stairs. They are little noticed by those who never slipped."
+   ],
+   "src": "NITI Aayog discussion paper of January 2024; World Bank estimates of June 2025 as reported by Akashvani; reports of the Tendulkar and Rangarajan groups",
+   "dia": {
+    "type": "bars",
+    "title": "Multidimensional poverty in India, NITI Aayog estimate, per cent",
+    "items": [
+     {
+      "b": "2013-14",
+      "t": "29.17"
+     },
+     {
+      "b": "2022-23",
+      "t": "11.28"
+     }
+    ]
+   }
+  },
+  {
+   "h": "Hunger and malnutrition in a land of full granaries",
+   "q": "Why do hunger and malnutrition persist despite surplus food?",
+   "paras": [
+    "In the summer of 2001 public stores held large quantities of grain, while people in drought areas of Rajasthan went hungry. The **People's Union for Civil Liberties** went to the Supreme Court. In a series of orders the Court turned schemes into legal entitlements, asked for cooked meals in schools and appointed commissioners to watch the States. The case is called the **Right to Food case**. It made a contradiction visible that economists had described for years. Food can be present in a country and absent from a plate.",
+    "**Amartya Sen** gave this idea its classic form in Poverty and Famines (1981). People starve, he argued, because they lose their **entitlement** to food and not only because food is lacking. In Bengal in 1943 prices rose, wages did not, and labourers and fishermen died. He later added that no substantial famine has occurred in a functioning democracy with a free press. Democracies prevent the dramatic disaster better than the quiet one. A child who is always a little underfed rarely becomes news.",
+    "The terms should be kept **apart**. Hunger is the pain and lack of enough food. **Undernourishment** is a statistical estimate of people whose regular food gives too little energy. **Malnutrition** includes lack, excess and imbalance. A stunted child is too short for its age, which shows long deprivation. A wasted child is too thin for its height, which shows a recent or serious lack. **Hidden hunger** is a lack of iron, iodine, vitamin A and other small but vital things. An overweight adult may suffer from it as well.",
+    "The **National Food Security Act of 2013** covers up to 75 per cent of the rural and 50 per cent of the urban population. Priority households receive five kilograms of grain per person each month, and Antyodaya families 35 kilograms per household. Pregnant women, mothers and children have rights to meals and maternity support. Since January 2024 the grain has been free under a five-year decision, and about 81 crore people are covered. **Swaraj Abhiyan (2016)** reminded States that poor finances are no answer when drought threatens the right to food.",
+    "The result is **better security of cereals**, which was visible during the pandemic. But rice and wheat fill the stomach and do not complete a diet. Children need milk, eggs, pulses, vegetables and oil, and most need them in the first thousand days from conception. In NFHS-6 stunting was 29.3 per cent and wasting around 19 per cent. Income does not explain everything. Infection from dirty water stops the body from using food. Early marriage produces small mothers and small babies. Women often eat last.",
+    "**International comparisons** bring controversy. The Global Hunger Index of 2026 placed India 100th among 122 countries with a score of 24.1, called serious. The government has criticised it as a private index in which three of four indicators concern children and cannot stand for the hunger of the whole population. The criticism of method has weight. The figures for stunting and wasting, however, come from India's own surveys. The United Nations report SOFI estimated undernourishment at 9.8 per cent for 2023-25, against 21.1 per cent in 2004-06. One can reject a rank and still accept the warning.",
+    "**Programmes** exist for each stage. Anganwadis under Saksham Anganwadi and Poshan 2.0 serve small children and mothers. PM POSHAN serves school children. Fortified rice brings iron, with care for people with certain blood disorders. Millets are promoted again. Some States give eggs, others refuse them for cultural reasons, though the child's need is not a cultural one. The weak point is the child under three, who comes to no school and needs small, soft meals several times a day. Here a visit to the mother is worth more than another sack of grain.",
+    "What must **change**? Join health, water, food and women's welfare in one district plan. Add pulses, oil and eggs or a suitable substitute. Weigh children carefully and act within days. Provide crèches where mothers work. Raise the age of marriage in real life by keeping girls at school. Pay anganwadi workers fairly and reduce their registers. Let gram sabhas read the ration list aloud. **The aim is no longer merely that nobody should die of hunger. It is that every child should be able to grow to the height, strength and thought which were possible at birth.**"
+   ],
+   "src": "NFSA, 2013; PUCL v. Union of India; Swaraj Abhiyan (2016); NFHS-6; Global Hunger Index 2026 and SOFI 2026 as reported",
+   "dia": {
+    "type": "cycle",
+    "title": "How malnutrition passes from mother to child",
+    "items": [
+     {
+      "b": "Poor diet",
+      "t": "A girl eats little and becomes anaemic"
+     },
+     {
+      "b": "Early motherhood",
+      "t": "Her body is not ready"
+     },
+     {
+      "b": "Small baby",
+      "t": "The child begins life with low weight"
+     },
+     {
+      "b": "Infection",
+      "t": "Dirty water stops the use of food"
+     },
+     {
+      "b": "Weak growth",
+      "t": "Learning and income suffer"
+     }
+    ]
+   }
+  },
+  {
+   "h": "Fighting poverty: strategies, results and the way ahead",
+   "q": "Evaluate India's strategies against poverty and hunger. What should come next?",
+   "paras": [
+    "Indian policy has followed **four roads** against poverty. The first is growth, which should create work and public revenue. The second is redistribution, above all land reform. The third consists of direct programmes for wages, self-employment, housing and food. The fourth builds abilities through education and health. Governments have quarrelled about the order. Experience suggests that the roads meet. Growth without schools leaves people behind, and schemes without growth run out of money.",
+    "**Growth** after 1991 reduced poverty faster than the slow decades before it. Construction, services and trade drew millions out of the fields. **Jagdish Bhagwati** stressed that growth provides the means for social spending. **Amartya Sen** and **Jean Dreze** answered that countries with early investment in health and education grow better and more fairly. The debate was sharp in public and narrower in substance. Neither side thought that growth or welfare alone was enough. The question was where the next rupee should go first.",
+    "**Land reform** removed intermediaries but gave land to fewer landless people than planned. West Bengal's Operation Barga recorded sharecroppers from 1978 and gave them security. Keralam went further with tenancy reform. Elsewhere large owners divided land among relatives on paper. The issue has changed but not disappeared. A tenant without a record gets no credit, insurance or compensation. A woman who farms without a title is not called a farmer.",
+    "**Wage employment** offers a floor in bad seasons. Maharashtra's guarantee of the 1970s inspired the national law of 2005. The **VB-G RAM G Act** replaced it from 1 July 2026 and promises 125 days to a rural household. Official data in September reported a high share of women. One study reported fewer person-days in July and August than in the year before. It is early to judge. The questions remain old ones. Are workers refused, are wages delayed, and do the ponds and roads last?",
+    "**Self-employment and assets** form another line. Women's groups provide credit. The housing mission PMAY gives a pucca house, PM-Vishwakarma supports artisans, and street vendors received small loans under PM SVANidhi. A promising idea is the **graduation approach**, developed by BRAC in Bangladesh and tested in several countries, including India. A very poor household receives an animal or a stock of goods, a small allowance for food, training and weekly visits for about two years. In West Bengal **Abhijit Banerjee, Esther Duflo and Garima Sharma** still found gains in consumption and income ten years later. In some other countries the effect faded. The visits matter as much as the goat.",
+    "**Regional and social concentration** should guide the next stage. Poverty has gathered in certain eastern and central districts, among tribal and Dalit families, landless workers and migrants, and in households with a disabled or sick member. Average schemes reach them last. The Aspirational Districts Programme of 2018 used a small number of indicators and monthly comparison. Its approach was later extended to blocks. Ranking can motivate officers. It must not tempt them to improve the indicator while the hamlet remains without a road.",
+    "**Urban poverty** needs its own policy. A city worker pays for water, rent and transport, and may lose a home in a morning. There is no national work guarantee for towns. Rajasthan, Keralam and some other States have tried urban employment schemes. Cheap rental housing near work, portable rations, public toilets, clinics open at night and safe places for vendors would reduce poverty without the word appearing in the title of the scheme.",
+    "**The way ahead** can be put in a sentence: protect, prevent, promote and transform. **Protect** through food, pensions and insurance. **Prevent** the fall through health care and protection from debt and climate shocks. **Promote** through skills, credit, irrigation and markets. **Transform** through land rights, equality of women, an end to caste exclusion and a voice in the gram sabha. The first three improve the life of a poor person. The fourth changes the rules that made the person poor. Without it, society empties a boat with a bucket and leaves the hole unrepaired."
+   ],
+   "src": "VB-G RAM G Act as reported in 2026; NSAP and PMAY official descriptions; J-PAL summaries on the graduation approach; earlier checked economy notes",
+   "dia": {
+    "type": "tree",
+    "title": "Four tasks against poverty",
+    "items": [
+     {
+      "b": "A life without poverty",
+      "t": "Income, ability, security and voice"
+     },
+     {
+      "b": "Protect",
+      "t": "Food, pension and insurance"
+     },
+     {
+      "b": "Prevent",
+      "t": "Health care and safety from debt"
+     },
+     {
+      "b": "Promote",
+      "t": "Skills, credit and markets"
+     },
+     {
+      "b": "Transform",
+      "t": "Land rights, equality and local voice"
+     }
+    ]
+   }
+  }
+ ],
+ "traps": [
+  "Undernourishment and malnutrition are not the same.",
+  "India's national multidimensional index has twelve indicators. The global index has ten.",
+  "The NFSA covers up to 75% of rural and 50% of urban people, not everyone.",
+  "NITI Aayog's 11.28% is an estimate projected from earlier surveys."
+ ],
+ "q": {
+  "text": "Food security has improved in India, but nutrition security remains distant. Discuss.",
+  "marks": 15,
+  "frame": [
+   "Introduction: grain and plate.",
+   "Gains: NFSA, free grain and school meals.",
+   "Gaps: diet, water, women and children under three.",
+   "Reform: joint district plan and better food.",
+   "Conclusion: growth to full ability."
+  ]
+ },
+ "sources": [
+  {
+   "t": "NITI Aayog discussion paper on multidimensional poverty, 2024",
+   "u": "https://www.niti.gov.in/sites/default/files/2024-01/MPI-22_NITI-Aayog20254.pdf"
+  },
+  {
+   "t": "Akashvani on the World Bank estimate",
+   "u": "https://www.newsonair.gov.in/indias-extreme-poverty-falls-to-5-3-in-2022-2023-says-world-bank"
+  },
+  {
+   "t": "SOFI 2026",
+   "u": "https://data.unicef.org/wp-content/uploads/2026/07/SOFI-2026.pdf"
+  },
+  {
+   "t": "Global Hunger Index: India",
+   "u": "https://www.globalhungerindex.org/india.html"
+  }
+ ],
+ "updated": "2026-12-25",
+ "qa": [
+  {
+   "q": "(a) Why do malnutrition and hunger remain in India despite large food stocks? (b) Evaluate the measures and suggest improvements.",
+   "marks": 15,
+   "words": 250,
+   "intro": "Food in a store is not food on a plate. Health, income, gender and clean water stand between them.",
+   "parts": [
+    {
+     "h": "(a) Reasons",
+     "points": [
+      {
+       "b": "Low purchasing power",
+       "t": "Sen explained hunger through the loss of entitlement."
+      },
+      {
+       "b": "Cereal diet",
+       "t": "Rice and wheat fill the stomach but lack many nutrients."
+      },
+      {
+       "b": "First 1,000 days",
+       "t": "Children under three receive too little suitable food."
+      },
+      {
+       "b": "Mother's health",
+       "t": "Early marriage and anaemia affect the baby."
+      },
+      {
+       "b": "Dirty water",
+       "t": "Infection stops the body from using food."
+      },
+      {
+       "b": "Unequal sharing",
+       "t": "Women and girls may eat last."
+      },
+      {
+       "b": "Exclusion",
+       "t": "Migrants and people without papers can lose rations."
+      },
+      {
+       "b": "Weak centres",
+       "t": "Anganwadis have few workers and many records."
+      },
+      {
+       "b": "Price shocks",
+       "t": "Vegetables and pulses disappear from a poor meal first."
+      }
+     ]
+    },
+    {
+     "h": "(b) Measures and improvement",
+     "points": [
+      {
+       "b": "Food law",
+       "t": "NFSA covers about 81 crore people with free grain."
+      },
+      {
+       "b": "School meals",
+       "t": "PM POSHAN reaches over 11 crore children."
+      },
+      {
+       "b": "Portable card",
+       "t": "One Nation One Ration Card helps migrants."
+      },
+      {
+       "b": "Better diet",
+       "t": "Add pulses, oil, millets and eggs or a substitute."
+      },
+      {
+       "b": "Care for mothers",
+       "t": "Give full maternity support without delay."
+      },
+      {
+       "b": "Joint work",
+       "t": "Plan food, health, toilets and water together."
+      },
+      {
+       "b": "Crèches",
+       "t": "Feed small children where mothers work."
+      },
+      {
+       "b": "Local check",
+       "t": "Read ration and growth lists in the gram sabha."
+      },
+      {
+       "b": "Honest data",
+       "t": "Publish wasting and diet by district and social group."
+      }
+     ]
+    }
+   ],
+   "close": "India has moved far from famine. It must now move from food security to nutrition security.",
+   "plus": [
+    {
+     "b": "Case law",
+     "t": "In the Right to Food case, PUCL v. Union of India, the Supreme Court made schemes into entitlements."
+    },
+    {
+     "b": "Data",
+     "t": "NFHS-6 found 29.3% of children under five stunted."
+    },
+    {
+     "b": "Report",
+     "t": "SOFI estimated undernourishment in India at 9.8% for 2023-25."
+    },
+    {
+     "b": "Scholar",
+     "t": "Amartya Sen's Poverty and Famines appeared in 1981."
+    }
+   ]
+  },
+  {
+   "q": "(a) Compare income poverty with multidimensional poverty. (b) What should be India's next steps against poverty?",
+   "marks": 10,
+   "words": 150,
+   "intro": "Poverty is a lack of money and also a lack of health, learning and choice.",
+   "parts": [
+    {
+     "h": "(a) Comparison",
+     "points": [
+      {
+       "b": "Meaning",
+       "t": "Income measures buying power, while the other counts several lacks together."
+      },
+      {
+       "b": "Indicators",
+       "t": "India's index uses twelve in health, education and living standards."
+      },
+      {
+       "b": "Strength",
+       "t": "Income shows sudden loss, while the index shows lasting conditions."
+      },
+      {
+       "b": "Weakness",
+       "t": "Income can hide a missing school or toilet."
+      },
+      {
+       "b": "Other weakness",
+       "t": "The index may improve although wages stand still."
+      },
+      {
+       "b": "Estimate",
+       "t": "NITI Aayog put multidimensional poverty at 11.28% in 2022-23."
+      },
+      {
+       "b": "World line",
+       "t": "The World Bank put extreme poverty at 5.3% in the same year."
+      }
+     ]
+    },
+    {
+     "h": "(b) Next steps",
+     "points": [
+      {
+       "b": "Prevent falls",
+       "t": "Give strong health and crop insurance."
+      },
+      {
+       "b": "Good work",
+       "t": "Support small firms and fair wages."
+      },
+      {
+       "b": "Rural guarantee",
+       "t": "Open work on demand and pay within the fixed time."
+      },
+      {
+       "b": "City poor",
+       "t": "Build cheap rental homes and public clinics."
+      },
+      {
+       "b": "Poorest first",
+       "t": "Combine an asset, training and regular visits."
+      },
+      {
+       "b": "Rights",
+       "t": "Record tenants and put land in women's names."
+      },
+      {
+       "b": "Voice",
+       "t": "Let local people check lists and plans."
+      }
+     ]
+    }
+   ],
+   "close": "India needs both a floor and a ladder. A floor stops the fall, and a ladder opens a better life.",
+   "plus": [
+    {
+     "b": "Caution",
+     "t": "NITI Aayog's figures for 2013-14 and 2022-23 were projected from earlier surveys."
+    },
+    {
+     "b": "Law",
+     "t": "A rural household is promised 125 days of work under the law in force from 1 July 2026."
+    },
+    {
+     "b": "Scholar",
+     "t": "Alkire and Foster developed the method behind the multidimensional index."
+    }
+   ]
+  }
+ ],
+ "image": {
+  "src": "img/rbi-food-inflation.jpg",
+  "alt": "A vegetable seller in an Indian market",
+  "author": "amanjeev",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Street_vegetable_vendor_in_India.jpg"
+ }
+}

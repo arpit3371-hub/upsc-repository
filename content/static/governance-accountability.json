@@ -67,7 +67,49 @@
     "**Good Governance Day** is kept on 25 December, the birthday of former Prime Minister Atal Bihari Vajpayee, since 2014. The week before it is used for camps on grievances and services. Such days are useful if they leave a changed procedure behind. A certificate given with a photograph in December and refused again in January does not improve governance.",
     "How can it be **measured**? One can count outputs, such as roads and pensions, or ask citizens about their experience. Both have limits. A department may produce good numbers by rejecting difficult cases. People's opinion may reflect a recent event. The best tests combine records, surveys and random visits. **Amartya Sen's** work suggests one more question. What are people actually able to do and to be? Governance has improved when a widow can receive her pension without asking an influential neighbour, when a girl can travel safely to school, and when a citizen can disagree with an office and still be treated with respect."
    ],
-   "src": "World Bank, Governance and Development (1992); UNESCAP, What is Good Governance?; Constitution of India; reference entries on Kautilya and Good Governance Day; reference entries on R.A.W. Rhodes and Jan Kooiman"
+   "src": "World Bank, Governance and Development (1992); UNESCAP, What is Good Governance?; Constitution of India; reference entries on Kautilya and Good Governance Day; reference entries on R.A.W. Rhodes and Jan Kooiman",
+   "dia": {
+    "type": "tree",
+    "title": "Eight features of good governance",
+    "items": [
+     {
+      "b": "Good governance",
+      "t": "How public power should work"
+     },
+     {
+      "b": "Participation",
+      "t": "People can influence decisions"
+     },
+     {
+      "b": "Rule of law",
+      "t": "The same known rules for all"
+     },
+     {
+      "b": "Transparency",
+      "t": "Rules and reasons can be seen"
+     },
+     {
+      "b": "Responsiveness",
+      "t": "An answer in fair time"
+     },
+     {
+      "b": "Consensus",
+      "t": "Different interests are heard"
+     },
+     {
+      "b": "Equity",
+      "t": "Nobody is left behind"
+     },
+     {
+      "b": "Effectiveness",
+      "t": "Results with careful use of money"
+     },
+     {
+      "b": "Accountability",
+      "t": "Explanation and consequence"
+     }
+    ]
+   }
   },
   {
    "h": "Transparency and accountability: the machinery of answerability",
@@ -84,7 +126,33 @@
     "Accountability must also leave room for **honest mistakes**. A flood officer who chooses one of two uncertain routes should not be treated like an officer who sells relief material. The proper question is whether the decision was reasonable, recorded and free from private interest at that time. Without this distinction accountability produces fear, and fear produces inaction. With too much protection, on the other hand, a dishonest person can hide behind the word policy.",
     "**Improvement** needs a few steps that support one another. Reasons should be given with each refusal. Records should be open by design, with personal details covered. Independent posts should be filled before they become empty. Audit findings should lead to a dated reply. A complaint should not be closed until the citizen has had a chance to say whether the problem remains. Portals can count complaints quickly, but the final test is at the counter. Is someone there who has the power to decide and the duty to explain?"
    ],
-   "src": "Constitution, Articles 75, 148 to 151 and 32; RTI Act, 2005; Lokpal and Lokayuktas Act, 2013; earlier checked notes on probity in this site"
+   "src": "Constitution, Articles 75, 148 to 151 and 32; RTI Act, 2005; Lokpal and Lokayuktas Act, 2013; earlier checked notes on probity in this site",
+   "dia": {
+    "type": "flow",
+    "title": "The chain of accountability",
+    "items": [
+     {
+      "b": "Information",
+      "t": "The facts are open"
+     },
+     {
+      "b": "Explanation",
+      "t": "The officer gives reasons"
+     },
+     {
+      "b": "Judgment",
+      "t": "Citizens, courts or auditors examine them"
+     },
+     {
+      "b": "Consequence",
+      "t": "A mistake is corrected or punished"
+     },
+     {
+      "b": "Learning",
+      "t": "The rule is improved"
+     }
+    ]
+   }
   },
   {
    "h": "E-governance: models, applications and achievements in India",
@@ -101,7 +169,29 @@
     "**Participation** forms another part. The MyGov platform collects ideas. Draft laws can be placed online for comments. Digital maps let residents mark a broken light or a blocked drain. These tools become democratic when government answers. A consultation is only a letter box if nobody explains which suggestion was accepted and why another was refused.",
     "**Local work** often teaches more than a national portal. Kudumbashree groups in Keralam, village entrepreneurs in service centres and helpful panchayat staff translate, fill in and encourage. **Technology does not replace this human layer. It makes a good human layer stronger and can make a bad one faster.** The first question should therefore not be which application to buy. It should be which journey the citizen must make, where that journey hurts, and which steps can disappear altogether."
    ],
-   "src": "PIB factsheet of 2026 on digital infrastructure; UN E-Government Survey 2026; NIC case study on Bhoomi; Press Information Bureau"
+   "src": "PIB factsheet of 2026 on digital infrastructure; UN E-Government Survey 2026; NIC case study on Bhoomi; Press Information Bureau",
+   "dia": {
+    "type": "flow",
+    "title": "Four stages of e-governance",
+    "items": [
+     {
+      "b": "Information",
+      "t": "Forms and facts on a website"
+     },
+     {
+      "b": "Interaction",
+      "t": "Questions, forms and appointments"
+     },
+     {
+      "b": "Transaction",
+      "t": "Payment and service are completed"
+     },
+     {
+      "b": "Transformation",
+      "t": "Offices change their procedure"
+     }
+    ]
+   }
   },
   {
    "h": "Limits and potential of e-governance: inclusion, rights and the road ahead",
@@ -119,7 +209,33 @@
     "A better path can be described in **principles**. Simplify before digitising. Ask for information only once. Offer a phone line, a paper form and a human counter beside the screen. Test every service with older, disabled and poor users. Publish rates of failure and not only totals of success. Give reasons and appeal for each refusal. Collect little data and protect it well. Use open standards and keep public knowledge inside the State. Train and respect the operator in the last village.",
     "Two **examples** show the difference. In the first an office scans all old forms and creates a colourful portal. The number of steps remains fourteen. In the second officers visit the applicant's home, remove nine steps, change the rule and then build a small application for the remaining five. Only the second is reform. **E-governance deserves its name when the governance has changed and not merely the letter before it.**"
    ],
-   "src": "Muralidharan, Niehaus and Sukhtankar (NBER paper 26744); AP report and NIC case study on Bhoomi; K.S. Puttaswamy (2017) and Pragya Prasun (2025) as reported; India AI Governance Guidelines, 2025; reference entry on Michael Lipsky"
+   "src": "Muralidharan, Niehaus and Sukhtankar (NBER paper 26744); AP report and NIC case study on Bhoomi; K.S. Puttaswamy (2017) and Pragya Prasun (2025) as reported; India AI Governance Guidelines, 2025; reference entry on Michael Lipsky",
+   "dia": {
+    "type": "compare",
+    "title": "Digitising a bad process or reforming it",
+    "items": [
+     {
+      "b": "Only digitising",
+      "t": "Real reform"
+     },
+     {
+      "b": "The old form is scanned",
+      "t": "Useless steps are removed"
+     },
+     {
+      "b": "Fourteen steps stay on a screen",
+      "t": "Five steps remain"
+     },
+     {
+      "b": "A failed check ends the service",
+      "t": "A human officer finds another way"
+     },
+     {
+      "b": "Success means downloads",
+      "t": "Success means a problem solved"
+     }
+    ]
+   }
   }
  ],
  "traps": [

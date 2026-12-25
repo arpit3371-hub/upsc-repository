@@ -1,0 +1,423 @@
+{
+ "id": "government-policies",
+ "topic": "b10",
+ "gs": "GS2",
+ "subject": "Governance",
+ "title": "Government policies, schemes and evaluation",
+ "summary": "How a policy is made, why welfare schemes succeed or fail and how to judge them, in full chapters.",
+ "intro": "A policy is a promise made with public money. This chapter follows it from the first idea to the last village and shows how to judge it fairly.",
+ "sections": [
+  {
+   "h": "Quick revision",
+   "paras": [],
+   "table": {
+    "head": [
+     "Idea",
+     "Main point",
+     "Example or date"
+    ],
+    "rows": [
+     [
+      "Agenda",
+      "A problem receives attention",
+      "Bhopal gas leak, 1984"
+     ],
+     [
+      "Rational model",
+      "Compare all options",
+      "Harold Lasswell, stages of policy"
+     ],
+     [
+      "Incremental model",
+      "Small steps from what exists",
+      "Charles Lindblom"
+     ],
+     [
+      "Inclusion error",
+      "Benefit goes to a person who does not need it",
+      "False beneficiary"
+     ],
+     [
+      "Exclusion error",
+      "A person in need is refused",
+      "Name missing from list"
+     ],
+     [
+      "Outcome",
+      "Real change in life",
+      "Child reads with understanding"
+     ]
+    ]
+   }
+  }
+ ],
+ "concepts": [
+  {
+   "h": "How a public policy is made in India",
+   "q": "Describe the stages of the policy process. Where does it usually go wrong?",
+   "paras": [
+    "A **public policy** is a settled course of action chosen by a government to deal with a problem. It may appear as an Act, a rule, a budget line, a scheme or simply a decision to do nothing. **Thomas Dye** put the matter in one sentence: public policy is whatever governments choose to do or not to do. The second half of the sentence is important. When a State does not regulate private tuition or does not count its migrant workers, that silence has effects, and somebody pays for them.",
+    "Students of policy divide the work into **stages**. A problem first enters the public agenda. Options are then prepared, one of them is adopted, officers put it into practice, and at the end somebody asks whether it worked. **Harold Lasswell** gave an early version of this scheme in the 1950s. Real life is less tidy. A scheme may be announced before the problem has been studied, or an evaluation may arrive when the next scheme has already begun. The stages are useful because they tell us which step was skipped.",
+    "How does a problem reach the **agenda**? Sometimes numbers do it, as when a survey shows that children in Class V cannot read. Sometimes a disaster does it. The Bhopal gas leak of 1984 led to the Environment (Protection) Act of 1986. Sometimes a movement does it, as the Right to Information campaign did in Rajasthan. Courts have also placed subjects on the table. The Vishaka judgment of 1997 filled a gap on sexual harassment at work sixteen years before Parliament passed its Act. Groups without voice, such as persons with mental illness, may wait for decades.",
+    "The **choice of an option** can be explained in two ways. In the rational picture, officials list all alternatives, compare costs and benefits and select the best. **Charles Lindblom** thought this impossible in practice. He described policy as the science of muddling through, in which governments make small changes to what already exists because knowledge is limited and interests must agree. India shows both patterns. The Goods and Services Tax was a large redesign prepared over many years, while the public distribution system has changed step by step since the 1960s.",
+    "In the Union government a proposal normally begins in a **ministry**. Other ministries are consulted, the finance side examines the cost, and a note goes to the Cabinet or one of its committees. NITI Aayog may give advice and evidence. A Bill then goes to Parliament and perhaps to a committee. The **Pre-Legislative Consultation Policy** of 2014 asks departments to place draft laws before the public for at least thirty days. It is only a guideline. One study found that most Bills introduced since then had come without such consultation, and the government has told Parliament that it does not plan to make the step compulsory.",
+    "**Federalism** complicates the picture in a healthy way. Police, public health, agriculture and local government are mainly State subjects. The Union influences them through money, model laws and conditions attached to **centrally sponsored schemes**. A single national design brings scale and equal standards. It can also force a hill State and a delta State to build the same thing. The better schemes fix the goal nationally and leave the method open. Many good ideas travelled the other way. Tamil Nadu's school meals and Maharashtra's employment guarantee came first in the States and later became national.",
+    "The last stage, **evaluation**, is the weakest. An output is a toilet built. An outcome is less illness. Reports usually count the first because it is easy to photograph. The Union government now publishes output and outcome targets with the budget, and NITI Aayog has a Development Monitoring and Evaluation Office. But evaluation needs independence, open data and the courage to close a scheme that has failed. A government that punishes bad news will soon receive only good news.",
+    "Where, then, does policy **go wrong**? First, in the definition of the problem. If malnutrition is seen only as a lack of grain, the answer will be more wheat, although the child may need clean water and eggs. Second, in design, when a poor widow must produce seven documents to prove that she is poor. Third, in capacity, when one supervisor is given sixty villages. Fourth, in learning. The simplest cure for all four is to speak with the people affected before the decision and to return to them after it."
+   ],
+   "src": "Constitution of India, Articles 38, 39 and 73; Pre-Legislative Consultation Policy, 2014; reference entries on Lasswell, Dror and Lindblom",
+   "dia": {
+    "type": "cycle",
+    "title": "The policy cycle",
+    "items": [
+     {
+      "b": "Problem",
+      "t": "A need reaches the public agenda"
+     },
+     {
+      "b": "Options",
+      "t": "Ministries, experts and citizens compare choices"
+     },
+     {
+      "b": "Decision",
+      "t": "Cabinet, Parliament or a State government adopts one"
+     },
+     {
+      "b": "Action",
+      "t": "Officers and local bodies carry it out"
+     },
+     {
+      "b": "Evaluation",
+      "t": "Results are studied and the policy is corrected"
+     }
+    ]
+   }
+  },
+  {
+   "h": "Welfare schemes: design, targeting and delivery",
+   "q": "Why do well-meant schemes fail to reach people? Compare universal and targeted approaches.",
+   "paras": [
+    "The Constitution gives the Indian State a wide duty of **welfare**. Article 38 asks it to reduce inequalities. Article 39 speaks of livelihood and health, Article 41 of public assistance in old age, sickness and unemployment, and Article 47 of nutrition. For a long time these goals were pursued through discretionary schemes. After 2000 a second model grew beside the first, the **rights-based law**. Information, work, education, forests and food became entitlements that a citizen could claim.",
+    "The difference between a scheme and a **right** is more than a matter of words. A scheme can be reduced when money is short. A right requires a reason, a responsible officer and a remedy. Yet a right on paper does not walk to the village by itself. Employment shows this clearly. The law of 2005 promised 100 days of work to each rural household. It was replaced from 1 July 2026 by the **VB-G RAM G Act**, which raises the promise to 125 days. In both laws the central question remains the same. Is work opened when people ask for it, and are wages paid on time?",
+    "The oldest dispute in welfare concerns **targeting**. A targeted scheme tries to reach only the poor. It looks economical, but the line must be drawn by somebody. Two errors follow. An **inclusion error** gives the benefit to a person who does not need it. An **exclusion error** refuses one who does. Governments fear the first because it wastes money and makes headlines. The second is more cruel and makes less noise. A family that has been wrongly struck from a list rarely owns a newspaper.",
+    "A **universal** scheme gives the same thing to everybody in a category, such as every child in a government school. It avoids the humiliating test of poverty, and middle-class families have a reason to demand quality. **Amartya Sen** has pointed out that benefits meant only for the poor often become poor benefits. The cost is higher. A middle path is self-selection. Rich people do not queue for coarse grain or for manual work, so the design itself directs the benefit. Another is to exclude a small, clearly visible group and to include all others, as the food security law tries to do.",
+    "**Cash or kind** is a second dispute. Cash is quick, leaves choice to the family and avoids storage losses. It works when a bank and a market are near. Food is safer when prices rise or when the money may be taken by the strongest person at home. **Jean Dreze** and other economists have shown how the public distribution system improved in States such as Chhattisgarh through simple steps: larger coverage, lower prices, shops run by public bodies and visible delivery dates. The debate should therefore be settled by place and need, and not by fashion.",
+    "Even a good design may fail in the **last mile**. **Lant Pritchett** called India a flailing State. The head, he said, is no longer reliably connected through nerves and sinews to its limbs. National institutions make sophisticated plans, while the school or clinic has an absent worker and an empty shelf. The person at the end of the chain carries registers for many departments. An anganwadi worker weighs children, cooks, teaches, surveys and fills in an application. When everything is urgent, the child in front of her receives the least time.",
+    "**Leakage** has declined where money moves directly to accounts and where records are open. The change brought its own problems. A bank account can become inactive, a name can be spelled in two ways, and a payment can go to an account nobody recognises. The measure of success should therefore include failed payments and the days taken to correct them. **Social audit**, first made compulsory by the employment law of 2005, remains the best human check, because the worker compares the public record with memory.",
+    "Good delivery rests on a few **habits**. Enrol people automatically when a birth, a death or a disability is recorded. Keep forms to one page. Let the same worker help with several schemes. Give a district some free money to repair small failures. Publish how many were refused and why. Finally, protect the dignity of the claimant. A benefit given with insult is only half a benefit, and many of the poorest will not come to ask for the other half."
+   ],
+   "src": "NFSA, 2013; VB-G RAM G Act, 2025 as reported by PIB; reference entries on Jean Dreze, Amartya Sen and Lant Pritchett",
+   "dia": {
+    "type": "compare",
+    "title": "Two ways of giving welfare",
+    "items": [
+     {
+      "b": "Targeted",
+      "t": "Universal"
+     },
+     {
+      "b": "Reaches a selected group",
+      "t": "Reaches everyone in a category"
+     },
+     {
+      "b": "Costs less per scheme",
+      "t": "Costs more but is simpler"
+     },
+     {
+      "b": "Risk: a poor family is left out",
+      "t": "Risk: money also goes to the better-off"
+     },
+     {
+      "b": "Example: Antyodaya ration card",
+      "t": "Example: school meal in government schools"
+     }
+    ]
+   }
+  },
+  {
+   "h": "Reading and judging a policy: a method for the examination",
+   "q": "How should a government intervention be evaluated? Illustrate with Indian examples.",
+   "paras": [
+    "Questions on this part of the syllabus often name a scheme and ask for a critical view. A list of its features earns few marks. A better answer follows a **line of inquiry**. What problem did the government see? What did it assume about the cause? Which tool did it choose? Who received the benefit and who did not? What changed that would not have changed anyway? Which side effects appeared? Each question can be answered in one or two sentences with a fact.",
+    "Take the **tools** first. A government can order, as in a ban on child labour. It can tax or subsidise, as with tobacco or fertiliser. It can provide a service itself, as in a public hospital. It can inform, as in a campaign against tuberculosis. It can also build an institution and step back. Each tool needs different abilities. A ban without inspectors is a wish. A subsidy without an end date becomes a claim. A campaign cannot replace a missing road.",
+    "The second test is the difference between **input, output and outcome**. School enrolment, toilets, teachers and tablets are inputs or outputs. Learning is the outcome. In 2025-26 the dropout rate at the secondary stage fell to 7 per cent according to UDISE+. This is real progress. The rural survey ASER found in 2024 that only about 49 per cent of children in Class V could read a text of Class II level. Both facts are true. A fair judgment needs the two together.",
+    "The third test is **cause**. A district may improve because of a scheme, because of good rain or because a factory opened. Researchers therefore compare similar places with and without the programme. The work of **Abhijit Banerjee, Esther Duflo** and their colleagues with the organisation Pratham is well known. Grouping children by what they could read, and not by age, produced gains in several States. In two States the method did not take root when it was simply handed to teachers. The lesson is precise. The idea worked, but the way of introducing it mattered as much as the idea.",
+    "The fourth test is **distribution**. An average can improve while a group falls behind. Tribal blocks, women, persons with disabilities, migrants and small towns should be examined separately. Health spending gives an example. The share paid directly by households fell from 64.2 per cent in 2013-14 to 42.7 per cent in 2023-24. That is a large change. For a family without savings, however, a payment for one operation can still mean debt, and an average share does not describe that evening at the hospital counter.",
+    "The fifth test is **sustainability**, in money, institutions and nature. Free power for pumps helped farmers and emptied aquifers. A hospital can be built from a grant, but salaries must be paid each month for thirty years. A scheme that depends on one energetic collector will leave with the collector. Ask whether there is a law, a regular budget, a trained cadre and a local body that will own the result.",
+    "The sixth test is **legitimacy**. Were the people consulted? Can they appeal? Does the intervention respect privacy, federalism and dignity? The farm laws of 2020 were defended by some economists and opposed by many farmers. They were repealed in 2021. Whatever view one holds of their content, the episode showed that a policy also needs trust. Consultation may look slow before a decision. It is much faster than withdrawing a decision after a year of protest.",
+    "A **balanced conclusion** does not hide behind the phrase that implementation is poor. It says which part failed and who can correct it. If the target list is old, update it through the gram sabha. If workers are missing, fill posts before buying machines. If States differ, link money with improvement and not with rank alone. If the evidence is thin, begin with a pilot, publish the result and extend it only if it works. A policy is not a monument. It is a guess about society, made with public money, and an honest government checks its guesses."
+   ],
+   "src": "UDISE+ 2025-26; NFHS-6 fact sheet; National Health Accounts 2023-24; NBER paper 22746 on Teaching at the Right Level",
+   "dia": {
+    "type": "flow",
+    "title": "From money to a changed life",
+    "items": [
+     {
+      "b": "Input",
+      "t": "Money, staff and rules"
+     },
+     {
+      "b": "Activity",
+      "t": "Training, building and visits"
+     },
+     {
+      "b": "Output",
+      "t": "A school opened or a teacher appointed"
+     },
+     {
+      "b": "Outcome",
+      "t": "Children read with understanding"
+     },
+     {
+      "b": "Impact",
+      "t": "A better job, health and voice"
+     }
+    ]
+   }
+  }
+ ],
+ "traps": [
+  "The Pre-Legislative Consultation Policy of 2014 is a guideline and not a law.",
+  "MGNREGA is no longer in force. The VB-G RAM G Act replaced it from 1 July 2026.",
+  "Output and outcome are different. A school is an output, learning is an outcome.",
+  "Directive Principles guide policy but cannot be enforced directly by a court."
+ ],
+ "q": {
+  "text": "Good policies fail when the State counts outputs and forgets people. Discuss with examples.",
+  "marks": 15,
+  "frame": [
+   "Introduction: policy as a chain.",
+   "Weak links: design, exclusion, capacity, evaluation.",
+   "Examples: learning, nutrition, rural employment.",
+   "Reform: consultation, pilot, social audit, outcome data.",
+   "Conclusion: listen before and measure after."
+  ]
+ },
+ "sources": [
+  {
+   "t": "NBER working paper 22746 on Teaching at the Right Level",
+   "u": "https://www.nber.org/papers/w22746"
+  },
+  {
+   "t": "Lant Pritchett, Is India a Flailing State?",
+   "u": "https://bsc.hks.harvard.edu/publications/is-india-a-flailing-state-detours-on-the-four-lane-highway-to-modernization"
+  },
+  {
+   "t": "LiveLaw on the Pre-Legislative Consultation Policy",
+   "u": "https://www.livelaw.in/lawschool/articles/participation-accountability-india-prelegislative-consultation-policy-limits-539054"
+  },
+  {
+   "t": "PIB on UDISE+ 2025-26",
+   "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2300408"
+  }
+ ],
+ "updated": "2026-12-25",
+ "qa": [
+  {
+   "q": "(a) Why do welfare schemes with good aims often give weak results? (b) How can policy design and evaluation be improved?",
+   "marks": 15,
+   "words": 250,
+   "intro": "A policy is a chain from a problem to a changed life. One weak link in design, staff or learning can break the whole chain.",
+   "parts": [
+    {
+     "h": "(a) Why results are weak",
+     "points": [
+      {
+       "b": "Wrong diagnosis",
+       "t": "Malnutrition is treated as a lack of grain only, while clean water and diet are ignored."
+      },
+      {
+       "b": "Exclusion error",
+       "t": "A poor family is left out because one paper or fingerprint does not match."
+      },
+      {
+       "b": "One design for all",
+       "t": "A hill State and a delta State receive the same model."
+      },
+      {
+       "b": "Few field workers",
+       "t": "Pritchett's flailing State has a strong head and weak limbs."
+      },
+      {
+       "b": "Heavy paperwork",
+       "t": "An anganwadi worker spends care time on registers."
+      },
+      {
+       "b": "Late money",
+       "t": "Funds that come in March produce purchases and not service."
+      },
+      {
+       "b": "Output counted",
+       "t": "Buildings are reported, but learning or health is not."
+      },
+      {
+       "b": "Weak consultation",
+       "t": "Draft laws often miss the 30-day step of the 2014 policy."
+      },
+      {
+       "b": "Poor remedy",
+       "t": "The person who is refused rarely receives a reason."
+      }
+     ]
+    },
+    {
+     "h": "(b) Better design and evaluation",
+     "points": [
+      {
+       "b": "Begin with people",
+       "t": "Hold hearings with users before the scheme is fixed."
+      },
+      {
+       "b": "Test first",
+       "t": "Run a small pilot and publish failure as well as success."
+      },
+      {
+       "b": "Automatic entry",
+       "t": "Use birth, death and disability records to enrol people."
+      },
+      {
+       "b": "Flexible method",
+       "t": "Fix the national goal and let States choose the way."
+      },
+      {
+       "b": "Strong last mile",
+       "t": "Fill field posts before buying new software."
+      },
+      {
+       "b": "Outcome data",
+       "t": "Measure reading, health and income by social group."
+      },
+      {
+       "b": "Outside study",
+       "t": "Let independent teams compare places with and without the scheme."
+      },
+      {
+       "b": "Social audit",
+       "t": "Read records aloud in the gram sabha."
+      },
+      {
+       "b": "End date",
+       "t": "Review each scheme and close or merge those that do not work."
+      }
+     ]
+    }
+   ],
+   "close": "A good policy is an honest guess about society. It improves when government listens before acting and measures after acting.",
+   "plus": [
+    {
+     "b": "Evidence",
+     "t": "Teaching at the Right Level improved reading in several States, but training alone without a changed timetable did not."
+    },
+    {
+     "b": "Scholar",
+     "t": "Charles Lindblom described policy making as muddling through, with small changes over time."
+    },
+    {
+     "b": "Data",
+     "t": "Secondary dropout fell to 7% in 2025-26, but only 48.8% of rural children in Class V could read a Class II text in ASER 2024."
+    },
+    {
+     "b": "Constitution",
+     "t": "Articles 38, 39, 41 and 47 give the main direction for welfare."
+    }
+   ]
+  },
+  {
+   "q": "(a) Compare universal and targeted welfare. (b) When is cash better than food or services?",
+   "marks": 10,
+   "words": 150,
+   "intro": "Welfare must answer two questions. Who should receive help, and in which form?",
+   "parts": [
+    {
+     "h": "(a) Universal and targeted welfare",
+     "points": [
+      {
+       "b": "Coverage",
+       "t": "Universal schemes include all in a group, while targeted ones select the poor."
+      },
+      {
+       "b": "Cost",
+       "t": "Targeting needs less benefit money but more checking."
+      },
+      {
+       "b": "Exclusion",
+       "t": "Universal schemes leave out fewer genuine persons."
+      },
+      {
+       "b": "Leakage",
+       "t": "Targeted schemes limit benefits for the better-off."
+      },
+      {
+       "b": "Dignity",
+       "t": "Nobody has to prove poverty in a universal scheme."
+      },
+      {
+       "b": "Quality",
+       "t": "Middle-class users can demand a better service."
+      },
+      {
+       "b": "Middle way",
+       "t": "Exclude a small rich group and include all others."
+      }
+     ]
+    },
+    {
+     "h": "(b) When cash is suitable",
+     "points": [
+      {
+       "b": "Near market",
+       "t": "Families can buy food without long travel."
+      },
+      {
+       "b": "Working bank",
+       "t": "Money can be collected safely and quickly."
+      },
+      {
+       "b": "Stable prices",
+       "t": "Inflation does not eat the benefit."
+      },
+      {
+       "b": "Different needs",
+       "t": "A family can choose medicine or school shoes."
+      },
+      {
+       "b": "Disaster relief",
+       "t": "Money can move faster than goods if shops are open."
+      },
+      {
+       "b": "Woman's account",
+       "t": "She can control the use of the money."
+      },
+      {
+       "b": "Not everywhere",
+       "t": "Remote tribal areas may still need grain and services."
+      }
+     ]
+    }
+   ],
+   "close": "The choice should follow place and need. Cash can support a good school or clinic but cannot replace it.",
+   "plus": [
+    {
+     "b": "Law",
+     "t": "The National Food Security Act covers up to 75% of rural and 50% of urban people."
+    },
+    {
+     "b": "Scholar",
+     "t": "Amartya Sen warned that benefits meant only for the poor often become poor benefits."
+    },
+    {
+     "b": "Example",
+     "t": "Chhattisgarh improved its ration system through wide coverage and public shops."
+    }
+   ]
+  }
+ ],
+ "image": {
+  "src": "img/delimitation-107.jpg",
+  "alt": "The new Parliament building in New Delhi",
+  "author": "Ministry of Parliamentary Affairs",
+  "licence": "GODL-India",
+  "licenceUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Glimpse_of_the_new_Parliament_Building%2C_in_New_Delhi.jpg"
+ }
+}

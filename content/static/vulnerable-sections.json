@@ -1,0 +1,417 @@
+{
+ "id": "vulnerable-sections",
+ "topic": "b12",
+ "gs": "GS2",
+ "subject": "Social Justice",
+ "title": "Vulnerable sections: rights, laws and welfare schemes",
+ "summary": "Constitutional protection, laws, schemes and reform for weaker groups, in full chapters.",
+ "intro": "A danger does not strike everyone equally. This chapter studies who is vulnerable, which protection exists and why it often arrives late.",
+ "sections": [
+  {
+   "h": "Quick revision",
+   "paras": [],
+   "table": {
+    "head": [
+     "Idea",
+     "Main point",
+     "Example or date"
+    ],
+    "rows": [
+     [
+      "Scheduled Castes",
+      "Articles 17, 338, 341; Act of 1989",
+      "16.6% in 2011"
+     ],
+     [
+      "Scheduled Tribes",
+      "Articles 338A, 342; PESA; Forest Rights Act",
+      "8.6% in 2011"
+     ],
+     [
+      "Persons with disabilities",
+      "Act of 2016",
+      "21 conditions, 4% of posts"
+     ],
+     [
+      "Older persons",
+      "Act of 2007",
+      "Support from children"
+     ],
+     [
+      "Transgender persons",
+      "NALSA, 2014; Acts of 2019 and 2026",
+      "2026 changes under challenge"
+     ],
+     [
+      "Children",
+      "Juvenile Justice Act, 2015; POCSO, 2012",
+      "Child-friendly process"
+     ]
+    ]
+   }
+  }
+ ],
+ "concepts": [
+  {
+   "h": "Vulnerability and the constitutional promise of protection",
+   "q": "Who are the vulnerable sections and what does the Constitution promise them?",
+   "paras": [
+    "A flood reaches every house in a village, but it does not harm every house equally. The landlord's grain is on the first floor. The widow's hut stands near the drain. **Vulnerability** is this unequal exposure to harm, together with an unequal power to recover from it. It is not a personal weakness. It is made by caste, gender, age, disability, poverty, occupation and place. Several of these often meet in one person. A disabled Dalit girl does not suffer three separate problems, but one life in which each closes the door that another had left half open.",
+    "The Constitution answers with **three kinds of provision**. The first forbids harm. Article 15 bans discrimination, Article 17 abolishes untouchability, Article 23 forbids trafficking and forced labour, and Article 24 protects children from work in factories, mines and hazardous employment. The second permits special help. Articles 15(3), 15(4) and 16(4) allow special measures for women, children and backward classes. The third directs policy. **Article 46** asks the State to promote with special care the educational and economic interests of the weaker sections, in particular the Scheduled Castes and Scheduled Tribes, and to protect them from social injustice.",
+    "Political **representation** is part of the same design. Seats are reserved for Scheduled Castes and Scheduled Tribes in the Lok Sabha and the Assemblies under Articles 330 and 332. Articles 243D and 243T reserve seats in panchayats and municipalities, with at least one-third for women. The idea is that people who were always spoken about should also speak. The result varies. Some women heads have changed their villages, while others have had to fight husbands or officials who wished to use their seal.",
+    "**Commissions** keep watch. The National Commission for Scheduled Castes stands in Article 338, that for Scheduled Tribes in Article 338A and that for Backward Classes in Article 338B. They inquire into complaints, advise on planning and report to the President. Statutory bodies exist for women, children and minorities. They have the powers of a civil court in an inquiry, but their advice is not binding. Vacant posts, late reports and the choice of loyal members reduce their weight.",
+    "The meaning of **equality** has grown in the courts. In N.M. Thomas (1976) the Supreme Court saw reservation as an expression of equality and not as an exception to it. In **State of Punjab v. Davinder Singh**, decided on 1 August 2024 by six votes to one, seven judges held that States may sub-classify Scheduled Castes to give more help to the weaker among them. They must rely on evidence. Several judges also spoke of a creamy layer among the Scheduled Castes and Tribes, but this was not the question that had to be decided. In April 2025 Telangana divided its Scheduled Castes into three groups.",
+    "Why did the question arise? Because a category made for justice can hide **inequality within** itself. If a few communities receive most posts, the others remain outside while the statistics look good. The opposite danger is also real. Division can weaken a common political struggle, and a government may use it for electoral gain. The test is honest data. Who has received teachers' posts, land, scholarships and hostel places in the last thirty years? Without this knowledge, both sides argue in the dark.",
+    "Three **approaches** to help should be distinguished. Charity gives relief and expects gratitude. Welfare gives a benefit under a scheme. A **rights approach** sees a person who can claim, complain and take part. B.R. Ambedkar's order to educate, agitate and organise belongs to the third. **Nancy Fraser** adds that justice needs redistribution, recognition and representation. A house site answers the first need, an end to insult the second, and a seat at the decision table the third. A policy which offers only one of them will often fail in that one as well."
+   ],
+   "src": "Constitution, Articles 14 to 17, 23, 24, 38, 39, 46, 243D, 330, 332, 338, 338A and 338B; State of Punjab v. Davinder Singh (2024)",
+   "dia": {
+    "type": "tree",
+    "title": "Three kinds of constitutional protection",
+    "items": [
+     {
+      "b": "Equality in fact",
+      "t": "Protection that recognises unequal starting points"
+     },
+     {
+      "b": "No harm",
+      "t": "Articles 15, 17, 23 and 24"
+     },
+     {
+      "b": "Special help",
+      "t": "Articles 15(3), 15(4) and 16(4)"
+     },
+     {
+      "b": "Duty and voice",
+      "t": "Article 46, reserved seats and commissions"
+     }
+    ]
+   }
+  },
+  {
+   "h": "Groups, laws and schemes: a closer look",
+   "q": "Examine the legal protection of Scheduled Castes and Tribes, persons with disabilities, the elderly, transgender persons and children.",
+   "paras": [
+    "**Scheduled Castes** were 16.6 per cent of the population in the Census of 2011. Exclusion now often takes quieter forms, such as a separate glass, a rented room refused or a promotion delayed. Violence has not disappeared. The **Prevention of Atrocities Act, 1989** punishes special offences, provides for relief and requires special courts. An amendment of 2018 removed the need for a preliminary inquiry before registering a case, and the Supreme Court upheld it in Prathvi Raj Chauhan (2020). The Act of 2013 prohibits manual scavenging. Yet men still die in sewers, which shows how far a machine and a contract can lag behind a law.",
+    "**Scheduled Tribes**, 8.6 per cent in 2011, live largely on land rich in forest and minerals. Their first need is security in that land. The Fifth and Sixth Schedules, PESA and the Forest Rights Act of 2006 recognise this. Displacement, debt, distance from hospitals and schooling in an unknown language remain the main injuries. PM-JANMAN was started in 2023 for 75 particularly vulnerable tribal groups. For these small communities ordinary scheme norms, such as a minimum number of children for a school, mean that the service never comes.",
+    "For **persons with disabilities** the Act of 2016 marked a change from a medical to a social view. A staircase disables a wheelchair user more than the body does. The Act recognises 21 conditions, reserves four per cent of posts in government establishments and five per cent of seats in higher education, and asks for accessible places. In **Rajive Raturi (2024)** the Supreme Court found that the accessibility rule only recommended what the law had made compulsory, and ordered binding standards. In **Pragya Prasun (2025)** it linked digital access with Article 21. Work, transport and a respectful manner are still missing for many.",
+    "The **elderly** become more numerous as families become smaller. The Census of 2011 counted about 10.4 crore persons above sixty. Many are women who outlive their husbands and own little. The Maintenance and Welfare of Parents and Senior Citizens Act of 2007 lets parents claim support before a tribunal. It helps in open neglect, though many parents will not complain against a child. Pensions under the National Social Assistance Programme are small and the central share has remained unchanged for years. The new task is long-term care, with trained helpers and support for families.",
+    "**Transgender persons** received constitutional recognition in **NALSA (2014)**, where the Supreme Court accepted self-identified gender. The Act of 2019 gave protection against discrimination. An amendment enacted in March 2026 narrowed the definition and requires a medical examination for recognition. It has been challenged in the Supreme Court. Identity cards already issued remain valid according to a statement made for the government. Whatever the final judgment, the daily needs are clear: safety at school, work beyond begging, a doctor who listens and a police station that writes down a complaint.",
+    "**Children** depend on others for each right they possess. The Juvenile Justice Act of 2015, the POCSO Act of 2012 and the law against child labour form a net of protection. The NCRB counted over 67,000 cases under POCSO in 2023. A rising number may mean more crime, more courage to report, or both. Trials must be quick and gentle, since a child who repeats the story in five rooms is hurt again. Prevention begins with a trusted adult at school and with work and food for the parents.",
+    "Several groups have **no clear box** in our statistics. Migrant workers lose benefits when they cross a border between States. One Nation One Ration Card has reduced this loss for food. Denotified and nomadic communities, once called criminal tribes by a colonial law, often lack documents. Widows, prisoners, domestic workers, persons with leprosy and persons living with HIV meet stigma as well as poverty. A good district plan begins by listing those who do not appear in any list."
+   ],
+   "src": "SC and ST (Prevention of Atrocities) Act, 1989; RPwD Act, 2016; Rajive Raturi (2024); Pragya Prasun (2025); Transgender Persons Amendment Act, 2026 as reported; NCRB, Crime in India 2023",
+   "dia": {
+    "type": "flow",
+    "title": "From abuse to justice",
+    "items": [
+     {
+      "b": "Complaint",
+      "t": "Police must record the crime"
+     },
+     {
+      "b": "Relief",
+      "t": "Safety, treatment and money arrive in time"
+     },
+     {
+      "b": "Investigation",
+      "t": "A trained officer collects evidence"
+     },
+     {
+      "b": "Special court",
+      "t": "A quick trial with protected witnesses"
+     },
+     {
+      "b": "Recovery",
+      "t": "Land, work and dignity are restored"
+     }
+    ]
+   }
+  },
+  {
+   "h": "How well do the schemes work? Performance and reform",
+   "q": "Assess the performance of welfare schemes for vulnerable sections and suggest reforms.",
+   "paras": [
+    "Judged by law, India protects its weaker citizens better than many richer countries. Judged by the evening news, it often fails them. Both statements are true, and the task is to explain the **distance** between them. Public education, reservation, land reform, food security and local representation have produced teachers, officers, nurses and elected leaders from homes where nobody could read two generations ago. This achievement should not be treated as small. It also makes the remaining exclusion less excusable.",
+    "The first gap is **knowledge and paper**. A disabled person needs a certificate, a widow a death certificate and a tribal family a caste certificate. Each paper requires travel and a day's wage. Those with the weakest position face the longest list. Officials fear fraud, so honesty is examined again and again. A single social register updated by local bodies, with strong protection of privacy, could reverse the burden. The State should search for the citizen, since it already knows her birth, school and address.",
+    "The second gap is **money**. Funds are set apart under the plans for Scheduled Castes and Scheduled Tribes in proportion to population. In practice, general expenses are sometimes counted in these plans, and part of the money remains unspent. Scholarships arrive after the examination. A hostel has a building but no warden or safe toilet. Money should therefore be followed to the person. Karnataka and Telangana have passed State laws on such special plans. Their experience could guide a national rule.",
+    "The third gap is **justice after violence**. Many cases of atrocity end in acquittal after long delay. Witnesses depend on the landowner for work. A complaint may bring a boycott of the whole street. Crimes against Scheduled Tribes rose sharply in the national figures for 2023, largely because of the violence in Manipur. Special courts, trained prosecutors, relief paid on time and protection of witnesses matter more than a higher punishment on paper. The certainty of a trial frightens an offender more than the length of a sentence.",
+    "The fourth gap is **attitude**. An official may follow the rule and still humiliate. A teacher may place a child at the back. A company may praise diversity and have no ramp. Such conduct leaves no clear evidence. It changes through daily contact, training led by members of the group concerned, and leaders who correct it at once. Schools are especially important. Children who eat together before they have learned to separate themselves may later find separation strange.",
+    "**Good examples** exist. Kudumbashree reached very poor families through neighbours. Keralam's programme against extreme poverty prepared a separate plan for each household. Odisha's Mission Shakti connected women's groups with public work. The Accessible India Campaign made public buildings and stations a subject of audit. In several States barefoot lawyers and forest rights committees helped families to obtain titles. What unites these cases is not the size of the budget. Somebody known to the family visited more than once.",
+    "**Reform** should follow the life of a person. In early childhood it means food and stimulation. At school it means a safe hostel, a teacher from the community and scholarships before the year begins. In youth it means skills, credit and fair recruitment. In adult life it means land, wages and safety. In old age it means a pension linked to prices. Across all stages three rules apply. Collect separate data for the smallest groups. Involve them in design. Give a remedy when a promise is broken.",
+    "The final measure is **independence**. A scheme that keeps a person for ever before the same counter has relieved suffering but has not ended vulnerability. When a former bonded labourer becomes a member of the panchayat, or when a blind student enters an examination hall without asking a favour, society has gained more than one success story. **Special protection is then no longer a gift from the strong to the weak. It is the price which an unequal society pays for calling itself a republic.**"
+   ],
+   "src": "NCRB, Crime in India 2023; ThePrint report on Rajive Raturi compliance; earlier checked notes on this site",
+   "dia": {
+    "type": "cycle",
+    "title": "Support through the stages of life",
+    "items": [
+     {
+      "b": "Early years",
+      "t": "Food, health and stimulation"
+     },
+     {
+      "b": "School",
+      "t": "Hostel, language support and scholarship"
+     },
+     {
+      "b": "Youth",
+      "t": "Skills, credit and fair recruitment"
+     },
+     {
+      "b": "Adult life",
+      "t": "Land, wages and safety"
+     },
+     {
+      "b": "Old age",
+      "t": "Pension and care"
+     }
+    ]
+   }
+  }
+ ],
+ "traps": [
+  "Only Parliament can include or exclude a caste from the list under Article 341.",
+  "The 2024 judgment permits sub-classification but does not order it.",
+  "Views of judges on a creamy layer for SCs and STs were not the main question decided.",
+  "Article 17 can be used against private persons too."
+ ],
+ "q": {
+  "text": "Vulnerability is made by society and not by the person. Discuss with reference to welfare policy.",
+  "marks": 15,
+  "frame": [
+   "Introduction: unequal harm.",
+   "Social causes: caste, gender, disability and poverty.",
+   "Protection: Constitution, laws and schemes.",
+   "Gaps: paper, money, justice and attitude.",
+   "Conclusion: independence as the final test."
+  ]
+ },
+ "sources": [
+  {
+   "t": "Supreme Court Observer on Davinder Singh",
+   "u": "https://www.scobserver.in/cases/punjab-davinder-singh-validity-of-sub-classification-within-reserved-categories-case-background/"
+  },
+  {
+   "t": "Supreme Court judgment in Rajive Raturi, 2024",
+   "u": "https://api.sci.gov.in/supremecourt/2005/9321/9321_2005_1_1503_56986_Judgement_08-Nov-2024.pdf"
+  },
+  {
+   "t": "LiveLaw on the challenge to the Transgender Persons Amendment Act, 2026",
+   "u": "https://www.livelaw.in/top-stories/supreme-court-transgender-persons-amendment-act-validity-challenge-562594"
+  },
+  {
+   "t": "NCRB, Crime in India 2023",
+   "u": "https://www.ncrb.mha.gov.in/uploads/files/2CrimeinIndia2023PartII.pdf"
+  }
+ ],
+ "updated": "2026-12-25",
+ "qa": [
+  {
+   "q": "(a) Discuss the constitutional and legal protection of vulnerable sections. (b) Why do schemes fail to reach many of them and what should be done?",
+   "marks": 15,
+   "words": 250,
+   "intro": "Vulnerability means greater danger and less power to recover. It often comes from caste, gender, disability, age and poverty together.",
+   "parts": [
+    {
+     "h": "(a) Protection",
+     "points": [
+      {
+       "b": "Equality",
+       "t": "Article 15 forbids discrimination and allows special measures."
+      },
+      {
+       "b": "Untouchability",
+       "t": "Article 17 abolishes it in every form."
+      },
+      {
+       "b": "Exploitation",
+       "t": "Articles 23 and 24 protect against forced labour and dangerous child work."
+      },
+      {
+       "b": "Duty of State",
+       "t": "Article 46 speaks of special care for weaker sections."
+      },
+      {
+       "b": "Representation",
+       "t": "Seats are reserved in legislatures and local bodies."
+      },
+      {
+       "b": "Atrocity law",
+       "t": "The Act of 1989 provides special offences, courts and relief."
+      },
+      {
+       "b": "Disability law",
+       "t": "The Act of 2016 recognises 21 conditions and reserves 4% of government posts."
+      },
+      {
+       "b": "Older persons",
+       "t": "The Act of 2007 lets parents claim support."
+      },
+      {
+       "b": "Commissions",
+       "t": "Articles 338, 338A and 338B create bodies that watch and advise."
+      }
+     ]
+    },
+    {
+     "h": "(b) Gaps and measures",
+     "points": [
+      {
+       "b": "Too many papers",
+       "t": "Enrol people from birth, school and disability records."
+      },
+      {
+       "b": "Uneven share",
+       "t": "Collect data on the weakest castes and tribes within a group."
+      },
+      {
+       "b": "Late scholarships",
+       "t": "Pay before the school year begins."
+      },
+      {
+       "b": "Slow courts",
+       "t": "Provide trained prosecutors and protect witnesses."
+      },
+      {
+       "b": "No access",
+       "t": "Follow Rajive Raturi (2024) with binding building standards."
+      },
+      {
+       "b": "Digital barriers",
+       "t": "Keep a human counter beside each application."
+      },
+      {
+       "b": "Migrants",
+       "t": "Let benefits move with the person."
+      },
+      {
+       "b": "Disrespect",
+       "t": "Train staff with teachers from the affected groups."
+      },
+      {
+       "b": "No voice",
+       "t": "Give users a seat in design and social audit."
+      }
+     ]
+    }
+   ],
+   "close": "Protection succeeds when a person no longer needs a favour. The goal is equal citizenship and not lasting dependence.",
+   "plus": [
+    {
+     "b": "Case law",
+     "t": "Punjab v. Davinder Singh (2024) allows sub-classification of Scheduled Castes on the basis of evidence."
+    },
+    {
+     "b": "Case law",
+     "t": "Pragya Prasun (2025) linked digital access with Article 21."
+    },
+    {
+     "b": "Scholar",
+     "t": "Nancy Fraser asks for redistribution, recognition and representation together."
+    },
+    {
+     "b": "Data",
+     "t": "NCRB recorded 4.48 lakh crimes against women in 2023."
+    }
+   ]
+  },
+  {
+   "q": "(a) Explain the debate on sub-classification of Scheduled Castes. (b) Suggest measures for persons with disabilities.",
+   "marks": 10,
+   "words": 150,
+   "intro": "Social justice must see differences between groups and also inside them.",
+   "parts": [
+    {
+     "h": "(a) Sub-classification",
+     "points": [
+      {
+       "b": "Judgment",
+       "t": "Seven judges allowed it by six to one in August 2024."
+      },
+      {
+       "b": "Old view",
+       "t": "E.V. Chinnaiah (2004) had treated Scheduled Castes as one group."
+      },
+      {
+       "b": "Reason",
+       "t": "A few communities may receive most posts."
+      },
+      {
+       "b": "Condition",
+       "t": "The State must show evidence and cannot act only for politics."
+      },
+      {
+       "b": "Example",
+       "t": "Telangana formed three groups in 2025."
+      },
+      {
+       "b": "Risk",
+       "t": "Division may weaken a common struggle."
+      },
+      {
+       "b": "Need",
+       "t": "Fresh data on education, jobs and land are essential."
+      }
+     ]
+    },
+    {
+     "h": "(b) Persons with disabilities",
+     "points": [
+      {
+       "b": "Early help",
+       "t": "Find and support a child before school."
+      },
+      {
+       "b": "Access",
+       "t": "Build ramps, sound signals and usable toilets."
+      },
+      {
+       "b": "Learning",
+       "t": "Provide special teachers, Braille and sign language."
+      },
+      {
+       "b": "Work",
+       "t": "Fill reserved posts and adapt the workplace."
+      },
+      {
+       "b": "Digital use",
+       "t": "Test each application with disabled users."
+      },
+      {
+       "b": "Income",
+       "t": "Raise pensions with prices and support carers."
+      },
+      {
+       "b": "Respect",
+       "t": "Include disabled persons in every planning body."
+      }
+     ]
+    }
+   ],
+   "close": "Both parts carry one lesson. A broad category is useful only if the weakest person in it can be seen.",
+   "plus": [
+    {
+     "b": "Law",
+     "t": "The Rights of Persons with Disabilities Act was passed in 2016."
+    },
+    {
+     "b": "Case law",
+     "t": "Rajive Raturi (2024) asked for compulsory accessibility rules."
+    },
+    {
+     "b": "Constitution",
+     "t": "Article 341 lets the President specify Scheduled Castes, and only Parliament can change the list."
+    }
+   ]
+  }
+ ],
+ "image": {
+  "src": "img/cec-appointments.jpg",
+  "alt": "The Supreme Court of India, New Delhi",
+  "author": "Pinakpani",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Building_of_The_Supreme_Court_of_India.jpg"
+ }
+}

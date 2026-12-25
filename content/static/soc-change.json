@@ -168,12 +168,45 @@
    "u": "https://en.wikipedia.org/wiki/Technological_determinism"
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "topics": [
   "s1l37",
   "s1l38",
   "s1l39",
   "s1l40",
   "s1l41"
+ ],
+ "qa": [
+  {
+   "q": "Does education change society or reproduce it? Discuss with reference to major theories and Indian experience.",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "A school can turn the daughter of a labourer into a judge. The same school may teach other children that they were not made for such places. Education works on people while they are young and has therefore carried great hopes. Whether it changes society or repeats it depends on who enters, what is taught and what a certificate is worth outside.",
+    "**Functionalists** stress integration and movement. For **Durkheim** the school is a small society that teaches a common morality. **Parsons** saw a bridge from the family, where a child is loved for itself, to the world, where it is judged by performance. **Theodore Schultz and Gary Becker** spoke of human capital. In this view education selects talent, raises output and opens a closed order.",
+    "**Conflict theorists** see the opposite. **Samuel Bowles and Herbert Gintis**, in Schooling in Capitalist America (1976), found a correspondence between school and factory. **Pierre Bourdieu and Jean-Claude Passeron** showed that schools reward the cultural capital of educated homes and call it talent. **Paul Willis**, in Learning to Labour (1977), followed working-class boys whose resistance to school prepared them for the factory floor. The hidden curriculum teaches rank without a textbook: who sits in front, who fetches water, who sweeps.",
+    "**Radical critics** wanted another education. **Ivan Illich** held that schools confuse teaching with learning and diplomas with competence. **Paulo Freire**, in Pedagogy of the Oppressed (1968), attacked the banking method, in which the teacher deposits and the pupil stores. Real education is dialogue, in which the poor learn to read the word and the world. This view reminds us that a full classroom is not yet a place of freedom.",
+    "**India** shows both sides. **Jyotirao and Savitribai Phule** opened schools for girls and low castes from 1848, because they knew what knowledge could break. **Ambedkar** put educate first in his call. Literacy of women lowers the death of infants. But English still divides the country, and private schools and coaching sell advantages. Surveys such as ASER report that many children in the fifth class cannot read a text of the second. Dropping out is highest among Adivasis and Muslims. **Satish Deshpande** asks whether merit measured by one examination is more than inheritance with a certificate.",
+    "Education is thus a **necessary and not a sufficient** agent of change. It works best together with law, movements, jobs and respect in the classroom. **Béteille** offered a balanced view. Universities cannot by themselves create an equal society, but they can bring together people who would otherwise never have met. **Education opens windows, but the house has other owners. It changes society most where the teacher believes that the child in the last row can do it.**"
+   ],
+   "plus": [
+    {
+     "b": "Concept",
+     "t": "William Ogburn's cultural lag: material culture changes quickly, while law, ethics and habits follow slowly."
+    },
+    {
+     "b": "Indian theory",
+     "t": "Yogendra Singh (1973) separated changes in culture from changes in structure."
+    },
+    {
+     "b": "Development",
+     "t": "Dudley Seers asked in 1969 what had been happening to poverty, unemployment and inequality."
+    },
+    {
+     "b": "Technology",
+     "t": "Reetika Khera and Usha Ramanathan have documented exclusion through digital identity systems."
+    }
+   ]
+  }
  ]
 }

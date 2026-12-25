@@ -132,8 +132,37 @@
    "u": "https://en.wikipedia.org/wiki/Pattern_variables"
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "topics": [
   "s1l15"
+ ],
+ "qa": [
+  {
+   "q": "Explain Parsons's theory of the social system. Why was it criticised, and what remains useful?",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "Why is there no war of all against all? **Talcott Parsons** took this question of Hobbes as the starting point of a large theory. Force and contract alone cannot explain order. People must share values that make them want what they are expected to do. From this idea he built, between 1937 and the 1960s, the most ambitious system of American sociology.",
+    "The first step was a theory of **action**. In The Structure of Social Action (1937) an actor pursues ends in a situation, guided by norms. The second step was the **system**. In The Social System (1951) actions form patterns, whose unit is the status-role. The personality with its needs, the social system of roles and the cultural system of values meet in every action. Socialisation brings the values into the person, and social control brings back those who depart from them.",
+    "Every system has four **functions** to fulfil, known as **AGIL**: adaptation, goal attainment, integration and latency or pattern maintenance. In society they belong mainly to the economy, the polity, law and community, and to family, school and religion. Money, power, influence and commitment are media of exchange between them. Change appears chiefly as a moving equilibrium. The **pattern variables**, such as universalism or particularism and ascription or achievement, describe the choices that a role demands.",
+    "**Critics** were many. **C. Wright Mills** called it grand theory that floats above history. **Ralf Dahrendorf** saw a utopia without conflict, coercion or time. **Dennis Wrong** criticised in 1961 the oversocialised picture of man. Feminists objected to a theory in which the father earns, the mother comforts, and this division is called functional. **Andre Gunder Frank** showed that modern societies too give posts by family and race. What exists seems to be needed, and this is hard to test.",
+    "The theory also had a **second life**. **Jeffrey Alexander** revived a neofunctionalism in the 1980s, and **Niklas Luhmann** built his own theory of systems. **Habermas** learned from Parsons how money and administration can steer without words. Critics of modernisation theory such as **Joseph Gusfield** kept the variables and gave up the ladder. Tradition and modernity are not two boxes and often help each other.",
+    "In **India** this last point is easy to see. Caste associations use particular ties to win places in universal examinations. A matrimonial page may ask for a degree and a sub-caste in the same line. When the young leave for the city, somebody must take over the care of the old. Parsons does not tell us who has the power to decide this. **His system explains order better than injustice. It remains useful as a list of questions and not as a picture of a contented society.**"
+   ],
+   "plus": [
+    {
+     "b": "Data",
+     "t": "Parsons developed the AGIL scheme with Robert Bales about 1953 and the pattern variables with Edward Shils around 1951."
+    },
+    {
+     "b": "Example",
+     "t": "The doctor's role should be universalistic, achieved, specific, neutral and oriented to the patient."
+    },
+    {
+     "b": "Critic",
+     "t": "Alvin Gouldner heard in the theory the voice of a contented America."
+    }
+   ]
+  }
  ]
 }

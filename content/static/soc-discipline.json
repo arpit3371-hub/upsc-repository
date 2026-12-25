@@ -143,10 +143,43 @@
    "u": ""
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "topics": [
   "s1l1",
   "s1l2",
   "s1l3"
+ ],
+ "qa": [
+  {
+   "q": "\"Sociology is the child of modernity and also its critic.\" Discuss the emergence of sociology in Europe and its difference from common sense.",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "People have always thought about society. Kautilya, Plato and Ibn Khaldun asked how groups hold together and why they fall. A separate science of society appeared only in nineteenth-century Europe, when the social order itself had become a question. Sociology grew out of modernity, that is, industry, capitalism, the nation-State, science and the individual. From the beginning it also asked what modernity destroys.",
+    "**Three revolutions** prepared the ground. The Enlightenment held that society, like nature, can be studied by reason. The French Revolution of 1789 showed that an order which seemed eternal can fall within months. The Industrial Revolution turned peasants into wage workers and filled the cities. **Auguste Comte** gave the new science its name and described three stages of knowledge, the theological, the metaphysical and the positive. His interest in order as well as progress shows how deeply the crisis had moved him.",
+    "The **founders** were critics as much as observers. **Karl Marx** saw class and exploitation, **Émile Durkheim** the danger to solidarity, **Max Weber** the advance of cold rationality, and **Georg Simmel** the effects of money and the city. **Robert Nisbet** showed that community, authority, status and the sacred are conservative themes. The usual story also has a gap. **Gurminder Bhambra** objects that it leaves out colonies and slavery, which paid for much of the European change.",
+    "From this critical position follows the difference from **common sense**. Common sense is practical, local and sure of itself. Sociology is systematic, compares places and times, and looks for evidence that could prove it wrong. Suicide seems the most personal of acts, yet Durkheim showed that its rate depends on the strength of groups. **André Béteille** wrote that common sense is bound to its place and that comparison is the best cure. **C. Wright Mills** called the gain the sociological imagination, which connects personal troubles with public issues.",
+    "The two are nevertheless **related**. **Alfred Schutz** explained that people have already interpreted their world before the scientist arrives. One cannot study caste without knowing what purity means to those who live by it. **Harold Garfinkel** made common sense itself the subject and showed the silent rules of everyday life. **Anthony Giddens** speaks of a double hermeneutic, because words such as class, role and charisma return into daily speech and change it.",
+    "**India** gives both parts of the statement a special meaning. Here modernity came with colonial rule, and the line between sociology and social anthropology has never made much sense. M.N. Srinivas and Béteille worked as both. Sociology is most useful where something that everybody takes for granted, such as the duties of a daughter-in-law, is made to explain itself. **It does not despise common sense. It asks common sense for its evidence.**"
+   ],
+   "plus": [
+    {
+     "b": "Quote idea",
+     "t": "Peter Berger wrote in Invitation to Sociology (1963) that the first wisdom of sociology is that things are not what they seem."
+    },
+    {
+     "b": "Concept",
+     "t": "Ferdinand Tönnies set community against association in a book of 1887."
+    },
+    {
+     "b": "Thinker",
+     "t": "Antonio Gramsci saw in common sense both ideas of the rulers and the good sense of the people."
+    },
+    {
+     "b": "Scope",
+     "t": "Simmel stands for the formal school, while Durkheim, Hobhouse and Ginsberg stand for the synthetic school."
+    }
+   ]
+  }
  ]
 }

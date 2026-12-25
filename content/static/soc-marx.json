@@ -166,8 +166,41 @@
    "u": "https://plato.stanford.edu/entries/alienation/"
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "topics": [
   "s1l12"
+ ],
+ "qa": [
+  {
+   "q": "Discuss Marx's theory of class struggle. How far does it help to understand contemporary India?",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "\"The history of all hitherto existing society is the history of class struggles.\" With this sentence Marx and Engels opened the first chapter of the Manifesto of 1848. For **Karl Marx** class is no matter of income or prestige. It is a place in production, above all the question who owns the means and who must work for others. Conflict is therefore built into the structure and does not come from bad will.",
+    "The theory rests on **historical materialism**. The economic structure is the real foundation on which law and politics arise. When relations of production become fetters on the forces of production, an era of social revolution begins. In capitalism the worker is formally free and sells labour power. The value created above the wage is **surplus value**. Exploitation is hidden, because the contract looks fair.",
+    "Class becomes an **actor** only through struggle. Workers in a common situation are a class as against capital, \"but not yet for itself\". Concentration in factories, better communication and repeated crises help them to unite. Isolation hinders it, as among the French peasants whom Marx compared with potatoes in a sack. The ideas of the ruling class may be taken for one's own. Consciousness is thus a political achievement and no automatic result of poverty.",
+    "**History** followed another path. Workers won votes, unions and welfare, and a large middle class appeared. Revolutions came in poor agrarian countries. **Weber** added status and party to class. **Ralf Dahrendorf** moved the centre of conflict from property to authority. **Erik Olin Wright** described managers in contradictory class locations. **E.P. Thompson** insisted that class is something that happens when people share experience and feel their interests against others. These writers correct Marx and at the same time keep his question.",
+    "In **India** class and caste cross. **B.R. Ambedkar** remarked that caste is a division not only of labour but of labourers. Landless workers of one caste have been set against those of another. **A.R. Desai** explained Indian nationalism by economic change under British rule. The mode of production debate of the 1970s asked whether agriculture was feudal or capitalist. **Béteille's** village study of 1965 showed how caste, class and power, once joined, were drifting apart. A theory with two camps alone cannot describe this.",
+    "Marx nevertheless **remains useful**. Contract workers beside permanent ones, tenants in debt and drivers directed by an algorithm raise his old question: whose is the tool, and where does the surplus go? The prophecy of a final revolution may be doubted. The analysis of ownership, labour and ideology should be kept and joined with caste and gender. **Class struggle is seldom absent. Sometimes only one side is aware of it.**"
+   ],
+   "plus": [
+    {
+     "b": "Concept",
+     "t": "Alienation has four sides: from the product, from the act of working, from species-being and from other people."
+    },
+    {
+     "b": "Critic",
+     "t": "Feminists ask where birth and care appear in the forces of production."
+    },
+    {
+     "b": "Study",
+     "t": "Harry Braverman, in Labor and Monopoly Capital (1974), showed how management separates planning from doing."
+    },
+    {
+     "b": "Indian historian",
+     "t": "D.D. Kosambi used the method to rewrite ancient Indian history from ploughs, coins and tribes."
+    }
+   ]
+  }
  ]
 }

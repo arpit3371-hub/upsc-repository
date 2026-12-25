@@ -149,10 +149,43 @@
    "u": "https://en.wikipedia.org/wiki/Secularization"
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "topics": [
   "s1l29",
   "s1l30",
   "s1l31"
+ ],
+ "qa": [
+  {
+   "q": "\"Secularisation has not ended religion. It has moved it.\" Discuss the secularisation thesis and its critics with reference to India.",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "The classical thinkers expected religion to lose its power in modern society. **Weber** spoke of disenchantment. **Bryan Wilson** defined secularisation as the process whereby religious institutions, actions and consciousness lose their social significance. Yet temples are full, preachers speak to millions on screens, and governments quarrel about faith. The thesis has to be divided before it can be judged.",
+    "**José Casanova** did this in Public Religions in the Modern World (1994). The first claim is **differentiation**: State, economy and science free themselves from religious control. This has happened widely. The second is a **decline** of belief and practice. It is true for much of Europe and not for most of the world. The third is **privatisation**. Here the opposite can be seen, from the Iranian revolution to Solidarity in Poland.",
+    "**Peter Berger** represents the change of mind. In 1967 he explained that where many faiths compete, none is any longer taken for granted. In 1999 he wrote that the assumption that we live in a secularised world is false. **Steve Bruce** defends the old thesis for the West. **Grace Davie** describes the British attitude as believing without belonging. **Pippa Norris and Ronald Inglehart** connect religion with insecurity: where life is safe, prayer declines.",
+    "**Deeper critics** question the concept itself. **Talal Asad** argues that the secular is not what is left when religion is taken away. It has a history and power of its own and decides what counts as religion. Older theories explain why religion does not simply vanish. **Durkheim** saw in it the bond of the group, **Marx** the sigh of the oppressed, and **Weber** an answer to undeserved suffering. As long as groups, misery and death exist, these needs do not disappear.",
+    "In **India** both movements are visible. **Srinivas** noted secularisation in the decline of purity rules. People eat in restaurants, sit beside anyone in the bus and shorten rituals to fit office hours. At the same time festivals grow larger and gods are on the telephone. Differentiation is incomplete, since the State manages temples and family law follows religion. **T.N. Madan** doubted that secularism could take root where religion is the whole of life. Others see a new religiosity that is quite modern, spread by television and money.",
+    "**Revivalism** belongs to the same picture. It is often a modern answer to uprooting, humiliation and failed governments, and not a remnant. The statement is therefore largely right. Religion has moved from the calendar of the village into personal choice, and from there in many places onto the stage of politics. **A secular State need not wait for faith to disappear. It must ensure that faith on the stage does not become power over those who believe otherwise.**"
+   ],
+   "plus": [
+    {
+     "b": "Quote",
+     "t": "Marx called religion \"the heart of a heartless world\". The sentence is usually cut short."
+    },
+    {
+     "b": "Concept",
+     "t": "Ernst Troeltsch distinguished church and sect. The terms fit India only with care."
+    },
+    {
+     "b": "Study",
+     "t": "Srinivas's work on the Coorgs (1952) applied Durkheim's ideas to India."
+    },
+    {
+     "b": "Science",
+     "t": "Merton argued in 1938 that the Puritan spirit encouraged the new science in England."
+    }
+   ]
+  }
  ]
 }

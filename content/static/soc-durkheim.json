@@ -162,8 +162,41 @@
    "u": "https://en.wikipedia.org/wiki/Suicide_(Durkheim_book)"
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "topics": [
   "s1l13"
+ ],
+ "qa": [
+  {
+   "q": "\"Durkheim's study of suicide is above all a demonstration of the social fact.\" Discuss and assess its relevance today.",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "**Émile Durkheim** had to show that sociology has a subject of its own. In The Rules of Sociological Method (1895) he named it the social fact. In Suicide (1897) he tested the idea on the act that looks most private. If sociology could explain this, it could explain much else. The book is therefore a study of a painful subject and at the same time a defence of a science.",
+    "**Social facts** are ways of acting, thinking and feeling that are external to the individual and exercise constraint. They must be treated as things, studied by outward signs, and explained by other social facts. Durkheim did not ask why a certain person died. He asked why the rate is so constant within a group and so different between groups. He rejected race, climate and imitation, since the rates did not follow them.",
+    "Two **forces** explain the differences. Integration attaches people to groups, regulation limits their wishes. Too little integration is connected with egoistic suicide, too much with altruistic suicide. Too little regulation leads to the anomic form, as in sudden crises and also in sudden prosperity. Too much regulation leads to the fatalistic form, which he mentioned only in a footnote. The theory joins his earlier work on solidarity with statistics in a way that nobody had done before.",
+    "**Critics** attack the evidence. **Jack Douglas** and **J. Maxwell Atkinson** asked who decides that a death was a suicide. Families, doctors and police have reasons to write something else, so that figures may measure the attitude of officials. To conclude from groups to persons is the ecological fallacy. **Maurice Halbwachs** found that the difference between town and country explains much of that between religions. Durkheim's remarks on women show the prejudices of his time. Weber's followers miss the meaning which the act has for the person.",
+    "For **India** the framework is still suggestive if it is used with care. The deaths of indebted farmers have been read as signs of broken securities and lost village solidarity. Pressure on students in coaching centres comes nearer to excessive regulation. Young married women were for long among the groups with a high rate. This contradicts the belief that marriage protects everybody equally. In each case the social pattern does not replace the study of illness, debt or violence.",
+    "The lasting **lesson** is that private despair may have public causes. A society can lower risk by fair rules, schools that do not humiliate, and groups that listen. Medical help remains necessary for the person. Durkheim adds that the community also needs an examination. **The social fact is not a cold idea. It tells us that nobody's suffering belongs to that person alone.**"
+   ],
+   "plus": [
+    {
+     "b": "Concept",
+     "t": "Mechanical solidarity rests on likeness, organic solidarity on interdependence."
+    },
+    {
+     "b": "Rule",
+     "t": "The cause and the function of a social fact are two separate questions."
+    },
+    {
+     "b": "Critic",
+     "t": "Steven Lukes noted that Durkheim used constraint in too many senses."
+    },
+    {
+     "b": "Religion",
+     "t": "In The Elementary Forms (1912) the clan honours itself in its totem."
+    }
+   ]
+  }
  ]
 }

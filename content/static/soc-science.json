@@ -195,12 +195,41 @@
    "u": "https://www.marxists.org/reference/subject/philosophy/works/ge/weber.htm"
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "topics": [
   "s1l4",
   "s1l5",
   "s1l6",
   "s1l7",
   "s1l8"
+ ],
+ "qa": [
+  {
+   "q": "Is a value-free sociology possible? Examine with reference to positivism and its critics.",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "Facts tell us what is the case, values what is good. A sociologist studies matters in which every person has a stake: caste, religion, family and property. Positivism hoped that scientific method would remove this difficulty. Its critics doubt that the observer can ever leave society in order to look at it from outside. The question is less whether scholars have values than what they do with them.",
+    "**Positivism** gave the first answer. For **Comte** knowledge matures when it gives up final causes and looks for laws. **Durkheim** asked the researcher to put away all preconceptions and to treat social facts as things. One method should hold for all sciences, and the researcher should be neutral. The gain was real. Statistics made visible missing girls, deaths of infants and wage gaps, which polite opinion preferred not to see.",
+    "**Max Weber** gave the most careful answer. He separated two relations to values. In the choice of a problem they are unavoidable, for we study what seems important to us. This is value-relevance. In analysis and result they must be silent, and this is value-freedom. If the evidence is against his own party, the scholar must say so. The professor's platform is not a place for prophets. Weber did not want scholars without convictions. He wanted the two roles to be honestly separated.",
+    "**Critics** doubt that the line can be held. **Gunnar Myrdal** said that value-free social science has never existed, and that values should be put openly on the table. **Alvin Gouldner**, in Anti-Minotaur (1962), called value-freedom a myth and asked for a reflexive sociology. **Howard Becker** asked in 1967 whose side we are on. **Theodor Adorno** argued against Popper that counting the world as it is helps to keep it so. Feminists such as **Sandra Harding** hold that research should begin from the lives of those below, which she calls strong objectivity.",
+    "Objectivity survives in a **more modest form**. It is no view from nowhere. It is a procedure, with open data, stated methods and tests by others. **Karl Popper** added that it is the social result of mutual criticism and not a virtue of the individual scholar. From this an important conclusion follows. A discipline with only upper-caste men in it is not only unjust but also less objective, since some questions will never be asked.",
+    "**India** has kept the debate alive. **M.N. Srinivas** answered frankly that his caste had opened some doors in the village and closed others. **Béteille** defended the calling of the scholar against that of the activist. **Gopal Guru** has asked who is allowed to be a theorist and who only supplies the experience. A value-free sociology is therefore impossible in the choice of questions and necessary as a discipline in the treatment of evidence. **The dangerous researcher is not the one who has values, but the one who believes that he has none.**"
+   ],
+   "plus": [
+    {
+     "b": "Method",
+     "t": "Popper's mark of science is falsifiability: a theory must say what would refute it."
+    },
+    {
+     "b": "Concept",
+     "t": "Thomas Kuhn's paradigm is a shared example of good work. George Ritzer calls sociology a multiple-paradigm science."
+    },
+    {
+     "b": "Example",
+     "t": "Census officers in India did not only count castes. They also helped to fix them."
+    }
+   ]
+  }
  ]
 }

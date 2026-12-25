@@ -184,11 +184,45 @@
    "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=2106113"
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "topics": [
   "s1l18",
   "s1l19",
   "s1l20",
   "s1l21"
+ ],
+ "qa": [
+  {
+   "q": "Compare the functionalist, Marxist and Weberian theories of social stratification. Which of them best explains inequality in India?",
+   "marks": 20,
+   "words": 400,
+   "paras": [
+    "Inequality means unequal shares in wealth, power, honour and knowledge. **Stratification** is inequality made into a structure. Whole categories stand above or below each other, the order lasts for generations, and beliefs support it. Is such an order necessary, imposed or many-sided? The functionalist, Marxist and Weberian theories give these three answers.",
+    "For **functionalists** stratification serves society as a whole. **Talcott Parsons** connected rank with common values. **Kingsley Davis and Wilbert Moore** argued in 1945 that some positions are more important than others and need rare talent and long training. Society must therefore attach greater rewards to them. **Melvin Tumin** answered in 1953 that importance is measured only by the reward itself, and that the children of the poor are never tested. The theory may explain why rewards differ. It does not explain why they are so large or why they are inherited.",
+    "For **Marx** stratification follows from relations of production. Those who own the means take the surplus, rule through the State and spread ideas that make this seem natural. Inequality is no prize for talent but a result of exploitation. Later writers worked on the middle classes. **Nicos Poulantzas** added politics and ideology, and **Erik Olin Wright** the control of organisation and skills. Critics point to new strata in socialist countries. They also ask why a poor white man may despise a rich black one.",
+    "**Weber** accepted property as basic and refused to derive everything from it. Class rests on life chances in the market, status on honour and way of life, and party on organised influence. The three affect each other without being the same. Social closure explains how groups keep advantages by excluding others through descent, property or certificates. **Frank Parkin** developed this idea. **Pierre Bourdieu**, in Distinction (1979), joined Marx and Weber. Economic, cultural and social capital can be changed into one another, and taste makes the inequality look natural.",
+    "**Indian experience** tests all three. Functionalism fits caste badly, though some Indian texts sound surprisingly similar. Marxism explains land, debt and labour, but Ambedkar's remark that caste divides the labourers themselves marks its limit. For Weber caste is a status group carried to its end, guarded by ritual as well as by custom and law. **Louis Dumont** stressed purity and hierarchy. **Béteille**, in Caste, Class and Power (1965), found in a village of Tanjore that the three orders, once joined in the Brahmins, had begun to separate.",
+    "**Gender** shows what all three classics neglected. **Sylvia Walby** described six structures of patriarchy. **Kimberlé Crenshaw** coined the word intersectionality in 1989, and **Sharmila Rege** wrote of a Dalit feminist standpoint. The Time Use Survey of 2024 found that women between 15 and 59 who did housework spent 305 minutes a day on it, men 86. A theory that places a woman by her husband's class does not see her work.",
+    "The Weberian scheme gives the best **general map** of India, since it can show a rich Dalit who is refused a house and a poor Brahmin who is honoured. But a map does not explain who gains. Marx's question about ownership, Ambedkar's analysis of caste and the feminist view of the household must be added. **Inequality in India is not a ladder with one set of steps. It is a cloth in which class, caste and gender are woven together, and pulling one thread moves the others.**"
+   ],
+   "plus": [
+    {
+     "b": "Poverty",
+     "t": "Peter Townsend (1979) defined poverty in relation to the living conditions customary in a society. Sen answered with capabilities."
+    },
+    {
+     "b": "Mobility",
+     "t": "Asher, Novosad and Rafkin (2024) found mobility in schooling between fathers and sons low and constant since before 1991. The chances of Scheduled Castes improved, those of Muslims declined."
+    },
+    {
+     "b": "Concept",
+     "t": "Srinivas's Sanskritisation raises a group and leaves the system in place."
+    },
+    {
+     "b": "Satire",
+     "t": "Herbert Gans described ironically what functions the poor have for the rich."
+    }
+   ]
+  }
  ]
 }

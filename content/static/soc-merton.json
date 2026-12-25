@@ -158,8 +158,37 @@
    "u": "https://en.wikipedia.org/wiki/Reference_group"
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "topics": [
   "s1l16"
+ ],
+ "qa": [
+  {
+   "q": "How did Merton reform functionalism? Discuss his ideas of latent function and strain with Indian examples.",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "**Robert K. Merton** was a pupil of Parsons and became his most polite critic. He did not believe that the time for one great theory had come. Between small facts and total systems he placed theories of the middle range, which can be tested. With this modest programme he freed functionalism from several errors and made it able to ask critical questions.",
+    "He rejected three **postulates** of the older functionalists. Not every custom is good for society as a whole. Not everything that exists has a useful function. And an institution may be replaced by functional alternatives. The analyst must ask about functions and **dysfunctions**, and for whom they exist. The same arrangement may help one group and harm another. Functionalism, often accused of conservatism, could thus discover the costs of an existing order.",
+    "**Manifest functions** are intended and recognised by the participants, **latent functions** are neither. The rain dance of the Hopi does not bring rain, but it renews the unity of scattered people. The corrupt political machine of American cities also gave immigrants help without humiliation. In India dowry is said to help the new couple. It also displays rank and sets a price for a groom with a post. **Srinivas** noted how elections, meant to choose governments, have given new life to caste.",
+    "In Social Structure and Anomie (1938) Merton applied this structural view to **deviance**. He took the word anomie from Durkheim and gave it a new sense. Society holds up success to all and gives the legitimate means only to some. People respond by conformity, innovation, ritualism, retreatism or rebellion. Leaked examination papers and false certificates in India are examples of innovation. Young people with degrees and without work, whom **Craig Jeffrey** described in Timepass (2010), move between ritualism and retreat.",
+    "**Criticism** touches both ideas. A latent function may be put into the matter by the observer, and an effect does not explain an origin. **Giddens** prefers to speak of unintended results. **Albert Cohen** observed that gangs destroy things without any gain. **Richard Cloward and Lloyd Ohlin** added that illegitimate means are also unequally distributed. **Edwin Sutherland** pointed to white-collar crime, and **Howard Becker** asked who makes the rules and gives the label. Marxists miss a theory of power and of capitalism.",
+    "Merton's reform remains valuable because it joins sympathy for actors with **distrust of appearances**. Reformers learn that an institution cannot simply be abolished if nobody else does its hidden work. Governments learn that moral lectures are of little use where dreams are raised and doors stay closed. **Ask people what they are doing, and believe them. Then look at what else happens when they do it.**"
+   ],
+   "plus": [
+    {
+     "b": "Concept",
+     "t": "The self-fulfilling prophecy (1948): a false definition of the situation can make itself true."
+    },
+    {
+     "b": "Reference group",
+     "t": "Sanskritisation can be read as anticipatory socialisation of a whole caste. Y.B. Damle pointed out the kinship early."
+    },
+    {
+     "b": "Study",
+     "t": "Owen Lynch, in The Politics of Untouchability (1969), showed how the Jatavs of Agra changed their reference group."
+    }
+   ]
+  }
  ]
 }

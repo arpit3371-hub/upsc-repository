@@ -138,10 +138,43 @@
    "u": "https://en.wikipedia.org/wiki/Orlando_Patterson"
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "topics": [
   "s1l22",
   "s1l23",
   "s1l24"
+ ],
+ "qa": [
+  {
+   "q": "Discuss the nature of the informal economy in India. Is it a remnant of the past or a part of modern capitalism?",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "**Keith Hart**, an anthropologist working in Accra, wrote in the early 1970s about people without a regular wage who were anything but idle. They traded, repaired, carried and lent. Such work was later called the informal sector. It has small size, family labour, little capital, no written contract and little protection. In India it is no margin of the economy. It is the normal condition of labour.",
+    "The commission under **Arjun Sengupta** reported in the years after 2004 that more than nine tenths of workers were informal. Much of the growth of jobs in the formal sector was itself informal: contract workers stood beside permanent ones and did the same for less. More than half of the workers are self-employed. Dalits, Adivasis, migrants and women are found at the bottom, as rag pickers, domestic workers and home-based makers of incense sticks.",
+    "The **dualist** view saw a waiting room which would empty as the economy grows. **Hernando de Soto** blamed red tape and saw in the informal trader a hindered entrepreneur. Both views contain some truth. But after decades of growth the waiting room is still full. The idea of a mere remnant cannot explain why large and modern firms use so much insecure labour.",
+    "The **structuralist** view of **Alejandro Portes and Manuel Castells** sees a connection. Large firms push costs and risks down to small ones and to homes. **Jan Breman**, who followed labourers in Gujarat for half a century, speaks of footloose labour and doubts that there are two sectors at all. **Barbara Harriss-White** shows that the unregistered economy is ordered by caste, gender and religion in place of law. **Kalyan Sanyal** saw in it a space where those whom capital has thrown out are kept alive.",
+    "The **divide among workers** has social effects. **Mark Holmström** first described permanent workers as people inside a citadel and later preferred the picture of a slope. **Jonathan Parry** found at Bhilai that regular and contract workers have become almost two classes, with different houses, marriages and hopes for their children. **Platforms** give the pattern a new form. The driver is called a partner, owns the motorcycle and the risk, while the application owns the rules.",
+    "The informal economy is thus **old in its social ties and modern in its use**. Capitalism did not find it by accident. It works through it. The four labour codes, in force since 21 November 2025, mention gig and platform workers for the first time. Their value will depend on rules, registration and contributions that really arrive. SEWA has shown that informal workers can organise. **What looks from above like disorder is, for those below, a very strict order without a complaint office.**"
+   ],
+   "plus": [
+    {
+     "b": "Second meaning",
+     "t": "Informal organisation also means the unwritten rules inside a formal workplace, as found in the Hawthorne studies."
+    },
+    {
+     "b": "Concept",
+     "t": "Karl Polanyi called labour as a commodity a dangerous fiction."
+    },
+    {
+     "b": "Debate",
+     "t": "Guy Standing's precariat (2011) describes insecurity as new. In the South it has long been normal."
+    },
+    {
+     "b": "Data",
+     "t": "Women's share in the labour force reached 40% in the annual survey for 2025, mostly through self-employment and unpaid family help."
+    }
+   ]
+  }
  ]
 }

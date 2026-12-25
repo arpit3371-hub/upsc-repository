@@ -171,8 +171,41 @@
    "u": "https://en.wikipedia.org/wiki/Ideal_type"
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "topics": [
   "s1l14"
+ ],
+ "qa": [
+  {
+   "q": "Examine Weber's thesis on the Protestant ethic and the spirit of capitalism. Is it an alternative to Marx?",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "Greed is as old as mankind. What **Max Weber** wished to explain in his essays of 1904-05 was something else: the idea that the increase of one's capital is a duty. Marx had looked for the origin of capitalism in changes of property and class. Weber asked what kind of person could live by its rules. The thesis is often called a refutation of Marx. It is better understood as a second line of explanation.",
+    "Weber began with the **method** of understanding. Social action has a meaning for the actor, and this meaning can itself be a cause. The spirit of capitalism is an **ideal type**, formed by sharpening certain features in order to compare them with reality. He found it in Benjamin Franklin's advice \"Remember, that time is money.\" A peasant who was paid more by the piece used to work less, because he wanted only to live as he was accustomed. Traditional conduct had to be broken first.",
+    "The **argument** leads from religion to conduct. Luther gave worldly work the dignity of a calling. **Calvin's** doctrine of predestination left the believer in inner loneliness: am I among the chosen? Work without rest promised some certainty, and success could be read as a sign. Pleasure was sinful, and so gains were saved and invested. The result was not intended. In the end capitalism no longer needed its religious support. The light cloak of the saint became \"an iron cage\".",
+    "**Compared with Marx**, ideas here have a force of their own. But Weber did not want to replace a one-sided materialism by an equally one-sided idealism. He traced one causal line and spoke of an elective affinity. He agreed with Marx that property is a basic category of class. The two also share a concern about a world in which people are ruled by what they have made. Marx called for another society. Weber feared that socialism would only strengthen the officials.",
+    "**Criticism** has been constant. **R.H. Tawney** and H.M. Robertson found capitalism before Calvin, and influence in the other direction as well. **Kurt Samuelsson** denied the statistical basis. Weber's picture of India, where karma and dharma were said to turn people away from rational business, rested on texts and missionaries. **Milton Singer** met industrialists in Madras who were devout Hindus. Marwari, Chettiar, Parsi and Jain merchants also show that discipline and enterprise can grow from other traditions.",
+    "The thesis is weak as a complete history and **strong as a question**. Economic systems need motives, habits and a sense of duty. They cannot be explained by machines and interests alone. Nor can motives work without markets, law and labour. Marx and Weber are therefore not two enemies between whom a student must choose. **One asks who owns the factory. The other asks why its owner cannot stop working.**"
+   ],
+   "plus": [
+    {
+     "b": "Types of action",
+     "t": "Instrumentally rational, value-rational, affectual and traditional."
+    },
+    {
+     "b": "Authority",
+     "t": "Traditional, charismatic and legal-rational authority rest on different beliefs in legitimacy."
+    },
+    {
+     "b": "Comparison",
+     "t": "Robert Bellah looked for functional equivalents of the Protestant ethic in Japan."
+    },
+    {
+     "b": "Bureaucracy",
+     "t": "Robert Merton later showed how rules can become ends in themselves."
+    }
+   ]
+  }
  ]
 }

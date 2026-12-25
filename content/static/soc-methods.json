@@ -176,10 +176,39 @@
    "u": "https://en.wikipedia.org/wiki/Hawthorne_effect"
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "topics": [
   "s1l9",
   "s1l10",
   "s1l11"
+ ],
+ "qa": [
+  {
+   "q": "\"Quantitative methods give breadth and qualitative methods give depth.\" Can they be combined? Discuss with reference to reliability and validity.",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "A survey can tell a minister how many children are not in school. It cannot tell why a mother keeps her daughter at home. A long stay in one village may explain the mother, but not how many others think like her. Breadth and depth answer different questions. The debate about methods becomes fruitful when it starts from the question and not from loyalty to a school.",
+    "The **quantitative** road defines variables, draws a sample and tests a hypothesis with statistics. **Durkheim's** Suicide (1897) is the classic, while the Census and the family health surveys are Indian examples. It is strong in comparison and control. Its weakness is that it measures only what has been thought of before. In a survey on violence at home a woman may say that all is well because her mother-in-law sits beside her. Correlation is easily taken for cause.",
+    "The **qualitative** road listens and observes. **Bronisław Malinowski** set the standard of participant observation among the Trobriand islanders. **William Foote Whyte** wrote Street Corner Society (1943) from life with young Italians in Boston. **Barney Glaser and Anselm Strauss** proposed that theory should grow out of the data. The strength is meaning, process and surprise. The reader, however, has to trust the writer and does not know how typical the case is.",
+    "**Reliability and validity** make the difference exact. A reliable instrument gives the same result when others use it again. A valid one measures what it claims to measure. The number of crimes registered by the police is a reliable figure and a poor measure of crime. Quantitative work is usually stronger in the first and qualitative work in the second. **Robert Redfield** and **Oscar Lewis** described the same Mexican village, one as harmonious, the other as full of envy. **Yvonna Lincoln and Egon Guba** therefore proposed credibility and dependability as tests for qualitative work.",
+    "A **combination** is possible and often necessary. **Norman Denzin** distinguished triangulation of data, investigators, theories and methods. One may begin with talk in order to write a better questionnaire, or visit the strange cases after a survey. The missing girls of India were found by counting. Why families decided against them was found by those who sat in kitchens. If the methods agree, we may believe more firmly. If they disagree, a new question has been found.",
+    "Combination has **limits**. Two weak studies do not make a strong one, and each method rests on assumptions about reality that should be stated. Ethics binds both. **Laud Humphreys** corrected prejudices in Tearoom Trade (1970) and broke the rule of informed consent. **Srinivas** pleaded for the view from the field against the view from the book. For a society as large and varied as India's both are needed. **Numbers without stories are blind to people, and stories without numbers are blind to proportion.**"
+   ],
+   "plus": [
+    {
+     "b": "Example",
+     "t": "The Literary Digest collected over two million answers in 1936 and forecast the wrong president. A smaller, better drawn sample did better."
+    },
+    {
+     "b": "Concept",
+     "t": "The Hawthorne effect is a warning that people may change when they are studied."
+    },
+    {
+     "b": "Sampling",
+     "t": "Stratified sampling protects small groups. Snowball sampling reaches hidden ones."
+    }
+   ]
+  }
  ]
 }

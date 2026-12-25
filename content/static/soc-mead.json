@@ -123,8 +123,37 @@
    "u": "https://www.marxists.org/reference/subject/philosophy/works/us/mead3.htm"
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "topics": [
   "s1l17"
+ ],
+ "qa": [
+  {
+   "q": "\"The self is social before it is individual.\" Explain Mead's theory of the self. What does symbolic interactionism leave out?",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "We usually think that persons exist first and then form a society. **George Herbert Mead** reversed the order. The self is not there at birth. It arises in the process of social experience. His students published his lectures after his death as Mind, Self, and Society (1934). The idea became the root of symbolic interactionism, which studies society where people meet and give meaning to things.",
+    "**Language** opens the way. A gesture becomes a significant symbol when it calls out in the speaker the same response as in the other. If I shout fire, I am alarmed by my own word. Mind is this conversation carried on inside. The self can be an object to itself, because it learns to take the attitude of others. **Charles Horton Cooley** had already spoken in 1902 of the looking-glass self, but gave more weight to feeling.",
+    "The self grows in **stages**. In play the child takes single roles, now mother, now policeman. In the game it must keep the roles of all players in mind at once. It then relates itself to the **generalized other**, the organised attitude of the whole community. When a child no longer asks what mother will say but what one does, society has moved into the person. The person has also gained the ability to control himself or herself.",
+    "Mead did not make people into echoes. The **me** is the organised set of attitudes taken over from others. The **I** is the living response, which is never fully known beforehand. Without the me there would be no order, without the I nothing new. **Herbert Blumer** drew three premises from this: people act on the basis of meanings, meanings arise in interaction, and they are changed by interpretation. **Erving Goffman** described how people manage impressions on a front stage and relax back stage.",
+    "**What is left out** is mainly power, history and feeling. Meanings are not negotiated between equals, and the policeman's definition of the situation usually wins. **W.E.B. Du Bois** described in 1903 the double consciousness of Black Americans, who see themselves through the eyes of a world that looks on in contempt. A Dalit child may find in the generalized other of a village school a voice that calls him unclean. Freud would miss the unconscious, and Marxists the ownership behind the stage.",
+    "These gaps can be **filled without giving up the insight**. In India **Sudhir Kakar** wrote of a self with softer borders, and **McKim Marriott** spoke of the dividual. A changed surname in the city, or the word by which a transgender person asks to be addressed, shows an I that works on the me. On social media the profile is polished daily, and a counter is attached to the looking-glass. **Children become what they are addressed as. A just society must therefore watch its words as well as its laws.**"
+   ],
+   "plus": [
+    {
+     "b": "Study",
+     "t": "Goffman's Asylums (1961) shows what happens to a self from which clothes, name and privacy are taken."
+    },
+    {
+     "b": "Method",
+     "t": "Manford Kuhn asked people to give twenty answers to the question Who am I?"
+    },
+    {
+     "b": "Name",
+     "t": "Blumer invented the term symbolic interactionism in 1937."
+    }
+   ]
+  }
  ]
 }

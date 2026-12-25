@@ -171,12 +171,45 @@
    "u": "https://plato.stanford.edu/entries/feminism-family/"
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "topics": [
   "s1l32",
   "s1l33",
   "s1l34",
   "s1l35",
   "s1l36"
+ ],
+ "qa": [
+  {
+   "q": "Is the joint family in India disappearing? Discuss with reference to household, family and the changing position of women.",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "Every generation has announced the end of the joint family. The answer depends on what is counted. A **household** lives under one roof and shares a hearth and a budget. A **family** is bound by kinship. A man in Dubai and his wife in Kerala are one family in two households. Much confusion about decline has come from mixing the two.",
+    "The **definitions** already contain the debate. **Iravati Karve** described the joint family as a group that lives under one roof, eats food cooked at one hearth, holds property in common and takes part in common worship. **I.P. Desai** answered that jointness is a matter of relations and obligations, not of roof and hearth. By Karve's measure it has become rarer. By Desai's measure money sent home every month and help in illness are signs that it continues.",
+    "Theories of **modernisation** predicted decline. **William J. Goode** foresaw in 1963 that industrial society would bring the conjugal family everywhere. **Parsons** thought that only the first socialisation of children and the stabilisation of adult personalities would remain. Historians corrected the picture. **Peter Laslett** found that English households were small long before the factories. **A.M. Shah** showed that large joint households were never the majority in India. People died early, brothers divided, and the poor had nothing to share.",
+    "The **position of women** shows what a mere count of kitchens hides. **Leela Dube** described how girls learn to regard their father's house as a temporary one. **Deniz Kandiyoti** spoke of a patriarchal bargain, in which the young bride accepts rules because she may be mother-in-law one day. For **Amartya Sen** the household is an arena of cooperative conflict. **Bina Agarwal** showed that land in a woman's name strengthens her more than a job. A smaller household may bring more freedom. It may also leave one woman alone with all the work.",
+    "**Present trends** point to change without collapse. Households are becoming smaller, and the number of children has fallen to about two per woman. Marriage remains nearly universal and is mostly arranged, though the bride and groom have more to say. Marriages between castes are few. The elderly live longer, and the law of 2007 obliges children to maintain their parents, a sign that custom is no longer enough. **Patricia Uberoi** has shown how films celebrate the large family at the very moment when it becomes difficult.",
+    "The joint **household** is therefore becoming less common, while many joint **obligations** remain. What is truly in crisis is care, which women gave free for a long time. A fair future needs equal inheritance in practice, shared housework and public support for children and the old. **The family is changing its clothes and not dying. The question is who will do the washing.**"
+   ],
+   "plus": [
+    {
+     "b": "Data",
+     "t": "In 2024 women of working age who did housework spent 305 minutes a day on it, men 86."
+    },
+    {
+     "b": "Law",
+     "t": "Daughters received equal shares under the Hindu Succession Act in 2005."
+    },
+    {
+     "b": "Debate",
+     "t": "Kathleen Gough's work on the Nayars questioned Murdock's claim that the nuclear family is universal."
+    },
+    {
+     "b": "Concept",
+     "t": "Uma Chakravarti's Brahmanical patriarchy connects caste purity with control over women."
+    }
+   ]
+  }
  ]
 }

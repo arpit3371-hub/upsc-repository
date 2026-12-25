@@ -2253,7 +2253,8 @@
    "Modernity, social change in Europe and the birth of sociology",
    "Scope of sociology and its relation to other social sciences",
    "Sociology and common sense"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "soc-science",
@@ -2276,7 +2277,8 @@
    "Positivism and its critique",
    "Fact, value and objectivity",
    "Non-positivist methodologies"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "soc-methods",
@@ -2296,7 +2298,8 @@
    "Techniques of data collection",
    "Variables, hypothesis and sampling",
    "Reliability, validity and research ethics"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "soc-marx",
@@ -2314,7 +2317,8 @@
    "Mode of production",
    "Alienation",
    "Class and class struggle"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "soc-durkheim",
@@ -2332,7 +2336,8 @@
    "The division of labour and solidarity",
    "Suicide",
    "Religion and society"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "soc-weber",
@@ -2351,7 +2356,8 @@
    "Authority",
    "Bureaucracy",
    "The Protestant ethic and the spirit of capitalism"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "soc-parsons",
@@ -2367,7 +2373,8 @@
   "concepts": [
    "The social system and AGIL",
    "Pattern variables"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "soc-merton",
@@ -2384,7 +2391,8 @@
    "Manifest and latent functions",
    "Conformity and deviance: strain theory",
    "Reference groups"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "soc-mead",
@@ -2400,7 +2408,8 @@
   "concepts": [
    "The self and its emergence",
    "The I and the me, and the legacy of interactionism"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "soc-stratification",
@@ -2422,7 +2431,8 @@
    "Theories of stratification II: Weber and after",
    "Gender, ethnicity and race as dimensions of stratification",
    "Social mobility"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "soc-work",
@@ -2441,7 +2451,8 @@
    "Work in slave, feudal and industrial society",
    "Formal and informal organisation of work",
    "Labour and society"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "soc-politics",
@@ -2462,7 +2473,8 @@
    "Power elite, bureaucracy, pressure groups and parties",
    "Nation, State, citizenship, democracy, civil society and ideology",
    "Protest, collective action, movements and revolution"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "soc-religion",
@@ -2482,7 +2494,8 @@
    "Types of religious practice: animism, monism, pluralism, sects and cults",
    "Religion and science; secularisation",
    "Religious revivalism and fundamentalism"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "soc-kinship",
@@ -2504,7 +2517,8 @@
    "Types of family, and lineage and descent",
    "Patriarchy and the sexual division of labour",
    "Contemporary trends in family and marriage"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "soc-change",
@@ -2526,6 +2540,7 @@
    "Development and dependency",
    "Agents of social change, education and social change",
    "Science, technology and social change"
-  ]
+  ],
+  "qa": 1
  }
 ]

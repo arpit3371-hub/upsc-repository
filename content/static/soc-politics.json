@@ -160,11 +160,44 @@
    "u": "https://en.wikipedia.org/wiki/Imagined_community"
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "topics": [
   "s1l25",
   "s1l26",
   "s1l27",
   "s1l28"
+ ],
+ "qa": [
+  {
+   "q": "Compare pluralist, elite and Marxist views of power. Is there a power elite in India?",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "**Max Weber** defined power as the chance to carry out one's will in a common action even against the resistance of others. Democracy promises that this chance belongs to the people. Sociologists disagree about who really has it. Pluralists find many centres, elite theorists a few persons at the top, and Marxists a class behind them. India offers evidence for each of them.",
+    "For **pluralists** such as **Robert Dahl** power must be seen at work. One studies decisions and asks whose proposal wins. **Peter Bachrach and Morton Baratz** found a second face in 1962, the power to keep a question from being decided at all. **Steven Lukes** added a third dimension in 1974. The highest power is to shape wishes so that people do not even notice a grievance. The critics thus showed that a peaceful meeting may be a sign of successful power.",
+    "**Elite theory** is older. **Vilfredo Pareto** described lions and foxes and the circulation of elites. **Gaetano Mosca** stressed the organisation of the few, and **Robert Michels** found the iron law of oligarchy even in parties that fought for equality. **C. Wright Mills**, in The Power Elite (1956), saw the great American decisions in the hands of the leaders of corporations, military and government. They come from the same schools, change chairs and think alike.",
+    "**Marxists** such as **Paul Sweezy** answered that Mills had described symptoms. Behind the three institutions stands one class, and the structure works for it even when its members do not sit in government. **Michel Foucault** changed the question once more. Power circulates and works through knowledge, in schools, barracks and hospitals. **James Scott** showed the weapons of the weak: slow work, false obedience and gossip. Power is therefore neither only at the top nor absent below.",
+    "In **India** a modernising elite, mostly upper-caste, English-speaking and urban, led the State after independence. Since then farmers, backward castes and, to a lesser degree, Dalits have entered politics. The elites of media, higher courts and universities have changed least. Dynasties, wealthy candidates and movement from public office to company boards speak for the thesis of Mills. Elections that throw out the powerful, federalism and quarrels between regions speak against it. **Pranab Bardhan** described a coalition that has to pay each member.",
+    "India therefore has **several elites with close connections** and no single closed circle. The word strategic elites, used by **Suzanne Keller**, fits better, but it should not make us too calm. Votes have opened the political door wider than the doors of property, culture and law. **The hope of democracy is not that there will be no elites. It is that they watch each other, and that the door can be opened from below.**"
+   ],
+   "plus": [
+    {
+     "b": "Village example",
+     "t": "A woman is sarpanch and her husband speaks. Dahl, Lukes and Foucault would each notice something else."
+    },
+    {
+     "b": "Concept",
+     "t": "Bourdieu's symbolic violence is domination that is not recognised as such."
+    },
+    {
+     "b": "Critic",
+     "t": "Parsons saw power also as a capacity of the whole system to reach common goals."
+    },
+    {
+     "b": "Civil society",
+     "t": "Partha Chatterjee separates a small civil society from political society."
+    }
+   ]
+  }
  ]
 }

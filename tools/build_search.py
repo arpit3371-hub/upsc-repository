@@ -28,6 +28,15 @@ def cut(s, n=260):
     if len(s) <= n: return s
     c = s[:n]; k = max(c.rfind('. '), c.rfind('? '))
     return c[:k + 1] if k > n * .45 else c[:c.rfind(' ')] + '…'
+# Guard: the site never links to or names pages made for exam preparation. The build stops if one is found.
+_bad = []
+for _p in glob.glob(B + '**/*.json', recursive=True):
+    if _p.endswith('search.json'): continue
+    for _h in re.findall(r'https?://([^/"\s]+)(/[^"\s]*)?', open(_p, encoding='utf-8').read()):
+        h, path = _h[0].lower(), _h[1].lower()
+        if h.endswith('upsc.gov.in') or h == 'github.com': continue
+        if re.search(r'ias\b|^ias|\.ias|upsc|currentaffairs|civils|coaching|exam|prep', h) or re.search(r'/(upsc|current-affairs|daily-current-affairs)[/-]', path): _bad.append((os.path.relpath(_p, B), h + path))
+if _bad: raise SystemExit('Exam-preparation links found, replace them with official, academic or news sources:\n' + '\n'.join(map(' '.join, _bad)))
 R = []  # type, title, group, link, jump, gist, text
 add = lambda t, title, sub, link, jump, gist, text: R.append([t, title, sub, link, jump, cut(gist), text])
 for e in J('static/index.json'):

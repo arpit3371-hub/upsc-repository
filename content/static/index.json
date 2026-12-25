@@ -3008,5 +3008,51 @@
    "Leadership: modern theories"
   ],
   "qa": 2
+ },
+ {
+  "id": "pa-organisation-theory",
+  "opt": "public-administration",
+  "topic": "pa1l26",
+  "topics": [
+   "pa1l26",
+   "pa1l27"
+  ],
+  "gs": "Paper I",
+  "subject": "Organisations",
+  "title": "Theories of organisation: systems and contingency",
+  "summary": "The organisation as an open system that lives from its surroundings, and the discovery that there is no one best way to organise.",
+  "concepts": [
+   "Systems theory",
+   "Contingency theory"
+  ],
+  "qa": 1
+ },
+ {
+  "id": "pa-organisation-forms",
+  "opt": "public-administration",
+  "topic": "pa1l28",
+  "topics": [
+   "pa1l28",
+   "pa1l29",
+   "pa1l30",
+   "pa1l31",
+   "pa1l32",
+   "pa1l33",
+   "pa1l34"
+  ],
+  "gs": "Paper I",
+  "subject": "Organisations",
+  "title": "Structure and forms of public organisations",
+  "summary": "Ministries and departments, corporations and companies, boards and commissions, ad hoc and advisory bodies, headquarters and the field, regulators, and public-private partnerships.",
+  "concepts": [
+   "Ministries and departments",
+   "Public corporations and companies",
+   "Boards and commissions",
+   "Ad hoc and advisory bodies",
+   "Headquarters and field relationships",
+   "Regulatory authorities",
+   "Public-private partnerships"
+  ],
+  "qa": 3
  }
 ]

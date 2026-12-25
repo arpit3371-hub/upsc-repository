@@ -3,18 +3,145 @@
  "telegram": "https://t.me/upsccontentnotes",
  "contact": [],
  "faq": [
-  {"k": "what can you do how to use helper chat ask mimansa help who are you bot agent ai robot", "a": "I search everything on this website: notes, news analysis, monthly news, value additions, key figures and model answers. Type a topic, a question or a figure you need, and I show the passage with its link. I am a search helper and not a teacher, so I never write answers of my own.", "l": [["All static notes", "static"], ["Key figures", "numbers"]]},
-  {"k": "how often update updated daily time new content when website refreshed", "a": "The website is updated every day at about 11:30 AM India time. The date of the last update stands at the bottom of each page.", "l": [["Today", "today"]]},
-  {"k": "save notes bookmark my notes saved where", "a": "Open a note, a news issue or a value addition and choose Save to my notes. Your list is under My notes. It is kept only on your own device and browser, so clearing the browser removes it.", "l": [["My notes", "saved"]]},
-  {"k": "download pdf print offline copy text notes", "a": "There is no PDF download at present. Copy as notes puts the full text on your clipboard, so you can paste it into a document. You can also use the print option of your browser and choose Save as PDF.", "l": [["All static notes", "static"]]},
-  {"k": "prelims practice mcq test quiz mock bow and arrow questions practise", "a": "Prelims Bow and Arrow has multiple-choice questions in the style of the 2026 paper, each with an explanation. Your answers are kept only on your device.", "l": [["Prelims Bow and Arrow", "prelims"]]},
-  {"k": "mains practice answer writing essay case study questions model answers bow and arrow format points", "a": "Mains Bow and Arrow has questions with full model answers. Static notes also have model answers at the end of the chapter. GS answers have 7 points in each part for 10 marks and 9 for 15 marks. Optional answers are in paragraphs with scholars.", "l": [["Mains Bow and Arrow", "mains"], ["All static notes", "static"]]},
-  {"k": "optional subjects available psir sociology syllabus which optional", "a": "PSIR and Sociology have notes at present. Other optional subjects show their syllabus, and notes are added step by step.", "l": [["Optional subjects", "optional"]]},
-  {"k": "telegram channel join group", "a": "You can join the Telegram channel with the link below.", "l": [], "tg": 1},
-  {"k": "is it free price fee payment cost subscription paid login register account", "a": "The website is free. You need no account and no payment.", "l": [["Today", "today"]]},
-  {"k": "sources verified trust reliable correct how checked accuracy", "a": "Notes and figures name their sources. Facts are checked with official releases, judgments, reports or independent reports, but mistakes are possible. If you find one, choose Report a problem and we will check it.", "l": [["Key figures", "numbers"]]},
-  {"k": "who made founder owner arpit jain about website mimansa meaning", "a": "Mimansa: The Well of Analysis was founded by Arpit Jain, researcher and PhD scholar.", "l": [["About", "about"]]},
-  {"k": "monthly news magazine current affairs month compilation", "a": "Monthly news collects each month in three parts: main topics with full analysis, Prelims snapshots and news in brief. You can filter it by paper and subject.", "l": [["Monthly news", "month"]]},
-  {"k": "case law committee of the day live", "a": "The Live page explains one judgment and one committee report every day.", "l": [["Live", "live"]]}
- ]
+  {
+   "k": "what can you do how to use helper chat ask mimansa help who are you bot agent ai robot",
+   "a": "I search everything on this website: notes, news analysis, monthly news, value additions, key figures and model answers. Type a topic, a question or a figure you need, and I show the passage with its link. I am a search helper and not a teacher, so I never write answers of my own.",
+   "l": [
+    [
+     "All static notes",
+     "static"
+    ],
+    [
+     "Key figures",
+     "numbers"
+    ]
+   ]
+  },
+  {
+   "k": "how often update updated daily time new content when website refreshed",
+   "a": "The website is updated every day at about 11:30 AM India time. The date of the last update stands at the bottom of each page.",
+   "l": [
+    [
+     "Today",
+     "today"
+    ]
+   ]
+  },
+  {
+   "k": "save notes bookmark my notes saved where",
+   "a": "Open a note, a news issue or a value addition and choose Save to my notes. Your list is under My notes. It is kept only on your own device and browser, so clearing the browser removes it.",
+   "l": [
+    [
+     "My notes",
+     "saved"
+    ]
+   ]
+  },
+  {
+   "k": "download pdf print offline copy text notes",
+   "a": "There is no PDF download at present. Copy as notes puts the full text on your clipboard, so you can paste it into a document. You can also use the print option of your browser and choose Save as PDF.",
+   "l": [
+    [
+     "All static notes",
+     "static"
+    ]
+   ]
+  },
+  {
+   "k": "prelims practice mcq test quiz mock bow and arrow questions practise",
+   "a": "Prelims Bow and Arrow has multiple-choice questions in the style of the 2026 paper, each with an explanation. Your answers are kept only on your device.",
+   "l": [
+    [
+     "Prelims Bow and Arrow",
+     "prelims"
+    ]
+   ]
+  },
+  {
+   "k": "mains practice answer writing essay case study questions model answers bow and arrow format points",
+   "a": "Mains Bow and Arrow has questions with full model answers. Static notes also have model answers at the end of the chapter. GS answers have 7 points in each part for 10 marks and 9 for 15 marks. Optional answers are in paragraphs with scholars.",
+   "l": [
+    [
+     "Mains Bow and Arrow",
+     "mains"
+    ],
+    [
+     "All static notes",
+     "static"
+    ]
+   ]
+  },
+  {
+   "k": "optional subjects available psir sociology syllabus which optional",
+   "a": "PSIR and Sociology have notes at present. Other optional subjects show their syllabus, and notes are added step by step.",
+   "l": [
+    [
+     "Optional subjects",
+     "optional"
+    ]
+   ]
+  },
+  {
+   "k": "telegram channel join group",
+   "a": "You can join the Telegram channel with the link below.",
+   "l": [],
+   "tg": 1
+  },
+  {
+   "k": "is it free price fee payment cost subscription paid login register account",
+   "a": "The website is free. You need no account and no payment.",
+   "l": [
+    [
+     "Today",
+     "today"
+    ]
+   ]
+  },
+  {
+   "k": "sources verified trust reliable correct how checked accuracy",
+   "a": "Notes and figures name their sources. Facts are checked with official releases, judgments, reports or independent reports, but mistakes are possible. If you find one, choose Report a problem and we will check it.",
+   "l": [
+    [
+     "Key figures",
+     "numbers"
+    ]
+   ]
+  },
+  {
+   "k": "who made founder owner arpit jain about website mimansa meaning",
+   "a": "Mimansa: The Well of Analysis was founded by Arpit Jain, researcher and PhD scholar.",
+   "l": [
+    [
+     "About",
+     "about"
+    ]
+   ]
+  },
+  {
+   "k": "monthly news magazine current affairs month compilation",
+   "a": "Monthly news collects each month in three parts: main topics with full analysis, Prelims snapshots and news in brief. You can filter it by paper and subject.",
+   "l": [
+    [
+     "Monthly news",
+     "month"
+    ]
+   ]
+  },
+  {
+   "k": "case law committee of the day live",
+   "a": "The Live page explains one judgment and one committee report every day.",
+   "l": [
+    [
+     "Live",
+     "live"
+    ]
+   ]
+  },
+  {
+   "k": "email address contact mail id write to you complaint",
+   "a": "You can write to arpitjn765@gmail.com. Please name the page and say what is wrong or what you need.",
+   "l": []
+  }
+ ],
+ "email": "arpitjn765@gmail.com"
 }

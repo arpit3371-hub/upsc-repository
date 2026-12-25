@@ -2918,5 +2918,49 @@
    "New Public Management"
   ],
   "qa": 2
+ },
+ {
+  "id": "pa-classical-thought",
+  "opt": "public-administration",
+  "topic": "pa1l9",
+  "topics": [
+   "pa1l9",
+   "pa1l10",
+   "pa1l11"
+  ],
+  "gs": "Paper I",
+  "subject": "Administrative thought",
+  "title": "Scientific management, classical theory and Weber",
+  "summary": "Taylor and the scientific management movement, the classical principles of Fayol, Gulick and Urwick, and Weber's bureaucracy with its critics and successors.",
+  "concepts": [
+   "Scientific management and the scientific management movement",
+   "Classical theory",
+   "Weber's bureaucratic model, its critique and post-Weberian developments"
+  ],
+  "qa": 2
+ },
+ {
+  "id": "pa-behavioural-thought",
+  "opt": "public-administration",
+  "topic": "pa1l12",
+  "topics": [
+   "pa1l12",
+   "pa1l13",
+   "pa1l14",
+   "pa1l15",
+   "pa1l16"
+  ],
+  "gs": "Paper I",
+  "subject": "Administrative thought",
+  "title": "Follett, Mayo, Barnard, Simon and participative management",
+  "summary": "Mary Parker Follett's dynamic administration, the Hawthorne studies, Barnard's executive, Simon's theory of decisions, and the participative management of McGregor, Likert and Argyris.",
+  "concepts": [
+   "Dynamic administration: Mary Parker Follett",
+   "The human relations school: Elton Mayo and others",
+   "The functions of the executive: Chester Barnard",
+   "Simon's decision-making theory",
+   "Participative management: McGregor, Likert and Argyris"
+  ],
+  "qa": 2
  }
 ]

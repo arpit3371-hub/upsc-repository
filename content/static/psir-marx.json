@@ -108,7 +108,7 @@
    "u": "https://www.marxists.org/archive/marx/works/1875/gotha/ch01.htm"
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "concepts": [
   {
    "h": "Life and the three sources of Marx's thought",
@@ -216,6 +216,35 @@
     "Indian thinkers used him in different ways. **R.P. Dutt** developed his account of plunder and industrial ruin. **Ambedkar** thought that caste, a division of labourers and not only of labour, had been missed. **M.N. Roy** began from him and ended in criticism. The fair judgment is that Marx saw the double nature of colonial rule better than most, but borrowed too much from its own picture of an unchanging East."
    ],
    "src": "The British Rule in India, 1853; Preface of 1859 (Marxists Internet Archive)"
+  }
+ ],
+ "qa": [
+  {
+   "q": "Discuss Marx's theory of alienation. Is there a break between the young and the mature Marx?",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "A worker builds a house in which she will never live, at a speed she did not choose, beside people she must compete with. The young Marx gave this experience a philosophical name. The Economic and Philosophic Manuscripts of 1844 were published only in 1932 and revealed a humanist whom few had known. Since then readers have asked whether this Marx survived in the author of Capital.",
+    "The idea has **two sources**. **Hegel** had described how Spirit loses itself in the world and returns to itself. **Feuerbach** turned this upside down: human beings project their best powers onto God and then bow before their own creation. Marx carried the thought from heaven to the factory. What rules over us is not God but the product of our own labour in the hands of another.",
+    "Alienation has **four sides**. The worker is separated from the product, which belongs to the owner. She is separated from the activity, which is forced and not chosen. She is separated from her human nature, because free and conscious creation becomes a mere means to stay alive. And she is separated from other people, who appear as rivals or masters. The cause is private ownership of the means of production, and so higher wages alone cannot cure it.",
+    "**Louis Althusser**, in For Marx (1965), spoke of an epistemological break around 1845. After it, he held, science replaced humanism and structures took the place of human essence. **Shlomo Avineri**, **Erich Fromm** and **Bertell Ollman** see continuity. The Grundrisse of 1857 and 1858 uses the term often. In Capital the **fetishism of commodities** describes again how relations between persons take the form of relations between things. The language becomes economic. The complaint remains moral.",
+    "**Critics** ask further questions. Was work under State socialism less alienated when the plan came from an office? Does Marx expect too much from labour and too little from leisure, family and politics? **Hannah Arendt** thought that he did not separate labour clearly from work and action. **Ambedkar** had seen a form of separation that begins at birth. In caste it is not only the product but the person of the worker that is treated as impure.",
+    "The theory still helps to describe the delivery rider who obeys an application, or the call centre worker who must change her name and accent. The evidence supports continuity more than a break. Marx moved from the language of essence to an analysis of capital, but one question connects both. **Why do people feel powerless before a world which they themselves have made?** Without this question Capital would be a book about prices."
+   ],
+   "plus": [
+    {
+     "b": "Text",
+     "t": "The Manuscripts of 1844 and the section on fetishism in Capital should be read together."
+    },
+    {
+     "b": "Compare",
+     "t": "Weber's rationalisation explains loss of meaning through bureaucracy and not only through property."
+    },
+    {
+     "b": "Exam tip",
+     "t": "Name all four sides of alienation before you discuss Althusser."
+    }
+   ]
   }
  ]
 }

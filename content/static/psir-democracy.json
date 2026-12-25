@@ -109,7 +109,7 @@
    "u": ""
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "concepts": [
   {
    "h": "From Athens to mass democracy: the evolution of an idea",
@@ -220,6 +220,35 @@
     "The lesson is old. Ambedkar said that democracy in India is only a **top-dressing**. A constitution protects a democracy just as long as **enough people protect the constitution**."
    ],
    "src": "Reference entries on democratic backsliding and populism; Stanford Encyclopedia of Philosophy, entry on democracy"
+  }
+ ],
+ "qa": [
+  {
+   "q": "Compare the elitist, participatory and deliberative models of democracy.",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "Democracy means rule by the people, but theorists disagree about what the people should do. For the elitist they choose rulers. For the participatory democrat they take part in decisions. For the deliberative democrat they give and examine reasons. The three models answer different fears: of incompetent masses, of passive citizens and of thoughtless majorities.",
+    "The **elitist** model begins with a hard observation. Mosca and Pareto held that a minority rules in every society. **Robert Michels** studied socialist parties and concluded, \"Who says organization, says oligarchy.\" **Joseph Schumpeter** built this fact into his definition in Capitalism, Socialism and Democracy (1942). Democracy is a method in which leaders gain power \"by means of a competitive struggle for the people's vote\". **Robert Dahl** softened the picture. He saw not one elite but many groups, and called the real system polyarchy. The model is realistic. Its price is a citizen who is important for one day in five years.",
+    "The **participatory** model takes its inspiration from Rousseau, for whom the will cannot be represented. **Carole Pateman**, in Participation and Democratic Theory (1970), argued that people learn democracy by practising it, above all at work. **Benjamin Barber** contrasted thin with strong democracy in 1984. Critics ask about time and power. Dahl wondered how many meetings a person can attend. **Jane Mansbridge** found that even small town meetings know fear of conflict and unequal voice.",
+    "The **deliberative** model accepts representation but asks for better reasons. **Jürgen Habermas** links the informal public sphere with formal institutions. **John Rawls** speaks of public reason, and **Joshua Cohen** describes a free, reasoned and equal procedure. A decision is legitimate not because many hands were raised, but because those affected could accept its grounds. Feminists and others answer that calm argument favours the educated. Protest, story and anger may also carry truth.",
+    "**India** contains all three. National elections with their leaders and money come close to Schumpeter. The gram sabha and Kerala's People's Plan Campaign of 1996 belong to participation. Parliamentary committees and public hearings should serve deliberation, though they are often hurried. India also corrects the theories. The poor vote in great numbers, which contradicts the picture of an apathetic mass, and caste shows that a small assembly can be less free than a large one.",
+    "The models should therefore be seen as layers. Competition removes bad rulers, participation forms citizens and deliberation improves judgment. A democracy that has only the first is safe but thin. One that tries the other two without the first may lose the means to say no."
+   ],
+   "plus": [
+    {
+     "b": "Scholar",
+     "t": "Pateman joins democracy with work, home and daily life."
+    },
+    {
+     "b": "Argument",
+     "t": "Sen observed that no major famine has occurred in a functioning democracy with a free press."
+    },
+    {
+     "b": "Warning",
+     "t": "Tocqueville feared the tyranny of the majority and a mild despotism."
+    }
+   ]
   }
  ]
 }

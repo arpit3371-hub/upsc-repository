@@ -68,7 +68,7 @@
    "u": "https://plato.stanford.edu/entries/plato-ethics-politics/"
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "concepts": [
   {
    "h": "Life, times and method of Plato",
@@ -175,6 +175,35 @@
     "So the Laws is not a rejection of the Republic. The aim, a virtuous and united city ruled by reason, is the same. What changes is the **means**: reason now speaks through law, because perfect rulers cannot be expected. One may say that Plato first asked what is best, and then asked what is possible."
    ],
    "src": "Statesman and Laws (Jowett); Internet Encyclopedia of Philosophy"
+  }
+ ],
+ "qa": [
+  {
+   "q": "Critically examine Plato's theory of justice. Is Popper right to call Plato an enemy of the open society?",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "Plato wrote after Athens had lost a war and executed Socrates by lawful vote. The Republic is his answer to this double failure. It asks what justice is, in the city and in the soul. The answer is powerful because it ties politics to character. It is troubling because it leaves so little room for disagreement.",
+    "Plato first removes the **common views**. For Cephalus and Polemarchus justice is telling the truth and paying debts. For **Thrasymachus** it is the interest of the stronger. Glaucon sees a contract among the weak and tells of the ring of Gyges, which makes its owner invisible. Would anyone be just if nobody could see? Plato must show that justice is good for the just person and not merely useful in public.",
+    "His **own theory** rests on function. The city has rulers, auxiliaries and producers, and the soul has reason, spirit and appetite. Justice exists when each part does \"one's own business\" and does not interfere with the rest. The wise rule, the brave defend and the many provide. Education selects and forms the guardians. They live without private property and family so that no private interest may divide them from the city.",
+    "**Criticism** began with **Aristotle**, who found the city too unified and preferred the experience of many and the rule of law. **George Sabine** noted that the theory says little about rights and legal protection. Justice becomes a harmony of duties. A cobbler may be excellent at his work and still wish to be heard on war and taxes. To this wish the Republic gives no place.",
+    "**Karl Popper**, in The Open Society and Its Enemies (1945), went much further. He charged Plato with totalitarianism: closed classes, censorship, a noble lie and hatred of change. In place of \"who should rule?\" we should ask how to prevent bad rulers from doing too much harm. Defenders reply that Plato's guardians own nothing, that ability may move a child to another class, that women can rule, and that the Laws accepts law and mixed government. **Leo Strauss** and Allan Bloom even read the ideal city with irony. **Ronald Levinson** answered Popper in a long book.",
+    "Popper is right about the **danger** and unjust about the intention. Plato wanted to save politics from greed and ignorance, not to build a modern police State. But a truth known only to a few cannot be corrected by the many. For India the lesson is double. Offices need training and integrity, as Plato saw. A system of fixed work by birth, justified in the name of harmony, is precisely what our Constitution refuses."
+   ],
+   "plus": [
+    {
+     "b": "Text",
+     "t": "The myth of the metals tells citizens that they are brothers born of one earth but mixed with different metals."
+    },
+    {
+     "b": "Compare",
+     "t": "Plato seeks harmony of functions. Rawls seeks fair terms among free and equal persons."
+    },
+    {
+     "b": "Scholar",
+     "t": "Hannah Arendt thought that Plato replaced action among equals with the model of a craftsman."
+    }
+   ]
   }
  ]
 }

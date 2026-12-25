@@ -65,33 +65,7 @@
     "A further **Amendment Bill of 2026** was introduced in March. It would let a designated authority deal with assets created from foreign funds when a registration ends. In August it was referred to a Joint Committee of Parliament. Supporters speak of national security and of property left without control. Critics fear pressure on organisations that disagree with the government and on institutions run by minorities. A fair law should separate the two concerns. Money used for a crime must be traced quickly. A disagreement on a dam or a mine is not a crime.",
     "The Second Administrative Reforms Commission and many scholars recommend a relation of **critical partnership**. Government should fund work through open competition, pay on time and not treat an NGO as a cheap contractor. The organisation should publish its accounts, protect the people it serves and keep the freedom to criticise. **A State that listens only to its friends will hear about failure last.** Civil society is most useful to a government exactly when it is inconvenient."
    ],
-   "src": "Supreme Court Observer on Noel Harper (2022); Akashvani and other reports on the FCRA Amendment Bill, 2026",
-   "dia": {
-    "type": "tree",
-    "title": "Civil society and its parts",
-    "items": [
-     {
-      "b": "Civil society",
-      "t": "Voluntary life between family and State"
-     },
-     {
-      "b": "NGOs",
-      "t": "Service, advocacy and watch over power"
-     },
-     {
-      "b": "Community groups",
-      "t": "SHGs, forest committees, user groups"
-     },
-     {
-      "b": "Unions and cooperatives",
-      "t": "Workers and producers acting together"
-     },
-     {
-      "b": "Movements",
-      "t": "Public pressure for rights and nature"
-     }
-    ]
-   }
+   "src": "Supreme Court Observer on Noel Harper (2022); Akashvani and other reports on the FCRA Amendment Bill, 2026"
   },
   {
    "h": "Self-help groups: from thrift to livelihood",
@@ -146,33 +120,7 @@
     "**Local communities** are more than a target group. **Elinor Ostrom**, who received the Nobel Memorial Prize in economics in 2009, showed that people can manage forests, fisheries and irrigation by their own rules. Neither private property nor State control is always needed. She named conditions such as clear boundaries, fair rules, monitoring by users and cheap settlement of disputes. Van panchayats in Uttarakhand and joint forest work in several States give Indian examples with mixed results.",
     "**Pressure groups** and movements add conflict, and conflict is not always a failure of development. **Rajni Kothari** saw in the grass-roots movements of the 1980s a response to parties that had stopped listening. Farmers, displaced families and environmental groups force a hidden cost into public debate. Their claims may contradict one another. A dam gives water to one district and takes land from another. Government cannot satisfy everyone, but it can hear all, compensate fairly and give reasons.",
     "How can these interests be **balanced**? Each partnership should have a written aim, a period and an end. Beneficiaries should sit where money is divided. Results and failures should be public. The State must keep its own responsibility for rights such as schooling and health, even when another body delivers them. Small organisations need simple rules and timely payment, while large ones need deeper audit. **A good partner prepares for the day when it is no longer needed.** That sentence is a fair test for a donor, an NGO and a government department alike."
-   ],
-   "dia": {
-    "type": "tree",
-    "title": "Who takes part in development?",
-    "items": [
-     {
-      "b": "Village or town",
-      "t": "People as partners and not only as receivers"
-     },
-     {
-      "b": "State",
-      "t": "Rights, money and regulation"
-     },
-     {
-      "b": "Donors",
-      "t": "Funds and knowledge, with conditions"
-     },
-     {
-      "b": "Companies",
-      "t": "Investment and social spending"
-     },
-     {
-      "b": "NGOs and groups",
-      "t": "Trust, new methods and criticism"
-     }
-    ]
-   }
+   ]
   }
  ],
  "traps": [
@@ -410,13 +358,5 @@
     }
    ]
   }
- ],
- "image": {
-  "src": "img/women-work.jpg",
-  "alt": "Women planting rice in Assam",
-  "author": "ঈশান জ্যোতি বৰা",
-  "licence": "CC BY-SA 4.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "page": "https://commons.wikimedia.org/wiki/File:Women_planting_seedlings_at_a_paddy_field_of_Assam.jpg"
- }
+ ]
 }

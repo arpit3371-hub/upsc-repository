@@ -71,7 +71,7 @@
    "u": "https://plato.stanford.edu/entries/mill-moral-political/"
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "concepts": [
   {
    "h": "Life, education and the revision of Bentham",
@@ -180,6 +180,35 @@
     "His limits at home follow the same pattern: **extra votes for the educated** and no vote for those who cannot **\"read, write, and, I will add, perform the common operations of arithmetic\"**, or who receive poor relief. In both cases he valued **competence** above equal standing. The makers of the Indian Constitution took the opposite road. They gave the vote to every adult, most of them unable to read, and trusted participation itself to be the school."
    ],
    "src": "On Liberty, chapter 1; Considerations on Representative Government, chapters 4, 16 and 18; Stanford Encyclopedia of Philosophy"
+  }
+ ],
+ "qa": [
+  {
+   "q": "\"Mill was the prophet of an empty liberty and an abstract individual.\" Critically examine Barker's judgment.",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "**Ernest Barker's** sentence is among the best known verdicts on John Stuart Mill. He meant that Mill had no clear philosophy of rights to give content to liberty, and that he cut the individual from the society that forms him. The criticism touches real weaknesses. It also overlooks what Mill feared and what he hoped for.",
+    "On Liberty (1859) defends \"one very simple principle\". Power may be used over a person against his will only \"to prevent harm to others\". Mill had read **Tocqueville** and saw a new danger, the tyranny of the majority, which works through opinion as well as law and enslaves the soul itself. He therefore protects thought, taste and association. Silencing an opinion robs the human race, since it may be true, partly true, or needed to keep truth alive.",
+    "Is such liberty **empty**? Barker is right that Mill rejects abstract rights and appeals to utility. Rights seem to rest on a calculation that could one day turn against them. **Isaiah Berlin** noticed that Mill cared for freedom and variety more than for happiness and so went beyond his own doctrine. But the content is not missing. It is **individuality**. \"Human nature is not a machine to be built after a model\" but a tree, which must grow on all sides. Liberty is good because it lets such growth happen.",
+    "Is the individual **abstract**? The line between acts that concern only oneself and acts that concern others is indeed difficult. A drinker has a family, and a speaker has listeners. **James Fitzjames Stephen** and later **Patrick Devlin** argued that society may defend its shared morality. Yet Mill's own examples are social. He regulates trade, demands education for children and sees people learn through \"different experiments of living\". In Representative Government and in his support for workers' cooperatives the individual grows by taking part.",
+    "The **deeper weakness** lies elsewhere. Mill excluded \"backward states of society\" from liberty and accepted despotism there, while he worked for the East India Company. **Bhikhu Parekh** and **Uday Mehta** see in this the arrogance of his liberalism. The tree could grow freely in England, while in India a gardener was needed. His plan for extra votes for the educated shows a similar distrust. His defence of the equality of women, on the other hand, was far ahead of his time.",
+    "Barker's judgment is therefore half true. Mill's foundation is uncertain, but his liberty has a rich content, and his individual lives among others. In India the harm principle helps in debates on speech, private life and personal choice. **What we must add is what Mill denied to our ancestors: the same liberty for every people, without a certificate of maturity.**"
+   ],
+   "plus": [
+    {
+     "b": "Quote",
+     "t": "\"The peculiar evil of silencing the expression of an opinion is, that it is robbing the human race.\""
+    },
+    {
+     "b": "Case link",
+     "t": "Rajbala (2015) upheld minimum schooling for panchayat candidates in Haryana, a question close to Mill's debate on competence."
+    },
+    {
+     "b": "Scholar",
+     "t": "Dennis Thompson reads Mill as a balance between participation and competence."
+    }
+   ]
   }
  ]
 }

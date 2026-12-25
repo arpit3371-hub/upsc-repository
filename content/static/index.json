@@ -1297,7 +1297,8 @@
    "Relational and complex equality",
    "Equality and liberty",
    "Affirmative action"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "psir-rights",
@@ -1316,7 +1317,8 @@
    "Three generations of human rights and their protection",
    "Human rights: universalism and cultural relativism",
    "Rights in conflict: trumps, limits and duties"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "psir-democracy",
@@ -1335,7 +1337,8 @@
    "Deliberative democracy",
    "Majority rule, minorities and constitutional limits",
    "Democracy under strain: populism, inequality and backsliding"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "psir-power",
@@ -1353,7 +1356,8 @@
    "Legitimacy and legitimation crisis",
    "Feminist and postcolonial views of power and hegemony",
    "Ideology and the end of ideology debate"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "psir-ideologies",
@@ -1376,7 +1380,8 @@
    "Gandhism as an ideology",
    "Feminism",
    "Schools of feminism in detail"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "psir-dharmashastra",
@@ -1394,7 +1399,8 @@
    "Rajadharma: welfare, taxation, war and times of distress",
    "Varna, ashrama and women: a critical reading",
    "Varna, gender and the critique of the Dharmashastra"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "psir-kautilya",
@@ -1413,7 +1419,8 @@
    "Law, justice and war",
    "Mandala theory and foreign policy",
    "Kautilya and Machiavelli"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "psir-buddhist",
@@ -1431,7 +1438,8 @@
    "Dhamma, Ashoka and the ethical foundation of politics",
    "Ashoka: the State under Dhamma",
    "Buddhist political thought compared, and its modern life"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "psir-sir-syed",
@@ -1448,7 +1456,8 @@
    "The speeches at Lucknow and Meerut: against the Congress",
    "Sir Syed's political thought and the two-nation debate",
    "Religious reform, Hindu-Muslim relations and legacy"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "psir-aurobindo",
@@ -1465,7 +1474,8 @@
    "The doctrine of passive resistance in detail",
    "Passive resistance, the State and human unity",
    "The Ideal of Human Unity"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "psir-gandhi",
@@ -1484,7 +1494,8 @@
    "Religion, politics and communal harmony",
    "Untouchability, varna and women",
    "Economic thought: bread labour, machinery, trusteeship and sarvodaya"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "psir-ambedkar",
@@ -1503,7 +1514,8 @@
    "State socialism and Buddhism",
    "Buddha or Karl Marx",
    "Nation, leadership and the duties of democracy"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "psir-mn-roy",
@@ -1520,7 +1532,8 @@
    "M.N. Roy as a Marxist and his critique of Marxism",
    "Radical humanism and radical democracy",
    "The twenty-two theses: radical democracy in detail"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "psir-plato",
@@ -1539,7 +1552,8 @@
    "Plato's communism and the charge of totalitarianism",
    "Decline of constitutions and the critique of democracy",
    "The Statesman and the Laws: from the ideal ruler to the rule of law"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "psir-aristotle",
@@ -1558,7 +1572,8 @@
    "Classification of constitutions and the best State",
    "Aristotle on polity and revolution",
    "Rule of law, the wisdom of the many and education"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "psir-machiavelli",
@@ -1575,7 +1590,8 @@
    "Virtù, fortuna and republican liberty",
    "Arms, founders and the making of a State",
    "Republic, conflict, corruption and religion"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "psir-hobbes",
@@ -1593,7 +1609,8 @@
    "Hobbes on sovereignty: absolutism and individualism",
    "Law, liberty and the right to resist",
    "Church and State, relations between States, and Hobbes's legacy"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "psir-locke",
@@ -1611,7 +1628,8 @@
    "The organisation of government: legislative, executive, federative and prerogative",
    "Religious toleration",
    "Locke, colonialism, slavery and his legacy"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "psir-mill",
@@ -1630,7 +1648,8 @@
    "Mill on representative government",
    "Mill on the equality of women and higher pleasures",
    "Empire, nationality and the limits of Mill's liberalism"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "psir-marx",
@@ -1649,7 +1668,8 @@
    "Religion, rights and ideology",
    "The State, the Paris Commune and the transition to communism",
    "Marx on India and the non-Western world"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "psir-gramsci",
@@ -1667,7 +1687,8 @@
    "Common sense, the subaltern and education",
    "The modern prince: party, leadership and collective will",
    "The philosophy of praxis and Gramsci's influence"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "psir-arendt",
@@ -1685,7 +1706,8 @@
    "Power, violence and the banality of evil",
    "Citizenship, public space and the council system",
    "Promise, forgiveness, thinking and judging"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "psir-indian-nationalism",

@@ -124,7 +124,7 @@
    "u": "https://plato.stanford.edu/entries/rights-human/"
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "concepts": [
   {
    "h": "What is a right? Hohfeld, interests and choices",
@@ -231,6 +231,35 @@
     "A mature theory of rights thus avoids two extremes. If every interest is called a right, the word loses its force. If rights are too easily balanced away, it loses its point. The skill of constitutional government lies in keeping them **few enough to be strong and strong enough to matter**."
    ],
    "src": "Stanford Encyclopedia of Philosophy, entry on rights; Constitution of India, Articles 19, 21 and 51A"
+  }
+ ],
+ "qa": [
+  {
+   "q": "Discuss the Marxist, communitarian and multicultural critiques of the liberal theory of rights.",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "The liberal theory sees rights as claims which every person has as an individual and which limit the State. **John Locke** gave it the classic form with life, liberty and property, and Thomas Paine carried it into the age of revolutions. Its strength is simple. Nobody has to be useful or popular in order to be protected. Its critics ask which individual the theory has in mind, and what it does not see.",
+    "The **Marxist** critique says that rights are one-sided. In On the Jewish Question (1843) **Marx** saw in the so-called rights of man the rights of egoistic man, separated from the community. A person may be equal as a voter and remain powerless as a worker. The criticism explains why freedom of contract can hide need. Yet its history also contains a warning. Where rights were dismissed as a bourgeois form, the worker lost protection against the party that spoke in the worker's name.",
+    "**Communitarians** question the picture of the person. We are born into families, languages and traditions before we choose anything. **Alasdair MacIntyre** declared that belief in human rights is one with belief in witches and unicorns. **Mary Ann Glendon** described how every quarrel in America becomes a clash of absolute claims, with little talk of responsibility. The reply is that communities also silence people. A woman who wishes to leave a harsh home needs a right most of all when her community is against her.",
+    "**Multicultural** thinkers want to add to rights and not to abolish them. **Will Kymlicka**, in Multicultural Citizenship (1995), defended group rights on liberal grounds, since culture gives people their context of choice. He accepts external protections against the larger society and rejects internal restrictions on a group's own members. **Charles Taylor** speaks of recognition. **Bhikhu Parekh** finds even Kymlicka too liberal and asks for a dialogue between cultures. **Brian Barry**, in Culture and Equality (2001), answers that equal laws treat citizens best.",
+    "**India** has lived with this debate from the beginning. The Constitution protects the individual in Articles 14, 19 and 21 and groups in Articles 25 to 30. It also adds social rights through the Directive Principles and later laws. **Upendra Baxi** speaks of human wrongs. The language of rights lives, he suggests, because the suffering it names is real. The adivasi who faces eviction needs an individual hearing and a community right to the forest.",
+    "The critiques therefore enlarge the liberal theory more than they destroy it. Rights need material conditions, a sense of duty and respect for culture. But without a claim that a single person can raise against the State, the party or the community, all three can become new names for power."
+   ],
+   "plus": [
+    {
+     "b": "Concept",
+     "t": "Henry Shue connects each right with duties to avoid harm, to protect and to aid."
+    },
+    {
+     "b": "Quote",
+     "t": "Bentham called natural and imprescriptible rights \"nonsense upon stilts\"."
+    },
+    {
+     "b": "Indian link",
+     "t": "Hansa Mehta helped to change \"all men\" to all human beings in the Universal Declaration of 1948."
+    }
+   ]
   }
  ]
 }

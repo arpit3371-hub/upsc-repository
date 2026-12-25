@@ -111,7 +111,7 @@
    "u": ""
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "concepts": [
   {
    "h": "Life: revolutionary, communist, humanist",
@@ -196,6 +196,35 @@
     "Roy would answer that there is no short cut. A democracy is only as good as its citizens. In a time of **emotion, leaders and crowds**, that sober thought is his legacy."
    ],
    "src": "Internet Encyclopedia of Philosophy, entry on M.N. Roy; study in the University of North Bengal repository"
+  }
+ ],
+ "qa": [
+  {
+   "q": "Trace M.N. Roy's journey from Marxism to Radical Humanism. What is the relevance of his mature thought?",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "Few political lives have crossed so many borders. Narendra Nath Bhattacharya left Bengal in 1915 to find German arms, became M.N. Roy in America, a communist in Mexico and an opponent of Lenin's draft in Moscow. He ended as a critic of all parties in Dehradun. The journey has a thread. At each stage he asked what freedom needs, and he left a creed when it no longer gave an answer.",
+    "As a **Marxist** he debated the colonial question at the Second Congress of the Communist International in 1920. **Lenin** wished to support national movements led by the bourgeoisie. Roy warned that this class would make its peace with imperialism, and he believed that the revolution in Europe depended on that in Asia. His book **India in Transition** (1922) was the first full Marxist analysis of Indian society. He saw in Gandhi a leader afraid of his own followers after Chauri Chaura.",
+    "**Sudipta Kaviraj** finds this Marxism brilliant and alien to Indian conditions. Roy judged Gandhi by a European timetable and failed to see how a religious language could move peasants. **Sobhanlal Datta Gupta**, using Moscow archives, shows how open the early debates were before one line was imposed. Roy himself experienced this narrowing. The failure in China and his break with the International taught him what party discipline can do to thought.",
+    "**Radical Humanism** was the result. In the twenty-two theses of 1946 and in New Humanism (1947) the individual, and not class or nation, becomes the measure of all things. Freedom continues the biological struggle for existence on a higher level. Reason is natural to human beings, and morality grows from it without God or fear. Parliamentary democracy leaves the voter helpless between elections, and communism makes him a tool of the State. Roy proposed people's committees, wide education and politics without parties.",
+    "**Objections** are easy to find. Experience since Freud makes us less sure that people are rational. Groups of like opinion will always form, so that a politics without parties may only hide them. The programme gained few followers. **Dennis Dalton** sees Roy and Gandhi, for all their quarrels, as parts of one Indian search for freedom as inner and outer self-rule. Both distrusted concentrated power and looked for its cure in small communities and in character.",
+    "His mature thought speaks to our time where loyalty to a leader or a feed replaces judgment. \"The spirit of inquiry should overwhelm the respect for tradition,\" he had written. Scientific temper, local democracy and civic education are his natural heirs. **As a party builder Roy failed. As a man who gave up power, comfort and doctrine for the sake of thinking freely, he remains an example.**"
+   ],
+   "plus": [
+    {
+     "b": "Compare",
+     "t": "Roy's critique of the communist elite recalls Milovan Djilas's new class."
+    },
+    {
+     "b": "Concept",
+     "t": "Radical democracy means people's committees in place of parties."
+    },
+    {
+     "b": "Date",
+     "t": "He founded the Radical Democratic Party in 1940 and later moved beyond party politics."
+    }
+   ]
   }
  ]
 }

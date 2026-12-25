@@ -110,7 +110,7 @@
    "u": "https://www.constitutionofindia.net/debates/04-nov-1948/"
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "concepts": [
   {
    "h": "Life, education and struggle",
@@ -219,6 +219,35 @@
     "But his main insight has only become clearer: democracy is lost less often by attack from outside than by **devotion, impatience and inequality within**."
    ],
    "src": "Speech of 25 November 1949; speech of 4 November 1948; Ranade, Gandhi and Jinnah, 1943"
+  }
+ ],
+ "qa": [
+  {
+   "q": "\"Political democracy cannot last unless there lies at the base of it social democracy.\" Examine Ambedkar's view.",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "Ambedkar said this in the Constituent Assembly on 25 November 1949, when the Constitution was almost complete. Others could have used the hour for celebration. He used it for a warning. On 26 January 1950 India would enter a life of contradictions, with equality in politics and inequality in social and economic life. The vote would have one value and the person would not.",
+    "What is **social democracy**? He called it a way of life that recognises liberty, equality and fraternity as the principles of life. None of the three can stand alone. From his teacher **John Dewey** he had learned that democracy is \"primarily a mode of associated living, of conjoint communicated experience\". Elections are therefore the surface. Below them must lie the habit of sharing schools, wells, streets and respect.",
+    "The main enemy of this habit is **caste**. In Annihilation of Caste he described it as \"not merely a division of labour\" but \"a division of labourers\", graded one above the other. Such a society has no public in the full sense, because sympathy stops at the border of the group. A majority in politics may then be a communal majority that never changes. Law can punish an act of exclusion. It cannot by itself create **fraternity**, without which liberty and equality become coats of paint.",
+    "His **remedies** went beyond political rights. He fought for representation, since the freedom of a country is not the same as the freedom of its people. In States and Minorities (1947) he proposed State ownership of key fields and collective farming and wanted this written into the Constitution. He asked for **constitutional morality**, a phrase of George Grote, because Indian soil was still undemocratic. In the end he sought in the Buddha a moral basis that needed neither caste nor violence.",
+    "**Debate** continues around each step. **Gandhi** trusted a change of heart and defended varna in a purified form. Ambedkar replied that people observe caste because their religion teaches it. Marxists such as **Anand Teltumbde** ask for more attention to land and labour. **Pratap Bhanu Mehta** has shown how demanding constitutional morality is, for it asks for self-restraint from everyone, judges and majorities included.",
+    "Seventy-five years later the warning is neither fulfilled nor outdated. Universal suffrage has given voice to groups once silent, and reservation has changed classrooms and offices. But marriages remain mostly inside caste, sewers still kill, and wealth is unequally divided. Indian democracy has lasted, partly because political equality has slowly eaten into social inequality. **Ambedkar's sentence is therefore best read as a task. Each generation must give the vote a society worthy of it.**"
+   ],
+   "plus": [
+    {
+     "b": "Case link",
+     "t": "Courts used constitutional morality in Navtej Johar and in the Delhi government case of 2018."
+    },
+    {
+     "b": "Work",
+     "t": "Castes in India was read in New York in 1916, and Annihilation of Caste was published in 1936."
+    },
+    {
+     "b": "Contrast",
+     "t": "Dumont studied caste as ritual order from above. Ambedkar studied it as power from below."
+    }
+   ]
   }
  ]
 }

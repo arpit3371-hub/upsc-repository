@@ -122,7 +122,7 @@
    "u": "https://www.scobserver.in/cases/punjab-davinder-singh-validity-of-sub-classification-within-reserved-categories-case-background/"
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "concepts": [
   {
    "h": "Dimensions of equality: from formal to substantive",
@@ -217,6 +217,35 @@
     "India has the oldest and widest system. **Marc Galanter** called it **compensatory discrimination** in **Competing Equalities (1984)**. The courts moved from seeing it as an exception in **M.R. Balaji (1963)** to seeing it as a **facet of equality** in **N.M. Thomas (1976)**. **Indra Sawhney (1992)** upheld reservation for backward classes and introduced the creamy layer. **Janhit Abhiyan (2022)** accepted economic criteria for a new quota. **Davinder Singh (2024)** allowed States to reach the weakest among Scheduled Castes through sub-classification. In the United States the path has been the opposite. **Bakke (1978)** rejected quotas but allowed race as one factor, and in **2023** the Supreme Court largely ended the practice in admissions.",
     "Evidence from India suggests real gains. A Dalit and OBC middle class, a stronger voice in legislatures and wider aspirations have grown. **Ashwini Deshpande** finds continuing discrimination even in modern labour markets, which weakens the claim that the need has passed. Yet government jobs are shrinking while private employment grows, so quotas reach fewer people.",
     "**Ambedkar** never saw reservation as the whole answer. He wanted land, education, social security and the destruction of caste itself. The best conclusion is that affirmative action is **necessary, limited and in need of regular review**. It opens doors. Only good public schools, honest enforcement against discrimination and social change can ensure that everyone is able to **walk through them**."
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "\"Equality of what?\" Examine the main answers given in contemporary political theory.",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "Every modern theory of justice asks for equality in something. The libertarian wants equal rights, the utilitarian an equal weight for each person's happiness, the socialist more equal conditions of life. **Amartya Sen** therefore said in 1979 that the real question is not whether we should be equal but \"equality of what?\" To make people equal in one respect often makes them unequal in another. The debate that followed moved from the distribution of things to the lives and relations of persons.",
+    "The first answer is **welfare**. People should be equally satisfied. **Ronald Dworkin** showed its weakness through the problem of expensive tastes. Must society give more to a person who is unhappy without champagne? He proposed equality of **resources**. People should have a fair initial share and should then carry the results of their own choices. From this grew luck egalitarianism, developed by Richard Arneson and **G.A. Cohen** among others. It wants to correct the effect of circumstances that nobody chose and to leave the effect of choice.",
+    "Sen's own answer is **capability**. Resources are only means, and people differ in their power to turn them into a good life. A disabled person needs more than others for the same freedom of movement. **Martha Nussbaum** adds a list of central capabilities as a minimum of human dignity. This approach has influenced thinking on development because it asks what people are really able to do and be.",
+    "A second group of critics doubts whether equality as such is the goal. **Harry Frankfurt** held in 1987 that each should have enough, and not that all should have the same. **Derek Parfit** gave priority to the worse off and warned against levelling down, by which some lose and nobody gains. **Elizabeth Anderson** went further in \"What Is the Point of Equality?\" (1999). Those who fought slavery, caste and patriarchy did not ask for compensation for bad luck. They wanted to end relations of rank and contempt. **Michael Walzer** reached a related idea with complex equality, in which success in one sphere gives no power over others.",
+    "**India** shows why these answers must be joined. Article 14 brings together equality before the law and equal protection of the laws. Reservation looks at opportunity, food and school programmes at resources and capabilities. **Ambedkar's** idea of graded inequality, however, comes close to Anderson. Caste is above all a relation in which one person may look down on another. Money alone does not remove it.",
+    "Equality is therefore not a single measure. A just society secures a minimum of capabilities, gives special attention to those who are worst off, and removes humiliation. The question \"of what?\" has many answers, but each must finally pass the test of a deeper one: can people meet one another as equals?"
+   ],
+   "plus": [
+    {
+     "b": "Case link",
+     "t": "Article 14 joins a negative and a positive idea of equality."
+    },
+    {
+     "b": "Critic",
+     "t": "Satish Deshpande describes how caste privilege turns into merit and becomes invisible."
+    },
+    {
+     "b": "Contrast",
+     "t": "For Hayek only equality before the law is consistent with freedom. Harold Laski held that liberty cannot live beside special privilege."
+    }
    ]
   }
  ]

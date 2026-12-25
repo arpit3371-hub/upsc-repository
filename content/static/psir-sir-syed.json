@@ -100,7 +100,7 @@
    "u": ""
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "concepts": [
   {
    "h": "Life and the shock of 1857",
@@ -182,6 +182,35 @@
     "The most lasting result is the institution. **Aligarh** produced the leaders of the Muslim League and also socialists, nationalists and historians of secular India. The conclusion may be put in this way. As a **religious and educational reformer** he was ahead of his time. As a **political thinker** he asked an important question about minorities, but tied the answer to privilege and to foreign rule. A free country had to find another answer."
    ],
    "src": "Reference entry on Syed Ahmad Khan; speeches of 1887 and 1888"
+  }
+ ],
+ "qa": [
+  {
+   "q": "Sir Syed Ahmad Khan was a moderniser before he was a politician. Critically evaluate his political thought.",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "Few thinkers of modern India are praised and blamed for such different things as Syed Ahmad Khan (1817 to 1898). One group remembers the founder of Aligarh, another the opponent of the Congress. The two sides belong together. Both grew from the experience of a class that had lost its world in 1857. His first purpose was to bring this class back to life through education. His politics served that purpose and later outgrew it.",
+    "In **The Causes of the Indian Revolt** he told the rulers an uncomfortable truth. The main cause was the absence of Indians from the Legislative Council. \"The voice of the people can alone check errors in the bud.\" The sentence is almost liberal. It presents representation as a source of knowledge for government. At the same time he accepted British rule and wanted it to listen, not to leave.",
+    "As a **reformer** he opened the Scientific Society in 1864 and the school at Aligarh in 1875. In his journal Tahzib-ul-Akhlaq he attacked superstition and waste. The Quran is the Word of God and nature the Work of God, he argued, and the two cannot contradict each other. **Aziz Ahmad** calls him the founder of Islamic modernism in India. His limits were those of his class. Sayyid Mumtaz Ali went further on the rights of women, and the Deoband school offered a path critical of British rule.",
+    "From **1887** his politics hardened. In his speeches at Lucknow and Meerut he opposed election and open competition for office. Hindus would have four times as many votes, \"like a game of dice in which one man had four dice, and the other only one\". He asked whether \"two nations\" could sit on the same throne and remain equal in power, and he answered no. **Badruddin Tyabji**, president of the Congress in 1887, replied that common questions should be faced together.",
+    "Was he the **father of the two-nation theory**? The words and the fear of numbers returned in the Simla Deputation, in separate electorates and in the League. But **David Lelyveld** warns against reading the end into the beginning. **Francis Robinson** and **Paul Brass** explain later separatism through elite competition and political choice. Syed Ahmad wanted British protection, not a separate State. He gave a language to a fear, and others gave it a map.",
+    "The Constitution answered his question in another way: universal franchise in joint electorates, together with fundamental rights and the cultural guarantees of Articles 25 to 30. His warning that a permanent minority may feel powerless remains serious. His remedy, distance from democratic politics, does not. **His lasting achievement stands at Aligarh and not in the speech at Meerut.**"
+   ],
+   "plus": [
+    {
+     "b": "Report",
+     "t": "The Sachar report of 2006 showed that the educational gap has not been closed."
+    },
+    {
+     "b": "Compare",
+     "t": "Like Rammohan Roy he joined religious reasoning with modern education."
+    },
+    {
+     "b": "Date",
+     "t": "The Muhammadan Educational Conference was founded in 1886."
+    }
+   ]
   }
  ]
 }

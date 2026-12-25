@@ -96,7 +96,7 @@
    "u": ""
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "concepts": [
   {
    "h": "Life, and thinking \"without a bannister\"",
@@ -189,6 +189,35 @@
     "Critics ask whether thoughtful people have not also served tyranny. Heidegger, her teacher, is the painful example. Historians such as **Bettina Stangneth** show that Eichmann was a convinced ideologue who played a part at his trial. Her portrait of the man may be wrong, but her question about **obedience without thought** is not answered by that. For civil servants it is a question of daily ethics: a file may be correct in every rule and still require someone to stop and think."
    ],
    "src": "Stanford Encyclopedia of Philosophy, sections 4.7 and 6"
+  }
+ ],
+ "qa": [
+  {
+   "q": "Discuss Hannah Arendt's distinction between labour, work and action. What does it tell us about modern politics?",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "Hannah Arendt had seen a civilised society collapse and had lived for years without citizenship. Her main philosophical book, The Human Condition (1958), begins with a simple question: what are we doing when we are active? She answers with three activities. Her purpose is to save one of them, political action, from being mistaken for the other two.",
+    "**Labour** answers to the body. We cook, clean and harvest, the result is consumed, and the task begins again. **Work** makes lasting things: tables, houses, books and laws. It has a beginning, a plan and an end, and it gives us a common world. **Action** goes on directly between people without the mediation of things. It rests on **plurality**, on the fact that many different persons and not one Man live on the earth. In word and deed we show who we are and begin something new, whose results nobody can control.",
+    "Her **model** is the Greek polis. The household was the place of necessity, the agora the place of freedom. In the modern age this border disappeared. She calls the change the **rise of the social**. Housekeeping on the scale of a nation replaces politics, citizens become jobholders and consumers, and administration takes the place of debate. Lonely people who have lost a common world are easily won by movements that promise them a single explanation. Here the book meets her earlier study of totalitarianism.",
+    "From this follows her idea of **power**. It is the human ability not just to act but to act in concert. It belongs to the group and disappears when the group breaks up. Violence depends on tools and can destroy power, but never create it. The peaceful changes of 1989 seem to illustrate the point, and so does Gandhi's movement.",
+    "**Critics** attack the high wall between the social and the political. **Hanna Pitkin** and **Sheldon Wolin** ask what would be left to discuss if poverty, work and health were kept out. **Habermas** learned much from her idea of the public but could not accept this exclusion. Feminists are divided. **Adrienne Rich** found the book lofty and crippled, while **Bonnie Honig** and **Mary Dietz** use plurality to question fixed identities. The Greek freedom she praises rested on slaves and women in the house.",
+    "**Seyla Benhabib** suggests a good solution: keep the public space and open it to every subject. The Chipko movement and the farmers' camps on Delhi's borders created exactly such a space of appearance, although their subject was livelihood. Arendt's distinction is therefore too strict as a rule and very useful as a warning. **When politics becomes only management, people may be fed and entertained and still lose the experience of being free.**"
+   ],
+   "plus": [
+    {
+     "b": "Concept",
+     "t": "The \"right to have rights\" means membership in a political community, as stateless people know."
+    },
+    {
+     "b": "Compare",
+     "t": "For Weber power means carrying out one's will. For Arendt it means acting together."
+    },
+    {
+     "b": "Scholar",
+     "t": "Margaret Canovan advises us to read her works as exercises in understanding and not as a system."
+    }
+   ]
   }
  ]
 }

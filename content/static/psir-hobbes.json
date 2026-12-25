@@ -66,7 +66,7 @@
    "u": "https://plato.stanford.edu/entries/hobbes-moral/"
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "concepts": [
   {
    "h": "Life, civil war and the scientific method",
@@ -162,6 +162,35 @@
     "The question he raised is permanent. Freedom needs order, and order needs a power that can enforce it. Those who reject his answer still have to show **how power can be strong enough to protect and yet limited enough not to oppress**. Modern constitutionalism is one long reply to Hobbes."
    ],
    "src": "Leviathan, chapters 13, 18, 19 and 47; Stanford and Internet Encyclopedias of Philosophy"
+  }
+ ],
+ "qa": [
+  {
+   "q": "\"Hobbes is an individualist in his premises and an absolutist in his conclusions.\" Discuss.",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "Thomas Hobbes published Leviathan in 1651, after civil war and the execution of a king. His theory looks like a contradiction. It begins with free and equal individuals and ends with a sovereign who can hardly do wrong. The key lies in the link between the two, the fear of violent death.",
+    "The **premises** are individualist. No one is born a ruler. Nature has made people so equal that the weakest has strength enough to kill the strongest. Each has a natural right to preserve himself, and society exists for the sake of these individuals. The State is \"but an Artificiall Man\", a work of human art. Older theories spoke of divine order and natural rank. Hobbes speaks of consent and interest.",
+    "From competition, diffidence and glory follows a war \"of every man, against every man\", in which life is \"solitary, poor, nasty, brutish, and short\". Reason suggests peace, but promises without a sword are weak. People therefore authorise one man or assembly to act for all. **David Gauthier** and **Jean Hampton** have explained the trap as a prisoner's dilemma, in which each gains by breaking faith unless somebody can punish it.",
+    "Hence the **absolutist conclusion**. The sovereign is no party to the contract and cannot break it. He makes and interprets law, judges doctrines and commands the army. Divided power would only bring back the war. Yet individualism returns through the back door. \"The end of obedience is protection.\" A subject may resist when his own life is attacked, and the obligation lasts no longer than the power to protect. Where the law is silent, the subject is free.",
+    "**Interpreters** divide along this line. **Leo Strauss** calls him the founder of liberalism, since rights come before duties. **Michael Oakeshott** says that he was no liberal and still had more of its philosophy in him than most of its defenders. **C.B. Macpherson** sees in his natural man the member of a competitive market society that needs a strong hand. **Locke** gave the classic reply. Freedom is to live under a standing law and not under anyone's arbitrary will.",
+    "The sentence is thus correct, but the \"and\" hides a \"because\". Hobbes is an absolutist because he takes isolated and frightened individuals as his starting point. If people also know trust, custom and common action, the choice is no longer between the Leviathan and chaos. The Indian Constitution stands with Locke in placing Fundamental Rights above ordinary law. In every debate on emergency and preventive detention, however, Hobbes asks his old question again: what are rights worth where nobody is safe?"
+   ],
+   "plus": [
+    {
+     "b": "Quote",
+     "t": "The obligation of subjects lasts \"as long, and no longer, than the power lasteth, by which he is able to protect them\"."
+    },
+    {
+     "b": "Concept",
+     "t": "He gave an early account of negative liberty as the absence of external impediments."
+    },
+    {
+     "b": "Compare",
+     "t": "Rousseau said that Hobbes gave the savage the passions of civilised man."
+    }
+   ]
   }
  ]
 }

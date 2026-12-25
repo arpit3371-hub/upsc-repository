@@ -134,33 +134,7 @@
     "**Urban poverty** needs its own policy. A city worker pays for water, rent and transport, and may lose a home in a morning. There is no national work guarantee for towns. Rajasthan, Keralam and some other States have tried urban employment schemes. Cheap rental housing near work, portable rations, public toilets, clinics open at night and safe places for vendors would reduce poverty without the word appearing in the title of the scheme.",
     "**The way ahead** can be put in a sentence: protect, prevent, promote and transform. **Protect** through food, pensions and insurance. **Prevent** the fall through health care and protection from debt and climate shocks. **Promote** through skills, credit, irrigation and markets. **Transform** through land rights, equality of women, an end to caste exclusion and a voice in the gram sabha. The first three improve the life of a poor person. The fourth changes the rules that made the person poor. Without it, society empties a boat with a bucket and leaves the hole unrepaired."
    ],
-   "src": "Reports on the VB-G RAM G Act, 2026; Banerjee, Duflo and Sharma on the West Bengal programme (NBER 28074)",
-   "dia": {
-    "type": "tree",
-    "title": "Four tasks against poverty",
-    "items": [
-     {
-      "b": "A life without poverty",
-      "t": "Income, ability, security and voice"
-     },
-     {
-      "b": "Protect",
-      "t": "Food, pension and insurance"
-     },
-     {
-      "b": "Prevent",
-      "t": "Health care and safety from debt"
-     },
-     {
-      "b": "Promote",
-      "t": "Skills, credit and markets"
-     },
-     {
-      "b": "Transform",
-      "t": "Land rights, equality and local voice"
-     }
-    ]
-   }
+   "src": "Reports on the VB-G RAM G Act, 2026; Banerjee, Duflo and Sharma on the West Bengal programme (NBER 28074)"
   }
  ],
  "traps": [
@@ -398,13 +372,5 @@
     }
    ]
   }
- ],
- "image": {
-  "src": "img/rbi-food-inflation.jpg",
-  "alt": "A vegetable seller in an Indian market",
-  "author": "amanjeev",
-  "licence": "CC BY-SA 3.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-  "page": "https://commons.wikimedia.org/wiki/File:Street_vegetable_vendor_in_India.jpg"
- }
+ ]
 }

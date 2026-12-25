@@ -105,7 +105,7 @@
    "u": "https://muse.jhu.edu/article/40432"
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "concepts": [
   {
    "h": "The text, its author and the four sciences",
@@ -211,6 +211,35 @@
     "There is also the matter of time. On the traditional date Kautilya wrote some eighteen centuries earlier, and even on later dates more than a thousand years. If names are to be exchanged, Machiavelli might be called the **European Kautilya**.",
     "Scholars take different positions. **Roger Boesche** calls Kautilya the first great political realist and finds him harsher than the Florentine. **R.P. Kangle** and **Balbir Singh Sihag** stress public welfare and economic reason. **Jawaharlal Nehru**, in **The Discovery of India**, thought that the comparison was justified to some extent, but that Kautilya was a **much bigger person** in every way, greater in intellect and action.",
     "The modern reader should be fair in both directions. Praise of Kautilya's welfare must not hide the **spies, tortures and secret punishments** of his State, nor penalties that differ with varna. Criticism of Machiavelli must not forget his love of freedom. Both ask a question that no honest student of politics can avoid. How much of our moral comfort depends on **others doing hard things out of sight**? A constitutional democracy answers that necessity may sometimes be admitted, but it must always be **limited by law and explained in public**."
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Kautilya's saptanga theory is a theory of the State as a living system of power and welfare. Discuss.",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "The Arthashastra, connected by tradition with Kautilya, the minister of Chandragupta Maurya, studies how a kingdom can be gained, held and made prosperous. Scholars such as **Thomas Trautmann** and **Patrick Olivelle** see in the present text the work of more than one hand and period. Its theory of the State is remarkably complete. The kingdom is no mere possession of the king but consists of seven connected elements, the **saptanga**.",
+    "These are the **swami** or ruler, the **amatya** or ministers and officials, the **janapada** or territory with its people, the **durga** or fortified capital, the **kosha** or treasury, the **danda** or army, and the **mitra** or ally. Sovereignty, says Kautilya, is possible only with assistance, for \"a single wheel can never move\". The list joins what modern theory often separates: government, people, land, money, force and foreign relations.",
+    "The elements **depend on one another**. A poor land gives no treasury, an empty treasury no army, and a weak army no safety for the farmer. All undertakings depend on finance. The king comes first because an energetic ruler can improve weak elements, while a bad one ruins strong ones. For this reason the theory is often called organic. Kautilya does not press the comparison with a body as far as later writers such as Shukra did.",
+    "**Welfare** has a firm place in this system. \"In the happiness of his subjects lies his happiness; in their welfare his welfare.\" The State remits taxes for new settlers, gives seeds in a famine, watches merchants and regulates wages. This care has a practical side as well. An impoverished people is disloyal and cannot pay. Welfare is at once a duty and a source of strength.",
+    "A **critic** will ask about the price. Spies enter homes, secret tests examine ministers, and policy towards enemies knows few scruples. Order rests on varna, and the subject has duties more than rights. Comparison with **Machiavelli** is therefore common. But Kautilya gives far more space to administration, law and economy than the Florentine. His remark that an official can no more avoid tasting revenue than a tongue can avoid honey shows a sober knowledge of corruption, and his rules of audit recall what **Weber** later called rational administration.",
+    "The saptanga still helps us to think about **State capacity**. India can own missiles and still be weak where a district has no revenue, trust or trained staff. Allies, too, belong to strength. The theory lacks citizenship and equality, which our Constitution supplies. Its lasting lesson is that power without welfare is short-lived, and welfare without power is a wish."
+   ],
+   "plus": [
+    {
+     "b": "Quote",
+     "t": "\"In the happiness of his subjects lies his happiness; in their welfare his welfare.\""
+    },
+    {
+     "b": "Concept",
+     "t": "The four sciences are Anvikshaki, Trayi, Varta and Dandaniti."
+    },
+    {
+     "b": "Compare",
+     "t": "The Western definition names population, territory, government and sovereignty. Kautilya adds treasury, fort and ally."
+    }
    ]
   }
  ]

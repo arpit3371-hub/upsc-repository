@@ -80,7 +80,7 @@
    "u": "https://www.mkgandhi.org/hindswaraj/hindswaraj.php"
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "concepts": [
   {
    "h": "Life, experiments and influences",
@@ -192,6 +192,35 @@
     "His questions have come back, however. Climate change has made the limitation of wants a practical matter. Automation raises again his worry about work. **E.F. Schumacher** built on him the idea of technology with a human scale. The best use of Gandhi today is not to copy the spinning wheel but to ask of each policy what he asked: does it **help the poorest person to stand on his own feet**?"
    ],
    "src": "Mind of Mahatma Gandhi, chapters 40, 45, 48, 53, 54 and 55; interview with N.K. Bose, 1934 (mkgandhi.org)"
+  }
+ ],
+ "qa": [
+  {
+   "q": "\"The State represents violence in a concentrated and organized form.\" Discuss Gandhi's critique of the State and his alternative.",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "Gandhi spoke these words in November 1934 in an interview with Nirmal Kumar Bose. They surprise readers who know him as a leader negotiating with viceroys and drafting programmes for a future government. He distrusted the State for a moral reason. The individual has a soul. The State is \"a soulless machine\" and cannot be weaned from the violence to which it owes its existence.",
+    "The critique grows from his unity of **means and ends**. Good cannot be built by a method that contradicts it. The means is like a seed and the end like a tree. An increase in State power may seem to lessen exploitation, but it destroys individuality, which lies at the root of all progress. For the same reason **Hind Swaraj** (1909) refused \"English rule without the Englishman\". A change of rulers without a change of civilisation would keep the tiger's nature and remove only the tiger.",
+    "The **alternative** begins with the person. \"It is swaraj when we learn to rule ourselves.\" **Anthony Parel** finds in swaraj several aspects, from national independence and political freedom to economic freedom and spiritual self-rule. From such persons grow self-governing villages, linked in widening circles. Property is held as **trusteeship** for society. Injustice is met with **satyagraha**, which **Joan Bondurant** in Conquest of Violence (1958) understood as a dialectic from which a fuller truth can emerge.",
+    "Was Gandhi then an **anarchist**? He spoke of an \"enlightened anarchy\" in which everyone is his own ruler. But he called it an ideal, like Euclid's line, which nobody can draw. **Gopinath Dhawan** and George Woodcock therefore use the term with care. For practical life Gandhi accepted a limited State that does the least possible harm and answers to those below.",
+    "**Critics** came from several sides. **Ambedkar** saw in the village localism, ignorance and caste, and he wanted a strong Constitution to protect the weak from their neighbours. Marxists found trusteeship too kind to the rich. Nehru needed the State for industry and planning. These objections are serious. A Dalit family that is refused water does not need less State at that moment but a policeman who does his duty.",
+    "Independent India followed Nehru and Ambedkar more than Gandhi, yet kept his question alive in Article 40, in the 73rd Amendment and in many movements. Today the State can see, count and direct people in ways he never imagined. His critique is best read as a constant demand for reasons. Each new power must show that it helps persons to rule themselves. **A State that makes its citizens permanently dependent has failed, even when it feeds them.**"
+   ],
+   "plus": [
+    {
+     "b": "Quote",
+     "t": "\"The individual has a soul, but as the State is a soulless machine, it can never be weaned from violence.\""
+    },
+    {
+     "b": "Scholar",
+     "t": "Bhikhu Parekh and Anthony Parel are useful for swaraj and the reading of Hind Swaraj."
+    },
+    {
+     "b": "Compare",
+     "t": "Gandhi and Marx both imagine a society beyond the State, but Gandhi rejects violent means."
+    }
+   ]
   }
  ]
 }

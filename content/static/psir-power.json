@@ -95,7 +95,7 @@
    "u": ""
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "concepts": [
   {
    "h": "Power, authority, influence and force: clearing the concepts",
@@ -193,6 +193,35 @@
     "The critics replied that the thesis was **itself an ideology**. **C. Wright Mills** called it an ideology of complacency that defended the American way of life. **Alasdair MacIntyre** made a similar point. **Samuel Huntington** predicted that conflict would continue along lines of **civilisation**. Events were also unkind. The 1960s brought the New Left, feminism and environmentalism. Later decades brought religious politics, ethnic nationalism and populism on right and left.",
     "In India parties often seem to exchange programmes and members easily, which suggests a decline of ideology. **Pradeep Chhibber and Rahul Verma**, in **Ideology and Identity (2018)**, argue the opposite. Indian politics is divided over two deep questions: how far the State should **regulate society**, and how far it should **recognise groups**.",
     "Ideology has changed its forms and its language, but it has not ended. As long as people disagree on **what is just and who belongs**, they will need maps of the political world. The task is not to live without such maps but to remember that they are maps."
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Explain Lukes's three dimensions of power. How does Foucault change the question?",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "Power is easy to feel and hard to define. **Max Weber** saw it as the chance to carry out one's will even against resistance. The debate of the twentieth century asked how power can be studied when nobody openly resists. **Steven Lukes** arranged the answers in Power: A Radical View (1974). **Michel Foucault** then doubted whether we had asked the right question at all.",
+    "The **first dimension** is visible decision. For **Robert Dahl**, A has power over B to the extent that he can get B to do something that B would not otherwise do. One studies who wins when interests clash. The **second dimension** comes from **Peter Bachrach and Morton Baratz**. Power also works by keeping a question off the agenda. If a poor district never hears its water problem discussed, the absence of a vote is itself a result of power.",
+    "The **third dimension** is Lukes's own. The strongest power shapes wishes and beliefs, so that people accept their place as natural. Conflict does not appear because it has been prevented in the mind. The idea recalls **Gramsci's** hegemony. It also carries a difficulty. Who may say what the real interests of others are? A theory that wants to free people must not become a new teacher who always knows better.",
+    "**Foucault** asks not who holds power but how it works. In Discipline and Punish (1975) he studies timetables, examinations and observation in schools, armies, hospitals and prisons. Bentham's Panopticon is the model: those who may be watched at any time begin to watch themselves. Power is not only a chain. It produces abilities, knowledge and types of person. Political theory, he said, has never cut off the king's head, for it still looks for a single sovereign at the centre.",
+    "**Critics** see a loss as well as a gain. **Jürgen Habermas** and **Nancy Fraser** ask how Foucault can say why domination is wrong. Marxists miss property and the State. Feminists have used him fruitfully but note that he hardly spoke about the different discipline of women and men. **Hannah Arendt** offers a further correction. Power also arises when people act together, and it is then the opposite of violence.",
+    "**Caste** in India can be read through all these views. A landlord's order is the first dimension, a silent panchayat the second, and the belief that birth makes one impure the third. The daily rules of touch, seat and well are discipline in Foucault's sense. Ambedkar's call to educate, agitate and organise answers each of these levels. Lukes helps us to see who gains. Foucault helps us to see the small habits by which the gain is preserved."
+   ],
+   "plus": [
+    {
+     "b": "Quote idea",
+     "t": "Bertrand Russell compared power in social science with energy in physics."
+    },
+    {
+     "b": "Contrast",
+     "t": "Lukes keeps the idea of real interests, while Foucault distrusts it."
+    },
+    {
+     "b": "Application",
+     "t": "Digital monitoring at work can be studied as a modern form of the Panopticon."
+    }
    ]
   }
  ]

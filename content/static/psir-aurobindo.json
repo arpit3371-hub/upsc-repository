@@ -104,7 +104,7 @@
    "u": ""
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "concepts": [
   {
    "h": "Life: from Cambridge to Pondicherry",
@@ -188,6 +188,35 @@
     "Still, some of his judgments have worn well. The United Nations suffers from the privileges of the strong, which he criticised in a later chapter. The European Union shows both the possibility of **union by consent** and its thinness where common feeling is weak. And his warning that global order may become a **global machine** speaks to an age of world-wide platforms and standards. His nationalism finally points beyond itself: a nation is great for what it gives to **mankind**."
    ],
    "src": "The Ideal of Human Unity; Bande Mataram"
+  }
+ ],
+ "qa": [
+  {
+   "q": "Discuss Sri Aurobindo's idea of nationalism. How did it differ from that of the Moderates and of Gandhi?",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "Aurobindo Ghose returned from England in 1893 with a mastery of Greek and Latin and a sharp eye for the weakness of Indian politics. Within two decades he had criticised the Congress, led the Extremists of Bengal, spent a year in prison and left for Pondicherry. For him the nation was more than a population with common complaints. It was a living power with a spiritual task.",
+    "The **break with the Moderates** came first. In New Lamps for Old (1893 to 1894) he called the Congress \"not popular\" and indifferent to the awakening of the masses. Dadabhai Naoroji and his generation trusted evidence and petition. Aurobindo later compared petitions under repression with \"a sheep bleating under the knife of the butcher\". **Political freedom**, he wrote, is \"the life-breath of a nation\". Social and educational reform could not come first, because a foreign State can stop it at will.",
+    "His **positive idea** was religious in tone. In 1908 he declared that nationalism \"is a religion that has come from God\". The nationalist is an instrument and can suffer without fear. In the Uttarpara speech of 1909 he said that India rises not for herself but for the world. **Karan Singh** and Haridas and Uma Mukherjee see in him the prophet of full independence. Such language gave courage to young people whom statistics had left cold.",
+    "The **method** was passive resistance: boycott of foreign goods, schools, courts and administration, summed up in \"no control, no assistance\". This sounds like Gandhi, and the resemblance is real. The difference lies in the foundation. \"It is the nature of the pressure which determines the nature of the resistance.\" Where the ruler kills, a people may answer in kind. For **Gandhi** non-violence was a principle and not a tactic, and the moral change of the opponent was part of the goal.",
+    "**Critics** point to a cost. **Sumit Sarkar** shows that Hindu symbols kept many Muslims and lower castes at a distance during the Swadeshi movement. **Tagore**, who had saluted Aurobindo in a poem, came to fear the worship of the nation itself. **Peter Heehs** reminds us that his Sanatana Dharma was not a sect, though listeners often heard it as one. A speaker is responsible also for the echo that can be expected.",
+    "In his later book **The Ideal of Human Unity** the nation is only a stage towards a larger community of mankind. This thought corrects the fire of 1908. Aurobindo gave Indian nationalism its first clear demand for complete independence and a theory of resistance before Gandhi. A plural democracy can keep his courage and his human horizon. It should leave to each citizen the question whether the nation is a goddess."
+   ],
+   "plus": [
+    {
+     "b": "Work",
+     "t": "The series on passive resistance appeared in Bande Mataram in April 1907."
+    },
+    {
+     "b": "Compare",
+     "t": "Moderates: petition and evidence. Aurobindo: independence and organised refusal. Gandhi: truth and non-violence."
+    },
+    {
+     "b": "Debate",
+     "t": "Scholars disagree whether the move to Pondicherry in 1910 was a break or a continuation."
+    }
+   ]
   }
  ]
 }

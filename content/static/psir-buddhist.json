@@ -110,7 +110,7 @@
    "u": ""
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "concepts": [
   {
    "h": "The setting: republics, new kingdoms and the Buddha's message",
@@ -206,6 +206,35 @@
     "Beyond India it gave language to the Dalai Lama's non-violent struggle, to engaged Buddhism in Vietnam, and to the idea of gross national happiness in Bhutan. The violence of majoritarian movements in **Sri Lanka and Myanmar** shows that no tradition is safe from the State it blesses. Its best insight is that **inner discipline and just institutions need each other**."
    ],
    "src": "Agganna Sutta, Digha Nikaya 27; Ambattha Sutta, Digha Nikaya 3 (Rhys Davids); Ambedkar, Buddha or Karl Marx"
+  }
+ ],
+ "qa": [
+  {
+   "q": "Examine the Buddhist theory of kingship and its contribution to democratic and welfare thought in India.",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "Early Buddhism arose when expanding kingdoms such as Magadha faced older republics like that of the Vajjis. **Max Weber** thought that it was an unpolitical religion of withdrawal. **Trevor Ling** and others replied that it contained a theory of society from the beginning. The Pali discourses support Ling at least in this sense. They ask how rule began, why people steal and what makes a community last.",
+    "The **Aggañña Sutta** explains the State without divine birth. Beings fell through greed, fields were divided, and theft followed. The people then chose one among them to keep order and gave him a share of rice. He was called **Mahasammata**, the one chosen by the many. As in Hobbes, disorder makes rule necessary, but the cause is greed and not fear. As in Locke, power is given for a purpose, yet no right of resistance is stated. **Steven Collins** warns that the story also contains humour aimed at Brahmin claims.",
+    "The righteous ruler is bound by **dhamma**. The Cakkavatti Sihanada Sutta tells of a king who protected his people but gave nothing to the poor. Poverty spread, then theft, weapons and murder. Punishment made things worse. The **Kutadanta Sutta** gives the remedy: seed-corn for farmers, capital for traders and fair wages for those in service. Crime is here studied through its social cause. **Kautilya** also supports farmers, but with an eye on the treasury. The Buddhist text begins with want.",
+    "**Democratic habits** appear in the advice about the Vajjis. They will prosper as long as they meet often and in harmony and respect good custom. The Sangha adopted rules for assemblies and refused a personal successor. **Ambedkar** told the Constituent Assembly that the Sanghas knew motions, resolutions, quorum and voting. He wished to show that democracy had Indian roots.",
+    "**Limits** must be named. The republics were ruled by clans, and slaves and many workers had no voice. **Romila Thapar** and others place these texts in the change from clan land to private fields and warn against finding a modern constitution in them. The Sangha hesitated over the entry of women. Kings honoured dhamma and continued to conquer, though **Ashoka's** remorse after Kalinga is a rare public confession.",
+    "The contribution lies less in institutions than in principles. Rule needs consent and purpose, poverty is a danger to peace, and discussion is a virtue. These ideas helped Ambedkar to connect liberty, equality and fraternity with an Indian teacher. They remain fresh wherever a government tries to answer hunger with a policeman."
+   ],
+   "plus": [
+    {
+     "b": "Text",
+     "t": "The Digha Nikaya contains the most important political discourses."
+    },
+    {
+     "b": "Ashoka",
+     "t": "Rock Edict XII asks that all sects be honoured."
+    },
+    {
+     "b": "Compare",
+     "t": "Manu gives the king divine particles. The Aggañña Sutta gives him the choice of the people."
+    }
+   ]
   }
  ]
 }

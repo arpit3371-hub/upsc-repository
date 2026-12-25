@@ -70,7 +70,7 @@
    "u": "https://plato.stanford.edu/entries/machiavelli/"
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "concepts": [
   {
    "h": "Life, times and the new method",
@@ -152,6 +152,35 @@
     "How do the two books fit together? They share the same view of necessity, virtù and fortune. The Prince deals with founding or rescue in a corrupt age, and the Discourses with life in a healthy republic. **Quentin Skinner, Maurizio Viroli and Philip Pettit** have made him a source of modern republicanism, in which freedom means **not being under anyone's arbitrary will**. For India his lesson is that conflict among parties and groups is not a disease, as long as it passes through institutions."
    ],
    "src": "Discourses on Livy, Books I and III (Thomson); Stanford Encyclopedia of Philosophy"
+  }
+ ],
+ "qa": [
+  {
+   "q": "Did Machiavelli separate politics from ethics? Discuss with reference to different interpretations.",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "In chapter 15 of The Prince Machiavelli leaves the road of the older advisers of kings. Many, he says, have imagined republics and principalities which have never been known. He will follow the real truth, \"because how one lives is so far distant from how one ought to live\". Since then his name has stood for politics without morality. The matter is less simple.",
+    "The **case for separation** is strong. Men are \"ungrateful, fickle, false, cowardly, covetous\", so it is safer to be feared than loved. The ruler must be a fox and a lion, must know how not to be good, and may use cruelty at one stroke if necessity demands it. People judge by the result. **Leo Strauss** called him a teacher of evil who lowered the aims of politics from virtue to success. **Benedetto Croce** gave the famous modern reading, in which he discovered the autonomy of politics.",
+    "**Isaiah Berlin** suggested a more subtle answer in \"The Originality of Machiavelli\". The Florentine does not choose between morality and its absence but between two moralities. The Christian one values humility and salvation. The pagan one values courage, order and the glory of the city. A person cannot always live by both. What shocked Europe was the discovery that high ideals may conflict without a common judge.",
+    "The **Discourses** support this view. There the common good and liberty are the highest standards, and a people under good laws is \"wiser and more constant than a Prince\". Of Agathocles, who murdered his way to power, he says that such methods may win empire but not glory. **Quentin Skinner** and **J.G.A. Pocock** placed him in the republican tradition, and **Philip Pettit** drew from it the idea of liberty as non-domination. Virtù is thus more than cunning. It is the energy that builds institutions against fortune.",
+    "The **moral question** remains. **Gandhi** went to the root when he compared means with seeds. Kant held that politics cannot take a step without first paying homage to morals. **Max Weber**, in \"Politics as a Vocation\" (1919), distinguished an ethic of conviction from an ethic of responsibility. **Michael Walzer** adds that a leader who does wrong for the public must feel guilt and accept a price. Machiavelli knows the necessity but says little about the guilt.",
+    "He did not therefore remove ethics from politics. He removed the comfortable belief that good intentions are enough. A constitutional democracy needs his realism, for it assumes that rulers may be greedy and builds courts, elections and a free press as dykes. It must also refuse his permission to deceive. **Citizens should read Machiavelli so that no prince can use him against them.**"
+   ],
+   "plus": [
+    {
+     "b": "Text",
+     "t": "The Prince and the Discourses were printed after his death in 1527."
+    },
+    {
+     "b": "Compare",
+     "t": "Kautilya joins realism with a developed theory of welfare and administration."
+    },
+    {
+     "b": "Scholar",
+     "t": "John McCormick finds in him a democratic populist who wanted ordinary people to control the rich."
+    }
+   ]
   }
  ]
 }

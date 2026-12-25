@@ -101,7 +101,7 @@
    "u": ""
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "concepts": [
   {
    "h": "Life, prison and the break with determinism",
@@ -199,6 +199,35 @@
     "Two warnings are needed. The notes are unfinished, and it is easy to find a quotation for any purpose. And if hegemony means every kind of influence, it explains nothing. In answers it is best to use it in his full sense: **leadership of one group over others, won by consent, resting on economic power, and protected in the last resort by force**."
    ],
    "src": "Stanford Encyclopedia of Philosophy, sections 3.5 and 4"
+  }
+ ],
+ "qa": [
+  {
+   "q": "Explain Gramsci's concept of hegemony. How has it been used to study the Indian national movement?",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "Marxists expected revolution in the advanced countries of the West, but it came in backward Russia, and Italy received Mussolini. **Antonio Gramsci** thought about this defeat in a fascist prison. His answer was that capitalism rests not only on factories and police. It also lives in the mind. **Hegemony** is the intellectual and moral leadership by which a ruling group persuades others to accept its view of the world as natural and in the interest of all.",
+    "Hegemony is produced in **civil society**: schools, churches, associations and the press. Political society, with army, courts and administration, supplies force when consent fails. The State in the wider sense includes both, \"hegemony protected by the armour of coercion\". Gramsci borrowed from Machiavelli the image of the centaur, half animal and half human. A ruler who must always show the animal half is already weak.",
+    "**Strategy** follows from this. In Russia the State was everything and civil society \"primordial and gelatinous\", so a war of movement could succeed. In the West the State was only an outer ditch with a strong system of trenches behind it. Here a long **war of position** is needed, in which organic intellectuals build another common sense. Where change comes from above and absorbs its opponents, he spoke of **passive revolution**.",
+    "Indian historians found these tools very useful. **Bipan Chandra** read the Gandhian movement as a war of position. Through phases of struggle and pause, constructive work and negotiation the Congress weakened the moral authority of British rule and won the consent of the people. **Partha Chatterjee**, in Nationalist Thought and the Colonial World (1986), gave another reading. For him the outcome was a passive revolution, in which the peasants were mobilised but kept away from power in the new State.",
+    "**Ranajit Guha** turned the concept against the colonial State itself. British rule in India was **dominance without hegemony**, because coercion always outweighed persuasion. The scholars of Subaltern Studies used Gramsci's word subaltern for groups whose politics did not simply follow the elite. Chandra's critics say that he took the leadership's view for that of the people. Guha's critics answer that loyalty, law and English education had won more consent than he admits.",
+    "The concept has its own **difficulties**. **Perry Anderson** showed that Gramsci uses it in different senses. **James Scott** doubts that the poor are ever truly convinced, since they keep a hidden transcript of criticism behind outward respect. Even so, hegemony explains what force and interest alone cannot: why people defend an order that harms them, and why changing schools, songs and newspapers can prepare a change of the State."
+   ],
+   "plus": [
+    {
+     "b": "Concept",
+     "t": "Civil society belongs to the superstructure in Gramsci and to the economy in Marx, as Norberto Bobbio noted."
+    },
+    {
+     "b": "Scholars",
+     "t": "Use Bipan Chandra, Partha Chatterjee and Ranajit Guha for India."
+    },
+    {
+     "b": "Wider use",
+     "t": "Edward Said used hegemony in Orientalism, and Stuart Hall used it to study support for Thatcher."
+    }
+   ]
   }
  ]
 }

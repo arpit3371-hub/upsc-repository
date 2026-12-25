@@ -133,7 +133,7 @@
    "u": ""
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "concepts": [
   {
    "h": "What is an ideology?",
@@ -300,6 +300,35 @@
     "The schools are better seen as **lenses** than as armies. For a problem such as low female employment in India each shows something: law and safety, unpaid care, control of mobility, segregated jobs, caste and class. A policy that uses only one lens will miss **the women it cannot see**."
    ],
    "src": "Stanford Encyclopedia of Philosophy, entries on liberal feminism, feminist perspectives on class and work, and feminist political philosophy; Mill, The Subjection of Women"
+  }
+ ],
+ "qa": [
+  {
+   "q": "Critically examine Isaiah Berlin's distinction between negative and positive liberty.",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "Liberals agree that liberty is precious and disagree about its meaning. **Isaiah Berlin** brought order into this quarrel in \"Two Concepts of Liberty\" (1958). Negative liberty asks over what area I am left alone. Positive liberty asks who is my master. The two sound like sisters. In Berlin's view history had turned them into rivals.",
+    "**Negative liberty** belongs to the line from **Locke** and **Adam Smith** to **Hayek**. A person is free as far as others do not interfere. The idea has a clear border and gives protection against State and crowd. A hungry person, however, is not prevented by any law from entering a good restaurant. If liberty means only the absence of a guard at the door, it says little about lives without means.",
+    "**Positive liberty** is self-mastery. It has a noble source in Rousseau, Kant and **T.H. Green**, for whom freedom was a power to do something worth doing. New liberals such as **Hobhouse**, and later the builders of the welfare State, took up this idea. Berlin's warning concerns a dangerous step. If my true self is wiser than my present wishes, a party or a nation may claim to know this self and may force me in the name of freedom. He wrote with the dictatorships of his century in mind.",
+    "**Critics** have questioned the division. **Gerald MacCallum** argued that every claim to freedom has the same form: someone is free from something in order to do or become something. **Charles Taylor** replied that freedom is not only a matter of open doors. Fear, prejudice and false desires can also hold a person back. **Philip Pettit** draws a third idea from the republican tradition, liberty as non-domination. A slave with a kind master suffers little interference and is still a slave.",
+    "In **India** both sides are written into the Constitution. Articles 19 and 21 protect against interference, while the Directive Principles and Article 21A create conditions for the use of freedom. **Gandhi's** swaraj joins self-rule of the person with self-rule of the people. Ambedkar would add that a Dalit who may legally draw water but fears a beating is not free. Domination, more than law, is the obstacle.",
+    "Berlin's distinction remains valuable as a warning and is too narrow as a complete theory. A decent society needs a private area that no majority may enter. It must also give people health, schooling and protection from private masters. **The task is to enlarge what people can do without appointing somebody to tell them who they really are.**"
+   ],
+   "plus": [
+    {
+     "b": "Link",
+     "t": "Negative liberty appears early in Hobbes's definition of liberty as the absence of external impediments."
+    },
+    {
+     "b": "Scholar",
+     "t": "Mill valued individuality and variety, which Berlin admired."
+    },
+    {
+     "b": "Exam use",
+     "t": "Use Pettit's non-domination for caste, bonded labour and domestic power."
+    }
+   ]
   }
  ]
 }

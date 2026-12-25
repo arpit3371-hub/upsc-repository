@@ -101,7 +101,7 @@
    "u": "https://plato.stanford.edu/entries/aristotle-politics/"
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "concepts": [
   {
    "h": "Life, method and the science of politics",
@@ -211,6 +211,35 @@
     "Even so, the three ideas together make a theory of constitutional government: **law above persons, wide participation in judgement, and civic education**. Indian courts, which test arbitrary power under **Article 14**, work within a tradition that begins here."
    ],
    "src": "Politics, Books III, V and VIII (Ellis); Nicomachean Ethics, Book V"
+  }
+ ],
+ "qa": [
+  {
+   "q": "Examine Aristotle's theory of revolution. How relevant is his defence of polity and the middle class today?",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "Aristotle studied political change as a doctor studies illness. He compared the constitutions of many Greek cities and asked why some fell and others lasted. By stasis he understood more than an uprising. It includes any faction that changes a constitution, its spirit or the persons who control it. His theory joins psychology with social structure.",
+    "The **general cause** is a quarrel about equality. \"Inferiors revolt in order that they may be equal, and equals that they may be superior.\" Democrats think that those who are equal in freedom should be equal in everything. Oligarchs think that those who are unequal in wealth should be unequal in everything. Each side has a part of the truth and takes it for the whole. The feeling of injustice, more than poverty itself, brings people into the street.",
+    "**Particular causes** give the occasion: insolence and greed of rulers, fear, contempt, the excessive growth of one class, election intrigue and neglect of small changes. Aristotle therefore advises rulers to respect the law in small matters, to prevent profit from office, to treat the excluded fairly and to educate citizens in the spirit of the constitution. The advice sounds modest. Most governments fall by ignoring it.",
+    "The best practical answer is **polity**. It mixes elements of oligarchy and democracy and rests on a strong **middle class**. The very rich do not know how to obey, and the very poor do not know how to command. Those in the middle are more ready to listen to reason. **S.M. Lipset**, in the twentieth century, also linked stable democracy with prosperity and a broad middle class. Aristotle's insight about balance has thus found modern support.",
+    "Its **limits** are plain. **Marx** saw in revolution the engine of history and explained it by contradictions in production. For Aristotle it is mostly a disease. He accepted slavery and the exclusion of women, so that the deepest injustices of his city do not appear as causes at all. **Barrington Moore** showed that landlords, peasants and the State matter as much as the middle. In India a comfortable middle class can also turn away from public schools and from the poor.",
+    "Recent upheavals in **Sri Lanka, Bangladesh and Nepal** still read like pages of the Politics. Rising inequality, corruption in office and leaders who treated the State as family property prepared the ground, while a single decision gave the spark. A stable order needs a wide middle, honest offices and a hearing for those outside. **Aristotle teaches governments that revolutions are born in large injustices and begin with small ones that nobody corrected.**"
+   ],
+   "plus": [
+    {
+     "b": "Quote",
+     "t": "\"Inferiors revolt in order that they may be equal, and equals that they may be superior.\""
+    },
+    {
+     "b": "Concept",
+     "t": "Law, for Aristotle, is reason without desire."
+    },
+    {
+     "b": "Compare",
+     "t": "For Marx revolution is progress. For Aristotle it is mainly a danger to be prevented."
+    }
+   ]
   }
  ]
 }

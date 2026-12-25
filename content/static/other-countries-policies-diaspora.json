@@ -115,33 +115,7 @@
     "**War in West Asia** showed the most direct effect. When the Strait of Hormuz was closed after 28 February 2026, oil, gas, fertiliser and families were hit together. The former diplomat **Talmiz Ahmad** had warned that instability in the Gulf threatens India's energy security. In December he asked whether Delhi should look beyond its partnership with Israel and recognise its wider interests in the region. The government's defenders reply that quiet neutrality protected workers and ships. The debate is about tone, but also about the question of whom India is ready to disappoint.",
     "A **response** needs four layers. India should spread its markets and suppliers. It should keep stocks of oil, fertiliser and critical minerals. It should study foreign legislatures, courts and States as carefully as foreign ministries. And it should build strength at home, since a country with skilled workers and reliable power has choices. Autonomy is not the absence of dependence. It is the ability to change one supplier or partner without losing one's voice."
    ],
-   "src": "Reports on tariffs, H-1B rules, Chabahar, rare earths and CBAM, 2026; search reports of articles by Brahma Chellaney (Project Syndicate, June and August 2026), Happymon Jacob (Hindustan Times, 2026) and Shyam Saran (Global Asia, March 2026)",
-   "dia": {
-    "type": "tree",
-    "title": "How foreign policies reach India",
-    "items": [
-     {
-      "b": "A decision abroad",
-      "t": "Law, tariff, war or export control"
-     },
-     {
-      "b": "Trade",
-      "t": "Tariffs and carbon charges"
-     },
-     {
-      "b": "Technology",
-      "t": "Magnets, machines and chips"
-     },
-     {
-      "b": "Energy",
-      "t": "Oil routes and sanctions"
-     },
-     {
-      "b": "People",
-      "t": "Visas, jobs and safety"
-     }
-    ]
-   }
+   "src": "Reports on tariffs, H-1B rules, Chabahar, rare earths and CBAM, 2026; search reports of articles by Brahma Chellaney (Project Syndicate, June and August 2026), Happymon Jacob (Hindustan Times, 2026) and Shyam Saran (Global Asia, March 2026)"
   },
   {
    "h": "The Indian diaspora: history, contribution and influence",
@@ -456,13 +430,5 @@
     }
    ]
   }
- ],
- "image": {
-  "src": "img/india-us-trade.jpg",
-  "alt": "The port of Mundra, Gujarat",
-  "author": "Felix Dance",
-  "licence": "CC BY 2.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
-  "page": "https://commons.wikimedia.org/wiki/File:The_port_of_Mundra_in_Gujarat.jpg"
- }
+ ]
 }

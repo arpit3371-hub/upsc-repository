@@ -71,7 +71,7 @@
    "u": "https://plato.stanford.edu/entries/locke-political/"
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "concepts": [
   {
    "h": "Life, the Two Treatises and the reply to Filmer",
@@ -166,6 +166,35 @@
     "Should we then reject him? A better course is to use his principles against his practice. Those who fought slavery, colonial rule and the denial of votes often spoke his language of natural right and consent. The Indian demand that laws rest on the people's agreement, and that power be a trust, belongs to the same family. His **principles were wider than his sympathies**, and later generations extended them to the people he had overlooked."
    ],
    "src": "Second Treatise, chapters 4 and 5; Stanford and Internet Encyclopedias of Philosophy"
+  }
+ ],
+ "qa": [
+  {
+   "q": "Critically examine Locke's theory of property. Was he a spokesman of possessive individualism?",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "For John Locke the preservation of property is a chief end of government. By the word he often means life, liberty and estate together. In chapter V of the Second Treatise, however, he faces a narrower puzzle. If God gave the earth to mankind in common, how can one person own a field? His answer has shaped both liberal and socialist thought.",
+    "The answer is **labour**. \"Every man has a property in his own person\", and so in the work of his hands. Whoever mixes his labour with something takes it out of the common state, even before any government exists. Two limits apply. One must leave \"enough, and as good\" for others, and nothing may spoil in one's hands. Since God gave the world to the industrious, ownership is a natural right with a natural measure.",
+    "**Money** changes the scene. Gold does not spoil. By agreeing to its use people have, in Locke's view, tacitly agreed to unequal possessions. The limit against waste loses its force, and the claim that others still have enough now rests on the greater productivity of cultivated land. A theory that began with bread and apples can thus justify large estates and the labour of a hired servant.",
+    "**C.B. Macpherson** built on this point his thesis of **possessive individualism**. Locke's person is the owner of himself, owes little to society and sells his labour on a market. The theory gave moral support to rising capitalism. **James Tully** and **John Dunn** disagree. They place Locke in the world of natural law, in which property serves duties to God and to the needs of others. Charity is owed to the starving, and government may regulate possessions for the public good.",
+    "Others question the **argument itself**. **Robert Nozick** teases the metaphor of mixing. If I pour tomato juice into the sea, do I own the sea or have I lost my juice? **Barbara Arneil** and Tully show how the theory served colonial settlers, who treated the hunting lands of Native Americans as waste. The same reasoning appeared in **India**, where forests used by adivasis were counted as empty property of the State. Women's unpaid labour, too, created wealth without creating title.",
+    "Locke is therefore neither a simple prophet of capitalism nor its innocent victim. He tied ownership to work and to limits, and then opened a gate through which the limits escaped. The Indian Constitution moved property from the fundamental rights to **Article 300A** in 1978, so that it is protected by law and open to reform. Debates on seeds, data and patents bring back his question. **Labour may create a claim. How much one may claim, when others have nothing left, is a matter of justice.**"
+   ],
+   "plus": [
+    {
+     "b": "Quote",
+     "t": "\"Every man has a property in his own person.\""
+    },
+    {
+     "b": "Scholar",
+     "t": "Use Macpherson for the market reading and Tully or Dunn for the natural law reading."
+    },
+    {
+     "b": "Compare",
+     "t": "Marx also starts from labour, but he asks why the worker does not own its product."
+    }
+   ]
   }
  ]
 }

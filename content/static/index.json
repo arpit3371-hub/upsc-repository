@@ -3208,5 +3208,71 @@
    "Women and development: the self-help group movement"
   ],
   "qa": 2
+ },
+ {
+  "id": "pa-personnel-recruitment",
+  "opt": "public-administration",
+  "topic": "pa1l63",
+  "topics": [
+   "pa1l63",
+   "pa1l64",
+   "pa1l65",
+   "pa1l67"
+  ],
+  "gs": "Paper I",
+  "subject": "Personnel Administration",
+  "title": "Human resources, recruitment, training and classification",
+  "summary": "How a State finds its people, prepares them and arranges their posts.",
+  "concepts": [
+   "Importance of human resource development",
+   "Recruitment",
+   "Training",
+   "Position classification"
+  ],
+  "qa": 2
+ },
+ {
+  "id": "pa-personnel-career",
+  "opt": "public-administration",
+  "topic": "pa1l66",
+  "topics": [
+   "pa1l66",
+   "pa1l68",
+   "pa1l69",
+   "pa1l70",
+   "pa1l71"
+  ],
+  "gs": "Paper I",
+  "subject": "Personnel Administration",
+  "title": "Career, appraisal, promotion, pay and discipline",
+  "summary": "How a public servant moves up, is judged, is paid and is called to order.",
+  "concepts": [
+   "Career advancement and promotion",
+   "Performance appraisal",
+   "Pay and service conditions",
+   "Discipline"
+  ],
+  "qa": 2
+ },
+ {
+  "id": "pa-personnel-ethics",
+  "opt": "public-administration",
+  "topic": "pa1l72",
+  "topics": [
+   "pa1l72",
+   "pa1l73",
+   "pa1l74",
+   "pa1l75"
+  ],
+  "gs": "Paper I",
+  "subject": "Personnel Administration",
+  "title": "Employer and employee, code of conduct and administrative ethics",
+  "summary": "How the State deals with its own employees and their grievances, what it demands of their conduct, and what no rule can demand.",
+  "concepts": [
+   "Employer-employee relations and grievance redressal",
+   "Code of conduct",
+   "Administrative ethics"
+  ],
+  "qa": 2
  }
 ]

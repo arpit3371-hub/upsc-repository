@@ -1,0 +1,227 @@
+{
+ "id": "pa-personnel-career",
+ "opt": "public-administration",
+ "topic": "pa1l66",
+ "topics": [
+  "pa1l66",
+  "pa1l68",
+  "pa1l69",
+  "pa1l70",
+  "pa1l71"
+ ],
+ "gs": "Paper I",
+ "subject": "Personnel Administration",
+ "title": "Career, appraisal, promotion, pay and discipline",
+ "summary": "How a public servant moves up, is judged, is paid and is called to order.",
+ "intro": "Between the first day and the last lie thirty-five years. In them the State must reward without flattering, judge without wounding, pay without ruining itself and punish without injustice. This chapter examines how far it succeeds.",
+ "concepts": [
+  {
+   "h": "Career advancement and promotion",
+   "q": "Compare seniority and merit as principles of promotion. What reforms does career advancement in the Indian civil services need?",
+   "paras": [
+    "**A life in one house.** Public service promises something that has become rare, a **career**. One enters young, rises step by step and leaves with a pension. For the State this secures loyalty and experience, and for the employee a horizon. Career advancement is more than **promotion**, that is movement to a post with higher responsibility and rank. It includes the plan behind it, the sequence of postings, learning, broadening by deputation, and the possibility to advance without becoming a boss. A career system is good if a talented person at thirty can imagine what he will be able to do at fifty. In many offices the answer is known to the day, and this is precisely what is wrong with it.",
+    "**Why promote?** Promotion has several purposes, which do not always agree. It fills higher posts with experienced people. It **rewards** past performance and spurs on others. It keeps the able from leaving. It satisfies a need for recognition, which is as strong in a peon as in a secretary. The difficulty lies in mixing up the first two. The best clerk is not necessarily a good head of clerks. **Laurence Peter** made a joke of this in **1969** which became famous as the **Peter Principle**. In a hierarchy everybody rises to the level of his incompetence, and stays there. Three economists tested it on sales staff in **131 firms**. Those who sold best were in fact promoted most readily, and a doubling of earlier sales went along with a fall of 7.5 per cent in the performance added as a manager.",
+    "**Seniority.** The principle of **seniority** is the oldest and simplest. Whoever has been there longest, moves up. It is objective, needs no commission, prevents favouritism and quarrels, honours experience, and lets everyone sleep peacefully. For these reasons staff unions love it. Its faults are equally well known. It rewards **waiting**. Age is not experience, and thirty years of service may be one year repeated thirty times. The ambitious leave or adapt their speed to that of the convoy. The post is filled by the person whose turn it is, and not by the one it needs. Seniority is a good umpire where trust is lacking. It is a bad selector of generals.",
+    "**Merit.** Promotion by **merit** seeks the most suitable, through examination, assessment of records, interviews or the judgement of the head of department. It gives energy to the young and corresponds to the public interest. Everything depends, however, on whether merit can be ascertained. The superior's judgement may be coloured by sympathy, community or fear. Examinations take the best people away from their work, so that he who studies in the office overtakes him who worked in it. Where the losers do not believe in the fairness of the procedure, merit does more harm than good. In a suspicious environment the word itself becomes suspect. Everyone is in favour of merit until the list is put up.",
+    "**The Indian compromise.** India therefore combines the two. Lower promotions follow seniority subject to rejection of the **unfit**, and higher ones **selection by merit** with a benchmark, on the recommendation of a **Departmental Promotion Committee**, in important cases with the Public Service Commission. A part of the higher posts in the administrative service is reserved for officers from the State services. Where promotions are lacking, financial upgrading after ten, twenty and thirty years prevents **stagnation**. For posts at the Centre there is **empanelment**, a secret judgement by few about many. On paper merit prevails. In practice benchmarks are so generous that nearly all reach them, and thus the date of entry decides again. The compromise has kept the peace. It has not always kept the talented.",
+    "**What career does to performance.** How strongly prospects act was shown by **Marianne Bertrand** and colleagues for the Indian Administrative Service itself. Because promotion depends on seniority and retirement on age, officers who entered **late** can calculate that they will never reach the top. In a national survey they were judged less effective, and they were more often suspended. When a higher age of retirement improved their prospects, this effect became weaker. Another study, by **Lakshmi Iyer and Anandi Mani**, found that transfers increase markedly when a new Chief Minister comes to power, and that officers have two ways of getting on. They invest in expertise, or in loyalty to politicians. The able ones were moved less often. A system gets the one for which it pays.",
+    "**Reservation in promotion.** **Article 16(4A)** permits reservation in promotion for Scheduled Castes and Scheduled Tribes. In **Nagaraj (2006)** the Supreme Court upheld this, and made it conditional on data about backwardness, inadequate representation and efficiency. In **Jarnail Singh (2018)** it dropped the first condition and extended the exclusion of the **creamy layer** to it. The dispute over details has blocked many promotions for years. For one side merit is at stake, and for the other the experience that at the top, where merit is decided upon by a few, the faces have remained the same. Both can be met only by regular and honest figures and by calculable procedures. Uncertainty is the only solution that hurts everybody equally.",
+    "**Reform.** Proposals agree to a surprising degree. Separate **reward** from **selection**, honour good work by recognition, study leave or pay, and select for higher posts by looking at the future task. Examine officers thoroughly after fifteen and twenty-five years, and offer an honourable exit to those who do not suit. Rules for **compulsory retirement** in the public interest exist and are used hesitantly. Open senior posts to several services by competition. Create a **technical ladder**, on which a scientist or a good teacher can rise without having to administer. Disclose the reasons for empanelment. And make tenure so stable that one can see what someone has achieved. A promotion ought to be the answer to a question that was asked aloud, and which others too could have answered."
+   ],
+   "src": "Peter and Hull, 1969, and Benson, Li and Shue, 2019 (National Bureau of Economic Research; Centre for Economic Policy Research); Bertrand, Burgess, Chawla and Xu, 2020 (Review of Economic Studies); Iyer and Mani, 2012 (Review of Economics and Statistics); Supreme Court Observer on reservation in promotion; Second Administrative Reforms Commission, Tenth Report"
+  },
+  {
+   "h": "Performance appraisal",
+   "q": "\"Where everybody is outstanding, nobody has been appraised.\" Discuss the evolution and reform of performance appraisal in the Indian civil services.",
+   "paras": [
+    "**The yearly judgement.** Once a year a superior has to write down what he thinks of a subordinate. It is one of the most unpleasant duties of an administration, and accordingly it is performed on the last day. **Performance appraisal** is the systematic assessment of how someone fulfils the tasks of a post and of the potential for others. It has two aims that disturb each other. It is to **judge**, for promotion, pay and posting, and to **develop**, by showing strengths and gaps. Before a judge one conceals weaknesses, and one shows them to a teacher. Whoever is both at once will learn little and frighten much. Most difficulties of appraisal, in all countries, can be derived from this one contradiction.",
+    "**The confidential report.** India inherited the **Annual Confidential Report**. The superior judged character, diligence and loyalty with adjectives, a second officer reviewed it, a third accepted. Its subject learned of it only if there was an **adverse** remark. The form suited an empire in which few supervised many over great distances. It favoured subservience, for the career lay in a drawer whose key another held. A single malicious sentence could cost a promotion ten years later. Politeness, on the other hand, was the superior's way of avoiding quarrels. The reports became a literature of their own, in which satisfactory was an insult and average a death sentence.",
+    "**The light comes in.** The courts opened the drawer. In **Dev Dutt (2008)** an officer had failed to be promoted because of an entry **good**, about which he had never been told, as the benchmark was very good. The Supreme Court held that **every** entry must be communicated, so that the person concerned can make a representation. A larger bench confirmed this in **Sukhdev Singh (2013)**. At about the same time the **Annual Performance Appraisal Report** replaced the old form. It begins with a plan of work and a **self-appraisal**, gives numerical grades from one to ten for output, personal attributes and functional competence, and demands remarks on integrity, state of health and training needs. For many services it is now written, reviewed and stored online, with deadlines after which the right to remark lapses.",
+    "**Grade inflation.** Transparency had a side effect. Whoever has to show his judgement to the person judged, judges kindly. Marks of nine and more are the rule, and an eight has to be explained. A distinction between the excellent and the merely present disappears, and other, invisible criteria take its place, reputation, telephone calls, the wishes of the minister. Thus an honest instrument was made useless by courtesy. There are remedies such as relative ranking, compulsory distribution or comparison with the average given by the superior. All have side effects. A **forced** distribution destroys teamwork, for a colleague's success becomes one's own misfortune.",
+    "**Asking others.** Since **2015** the Union has used a **multi-source feedback** for appointments to the senior posts at the Centre, popularly called 360 degrees. Superiors, colleagues, subordinates and outsiders are asked informally about integrity, decision and conduct. The idea is right. Juniors know things about their chief which the chief's chief never learns. But the officer learns neither the content nor the reasons, and cannot answer. A parliamentary committee called the procedure opaque and open to manipulation, and officers have gone to court. The Delhi High Court did not find it unlawful. One observes with some surprise that the secret report, driven out by the front door, has come back by the garden with a modern name.",
+    "**What can be measured?** Behind the technique lies a deeper question. In a factory output can be counted. What is the output of a district magistrate? A riot that did not take place appears in no statistics. If only the countable is assessed, arrests, files or toilets are produced. **Peter Drucker** recommended in **1954** management by **objectives**, agreed between superior and subordinate and assessed together. In government objectives are many, contradictory and often secret. Results arise from many hands and after many years. The Nigerian study quoted in the first chapter suggests that intensive monitoring in complex tasks can even do harm. Figures should therefore begin a conversation and not end it.",
+    "**Principles of a better system.** From experience a few rules may be derived. Judgement and development should be **separated**, in time and in form. Few objectives should be agreed at the beginning, and discussed in the middle of the year. The **team** should be appraised as well as the individual. Those who are served, citizens and field offices, should have a say. Extreme marks, at either end, must be supported by facts. The appraiser should himself be judged on whether he distinguishes. Feedback from below needs anonymity, and the appraised needs a **summary** and the right to answer. Integrity should be examined by separate means, for a doubt does not belong in a footnote and neither does a crime.",
+    "**The conversation.** In the end the form is the smallest part. Good superiors appraise daily, by a word after a meeting, by a question, by entrusting something difficult. Where this happens the yearly report contains no surprises. Where it does not, no format helps. A culture in which one can say to somebody that this was not good enough, without his losing face, is rare in hierarchies, in India no less than elsewhere. It has to be practised from the top. If a secretary once asked the under-secretary what he himself could do better, this would do more for performance management than a new portal. It would probably be the only entry of the year which nobody forgets."
+   ],
+   "src": "Dev Dutt, 2008, and Sukhdev Singh, 2013 (law reports and commentaries); Department of Personnel and Training on annual performance appraisal; Second Administrative Reforms Commission, Tenth Report; PIB and ThePrint on multi-source feedback; Drucker, 1954; Rasul and Rogger, 2018"
+  },
+  {
+   "h": "Pay and service conditions",
+   "q": "What principles should govern the pay of public servants? Examine with reference to the pay commissions and the debate on pensions in India.",
+   "paras": [
+    "**What is a public servant worth?** The market answers for a software engineer. For a judge, a constable or a district officer there is no market, since there is only one buyer. The State must therefore fix pay by principles, and is watched in doing so by thirty lakh employees, their families and all tax payers. Pay has several tasks. It must allow a **decent life**, attract and **keep** the able, remove the temptation of **corruption**, and be regarded as **just** by comparison with others. At the same time it must be affordable. These aims collide with every monthly payslip. The usual result is that everybody considers himself underpaid, and all the others overpaid.",
+    "**Principles.** From commissions and textbooks a few principles have emerged. **Equal pay for equal work**, which the Supreme Court has derived from the equality clauses. **Comparability** with similar work outside, as far as such exists. **Need**, that is a minimum below which no family should fall. The State as **model employer**, who does not exploit distress. **Internal relativity**, a reasonable ratio between top and bottom. And the **ability to pay** of the public purse. The seventh commission took a minimum salary from the consumption needs of a family. The ratio between the lowest and the highest salary has become smaller in the long run since independence. India pays relatively well at the bottom and relatively modestly at the top.",
+    "**The pay commissions.** About every ten years since **1946** the government has appointed a **Central Pay Commission**. The fifth, in the 1990s, recommended considerable increases together with a reduction of staff. The increases were accepted at once. The sixth introduced pay bands. The seventh, whose recommendations took effect in **2016**, replaced them by a transparent **matrix** with a minimum of 18,000 rupees and a factor of 2.57. The **eighth** was constituted in **November 2025** under Justice **Ranjana Prakash Desai**, with a period of 18 months, and had not reported by late 2026. Each commission is a heavy burden for the Union budget, and the States follow under pressure. A continuous mechanism in place of an earthquake every ten years has been recommended by the commissions themselves.",
+    "**Too much or too little?** The answer depends on where one looks. At the **lower** level the State pays much more than private employers for similar work, in addition to security and pension. Hence the millions of applicants, and hence the temptation to replace regular posts by contract staff at much lower pay. **Karthik Muralidharan** has pointed out that lower entry salaries with more posts would serve citizens better. At the **top** the relation is reversed. A secretary who decides on thousands of crores earns far less than somebody with a comparable responsibility in a large company. The non-monetary returns, housing, prestige, influence and meaning, make up for a part of this. What they do not make up for, some obtain elsewhere, before or after retirement.",
+    "**Pay for performance.** The idea is seductive. Whoever works better should earn more. The sixth and the seventh commission recommended **performance-related** incentives, and the government approved schemes without really introducing them. International experience is sober. Studies of the OECD countries and of the World Bank find the evidence mixed and thin. Success is clearest where work is simple and measurable, and performance pay has raised results among teachers in an experiment in rural **Andhra Pradesh**. Elsewhere small bonuses hardly motivate, are distributed evenly for the sake of peace, or produce tricks. In a system in which nearly all are outstanding the bonus would be merely an increase with a form attached. Rewards for **teams** seem more promising.",
+    "**The pension question.** No topic moves employees more. Until 2003 the Union paid a guaranteed pension of half the last salary, out of the budget and without a contribution. For those entering from **1 January 2004** there was the **National Pension System**, with contributions and a result that depends on the market. It relieved future budgets and frightened employees, and several States returned to the old system. As a compromise the **Unified Pension Scheme** came into force on **1 April 2025**. It assures 50 per cent of the average basic pay of the last twelve months after 25 years of service, with contributions of 10 per cent from the employee and 18.5 per cent from the government. By **July 2026** only some **1.18 lakh** had opted for it. The generous promise to one generation is always a bill to the next, which was not asked.",
+    "**Conditions beyond pay.** Service conditions are more than money. **Article 309** empowers legislatures and governments to regulate recruitment and conditions of service. To them belong hours, leave, housing, medical care, transfers, safety and protection. For women **child care leave**, crèches, safe transport and an effective committee against **sexual harassment** decide whether they can stay. For constables it is a day off, and for a teacher in the hills a room with a door that locks. Surveys of motivation show regularly that such things, together with fair treatment, weigh more than the next increase. A transfer in the middle of the school year costs a family more than any dearness allowance brings in.",
+    "**Outlook.** A sensible policy would replace the decennial spectacle by a permanent, independent body, which examines pay annually by known criteria. It would decrease the difference between regular and contract staff doing the same work, and not by lowering the former. It would pay supplements for difficult **places** and rare **skills**. It would calculate pensions openly over decades, and show who pays them. It would make non-monetary conditions a matter for negotiation at the place of work. One should also remember what pay cannot do. It buys attendance, and with luck obedience. **Commitment** is a gift, which people make to employers of whom they are not ashamed."
+   ],
+   "src": "Constitution of India, Articles 309 and 112; Fifth to Seventh Central Pay Commissions; PIB and press reports on the Eighth Pay Commission, 2025 and 2026; reports of August 2026 on the Unified Pension Scheme (Tribune, Business Today); World Bank and OECD reviews of performance-related pay; Muralidharan, 2024"
+  },
+  {
+   "h": "Discipline",
+   "q": "\"The protection of Article 311 was meant for the honest officer. It has become a shelter for the other one.\" Critically examine the disciplinary system of the Indian civil services.",
+   "paras": [
+    "**Order and self-control.** An army without discipline is a crowd with weapons, and an administration without it a crowd with stamps. **Discipline** in the positive sense is the readiness to follow common rules out of insight. It grows from good leadership, clear expectations and example. **Negative** discipline works by penalties, where insight is lacking. The best offices hardly need the second. In a large service, however, there will always be people who are absent, disobedient, negligent or corrupt, and if nothing happens to them the others conclude that they are fools. Discipline protects the conscientious from ridicule. It must for this reason be certain, speedy and fair, and it is fair to say that at present it is seldom two of these at once.",
+    "**Forms and causes.** Misconduct has many faces, unpunctuality and insubordination, misuse of property, harassment of colleagues, bribery, and participation in party politics. Not everything is wickedness. Some causes lie in the **system**, in unclear duties, impossible targets, pay that arrives late, superiors who themselves break the rules, and postings far from the family. A wise superior therefore begins with a conversation and a warning. Many cases which end years later as thick files began as a small grievance that nobody wished to hear. On the other hand kindness in cases of corruption is no virtue. It is generosity at the expense of those who had to pay the bribe.",
+    "**The constitutional frame.** Civil servants hold office during the **pleasure** of the President or Governor, says **Article 310**, in memory of the Crown. **Article 311** tames the pleasure. Nobody may be dismissed or removed by an authority **subordinate** to the one that appointed him. Nor may anyone be dismissed, removed or reduced in rank without an **inquiry**, in which the charges are made known and a reasonable opportunity of being heard is given. There are three exceptions, conviction on a criminal charge, cases where an inquiry is not reasonably practicable, and where the security of the State makes it inexpedient. In **Tulsiram Patel (1985)** the Supreme Court upheld these exceptions, and left the persons concerned the way of appeal and judicial review.",
+    "**The procedure.** The rules of 1965 distinguish **minor** penalties, such as censure, withholding of increments or recovery of loss, and **major** ones, such as reduction in rank, compulsory retirement, removal and **dismissal**, which excludes from future employment. For a major penalty a **charge sheet** is issued, a reply received, an inquiry officer appointed, evidence taken and cross-examined, a report written and commented on by the accused. Often the Vigilance Commission and the Public Service Commission are consulted. Then come order, appeal, revision, tribunal and High Court. Each step is reasonable. In their sum they resemble a staircase on which the guilty rest at every landing, and the innocent run out of breath.",
+    "**Suspension.** While an inquiry is contemplated, the employee may be **suspended**. It is not a penalty by law, and in life it is a heavy one. The person sits at home on half pay, avoided by colleagues, sometimes for years, and may be innocent. In **Ajay Kumar Choudhary (2015)** the Supreme Court held that suspension should not extend beyond **three months** if no charge sheet has been served by then, and that otherwise a reasoned order is needed. High Courts have since read this with differing strictness. Suspension is also misused as an instrument of display. A video spreads in the evening, a minister suspends an official by morning, and nobody reports when the order is quietly cancelled in the autumn.",
+    "**Why it does not work.** Proceedings last for years, and in the end the penalties are small. Superiors avoid starting them, as they make enemies and work. Inquiry officers have other main tasks, and witnesses are transferred. Mistakes of procedure bring the whole thing to nothing in court, after which it begins anew. Political protection saves some, and political anger hits others. In addition there is the question of **sanction** for prosecution and of prior approval of investigations, about which two judges of the Supreme Court were divided in **January 2026**. The honest officer complains of being persecuted for a brave decision, and the citizen that nobody is ever punished. Oddly enough both descriptions are based on true cases.",
+    "**Does Article 311 protect the wrong ones?** The provision is often blamed for all this. **Vallabhbhai Patel** had asked for safeguards, so that officers could tell the truth to ministers. The Second Administrative Reforms Commission recommended abolishing the article and regulating protection by law. Defenders answer that the text demands no more than what decency demands, a hearing. Not the principle causes the delay, but rules, habits and lack of personnel. Without it, honest officers in some States would be dismissed on the day after the election. The statement in the question is therefore true in its description and false in its conclusion. If a house has become a shelter for thieves, one replaces the watchman and does not pull it down.",
+    "**Reform.** The way lies in **speed** with fairness. Inquiries should be conducted by full-time, trained officers, independent of the department, within a fixed period such as six months. Minor cases should be settled by a short procedure with admission and reduced penalty. Documents and hearings can be handled online. Consultation should be limited to one body. **Suspension** needs strict limits and automatic review. For errors of judgement in good faith there should be protection, and for corruption none. Statistics on the number and duration of proceedings ought to be published by department. And the best discipline still comes from above. Where the chief arrives in time, travels without a convoy and pays for his tea, the rule book gathers dust."
+   ],
+   "src": "Constitution of India, Articles 309 to 311; Union of India v. Tulsiram Patel, 1985 (Supreme Court); Ajay Kumar Choudhary, 2015, with later High Court readings (LiveLaw, Delhi High Court); Central Civil Services (Classification, Control and Appeal) Rules, 1965; Second Administrative Reforms Commission; Supreme Court Observer on Section 17A, 2026"
+  }
+ ],
+ "sections": [
+  {
+   "h": "Seniority and merit",
+   "paras": [],
+   "table": {
+    "head": [
+     "Point",
+     "Seniority",
+     "Merit"
+    ],
+    "rows": [
+     [
+      "Basis",
+      "length of service",
+      "ability and performance"
+     ],
+     [
+      "Advantage",
+      "objective, peaceful",
+      "suitable persons, incentive"
+     ],
+     [
+      "Danger",
+      "rewards waiting",
+      "favouritism, distrust"
+     ],
+     [
+      "Fits",
+      "lower and routine posts",
+      "higher and responsible posts"
+     ],
+     [
+      "Indian practice",
+      "seniority subject to fitness",
+      "selection with benchmark"
+     ]
+    ]
+   }
+  }
+ ],
+ "traps": [
+  "The Peter Principle concerns promotion for past performance in a different kind of job.",
+  "After Dev Dutt every entry in the annual report has to be communicated, not only adverse ones.",
+  "Suspension is not a penalty under the rules.",
+  "Dismissal ordinarily disqualifies from future government employment, removal does not.",
+  "Article 311 protects holders of civil posts. It does not apply to members of the armed forces."
+ ],
+ "q": {
+  "text": "\"The Indian civil service punishes failure rarely, rewards success hardly ever, and calls the result stability.\" Discuss with reference to promotion, appraisal, pay and discipline.",
+  "marks": 20,
+  "frame": [
+   "Introduction: stability and its price.",
+   "Seniority, merit and the evidence.",
+   "Appraisal: from secrecy to inflation.",
+   "Pay, performance and pensions.",
+   "Discipline: Article 311 and delay.",
+   "What stability protects.",
+   "Conclusion: fair distinction."
+  ]
+ },
+ "sources": [
+  {
+   "t": "London School of Economics: Career incentives and bureaucrat performance",
+   "u": "https://researchonline.lse.ac.uk/id/eprint/100808"
+  },
+  {
+   "t": "National Bureau of Economic Research: the Peter Principle",
+   "u": "https://www.nber.org/digest/may18/peter-principle-isnt-just-real-its-costly"
+  },
+  {
+   "t": "Supreme Court Observer: reservation in promotion",
+   "u": "https://www.scobserver.in/cases/jarnail-singh-v-lacchmi-narain-gupta-reservation-in-promotion-case-background/"
+  },
+  {
+   "t": "PIB: evaluation of civil servants by multi-source feedback",
+   "u": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=199034"
+  },
+  {
+   "t": "OECD: Performance-related pay policies for government employees",
+   "u": "https://www.oecd.org/en/publications/performance-related-pay-policies-for-government-employees_9789264007550-en.html"
+  },
+  {
+   "t": "Supreme Court: Union of India v. Tulsiram Patel",
+   "u": "https://main.sci.gov.in/judgment/judis/9242.pdf"
+  }
+ ],
+ "updated": "2026-12-25",
+ "qa": [
+  {
+   "q": "\"Security of tenure without assessment of performance produces neither courage nor efficiency.\" Discuss with reference to appraisal, promotion and discipline in the Indian civil services.",
+   "marks": 20,
+   "words": 400,
+   "paras": [
+    "The founders gave civil servants **security** so that they could speak the truth to ministers. **Vallabhbhai Patel** defended it, and **Article 311** protects against dismissal without a hearing. The statement claims that security alone has had neither effect. Courage has not become frequent, and efficiency has not grown. This has to be examined step by step.",
+    "**Appraisal** distinguishes too little. The secret report was abolished after **Dev Dutt (2008)**, in which the Supreme Court demanded that every entry be communicated. Since then marks of nine and ten have become normal. Where all are outstanding, the judgement moves elsewhere, into informal feedback without reasons and into the wishes of politicians. The conscientious officer sees no advantage, and the idle one no risk.",
+    "**Promotion** follows time. **Marianne Bertrand** and colleagues showed for the administrative service that officers who by their age cannot reach the top were rated less effective and suspended more often. Prospects therefore act as an incentive, but in India they depend on the date of entry more than on performance. **Iyer and Mani (2012)** found that officers advance either by expertise or by political loyalty. The second way requires no courage, only its absence.",
+    "**Discipline** comes late or hits the wrong person. Proceedings last for years. **Suspension**, which according to **Ajay Kumar Choudhary (2015)** should not go beyond three months without a charge sheet, serves as a quick demonstration. Security on paper goes together with great insecurity in daily life, since a **transfer** needs neither charge nor reason.",
+    "Here lies the weakness of the statement. The Indian officer is not too secure, but secure in the wrong place. He can hardly be dismissed for incompetence and can be moved at any time for honesty. Abolition of Article 311, as the Second Administrative Reforms Commission proposed, would increase the second danger without removing the first.",
+    "More convincing is an exchange. Tenures are fixed, postings recommended by boards, and oral orders recorded. In return there is a genuine **assessment** with few agreed objectives, a review after fifteen and twenty-five years with an honourable exit, promotion to senior posts by open comparison, and disciplinary proceedings within six months by full-time inquiry officers.",
+    "Security and assessment are thus not opposites. A tightrope walker needs both, the net and the rope. Without the net nobody dares anything, and without the rope the net becomes a hammock. The Indian civil service has at times been given the hammock, and been reproached for not performing any art."
+   ],
+   "plus": [
+    {
+     "b": "Case",
+     "t": "Sukhdev Singh (2013): a larger bench confirmed the duty to communicate every entry."
+    },
+    {
+     "b": "Case",
+     "t": "Union of India v. Tulsiram Patel (1985): the exceptions to the inquiry under Article 311(2) are valid."
+    },
+    {
+     "b": "Evidence",
+     "t": "Peter Principle: in 131 firms the best sellers were promoted most, and proved weaker as managers (Benson, Li and Shue, 2019)."
+    },
+    {
+     "b": "Pension",
+     "t": "Unified Pension Scheme, 1 April 2025: 50 per cent of average basic pay after 25 years."
+    }
+   ]
+  },
+  {
+   "q": "Should public servants be paid according to performance? Discuss in the Indian context.",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "The idea corresponds to a simple sense of justice. Whoever achieves more should receive more. The Sixth and the Seventh **Pay Commission** therefore recommended performance-related elements. Governments approved schemes and did not carry them out. The hesitation has had good and bad reasons.",
+    "In favour is experience with clearly measurable tasks. In an experiment in rural **Andhra Pradesh** bonuses for teachers, on average three per cent of annual pay, improved the results of their pupils noticeably. A pay system which knows only increments and dearness allowance sends the message that performance is a private matter.",
+    "Against it stands the nature of public tasks. They have many aims, and what is measured crowds out what is not. **Rasul and Rogger** found in Nigeria that intensified incentives and monitoring went together with fewer completed projects. International reviews describe the evidence as mixed. In addition **appraisal** in India does not distinguish. If nearly everybody is outstanding, a bonus becomes a general increase, or the means to reward loyalty.",
+    "A differentiated solution is therefore advisable. Where results are countable and can be attributed, as in tax processing or the maintenance of machines, bonuses for **teams** may be tried and evaluated. For teachers and health workers small group incentives are suitable, with protection against manipulation. For policy, police and justice recognition, study leave and interesting tasks are the better currency.",
+    "Two conditions come first. Basic pay must be fair, also for contract staff who do the same work. And the appraisal must be credible. The **Eighth Commission**, at work since November 2025, could propose trials instead of a scheme for all.",
+    "Public servants should thus be paid for responsibility, supported in their performance, and rewarded occasionally and visibly. **Perry and Wise** reminded us in **1990** that many seek public service for the sake of the public. A bonus must not teach them to ask what helping costs."
+   ],
+   "plus": [
+    {
+     "b": "Mechanism",
+     "t": "Teacher experiment: more effective teaching by those present, not more attendance."
+    },
+    {
+     "b": "Data",
+     "t": "The Seventh Pay Commission introduced a matrix with a minimum of 18,000 rupees and a factor of 2.57."
+    },
+    {
+     "b": "Theory",
+     "t": "Public service motivation (Perry and Wise, 1990)."
+    }
+   ]
+  }
+ ]
+}

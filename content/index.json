@@ -19,6 +19,11 @@
  "log": [
   {
    "date": "2026-12-25",
+   "text": "Monthly news of October now has full analysis, case studies and practice questions on its main topics.",
+   "ref": ""
+  },
+  {
+   "date": "2026-12-25",
    "text": "Monthly news of November is complete: 52 topics with full analysis, case studies and practice questions.",
    "ref": ""
   },
@@ -160,11 +165,6 @@
   {
    "date": "2026-12-24",
    "text": "PSIR: full book-style chapters on Indian political thought, from the Dharmashastra to M.N. Roy, checked against the original texts.",
-   "ref": ""
-  },
-  {
-   "date": "2026-12-24",
-   "text": "New clean look for the whole site.",
    "ref": ""
   }
  ],

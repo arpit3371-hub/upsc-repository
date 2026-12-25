@@ -902,12 +902,53 @@
   "qa": 3
  },
  {
+  "id": "ethics-human-interface",
+  "topic": "d01",
+  "gs": "GS4",
+  "subject": "Ethics",
+  "title": "Ethics and human interface",
+  "summary": "Essence, determinants, theories, private and public ethics, great lives, and how values are taught, in full chapters.",
+  "concepts": [
+   "Essence of ethics: ethics, morality, law and religion",
+   "Determinants and consequences of ethics in human actions",
+   "Dimensions of ethics: theories of right action",
+   "Ethics in private and public relationships",
+   "Human values: lessons from leaders, reformers and administrators",
+   "Role of family, society and educational institutions in inculcating values"
+  ],
+  "qa": 2
+ },
+ {
+  "id": "attitude-persuasion",
+  "topic": "d02",
+  "gs": "GS4",
+  "subject": "Ethics",
+  "title": "Attitude, social influence and persuasion",
+  "summary": "Attitude, its link with behaviour, moral and political attitudes, and honest persuasion, in full chapters.",
+  "concepts": [
+   "Attitude: content, structure and function",
+   "Attitude, thought and behaviour",
+   "Moral and political attitudes",
+   "Social influence and persuasion"
+  ],
+  "qa": 2
+ },
+ {
   "id": "foundational-values",
   "topic": "d03",
   "gs": "GS4",
   "subject": "Ethics",
   "title": "Aptitude and foundational values of civil services",
-  "summary": "Integrity, impartiality, objectivity, dedication and compassion, each with a test and an example."
+  "summary": "Integrity, impartiality, objectivity, dedication and compassion, and a method for dilemmas, in full chapters.",
+  "concepts": [
+   "Aptitude and the foundational values of the civil service",
+   "Integrity",
+   "Impartiality and non-partisanship",
+   "Objectivity and dedication to public service",
+   "Empathy, tolerance and compassion towards the weaker sections",
+   "When values conflict: a method for resolving dilemmas"
+  ],
+  "qa": 2
  },
  {
   "id": "emotional-intelligence",
@@ -915,7 +956,31 @@
   "gs": "GS4",
   "subject": "Ethics",
   "title": "Emotional intelligence in administration",
-  "summary": "Models, uses, limits and a method for case studies."
+  "summary": "Concept and models, use in administration, limits and development, in full chapters.",
+  "concepts": [
+   "Emotional intelligence: concept, development and models",
+   "Utility and application in administration and governance",
+   "Limits, dark side and development of emotional intelligence"
+  ],
+  "qa": 2
+ },
+ {
+  "id": "moral-thinkers",
+  "topic": "d05",
+  "gs": "GS4",
+  "subject": "Ethics",
+  "title": "Moral thinkers and philosophers",
+  "summary": "Greek, modern and Indian thinkers applied to cases, with checked quotations, in full chapters.",
+  "concepts": [
+   "Socrates, Plato and Aristotle",
+   "Kant, Bentham and Mill: duty and consequences",
+   "Rawls, Sen and modern theories of justice",
+   "The Indian tradition: Gita, Buddha, Mahavira, Thiruvalluvar, Kautilya and Ashoka",
+   "Gandhi, Vivekananda, Tagore and Ambedkar",
+   "Conscience and responsibility: King, Mandela, Arendt and Confucius",
+   "Quotations in ethics answers: how to use them and which to avoid"
+  ],
+  "qa": 2
  },
  {
   "id": "psir-political-theory",

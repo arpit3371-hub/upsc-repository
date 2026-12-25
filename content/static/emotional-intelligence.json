@@ -4,7 +4,7 @@
  "gs": "GS4",
  "subject": "Ethics",
  "title": "Emotional intelligence in administration",
- "summary": "Models, uses, limits and a method for case studies.",
+ "summary": "Concept and models, use in administration, limits and development, in full chapters.",
  "intro": "Emotional intelligence is the ability to recognise, understand and manage emotions in oneself and in others, and to use that understanding in decisions. It does not replace reason. It keeps reason working under pressure.",
  "sections": [
   {
@@ -90,7 +90,278 @@
   {
    "t": "Second Administrative Reforms Commission reports",
    "u": "https://darpg.gov.in/arc-reports"
+  },
+  {
+   "t": "Stanford Encyclopedia of Philosophy",
+   "u": "https://plato.stanford.edu/"
+  },
+  {
+   "t": "Nicomachean Ethics and Dhammapada, Project Gutenberg",
+   "u": "https://www.gutenberg.org/"
+  },
+  {
+   "t": "Wikiquote, for the source and wording of quotations",
+   "u": "https://en.wikiquote.org/"
   }
  ],
- "updated": "2026-12-23"
+ "updated": "2026-12-25",
+ "concepts": [
+  {
+   "h": "Emotional intelligence: concept, development and models",
+   "q": "What is emotional intelligence? Trace the development of the concept and compare its main models.",
+   "paras": [
+    "In September 1848 an iron rod shot through the skull of **Phineas Gage**, a railway foreman in Vermont. He survived, walked and spoke, and his intelligence appeared undamaged. But according to his doctor he had become fitful, irreverent and incapable of keeping to a plan, so that his friends said he was \"no longer Gage\". Later research suggests that he recovered better than the legend tells. The case nevertheless drew attention to a possibility that Western philosophy had seldom considered. Perhaps reason does not work well when it is cut off from feeling, but badly.",
+    "The neurologist **Antonio Damasio** confirmed this in the 1990s with patients whose frontal lobes had been injured. They passed every test of logic, and ruined their lives by foolish decisions. They could list the advantages of two dates for an appointment for half an hour and could not choose. In **Descartes' Error (1994)** he concluded that emotions are signals that direct attention and give weight to options. The old picture of the charioteer Reason, who has to restrain the wild horses, has to be completed. Without horses the carriage does not move.",
+    "**Emotional intelligence** is the ability to perceive, understand and manage emotions, one's own and those of others, and to use this knowledge in thinking and acting. The idea has **predecessors**. **Aristotle** observed that to be angry is easy, but to be so with the right person, to the right degree, at the right time, for the right purpose and in the right way is not within everybody's power. The **Gita** describes in the second chapter the person of steady wisdom, whose mind is not shaken by sorrow and who does not thirst after pleasures, and traces a chain that leads from brooding to desire, from desire to anger, from anger to confusion and to the ruin of judgment. **Patanjali** recommended friendliness towards the happy, compassion for the suffering, joy at the virtuous and equanimity towards the wicked.",
+    "In modern **psychology** **Edward Thorndike** spoke in 1920 of **social intelligence**, the ability to act wisely in human relations. **Howard Gardner** broke with the idea of a single intelligence in **Frames of Mind (1983)** and included among several kinds an **interpersonal** one, directed to others, and an **intrapersonal** one, directed to oneself. In **1990** **Peter Salovey** and **John Mayer** published the article that gave the concept its scientific form. The journalist and psychologist **Daniel Goleman** made it known throughout the world with his book of **1995**, whose subtitle claimed that it can matter more than IQ.",
+    "Three **models** compete. The **ability model** of Mayer and Salovey regards emotional intelligence as a genuine mental ability with four branches, arranged from simple to complex: **perceiving** emotions in faces, voices and pictures, **using** them to support thinking, **understanding** how they arise and change, and **managing** them. It is measured by tasks with better and worse answers. The **mixed model** of Goleman combines abilities with motives and traits. In its best-known form it has five elements: **self-awareness, self-regulation, motivation, empathy and social skills**. The **trait model** of **K.V. Petrides** treats it as a part of personality, a person's own perception of his emotional abilities, which is measured by questionnaires.",
+    "Each has **strengths and weaknesses**. The first is scientifically the cleanest and the least known in offices. The second is practical and easily remembered, and critics complain that it puts everything good in a human being into one basket. The third is honest about being a matter of personality, and has the disadvantage that people who know themselves least may give themselves the best marks. For an answer in ethics Goleman's scheme is the most useful, provided that one mentions that it popularised a concept which others had founded.",
+    "The **five elements** deserve a closer look. **Self-awareness** means recognising a feeling while it is present, and knowing one's strengths, weaknesses and triggers. An officer who knows that he becomes unjust when he is hungry will not hold a hearing at two o'clock. **Self-regulation** does not mean suppressing emotions, since what is suppressed returns at the wrong moment, but creating a **pause** between the impulse and the act. **Motivation** in Goleman's sense is an inner drive to achieve something for its own sake and to continue after a failure. **Empathy** is the understanding of others, including what they do not say. **Social skill** is the art of using all this in order to lead, to negotiate and to resolve conflicts.",
+    "A **story** is often used as proof. In the experiments of **Walter Mischel** at Stanford around 1970 children were given a marshmallow and promised a second if they waited for some minutes. Those who had waited longer were reported to be more successful years later. The candidate who quotes this should know the sequel. A repetition with a larger and more diverse group in 2018 found an effect only half as large, and most of it was explained by the economic and family background. A child from a home in which promises are seldom kept is not foolish to eat the first one. **Self-control is easier to learn where the world is reliable**, and this is a lesson for those who design programmes for the poor.",
+    "How does emotional intelligence differ from **neighbouring concepts**? **IQ** measures reasoning and predicts well who will master a course of study. Emotional intelligence is said to influence how a person uses it among others. The frequently repeated statement that success depends to eighty per cent on EQ has no scientific basis. Goleman himself has objected to this reading of his book. It differs from **being emotional**, which describes the strength of feelings and not their management, from **politeness**, which can be a mask, and from **morality**, since the skill can be used for good and evil.",
+    "**Criticism** goes further. The psychologist **Edwin Locke** argued in 2005 that the concept is invalid, because it describes the application of ordinary intelligence to a particular field. Others have found that, when personality and general intelligence are taken into account, not much additional predictive power remains, except in occupations in which **emotional labour** is required. This term comes from the sociologist **Arlie Hochschild**, who described in The Managed Heart (1983) how flight attendants are obliged to smile. Police officers, nurses, teachers and those who sit at public counters belong to these occupations, and therefore the concept is particularly relevant to administration.",
+    "**A short case.** During a public hearing on a mining project an elderly man shouts at you that you have been bought. The audience applauds. You feel the blood rising. **Self-awareness** tells you that this is anger and that he has touched your pride. **Self-regulation** gives you three seconds and a glass of water. **Empathy** tells you that he is not speaking of you but of forty years of experience with officials. **Social skill** finds the sentence: you have reason to be suspicious, so let us read out together the points that you doubt. **Motivation** keeps you in the hall until ten at night. Nothing in this was weakness, and nothing was manipulation, as long as you really read out the points and change what has to be changed. **The emotion was used as information and not as a command.**"
+   ],
+   "src": "Reference entries on emotional intelligence, Phineas Gage, Damasio's Descartes' Error and the marshmallow experiment; Aristotle's Nicomachean Ethics, Project Gutenberg edition"
+  },
+  {
+   "h": "Utility and application in administration and governance",
+   "q": "How can emotional intelligence be applied in administration and governance? Illustrate with situations.",
+   "paras": [
+    "An administration consists of rules, money and buildings, but it is experienced by the citizen as a **face**. Of all the visits to a public office people forget the number of the form and remember the tone. For this reason emotional intelligence is not an ornament of governance. It is a working tool, and its use can be shown in six fields.",
+    "The first is the **encounter with citizens**. People come to a public office when something has gone wrong, when a relative has died, land has been taken or a son has been arrested. They are frightened, ashamed or furious. An officer who reacts only to the words will answer a question nobody has asked. One who recognises the state behind the words can say first that he is sorry for the loss, and then explain which paper is needed. This costs fifteen seconds, and it saves three further visits, because people who are afraid do not take in information.",
+    "The second is the **management of conflict and crowds**. A crowd is not a single creature with one mind. It contains a few who are determined and many who are curious or undecided. The older doctrine of police regarded it as irrational and dispersed it. Newer research, connected with the British psychologists **Stephen Reicher** and **Clifford Stott**, shows that indiscriminate force unites the peaceful with the violent. A conversation with recognisable leaders, information about what is going to happen, and visible fairness separate them. In many Indian towns **peace committees** before festivals fulfil this function. Their value depends on whether relations have been built up in quiet times.",
+    "The third is **crisis**. After the earthquake, the train accident or the flood people need water, blankets and lists, and they also need somebody who tells the truth calmly. False reassurance destroys trust more quickly than bad news. During the first weeks of the pandemic in 2020 **Kerala's** Chief Minister **Pinarayi Vijayan**, supported by the Health Minister **K.K. Shailaja**, regularly appeared in the evening and reported how many had fallen ill, what was known and what was not. The Prime Minister of New Zealand, **Jacinda Ardern**, covered her head and embraced the bereaved after the attack on mosques at Christchurch in March 2019, said of the victims that they are us, refused to speak the name of the murderer, and had the law on weapons changed within weeks. The last point is important. Empathy was followed by action.",
+    "The fourth is **leadership and teamwork**. In Goleman's article What Makes a Leader? of 1998 he argued that in higher positions, where technical ability is taken for granted, emotional intelligence makes the difference. Good superiors praise in public and correct in private. They ask who has not yet spoken. They notice that a reliable clerk has begun to make mistakes, and discover that his wife is in hospital. Studies of teams by **Amy Edmondson** show the value of **psychological safety**. In good hospital wards more errors were reported, not because more occurred but because nobody was afraid of reporting them. An office in which bad news travels upwards slowly is governed by fear.",
+    "The fifth is the relation between **officials and politicians**. The elected representative lives with the emotions of the voters and brings them into the office, often as an impossible demand. The unskilled officer sees only interference and refuses. The skilled one asks what lies behind it. An MLA who demands the transfer of a doctor may be reacting to a mother who died on the way to hospital. It may turn out that not the doctor but the ambulance is the problem. The officer refuses the improper request and solves the proper one, and both keep their dignity. A **firm no** without contempt is among the finest achievements of emotional intelligence.",
+    "The sixth is **policy**. Programmes fail when they misjudge feelings. Land is for a farmer not only income but the graves of ancestors, status and the possibility of marrying off a daughter. Where officers offered only a price, there was resistance. Where they first asked and listened, solutions with land for land or a share in the project were found. Behaviour in matters of toilets, vaccination or family planning is tied to shame, pride and fear. The coercive sterilisations of 1976 destroyed the confidence in health workers for a generation. **Nudge** units and campaigns work with emotions deliberately, and should do so honestly.",
+    "Emotional intelligence is no less important **towards oneself**. Civil servants live with transfers, public abuse, loneliness at remote posts and the pictures of accidents that do not disappear at night. Suicides among police personnel and members of the armed police forces have repeatedly occupied Parliament. An organisation that regards asking for help as weakness loses its best people. Regular leave, counselling without an entry in the file, sport and a superior who asks how one is are parts of good administration.",
+    "**Examples** from public life confirm the point. **Nelson Mandela** learned Afrikaans in prison, the language of his guards. He explained that if you speak to a man in a language he understands, it goes to his head, and in his own language to his heart. In 1995 he wore the jersey of the national rugby team, a symbol of white domination, at the final of the World Cup, and the stadium shouted his name. It was a calculated gesture, and it was sincere. **T.N. Seshan**, on the other hand, achieved much with little tact. He reminds us that emotional intelligence is not the only virtue, and that a period of lawlessness sometimes needs a rough voice. But the institution he left behind had to learn courtesy later.",
+    "In the **case studies** of the examination the concept can be used in a precise way. Name the emotion of each person involved. The contractor is afraid of loss, the junior is ashamed, the villagers feel humiliated. State how you will deal with it before or together with the legal measure. Describe your own temptation, anger, vanity or fatigue, and how you will guard against it. Say **how** you will communicate the decision, to whom first, where and in which words. Examiners recognise at once whether a candidate has only listed Goleman's five terms or imagined a scene.",
+    "**A short case.** You are the Commissioner of a city. Illegal stalls have to be removed from a hospital road, because ambulances cannot pass. The High Court has set a deadline of two weeks. The vendors have been there for twenty years. Last month a vendor set himself on fire in another town after an eviction. The order must be carried out. You go there in the early morning without a convoy and speak with the vendors, women first, since they are usually not asked. You tell them the truth, that the road will be cleared, and on which day. You ask what they fear most. It is not the place but the loss of customers and the seizure of the goods. The Act of 2014 provides for a survey and for relocation. You offer a marked site near the new bus stop within three hundred metres, help with the move, no seizure for those who go in time, and a small credit under PM SVANidhi. The bulldozer stands in the depot, and everybody knows it. On the appointed day some go cheerfully, some curse, and nobody burns.",
+    "The legal result is the same as with a raid at dawn. The difference is what remains. **Authority can clear a street. Emotional intelligence decides whether the people who stood there will still regard the city as theirs.**"
+   ],
+   "src": "Reference entries on Nelson Mandela and the persons named; Hochschild's concept of emotional labour; reports of commissions and conduct rules named in the text"
+  },
+  {
+   "h": "Limits, dark side and development of emotional intelligence",
+   "q": "Emotional intelligence without ethics can be dangerous. Discuss, and suggest how it can be developed in civil servants.",
+   "paras": [
+    "The greatest demagogues of the twentieth century were not cold men without feeling for others. **Hitler** practised his gestures before a mirror and had himself photographed doing it. He sensed the humiliation of his audience, gave words to it, let the hall wait in silence until the tension was unbearable, and then released it as hatred. If emotional intelligence consists in perceiving, understanding and managing the emotions of others, he possessed it to a frightening degree. This is the first and most important **limit** of the concept. It is a **skill** and not a virtue.",
+    "The organisational psychologist **Adam Grant** summarised research in 2014 in an essay on the **dark side** of emotional intelligence. People who are good at controlling their own emotions can conceal their real aims, and those who understand others can find the button to press. Some studies found that employees who read emotions well and wished to advance at any price harmed their colleagues more effectively. The confidence trickster is an expert in empathy. The fraudster who telephones an old man and pretends that his grandson has been arrested knows exactly what fear and love do to judgment.",
+    "In **administration** the dark side has milder forms. There is the superior who praises everybody warmly and does nothing. There is the officer who calms every delegation with understanding words, so that nobody notices for two years that the water is still poisoned. There is empathy with the wrong side, for one feels more easily with the well-dressed manager, whose troubles are similar to one's own, than with the labourer whose dialect one hardly understands. And there is the demand for **emotional labour** from subordinates. A woman at the counter is supposed to smile at every insult, while the building has no toilet for her.",
+    "A second limit is **partiality**. Emotions attach themselves to the individual, the near and the present. Justice has to include the absent, the many and the future. **Climate change** makes nobody weep, because it has no face. A public servant must therefore add to empathy the arithmetic of the utilitarian and the rule of Kant.",
+    "A third limit is that **calmness is not always right**. Some situations deserve anger. **Aristotle** blamed those who are not angry at the things at which they ought to be angry. **Martin Luther King** complained from prison of the moderate who prefers \"a negative peace which is the absence of tension to a positive peace which is the presence of justice\". An officer who always reduces tension may be helping injustice to continue in a friendly atmosphere. The aim is not to feel less, but to let the right feeling serve the right cause.",
+    "A fourth limit concerns **measurement**. Many tests rely on self-description. Companies sell certificates, and it is tempting to use them for recruitment. There is no recognised test which could decide whether a person will treat a widow decently in five years. **Culture** also plays a part. In some communities avoiding a person's eyes is respect, and an outsider takes it for dishonesty. A north Indian officer in Nagaland or a man in a women's meeting first has to learn that his reading of faces is a dialect and not a universal language.",
+    "From this follows the relation to **ethics**. Emotional intelligence without integrity is manipulation. Integrity without emotional intelligence is often ineffective, and sometimes cruel. **Kant** held that sympathy, being variable, cannot be the foundation of morality. Duty must hold even on days when one feels nothing. **David Hume** had answered in advance that reason alone never moves anyone to act, and that morality grows out of sympathy. An experienced administrator can agree with both. Feeling opens the door through which one notices the suffering of others. Principle keeps it open when the feeling has gone.",
+    "Can it be **developed**? The evidence is cautiously positive. In contrast to general intelligence, emotional abilities continue to grow in adulthood, and programmes of some length with practice and feedback show moderate effects. A lecture of two hours shows none. For **self-awareness** one may keep a diary of difficult encounters, with three columns: what happened, what I felt, what I did. After a month patterns emerge. It also helps to ask subordinates, under protection of anonymity, how one is seen, and to bear the answer. For **self-regulation** there are the pause before replying, the rule never to send an angry letter on the same day, physical exercise, sleep and meditation. **Lincoln** wrote what he called hot letters to generals who had failed, and put them into a drawer. One of them, to General Meade after Gettysburg, was found after his death with the note, never sent, never signed.",
+    "For **empathy** the best school is experience in another's place. Probationers live in a village, travel by bus without revealing who they are, and spend a night in a relief camp. Repeating in one's own words what the other has said, before answering, is a simple and powerful exercise. Good novels and films train the same ability. For **social skill** one needs practice in negotiation, in giving bad news, in leading a meeting and in apologising. A public apology by an officer is so rare in India that it can end a conflict of years.",
+    "The **organisation** has to do its part. It can include conduct towards citizens and staff in the evaluation of performance, give training to those at the counter and not only to the leaders, limit the number of hours, provide counselling, and remove the arrangements that make people unkind. A clerk with four hundred applicants a day and a broken computer cannot be empathetic. **Mission Karmayogi**, begun in 2020, lists behavioural competencies next to professional ones and offers courses on a digital platform. Whether it changes conduct will depend on whether superiors live what the course describes.",
+    "The **ancient** disciplines had the same goal and more patience. The Buddhist practice of mindfulness observes a feeling as it arises and passes, without following it. The Stoic **Epictetus**, a former slave, taught that it is not things that disturb people but their judgments about things. The **Gita** calls the balanced person one who is the same in honour and dishonour, heat and cold, pleasure and pain. For somebody who will be garlanded in one district and burned in effigy in the next, this is less a mystical doctrine than a professional requirement.",
+    "**A short case.** Your colleague is adored by the public. He is present at every accident, embraces the victims, and his videos are watched by millions. You find that the compensation files in his section have not been processed for eight months. When you speak to him about it he is hurt and says that the people love him. How do you use emotional intelligence towards a person who has too much of one part of it? You do not envy him, and you check first whether you do. You praise what is genuine, his ability to reach people. Then you show him three names from the files and propose that you both visit one of the families, with the cheque. You agree on a date by which the arrears are to be settled and on a weekly review. If nothing changes, the matter goes to the superior. **An embrace opens the heart of a person in grief. The signed file keeps the promise that the embrace has made.**",
+    "A good answer to the question will thus state that emotional intelligence multiplies what it finds. In a person of character it makes goodness effective, and in a person without character it makes harm effective. **It should be taught together with ethics, or not at all.**"
+   ],
+   "src": "Reference entries on emotional intelligence and its criticism; Letter from Birmingham Jail; Stanford Encyclopedia of Philosophy on virtue ethics"
+  }
+ ],
+ "qa": [
+  {
+   "q": "(a) What is emotional intelligence? Explain its main models. (b) How can it improve administration, and what are its limits?",
+   "marks": 15,
+   "words": 250,
+   "intro": "Emotional intelligence is the ability to understand and manage one's own feelings and to respond wisely to those of others. It supports reason and does not replace it.",
+   "parts": [
+    {
+     "h": "(a) Concept and models",
+     "points": [
+      {
+       "b": "Early idea",
+       "t": "Thorndike spoke of social intelligence in 1920."
+      },
+      {
+       "b": "Multiple abilities",
+       "t": "Gardner included interpersonal and intrapersonal intelligence in 1983."
+      },
+      {
+       "b": "Scientific form",
+       "t": "Salovey and Mayer introduced the concept in 1990."
+      },
+      {
+       "b": "Ability model",
+       "t": "It includes perceiving, using, understanding and managing emotion."
+      },
+      {
+       "b": "Popular model",
+       "t": "Goleman joined self-awareness, self-regulation, motivation, empathy and social skill."
+      },
+      {
+       "b": "Trait model",
+       "t": "Petrides studies how people judge their own emotional abilities."
+      },
+      {
+       "b": "Link with reason",
+       "t": "Damasio found that loss of emotion can damage practical decisions."
+      },
+      {
+       "b": "Pause before action",
+       "t": "An officer notices anger before writing an order."
+      },
+      {
+       "b": "Not politeness alone",
+       "t": "It means understanding a feeling and choosing a useful response."
+      }
+     ]
+    },
+    {
+     "h": "(b) Uses and limits",
+     "points": [
+      {
+       "b": "Citizen service",
+       "t": "A calm first sentence helps a grieving person understand the procedure."
+      },
+      {
+       "b": "Conflict",
+       "t": "Separate talks with leaders can prevent a crowd from becoming violent."
+      },
+      {
+       "b": "Teamwork",
+       "t": "Staff report mistakes early when they do not fear humiliation."
+      },
+      {
+       "b": "Crisis",
+       "t": "Truthful and calm information reduces panic."
+      },
+      {
+       "b": "Political pressure",
+       "t": "An officer can refuse an improper demand and still address the real problem."
+      },
+      {
+       "b": "Fair relocation",
+       "t": "Vendors accept change more easily when their fears are heard first."
+      },
+      {
+       "b": "Misuse",
+       "t": "A demagogue can understand feelings in order to manipulate them."
+      },
+      {
+       "b": "Partiality",
+       "t": "The person in the room may receive more care than people far away."
+      },
+      {
+       "b": "Weak measurement",
+       "t": "Self-rating tests cannot prove character."
+      }
+     ]
+    }
+   ],
+   "close": "Emotional intelligence makes public action more humane and effective. It must be guided by integrity, facts and equal concern.",
+   "plus": [
+    {
+     "b": "Case",
+     "t": "Phineas Gage's injury of 1848 drew attention to the link between brain, emotion and conduct."
+    },
+    {
+     "b": "Example",
+     "t": "Nelson Mandela used language and sport to build trust between divided communities."
+    },
+    {
+     "b": "Critic",
+     "t": "Edwin Locke questioned whether the concept is a separate intelligence."
+    },
+    {
+     "b": "Scholar",
+     "t": "Arlie Hochschild described the emotional labour of service workers."
+    }
+   ]
+  },
+  {
+   "q": "(a) How can emotional intelligence be developed among civil servants? (b) \"Emotional intelligence without ethics is manipulation.\" Discuss.",
+   "marks": 10,
+   "words": 150,
+   "intro": "Emotional abilities can grow through practice and honest feedback. Ethics decides the purpose for which they are used.",
+   "parts": [
+    {
+     "h": "(a) Development",
+     "points": [
+      {
+       "b": "Diary",
+       "t": "Recording difficult meetings helps an officer see repeated reactions."
+      },
+      {
+       "b": "Pause",
+       "t": "Waiting before sending an angry order protects judgment."
+      },
+      {
+       "b": "Listening",
+       "t": "Repeating the other person's point prevents false assumptions."
+      },
+      {
+       "b": "Field stay",
+       "t": "Living in a village makes problems real."
+      },
+      {
+       "b": "Feedback",
+       "t": "Anonymous views of juniors reveal harmful habits."
+      },
+      {
+       "b": "Healthy work",
+       "t": "Leave, rest and counselling prevent exhaustion."
+      },
+      {
+       "b": "Role play",
+       "t": "Practice helps in giving bad news, apologising and refusing pressure."
+      }
+     ]
+    },
+    {
+     "h": "(b) Need for ethics",
+     "points": [
+      {
+       "b": "Shared skill",
+       "t": "A good counsellor and a cheat can both read emotions."
+      },
+      {
+       "b": "Public danger",
+       "t": "Leaders may use fear and pride to turn groups against each other."
+      },
+      {
+       "b": "Office misuse",
+       "t": "Kind words may hide months of delay."
+      },
+      {
+       "b": "Respect",
+       "t": "Kant forbids using another person merely as a means."
+      },
+      {
+       "b": "Truth",
+       "t": "Emotional appeal should not conceal facts."
+      },
+      {
+       "b": "Justice",
+       "t": "Silent and distant people must receive equal care."
+      },
+      {
+       "b": "Right anger",
+       "t": "Calmness should not protect continuing injustice."
+      }
+     ]
+    }
+   ],
+   "close": "Skill makes feeling useful, and ethics makes it trustworthy. Civil service training should teach them together.",
+   "plus": [
+    {
+     "b": "Quote",
+     "t": "King criticised a \"negative peace which is the absence of tension\"."
+    },
+    {
+     "b": "Thinker",
+     "t": "Aristotle said that people should be angry at the right things, in the right manner and for the right time."
+    },
+    {
+     "b": "Initiative",
+     "t": "Mission Karmayogi (2020) includes behavioural competencies in training."
+    }
+   ]
+  }
+ ]
 }

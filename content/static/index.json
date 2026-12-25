@@ -778,6 +778,63 @@
   "qa": 2
  },
  {
+  "id": "india-neighbourhood",
+  "topic": "b18",
+  "gs": "GS2",
+  "subject": "International Relations",
+  "title": "India and its neighbours",
+  "summary": "Neighbourhood policy, Pakistan, China, Bangladesh, Nepal, Bhutan, Myanmar, the islands and Afghanistan, with views of diplomats and columnists.",
+  "concepts": [
+   "India's neighbourhood policy: ideas, record and debate",
+   "Pakistan and China: the two difficult borders",
+   "Bangladesh, Nepal, Bhutan and Myanmar: the open and the troubled east",
+   "Sri Lanka, Maldives and Afghanistan: islands and the far corner"
+  ],
+  "qa": 2
+ },
+ {
+  "id": "regional-global-groupings",
+  "topic": "b19",
+  "gs": "GS2",
+  "subject": "International Relations",
+  "title": "Regional and global groupings and agreements",
+  "summary": "SAARC, BIMSTEC, ASEAN, BRICS, SCO, Quad, G20 and trade agreements, with the debate among scholars and columnists.",
+  "concepts": [
+   "South Asia, the Bay of Bengal and ASEAN: regional cooperation around India",
+   "BRICS, SCO, Quad and G20: working with rivals and friends",
+   "Trade agreements and economic partnerships"
+  ],
+  "qa": 2
+ },
+ {
+  "id": "other-countries-policies-diaspora",
+  "topic": "b20",
+  "gs": "GS2",
+  "subject": "International Relations",
+  "title": "Policies of other countries and the Indian diaspora",
+  "summary": "Effects of American, Chinese, European and Gulf developments on India, and the life, contribution and protection of overseas Indians.",
+  "concepts": [
+   "How the policies of major powers affect India",
+   "The Indian diaspora: history, contribution and influence",
+   "Migrant workers, students and the duty of protection"
+  ],
+  "qa": 2
+ },
+ {
+  "id": "international-institutions",
+  "topic": "b21",
+  "gs": "GS2",
+  "subject": "International Relations",
+  "title": "Important international institutions",
+  "summary": "The UN, IMF, World Bank, new banks, WTO, WHO, courts and India's alliances: structure, crisis and reform.",
+  "concepts": [
+   "The United Nations: purpose, crisis and reform",
+   "The IMF, World Bank and new development banks",
+   "WTO, WHO, courts and new alliances: rules for a connected world"
+  ],
+  "qa": 2
+ },
+ {
   "id": "economy-growth-planning-employment",
   "topic": "c01",
   "topics": [

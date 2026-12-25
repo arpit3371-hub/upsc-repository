@@ -1,0 +1,470 @@
+{
+ "id": "international-institutions",
+ "topic": "b21",
+ "gs": "GS2",
+ "subject": "International Relations",
+ "title": "Important international institutions",
+ "summary": "The UN, IMF, World Bank, new banks, WTO, WHO, courts and India's alliances: structure, crisis and reform.",
+ "intro": "Global problems need common rules. This chapter explains the main institutions, why they are weak today and what India wants to change.",
+ "sections": [
+  {
+   "h": "Quick revision",
+   "paras": [],
+   "table": {
+    "head": [
+     "Item",
+     "Main point",
+     "Date or place"
+    ],
+    "rows": [
+     [
+      "UN Security Council",
+      "15 members, 5 permanent",
+      "Articles 23 and 27"
+     ],
+     [
+      "Charter amendment",
+      "Two-thirds and all five permanent members",
+      "Article 108"
+     ],
+     [
+      "IMF",
+      "Votes follow quotas",
+      "India about 2.75%"
+     ],
+     [
+      "WTO",
+      "Appellate Body not working",
+      "Since December 2019"
+     ],
+     [
+      "WHO Pandemic Agreement",
+      "Annex still being negotiated",
+      "Target May 2027"
+     ],
+     [
+      "Solar alliance",
+      "Started by India and France",
+      "2015"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "What scholars, diplomats and columnists say",
+   "paras": [
+    "These views are given in short, in our own words, from newspapers, magazines and journals. Name the writer in your answer and add your own judgment."
+   ],
+   "table": {
+    "head": [
+     "Writer",
+     "Where",
+     "View"
+    ],
+    "rows": [
+     [
+      "Shivshankar Menon",
+      "Texas National Security Review, 2026",
+      "The world is between orders, and its multipolar character is doubtful."
+     ],
+     [
+      "Amrita Narlikar",
+      "The Indian Express, November 2026",
+      "Demands of the Global South for fair institutions are old and were often met with lectures."
+     ],
+     [
+      "Prabhash Ranjan",
+      "The Hindu, April 2026",
+      "The WTO meeting at Yaounde showed cracks in the rules-based system."
+     ],
+     [
+      "Biswajit Dhar",
+      "Economic and Political Weekly, June 2026",
+      "The conference failed, and India has reason for disappointment."
+     ],
+     [
+      "Manjari Chatterjee Miller",
+      "Council on Foreign Relations, May 2026",
+      "India tries to reform and complement imperfect institutions."
+     ]
+    ]
+   }
+  }
+ ],
+ "concepts": [
+  {
+   "h": "The United Nations: purpose, crisis and reform",
+   "q": "Why is the United Nations in crisis, and what reform does India seek?",
+   "paras": [
+    "The **United Nations** was founded in 1945 by people who had seen two world wars. Its Charter does not promise a world government. It forbids aggression, creates places for talk and gives special power to the victors of that war. **Dag Hammarskjold**, its second Secretary-General, is often credited with the remark that the organisation was not created to take mankind to heaven but to save it from hell. The sentence is a fair measure for judging it. Much of its work is a disaster that did not happen.",
+    "It has six **principal organs**. The General Assembly gives one vote to each of 193 members and mostly recommends. The **Security Council** has fifteen members, five of them permanent, and can take binding decisions on peace. The Economic and Social Council coordinates development. The International Court of Justice settles disputes between States. The Secretariat serves all. The Trusteeship Council has finished its work and still exists on paper. Around them stand funds, programmes and specialised agencies from UNICEF to the WHO.",
+    "The present **crisis** has three sides. The first is power. On Ukraine, Gaza and Iran a permanent member was involved or protected a friend, and the Council was blocked. The second is money. The United States announced in January 2026 that it would leave 66 international bodies, 31 of them connected with the UN, and arrears have forced cuts in staff and peacekeeping. The third is leadership. The Council could not agree on a new Secretary-General, so **Catherine Pollard** of Guyana will act for January and February 2027.",
+    "**India's record** gives it a voice. It was a founding member, fought apartheid in the Assembly and has sent about three hundred thousand people to peace missions. It has served eight terms in the Council and is a candidate for 2028-29, for which Tajikistan also competes. A vote is due in June 2027. Its long campaign is for permanent membership together with Brazil, Germany and Japan, the **G4**, and with fair seats for Africa.",
+    "On **22 September 2026** the G4 ministers called for talks on the basis of a written text. They argued that agreement of everybody is not the standard set by the Charter. The opposing group, Uniting for Consensus, says that a text should come only after positions have moved closer. In October India rejected a new class of permanent members without a veto. The legal road is steep. Under **Article 108** an amendment needs two-thirds of all members and ratification by two-thirds, including all five permanent members.",
+    "**Scholars** warn against easy hopes. **Shivshankar Menon**, a former National Security Adviser, wrote in 2026 that the world is between orders. He doubts the official Indian claim that it is already multipolar, and asks readers to be careful with their wishes for a new order. **Amrita Narlikar**, in the Indian Express in November 2026, looked at the initiative Partners for Multilateralism. She noted that demands of the Global South for fair institutions are old and were often answered with lectures. Reform will come when those who ask also offer rules, money and coalitions.",
+    "Some **steps** do not need an amendment. The Assembly can hold a debate after each veto, as it has done since 2022. Troop contributors can be consulted before a mandate is written. Regional organisations can receive steady funds. Dues can be paid on time. Candidates for high office can be heard in public. India supports several of these ideas. They are less glorious than a permanent seat. They would help the organisation to live long enough to have a seat worth taking."
+   ],
+   "src": "UN Charter, Articles 23, 27, 97 and 108; G4 statement of 22 September 2026; reports of India's statements, 2026; search reports on Amrita Narlikar (Indian Express, November 2026) and Shivshankar Menon (TNSR, 2026)",
+   "dia": {
+    "type": "flow",
+    "title": "The road to Security Council reform",
+    "items": [
+     {
+      "b": "Text",
+      "t": "Members agree to negotiate a draft"
+     },
+     {
+      "b": "Assembly vote",
+      "t": "Two-thirds of all members"
+     },
+     {
+      "b": "Ratification",
+      "t": "Two-thirds, including all five permanent members"
+     },
+     {
+      "b": "Charter change",
+      "t": "A new Council can be elected"
+     }
+    ]
+   }
+  },
+  {
+   "h": "The IMF, World Bank and new development banks",
+   "q": "How democratic are the Bretton Woods institutions? What do the new banks change?",
+   "paras": [
+    "In July 1944 delegates from 44 countries met in a hotel at **Bretton Woods** in the United States. India, still under British rule, had its own delegation. The meeting created the **International Monetary Fund** to help countries with balance of payments trouble, and the **World Bank** to finance reconstruction and development. **John Maynard Keynes** wished for a system in which countries with surpluses would also carry duties. American ideas prevailed. The burden of adjustment has rested mostly on the borrower since then.",
+    "Votes in the IMF follow **quotas**, which reflect economic weight and other factors. The United States holds more than 15 per cent of the votes. Major decisions need 85 per cent, so it alone can prevent them. India's quota share is about **2.75 per cent**, the eighth largest. The sixteenth review of 2023 agreed to raise quotas by half without changing the shares. Developing countries therefore received a larger fund but no larger voice. By custom a European leads the Fund and an American leads the Bank.",
+    "India knows the Fund from **both sides**. In 1991 it borrowed, pledged gold and accepted reforms. In 2009 it bought 200 tonnes of gold from the Fund, and it has lent to it since. The conditions of that time are still debated. For some they opened a closed economy. For others they cut public spending when the poor needed it. Both groups accept one lesson. A country that keeps its finances in order can choose its reforms, while a country in crisis receives them.",
+    "The **World Bank Group** has five parts. The IBRD lends to middle-income countries, IDA gives cheap credit and grants to the poorest, the IFC works with private firms, MIGA insures investments, and ICSID settles disputes between investors and States. India is not a member of ICSID. It was long the largest receiver of IDA funds and is now also a donor. Projects from Mumbai's transport to rural roads carry the Bank's stamp. So do protests of displaced people in the Narmada valley, after which the Bank created its Inspection Panel in 1993.",
+    "**Critics** speak in several voices. **Joseph Stiglitz**, once chief economist of the Bank, attacked uniform recipes and haste in Globalization and Its Discontents (2002). **Robert Wade** has shown how slowly voting shares follow economic change. From the other side it is said that weak governments blame the Fund for decisions which they should have taken earlier. The recent programmes in Sri Lanka and Pakistan gave new material to both opinions. They also showed India an uncomfortable fact. Its vote in the Fund could not prevent a loan to Pakistan in May 2025, when it abstained.",
+    "**New institutions** were born of impatience. The **New Development Bank** of the BRICS has its seat in Shanghai. Its founders hold equal shares, and none has a veto. The **Asian Infrastructure Investment Bank** in Beijing has China as its largest and India as its second largest shareholder. India has been one of its largest borrowers. It uses the bank and at the same time refuses the Belt and Road. These bodies lend faster and with less advice. They still depend on world capital markets and follow many rules of the older banks.",
+    "**Debt and climate** are the new questions. Many African and South Asian countries pay more for interest than for health. Private lenders and China are not always ready to share losses. Under its G20 presidency in 2023 India supported an expert group under **Lawrence Summers and N.K. Singh**, which proposed larger and bolder development banks. More lending without cheaper capital, however, may only postpone the problem.",
+    "**Reform** should join vote and responsibility. Quotas should follow present economic weight, with protection for the smallest. Heads of institutions should be chosen on merit from the whole world. Conditions should protect food, health and schools. India's claim is strongest when it speaks for these principles and not merely for its own percentage. It must also act fairly as a lender in its neighbourhood, because the borrower of yesterday is judged by the way it treats the borrower of today."
+   ],
+   "src": "IMF and World Bank descriptions of quota and votes; reports on the 16th quota review; earlier checked PSIR notes on the international economy",
+   "dia": {
+    "type": "compare",
+    "title": "IMF and World Bank",
+    "items": [
+     {
+      "b": "IMF",
+      "t": "World Bank"
+     },
+     {
+      "b": "Helps with balance of payments crises",
+      "t": "Finances long-term development"
+     },
+     {
+      "b": "Votes mainly follow quotas",
+      "t": "Votes mainly follow shares"
+     },
+     {
+      "b": "Head by custom a European",
+      "t": "Head by custom an American"
+     },
+     {
+      "b": "India's quota share: about 2.75%",
+      "t": "India borrows and also contributes"
+     }
+    ]
+   }
+  },
+  {
+   "h": "WTO, WHO, courts and new alliances: rules for a connected world",
+   "q": "Why are global rules weakening, and how can India shape them?",
+   "paras": [
+    "A parcel, a virus and a ray of the sun cross borders without a passport. Each has produced an institution. The **World Trade Organization** began in 1995 as successor of the GATT. Its members decide by consensus, promise equal treatment and could once bring their disputes to a strong judicial system. The highest instance, the **Appellate Body**, has not worked since December 2019, because the United States blocked new members. A loser can now appeal into an empty room.",
+    "The fourteenth ministerial conference met at **Yaounde in March 2026** and failed to agree on a declaration. The pause on customs duties for electronic transmissions, renewed since 1998, ended. India had long opposed a permanent pause, since it may lose revenue and policy space as films, books and designs become digital. A permanent answer on public food stocks, important for the minimum support price, was again postponed. Sixty-six members went ahead with their own rules on digital trade.",
+    "**Prabhash Ranjan** wrote in The Hindu in April 2026 that the meeting revealed cracks in the rules-based system. In this commentary he wants India to help to shape the law on agreements among groups of members and not only to resist them. **Biswajit Dhar** called the conference a failure in the Economic and Political Weekly in June 2026 and saw reason for Indian disappointment in the missing work programme. The two emphasise different risks. If India blocks each new rule, others may write it outside. If it accepts every such group, consensus and the interests of poor members may disappear.",
+    "The **World Health Organization**, founded in 1948, defeated smallpox and guides vaccines and emergencies. Its **Pandemic Agreement** was adopted in May 2025. It cannot be opened for ratification until the annex on sharing pathogens and benefits is ready. The new date is the World Health Assembly of May 2027. The South asks for a simple bargain. If it shares a virus sample quickly, it should receive vaccines and knowledge quickly. The United States announced the completion of its withdrawal in January 2026. India, a large producer of vaccines, can help to fill part of the gap and should ask for fairness.",
+    "**Courts** give law a voice, though not a police force. The **International Court of Justice** hears disputes between States. In November 2026 it found for the first time that a State, Myanmar, had committed genocide. The **International Criminal Court** tries individuals. India has not joined its statute, because it objects among other things to the role of the Security Council. In the case of **Kulbhushan Jadhav** the ICJ decided in 2019 largely in India's favour. A country cannot praise international law only when it wins. India's rejection of the arbitration on the Indus is therefore watched with care.",
+    "**Technical agencies** receive less attention. The International Atomic Energy Agency inspects nuclear material. The International Labour Organization, founded in 1919, joins governments, employers and workers. UNESCO protects culture and education, and the IPCC summarises climate science. Such bodies work through standards. A country that sends good scientists and lawyers to dull committees often gains more influence than one that sends a minister to the opening ceremony.",
+    "India has also **created institutions**. The International Solar Alliance was started with France in 2015, the Coalition for Disaster Resilient Infrastructure in 2019 and the Global Biofuels Alliance in 2023. In January 2026 Washington announced its departure from the solar alliance but stayed with biofuels. The test for these bodies is service to small countries: a loan for a pump, a plan for a hospital roof, a trained engineer. **Manjari Chatterjee Miller** of the Council on Foreign Relations sees India's strategy as an effort to reform and complement imperfect institutions. The word complement is well chosen. New houses should not be an excuse to leave the old one without repair.",
+    "The **weakness of rules** harms smaller powers first. A giant can bargain with each country alone. India stands between the two. It is strong enough to be invited and still needs protection from arbitrary force. It should therefore obey judgments where it has accepted a court, pay on time, write proposals and build coalitions with Africa, Europe and its neighbours. **Reformed multilateralism is a good phrase. It becomes a policy when India can show the clause it has drafted and the countries that have signed it.**"
+   ],
+   "src": "WTO and WHO releases of 2026; search reports on Prabhash Ranjan (The Hindu, April 2026) and Biswajit Dhar (EPW, June 2026); Akashvani on the American withdrawal from the ISA; month files of this site",
+   "dia": {
+    "type": "tree",
+    "title": "Rules for a connected world",
+    "items": [
+     {
+      "b": "Global rules",
+      "t": "Cooperation where one State is not enough"
+     },
+     {
+      "b": "WTO",
+      "t": "Trade rules, but no working Appellate Body"
+     },
+     {
+      "b": "WHO",
+      "t": "Health alerts and the pandemic agreement"
+     },
+     {
+      "b": "ICJ",
+      "t": "Disputes between States"
+     },
+     {
+      "b": "IAEA",
+      "t": "Peaceful use of nuclear energy"
+     },
+     {
+      "b": "New alliances",
+      "t": "Sun, biofuels and disaster resilience"
+     }
+    ]
+   }
+  }
+ ],
+ "traps": [
+  "The ICJ decides disputes between States. The ICC tries persons.",
+  "India is not a party to the Rome Statute of the ICC.",
+  "The WTO is not a specialised agency of the United Nations.",
+  "The Pandemic Agreement was adopted in 2025 but was not yet open for ratification when this note was checked."
+ ],
+ "q": {
+  "text": "Global institutions suffer from a lack of both representation and responsibility. Discuss India's role in reform.",
+  "marks": 15,
+  "frame": [
+   "Introduction: rules of 1945 in a new world.",
+   "Crisis of UN, WTO, IMF and WHO.",
+   "India's claim and proposals.",
+   "Views: Menon, Narlikar and Ranjan.",
+   "Conclusion: repair and add."
+  ]
+ },
+ "sources": [
+  {
+   "t": "G4 Joint Ministerial Statement, 22 September 2026",
+   "u": "https://www.mofa.go.jp/files/101090430.pdf"
+  },
+  {
+   "t": "WTO on the work programme after MC14",
+   "u": "https://www.wto.org/english/tratop_e/ecom_e/ecom_work_programme_e.htm"
+  },
+  {
+   "t": "WHO on the Pandemic Agreement annex, November 2026",
+   "u": "https://www.who.int/news/item/13-11-2026-member-states-reiterate-commitment-to-finalize-pandemic-agreement-pabs-annex-by-may-2027"
+  },
+  {
+   "t": "ORF: Amrita Narlikar on Partners for Multilateralism",
+   "u": "https://www.orfonline.org/research/to-the-rescue-partners-for-multilateralism"
+  },
+  {
+   "t": "TNSR: Shivshankar Menon on world order",
+   "u": "https://tnsr.org/2026/02/world-order-insights-from-shivshankar-menon/"
+  }
+ ],
+ "updated": "2026-12-25",
+ "qa": [
+  {
+   "q": "(a) Why are global institutions losing authority? (b) What should be India's approach to their reform?",
+   "marks": 15,
+   "words": 250,
+   "intro": "Climate, trade, disease and war need common rules. The institutions that make these rules still show the power of 1945.",
+   "parts": [
+    {
+     "h": "(a) Reasons",
+     "points": [
+      {
+       "b": "Veto",
+       "t": "A permanent member can stop action on its own war."
+      },
+      {
+       "b": "Old seats",
+       "t": "Africa and Latin America have no permanent seat."
+      },
+      {
+       "b": "Money",
+       "t": "Arrears have forced cuts in peacekeeping and staff."
+      },
+      {
+       "b": "Withdrawal",
+       "t": "The United States announced its exit from 66 bodies in January 2026."
+      },
+      {
+       "b": "Unequal votes",
+       "t": "One country can block major IMF decisions."
+      },
+      {
+       "b": "Broken court",
+       "t": "The WTO Appellate Body has not worked since December 2019."
+      },
+      {
+       "b": "Failed talks",
+       "t": "Yaounde ended without a ministerial declaration in 2026."
+      },
+      {
+       "b": "Weak execution",
+       "t": "ICJ judgments need political support."
+      },
+      {
+       "b": "Low trust",
+       "t": "Poor countries remember late vaccines and climate finance."
+      }
+     ]
+    },
+    {
+     "h": "(b) India's approach",
+     "points": [
+      {
+       "b": "Council reform",
+       "t": "Work with the G4 and Africa on a written text."
+      },
+      {
+       "b": "Interim steps",
+       "t": "Support open debates after a veto and a voice for troop contributors."
+      },
+      {
+       "b": "Fair finance",
+       "t": "Ask for new quotas and heads chosen by merit."
+      },
+      {
+       "b": "Trade court",
+       "t": "Restore an appeal system with clear limits."
+      },
+      {
+       "b": "Food security",
+       "t": "Seek a permanent answer on public stocks."
+      },
+      {
+       "b": "Health justice",
+       "t": "Join quick virus sharing with fair access to vaccines."
+      },
+      {
+       "b": "Own service",
+       "t": "Improve the solar and disaster alliances for small countries."
+      },
+      {
+       "b": "Law by example",
+       "t": "Pay on time and respect judgments where India has accepted a court."
+      },
+      {
+       "b": "Coalitions",
+       "t": "Bring draft clauses and partners, not only demands."
+      }
+     ]
+    }
+   ],
+   "close": "India should repair the common house while adding new rooms. A voice becomes leadership when it offers a workable rule.",
+   "plus": [
+    {
+     "b": "Scholar",
+     "t": "Shivshankar Menon doubts that the world is already multipolar."
+    },
+    {
+     "b": "Newspaper view",
+     "t": "Prabhash Ranjan wrote in The Hindu in April 2026 that the WTO meeting showed cracks in the system."
+    },
+    {
+     "b": "Newspaper view",
+     "t": "Amrita Narlikar wrote on Partners for Multilateralism in The Indian Express in November 2026."
+    },
+    {
+     "b": "Charter",
+     "t": "Article 108 requires ratification by all five permanent members for a change."
+    }
+   ]
+  },
+  {
+   "q": "(a) Evaluate India's claim to a permanent seat in the UN Security Council. (b) How do the NDB and AIIB differ from older banks?",
+   "marks": 10,
+   "words": 150,
+   "intro": "Power has moved since 1945, and institutions have followed slowly. India asks for reform and also supports new bodies.",
+   "parts": [
+    {
+     "h": "(a) India's claim",
+     "points": [
+      {
+       "b": "Population",
+       "t": "It has more people than any other State."
+      },
+      {
+       "b": "Peacekeeping",
+       "t": "About three hundred thousand Indians have served."
+      },
+      {
+       "b": "Democracy",
+       "t": "It brings the experience of a large and diverse country."
+      },
+      {
+       "b": "Global South",
+       "t": "It speaks for countries with little voice."
+      },
+      {
+       "b": "Rivals",
+       "t": "China and the group Uniting for Consensus resist."
+      },
+      {
+       "b": "Veto question",
+       "t": "India rejects a second-class permanent seat."
+      },
+      {
+       "b": "Difficult law",
+       "t": "All five present permanent members must ratify a change."
+      }
+     ]
+    },
+    {
+     "h": "(b) New banks",
+     "points": [
+      {
+       "b": "Origin",
+       "t": "They began with leadership from emerging economies."
+      },
+      {
+       "b": "NDB votes",
+       "t": "The founders have equal shares and no veto."
+      },
+      {
+       "b": "AIIB votes",
+       "t": "China is the largest and India the second largest shareholder."
+      },
+      {
+       "b": "Focus",
+       "t": "They mainly finance infrastructure."
+      },
+      {
+       "b": "Style",
+       "t": "Loans can be faster and carry fewer policy conditions."
+      },
+      {
+       "b": "Limit",
+       "t": "They still depend on world capital markets."
+      },
+      {
+       "b": "Relation",
+       "t": "They add to the World Bank and do not replace it."
+      }
+     ]
+    }
+   ],
+   "close": "New banks widen choice. A reformed Security Council would widen justice. Both need responsibility as well as status.",
+   "plus": [
+    {
+     "b": "Current",
+     "t": "The G4 ministers asked for text-based talks on 22 September 2026."
+    },
+    {
+     "b": "Date",
+     "t": "The vote on India's bid for an elected seat in 2028-29 is due in June 2027."
+    },
+    {
+     "b": "Data",
+     "t": "India's IMF quota share is about 2.75%."
+    },
+    {
+     "b": "Scholar",
+     "t": "Joseph Stiglitz criticised uniform reform recipes in Globalization and Its Discontents."
+    }
+   ]
+  }
+ ],
+ "image": {
+  "src": "img/un-sg-deadlock.jpg",
+  "alt": "The UN Security Council chamber, New York",
+  "author": "Neptuul",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:UN-Sicherheitsrat_-_UN_Security_Council_-_New_York_City_-_2014_01_06.jpg"
+ }
+}

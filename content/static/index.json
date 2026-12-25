@@ -2624,5 +2624,47 @@
    "Untouchability: forms and perspectives"
   ],
   "qa": 2
+ },
+ {
+  "id": "soc-tribal-communities",
+  "opt": "sociology",
+  "topic": "s2l14",
+  "topics": [
+   "s2l14",
+   "s2l15",
+   "s2l16",
+   "s2l17"
+  ],
+  "gs": "Paper II",
+  "subject": "Social structure in India",
+  "title": "Tribal communities in India",
+  "summary": "Who is called a tribe and by whom, where the communities live, what colonial rule did to them, and the choice between isolation, integration and autonomy.",
+  "concepts": [
+   "Definitional problems",
+   "Geographical spread and diversity",
+   "Colonial policies and tribes",
+   "Issues of integration and autonomy"
+  ],
+  "qa": 2
+ },
+ {
+  "id": "soc-social-classes",
+  "opt": "sociology",
+  "topic": "s2l18",
+  "topics": [
+   "s2l18",
+   "s2l19",
+   "s2l20"
+  ],
+  "gs": "Paper II",
+  "subject": "Social structure in India",
+  "title": "Social classes in India",
+  "summary": "The classes of the countryside, of industry and of the educated middle, and the way in which caste runs through all of them.",
+  "concepts": [
+   "Agrarian class structure",
+   "Industrial class structure",
+   "The middle classes in India"
+  ],
+  "qa": 2
  }
 ]

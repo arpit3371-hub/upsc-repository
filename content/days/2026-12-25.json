@@ -1,0 +1,2294 @@
+{
+ "date": "2026-12-25",
+ "issues": [
+  {
+   "id": "shanti-force",
+   "title": "The nuclear law is in force, but private plants must wait for the rules",
+   "gs": [
+    "GS3",
+    "GS2"
+   ],
+   "subject": "Science and technology",
+   "date": "2026-12-24",
+   "summary": "The SHANTI Act took effect on 24 December 2026 through a gazette notification. It ends the State's monopoly over nuclear power, but no private company can begin until the detailed rules are notified.",
+   "syllabus": "Infrastructure: energy; science and technology developments; government policies and interventions",
+   "facts": [
+    "The full name is the Sustainable Harnessing and Advancement of Nuclear Energy for Transforming India Act, 2025.",
+    "It replaces the Atomic Energy Act, 1962 and the Civil Liability for Nuclear Damage Act, 2010.",
+    "The Department of Atomic Energy told Parliament on 23 December that the final rules had been cleared by the Atomic Energy Commission and the Atomic Energy Regulatory Board and were awaiting notification.",
+    "The earlier flat limit of ₹1,500 crore on an operator's liability gives way to steps. The highest is ₹3,000 crore for reactors above 3,600 MW of thermal power, and the lowest is ₹100 crore.",
+    "The Union bears liability above the operator's limit, up to 300 million Special Drawing Rights.",
+    "An operator can recover money from a supplier only if a written contract says so or if the harm was caused on purpose.",
+    "Enrichment and the handling of spent fuel stay with the government. The national goal is 100 GW of nuclear capacity by 2047."
+   ],
+   "thesis": "India needs clean power that works at night and in still air. Public money alone cannot take nuclear capacity from about 9 GW to 100 GW. A clear limit on liability, an open door for companies and one modern law can bring capital and speed to a sector that has grown slowly for sixty years.",
+   "antithesis": "Profit is private and the risk is public. With limited claims against suppliers, a maker of faulty equipment may escape while taxpayers and neighbours carry the loss. Bhopal shows how slowly Indian victims are paid. Solar power with storage is also becoming cheaper and carries no such danger.",
+   "synthesis": "Private entry can work if safety is seen to come first. The regulator needs real independence, its own staff and open reports. Limits on liability should be reviewed often, insurance should be tested, and people near a site should be heard before a licence. The rules now awaited will show whether the law has found this balance.",
+   "cross": [
+    {
+     "lens": "Safety",
+     "view": "A regulator that depends on the department it checks will not be fully trusted."
+    },
+    {
+     "lens": "Climate",
+     "view": "Nuclear power emits very little carbon in operation and can replace coal for steady supply."
+    },
+    {
+     "lens": "Justice",
+     "view": "Compensation must be quick and large enough for the poorest neighbour."
+    },
+    {
+     "lens": "Strategic",
+     "view": "Fuel supply still depends on imports, so partners matter as much as companies."
+    }
+   ],
+   "bank": [
+    "three-stage",
+    "ranjitsinh",
+    "eia"
+   ],
+   "prelims": [
+    "The Atomic Energy Act, 1962 and the nuclear liability Act of 2010 have both been replaced.",
+    "Special Drawing Rights are a reserve asset created by the IMF. They are not a currency.",
+    "Reactor size in the liability schedule is measured in thermal megawatts, not electrical."
+   ],
+   "q": {
+    "text": "Private entry into nuclear energy will test India's regulator more than its engineers. Discuss with reference to the SHANTI Act.",
+    "marks": 15,
+    "intro": "Start with the Act coming into force on 24 December 2026.",
+    "body": [
+     "What changes: entry, liability, supplier claims.",
+     "Gains: capital, clean steady power, scale.",
+     "Risks: safety, compensation, public trust.",
+     "Role of an independent regulator and open data."
+    ],
+    "close": "Close on trust as the real fuel of nuclear expansion."
+   },
+   "sources": [
+    {
+     "t": "Business Standard on the Act coming into force",
+     "u": "https://www.business-standard.com/industry/news/shanti-act-comes-into-force-private-entry-awaits-notification-of-rules-126122401336_1.html"
+    },
+    {
+     "t": "ThePrint",
+     "u": "https://theprint.in/india/shanti-act-comes-into-force-following-govt-notification/3135703/"
+    },
+    {
+     "t": "JSA, note on the SHANTI Act",
+     "u": "https://www.jsalaw.com/energy-power-hydrocarbon/shanti-act-2025-calibrated-liberalization-in-nuclear-energy-to-secure-innovation-decarbonization-diversification-of-energy-sources/"
+    },
+    {
+     "t": "The Hindu, 25 December 2026",
+     "u": ""
+    },
+    {
+     "t": "The Indian Express, 24 December 2026",
+     "u": ""
+    }
+   ],
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Clean steady power",
+       "t": "Nuclear plants run day and night with very low carbon emissions in operation. They can support solar and wind when the sun sets or the air is still."
+      },
+      {
+       "b": "Room to grow",
+       "t": "Installed capacity is only 8.78 GW and gives about 3% of India's electricity. The goal is 100 GW by 2047."
+      },
+      {
+       "b": "New capital",
+       "t": "The public sector alone cannot pay for a rise of more than ten times. Private companies can now build and run plants once the rules are notified."
+      },
+      {
+       "b": "One modern law",
+       "t": "Two older laws, of 1962 and 2010, give way to a single Act. Investors and citizens can find duties and liability in one place."
+      },
+      {
+       "b": "Own technology",
+       "t": "The Prototype Fast Breeder Reactor at Kalpakkam reached first criticality on 6 April 2026. It is the door to the second stage of Homi Bhabha's three-stage programme."
+      },
+      {
+       "b": "Use of thorium",
+       "t": "India has large deposits of thorium in its beach sands. A bigger programme brings the third stage, which would use them, closer."
+      },
+      {
+       "b": "Climate promise",
+       "t": "India has promised net zero emissions by 2070. Heavy industry needs steady clean power to reach it, and steel and cement cannot depend on sunshine alone."
+      },
+      {
+       "b": "Foreign partners",
+       "t": "The earlier liability law kept many suppliers away for years after the India-US nuclear agreement of 2008. The new rules on supplier claims answer their main objection."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Rules still missing",
+       "t": "The Act is in force, but private entry waits for detailed rules. Until then the change is mostly on paper."
+      },
+      {
+       "b": "Weaker claims on suppliers",
+       "t": "An operator can recover money from a supplier only by contract or where harm was intended. A maker of faulty parts may escape."
+      },
+      {
+       "b": "Limited compensation",
+       "t": "The highest operator limit is ₹3,000 crore, and the Union pays beyond it up to 300 million Special Drawing Rights. A major accident could cost far more, as Fukushima showed in 2011."
+      },
+      {
+       "b": "Memory of Bhopal",
+       "t": "Victims of the gas leak of 1984 waited years for small sums. People near a plant will ask why it should be different this time."
+      },
+      {
+       "b": "Independence of the regulator",
+       "t": "The safety board works close to the department that promotes nuclear energy. The conflict between promotion and control is an old criticism."
+      },
+      {
+       "b": "Slow building",
+       "t": "The fast breeder at Kalpakkam took over two decades. Delay raises interest and makes power dearer than planned."
+      },
+      {
+       "b": "Waste and water",
+       "t": "Used fuel stays dangerous for thousands of years, and reactors need much cooling water. Inland sites in dry regions face a second conflict."
+      },
+      {
+       "b": "Local consent",
+       "t": "The protests at Kudankulam in Tamil Nadu showed how fast distrust can grow when people are told late and little."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Free the regulator",
+       "t": "Give the safety board its own budget, fixed terms and a direct report to Parliament, so that it can say no to its own government."
+      },
+      {
+       "b": "Notify clear rules soon",
+       "t": "Licences, safety duties and penalties should be public before the first bid. This helps honest investors and protects citizens."
+      },
+      {
+       "b": "Review the limits",
+       "t": "The draft rules spoke of an expert review every five years. It should be compulsory, and its report should be published."
+      },
+      {
+       "b": "Write supplier duties into contracts",
+       "t": "Every operator should have to include claims for faulty design and material as a condition of the licence."
+      },
+      {
+       "b": "Create a quick relief fund",
+       "t": "A standing fund and simple claim forms can pay the injured within weeks and settle disputes later."
+      },
+      {
+       "b": "Talk before building",
+       "t": "Hold hearings in the local language with risk maps, evacuation routes and data on water use. Share the gains through jobs, health care and cheaper power."
+      },
+      {
+       "b": "Plan for waste from day one",
+       "t": "Each plant should deposit money every year for used fuel and for its own closure."
+      },
+      {
+       "b": "Keep a balanced mix",
+       "t": "Compare each project with solar, storage and pumped hydro on full cost. Small modular reactors should be tried first at old coal sites, where land and power lines exist."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bit-2026",
+   "title": "A friendlier treaty for foreign investors: one year in Indian courts instead of five",
+   "gs": [
+    "GS3",
+    "GS2"
+   ],
+   "subject": "Economy",
+   "date": "2026-12-24",
+   "summary": "The Union Cabinet has approved a new model for bilateral investment treaties, according to reports on 24 December 2026. It would let investors go to international arbitration much sooner than under the present model.",
+   "syllabus": "Investment models; liberalisation; bilateral agreements involving India; effect of policies of other countries",
+   "facts": [
+    "A bilateral investment treaty is a promise between two countries to treat each other's investors fairly.",
+    "The present model asks an investor to use Indian remedies for five years before going abroad. Reports say that this will fall to one year.",
+    "Business Standard describes the change more carefully: shorter periods can be negotiated with each partner. The text of the model is not yet public.",
+    "Protection after a treaty ends would rise from five years to ten. Tax disputes would stay outside.",
+    "The Finance Minister had promised a more investor-friendly model in the Budget of 2025-26.",
+    "The EU ambassador said on 23 December that most of the India-EU investment treaty is complete, alongside the trade agreement.",
+    "A new model does not change treaties already in force."
+   ],
+   "thesis": "India wants foreign capital for factories and energy, and capital asks for certainty. Five years in slow courts is itself a risk that investors add to their price. A shorter period, with tax kept out, protects the State's main power and still gives an honest investor a real remedy.",
+   "antithesis": "Private arbitrators in another country may judge laws made by an elected Parliament. India has paid for this before. A treaty cannot replace faster courts at home, and studies do not agree on whether such treaties bring much investment. A foreign company should not get a better forum than an Indian one.",
+   "synthesis": "A treaty should protect against abuse and not against policy. Clear exceptions for health, environment and public order, open hearings, and a short but real period in Indian courts can achieve this. The deeper cure is quick commercial courts for everybody, so that arbitration abroad becomes rare.",
+   "cross": [
+    {
+     "lens": "Sovereignty",
+     "view": "The right to regulate must be written into the treaty in clear words."
+    },
+    {
+     "lens": "Economic",
+     "view": "Net foreign direct investment was reported at $9.6 billion for April to October 2026, up from $6 billion a year earlier."
+    },
+    {
+     "lens": "Judicial",
+     "view": "Nine years of delay in Indian courts led to the White Industries award of 2011."
+    },
+    {
+     "lens": "Fairness",
+     "view": "Domestic firms also need quick justice, not only foreign ones."
+    }
+   ],
+   "bank": [
+    "white-industries",
+    "wto-ab",
+    "nk-singh"
+   ],
+   "prelims": [
+    "India is not a member of ICSID, the World Bank's centre for investment disputes.",
+    "A model treaty is a starting text for talks. It binds nobody by itself.",
+    "Investment treaties are different from trade agreements, which deal mainly with tariffs and market access."
+   ],
+   "q": {
+    "text": "A bilateral investment treaty must protect investors without tying the hands of the State. Examine in the light of India's new model.",
+    "marks": 15,
+    "intro": "Define the treaty and mention the approval reported on 24 December 2026.",
+    "body": [
+     "Why India became strict after 2011.",
+     "What is changing: remedies period, later protection, tax.",
+     "Gains for investment and trade partners.",
+     "Concerns: right to regulate, cost, unequal treatment."
+    ],
+    "close": "Close on faster courts at home as the best protection."
+   },
+   "sources": [
+    {
+     "t": "Business Standard",
+     "u": "https://business-standard.com/economy/news/partners-to-get-more-leeway-on-local-legal-remedies-under-new-bit-framework-126122401444_1.html"
+    },
+    {
+     "t": "Business Recorder, Reuters report",
+     "u": "https://www.brecorder.com/news/40455239/local-dispute-resolution-india-approves-new-bit-model-with-shorter-period"
+    },
+    {
+     "t": "IISD on the revised model",
+     "u": "https://www.iisd.org/itn/2026/09/09/indias-revised-model-bit-reaches-final-stages-ahead-of-cabinet-approval/"
+    },
+    {
+     "t": "The Indian Express, 24 December 2026",
+     "u": ""
+    }
+   ],
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Signal to investors",
+       "t": "A shorter wait before arbitration tells foreign companies that disputes will not be buried in court for years."
+      },
+      {
+       "b": "Support for investment",
+       "t": "Net foreign direct investment was $9.6 billion in April to October 2026, up from $6 billion a year before. India needs far more for factories and clean energy."
+      },
+      {
+       "b": "Partner to trade deals",
+       "t": "Many trade agreements were signed or concluded in 2026. Tariff cuts bring goods, while an investment treaty brings plants and jobs."
+      },
+      {
+       "b": "Talks with Europe",
+       "t": "The EU ambassador said in December 2026 that most of the India-EU investment treaty was complete. A new model makes it easier to finish."
+      },
+      {
+       "b": "Learning from practice",
+       "t": "The India-UAE treaty, in force since August 2024, already cut the waiting period from five years to three. The new model carries this experience further."
+      },
+      {
+       "b": "Tax power kept",
+       "t": "Tax disputes stay outside the treaty. The State protects its main source of income, which was the hardest lesson of earlier cases."
+      },
+      {
+       "b": "Protection for Indian firms",
+       "t": "Indian companies also invest abroad, in the Gulf, Africa and Europe. A treaty protects them in the same way."
+      },
+      {
+       "b": "Longer cover",
+       "t": "Protection for ten years after a treaty ends, instead of five, suits projects such as ports and power plants with a long life."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Text not public",
+       "t": "The model has not been released. Reports differ on whether one year is a fixed rule or the shortest period to be negotiated."
+      },
+      {
+       "b": "Old treaties unchanged",
+       "t": "A model binds nobody. Only about 13 investment agreements were in force in July 2026, and each new one needs separate talks."
+      },
+      {
+       "b": "Uncertain effect on investment",
+       "t": "Studies do not agree that such treaties bring much capital. Investors also look at markets, power, roads and courts."
+      },
+      {
+       "b": "Cost of losing",
+       "t": "In the White Industries award of 2011 India had to pay because its courts took more than nine years. A shorter period may bring more such claims."
+      },
+      {
+       "b": "Pressure on policy",
+       "t": "Fear of a large claim can make a government slow to act on health or the environment. This is called regulatory chill."
+      },
+      {
+       "b": "Unequal treatment",
+       "t": "A foreign company gains a private forum abroad, while a small Indian supplier must wait in the local court."
+      },
+      {
+       "b": "Closed hearings",
+       "t": "Arbitration is often held in private. Citizens may learn of a claim against their taxes only when it is over."
+      },
+      {
+       "b": "Courts still slow",
+       "t": "A treaty treats the symptom. If commercial courts remain crowded, one year will not be enough for a real remedy."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Publish the text",
+       "t": "Release the model with a note on each change and invite comments before the first treaty is signed."
+      },
+      {
+       "b": "Protect the right to regulate",
+       "t": "State clearly that fair rules on health, environment, labour and public order do not give a right to compensation."
+      },
+      {
+       "b": "Speed up commercial courts",
+       "t": "Set time limits for cases on contracts and awards, with more judges and digital filing. Quick courts at home prevent claims abroad."
+      },
+      {
+       "b": "Prefer talking first",
+       "t": "Require a period of mediation. The Mediation Act of 2023 gives India a framework for it."
+      },
+      {
+       "b": "Open the process",
+       "t": "Publish claims, awards and costs, and allow public-interest groups to submit written views, except for true secrets."
+      },
+      {
+       "b": "Build a skilled team",
+       "t": "Keep a permanent cell of lawyers and economists to study contracts, warn ministries early and defend claims."
+      },
+      {
+       "b": "Add duties for investors",
+       "t": "Include duties on tax honesty, workers, environment and corruption, so that protection is linked to good conduct."
+      },
+      {
+       "b": "Review every five years",
+       "t": "Check how much investment and how many claims each treaty brought, and place the report before Parliament."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "collegium-reasons",
+   "title": "Should the Collegium give reasons? A judge leaps over 24 seniors and another speaks out",
+   "gs": [
+    "GS2",
+    "GS4"
+   ],
+   "subject": "Polity",
+   "date": "2026-12-24",
+   "summary": "The appointment of Justice Ashwani Kumar Mishra to the Supreme Court ahead of 24 senior judges, and a sharp farewell speech in the Delhi High Court, have brought back an old question: how open should the choice of judges be?",
+   "syllabus": "Structure, organisation and functioning of the judiciary; separation of powers; transparency and accountability",
+   "facts": [
+    "The Collegium recommended Justice Mishra on 16 December 2026. The Centre cleared the name on 21 December, and he took oath on 22 December.",
+    "ThePrint counted 24 High Court judges senior to him in the all-India list.",
+    "Justice Girish Kathpalia, who retires on 31 December, criticised opacity and arbitrariness in his farewell speech. He said he had never been told why he was passed over in 2019.",
+    "Resolutions with reasons were published for some years. Senior advocate Ashwani Kumar says the practice has largely been given up (The Hindu).",
+    "The Constitution does not mention a Collegium. It grew out of judgments of 1993 and 1998.",
+    "The National Judicial Appointments Commission, created by the 99th Amendment, was struck down in 2015 by four judges to one.",
+    "Critics also point to the government, which can keep a name pending without saying why."
+   ],
+   "thesis": "Judges demand reasons from every officer, and should give them as well. When 24 seniors are passed over in silence, merit looks like favour even if it was merit. Published criteria, reasons and a record of dissent would protect good choices from suspicion and unsuccessful judges from humiliation.",
+   "antithesis": "Appointments concern human beings. Reasons for rejecting a serving judge could destroy that judge's authority in court the next morning. Open files may also expose sources and invite lobbying. A strict rule of seniority would be no better, since it rewards age and gives the country very short terms at the top.",
+   "synthesis": "There is a middle way. Publish the criteria and the reasons for a selection. Tell those passed over privately and offer a chance to respond. Keep a full record that can be opened after some years. Bind the government to a time limit and written objections. Openness of this kind strengthens independence, because it takes away the ground for rumours.",
+   "cross": [
+    {
+     "lens": "Independence",
+     "view": "The aim of the Collegium was to keep judges free from political pressure."
+    },
+    {
+     "lens": "Accountability",
+     "view": "Power without explanation is hard to defend in a republic."
+    },
+    {
+     "lens": "Diversity",
+     "view": "Seven High Courts are reported to have no judge on the Supreme Court, and women remain very few."
+    },
+    {
+     "lens": "Comparative",
+     "view": "Britain has a Judicial Appointments Commission that advertises posts and publishes criteria."
+    }
+   ],
+   "bank": [
+    "third-judges",
+    "njac",
+    "uk-jac"
+   ],
+   "prelims": [
+    "The word Collegium does not occur in Article 124 or Article 217.",
+    "The Third Judges case was an opinion under Article 143 and not an ordinary dispute.",
+    "The Collegium for the Supreme Court has the Chief Justice and the four seniormost judges."
+   ],
+   "q": {
+    "text": "Transparency and judicial independence are partners and not rivals. Discuss with reference to the Collegium system.",
+    "marks": 15,
+    "intro": "Begin with the December 2026 appointment and the farewell speech.",
+    "body": [
+     "Origin: 1993, 1998 and 2015.",
+     "Case for reasons and criteria.",
+     "Limits: privacy, lobbying, reputation.",
+     "Role of the government's silence.",
+     "Reform: criteria, private reasons, time limits."
+    ],
+    "close": "Close on open criteria and protected dignity."
+   },
+   "sources": [
+    {
+     "t": "ThePrint on the appointment",
+     "u": "https://theprint.in/judiciary/justice-mishra-leapfrogs-24-judges-to-supreme-court-revives-debate-over-seniority-collegium-opacity/3133354/"
+    },
+    {
+     "t": "ETV Bharat",
+     "u": "https://www.etvbharat.com/en/bharat/sc-to-get-2-new-judges-centre-clears-appointment-of-km-nataraj-justice-ashwani-kumar-mishra-enn26122106075"
+    },
+    {
+     "t": "The Hindu, 25 December 2026",
+     "u": ""
+    }
+   ],
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Trust in justice",
+       "t": "People obey judgments because they believe in the judge. A secret choice weakens this belief even when the choice was good."
+      },
+      {
+       "b": "Debate on seniority",
+       "t": "Justice A.K. Mishra was appointed ahead of 24 senior judges in December 2026. The case asks whether merit can be claimed without being explained."
+      },
+      {
+       "b": "A voice from inside",
+       "t": "Justice Girish Kathpalia's farewell speech is rare criticism by a sitting judge. It shows the human cost of silence."
+      },
+      {
+       "b": "Separation of powers",
+       "t": "The question of who appoints judges decides how free a court is to check the government. It lies close to the basic structure."
+      },
+      {
+       "b": "Right to know",
+       "t": "In Raj Narain (1975) the Court said that citizens have a right to know what public officials do. The same standard can be asked of the Court itself."
+      },
+      {
+       "b": "Diversity",
+       "t": "A Bench that reflects regions, women and weaker groups brings more experience to the law. Seven High Courts are reported to have no judge in the Supreme Court."
+      },
+      {
+       "b": "Vacancies",
+       "t": "In 2026 the government told the Lok Sabha that 132 proposals for High Court judges were at various stages. A clear method would fill posts faster."
+      },
+      {
+       "b": "Example for others",
+       "t": "If judges give reasons for their choices, it becomes harder for ministries and universities to refuse them."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Harm to reputation",
+       "t": "Published reasons for rejection may follow a serving judge into every hearing."
+      },
+      {
+       "b": "Risk of lobbying",
+       "t": "If names and marks are known early, candidates and groups may campaign for them."
+      },
+      {
+       "b": "Merit is hard to measure",
+       "t": "Courage, fairness and temper do not fit into a table of numbers. A checklist can give a false feeling of accuracy."
+      },
+      {
+       "b": "Sensitive reports",
+       "t": "Intelligence reports may name sources or contain untested claims. They cannot simply be put online."
+      },
+      {
+       "b": "Seniority is no cure",
+       "t": "A strict order of age would give very short terms at the top and may pass over excellent judges."
+      },
+      {
+       "b": "Delay by the executive",
+       "t": "Openness in the Collegium does not help if the government can sit on a name without giving any reason."
+      },
+      {
+       "b": "Failed reform",
+       "t": "The National Judicial Appointments Commission was struck down in 2015 by four judges to one. Any new law must meet the same test."
+      },
+      {
+       "b": "Small share of women",
+       "t": "There were 113 women among High Court judges in March 2026, about one in seven. Reasons alone will not widen the pool from which judges come."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Publish the criteria",
+       "t": "List learning, quality of judgments, integrity, speed and temper, and use the same list for all."
+      },
+      {
+       "b": "Give a short public reason for each selection",
+       "t": "Explain above all why seniors were passed over, as resolutions did for some years."
+      },
+      {
+       "b": "Tell the others privately",
+       "t": "A judge who is not chosen should get reasons in confidence and a chance to correct errors of fact."
+      },
+      {
+       "b": "Set time limits for both sides",
+       "t": "The government should object in writing within a fixed period. A repeated name should then be cleared, as the judgments of 1993 and 1998 require."
+      },
+      {
+       "b": "Create a permanent secretariat",
+       "t": "Trained staff can collect judgments, disposal data and opinions of the Bar, so that memory does not depend on five busy judges."
+      },
+      {
+       "b": "Widen the search",
+       "t": "Look actively among women, first-generation lawyers and courts without representation. On 10 September 2026 five of the 15 judicial officers recommended for High Courts were women."
+      },
+      {
+       "b": "Keep a sealed record",
+       "t": "Store minutes and dissents and open them after some years for scholars and for reform."
+      },
+      {
+       "b": "Learn from Britain",
+       "t": "Its Judicial Appointments Commission advertises posts, includes lay members and publishes the qualities it seeks. India can adapt this and keep judges in a majority."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rural-175",
+   "title": "175 days of rural work in drought areas, with three months left to give them",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "subject": "Governance",
+   "date": "2026-12-24",
+   "summary": "The Centre has added 50 days of guaranteed work for drought-hit areas of five States, taking the limit to 175 days for 2026-27. The question is how many of these days can really be given before 31 March.",
+   "syllabus": "Government policies and interventions; welfare schemes; poverty and hunger; disaster management",
+   "facts": [
+    "The extra days apply to notified drought areas in Karnataka, Andhra Pradesh, Rajasthan, Telangana and Maharashtra.",
+    "The base guarantee is 125 days under the Viksit Bharat G RAM G Act, 2025, which replaced the older employment law on 1 July 2026.",
+    "The ministry reports more than 79 crore person-days of work for 5.08 crore workers since July.",
+    "A study by LibTech India found that work had fallen in more than 70% of the gram panchayats it examined in drought areas of Maharashtra between July and November 2026. It put the lost wages at about ₹713.6 crore (The Hindu).",
+    "The Act asks States to observe a break of 60 days in a year for farm seasons. Where it has not yet been taken, little time may remain (The Hindu).",
+    "The monsoon of 2026 ended at 87% of normal, the lowest since 2015."
+   ],
+   "thesis": "Drought destroys farm work and farm income together. Public work puts cash into the poorest homes at the right moment, slows distress migration and can build ponds and bunds that soften the next drought. Fifty more days show that the guarantee can grow with need.",
+   "antithesis": "A right on paper does not fill a plate. Few families reach even the normal limit, so raising it changes little for most of them. Announced in late December, with a compulsory break still to be observed in some States, the promise may be impossible to use. Late wages turn a guarantee into a loan from the poor.",
+   "synthesis": "Help must come early, automatically and on time. A trigger tied to the official declaration of drought could release extra days, suspend the seasonal break and send advance funds in the same week. Success should be measured by days worked and wages paid within fifteen days, and not by the ceiling announced.",
+   "cross": [
+    {
+     "lens": "Rights",
+     "view": "A guarantee has meaning only if a refusal can be challenged and compensated."
+    },
+    {
+     "lens": "Climate",
+     "view": "Works should be chosen from a drought plan: tanks, soil and shade."
+    },
+    {
+     "lens": "Gender",
+     "view": "Women form the majority of workers, so late wages hurt them most."
+    },
+    {
+     "lens": "Federal",
+     "view": "States carry part of the cost, and poorer States may hesitate to open works."
+    }
+   ],
+   "bank": [
+    "mpi-india",
+    "dm-act",
+    "hiware-bazar"
+   ],
+   "prelims": [
+    "The new rural employment law came into force on 1 July 2026.",
+    "The basic guarantee is 125 days for a rural household in a financial year.",
+    "Drought is declared by State governments, using the national drought manual."
+   ],
+   "q": {
+    "text": "A legal guarantee of work is strongest when it responds to distress without delay. Examine with reference to the drought of 2026.",
+    "marks": 10,
+    "intro": "Mention the extra 50 days announced on 24 December 2026.",
+    "body": [
+     "Why public work matters in a drought.",
+     "Gaps: low demand registration, late wages, seasonal break.",
+     "Automatic triggers and drought-proof works."
+    ],
+    "close": "Close on days worked, not days promised."
+   },
+   "sources": [
+    {
+     "t": "Deccan Herald",
+     "u": "https://www.deccanherald.com/india/centre-approves-50-extra-days-of-rural-employment-in-five-drought-hit-states-including-karnataka-under-vb-g-ram-g-scheme-4266628"
+    },
+    {
+     "t": "The Hans India",
+     "u": "https://www.thehansindia.com/news/cities/new-delhi/centre-okays-50-days-extra-employment-in-drought-hit-states-under-vb-g-ram-g-1155345"
+    },
+    {
+     "t": "AIR News on the Act coming into force",
+     "u": "https://newsonair.gov.in/vb-g-ram-g-act-2025-comes-into-force-across-rural-india-from-today/"
+    },
+    {
+     "t": "The Hindu, 25 December 2026",
+     "u": ""
+    }
+   ],
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Income when crops fail",
+       "t": "The monsoon of 2026 ended at 87% of normal, the lowest since 2015. Public work replaces a part of the lost farm wages."
+      },
+      {
+       "b": "Less distress migration",
+       "t": "Work near home lets families stay together and keeps children in school during the dry months."
+      },
+      {
+       "b": "Women's earnings",
+       "t": "Women did about 62% of the work under rural employment schemes in 2026-27. Extra days reach them directly."
+      },
+      {
+       "b": "Lasting assets",
+       "t": "Ponds, check dams and plantations built now can hold the next rain. Hiware Bazar in Maharashtra shows how such work can change a village."
+      },
+      {
+       "b": "Legal right",
+       "t": "A guarantee is stronger than charity. A household can demand work and is not asking for a favour."
+      },
+      {
+       "b": "Flexible limit",
+       "t": "Raising 125 days to 175 shows that the law can answer a disaster and does not have to treat every year in the same way."
+      },
+      {
+       "b": "Support for demand",
+       "t": "Wages are spent in village shops at once. This helps traders and small producers as well as workers."
+      },
+      {
+       "b": "Test of the new law",
+       "t": "The Act replaced the older scheme on 1 July 2026. A drought in its first year shows whether it works under stress."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Real days are few",
+       "t": "The average was only 43 days for each household in 2025-26, the lowest in ten years. A higher ceiling does not help those who never reach the old one."
+      },
+      {
+       "b": "Late decision",
+       "t": "The order came in the last week of December, with about three months of the financial year left."
+      },
+      {
+       "b": "Seasonal break",
+       "t": "States must observe a pause of 60 days for farm work. Where it is still due, few weeks remain for extra work."
+      },
+      {
+       "b": "Falling work in dry areas",
+       "t": "LibTech India found less work in over 70% of the gram panchayats it studied in drought areas of Maharashtra, with lost wages of about ₹713.6 crore."
+      },
+      {
+       "b": "Late wages",
+       "t": "A family that has no savings cannot wait for weeks. Delay turns a guarantee into a loan from the poor."
+      },
+      {
+       "b": "Digital hurdles",
+       "t": "Attendance by phone and payment linked to Aadhaar can shut out workers in places with poor signal or faulty records."
+      },
+      {
+       "b": "Cost for States",
+       "t": "States share the wage bill under the new law. A poor State in a drought may open fewer works."
+      },
+      {
+       "b": "Only five States",
+       "t": "Tamil Nadu declared 24 districts drought-affected in December 2026, but it is not in the list of five."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Use an automatic trigger",
+       "t": "Extra days should start on the day a State declares a drought, without waiting for a new order from Delhi."
+      },
+      {
+       "b": "Suspend the break",
+       "t": "The 60-day pause should not apply in notified drought blocks, since there is little farm work to protect."
+      },
+      {
+       "b": "Pay within fifteen days",
+       "t": "Release money in advance to drought blocks and pay compensation for delay without asking the worker to apply."
+      },
+      {
+       "b": "Keep work ready",
+       "t": "Each gram panchayat should have a list of approved works before the monsoon, so that a site can open within a week."
+      },
+      {
+       "b": "Choose drought-proof works",
+       "t": "Give priority to tanks, soil bunds, wells and trees, planned by watershed and not only by village."
+      },
+      {
+       "b": "Offer light work",
+       "t": "Nurseries, crèches and water service suit older people, pregnant women and persons with disabilities."
+      },
+      {
+       "b": "Check in public",
+       "t": "Hold a social audit in the gram sabha twice a year. Andhra Pradesh has shown that such audits can find and recover misused money."
+      },
+      {
+       "b": "Join other help",
+       "t": "Combine work with grain, fodder, drinking water and school meals, since income alone cannot meet a drought."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tibet-turbine",
+   "title": "A record turbine in Tibet, and what India should watch downstream",
+   "gs": [
+    "GS3",
+    "GS2",
+    "GS1"
+   ],
+   "subject": "Geography and disasters",
+   "date": "2026-12-23",
+   "summary": "China is preparing to test a 500 MW impulse turbine on a river in Tibet. The same idea, on a far larger scale, is to be used where the Yarlung Tsangpo bends before it enters India as the Siang.",
+   "syllabus": "India and its neighbourhood; water resources; infrastructure: energy; disaster management",
+   "facts": [
+    "The Datang Zala station lies on the Yuqu, a tributary of the Salween. Water falls about 671 metres to two units of 500 MW each.",
+    "An impulse turbine turns when fast jets of water strike a wheel of buckets. Chinese reports call this the largest single unit of its type in the world.",
+    "The project at Medog on the Yarlung Tsangpo began on 19 July 2025. China describes it as five stations in a chain, with about 300 billion units of electricity a year.",
+    "Both projects send water through tunnels across a sharp bend and return it to the river below.",
+    "China stopped sharing flood-season data on the Brahmaputra in 2023, when the agreement ended. India asked again in August 2026.",
+    "The eastern Himalaya is a zone of earthquakes and landslides. A dammed lake burst on the Yigong in 2000 and killed people in Arunachal Pradesh.",
+    "India plans the Siang Upper Multipurpose Project partly as a store against sudden changes in flow."
+   ],
+   "thesis": "A dam on a shared river without shared data is a danger in itself. India cannot see what is being built at the bend, how water will be released or what happens if a slope fails. It should build storage on the Siang, press for data and treat the matter as one of national security.",
+   "antithesis": "Fear can lead to bad choices. The water returns to the river after passing the turbines, and most of the Brahmaputra's flow is added by rain and tributaries inside India. A huge dam of our own in the same earthquake zone could harm the very people it is meant to protect, and the Adi community has opposed it.",
+   "synthesis": "The real issue is knowledge. India needs one national programme that joins satellites, river gauges, silt samples and landslide watch on the Siang and Brahmaputra, with open data for Assam and Bangladesh. Talks on data should go on at every level. Large works should follow the evidence and the consent of local people.",
+   "cross": [
+    {
+     "lens": "Diplomacy",
+     "view": "There is an expert-level body on shared rivers, but it needs regular meetings and real data."
+    },
+    {
+     "lens": "Ecology",
+     "view": "A river bend left with little water loses fish, forest and silt."
+    },
+    {
+     "lens": "Regional",
+     "view": "Bangladesh is the last user and has the most to lose from silence."
+    },
+    {
+     "lens": "Technology",
+     "view": "China used one project to learn for the next. India can learn from that patience."
+    }
+   ],
+   "bank": [
+    "china-rivers",
+    "indus-treaty",
+    "glacial-lakes"
+   ],
+   "prelims": [
+    "The Yarlung Tsangpo is called the Siang in Arunachal Pradesh and the Brahmaputra in Assam.",
+    "Impulse turbines suit a high fall of water. Reaction turbines suit larger flows at a lower fall.",
+    "India and China have no treaty on sharing river water."
+   ],
+   "q": {
+    "text": "India's answer to hydropower projects on the Yarlung Tsangpo should begin with data and not with dams. Discuss.",
+    "marks": 15,
+    "intro": "Place the Medog project and the lapse of data sharing in 2023.",
+    "body": [
+     "What is known: design, scale, timing.",
+     "Risks: flow, silt, landslides, sudden release.",
+     "Indian options: monitoring, diplomacy, storage.",
+     "Local consent and ecology."
+    ],
+    "close": "Close on a common river needing common knowledge."
+   },
+   "sources": [
+    {
+     "t": "SCMP on the turbine",
+     "u": "https://www.scmp.com/news/china/science/article/3316685/china-rolls-out-record-setting-turbine-tibet-hydropower-plant"
+    },
+    {
+     "t": "New Atlas",
+     "u": "https://newatlas.com/energy/china-worlds-first-500-mw-impulse-turbine"
+    },
+    {
+     "t": "SANDRP on Medog and the Siang project",
+     "u": "https://sandrp.in/2026/11/13/the-riskiest-place-to-dam-a-river-medog-sump-and-the-untamed-yarlung-tsangpo-gorge/"
+    },
+    {
+     "t": "Phayul on India seeking river data",
+     "u": "https://phayul.com/india-seeks-river-data-from-china-as-mega-dam-construction-advances-on-tibets-yarlung-river/"
+    },
+    {
+     "t": "The Indian Express, 24 December 2026",
+     "u": ""
+    }
+   ],
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Scale of the plan",
+       "t": "The project at Medog is expected to make about 300 billion units a year, about three times the output of the Three Gorges Dam."
+      },
+      {
+       "b": "A lesson in engineering",
+       "t": "The 500 MW impulse unit at Zala breaks the earlier record of 423 MW at Bieudron in Switzerland. China is testing on one river what it wants to use on another."
+      },
+      {
+       "b": "Water security of the North-East",
+       "t": "The Yarlung Tsangpo becomes the Siang and then the Brahmaputra, on which farms, fish and transport in Arunachal Pradesh and Assam depend."
+      },
+      {
+       "b": "Disaster risk",
+       "t": "A lake formed by a landslide on the Yigong burst in 2000. The flood killed 26 people in Arunachal Pradesh and destroyed bridges."
+      },
+      {
+       "b": "Strategic weight",
+       "t": "Control over the timing of water near a disputed border can become a means of pressure, even without a drop being taken."
+      },
+      {
+       "b": "Interest of Bangladesh",
+       "t": "The river ends its journey there. India stands upstream of Dhaka and downstream of Beijing, so its conduct is watched from both sides."
+      },
+      {
+       "b": "Clean energy race",
+       "t": "China presents the project as part of its climate policy. It shows that green power can also carry ecological and political costs."
+      },
+      {
+       "b": "Need for science",
+       "t": "The bend is one of the least measured places on earth. Good data would help all three countries with floods and climate."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Fear can exceed facts",
+       "t": "About 30% of the yearly flow is estimated to come from Tibet. Most of the rest comes from rain and tributaries inside India."
+      },
+      {
+       "b": "Water returns",
+       "t": "The design sends water through tunnels and back to the river. It changes the timing, silt and the dry stretch more than the total amount."
+      },
+      {
+       "b": "No treaty",
+       "t": "India and China have no agreement on sharing water. The arrangement on flood data ended in 2023, so India has little legal ground."
+      },
+      {
+       "b": "Limited view",
+       "t": "Satellites show construction but not depth, rules of operation or safety plans."
+      },
+      {
+       "b": "Doubts about a counter-dam",
+       "t": "The Siang project of about 11,000 MW and 9 billion cubic metres of storage would stand in the same earthquake zone."
+      },
+      {
+       "b": "Local resistance",
+       "t": "Adi groups have stopped survey work on the Siang several times, since villages and farmland would be drowned."
+      },
+      {
+       "b": "Scattered institutions",
+       "t": "Knowledge on rivers, glaciers, landslides and weather is divided among many ministries and States."
+      },
+      {
+       "b": "Untested technology",
+       "t": "Fast water full of silt wears down turbines. A sudden stop or repair could change the flow downstream without notice."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Renew the data agreement",
+       "t": "Ask for daily flow, rainfall and warning of releases through the whole year, and not only in the flood season."
+      },
+      {
+       "b": "Revive the expert body",
+       "t": "The expert-level group on shared rivers should meet on fixed dates and exchange designs and safety studies."
+      },
+      {
+       "b": "Build a national programme",
+       "t": "Join satellites, river gauges, silt samples and landslide watch on the Siang and Brahmaputra under one roof."
+      },
+      {
+       "b": "Warn the last village",
+       "t": "Link sensors to sirens and phones in Arunachal Pradesh and Assam, and hold drills before each monsoon."
+      },
+      {
+       "b": "Seek consent first",
+       "t": "Share full maps and compensation plans with the Adi people before any survey, and accept their right to say no."
+      },
+      {
+       "b": "Study smaller storage",
+       "t": "Compare one large dam with several smaller stores, restored wetlands and room for the river."
+      },
+      {
+       "b": "Work with Bangladesh",
+       "t": "Share data openly with Dhaka. An upstream country that asks for openness must also offer it."
+      },
+      {
+       "b": "Use wider forums",
+       "t": "Support common rules on shared rivers in South and South-East Asia. The countries on the Mekong face the same upstream neighbour."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rape-law-neutral",
+   "title": "A gap in the criminal law: who protects a man who is raped?",
+   "gs": [
+    "GS2",
+    "GS1"
+   ],
+   "subject": "Polity",
+   "date": "2026-12-16",
+   "summary": "On 16 December 2026 the Supreme Court asked the Union to examine why the Bharatiya Nyaya Sanhita has no specific offence for the rape of a man. The old law had covered such acts under Section 377.",
+   "syllabus": "Vulnerable sections; government policies and laws; role of women; judiciary",
+   "facts": [
+    "Section 63 of the Sanhita defines rape as an act done by a man to a woman.",
+    "The petition by senior advocate Rishi Malhotra was heard by a bench led by Chief Justice Surya Kant. The Court asked the government to look into the matter. It has not ruled on it.",
+    "In 2018 the Navtej Johar judgment freed consenting adults from Section 377 but kept it for acts without consent. The Sanhita, in force since July 2024, left the section out completely.",
+    "The parliamentary committee on Home Affairs had advised in November 2023 that a provision for such acts be kept (The Hindu).",
+    "The Law Commission's 172nd Report of March 2000 advised a gender-neutral offence of sexual assault.",
+    "The Justice Verma Committee of 2013 proposed that the offender be described as a man and the victim as any person (The Hindu).",
+    "The POCSO Act of 2012 already protects every child, whatever the child's gender."
+   ],
+   "thesis": "A crime is defined by the lack of consent and not by the sex of the victim. Men and transgender persons who are raped now have to rely on sections on hurt, which carry light punishment and miss the nature of the wrong. Equal protection under Article 14 requires that the gap be closed.",
+   "antithesis": "Rape law was won by women after Mathura and Nirbhaya, and women and girls remain the great majority of victims. Women's groups fear that a law neutral on both sides would be turned against them by false counter-cases. A hasty change could weaken protection that is still poor in practice.",
+   "synthesis": "The two questions can be separated: who can be a victim, and who can be accused. The law can protect every person as a victim, as the Verma Committee proposed, and keep the special safeguards for women. Parliament can do this in a short amendment after hearing survivors of all groups.",
+   "cross": [
+    {
+     "lens": "Equality",
+     "view": "Protection for one group does not have to reduce that of another."
+    },
+    {
+     "lens": "Dignity",
+     "view": "NALSA (2014) recognised the equal rights of transgender persons."
+    },
+    {
+     "lens": "Comparative",
+     "view": "Canada replaced rape with sexual assault against any person in 1983."
+    },
+    {
+     "lens": "Social",
+     "view": "Shame keeps male victims silent, so police and doctors need training as well."
+    }
+   ],
+   "bank": [
+    "lc-172",
+    "verma",
+    "navtej",
+    "nalsa"
+   ],
+   "prelims": [
+    "The Bharatiya Nyaya Sanhita came into force on 1 July 2024 in place of the Indian Penal Code.",
+    "POCSO defines a child as any person below 18 years.",
+    "Navtej Johar did not strike down Section 377 fully. It read it down for consenting adults."
+   ],
+   "q": {
+    "text": "Criminal law should protect every person from sexual violence without weakening the safeguards of women. Discuss.",
+    "marks": 10,
+    "intro": "Start with the Supreme Court's question of 16 December 2026.",
+    "body": [
+     "The gap after Section 377 was dropped.",
+     "Case for a wider definition of victim.",
+     "Concerns of women's groups and a balanced design."
+    ],
+    "close": "Close on consent as the heart of the offence."
+   },
+   "sources": [
+    {
+     "t": "LiveLaw",
+     "u": "https://www.livelaw.in/top-stories/how-to-deal-with-sexual-assault-by-man-on-man-supreme-court-asks-centre-on-plea-for-gender-neutral-rape-law-562836"
+    },
+    {
+     "t": "LawBeat",
+     "u": "https://lawbeat.in/top-stories/breaking-supreme-court-seeks-centres-response-on-plea-seeking-penal-provisions-on-sexual-assault-of-men-1661267"
+    },
+    {
+     "t": "Law Commission, 172nd Report",
+     "u": "https://cdnbbsr.s3waas.gov.in/s3ca0daec69b5adc880fb464895726dbdf/uploads/2022/08/2022082487.pdf"
+    },
+    {
+     "t": "The Hindu, 25 December 2026",
+     "u": ""
+    }
+   ],
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Equal protection",
+       "t": "Article 14 promises the equal protection of the laws to every person. A victim should not lose it because of gender."
+      },
+      {
+       "b": "A gap made visible",
+       "t": "Acts without consent against men were punishable under Section 377 until June 2024. The new code left this out, and the Court noticed it in December 2026."
+      },
+      {
+       "b": "Consent at the centre",
+       "t": "The debate moves the law from honour and gender to a simple question: did the person agree?"
+      },
+      {
+       "b": "Transgender persons",
+       "t": "The Act of 2019 allows at most two years in prison for sexual abuse of a transgender person. The punishment for rape begins at ten years."
+      },
+      {
+       "b": "Safety in closed places",
+       "t": "Prisons, hostels and barracks are places where men may be abused and afraid to speak. A clear offence helps them to report."
+      },
+      {
+       "b": "Old advice returns",
+       "t": "The Law Commission proposed a gender-neutral offence in March 2000, and the Verma Committee proposed any person as victim in 2013."
+      },
+      {
+       "b": "Role of Parliament",
+       "t": "The Court asked the government to examine the matter and did not write a new crime itself. It shows respect for the separation of powers."
+      },
+      {
+       "b": "Fight against stereotypes",
+       "t": "The belief that a man cannot be raped harms men, and the belief that only women are weak harms women."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Women carry the main burden",
+       "t": "Women and girls remain the great majority of victims. Reform must not draw attention and money away from them."
+      },
+      {
+       "b": "Risk of counter-cases",
+       "t": "Women's groups fear that a law neutral about the accused could be used to threaten a woman who complains."
+      },
+      {
+       "b": "Lack of data",
+       "t": "Crime records count rape only where the victim is a woman. Nobody knows the size of the problem among men."
+      },
+      {
+       "b": "Slow courts",
+       "t": "Of 2,06,777 rape cases before the courts in 2024, about 90% were still pending at the end of the year."
+      },
+      {
+       "b": "Few convictions",
+       "t": "The conviction rate in 2024 was 24.4% of completed trials. A new section will not help if investigation stays weak."
+      },
+      {
+       "b": "Silence and shame",
+       "t": "Many men fear being laughed at by the police or by family, so a law may stay unused."
+      },
+      {
+       "b": "Lessons of 2013",
+       "t": "An ordinance of that year used neutral terms, and Parliament went back to the older form after strong objections."
+      },
+      {
+       "b": "Narrow support services",
+       "t": "One Stop Centres, 991 of them by June 2026, were set up for women. Male and transgender survivors often have nowhere to go."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Amend the code",
+       "t": "Let the section on rape protect any person as a victim, while keeping the present wording on the accused if Parliament prefers."
+      },
+      {
+       "b": "Keep women's safeguards",
+       "t": "Rules on privacy, recording of statements and medical care for women must stay unchanged."
+      },
+      {
+       "b": "Match the punishment",
+       "t": "Raise the penalty for sexual violence against transgender persons to the level that applies to others."
+      },
+      {
+       "b": "Study other laws",
+       "t": "Canada has used the offence of sexual assault for any victim since 1983. The law of England protects any person as a victim of rape."
+      },
+      {
+       "b": "Hear survivors",
+       "t": "A parliamentary committee should invite women's groups, male survivors, transgender persons, doctors and police before drafting."
+      },
+      {
+       "b": "Train police and doctors",
+       "t": "Provide a common protocol for evidence, kind questioning and counselling for all."
+      },
+      {
+       "b": "Open the doors of support",
+       "t": "Extend helplines and One Stop Centres, or create separate rooms, so that every survivor can get help on the first day."
+      },
+      {
+       "b": "Collect honest data",
+       "t": "Record the gender of victim and accused in every case and publish it each year, with names kept secret."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "bank": [
+  {
+   "id": "third-judges",
+   "type": "case",
+   "title": "In re Special Reference No. 1 of 1998",
+   "meta": "Supreme Court, nine judges, 28 October 1998. Known as the Third Judges case",
+   "topics": [
+    "b06",
+    "b03"
+   ],
+   "gist": "An opinion under Article 143. The Chief Justice must consult the four seniormost judges for appointments to the Supreme Court, where the judgment of 1993 had spoken of two.",
+   "use": "Judicial appointments, separation of powers, advisory jurisdiction.",
+   "line": "The Collegium stands on judgments and not on the words of the Constitution.",
+   "src": "(1998) 7 SCC 739",
+   "link": {
+    "t": "Three Judges Cases",
+    "u": "https://en.wikipedia.org/wiki/Three_Judges_Cases"
+   },
+   "checked": "2026-12-25",
+   "gs": [
+    "GS2"
+   ]
+  },
+  {
+   "id": "lc-172",
+   "type": "committee",
+   "title": "Law Commission of India, 172nd Report",
+   "meta": "Review of Rape Laws, March 2000. Chair: Justice B.P. Jeevan Reddy",
+   "topics": [
+    "b12",
+    "a07"
+   ],
+   "gist": "Advised replacing rape with a wider, gender-neutral offence of sexual assault, a new offence of unlawful sexual contact, and an end to questions about a victim's general moral character.",
+   "use": "Reform of criminal law, women and child safety, equal protection.",
+   "line": "The report asked for a law built on consent and not on the sex of the victim.",
+   "src": "172nd Report, submitted on 25 March 2000",
+   "link": {
+    "t": "Full text",
+    "u": "https://cdnbbsr.s3waas.gov.in/s3ca0daec69b5adc880fb464895726dbdf/uploads/2022/08/2022082487.pdf"
+   },
+   "checked": "2026-12-25",
+   "gs": [
+    "GS2",
+    "GS1"
+   ]
+  },
+  {
+   "id": "white-industries",
+   "type": "case",
+   "title": "White Industries Australia Ltd v. Republic of India",
+   "meta": "Investment treaty tribunal, final award of 30 November 2011",
+   "topics": [
+    "c10",
+    "c08",
+    "b20"
+   ],
+   "gist": "India had to pay because its courts had taken more than nine years over an Australian company's arbitral award. The tribunal used a promise of 'effective means' borrowed from the India-Kuwait treaty.",
+   "use": "Investment treaties, judicial delay, ease of doing business.",
+   "line": "Slow courts at home can become a bill from abroad.",
+   "src": "UNCITRAL arbitration under the India-Australia treaty",
+   "link": {
+    "t": "IISD, implications of the award",
+    "u": "https://www.iisd.org/itn/2012/04/13/the-white-industries-arbitration-implications-for-indias-investment-treaty-program/"
+   },
+   "checked": "2026-12-25",
+   "gs": [
+    "GS3",
+    "GS2"
+   ]
+  },
+  {
+   "id": "u-thant-1961",
+   "type": "foreign",
+   "title": "U Thant as acting Secretary-General",
+   "meta": "United Nations, 3 November 1961",
+   "topics": [
+    "b21",
+    "b19"
+   ],
+   "gist": "After Dag Hammarskjöld died in a plane crash in 1961, the Security Council recommended and the General Assembly appointed U Thant of Burma to act for the rest of the term. He was given a full appointment in November 1962.",
+   "use": "UN reform, vacancies at the top, role of smaller countries.",
+   "line": "The Charter is silent on a vacancy, so the UN had to invent a rule in a crisis.",
+   "src": "Security Council Resolution 168; General Assembly Resolution 1640 (XVI)",
+   "link": {
+    "t": "1961 selection",
+    "u": "https://en.wikipedia.org/wiki/1961_United_Nations_Secretary-General_selection"
+   },
+   "checked": "2026-12-25",
+   "gs": [
+    "GS2"
+   ]
+  },
+  {
+   "id": "three-stage",
+   "type": "study",
+   "title": "India's three-stage nuclear programme",
+   "meta": "Designed by Homi Bhabha in the 1950s",
+   "topics": [
+    "c12",
+    "c09"
+   ],
+   "gist": "First stage: natural uranium in heavy water reactors. Second stage: plutonium in fast breeder reactors. Third stage: thorium, of which India has large deposits.",
+   "use": "Energy security, self-reliance in technology, nuclear power.",
+   "line": "The programme was built around what India has much of, which is thorium.",
+   "src": "Reference entry on the programme",
+   "link": {
+    "t": "India's three-stage nuclear power programme",
+    "u": "https://en.wikipedia.org/wiki/India%27s_three-stage_nuclear_power_programme"
+   },
+   "checked": "2026-12-25",
+   "gs": [
+    "GS3"
+   ]
+  },
+  {
+   "id": "china-rivers",
+   "type": "report",
+   "title": "India-China data sharing on shared rivers",
+   "meta": "Flood-season data on the Brahmaputra; agreement lapsed in 2023",
+   "topics": [
+    "b18",
+    "a14",
+    "a15"
+   ],
+   "gist": "China used to send water-level data on the Yarlung Tsangpo in the flood season. India told Parliament that this stopped in June 2023. In August 2026 India again asked for data and for a meeting of the expert-level body.",
+   "use": "India-China relations, water security, disaster warning.",
+   "line": "On a shared river, missing data is also a hazard.",
+   "src": "Statements in Parliament as reported",
+   "link": {
+    "t": "Phayul, India seeks river data",
+    "u": "https://phayul.com/india-seeks-river-data-from-china-as-mega-dam-construction-advances-on-tibets-yarlung-river/"
+   },
+   "checked": "2026-12-25",
+   "gs": [
+    "GS2",
+    "GS3"
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Under the UN Charter, the Secretary-General is appointed by",
+   "options": [
+    "the Security Council alone",
+    "the General Assembly on the recommendation of the Security Council",
+    "the five permanent members by consensus",
+    "the International Court of Justice"
+   ],
+   "answer": 1,
+   "why": "Article 97 gives the appointment to the General Assembly on the Council's recommendation. A veto by a permanent member can therefore block a name before it reaches the Assembly.",
+   "ref": "b-u-thant-1961"
+  },
+  {
+   "q": "A country's 'model' bilateral investment treaty is best described as",
+   "options": [
+    "a law that applies to all foreign investors",
+    "a treaty signed with every partner country",
+    "a starting text for talks with other countries",
+    "a list of sectors open to foreign investment"
+   ],
+   "answer": 2,
+   "why": "A model treaty is only a draft position. Each treaty is then negotiated separately, and the final text may differ. A new model does not change treaties already signed.",
+   "ref": "i-bit-2026"
+  },
+  {
+   "q": "In an impulse turbine, the wheel turns mainly because",
+   "options": [
+    "steam expands inside sealed blades",
+    "water fully surrounds the runner under pressure",
+    "wind pressure falls behind the blades",
+    "fast jets of water strike its buckets"
+   ],
+   "answer": 3,
+   "why": "The Pelton wheel is the best-known impulse turbine and suits a high fall of water. In reaction turbines such as Francis and Kaplan the runner works fully inside the water.",
+   "ref": "i-tibet-turbine"
+  }
+ ],
+ "prelims": [
+  {
+   "id": "shanti-basics",
+   "subject": "Science and technology",
+   "format": "Statements with code",
+   "q": "Which of the following statements about the SHANTI Act, 2025 is/are correct?",
+   "ask": "Select the answer using the code given below:",
+   "statements": [
+    "It replaces both the Atomic Energy Act, 1962 and the Civil Liability for Nuclear Damage Act, 2010.",
+    "It allows private companies to carry out enrichment of nuclear fuel.",
+    "It fixes the liability of an operator according to the size of the nuclear installation."
+   ],
+   "options": [
+    "1 only",
+    "1 and 3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": 1,
+   "why": "Statements 1 and 3 are correct. The Act replaces two laws at once: the Atomic Energy Act of 1962, which had kept nuclear power in government hands, and the Civil Liability for Nuclear Damage Act of 2010. It came into force on 24 December 2026 by a gazette notification, although the detailed rules were still awaited. Statement 2 is wrong. The Act does not open every activity. Sensitive work such as enrichment and the management of spent fuel stays under the control of the government. Statement 3 is correct. The old law had one flat limit of 1,500 crore rupees. The new schedule has steps that depend on the size of the installation, from 100 crore rupees up to 3,000 crore rupees for the largest reactors. Above the operator's limit the Union is liable, up to 300 million Special Drawing Rights. Also remember that claims against suppliers are now narrower than under the law of 2010. The national goal is 100 gigawatts of nuclear capacity by 2047.",
+   "sources": [
+    {
+     "t": "Business Standard",
+     "u": "https://www.business-standard.com/industry/news/shanti-act-comes-into-force-private-entry-awaits-notification-of-rules-126122401336_1.html"
+    },
+    {
+     "t": "JSA, note on the Act",
+     "u": "https://www.jsalaw.com/energy-power-hydrocarbon/shanti-act-2025-calibrated-liberalization-in-nuclear-energy-to-secure-innovation-decarbonization-diversification-of-energy-sources/"
+    }
+   ],
+   "issue": "shanti-force",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "judges-cases",
+   "subject": "Polity",
+   "format": "Match the lists",
+   "q": "Match List I with List II and select the answer using the code given below the Lists:",
+   "ask": "",
+   "lists": {
+    "ha": "List I (Case)",
+    "hb": "List II (Result)",
+    "a": [
+     "S.P. Gupta, 1981",
+     "Second Judges case, 1993",
+     "Third Judges case, 1998",
+     "NJAC judgment, 2015"
+    ],
+    "b": [
+     "99th Amendment struck down",
+     "Consultation did not mean concurrence, so the executive had the last word",
+     "Primacy to the opinion of the Chief Justice formed with colleagues",
+     "Chief Justice to consult the four seniormost judges for the Supreme Court"
+    ]
+   },
+   "options": [
+    "A-2, B-3, C-4, D-1",
+    "A-3, B-2, C-1, D-4",
+    "A-2, B-4, C-3, D-1",
+    "A-4, B-3, C-2, D-1"
+   ],
+   "answer": 0,
+   "why": "The correct match is A-2, B-3, C-4, D-1. In S.P. Gupta (1981) the Supreme Court held that consultation with the Chief Justice did not mean concurrence, so the executive had the last word. In 1993 a bench of nine judges reversed this in the Second Judges case and gave primacy to the opinion of the Chief Justice formed with senior colleagues. This is the birth of the Collegium. In 1998 the President asked for the Court's opinion under Article 143. The Third Judges case widened the group for Supreme Court appointments to the Chief Justice and the four seniormost judges. In 2015 the Court struck down the 99th Amendment and the National Judicial Appointments Commission Act by four to one, with Justice Chelameswar in dissent, because they harmed judicial independence. The word Collegium is found nowhere in the Constitution. Articles 124 and 217 speak only of consultation. A common trap is to treat the case of 1998 as an ordinary dispute between two parties.",
+   "sources": [
+    {
+     "t": "Three Judges Cases",
+     "u": "https://en.wikipedia.org/wiki/Three_Judges_Cases"
+    },
+    {
+     "t": "Manorama Yearbook on the three cases",
+     "u": "https://www.manoramayearbook.in/current-affairs/india/2023/01/17/first-judges-case-second-judges-case-third-judges-case.html"
+    }
+   ],
+   "issue": "collegium-reasons",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "uthant-charter",
+   "subject": "International relations",
+   "format": "Direct",
+   "q": "Who among the following first served as acting Secretary-General of the United Nations after a serving Secretary-General died in office?",
+   "options": [
+    "Trygve Lie",
+    "Kurt Waldheim",
+    "Boutros Boutros-Ghali",
+    "U Thant"
+   ],
+   "answer": 3,
+   "why": "U Thant of Burma, now Myanmar, is the correct answer. Dag Hammarskjöld of Sweden died in a plane crash in September 1961 while trying to end the fighting in the Congo. The Charter has no rule on such a vacancy. The Soviet Union even proposed that three persons should share the post. In the end the Security Council recommended U Thant, and on 3 November 1961 the General Assembly appointed him to act for the rest of the term. He received a full appointment in November 1962 and stayed until the end of 1971. Trygve Lie of Norway was the first Secretary-General and resigned. Kurt Waldheim of Austria followed U Thant. Boutros Boutros-Ghali of Egypt served one term in the 1990s. The question is topical because the Council failed to agree on a successor to António Guterres in 2026. Catherine Pollard of Guyana will act as caretaker for January and February 2027. Under Article 97 the General Assembly appoints on the recommendation of the Security Council.",
+   "sources": [
+    {
+     "t": "1961 selection",
+     "u": "https://en.wikipedia.org/wiki/1961_United_Nations_Secretary-General_selection"
+    },
+    {
+     "t": "UN regional information centre on the caretaker",
+     "u": "https://unric.org/en/catherine-pollard-un-caretaker-secretary-general/"
+    }
+   ],
+   "issue": "",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "olive-ridley-id",
+   "subject": "Environment",
+   "format": "Identify",
+   "q": "Consider the following clues about an animal found in India:",
+   "ask": "Which one of the following animals fits all the clues?",
+   "statements": [
+    "Thousands of females come ashore together to nest on a few beaches.",
+    "The best-known nesting sites in India are in Odisha.",
+    "Its shell is heart-shaped and olive green."
+   ],
+   "options": [
+    "Olive ridley turtle",
+    "Leatherback turtle",
+    "Gharial",
+    "Dugong"
+   ],
+   "answer": 0,
+   "why": "The olive ridley turtle is the correct answer. It is among the smallest and most numerous sea turtles and is named after its olive, heart-shaped shell. Its mass nesting is called arribada, a Spanish word for arrival. In India the great nesting beaches are Gahirmatha, Rushikulya and the mouth of the Devi river in Odisha. The leatherback is the largest sea turtle and has no hard shell. In India it nests mainly in the Andaman and Nicobar Islands. The gharial is a river crocodile with a long, thin snout and lives in rivers such as the Chambal. The dugong is a mammal that feeds on sea grass in the Gulf of Mannar, Palk Bay, the Gulf of Kutch and the Andamans. In December 2026 researchers reported that a female tagged at Gahirmatha had returned after a year and about 7,000 kilometres, having reached the waters of Sri Lanka. The main threats are fishing nets, lights on the beach, erosion and the taking of eggs.",
+   "sources": [
+    {
+     "t": "Olive ridley sea turtle",
+     "u": "https://en.wikipedia.org/wiki/Olive_ridley_sea_turtle"
+    },
+    {
+     "t": "The Indian Express, 24 December 2026",
+     "u": ""
+    }
+   ],
+   "issue": "",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "poona-pact",
+   "subject": "History",
+   "format": "Conclusion",
+   "q": "Which one of the following conclusions based on the above statements is correct?",
+   "premises": [
+    "The Communal Award of 1932 offered separate electorates and 71 provincial seats to the Depressed Classes.",
+    "The Poona Pact replaced separate electorates with 148 reserved seats in a general electorate.",
+    "Articles 330 and 332 reserve seats for the Scheduled Castes and Scheduled Tribes, and all voters of the constituency take part."
+   ],
+   "options": [
+    "The Poona Pact gave the Depressed Classes fewer reserved seats than the Award of 1932.",
+    "The Poona Pact accepted separate electorates in the provinces.",
+    "The Constitution continued reserved seats but not separate electorates for the Scheduled Castes.",
+    "Reservation of seats in legislatures for the Scheduled Castes is a permanent feature of the Constitution."
+   ],
+   "answer": 2,
+   "why": "Option (c) follows from the statements. The Communal Award of August 1932 offered the Depressed Classes separate electorates and 71 seats in the provincial legislatures. Gandhi began a fast in Yeravda jail against it. The Poona Pact of 24 September 1932 gave up separate electorates and raised the reserved seats to 148 in a general electorate. Option (a) is therefore the opposite of the truth, and option (b) reverses the main point of the Pact. Articles 330 and 332 of the Constitution carried forward the idea of reserved seats filled by all voters of a constituency. Option (d) is wrong because Article 334 sets a time limit, which has been extended by amendments. The 104th Amendment extended it for the Scheduled Castes and Tribes until January 2030 and ended the nomination of Anglo-Indian members. The topic is in the news because the delimitation law of 2026 will fix these seats on the Census of 2011. Critics want the coming census to be used instead.",
+   "sources": [
+    {
+     "t": "Poona Pact",
+     "u": "https://en.wikipedia.org/wiki/Poona_Pact"
+    },
+    {
+     "t": "The Constitution of India",
+     "u": "https://legislative.gov.in/constitution-of-india/"
+    }
+   ],
+   "issue": "",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "rivers-table",
+   "subject": "Geography",
+   "format": "Table",
+   "q": "With reference to rivers that rise in or flow through Tibet, consider the following details:",
+   "ask": "In how many of the above rows are the given details correctly matched?",
+   "table": {
+    "head": [
+     "Sl. No.",
+     "River in Tibet",
+     "Name or route downstream",
+     "Joins or reaches"
+    ],
+    "rows": [
+     [
+      "1.",
+      "Yarlung Tsangpo",
+      "Called the Siang in Arunachal Pradesh",
+      "Forms the Brahmaputra"
+     ],
+     [
+      "2.",
+      "Sutlej",
+      "Enters India at Shipki La in Himachal Pradesh",
+      "Part of the Indus system"
+     ],
+     [
+      "3.",
+      "Salween",
+      "Enters India through Sikkim",
+      "Joins the Ganga"
+     ]
+    ]
+   },
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": 1,
+   "why": "Two rows are correct. The Yarlung Tsangpo flows east across southern Tibet, turns sharply around Namcha Barwa and enters Arunachal Pradesh, where it is called the Siang. After the Dibang and the Lohit join it, the river is known as the Brahmaputra, and in Bangladesh as the Jamuna. The first row is right. The Sutlej rises near Rakas Lake in Tibet and enters India through the pass of Shipki La in Himachal Pradesh, so the second row is also right. The third row is wrong. The Salween is known as the Nu in China. It flows through Yunnan and Myanmar and reaches the Andaman Sea near Mawlamyine. It does not enter India or join the Ganga. Its tributary, the Yuqu, is where China has installed a very large impulse turbine. Remember also that the Indus rises in Tibet near Mount Kailash and enters Ladakh. India and China have no treaty on sharing water, and flood data on the Brahmaputra stopped in 2023.",
+   "sources": [
+    {
+     "t": "Medog Hydropower Station",
+     "u": "https://en.wikipedia.org/wiki/Medog_Hydropower_Station"
+    },
+    {
+     "t": "Salween River",
+     "u": "https://en.wikipedia.org/wiki/Salween_River"
+    },
+    {
+     "t": "Sutlej",
+     "u": "https://en.wikipedia.org/wiki/Sutlej"
+    }
+   ],
+   "issue": "tibet-turbine",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "conflict-panel",
+   "subject": "Public administration",
+   "format": "Administrative situation",
+   "q": "X and Y sit on a committee that selects start-ups for public loans. X says, \"Every real expert in this field has some link with the companies, so links should not be discussed.\" Y says, \"Links are unavoidable, but they must be declared, and a member should leave the room when a linked company is considered.\" Which one of the following statements is correct?",
+   "options": [
+    "Only X's view agrees with the principle of objectivity.",
+    "Both views meet the standard of accountability equally well.",
+    "Y's view manages a conflict of interest without losing expert knowledge.",
+    "Neither view is practical, so only persons without knowledge of the field should be chosen."
+   ],
+   "answer": 2,
+   "why": "Option (c) is correct. A conflict of interest exists when a private interest could influence a public decision. It is not corruption by itself. It becomes harmful when it is hidden or used. Y accepts that experts have links and offers the normal remedy: disclosure and withdrawal from the particular case, which is called recusal. This keeps knowledge in the room and protects trust. X's view treats an unavoidable fact as a reason for silence, which fails the tests of openness and accountability. Option (d) gives up competence, which would waste public money in another way. The Second Administrative Reforms Commission and the British principles of public life both ask office holders to declare private interests. The question is topical. In 2026 Parliament was told that some members of an expert panel for a research fund had financial links to selected companies, and officials called such conflicts unavoidable. In an answer, name the interest, the decision, the person who must be told, and the record that has to be kept.",
+   "sources": [
+    {
+     "t": "The Seven Principles of Public Life",
+     "u": "https://www.gov.uk/government/publications/the-7-principles-of-public-life"
+    },
+    {
+     "t": "The Hindu, 25 December 2026",
+     "u": ""
+    }
+   ],
+   "issue": "",
+   "date": "2026-12-25"
+  }
+ ],
+ "mains": [
+  {
+   "id": "collegium-15",
+   "paper": "GS2",
+   "topic": "Judiciary",
+   "marks": 15,
+   "words": 250,
+   "q": "(a) Trace how the Collegium system came into being and explain the criticism of its working. (b) How can the appointment of judges be made more transparent without harming judicial independence?",
+   "case": null,
+   "parts": [
+    {
+     "h": "(a) Origin and criticism",
+     "points": [
+      {
+       "b": "Text of the Constitution",
+       "t": "Articles 124 and 217 speak of consultation with judges. They do not mention a Collegium."
+      },
+      {
+       "b": "First Judges case, 1981",
+       "t": "S.P. Gupta gave the last word to the executive, since consultation did not mean consent."
+      },
+      {
+       "b": "Second Judges case, 1993",
+       "t": "Nine judges gave primacy to the Chief Justice's opinion, formed with senior colleagues."
+      },
+      {
+       "b": "Third Judges case, 1998",
+       "t": "An opinion under Article 143 widened the group to the Chief Justice and four seniormost judges."
+      },
+      {
+       "b": "NJAC struck down, 2015",
+       "t": "The 99th Amendment fell by four judges to one because it was seen as a threat to independence."
+      },
+      {
+       "b": "Silence on reasons",
+       "t": "The elevation of Justice A.K. Mishra in December 2026 passed over 24 seniors, and no explanation of the supersession was reported."
+      },
+      {
+       "b": "Voice from within",
+       "t": "Justice Girish Kathpalia spoke of opacity in his farewell and said he was never told why he was passed over."
+      },
+      {
+       "b": "Weak diversity",
+       "t": "Seven High Courts were reported to have no judge in the Supreme Court, and women are very few."
+      },
+      {
+       "b": "Government's delay",
+       "t": "The executive can keep names pending without giving reasons, which is also opaque."
+      }
+     ]
+    },
+    {
+     "h": "(b) Openness with independence",
+     "points": [
+      {
+       "b": "Published criteria",
+       "t": "Learning, integrity, output and temperament should be listed in advance and applied to all."
+      },
+      {
+       "b": "Reasons for selection",
+       "t": "A short public note can explain why a name was chosen, especially when seniors are passed over."
+      },
+      {
+       "b": "Private reasons for rejection",
+       "t": "A judge who is not chosen can be told in confidence, so that dignity is protected."
+      },
+      {
+       "b": "Sealed record",
+       "t": "Full minutes can be kept and opened after a fixed number of years for study."
+      },
+      {
+       "b": "Time limit for the Centre",
+       "t": "Objections should be written and given within a set period, after which a repeated name must be cleared."
+      },
+      {
+       "b": "Permanent secretariat",
+       "t": "Trained staff can collect judgments, feedback and data on each candidate."
+      },
+      {
+       "b": "Wider search",
+       "t": "Courts can invite names from the Bar, women and under-represented regions."
+      },
+      {
+       "b": "Lesson from Britain",
+       "t": "Its Judicial Appointments Commission advertises posts and publishes the qualities it seeks."
+      },
+      {
+       "b": "Role of Parliament",
+       "t": "A new law could be framed with judges in a majority, which would meet the objection of 2015."
+      }
+     ]
+    }
+   ],
+   "approach": [
+    "Give the four cases in order for part (a).",
+    "Keep criticism fair: name the judiciary and the executive.",
+    "In part (b) balance each step of openness with a safeguard.",
+    "Use the December 2026 events as a current example.",
+    "Conclude with reasons as a support for independence."
+   ],
+   "intro": "The Collegium grew out of judgments that wanted to protect judges from political control. Its weakness today is not independence but silence.",
+   "close": "Reasons do not weaken an independent judge. Open criteria, protected dignity and time limits for both sides would make the system easier to trust and harder to attack.",
+   "sources": [
+    {
+     "t": "Three Judges Cases",
+     "u": "https://en.wikipedia.org/wiki/Three_Judges_Cases"
+    },
+    {
+     "t": "ThePrint on the December 2026 appointment",
+     "u": "https://theprint.in/judiciary/justice-mishra-leapfrogs-24-judges-to-supreme-court-revives-debate-over-seniority-collegium-opacity/3133354/"
+    },
+    {
+     "t": "The Hindu, 25 December 2026",
+     "u": ""
+    }
+   ],
+   "issue": "collegium-reasons",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "nuclear-15",
+   "paper": "GS3",
+   "topic": "Energy and technology",
+   "marks": 15,
+   "words": 250,
+   "q": "(a) Why does India want to expand nuclear power, and what does the SHANTI Act, 2025 change? (b) What safeguards are needed when private companies enter this sector?",
+   "case": null,
+   "parts": [
+    {
+     "h": "(a) Need and change",
+     "points": [
+      {
+       "b": "Steady clean power",
+       "t": "Reactors supply electricity day and night with very low carbon emissions in operation."
+      },
+      {
+       "b": "Climate goal",
+       "t": "Net zero by 2070 needs a clean partner for solar and wind power."
+      },
+      {
+       "b": "Present gap",
+       "t": "Capacity is about 9 GW, while the goal is 100 GW by 2047."
+      },
+      {
+       "b": "Own resources",
+       "t": "Homi Bhabha's three-stage programme aims to use India's large thorium deposits."
+      },
+      {
+       "b": "One law for two",
+       "t": "The Act replaces the laws of 1962 and 2010 and came into force on 24 December 2026."
+      },
+      {
+       "b": "Private entry",
+       "t": "Companies registered in India can build and run plants once the rules are notified."
+      },
+      {
+       "b": "Graded liability",
+       "t": "The operator's limit now runs from ₹100 crore to ₹3,000 crore according to size, in place of a flat ₹1,500 crore."
+      },
+      {
+       "b": "Supplier claims",
+       "t": "An operator can recover from a supplier only by contract or in case of intended harm."
+      },
+      {
+       "b": "State control",
+       "t": "Enrichment and spent fuel remain with the government for reasons of security."
+      }
+     ]
+    },
+    {
+     "h": "(b) Safeguards",
+     "points": [
+      {
+       "b": "Independent regulator",
+       "t": "The regulator should have its own budget, staff and fixed terms, away from the promoter of nuclear power."
+      },
+      {
+       "b": "Open reports",
+       "t": "Inspection results and incidents should be published in local languages."
+      },
+      {
+       "b": "Regular review of limits",
+       "t": "The draft rules proposed a review of liability limits every five years by experts."
+      },
+      {
+       "b": "Quick compensation",
+       "t": "A standing fund and simple claims can prevent the long wait seen after Bhopal."
+      },
+      {
+       "b": "Contracts with suppliers",
+       "t": "Operators should be required to include clear duties for faulty equipment."
+      },
+      {
+       "b": "Siting and consent",
+       "t": "Public hearings must share risk maps, water needs and evacuation plans."
+      },
+      {
+       "b": "Waste plan",
+       "t": "Funds for spent fuel and closure should be deposited from the first year of operation."
+      },
+      {
+       "b": "Emergency drills",
+       "t": "Districts, hospitals and schools near a plant need yearly practice."
+      },
+      {
+       "b": "Cyber and physical security",
+       "t": "Private staff and digital systems need the same strict checks as public ones."
+      }
+     ]
+    }
+   ],
+   "approach": [
+    "Begin with energy need and climate goals.",
+    "State the legal change in exact terms.",
+    "In part (b) match each risk with one safeguard.",
+    "Mention Bhopal and thorium as Indian references.",
+    "Conclude on public trust."
+   ],
+   "intro": "Nuclear power promises steady clean electricity but carries a small chance of very great harm. Opening it to companies makes the quality of regulation decisive.",
+   "close": "Private capital can add speed, but only public trust can give nuclear power a long life. A strong regulator and fair compensation should come before the first private reactor.",
+   "sources": [
+    {
+     "t": "Business Standard",
+     "u": "https://www.business-standard.com/industry/news/shanti-act-comes-into-force-private-entry-awaits-notification-of-rules-126122401336_1.html"
+    },
+    {
+     "t": "JSA, note on the Act",
+     "u": "https://www.jsalaw.com/energy-power-hydrocarbon/shanti-act-2025-calibrated-liberalization-in-nuclear-energy-to-secure-innovation-decarbonization-diversification-of-energy-sources/"
+    },
+    {
+     "t": "The Indian Express, 24 December 2026",
+     "u": ""
+    }
+   ],
+   "issue": "shanti-force",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "poona-10",
+   "paper": "GS1",
+   "topic": "Modern history",
+   "marks": 10,
+   "words": 150,
+   "q": "(a) What were the circumstances and terms of the Poona Pact of 1932? (b) How has it shaped political representation in independent India?",
+   "case": null,
+   "parts": [
+    {
+     "h": "(a) Circumstances and terms",
+     "points": [
+      {
+       "b": "Round Table Conferences",
+       "t": "Ambedkar asked for separate electorates, since the Depressed Classes had little power in a joint one."
+      },
+      {
+       "b": "Communal Award",
+       "t": "In August 1932 Ramsay MacDonald granted separate electorates and 71 provincial seats."
+      },
+      {
+       "b": "Gandhi's fast",
+       "t": "He began a fast in Yeravda jail in September, fearing a permanent split among Hindus."
+      },
+      {
+       "b": "Pressure on Ambedkar",
+       "t": "He had to weigh political rights against the risk of violence if Gandhi died."
+      },
+      {
+       "b": "Seats",
+       "t": "The Pact of 24 September raised the reserved provincial seats to 148."
+      },
+      {
+       "b": "Joint electorate",
+       "t": "All voters would elect the members, with a first round among Depressed Class voters."
+      },
+      {
+       "b": "Wider promise",
+       "t": "It spoke of fair representation in public services and money for education."
+      }
+     ]
+    },
+    {
+     "h": "(b) Later influence",
+     "points": [
+      {
+       "b": "Act of 1935",
+       "t": "The Pact's scheme entered the Government of India Act."
+      },
+      {
+       "b": "Articles 330 and 332",
+       "t": "The Constitution reserves seats for Scheduled Castes and Tribes in proportion to population."
+      },
+      {
+       "b": "Joint voting",
+       "t": "Reserved members are chosen by the whole constituency, which encourages broad appeal."
+      },
+      {
+       "b": "Ambedkar's concern",
+       "t": "Critics say such members depend on other voters and on party leaders."
+      },
+      {
+       "b": "Time limit",
+       "t": "Article 334 has been extended several times, and the present period ends in January 2030."
+      },
+      {
+       "b": "Delimitation of 2026",
+       "t": "Reserved seats will be based on the Census of 2011, although a new census is under way."
+      },
+      {
+       "b": "Beyond seats",
+       "t": "Representation needs voice inside parties, not only numbers in the House."
+      }
+     ]
+    }
+   ],
+   "approach": [
+    "Date the events of 1932 in order.",
+    "Give both leaders a fair reason.",
+    "Link the Pact to Articles 330, 332 and 334.",
+    "Use the 2026 delimitation as the present link.",
+    "Conclude on number and voice."
+   ],
+   "intro": "The Poona Pact settled a hard quarrel between Gandhi and Ambedkar over how the Depressed Classes should be represented. Its compromise still shapes Indian elections.",
+   "close": "The Pact gave numbers within a common electorate. The unfinished task is to turn reserved seats into an independent voice.",
+   "sources": [
+    {
+     "t": "Poona Pact",
+     "u": "https://en.wikipedia.org/wiki/Poona_Pact"
+    },
+    {
+     "t": "The Constitution of India",
+     "u": "https://legislative.gov.in/constitution-of-india/"
+    },
+    {
+     "t": "The Hindu, 25 December 2026",
+     "u": ""
+    }
+   ],
+   "issue": "",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "rape-law-10",
+   "paper": "GS2",
+   "topic": "Vulnerable sections and criminal law",
+   "marks": 10,
+   "words": 150,
+   "q": "(a) What gap has the Bharatiya Nyaya Sanhita left in the law on sexual offences against adults? (b) How can the law protect every victim without weakening the safeguards of women?",
+   "case": null,
+   "parts": [
+    {
+     "h": "(a) The gap",
+     "points": [
+      {
+       "b": "Definition",
+       "t": "Section 63 describes rape as an act by a man against a woman."
+      },
+      {
+       "b": "Section 377 dropped",
+       "t": "The old section covered acts without consent against men even after Navtej Johar (2018)."
+      },
+      {
+       "b": "No replacement",
+       "t": "The Sanhita, in force since July 2024, has no equivalent offence."
+      },
+      {
+       "b": "Committee ignored",
+       "t": "The House panel on Home Affairs advised in 2023 that such a provision be kept."
+      },
+      {
+       "b": "Weak alternatives",
+       "t": "Male victims must rely on sections on hurt or wrongful confinement, which miss the nature of the crime."
+      },
+      {
+       "b": "Transgender persons",
+       "t": "The special Act of 2019 carries a maximum of two years for sexual abuse."
+      },
+      {
+       "b": "Children are covered",
+       "t": "POCSO protects every person below 18, so the gap begins at adulthood."
+      }
+     ]
+    },
+    {
+     "h": "(b) A balanced reform",
+     "points": [
+      {
+       "b": "Two questions",
+       "t": "The law can separate who may be a victim from who may be accused."
+      },
+      {
+       "b": "Any person as victim",
+       "t": "The Verma Committee of 2013 supported this approach."
+      },
+      {
+       "b": "Consent at the centre",
+       "t": "The 172nd Law Commission Report proposed a wider offence of sexual assault in 2000."
+      },
+      {
+       "b": "Keep special safeguards",
+       "t": "Rules on a woman's statement, privacy and support must stay as they are."
+      },
+      {
+       "b": "Guard against misuse",
+       "t": "Counter-cases need early review by a senior officer."
+      },
+      {
+       "b": "Learn from others",
+       "t": "Canada has used sexual assault against any person since 1983."
+      },
+      {
+       "b": "Support services",
+       "t": "Trained police, doctors and helplines must be open to all survivors."
+      }
+     ]
+    }
+   ],
+   "approach": [
+    "State the legal gap with section numbers.",
+    "Be sensitive and factual in language.",
+    "Separate victim from accused in part (b).",
+    "Use one committee, one report and one foreign example.",
+    "Conclude on consent."
+   ],
+   "intro": "On 16 December 2026 the Supreme Court asked the Union to examine why adult male victims of rape have no specific protection in the new criminal code.",
+   "close": "The wrong lies in the absence of consent. A law that protects every person as a victim, and keeps the hard-won safeguards of women, serves both equality and safety.",
+   "sources": [
+    {
+     "t": "LiveLaw",
+     "u": "https://www.livelaw.in/top-stories/how-to-deal-with-sexual-assault-by-man-on-man-supreme-court-asks-centre-on-plea-for-gender-neutral-rape-law-562836"
+    },
+    {
+     "t": "Law Commission, 172nd Report",
+     "u": "https://cdnbbsr.s3waas.gov.in/s3ca0daec69b5adc880fb464895726dbdf/uploads/2022/08/2022082487.pdf"
+    },
+    {
+     "t": "The Hindu, 25 December 2026",
+     "u": ""
+    }
+   ],
+   "issue": "rape-law-neutral",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "research-fund-case-20",
+   "paper": "GS4",
+   "topic": "Case study",
+   "marks": 20,
+   "words": 250,
+   "q": "(a) Identify the ethical issues in the case. (b) Evaluate the options available to Farhan. (c) What should he do now, and how can such funds be protected in future?",
+   "case": "Farhan is a deputy secretary in a public body that gives low-interest loans to technology start-ups. While preparing payment orders he finds that three of the seven experts on the selection panel own shares in companies that they selected. The form for declaring interests was left blank by all three. One of these companies has a promising medical device and employs two hundred engineers, who depend on the next payment. The director, who has been Farhan's guide for years, says that in such a small field everybody knows everybody and that the money must be released before the financial year ends. He adds that a public quarrel would kill the scheme. A rejected applicant has meanwhile asked for the panel's records under the Right to Information Act.",
+   "parts": [
+    {
+     "h": "(a) Ethical issues",
+     "points": [
+      {
+       "b": "Conflict of interest",
+       "t": "An expert who owns shares in an applicant cannot judge the application with a free mind."
+      },
+      {
+       "b": "Public trust",
+       "t": "The loans come from taxpayers, so every choice must be open to explanation."
+      },
+      {
+       "b": "Honesty",
+       "t": "The panel's form asked for links, and three members left it blank."
+      },
+      {
+       "b": "Fairness to applicants",
+       "t": "Start-ups without friends on the panel were treated unequally."
+      },
+      {
+       "b": "Merit",
+       "t": "One linked company has a truly strong product, and suspicion could harm it."
+      },
+      {
+       "b": "Loyalty and truth",
+       "t": "His director, who once guided his career, wants the matter kept quiet."
+      },
+      {
+       "b": "Pressure of time",
+       "t": "The funds must be committed before the financial year ends."
+      },
+      {
+       "b": "Welfare",
+       "t": "Two hundred engineers may lose jobs if payment stops suddenly."
+      },
+      {
+       "b": "Courage",
+       "t": "Farhan fears a poor report and a slow career if he speaks."
+      }
+     ]
+    },
+    {
+     "h": "(b) Options",
+     "points": [
+      {
+       "b": "Stay silent",
+       "t": "This saves time and friendships, but makes him a part of the wrong."
+      },
+      {
+       "b": "Limits of silence",
+       "t": "The facts may come out through an audit or the Right to Information Act, and trust would then be lost."
+      },
+      {
+       "b": "Cancel everything",
+       "t": "This looks firm, but it punishes honest companies and wastes a year."
+      },
+      {
+       "b": "Problem with cancellation",
+       "t": "Without an inquiry it may also be struck down as arbitrary."
+      },
+      {
+       "b": "Leak to the press",
+       "t": "It brings quick attention, but breaks confidentiality before proper channels are tried."
+      },
+      {
+       "b": "Report inside",
+       "t": "A written note to the director with documents is lawful and gives a chance to correct."
+      },
+      {
+       "b": "Go higher if ignored",
+       "t": "The vigilance officer and the ministry are the next proper steps."
+      },
+      {
+       "b": "Targeted pause",
+       "t": "Only the linked cases can be held, while clean cases are paid."
+      },
+      {
+       "b": "Fresh review",
+       "t": "New experts without links can re-examine the disputed files within weeks."
+      }
+     ]
+    },
+    {
+     "h": "(c) Action and reform",
+     "points": [
+      {
+       "b": "Secure the record",
+       "t": "He should preserve the forms, minutes and share details at once."
+      },
+      {
+       "b": "Written report",
+       "t": "He should give his director a factual note without accusing anyone of a crime."
+      },
+      {
+       "b": "Hold and re-examine",
+       "t": "Payment to linked companies should wait for a new panel with a fixed date."
+      },
+      {
+       "b": "Hear the members",
+       "t": "Those who hid links must get a chance to explain before action is taken."
+      },
+      {
+       "b": "Protect workers",
+       "t": "An interim safeguard can cover wages if a delay harms an honest company."
+      },
+      {
+       "b": "Declare every interest",
+       "t": "Links of members and close relatives should be published before each round."
+      },
+      {
+       "b": "Recusal rule",
+       "t": "A linked expert should leave the room and the minutes should say so."
+      },
+      {
+       "b": "Wider pool",
+       "t": "Retired scientists and foreign reviewers can reduce dependence on a small circle."
+      },
+      {
+       "b": "Audit and review",
+       "t": "A sample of awards should be checked each year by an outside body."
+      }
+     ]
+    }
+   ],
+   "approach": [
+    "List the people affected before naming values.",
+    "Do not treat a link as proof of corruption.",
+    "Give at least four options, including a partial pause.",
+    "Choose a lawful step first and escalate if ignored.",
+    "End with changes that make disclosure normal."
+   ],
+   "intro": "A small circle of experts is useful for choosing new technology, but the same closeness can hide private interest. Farhan has to protect public money without harming honest innovators.",
+   "close": "Expert knowledge and clean process can live together. Disclosure, recusal and an open record would let Farhan save both the fund and the good companies in it.",
+   "sources": [
+    {
+     "t": "The Seven Principles of Public Life",
+     "u": "https://www.gov.uk/government/publications/the-7-principles-of-public-life"
+    },
+    {
+     "t": "Second ARC, Ethics in Governance",
+     "u": "https://darpg.gov.in/arc-reports"
+    },
+    {
+     "t": "The Hindu, 25 December 2026",
+     "u": ""
+    }
+   ],
+   "issue": "",
+   "date": "2026-12-25"
+  }
+ ],
+ "live": {
+  "case": {
+   "id": "live-third-judges",
+   "kind": "case",
+   "title": "In re Special Reference No. 1 of 1998",
+   "meta": "Supreme Court of India, nine judges, 28 October 1998. Known as the Third Judges case",
+   "gs": [
+    "GS2"
+   ],
+   "issue": "collegium-reasons",
+   "why": "The debate of December 2026 on reasons and seniority goes back to this opinion, which gave the Collegium its present form.",
+   "background": "After the Second Judges case of 1993 it was unclear how widely the Chief Justice had to consult before recommending a name. In July 1998 President K.R. Narayanan referred nine questions to the Court under Article 143 of the Constitution.",
+   "pointsTitle": "What the Court said",
+   "points": [
+    "The opinion of the Chief Justice of India must be a collective one, formed with senior colleagues.",
+    "For the Supreme Court the Chief Justice must consult the four seniormost judges, and not only two.",
+    "For the High Courts the Chief Justice consults the two seniormost judges of the Supreme Court.",
+    "A recommendation made without this consultation does not bind the government.",
+    "The Court upheld the main idea of the judgment of 1993, that judges have primacy in appointments."
+   ],
+   "value": "Use it for judicial appointments, independence of the judiciary, separation of powers and the advisory jurisdiction of the Court.",
+   "limit": "It is an opinion on a reference. It created a method but no duty to publish reasons, and the criticism of 2026 begins at this point.",
+   "line": "The Collegium has five members because of an answer given to a President in 1998.",
+   "sources": [
+    {
+     "t": "Three Judges Cases",
+     "u": "https://en.wikipedia.org/wiki/Three_Judges_Cases"
+    },
+    {
+     "t": "ThePrint on nine-judge benches",
+     "u": "https://theprint.in/judiciary/before-sabarimala-there-were-only-15-nine-judge-bench-rulings-here-are-5-landmark-cases/350016"
+    },
+    {
+     "t": "Manorama Yearbook",
+     "u": "https://www.manoramayearbook.in/current-affairs/india/2023/01/17/first-judges-case-second-judges-case-third-judges-case.html"
+    },
+    {
+     "t": "LawBhoomi, case summary",
+     "u": "https://lawbhoomi.com/third-judges-case-in-re-presidential-reference/"
+    }
+   ],
+   "verified": "Date, bench size, size of the Collegium and the use of Article 143 were compared across these reports. The opinion itself was not read in full.",
+   "date": "2026-12-25"
+  },
+  "committee": {
+   "id": "live-lc-172",
+   "kind": "committee",
+   "title": "Law Commission of India, 172nd Report",
+   "meta": "Review of Rape Laws. Chair: Justice B.P. Jeevan Reddy. Submitted on 25 March 2000",
+   "gs": [
+    "GS2",
+    "GS1"
+   ],
+   "issue": "rape-law-neutral",
+   "why": "The Supreme Court asked in December 2026 why the new criminal code does not protect male victims. This report had proposed a wider law twenty-six years ago.",
+   "background": "The organisation Sakshi asked the Supreme Court in 1997 to widen the meaning of rape. The Court passed the matter to the Law Commission, which consulted women's groups and wrote this report.",
+   "pointsTitle": "What the Commission recommended",
+   "points": [
+    "Replace the offence of rape with a wider offence of sexual assault that includes all forms of penetration.",
+    "Make the offence neutral as to gender.",
+    "Add a new offence of unlawful sexual contact.",
+    "Delete Section 377 of the Indian Penal Code, since the wider offence would cover acts without consent.",
+    "Remove the rule of evidence that allowed the accused to attack the general moral character of the victim.",
+    "Raise the punishment for insulting the modesty of a woman."
+   ],
+   "value": "Useful for criminal law reform, women and child safety, equal protection and the role of the Law Commission.",
+   "limit": "The report is advisory. It kept the exception for a husband, which many now criticise, and women's groups remain divided over neutrality as to the accused.",
+   "line": "A law on sexual violence should ask one question first: was there consent?",
+   "sources": [
+    {
+     "t": "Full text of the 172nd Report",
+     "u": "https://cdnbbsr.s3waas.gov.in/s3ca0daec69b5adc880fb464895726dbdf/uploads/2022/08/2022082487.pdf"
+    },
+    {
+     "t": "PIB release of 4 January 2002",
+     "u": "https://archive.pib.gov.in/release02/lyr2002/rjan2002/04012002/r040120023.html"
+    },
+    {
+     "t": "Text by chapters, Advocate Khoj",
+     "u": "https://www.advocatekhoj.com/library/lawreports/reviewofrapelaws/6.php"
+    }
+   ],
+   "verified": "The recommendations, chair and date were read in the official text of the report and compared with a government release.",
+   "date": "2026-12-25"
+  }
+ }
+}

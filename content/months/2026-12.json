@@ -782,6 +782,347 @@
      "u": ""
     }
    ]
+  },
+  {
+   "id": "online-safety-paper",
+   "date": "2026-12-24",
+   "subject": "Governance",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "title": "Does India need a law on online safety? The ministry asks the public",
+   "text": "The IT ministry opened a consultation on harms such as deepfakes, digital arrest scams, abuse of children and false accounts. It asks whether a special law and a separate regulator are needed. Comments are open until 31 January 2027.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "Report on the consultation",
+     "u": "https://www.nationpress.com/business/centre-mulls-online-safety-law-to-curb-deepfakes"
+    },
+    {
+     "t": "The Hindu, 25 December 2026",
+     "u": ""
+    }
+   ]
+  },
+  {
+   "id": "ai-law-paper",
+   "date": "2026-12-24",
+   "subject": "Science and technology",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Twenty-six questions on artificial intelligence",
+   "text": "A second paper asks how AI should be regulated, who answers when a software agent acts for a person, and whether the most capable models need safety tests before release. It also covers use in jobs, health, finance and public services. The last date is 31 January 2027.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "eGov Magazine",
+     "u": "https://egov.eletsonline.com/2026/12/meity-ai-framework-consultation-paper/"
+    },
+    {
+     "t": "The Hindu, 25 December 2026",
+     "u": ""
+    }
+   ]
+  },
+  {
+   "id": "gst-bills-ls",
+   "date": "2026-12-24",
+   "subject": "Economy",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Lok Sabha passes the three GST Bills",
+   "text": "The Bills end the power of arrest under GST law, raise the threshold for prosecution to ₹5 crore and stop notices for sums below ₹10,000. The Finance Minister said that officers had already been told not to make arrests, and that small pending disputes would be closed. The Bills were brought as Money Bills.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "PRS, CGST (Amendment) Bill, 2026",
+     "u": "https://prsindia.org/billtrack/the-central-goods-and-services-tax-amendment-bill-2026"
+    },
+    {
+     "t": "The Hindu, 25 December 2026",
+     "u": ""
+    }
+   ]
+  },
+  {
+   "id": "un-caretaker-approved",
+   "date": "2026-12-23",
+   "subject": "International relations",
+   "gs": [
+    "GS2"
+   ],
+   "title": "First woman to take charge of the United Nations",
+   "text": "The General Assembly approved Catherine Pollard of Guyana as caretaker Secretary-General for January and February 2027. The Security Council had failed to agree on a successor to António Guterres. She cannot be a candidate for the permanent post.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "UN Regional Information Centre",
+     "u": "https://unric.org/en/catherine-pollard-un-caretaker-secretary-general/"
+    },
+    {
+     "t": "The Hindu, 25 December 2026",
+     "u": ""
+    }
+   ]
+  },
+  {
+   "id": "reserved-seats-2011",
+   "date": "2026-12-25",
+   "subject": "Polity",
+   "gs": [
+    "GS2"
+   ],
+   "title": "Reserved seats on old numbers",
+   "text": "Seats for Scheduled Castes and Tribes will be fixed on the Census of 2011 in the coming delimitation, although the Census of 2027 is under way. In 2011 the two groups were 16.6% and 8.6% of the people. A critic in The Hindu argues that growth since then will not be counted until after 2051.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Hindu, 25 December 2026",
+     "u": ""
+    }
+   ]
+  },
+  {
+   "id": "net-fdi-oct",
+   "date": "2026-12-24",
+   "subject": "Economy",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Net foreign direct investment rises to $9.6 billion",
+   "text": "The RBI's December bulletin puts net inflows for April to October 2026 at $9.6 billion, against $6 billion in the same months of last year. Higher gross inflows and less money taken out explain the rise. Singapore, Mauritius, Japan and the United States gave about 70% of equity inflows.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Hindu, 25 December 2026",
+     "u": ""
+    }
+   ]
+  },
+  {
+   "id": "rdi-second-list",
+   "date": "2026-12-24",
+   "subject": "Science and technology",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Twenty-three projects under the research fund",
+   "text": "The Centre committed ₹1,214 crore to a second group of projects, including rare-earth magnets, quantum technology and AI for software. The money comes from the ₹1 lakh crore Research, Development and Innovation Fund as long loans at low interest. Links between some experts and chosen companies have raised questions.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Hindu, 25 December 2026",
+     "u": ""
+    }
+   ]
+  },
+  {
+   "id": "caqm-dust",
+   "date": "2026-12-22",
+   "subject": "Environment",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Stricter dust rules for building sites around Delhi",
+   "text": "From 1 February 2027 sites in the National Capital Region must use stronger screens, covered transport and wheel washing. New towers above 20 floors must adopt cleaner building methods. The air quality commission found that the present rules were poorly followed.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Indian Express, 24 December 2026",
+     "u": ""
+    }
+   ]
+  },
+  {
+   "id": "cofiring-extended",
+   "date": "2026-12-22",
+   "subject": "Environment",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Two more power plants must burn crop waste with coal",
+   "text": "From 1 April 2027 the plants at Goindwal in Punjab and Suratgarh in Rajasthan must mix biomass with coal. The rule covered 11 plants within 300 km of Delhi until now. It aims to give farmers a buyer for paddy straw.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Indian Express, 24 December 2026",
+     "u": ""
+    }
+   ]
+  },
+  {
+   "id": "olive-ridley-trip",
+   "date": "2026-12-23",
+   "subject": "Environment",
+   "gs": [
+    "GS3"
+   ],
+   "title": "A turtle returns to Odisha after 7,000 km",
+   "text": "A female olive ridley tagged at Gahirmatha in December 2025 has come back after a journey to the waters of Sri Lanka. Satellite tags show scientists where the turtles feed and which routes they use. Odisha has some of the largest mass nesting beaches in the world.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "Olive ridley sea turtle",
+     "u": "https://en.wikipedia.org/wiki/Olive_ridley_sea_turtle"
+    },
+    {
+     "t": "The Indian Express, 24 December 2026",
+     "u": ""
+    }
+   ]
+  },
+  {
+   "id": "sebi-fpi-adf",
+   "date": "2026-12-22",
+   "subject": "Economy",
+   "gs": [
+    "GS3"
+   ],
+   "title": "SEBI drops extra disclosure for foreign portfolio investors",
+   "text": "The special framework of 2023 asked large foreign funds for the names of all those behind them. SEBI will now ask listed companies and their promoters for the information instead. Rules on beneficial owners remain.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Pioneer",
+     "u": "https://dailypioneer.com/business/sebi-scraps-additional-disclosure-framework-fpi"
+    },
+    {
+     "t": "The Indian Express, 24 December 2026",
+     "u": ""
+    }
+   ]
+  },
+  {
+   "id": "eklavya-vacancy",
+   "date": "2026-12-24",
+   "subject": "Society",
+   "gs": [
+    "GS2"
+   ],
+   "title": "Over 7,000 teaching posts empty in Eklavya schools",
+   "text": "The government told the Lok Sabha that more than 7,000 posts are vacant in these residential schools for tribal children. Over a quarter of the 728 approved schools have yet to open.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Hindu, 25 December 2026",
+     "u": ""
+    }
+   ]
+  },
+  {
+   "id": "banking-bill-panel",
+   "date": "2026-12-23",
+   "subject": "Economy",
+   "gs": [
+    "GS3",
+    "GS2"
+   ],
+   "title": "Banking governance Bill goes to a House committee",
+   "text": "The Banking Corporate Governance Reforms Bill, 2026 would raise the limit on foreign investment in banks. After protests by the Opposition the government agreed to send it to a Standing Committee.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Indian Express, 24 December 2026",
+     "u": ""
+    }
+   ]
+  },
+  {
+   "id": "us-china-truce",
+   "date": "2026-12-24",
+   "subject": "International relations",
+   "gs": [
+    "GS2"
+   ],
+   "title": "US and China extend their trade truce",
+   "text": "The two countries will keep their pause on new trade measures until 10 July 2027. China has at the same time built wide controls on exports of rare earths, magnets and some robots. For India this is a reason to widen its sources of critical goods.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Hindu, 25 December 2026",
+     "u": ""
+    }
+   ]
+  },
+  {
+   "id": "bangladesh-j10",
+   "date": "2026-12-24",
+   "subject": "International relations",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "title": "Bangladesh buys Chinese fighter aircraft",
+   "text": "Dhaka signed a deal for J-10CE multi-role fighters, reported at 20 aircraft. Pakistan flies the same type. The purchase shows China's growing defence role in India's neighbourhood.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Hindu, 25 December 2026",
+     "u": ""
+    }
+   ]
+  },
+  {
+   "id": "lakshadweep-cargo",
+   "date": "2026-12-24",
+   "subject": "Governance",
+   "gs": [
+    "GS2"
+   ],
+   "title": "Lakshadweep protests over cargo rules",
+   "text": "New controls on building material have led to protests on the islands. Residents say that boats have become unprofitable and food is short. The administration denies a shortage and says that approved goods are moving. The islands depend on the mainland for nearly all supplies.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Hindu, 25 December 2026",
+     "u": ""
+    },
+    {
+     "t": "The Indian Express, 24 December 2026",
+     "u": ""
+    }
+   ]
+  },
+  {
+   "id": "dredging-status",
+   "date": "2026-12-25",
+   "subject": "Economy",
+   "gs": [
+    "GS3"
+   ],
+   "title": "NITI Aayog wants infrastructure status for dredging",
+   "text": "The status would give firms cheaper and longer loans. India may need about 3,200 million cubic metres of dredging between 2025-26 and 2034-35. More than 90% of the deepening work of the past decade went to foreign companies through their Indian units.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Hindu, 25 December 2026",
+     "u": ""
+    }
+   ]
+  },
+  {
+   "id": "karnataka-symbols",
+   "date": "2026-12-21",
+   "subject": "Polity",
+   "gs": [
+    "GS2"
+   ],
+   "title": "Karnataka gives its flag, emblem and song a legal status",
+   "text": "Both Houses passed the State Symbols (Prevention of Improper Use) Bill. The State flag must be smaller and lower than the national flag. The Bill needs the Governor's assent. The Constitution and the Flag Code are silent on State flags.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "ANI",
+     "u": "https://www.aninews.in/news/national/general-news/karnataka-state-symbols-bill-passed-unanimously-cm-dk-shivakumar-releases-new-kannada-flag20261221161820/"
+    },
+    {
+     "t": "The Indian Express, 24 December 2026",
+     "u": ""
+    }
+   ]
   }
  ]
 }

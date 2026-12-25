@@ -1,0 +1,214 @@
+{
+ "id": "pa-introduction",
+ "opt": "public-administration",
+ "topic": "pa1l1",
+ "topics": [
+  "pa1l1",
+  "pa1l2",
+  "pa1l3"
+ ],
+ "gs": "Paper I",
+ "subject": "Introduction",
+ "title": "Public Administration: meaning, Wilson's vision and the growth of the discipline",
+ "summary": "What public administration is, how Woodrow Wilson imagined its study, and how the discipline reached its present form.",
+ "intro": "Public administration is as old as the State and as a subject of study hardly older than a century. This chapter explains what the words mean, reads Wilson's essay of 1887 closely, and follows the discipline through its certainties and its crises.",
+ "concepts": [
+  {
+   "h": "Meaning, scope and significance",
+   "q": "Is public administration a set of managerial techniques or the whole work of government? Discuss.",
+   "paras": [
+    "**An activity and a subject.** The words public administration are used in two senses, and much confusion comes from mixing them. In the first sense they mean an **activity**, the daily work by which a government carries out its purposes. In the second they mean a **field of study**, which observes this activity and tries to improve it. The first is as old as the granaries of ancient kingdoms and the revenue rolls of the Mughals. The second was born towards the end of the nineteenth century, when the tasks of the State had grown beyond what a minister and his clerks could manage by habit. A postman bringing a pension is public administration in the first sense. A scholar who asks why the pension comes late in one district and on time in the next is practising it in the second.",
+    "**Definitions and what they hide.** **Woodrow Wilson** wrote in 1887 that public administration is \"detailed and systematic execution of public law\". The definition is clear and legal. It starts when the law is ready and does not ask who made it. **L.D. White**, who wrote the first textbook in **1926**, gave the managerial version. Public administration is \"the management of men and materials in the accomplishment of the purposes of the state\". The accent has moved from law to resources. Later writers such as **Dwight Waldo**, **Paul Appleby** and **Felix Nigro** added what both had left out: that administrators help to make policy, work in groups that include private bodies, and are part of the political process. Each definition is therefore a small theory. Whoever chooses one has already decided how much of politics to let in.",
+    "**The integral and the managerial view.** Two answers have been given to the question of who belongs to administration. On the **integral view** everyone does who works for the purpose of an office, from the secretary to the sweeper, because the hospital fails without either. On the **managerial view** only those belong who plan, organise and direct the work of others. The difference is not a quarrel over words. The first view leads to the study of whole services and of their subject matter, health, irrigation or police. The second leads to a general science of management which claims to be valid in a prison and a university alike. A reasonable student will use both. The nurse and the medical superintendent are part of one administration. But the skills of the one cannot be derived from those of the other.",
+    "**POSDCORB and its critics.** The managerial view received its best-known formula from **Luther Gulick** in the **Papers on the Science of Administration (1937)**, which he edited with **Lyndall Urwick**. He took the first letters of what a chief executive does: **planning, organising, staffing, directing, coordinating, reporting and budgeting**. The word POSDCORB can be remembered for a lifetime, and this is its strength. Its weakness is that it speaks of tools and is silent on the material. One may plan, staff and budget a vaccination campaign perfectly and choose the wrong vaccine. The **subject matter view** therefore holds that each service has a body of knowledge of its own. The formula says nothing either about policy, about the citizen, or about relations between human beings at work. It describes the desk of the chief executive as seen from the chair.",
+    "**Public and private: how different?** Management experts such as Urwick and the French engineer **Henri Fayol** believed that the principles of administration are the same everywhere. Others saw a gulf. The political scientist **Wallace Sayre** remarked in the 1950s that public and private management are \"fundamentally alike in all unimportant respects\". **Graham Allison** made a question of the sentence in a paper of 1980 and concluded that the differences matter more than the similarities. The public manager often has a short tenure, no single measure of success comparable with profit, and a power divided by the constitution among several institutions. **Appleby** put it in three words in 1945: \"government is different\". Yet there is a warning on the other side. When **George Boyne** examined 34 empirical studies in 2002, only three of thirteen supposed differences were supported by a majority of them. Public offices were more bureaucratic, and their managers less materialistic and less attached to the organisation. The line exists, but it runs in fewer places than was believed.",
+    "**The publicness of the public.** In India one can see the difference at any counter. A private bank may refuse a customer who brings no profit. The government has to open an account for him, and must treat him under **Article 14** like everyone else. The company keeps its reasons to itself. The department must give them under the **Right to Information Act** and may be asked for them in Parliament, in audit and in court. Such duties slow it down, and much that is called red tape is the price of equality and accountability. At the same time the border is becoming porous. Toll roads are run by companies, and municipal corporations raise bonds in the market. What makes an activity public today is less the ownership of the building than the question of whose power is used and who has to answer for it.",
+    "**Significance: a civilisation that works.** The importance of the subject is seen best when administration is absent. After a cyclone nobody asks about theories, but whether the shelter was open. For the general election of **2024** the Election Commission set up **10,52,664 polling stations**, and about one and a half crore polling and security personnel were planned for. A democracy of this size would remain an idea without those who carry the machines up a mountain path. Administration also carries social change. It turns the promise of a school or a reserved post into a building and a name on a list. And it is a steadying force when governments change. Ministers come and go, but the treasury opens on the first of the month.",
+    "**Too much State or too little?** The complaint that India suffers from a bloated bureaucracy is common. The economist **Karthik Muralidharan** turned it round in **Accelerating India's Development (2024)**. India has about **16 public employees per thousand people**, the United States 77, Brazil 111 and Norway 159. In China, by his figures, more than 65 per cent of government employees work for local governments, in India about a tenth. The State is therefore thin where the citizen meets it and thick at the top. It is a State with many rules and few hands. For the student this is the best introduction to the scope of the subject. How many people should do what, at which level, under whose control and for whose benefit? None of these questions is merely technical, and none can be answered without technique."
+   ],
+   "src": "L.D. White, 1926 (quotation checked in Wikiquote); Wilson, 1887 (original text); Allison and Boyne on public and private management; Election Commission data through PIB; reviews of Karthik Muralidharan, 2024; Open Library for titles and dates"
+  },
+  {
+   "h": "Wilson's vision of public administration",
+   "q": "\"Wilson separated administration from politics in order to serve democracy, and not to escape from it.\" Examine.",
+   "paras": [
+    "**The occasion.** On 2 July **1881** President **James Garfield** was shot by a man who had been refused an office. He died in September. For half a century public posts in the United States had been distributed as the spoils of electoral victory, and now the system had a victim whom everybody knew. In January **1883** Congress passed the **Pendleton Act**, which introduced competitive examinations for a part of the federal posts. Four years later a young teacher of thirty, later President of Princeton, of the United States and of a disappointed world, published an essay in the **Political Science Quarterly**. **Woodrow Wilson's** The Study of Administration is only some twenty-five pages long. It grew out of the reform movement and wanted to go beyond it. Civil service reform, he wrote, is \"but a moral preparation for what is to follow\".",
+    "**Why a study is needed.** Political writers since Plato, said Wilson, had asked who should make the law and what it should contain. Nobody had asked how it should be carried out \"with enlightenment, with equity, with speed, and without friction\". This had been excusable while government was simple. It was so no longer. Railways, trusts, cities and schools demanded a State that could act. His most famous sentence draws the conclusion: \"It is getting to be harder to run a constitution than to frame one.\" The purpose of the new study would be to discover, first, what government can properly and successfully do, and secondly, how it can do these proper things with the utmost possible efficiency and at the least possible cost of money or energy. The two halves of the sentence contain the whole later discipline, public policy in the first and management in the second.",
+    "**The separation.** In order to make room for a science Wilson had to draw a border. \"The field of administration is a field of business\", he wrote. It is removed from the hurry and strife of politics. And further: \"Administrative questions are not political questions.\" Politics sets the tasks for administration, but should not be suffered to manipulate its offices. One should note against what this was directed. The enemy was the party boss who gave the post office to his cousin. It was not the minister who decides on policy. **Frank Goodnow** made the distinction more systematic in **Politics and Administration (1900)**. Politics has to do with the expression of the will of the State, administration with its execution. He knew that the two functions could not be neatly assigned to two sets of officials. His readers forgot it sooner than he did.",
+    "**Learning from the monarchist.** A science of administration existed, but in Prussia and in France, and was therefore suspicious to Americans. Wilson answered with a picture. If I see a murderous fellow sharpening a knife cleverly, he says, I can borrow his way of sharpening the knife without borrowing his probable intention to commit murder with it. In the same way he could learn the business methods of a convinced monarchist \"without changing one of my republican spots\". Behind the wit stands a theory. Methods can be separated from ends and be moved from one country to another. Every programme of technical assistance has rested on this belief since then. It has been contested just as often. In the 1960s **Fred Riggs** showed that an institution which is transplanted into another society may keep its name and change its function. The knife, it seems, remembers something of the hand.",
+    "**Responsibility needs power.** The essay is also a contribution to democratic theory, and this part is less often read. How can officials be strong and yet obedient? The usual answer was to divide power into small portions. Wilson thought this wrong. Where many share a duty, everyone can hide behind the next. \"Large powers and unhampered discretion seem to me the indispensable conditions of responsibility.\" If one person decides, one person can be praised or blamed. Public opinion should be the **authoritative critic** in this, and not meddle with every detail. The ideal is a civil service \"cultured and self-sufficient enough to act with sense and vigor\", and so closely connected with popular thought, through elections and constant public counsel, that arbitrariness and class spirit are out of the question. For a country in which files travel through ten hands this passage is still fresh.",
+    "**Was he the father?** Textbooks begin with Wilson. Historians are more cautious. **Paul Van Riper** showed that the essay was hardly cited for decades and that nothing in the early growth of the field depends on it. It became famous after it had been reprinted in 1941. **Richard Stillman** noted in 1973 how ambiguous it is. In one paragraph administration stands outside politics, in another it is joined to it by a hundred threads, and Wilson himself did not seem sure where to draw the line. The young discipline needed an ancestor, and chose a President. This does not make the essay less important. It means that its influence began when readers needed it, and that they found in it what they were looking for.",
+    "**The critics of the dichotomy.** After the Second World War officials who had themselves served in Washington returned to the universities, and declared that the border did not exist. **Appleby** argued in **Policy and Administration (1949)** that administrators make rules for the future, choose between interests and advise on laws, and that all of this is policy. Every note on a file that lists three options has already dropped a fourth. Others have defended a moderate version. A citizen does not want civil servants without convictions, and still expects that they serve the next government as loyally as the last. What survives of Wilson is not a separation of functions. It is a **rule of conduct**: neutrality towards parties, and the refusal to let parties decide on appointments and contracts.",
+    "**Wilson in India.** In India the relation has its own history. **Sardar Patel** defended the All India Services in October 1949 as a condition of a united country, and wished for officers who could speak their mind. The Constitution protects them in **Article 311**, and yet a transfer order can do what dismissal cannot. In **T.S.R. Subramanian v. Union of India (2013)** the Supreme Court asked for fixed tenures, civil services boards and the recording of oral orders. This is exactly Wilson's concern, the offices are to be protected from manipulation, while the tasks remain with politics. The opposite danger exists too. An administration may use the word neutrality in order to escape from elected leaders. Wilson would have agreed with neither. He asked for a service that is efficient because it is trusted, and trusted because it can be criticised."
+   ],
+   "src": "Woodrow Wilson, \"The Study of Administration\", 1887, read in the original print; Van Riper, 1983 and 1987; Stillman, 1973; Goodnow, 1900; United States National Archives on the Pendleton Act"
+  },
+  {
+   "h": "Evolution of the discipline and its present status",
+   "q": "Trace the evolution of public administration as a discipline. Has it overcome its crisis of identity?",
+   "paras": [
+    "**A map with moving borders.** **Nicholas Henry** ordered the history of the discipline in a much-used article of **1975** as a series of **paradigms**. He used two terms which he owed to **Robert Golembiewski**. **Locus** is the institutional place of the field, the where. **Focus** is its special subject, the what. A discipline is secure when it has both. Public administration, according to this account, usually had one and lost the other. When it knew that its home was the government bureaucracy, it did not know what was special about its knowledge. When it had found principles of organisation, these turned out to be valid for factories as well. The scheme is a simplification, as Henry's periods overlap and are drawn from America alone. But it explains well why the subject has so often asked who it is.",
+    "**The two confident periods.** From about **1900 to 1926** the field stood under the sign of the **dichotomy**. Goodnow's book opened the period and White's textbook closed it. The place was clear, the executive branch, and politics should stay outside. The second period, from **1927 to 1937**, was that of the **principles**. **W.F. Willoughby** put the word into the title of his **Principles of Public Administration (1927)**. Unity of command, span of control and hierarchy were regarded as laws that can be discovered like those of physics and applied everywhere. Administrators were in demand, industry admired them, and governments asked for their advice. The Papers of Gulick and Urwick in **1937** mark the summit. A year later doubts began. Seldom has a science enjoyed such certainty, and for such a short time.",
+    "**The attack of the 1940s.** **Chester Barnard** showed in **The Functions of the Executive (1938)** that authority depends on being accepted. **Herbert Simon** followed in **1946** with an article on **The Proverbs of Administration**. The principles, he said, come in contradictory pairs, like proverbs. One tells us to look before we leap and another that he who hesitates is lost. A narrow span of control demands many levels, and good communication demands few. Which principle holds in this case? In **Administrative Behavior (1947)** he proposed to begin again with facts, decisions and the methods of science. In the same year **Robert Dahl** named three obstacles to such a science: values cannot be excluded, human behaviour is not as rational as organisation charts assume, and principles taken from one national setting cannot claim to be universal. The house of principles did not survive the decade.",
+    "**Between two neighbours.** What now? One group returned to **political science**, from which the field had come, and in the 1950s and 1960s administration became there a rather neglected branch among others. Another turned to **administrative science**, that is to organisation theory, psychology and quantitative methods taught in schools of business. The first had a locus without a focus, the second a focus without a locus. **Dwight Waldo** had meanwhile, in **The Administrative State (1948)**, asked a more disturbing question. Was efficiency really a neutral goal? Efficient for what? One can run a prison camp with efficiency. He showed that the supposedly value-free science contained a whole political philosophy. In the 1960s he spoke of a **crisis of identity**, and advised colleagues to act as if they were a profession, as medicine does, without waiting for a single theory.",
+    "**New beginnings.** From about 1970 the discipline gained confidence and its own schools. The conference of **Minnowbrook** in 1968 gave it a conscience. **Vincent Ostrom** offered an economic foundation in **The Intellectual Crisis in American Public Administration (1973)**. In the 1980s and 1990s **New Public Management** took over methods from business, and schools of public management competed with those of administration. In answer **Gary Wamsley** and colleagues called in **Refounding Public Administration (1990)** for respect towards the career service as a guardian of the public interest. **Janet and Robert Denhardt** published **The New Public Service** in 2000: government should serve citizens and not steer customers. **Stephen Osborne** spoke in 2006 of a **New Public Governance** of networks. The titles repeat the word new so often that one suspects a field afraid of being old.",
+    "**The Indian branch.** In India the subject grew after Independence with the tasks of the State. The department at **Nagpur University** was set up in 1949 for local self-government and soon renamed, and regards itself as the first full department of the subject in the country, with **M.P. Sharma** as its first professor. **Paul Appleby** came at the invitation of the government and submitted a survey in **1953**. On his recommendation the **Indian Institute of Public Administration** was founded on 29 March **1954** under Prime Minister **Nehru**. The subject has struggled since then with imported textbooks. Reports of the two Administrative Reforms Commissions are probably the richest Indian literature on it, written largely outside the universities.",
+    "**Where the discipline stands.** Three features mark the present. First, it studies **governance**, that is, the cooperation of departments, companies, voluntary bodies and citizens, and no longer the department alone. Second, it has become **comparative and global**, as the third Minnowbrook conference of 2008 showed, at which about two hundred scholars and practitioners from thirteen countries discussed above all globalisation. Third, it is becoming **digital and empirical**. **Patrick Dunleavy** and colleagues declared in 2006 that New Public Management was dead and digital-era governance had begun. Experiments, administrative data and algorithms enter the field. Economists now test in villages which form of inspection reduces absence. They seldom know that they are answering a question which White had asked.",
+    "**Crisis or character?** Has the crisis of identity been overcome? If a discipline needs one accepted theory, no. Public administration borrows from law, political science, economics, sociology and psychology, and pays back little. But medicine borrows as well. What unites it is an object and a purpose, to understand how public power is turned into public action, and to make this better. Waldo's comparison may still be the wisest answer. A subject with such an object will never come to rest, since the State itself does not. The student should therefore learn the paradigms not as a succession of errors. Each was the answer of a generation to a trouble of its own: patronage, waste, injustice, cost, distrust. India has all five at the same time, which makes it a hard country to administer and an excellent one in which to study administration."
+   ],
+   "src": "Nicholas Henry, \"Paradigms of Public Administration\", 1975 (summaries); Crossref and Open Library for articles and books; Indian Institute of Public Administration; Nagpur University; Maxwell School, Syracuse; Dunleavy and others, 2006"
+  }
+ ],
+ "sections": [
+  {
+   "h": "The paradigms in outline (after Nicholas Henry)",
+   "paras": [],
+   "table": {
+    "head": [
+     "Period",
+     "Leading idea",
+     "Names"
+    ],
+    "rows": [
+     [
+      "1900-1926",
+      "Politics and administration are separate",
+      "Goodnow, White"
+     ],
+     [
+      "1927-1937",
+      "Principles of administration",
+      "Willoughby, Gulick, Urwick"
+     ],
+     [
+      "1938-1947",
+      "The challenge",
+      "Barnard, Simon, Dahl, Waldo"
+     ],
+     [
+      "1950-1970",
+      "Back to political science",
+      "Locus without focus"
+     ],
+     [
+      "1956-1970",
+      "Administrative science",
+      "Focus without locus"
+     ],
+     [
+      "Since 1970",
+      "Public administration as public administration",
+      "Own schools, public affairs"
+     ]
+    ]
+   }
+  }
+ ],
+ "traps": [
+  "Wilson did not say that administrators should have no connection with politics. He wanted offices protected from parties, and public opinion as an authoritative critic.",
+  "White's book of 1926 is the first textbook. Wilson's text of 1887 is an essay.",
+  "POSDCORB comes from Gulick, not from Fayol.",
+  "Goodnow himself knew that the two functions cannot be assigned strictly to two groups of officials.",
+  "Henry's paradigms describe the American discipline and overlap in time."
+ ],
+ "q": {
+  "text": "\"Public administration has always been in search of its identity.\" Discuss.",
+  "marks": 20,
+  "frame": [
+   "Introduction: locus and focus.",
+   "Dichotomy and principles.",
+   "Simon, Dahl and Waldo.",
+   "New movements since 1968.",
+   "The Indian situation.",
+   "Conclusion: unity by object and purpose."
+  ]
+ },
+ "sources": [
+  {
+   "t": "Woodrow Wilson: The Study of Administration (1887)",
+   "u": "https://teachingamericanhistory.org/document/the-study-of-administration/"
+  },
+  {
+   "t": "Woodrow Wilson's essay in the original print",
+   "u": "https://faculty.fiu.edu/~revellk/pad3003/Wilson.pdf"
+  },
+  {
+   "t": "United States National Archives: the Pendleton Act, 1883",
+   "u": "https://www.archives.gov/milestone-documents/pendleton-act"
+  },
+  {
+   "t": "Indian Institute of Public Administration: seven decades",
+   "u": "https://www.iipa.org.in/GyanKOSH/posts/iipa-seven-decades-of-inspiring-excellence"
+  },
+  {
+   "t": "PIB: data of the general election of 2024",
+   "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2088064&reg=48&lang=2"
+  }
+ ],
+ "updated": "2026-12-25",
+ "qa": [
+  {
+   "q": "\"It is getting to be harder to run a constitution than to frame one.\" In the light of this statement, examine the relevance of Wilson's vision for Indian administration.",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "**Woodrow Wilson** wrote this sentence in **1887**, four years after the Pendleton Act had begun to replace spoils by merit. He meant that the tasks of the State had outgrown the art of governing by habit, and that a study was needed of what government can properly do, and how it can do it with the utmost efficiency and the least cost. The Indian Republic, which framed its Constitution in under three years and has been working at its execution ever since, is perhaps the best commentary on his sentence.",
+    "His first idea was the **separation** of administration from politics. \"Administrative questions are not political questions.\" The aim was to protect offices from parties. **Frank Goodnow** systematised it in 1900 as the expression and the execution of the will of the State. India adopted the principle in **Article 311** and in independent Public Service Commissions. In **T.S.R. Subramanian (2013)** the Supreme Court had to ask again for fixed tenures, civil services boards and written instructions, which shows how unfinished the task is.",
+    "His second idea was **comparison**. One may learn from a monarchist how to run a bureau without becoming one. India has borrowed freely, from the collector to the citizens' charter. **Fred Riggs** warned, however, that transplanted institutions keep their name and change their function. A charter which is unknown to the clerk at the counter is an example.",
+    "His third idea, less often quoted, concerns **responsibility**. \"Large powers and unhampered discretion seem to me the indispensable conditions of responsibility.\" Files that pass through many hands divide the blame until nothing is left of it. Delegation, together with a public opinion that acts as authoritative critic, is a programme which the Right to Information Act has only half fulfilled.",
+    "Critics have corrected the picture. **Paul Appleby** showed in 1949 that administrators make policy whenever they draft rules and choose options. **Dwight Waldo** denied that efficiency is a neutral value. **Paul Van Riper** pointed out that the essay was hardly read for decades. In a country with great inequality an administration that asked only for speed and cost would fail the Preamble.",
+    "Wilson's border between politics and administration cannot be drawn on a map. As a **rule of conduct** it remains indispensable: loyalty to the elected government, neutrality between parties, and offices that are not for sale. Seventy-five years of the Constitution confirm his sentence. The text was the easier part."
+   ],
+   "plus": [
+    {
+     "b": "Case",
+     "t": "T.S.R. Subramanian v. Union of India (2013): fixed tenure, civil services boards and recording of oral instructions."
+    },
+    {
+     "b": "Scholar",
+     "t": "Richard Stillman (1973) found Wilson undecided on where the line between politics and administration runs."
+    },
+    {
+     "b": "Data",
+     "t": "India has about 16 public employees per thousand people, the United States 77 and Norway 159 (Muralidharan, 2024)."
+    },
+    {
+     "b": "Example",
+     "t": "The general election of 2024 with 10,52,664 polling stations shows the execution of a constitution on the largest scale."
+    }
+   ]
+  },
+  {
+   "q": "\"The history of public administration as a discipline is a history of crises of identity.\" Discuss with reference to locus and focus.",
+   "marks": 20,
+   "words": 400,
+   "paras": [
+    "A discipline is secure when it knows both its place and its subject. **Nicholas Henry** used in 1975 the terms **locus**, the where, and **focus**, the what, to show that public administration rarely had both at once. The history of the discipline can indeed be told as a search for its identity. The question is whether this search is a weakness, or belongs to a subject whose object, the State, never stands still.",
+    "In the first period, about 1900 to 1926, the **dichotomy** gave a clear place. **Frank Goodnow** distinguished the expression of the will of the State from its execution, and **L.D. White's** textbook of 1926 treated administration as the management of men and materials. In the second, from 1927 to 1937, **W.F. Willoughby, Luther Gulick** and **Lyndall Urwick** found a focus in **principles** such as unity of command and span of control. As these were valid everywhere, the special place was lost at the moment when the subject felt most scientific.",
+    "The crisis broke out in the 1940s. **Herbert Simon** called the principles proverbs, which come in contradictory pairs, and wished to found the science upon decisions and facts. **Robert Dahl** objected that values, human behaviour and national setting stand in the way of a universal science. **Dwight Waldo** showed in **The Administrative State (1948)** that efficiency itself is a political value. After that the field was torn between political science, which offered a locus without a focus, and administrative science, which offered a focus without a locus.",
+    "Since 1968 each new school has been an offer of identity. **New Public Administration** offered social equity, **Vincent Ostrom** in 1973 public choice, **New Public Management** results and markets, **Gary Wamsley** in 1990 the dignity of the career service, **Janet and Robert Denhardt** in 2000 service to citizens. The offers contradict each other, and so the crisis seems to have become permanent. Critics conclude that the field consists of borrowed theories.",
+    "Another reading is possible. Medicine too borrows from chemistry, biology and psychology, and nobody doubts that it exists, since it has a purpose. **Waldo** advised colleagues in this spirit to act as a profession without waiting for a single theory. The object of the field, turning public power into public action, is not covered by any neighbour. Governance by networks, regulation and digital services have made it larger and not superfluous.",
+    "In India the question has a special form. The department at **Nagpur** dates from 1949 and the **Indian Institute of Public Administration** from 1954, after **Paul Appleby's** survey. Theory was imported, while the richest knowledge lies in the reports of the Administrative Reforms Commissions and in the memory of officers. Identity would here mean to study the panchayat, the thana and the ration shop with as much care as the American city.",
+    "The discipline has therefore passed through crises, and has been fed by them. Each paradigm answered a trouble of its time: patronage, waste, injustice, cost, distrust. A subject that had overcome its crisis for ever would probably have lost contact with the State. What it needs is no final identity but a firm **purpose**, the public interest, and honesty about the methods it borrows."
+   ],
+   "plus": [
+    {
+     "b": "Conference",
+     "t": "Minnowbrook III (2008): about 200 participants from thirteen countries, with globalisation as the main theme."
+    },
+    {
+     "b": "Scholar",
+     "t": "Patrick Dunleavy and colleagues (2006) declared New Public Management dead and digital-era governance its successor."
+    },
+    {
+     "b": "Evidence",
+     "t": "George Boyne (2002) examined 34 studies: only three of thirteen supposed differences between public and private management had majority support."
+    },
+    {
+     "b": "Indian source",
+     "t": "Second Administrative Reforms Commission (2005 to 2009), with a report on citizen centric administration."
+    }
+   ]
+  }
+ ]
+}

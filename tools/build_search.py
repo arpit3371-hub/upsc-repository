@@ -40,7 +40,7 @@ if _bad: raise SystemExit('Exam-preparation links found, replace them with offic
 R = []  # type, title, group, link, jump, gist, text
 add = lambda t, title, sub, link, jump, gist, text: R.append([t, title, sub, link, jump, cut(gist), text])
 for e in J('static/index.json'):
-    n = J(f"static/{e['id']}.json"); lab = (e.get('opt') or '').upper().replace('SOCIOLOGY', 'Sociology') or e['gs']; lk = 's-' + e['id']; sub = f"{lab} note: {n['title']}"
+    n = J(f"static/{e['id']}.json"); lab = (e.get('opt') or '').upper().replace('SOCIOLOGY', 'Sociology').replace('PUBLIC-ADMINISTRATION', 'Public Administration') or e['gs']; lk = 's-' + e['id']; sub = f"{lab} note: {n['title']}"
     add('t', n['title'], f"{lab}, {n['subject']}", lk, '', n['intro'], flat([n['summary'], n['intro'], n.get('traps', []), [c['h'] for c in n.get('concepts', [])]]))
     for i, c in enumerate(n.get('concepts', [])): add('c', c['h'], sub, lk, f'cx{i}', c['paras'][0], c['q'] + ' ' + flat(c['paras']))
     for c in n.get('sections', []):

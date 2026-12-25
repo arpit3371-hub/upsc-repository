@@ -2874,5 +2874,49 @@
    "Illiteracy and disparities in education"
   ],
   "qa": 2
+ },
+ {
+  "id": "pa-introduction",
+  "opt": "public-administration",
+  "topic": "pa1l1",
+  "topics": [
+   "pa1l1",
+   "pa1l2",
+   "pa1l3"
+  ],
+  "gs": "Paper I",
+  "subject": "Introduction",
+  "title": "Public Administration: meaning, Wilson's vision and the growth of the discipline",
+  "summary": "What public administration is, how Woodrow Wilson imagined its study, and how the discipline reached its present form.",
+  "concepts": [
+   "Meaning, scope and significance",
+   "Wilson's vision of public administration",
+   "Evolution of the discipline and its present status"
+  ],
+  "qa": 2
+ },
+ {
+  "id": "pa-new-approaches",
+  "opt": "public-administration",
+  "topic": "pa1l4",
+  "topics": [
+   "pa1l4",
+   "pa1l5",
+   "pa1l6",
+   "pa1l7",
+   "pa1l8"
+  ],
+  "gs": "Paper I",
+  "subject": "Introduction",
+  "title": "From New Public Administration to New Public Management",
+  "summary": "New Public Administration, public choice, liberalisation and globalisation, good governance, and New Public Management.",
+  "concepts": [
+   "New Public Administration",
+   "The public choice approach",
+   "Liberalisation, privatisation and globalisation",
+   "Good governance: concept and application",
+   "New Public Management"
+  ],
+  "qa": 2
  }
 ]

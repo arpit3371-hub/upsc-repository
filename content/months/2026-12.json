@@ -20,6 +20,10 @@
      "t": "The Statesman",
      "u": "https://www.thestatesman.com/india/india-joins-multinational-unesco-inscription-on-henna-taking-total-number-of-indias-inscribed-intangible-cultural-heritage-elements-to-17-1503670618.html"
     }
+   ],
+   "pre": [
+    "UNESCO's 2003 Convention protects intangible cultural heritage. India ratified it in 2005.",
+    "The Sangeet Natak Akademi is the nodal office for these nominations."
    ]
   },
   {
@@ -42,6 +46,10 @@
      "t": "Ministry of Foreign Affairs, Japan",
      "u": "https://www.mofa.go.jp/fp/is_sc/pagewe_000001_00002.html"
     }
+   ],
+   "pre": [
+    "The Quad has four members: India, the United States, Japan and Australia.",
+    "It is a consultative group. It has no treaty and no permanent secretariat."
    ]
   },
   {
@@ -64,7 +72,150 @@
      "t": "Verdictum",
      "u": "https://www.verdictum.in/supreme-court/javed-rehman-shaikh-v-the-state-of-maharashtra-2026-insc-1328-conviction-dna-evidence-1627357"
     }
-   ]
+   ],
+   "background": "The case began with the rape and murder of an eight-year-old girl. On 8 December 2026 Justices Aravind Kumar and Vipul M. Pancholi set aside the conviction, because the DNA report was not supported by other reliable proof. The ruling follows Manoj v. State of Madhya Pradesh (2022) and Kattavellai v. State of Tamil Nadu (2025), which laid down rules for handling samples.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Protects the innocent",
+       "t": "A person cannot be sent to prison for life on a laboratory paper alone when the rest of the case is weak."
+      },
+      {
+       "b": "Clear legal place",
+       "t": "DNA is expert opinion. The judge must still test it like any other evidence."
+      },
+      {
+       "b": "Fair trial",
+       "t": "The ruling gives meaning to Article 21, since a fair procedure includes a fair test of science."
+      },
+      {
+       "b": "Better policing",
+       "t": "Investigators must now build a complete case with witnesses, places, time and recovery."
+      },
+      {
+       "b": "Care of samples",
+       "t": "Courts will ask who held the sample, for how long and in what condition."
+      },
+      {
+       "b": "Uniform practice",
+       "t": "Kattavellai (2025) asked for common rules on collection and custody across the States."
+      },
+      {
+       "b": "Right to question experts",
+       "t": "The accused can challenge the method, the match and the report."
+      },
+      {
+       "b": "Discovery rule",
+       "t": "The Court also held that pointing out a place already searched by the police is not a new discovery under Section 27 of the Evidence Act."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Pain of victims",
+       "t": "An acquittal after years leaves the child's family without an answer about who did it."
+      },
+      {
+       "b": "Risk of weak use",
+       "t": "Trial courts may now doubt even sound DNA reports in sexual offences, where eyewitnesses are rare."
+      },
+      {
+       "b": "Few laboratories",
+       "t": "Forensic laboratories have long queues and vacant posts, so samples wait and may decay."
+      },
+      {
+       "b": "Untrained first responders",
+       "t": "The local police station often reaches the spot first and may spoil the scene."
+      },
+      {
+       "b": "Uneven quality",
+       "t": "Not every laboratory follows the same accreditation and quality checks."
+      },
+      {
+       "b": "Poor defence",
+       "t": "A poor accused can rarely pay for an independent expert."
+      },
+      {
+       "b": "Complex language",
+       "t": "Match probability is difficult for judges and lawyers who have no training in statistics."
+      },
+      {
+       "b": "Privacy gap",
+       "t": "The DNA Technology Bill of 2019 was withdrawn in July 2023. The government said that a law of 2022 on identification covers most of it, and critics miss its safeguards."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "One sample form",
+       "t": "Every State should use the Kattavellai rules, with seal, time, name and each transfer recorded."
+      },
+      {
+       "b": "Time limit",
+       "t": "Samples should reach the laboratory quickly, and delay should be explained in writing."
+      },
+      {
+       "b": "Mobile forensic units",
+       "t": "Section 176(3) of the BNSS asks for a forensic visit in offences with seven years or more. Districts need vans and staff for it."
+      },
+      {
+       "b": "Fill posts",
+       "t": "States should recruit scientists and set a target time for each report."
+      },
+      {
+       "b": "Accreditation",
+       "t": "Laboratories should be tested by an outside body, and error rates should be published."
+      },
+      {
+       "b": "Expert aid",
+       "t": "Legal aid authorities should pay for a defence expert in serious cases."
+      },
+      {
+       "b": "Training",
+       "t": "Judicial academies should teach how to read DNA reports and their limits."
+      },
+      {
+       "b": "Law on data",
+       "t": "A new law should decide who may be sampled, how long data stay and when they are erased."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Rahul v. State of Delhi (2022)",
+      "t": "The Supreme Court doubted DNA proof because samples had stayed in police custody for about two months before they were sent."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "Germany",
+      "t": "Police searched for years for an unknown woman linked to many crimes. In 2009 they found that the cotton swabs had been contaminated by a factory worker. The DNA was real and the conclusion was false."
+     },
+     {
+      "b": "United States",
+      "t": "The Innocence Project records 375 people cleared by DNA between 1989 and 2020. The same science can free the innocent."
+     }
+    ]
+   },
+   "pre": [
+    "DNA carries genetic instructions and is found mainly in the cell nucleus. Mitochondrial DNA comes from the mother.",
+    "Section 176(3) of the BNSS deals with forensic visits to the crime scene in offences punishable with seven years or more.",
+    "Section 27 of the Evidence Act on discovery is now part of Section 23 of the Bharatiya Sakshya Adhiniyam, 2023.",
+    "The Central Forensic Science Laboratories work under the Directorate of Forensic Science Services, Ministry of Home Affairs."
+   ],
+   "mq": {
+    "text": "\"DNA can support a case but cannot replace it.\" Discuss with reference to recent Supreme Court rulings.",
+    "gs": "GS2",
+    "marks": 10
+   }
   },
   {
    "id": "sagarmala-2",
@@ -78,6 +229,10 @@
    "from": "Official or news source",
    "src": [
     {
+     "t": "PIB, 9 December 2026",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347580"
+    },
+    {
      "t": "Business Standard",
      "u": "https://www.business-standard.com/amp/industry/news/cabinet-approves-sagarmala-2-0-with-8-872-crore-outlay-for-10-years-126120901069_1.html"
     },
@@ -85,7 +240,146 @@
      "t": "Summary of PIB releases, 10 December",
      "u": "https://www.legacyias.com/pib-summaries-10-december-2026/"
     }
-   ]
+   ],
+   "background": "The Cabinet approved the scheme on 9 December 2026 for ten years with ₹8,872.85 crore of central money. It has five parts: port-led development, islands, coastal communities and shipping, modern ports, and port connectivity. States will sign agreements on reforms, and projects will compete for funds. An earlier official note of April 2026 had spoken of a much larger plan, so the approved figure should be quoted.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "More capacity",
+       "t": "The scheme aims to add about 160 million tonnes a year at ports."
+      },
+      {
+       "b": "Lower cost",
+       "t": "Better road and rail links reduce waiting and make exports cheaper."
+      },
+      {
+       "b": "Islands",
+       "t": "Eighteen projects are planned in Andaman and Nicobar and Lakshadweep, with full funding possible."
+      },
+      {
+       "b": "Clean transport",
+       "t": "Ships use less fuel for each tonne than trucks."
+      },
+      {
+       "b": "Fishers",
+       "t": "New harbours are expected to help 35,000 to 50,000 fishers."
+      },
+      {
+       "b": "Reform for money",
+       "t": "Funds are linked to changes that States promise in writing."
+      },
+      {
+       "b": "Industry near ports",
+       "t": "Five clusters can reduce the distance between factory and ship."
+      },
+      {
+       "b": "Knowledge",
+       "t": "A Maritime Research Institute is planned at Lothal in Gujarat, the site of a Harappan dockyard."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Small budget",
+       "t": "₹8,872.85 crore over ten years is modest for a coast of more than 11,000 km."
+      },
+      {
+       "b": "Half the cost",
+       "t": "Poorer States and small ports may not find the other half."
+      },
+      {
+       "b": "Coastal damage",
+       "t": "Dredging and breakwaters can cause erosion on nearby beaches."
+      },
+      {
+       "b": "Fragile islands",
+       "t": "Coral reefs, turtles and small communities can be harmed by large works."
+      },
+      {
+       "b": "Fishers' fear",
+       "t": "Port expansion may close landing places and fishing waters."
+      },
+      {
+       "b": "Empty return trips",
+       "t": "Coastal ships often lack cargo in one direction, which raises the cost."
+      },
+      {
+       "b": "Many offices",
+       "t": "Ports, customs, railways, States and environment bodies must act together."
+      },
+      {
+       "b": "Old projects",
+       "t": "Several works of the first phase are unfinished and should not be forgotten."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Finish first",
+       "t": "Complete delayed road and rail links before starting new ones."
+      },
+      {
+       "b": "Study the whole coast",
+       "t": "Assess erosion and ecology for a stretch and not project by project."
+      },
+      {
+       "b": "Voice for fishers",
+       "t": "Include them in planning and pay for lost working days."
+      },
+      {
+       "b": "Cargo planning",
+       "t": "Give fertiliser, cement and food grain a regular place on coastal ships."
+      },
+      {
+       "b": "Island limits",
+       "t": "Fix the size of works according to water, reef and population."
+      },
+      {
+       "b": "Private money",
+       "t": "Use clear contracts and fair risk sharing to attract investors."
+      },
+      {
+       "b": "Green ports",
+       "t": "Provide shore power, waste collection and electric vehicles."
+      },
+      {
+       "b": "Public results",
+       "t": "Publish yearly data on cost, time and tonnes moved."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Dahej and Hazira, Gujarat",
+      "t": "State-led and private ports drew chemical and gas industries and good roads. They also show the need for strict pollution control."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "Rotterdam, Netherlands",
+      "t": "The port links sea, river, rail and pipeline, and a large share of containers moves inland by barge. Connection matters more than the length of the quay."
+     }
+    ]
+   },
+   "pre": [
+    "Sagarmala was launched in 2015 under the ministry in charge of ports and shipping.",
+    "Major ports are under the Union List. Other ports are in the Concurrent List and are run by States.",
+    "The Major Port Authorities Act was passed in 2021.",
+    "Lothal is on the Bhogava river, near the Gulf of Khambhat."
+   ],
+   "mq": {
+    "text": "Port-led growth can lower costs, but its price is often paid by coastal communities. Discuss with reference to Sagarmala 2.0.",
+    "gs": "GS3",
+    "marks": 15
+   }
   },
   {
    "id": "copra-msp",
@@ -106,6 +400,10 @@
      "t": "DD News",
      "u": "https://ddnews.gov.in/en/cabinet-raises-copra-msp-by-%E2%82%B9401-%E2%82%B9417-per-quintal-for-2027-season/"
     }
+   ],
+   "pre": [
+    "Copra is the dried kernel of the coconut.",
+    "The CACP recommends support prices, and the Cabinet Committee on Economic Affairs approves them."
    ]
   },
   {
@@ -128,6 +426,10 @@
      "t": "The Sentinel, Assam",
      "u": "https://www.sentinelassam.com/more-news/editorial/kaladan-back-in-focus"
     }
+   ],
+   "pre": [
+    "The Kaladan project links Kolkata with Sittwe port, then Paletwa by river and Mizoram by road.",
+    "Sittwe lies in Rakhine State of Myanmar."
    ]
   },
   {
@@ -149,6 +451,10 @@
      "t": "The Wire",
      "u": "https://m.thewire.in/article/diplomacy/india-czech-republic-seek-to-triple-trade-deepen-defence-ties"
     }
+   ],
+   "pre": [
+    "The Czech Republic is a landlocked member of the European Union and NATO.",
+    "Its capital Prague stands on the Vltava river."
    ]
   },
   {
@@ -171,6 +477,10 @@
      "t": "India Legal",
      "u": "https://indialegallive.com/constitutional-law-news/courts-news/human-rights-day-2026-nhrc-chairperson-justice-v-ramasubramanian-calls-for-collective-efforts-to-protect-human-dignity/"
     }
+   ],
+   "pre": [
+    "The Universal Declaration of Human Rights was adopted on 10 December 1948.",
+    "The NHRC is a statutory body under the Protection of Human Rights Act, 1993."
    ]
   },
   {
@@ -193,6 +503,10 @@
      "t": "Business Today",
      "u": "https://www.businesstoday.in/india/story/who-named-cyclone-kaani-the-maldivian-connection-as-130-kmph-winds-threaten-the-islands-572074-2026-12-09"
     }
+   ],
+   "pre": [
+    "The IMD's regional centre in New Delhi names cyclones of the north Indian Ocean from a list given by 13 countries.",
+    "The Coriolis force is too weak near the Equator for most cyclones to form there."
    ]
   },
   {
@@ -215,7 +529,146 @@
      "t": "Deccan Herald",
      "u": "https://www.deccanherald.com/india/pm-modi-says-india-canada-to-deepen-energy-partnership-eyes-greater-nuclear-cooperation-4252319"
     }
-   ]
+   ],
+   "background": "Talks on the agreement began in 2010 and were frozen in 2023 after a serious quarrel over the killing of a Sikh activist. They were revived in 2025-26 and their conclusion was announced in Ottawa on 12 December 2026. The two sides aim at trade of 70 billion Canadian dollars by 2030. The text still needs legal checking, signature and approval.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Repair of ties",
+       "t": "A trade pact gives both governments a reason to keep talking."
+      },
+      {
+       "b": "Uranium",
+       "t": "A supply deal of March 2026 covers nearly 22 million pounds from 2027 to 2035 for Indian reactors."
+      },
+      {
+       "b": "Food security",
+       "t": "Canada is a major source of lentils and yellow peas, which India needs in weak years."
+      },
+      {
+       "b": "Farm inputs",
+       "t": "Potash from Canada supports Indian agriculture, which has very little of its own."
+      },
+      {
+       "b": "Critical minerals",
+       "t": "Canada has minerals needed for batteries, chips and magnets."
+      },
+      {
+       "b": "Jobs",
+       "t": "Textiles, medicines, engineering and services can gain from lower barriers."
+      },
+      {
+       "b": "Wider choice",
+       "t": "Both countries depend heavily on the United States and wish to spread their risk."
+      },
+      {
+       "b": "People",
+       "t": "A large Indian community in Canada supports study, business and investment."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Not yet law",
+       "t": "A concluded negotiation is not an agreement in force. Signature is expected only in 2027."
+      },
+      {
+       "b": "Trust",
+       "t": "The dispute over violent extremism and foreign interference has not ended."
+      },
+      {
+       "b": "Pulse farmers",
+       "t": "Cheap imports in a good year can push prices below the support price."
+      },
+      {
+       "b": "Dairy",
+       "t": "Both sides protect their dairy farmers, so gains here will be limited."
+      },
+      {
+       "b": "Movement of people",
+       "t": "Canada has tightened rules on students and temporary workers."
+      },
+      {
+       "b": "Use of the pact",
+       "t": "Indian exporters often fail to use tariff benefits because of complex papers."
+      },
+      {
+       "b": "Standards",
+       "t": "Food safety, plant health and labour rules can block goods even at zero duty."
+      },
+      {
+       "b": "Politics",
+       "t": "A change of government on either side can slow approval."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Protect farmers",
+       "t": "Use quotas, seasonal duties and a safeguard for pulses."
+      },
+      {
+       "b": "Security channel",
+       "t": "Keep police and intelligence talks regular, so that one event does not stop trade."
+      },
+      {
+       "b": "Simple rules",
+       "t": "One digital certificate of origin should be enough for small exporters."
+      },
+      {
+       "b": "Recognise skills",
+       "t": "Nurses, engineers and accountants need agreed qualifications."
+      },
+      {
+       "b": "Minerals plan",
+       "t": "Link purchase of minerals with processing plants in India."
+      },
+      {
+       "b": "Student safety",
+       "t": "Inform students about fraud, housing and legal rights."
+      },
+      {
+       "b": "Parliament",
+       "t": "Place a clear study of gains and losses before Parliament."
+      },
+      {
+       "b": "Early review",
+       "t": "Check after two years which sectors have used the pact."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "India and the UAE, 2022",
+      "t": "The agreement was completed in less than three months of talks and entered into force in May 2022. It shows that political will can shorten the process."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "Canada and the European Union",
+      "t": "Their agreement of 2016 has applied provisionally since 2017, but some national parliaments have still not approved it. Signature is not the end."
+     }
+    ]
+   },
+   "pre": [
+    "CEPA covers goods, services and investment and is wider than a simple free trade agreement.",
+    "India and Canada signed a civil nuclear agreement in 2010. It came into force in 2013.",
+    "Kanishka, Air India Flight 182, was bombed in June 1985 and 329 people died.",
+    "Saskatchewan is a leading province for pulses, potash and uranium."
+   ],
+   "mq": {
+    "text": "Economic interest can restart a relation but cannot by itself restore trust. Discuss with reference to India and Canada.",
+    "gs": "GS2",
+    "marks": 15
+   }
   },
   {
    "id": "health-review",
@@ -229,6 +682,10 @@
    "from": "Official or news source",
    "src": [
     {
+     "t": "SRS bulletin on maternal mortality, 2022-24",
+     "u": "https://censusindia.gov.in/nada/index.php/catalog/47151/download/51395/SRS_MMR_Bulletin_2022_2024.pdf"
+    },
+    {
      "t": "eHealth Network",
      "u": "https://ehealth.eletsonline.com/2026/12/abdm-year-end-review-2026/"
     },
@@ -236,7 +693,146 @@
      "t": "Kashmir Images, text of the release",
      "u": "https://thekashmirimages.com/2026/12/16/ministry-of-health-and-family-welfare-releases-year-end-review-of-achievements-and-key-initiatives/"
     }
-   ]
+   ],
+   "background": "The Sample Registration System puts the maternal mortality ratio at 87 for 2022-24, against 130 in 2014-16. The estimate has a range of 78 to 95. The ratio was 88 in 2021-23, so progress has slowed. The world goal is below 70 by 2030.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Lives saved",
+       "t": "Fewer women die in pregnancy and childbirth than ten years ago."
+      },
+      {
+       "b": "Birth in hospital",
+       "t": "Most births now take place in health facilities with trained staff."
+      },
+      {
+       "b": "Southern model",
+       "t": "Kerala and Tamil Nadu have ratios near 25, far below the world goal."
+      },
+      {
+       "b": "Free care",
+       "t": "Schemes such as JSSK and PMSMA give free delivery and check-ups."
+      },
+      {
+       "b": "Community workers",
+       "t": "ASHAs bring women to clinics and follow them after birth."
+      },
+      {
+       "b": "Digital records",
+       "t": "Over 98 crore health accounts had been created by 30 November 2026."
+      },
+      {
+       "b": "Wider gain",
+       "t": "A mother's survival improves the health and schooling of her children."
+      },
+      {
+       "b": "Goal within reach",
+       "t": "The national figure is now 17 points above the world goal."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Slow last mile",
+       "t": "The fall from 88 to 87 is within the margin of error."
+      },
+      {
+       "b": "Deep gaps",
+       "t": "Uttar Pradesh stands at 154, Madhya Pradesh at 135 and Odisha at 124."
+      },
+      {
+       "b": "Anaemia",
+       "t": "More than half of women were anaemic in the survey of 2019-21, and this makes bleeding more dangerous."
+      },
+      {
+       "b": "Missing specialists",
+       "t": "Rural community health centres lack many surgeons and gynaecologists."
+      },
+      {
+       "b": "Quality of care",
+       "t": "A hospital birth is not safe if blood, medicine or a doctor is missing."
+      },
+      {
+       "b": "Distance",
+       "t": "Hilly and tribal areas still lack transport at night."
+      },
+      {
+       "b": "Unequal voice",
+       "t": "Early marriage and little say in family decisions delay care."
+      },
+      {
+       "b": "Accounts are not care",
+       "t": "A digital number does not by itself bring a doctor or a medicine."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Focus on weak districts",
+       "t": "Send staff and money to the places with the most deaths."
+      },
+      {
+       "b": "Blood and oxygen",
+       "t": "Each first referral unit needs both at all hours."
+      },
+      {
+       "b": "Midwives",
+       "t": "Train nurse practitioners in midwifery for normal births."
+      },
+      {
+       "b": "Treat anaemia early",
+       "t": "Test girls in school and give iron, food and deworming."
+      },
+      {
+       "b": "Review each death",
+       "t": "Every maternal death should be studied without blame and with action."
+      },
+      {
+       "b": "Transport",
+       "t": "Keep birth waiting homes near hospitals for women from remote areas."
+      },
+      {
+       "b": "Pay ASHAs fairly",
+       "t": "Regular pay and training will keep them at work."
+      },
+      {
+       "b": "Useful data",
+       "t": "Link digital records with reminders for high-risk pregnancies."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Tamil Nadu",
+      "t": "The State keeps its own medicine corporation and staff nurses at primary centres at all hours, and reviews maternal deaths. This helped to bring the ratio to about 25."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "Sri Lanka",
+      "t": "Trained public midwives, free care and a review of each death made its maternal mortality one of the lowest in South Asia, although its income was low."
+     }
+    ]
+   },
+   "pre": [
+    "Maternal mortality ratio is the number of maternal deaths per one lakh live births.",
+    "The Sample Registration System is run by the Registrar General of India under the Home Ministry.",
+    "SDG target 3.1 is a ratio below 70 by 2030.",
+    "JSY gives cash support for hospital births. JSSK removes costs for the family."
+   ],
+   "mq": {
+    "text": "India has reduced maternal deaths, but the last mile is the hardest. Discuss.",
+    "gs": "GS2",
+    "marks": 15
+   }
   },
   {
    "id": "ganga-floodplain",
@@ -257,8 +853,151 @@
     {
      "t": "Down To Earth",
      "u": "https://www.downtoearth.org.in/rivers/supreme-court-bars-construction-across-ganga-floodplains-orders-satellite-surveillance"
+    },
+    {
+     "t": "LiveLaw",
+     "u": "https://www.livelaw.in/top-stories/supreme-court-directs-construction-entire-ganga-floodplain-unauthorised-structures-removed-563072"
     }
-   ]
+   ],
+   "background": "Ashok Kumar Sinha, a resident of Patna, had complained of buildings on the bank of the Ganga. The National Green Tribunal dismissed his plea in 2020. On 16 December 2026 Justices J.B. Pardiwala and K.V. Viswanathan barred construction in the active floodplain and in the 25-year and 100-year flood zones of the river and its tributaries. The case returns in February 2027.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "River needs space",
+       "t": "A floodplain is a part of the river that is dry for most of the year. Building there only moves the flood to someone else."
+      },
+      {
+       "b": "Safety of life",
+       "t": "People will not be settled in places that are sure to be under water one day."
+      },
+      {
+       "b": "Groundwater",
+       "t": "Sandy floodplains store water and feed wells and the river in summer."
+      },
+      {
+       "b": "Clean flow",
+       "t": "Fewer buildings on the bank mean less sewage and waste."
+      },
+      {
+       "b": "Wildlife",
+       "t": "Dolphins, gharials, turtles and birds use sandbars and side channels."
+      },
+      {
+       "b": "Common method",
+       "t": "Demarcation will follow guidelines of the Central Water Commission in 11 governments of the basin."
+      },
+      {
+       "b": "Modern watch",
+       "t": "ISRO centres will help with satellite monitoring, so new buildings can be seen early."
+      },
+      {
+       "b": "Personal duty",
+       "t": "Chief Secretaries must file action reports, which fixes responsibility at the top."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Families already there",
+       "t": "Many poor households live on the bank without papers and may lose their homes."
+      },
+      {
+       "b": "Old towns",
+       "t": "Patna, Varanasi and Kanpur grew along the river. A strict line may cover whole localities."
+      },
+      {
+       "b": "Slow States",
+       "t": "Earlier orders on encroachment were followed late or in part."
+      },
+      {
+       "b": "Changing river",
+       "t": "The Ganga and its tributaries shift course, so a line may soon be outdated."
+      },
+      {
+       "b": "Public works",
+       "t": "Bridges, ghats, sewage plants and pipelines need a clear answer on what is allowed."
+      },
+      {
+       "b": "Local pressure",
+       "t": "Builders and local leaders gain from cheap bank land."
+      },
+      {
+       "b": "Weak data",
+       "t": "Flood maps on a scale useful for one plot are missing in many districts."
+      },
+      {
+       "b": "Embankments",
+       "t": "Walls and roads that cut the floodplain also raise the danger, and a ban on houses does not remove them."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Mark on the ground",
+       "t": "Put visible pillars and publish maps by village and ward."
+      },
+      {
+       "b": "Fair rehabilitation",
+       "t": "Poor families need another site near work and schools before removal."
+      },
+      {
+       "b": "Allow soft uses",
+       "t": "Farming without chemicals, parks and grazing can keep the land open."
+      },
+      {
+       "b": "Zoning law",
+       "t": "More States should pass floodplain zoning laws based on the central model Bill of 1975."
+      },
+      {
+       "b": "Stop approvals",
+       "t": "Registration offices and power companies should refuse new buildings in the zone."
+      },
+      {
+       "b": "Reconnect wetlands",
+       "t": "Old channels and wetlands should be opened to hold flood water."
+      },
+      {
+       "b": "Local guards",
+       "t": "Ganga committees in districts and fishers can report violations."
+      },
+      {
+       "b": "Update maps",
+       "t": "Review flood lines at fixed intervals as rain and river change."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Yamuna in Delhi, 2023",
+      "t": "On 13 July 2023 the river reached a record 208.66 metres at the Old Railway Bridge and entered built-up areas on its old floodplain."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "Netherlands",
+      "t": "Under the Room for the River programme the Dutch moved dykes back, lowered floodplains and created side channels at more than 30 places. They gave land back to the river in place of higher walls."
+     }
+    ]
+   },
+   "pre": [
+    "Namami Gange was approved in 2014-15. The National Mission for Clean Ganga is its main agency.",
+    "The Ganga was declared the national river in 2008, and the Gangetic dolphin became the national aquatic animal soon after.",
+    "The Central Water Commission is an office under the Ministry of Jal Shakti.",
+    "Water is mainly a State subject (Entry 17), while Parliament can regulate inter-State rivers (Entry 56 of the Union List)."
+   ],
+   "mq": {
+    "text": "\"Floods are natural, but flood disasters are built.\" Discuss with reference to floodplain zoning in India.",
+    "gs": "GS3",
+    "marks": 15
+   }
   },
   {
    "id": "special-educators",
@@ -279,6 +1018,10 @@
      "t": "Deccan Chronicle",
      "u": "https://www.deccanchronicle.com/nation/sc-rejects-tet-condition-for-special-educators-2014568"
     }
+   ],
+   "pre": [
+    "The Rehabilitation Council of India is a statutory body under an Act of 1992.",
+    "The Rights of Persons with Disabilities Act, 2016 lists 21 disabilities."
    ]
   },
   {
@@ -300,7 +1043,146 @@
      "t": "ETV Bharat",
      "u": "https://www.etvbharat.com/en/bharat/india-aims-for-global-top-five-chip-design-company-in-10-years-says-vaishnaw-enn26121805943"
     }
-   ]
+   ],
+   "background": "Semicon 2.0 was approved in July 2026 with ₹1,27,500 crore. It has six pillars: design, machines and materials, fabs, packaging, research and talent. The design part opened in December and hopes to support 200 companies. Twelve units had been approved under the first phase. Five of them are producing, but these are packaging and testing plants. The first large wafer fab, at Dholera, is expected in 2028.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "High value",
+       "t": "A large part of the price of a chip lies in its design."
+      },
+      {
+       "b": "Indian strength",
+       "t": "About one-fifth of the world's chip design engineers work in India, mostly for foreign firms."
+      },
+      {
+       "b": "Low capital",
+       "t": "A design company needs far less money, water and power than a factory."
+      },
+      {
+       "b": "Own products",
+       "t": "Indian firms can keep the intellectual property and not only sell working hours."
+      },
+      {
+       "b": "Security",
+       "t": "Trusted chips are needed for defence, telecom, power grids and voting machines."
+      },
+      {
+       "b": "Demand at home",
+       "t": "Meters, vehicles, phones and satellites provide a large market."
+      },
+      {
+       "b": "Good jobs",
+       "t": "Engineers can build a career in India in place of leaving."
+      },
+      {
+       "b": "Balance",
+       "t": "Support for machines, materials and talent fills gaps in the first phase."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "No commercial fab yet",
+       "t": "Designs still have to be made abroad, mainly in Taiwan."
+      },
+      {
+       "b": "Costly tools",
+       "t": "Design software comes from a few foreign companies and is expensive."
+      },
+      {
+       "b": "Weak first scheme",
+       "t": "The earlier design incentive supported fewer firms than planned."
+      },
+      {
+       "b": "Buyers hesitate",
+       "t": "Large companies prefer a tested foreign chip to a new Indian one."
+      },
+      {
+       "b": "Long wait",
+       "t": "A chip may need years and several failed trials before it earns money."
+      },
+      {
+       "b": "Talent drain",
+       "t": "Global companies pay more and take the best engineers."
+      },
+      {
+       "b": "Export controls",
+       "t": "Tools and advanced chips can be stopped by decisions in other countries."
+      },
+      {
+       "b": "Subsidy risk",
+       "t": "Public money may support firms that never reach the market."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Pay by milestone",
+       "t": "Release money after design, test chip and first sale."
+      },
+      {
+       "b": "Government as first buyer",
+       "t": "Meters, railways and defence should reserve trial orders for Indian chips."
+      },
+      {
+       "b": "Shared tools",
+       "t": "A national centre should give software and testing at low cost."
+      },
+      {
+       "b": "Trial production",
+       "t": "Arrange regular slots in foreign and Indian fabs for small firms."
+      },
+      {
+       "b": "Colleges",
+       "t": "Let students design a real chip and receive it back for testing."
+      },
+      {
+       "b": "Patient capital",
+       "t": "Use the research and innovation fund for long-term equity."
+      },
+      {
+       "b": "Choose fields",
+       "t": "Begin with power, sensor and automotive chips, where mature technology is enough."
+      },
+      {
+       "b": "Open review",
+       "t": "Publish which firms were supported and what they achieved."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "SHAKTI, IIT Madras",
+      "t": "The institute has designed a family of processors on the open RISC-V standard. It shows that public research can produce Indian designs."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "Taiwan",
+      "t": "TSMC was founded in 1987 with State support and technology from a public institute. It made chips for others and let small design firms grow around it."
+     }
+    ]
+   },
+   "pre": [
+    "A fabless company designs chips and gives manufacture to a foundry.",
+    "ATMP stands for assembly, testing, marking and packaging. OSAT firms do this for others.",
+    "RISC-V is an open standard for processor instructions.",
+    "The India Semiconductor Mission was approved in December 2021 with ₹76,000 crore."
+   ],
+   "mq": {
+    "text": "India has the engineers but not the chips. How can Semicon 2.0 change this?",
+    "gs": "GS3",
+    "marks": 10
+   }
   },
   {
    "id": "winter-session",
@@ -321,6 +1203,10 @@
      "t": "ANI",
      "u": "https://www.aninews.in/news/national/general-news/proceedings-begin-in-both-houses-of-parliament-gst-bills-delhi-legislation-on-agenda20261223110815/"
     }
+   ],
+   "pre": [
+    "Article 85 lets the President summon Parliament. The gap between two sessions must be less than six months.",
+    "The Constitution does not name the three yearly sessions."
    ]
   },
   {
@@ -342,6 +1228,10 @@
      "t": "The Quantum Insider",
      "u": "https://thequantuminsider.com/2026/12/21/india-first-domestically-designed-quantum-chip-amaravati/"
     }
+   ],
+   "pre": [
+    "A qubit can be in a superposition of 0 and 1.",
+    "The National Quantum Mission was approved in April 2023 with ₹6,003.65 crore up to 2030-31."
    ]
   },
   {
@@ -368,6 +1258,10 @@
      "t": "The Hindu, 24 December 2026",
      "u": ""
     }
+   ],
+   "pre": [
+    "Delhi is a Union Territory with an Assembly under Article 239AA, added by the 69th Amendment (1991).",
+    "Police, public order and land are outside the powers of its Assembly."
    ]
   },
   {
@@ -385,6 +1279,10 @@
      "t": "The Hindu, 24 December 2026",
      "u": ""
     }
+   ],
+   "pre": [
+    "Fiscal deficit is total spending minus receipts other than borrowing.",
+    "The FRBM Act was passed in 2003. The N.K. Singh Committee reviewed it in 2017."
    ]
   },
   {
@@ -403,6 +1301,10 @@
      "t": "The Hindu, 24 December 2026",
      "u": ""
     }
+   ],
+   "pre": [
+    "Article 115 covers supplementary, additional and excess grants.",
+    "Article 114 says that no money can be taken from the Consolidated Fund without an Appropriation Act."
    ]
   },
   {
@@ -425,7 +1327,146 @@
      "t": "The South First",
      "u": "https://thesouthfirst.com/tamilnadu/tamil-nadu-declares-24-districts-drought-hit-allocates-rs-1000-crore-for-relief/"
     }
-   ]
+   ],
+   "background": "Tamil Nadu receives nearly half of its yearly rain from the northeast monsoon between October and December. In 2026 it failed in many districts. On 23 December the State declared 24 of its 38 districts affected and gave ₹1,000 crore as first relief. The rest will be reviewed after the season ends. El Niño years have often brought good rain in this season, but this is a tendency and not a rule.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Early step",
+       "t": "Declaration opens relief funds, loan changes and drinking water work before summer."
+      },
+      {
+       "b": "Scientific test",
+       "t": "The Drought Manual of 2016 uses rain, dry spells, soil moisture, crop area and satellite signs."
+      },
+      {
+       "b": "Farm relief",
+       "t": "Farmers with a loss of 33 per cent or more can receive input support under disaster rules."
+      },
+      {
+       "b": "Loan relief",
+       "t": "Short-term farm loans can be changed into longer ones."
+      },
+      {
+       "b": "Fodder",
+       "t": "Early planning can save cattle, which are the last savings of many families."
+      },
+      {
+       "b": "Work",
+       "t": "Rural job works can dig ponds and repair tanks."
+      },
+      {
+       "b": "City water",
+       "t": "Chennai can plan its reservoirs and desalination in time."
+      },
+      {
+       "b": "Lesson for all",
+       "t": "One State can have floods in one year and drought in the next."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Relief after loss",
+       "t": "Payment helps after the crop has failed. It does not make the next crop safe."
+      },
+      {
+       "b": "Low amounts",
+       "t": "Farmers say that the fixed rate for each hectare does not cover their costs."
+      },
+      {
+       "b": "Tenants left out",
+       "t": "A person who farms leased land without papers may get nothing."
+      },
+      {
+       "b": "Survey delay",
+       "t": "Field checks take weeks, while seed for the next season must be bought now."
+      },
+      {
+       "b": "Thirsty crops",
+       "t": "Paddy in the Cauvery delta needs much water even in a poor year."
+      },
+      {
+       "b": "Falling wells",
+       "t": "Many blocks of the State already draw more groundwater than is refilled."
+      },
+      {
+       "b": "Inter-State tension",
+       "t": "A shortage in Mettur can sharpen the Cauvery dispute."
+      },
+      {
+       "b": "Strict central test",
+       "t": "A State declares drought, but central aid depends on proof under the manual."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Water budget",
+       "t": "Each village should measure its water before it chooses its crop."
+      },
+      {
+       "b": "Restore tanks",
+       "t": "Old tanks and channels should be cleaned under rural work schemes."
+      },
+      {
+       "b": "Change crops",
+       "t": "Offer sure purchase of millets, pulses and oilseeds."
+      },
+      {
+       "b": "Save water",
+       "t": "Extend drip irrigation and methods such as alternate wetting and drying in paddy."
+      },
+      {
+       "b": "Pay quickly",
+       "t": "Use satellite data and send the money straight to the account."
+      },
+      {
+       "b": "Include tenants",
+       "t": "Accept a simple statement checked by the village body."
+      },
+      {
+       "b": "Better insurance",
+       "t": "Settle claims before the next sowing."
+      },
+      {
+       "b": "Reuse water",
+       "t": "Treated city waste water can serve industry and leave fresh water for homes."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Hiware Bazar, Maharashtra",
+      "t": "The village assembly prepares a water budget and does not allow sugarcane. In 2015 it had about half of its normal rain and still avoided crop loss, according to Down To Earth."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "Cape Town, South Africa",
+      "t": "Before the feared Day Zero of 2018 the city cut daily use to about half through limits, higher tariffs for heavy users and open data."
+     }
+    ]
+   },
+   "pre": [
+    "The northeast monsoon brings rain mainly to Tamil Nadu, coastal Andhra Pradesh, south interior Karnataka and Kerala.",
+    "Drought may be meteorological, hydrological, agricultural or socio-economic.",
+    "The State government declares drought. The ministry for agriculture coordinates central relief.",
+    "The State Disaster Response Fund is shared 75 to 25 by the Centre and most States, and 90 to 10 in the case of north-eastern and Himalayan States."
+   ],
+   "mq": {
+    "text": "Drought management in India is still relief-centred. Discuss and suggest a shift to water planning.",
+    "gs": "GS3",
+    "marks": 15
+   }
   },
   {
    "id": "christian-quota-hc",
@@ -447,6 +1488,10 @@
      "t": "Scroll",
      "u": "https://scroll.in/latest/1097947/madras-hc-strikes-down-backward-class-reservation-for-christian-communities-in-tamil-nadu"
     }
+   ],
+   "pre": [
+    "Article 16(4) allows reservation for backward classes that are not adequately represented.",
+    "Under the Order of 1950 Scheduled Caste status covers Hindus, Sikhs and Buddhists."
    ]
   },
   {
@@ -468,8 +1513,151 @@
     {
      "t": "Business Standard",
      "u": "https://www.business-standard.com/india-news/centre-bars-foreigners-oci-cardholders-from-protests-what-has-changed-126122200151_1.html"
+    },
+    {
+     "t": "Al Jazeera, 22 December 2026",
+     "u": "https://www.aljazeera.com/news/2026/12/22/india-bans-overseas-citizens-foreigners-from-antigovernment-protests"
     }
-   ]
+   ],
+   "background": "The Immigration and Foreigners (Second Amendment) Order, 2026 was notified on 21 December. It changes the Order of 2025 made under the Immigration and Foreigners Act, 2025. Foreign nationals may not join protests, marches, strikes or agitation against the State or its development works. OCI cardholders are limited to activities allowed under the Citizenship Act.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Clear rule",
+       "t": "Visitors now know in advance what may affect their visa."
+      },
+      {
+       "b": "Domestic politics",
+       "t": "A country may decide that its political struggles belong to its citizens."
+      },
+      {
+       "b": "Public order",
+       "t": "The State can act if persons from abroad organise unlawful gatherings."
+      },
+      {
+       "b": "Foreign influence",
+       "t": "The order fits with other limits, such as those on foreign donations under the FCRA."
+      },
+      {
+       "b": "Constitutional basis",
+       "t": "Freedoms of speech and assembly in Article 19 are given to citizens only."
+      },
+      {
+       "b": "Practice elsewhere",
+       "t": "Many countries place conditions on political activity by visa holders."
+      },
+      {
+       "b": "Single law",
+       "t": "The Act of 2025 replaced four older laws, so rules on entry and stay stand in one place."
+      },
+      {
+       "b": "Better records",
+       "t": "Employers and landlords must check travel documents, which can help to detect illegal stay."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Wide words",
+       "t": "Terms such as agitation or development works can cover a peaceful gathering on a local issue."
+      },
+      {
+       "b": "Rights of every person",
+       "t": "Articles 14 and 21 protect foreigners too. Action against them must be fair and reasoned."
+      },
+      {
+       "b": "Diaspora ties",
+       "t": "Many OCI cardholders have parents, homes and businesses here and may feel distrusted."
+      },
+      {
+       "b": "Students and scholars",
+       "t": "A foreign student may fear to attend a discussion or write about a protest."
+      },
+      {
+       "b": "Image of openness",
+       "t": "Critics abroad may use the order to question India's democratic record."
+      },
+      {
+       "b": "Unequal use",
+       "t": "Support for the government may be ignored while criticism is punished."
+      },
+      {
+       "b": "Weak remedy",
+       "t": "A person who is refused entry at an airport has little chance of a hearing."
+      },
+      {
+       "b": "Burden on small owners",
+       "t": "Landlords and small firms may not know how to check visas and may refuse all foreigners."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Define terms",
+       "t": "The rules should say that peaceful presence, study and reporting are not offences."
+      },
+      {
+       "b": "Graded action",
+       "t": "Begin with a warning before cancelling a visa or registration."
+      },
+      {
+       "b": "Written reasons",
+       "t": "Every order should state facts and allow a reply."
+      },
+      {
+       "b": "Appeal",
+       "t": "An independent review should decide within a short time."
+      },
+      {
+       "b": "Separate treatment",
+       "t": "OCI cardholders with long residence need clearer and stronger protection."
+      },
+      {
+       "b": "Guidance",
+       "t": "Embassies, universities and employers should receive a simple note on what is allowed."
+      },
+      {
+       "b": "Yearly data",
+       "t": "The government should publish how many persons were refused entry or removed, and why."
+      },
+      {
+       "b": "Focus on harm",
+       "t": "Police effort should target violence, funding of crime and hate, not opinion."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Right to be heard",
+      "t": "In Maneka Gandhi (1978) the Supreme Court held that the procedure that takes away liberty must be fair, just and reasonable. This principle protects every person."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "United Kingdom",
+      "t": "Student visa holders may join a peaceful protest, but breaking the law can affect their stay. The line is drawn at conduct and not at opinion."
+     }
+    ]
+   },
+   "pre": [
+    "OCI is a status under Section 7A of the Citizenship Act, 1955. It is not dual citizenship.",
+    "OCI cardholders cannot vote, hold constitutional posts or buy agricultural land.",
+    "Articles 15, 16, 19, 29 and 30 are for citizens only.",
+    "Articles 14, 20, 21, 22, 25 and 28 protect foreigners also, except enemy aliens in certain matters."
+   ],
+   "mq": {
+    "text": "Fundamental Rights protect citizens and foreigners in different ways. Discuss with reference to the order on protests.",
+    "gs": "GS2",
+    "marks": 10
+   }
   },
   {
    "id": "jpc-130",
@@ -489,8 +1677,155 @@
     {
      "t": "Asia News Network",
      "u": "https://asianews.network/india-joint-panel-gets-more-time-to-examine-bill-on-removal-of-pm-cms-ministers-held-in-custody-for-30-days/"
+    },
+    {
+     "t": "PRS, the Bill and its analysis",
+     "u": "https://prsindia.org/billtrack/the-constitution-one-hundred-and-thirtieth-amendment-bill-2025"
     }
-   ]
+   ],
+   "background": "The Bill, brought in August 2025, would amend Articles 75, 164 and 239AA. A minister held for 30 days in a row for an offence punishable with five years or more would lose office. A draft report of July 2026 proposed suspension in place of removal. The committee put it on hold for more consultation and now has time until the end of the Budget Session of 2027.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Clean public life",
+       "t": "People expect that a person who decides on law and order should not do so from a prison."
+      },
+      {
+       "b": "Fills a gap",
+       "t": "The Representation of the People Act removes legislators only on conviction. It is silent on ministers in custody."
+      },
+      {
+       "b": "Same rule for all",
+       "t": "The Bill covers the Prime Minister, Chief Ministers and other ministers alike."
+      },
+      {
+       "b": "Working government",
+       "t": "Cabinet meetings, files and official secrets cannot be handled properly from a cell."
+      },
+      {
+       "b": "Constitutional morality",
+       "t": "In Manoj Narula (2014) the Supreme Court left the choice to the Prime Minister but asked for care about persons facing serious charges."
+      },
+      {
+       "b": "Equal standard",
+       "t": "A government servant held for more than 48 hours is treated as suspended. Ministers face no such rule."
+      },
+      {
+       "b": "Return possible",
+       "t": "The Bill allows a person to be appointed again after release."
+      },
+      {
+       "b": "Suspension idea",
+       "t": "Temporary suspension would protect the office without treating the person as guilty."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Presumption of innocence",
+       "t": "Arrest is only an accusation. The Bill acts before any court has examined guilt."
+      },
+      {
+       "b": "Power of agencies",
+       "t": "A central agency could change a State government by arresting its Chief Minister."
+      },
+      {
+       "b": "Strict bail laws",
+       "t": "Under the PMLA and UAPA bail is hard, so 30 days in custody can pass easily."
+      },
+      {
+       "b": "Parliamentary system",
+       "t": "A Chief Minister holds office with the confidence of the Assembly and not of an investigating officer."
+      },
+      {
+       "b": "Federal strain",
+       "t": "Opposition-ruled States fear selective use."
+      },
+      {
+       "b": "Basic structure",
+       "t": "PRS notes that the Bill may be tested against rule of law, separation of powers and federalism."
+      },
+      {
+       "b": "Low conviction",
+       "t": "Many cases against politicians end without conviction after a long time."
+      },
+      {
+       "b": "Unclear effect",
+       "t": "It is not settled what happens to a whole ministry when its head is suspended."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Use suspension",
+       "t": "Office may be suspended and restored at once on bail or discharge."
+      },
+      {
+       "b": "Judicial check",
+       "t": "Action should follow only after a court finds a prima facie case at the stage of charge."
+      },
+      {
+       "b": "Narrow offences",
+       "t": "The law should name grave crimes such as corruption, terror and murder."
+      },
+      {
+       "b": "Fast trials",
+       "t": "Special courts for legislators should decide such cases within a fixed time."
+      },
+      {
+       "b": "Independent agencies",
+       "t": "Appointment and transfer in the CBI and ED need stronger protection."
+      },
+      {
+       "b": "Review of bail law",
+       "t": "Long custody without trial should not become a political tool."
+      },
+      {
+       "b": "Party duty",
+       "t": "Parties should adopt a rule that a charged minister steps aside."
+      },
+      {
+       "b": "Wide consent",
+       "t": "An amendment on this subject should have support across parties and States."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Delhi, 2024",
+      "t": "Chief Minister Arvind Kejriwal remained in office while in custody from March 2024 and resigned in September after getting bail. No legal rule covered this."
+     },
+     {
+      "b": "Jharkhand, 2024",
+      "t": "Hemant Soren resigned before his arrest in January, received bail in June and became Chief Minister again in July. It shows both self-restraint and the risk of an early penalty."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "United Kingdom",
+      "t": "Ministers usually leave office by convention and political pressure, well before any conviction."
+     }
+    ]
+   },
+   "pre": [
+    "Article 75 deals with Union ministers, Article 164 with State ministers and Article 239AA with Delhi.",
+    "Lily Thomas (2013) ended the three-month protection for legislators who are convicted.",
+    "A Constitution Amendment Bill needs a majority of the total membership and two-thirds of those present and voting in each House.",
+    "There is no joint sitting for a Constitution Amendment Bill."
+   ],
+   "mq": {
+    "text": "Should a minister lose office on arrest or on conviction? Examine in the light of the 130th Amendment Bill.",
+    "gs": "GS2",
+    "marks": 15
+   }
   },
   {
    "id": "gharial-nests",
@@ -511,6 +1846,10 @@
      "t": "Open magazine",
      "u": "https://openthemagazine.com/india/india-counted-510-gharial-nests-why-were-470-of-them-on-the-chambal"
     }
+   ],
+   "pre": [
+    "The gharial (Gavialis gangeticus) is Critically Endangered and is in Schedule I of the Wild Life Act.",
+    "The National Chambal Sanctuary lies in Madhya Pradesh, Rajasthan and Uttar Pradesh."
    ]
   },
   {
@@ -532,6 +1871,10 @@
      "t": "KPMG India",
      "u": "https://kpmg.com/in/en/insights/2026/12/firstnotes-ind-as-118-presentation-and-disclosure-in-financial-statements.html"
     }
+   ],
+   "pre": [
+    "Ind AS are Indian accounting standards that follow the global IFRS closely.",
+    "They are notified by the Ministry of Corporate Affairs under the Companies Act."
    ]
   },
   {
@@ -554,6 +1897,10 @@
      "t": "Business Standard",
      "u": "https://www.business-standard.com/economy/news/govt-eases-fdi-norms-for-investors-linked-to-land-border-countries-126122301326_1.html"
     }
+   ],
+   "pre": [
+    "Press Note 3 of 2020 asked for government approval of investment from countries that share a land border with India.",
+    "FDI is under FEMA, 1999. The DPIIT issues the policy."
    ]
   },
   {
@@ -571,7 +1918,146 @@
      "t": "The Hindu, 24 December 2026",
      "u": ""
     }
-   ]
+   ],
+   "background": "PM Surya Ghar began in February 2024 with ₹75,021 crore and a goal of one crore homes by March 2027. In December 2026 the government told Parliament that 75 lakh households had been covered. The scheme website showed about 64 lakh installations, because one plant can serve several homes. The two figures should not be mixed.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Lower bills",
+       "t": "A family can meet much of its need from its own roof and sell the rest."
+      },
+      {
+       "b": "Clean energy",
+       "t": "The government reported about 22 GW of rooftop capacity under the scheme."
+      },
+      {
+       "b": "Faster growth",
+       "t": "Daily installations rose from about 5,000 in October 2025 to about 16,000 in July 2026."
+      },
+      {
+       "b": "Less loss",
+       "t": "Power used where it is made does not have to travel through long lines."
+      },
+      {
+       "b": "Jobs",
+       "t": "Fitters, electricians and small dealers find work in every district."
+      },
+      {
+       "b": "Easy credit",
+       "t": "Over 17 lakh plants were financed through loans, with online processing."
+      },
+      {
+       "b": "No extra land",
+       "t": "Roofs avoid quarrels over farms and grazing land."
+      },
+      {
+       "b": "Climate promise",
+       "t": "Homes take part in the national goal of clean power."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Hard final step",
+       "t": "To reach one crore plants by March 2027 more than 35,000 would be needed each day. The best single day so far was about 32,500."
+      },
+      {
+       "b": "Uneven spread",
+       "t": "Gujarat and Maharashtra had the largest share in the early phase, while poorer States lagged."
+      },
+      {
+       "b": "Poor homes",
+       "t": "Families with weak roofs, shared houses or no papers find it hard to join."
+      },
+      {
+       "b": "Company losses",
+       "t": "Discoms lose their better-paying customers and still have to maintain the network."
+      },
+      {
+       "b": "Evening demand",
+       "t": "Solar panels do not work at night, when homes use most power."
+      },
+      {
+       "b": "Quality",
+       "t": "Hurried work can lead to leaks, poor wiring and dirty panels."
+      },
+      {
+       "b": "Imports",
+       "t": "Many solar cells and materials still come from China."
+      },
+      {
+       "b": "Old panels",
+       "t": "Panels last about 25 years, and a system for collecting them is only beginning."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Shared plants",
+       "t": "Community solar can serve flats, tenants and homes with weak roofs."
+      },
+      {
+       "b": "Discom support",
+       "t": "Pay companies for good service and allow a fair network charge."
+      },
+      {
+       "b": "Batteries",
+       "t": "Give help for storage and lower tariffs at midday."
+      },
+      {
+       "b": "Reach the poor",
+       "t": "Use the utility-led model for homes built under housing schemes."
+      },
+      {
+       "b": "Check quality",
+       "t": "Inspect a random sample and keep a list of approved installers."
+      },
+      {
+       "b": "Local service",
+       "t": "Train self-help groups to clean and repair panels."
+      },
+      {
+       "b": "Make at home",
+       "t": "Link subsidy with Indian cells and develop raw materials."
+      },
+      {
+       "b": "Recycle",
+       "t": "Producers should take back old panels and pay for safe treatment."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Modhera, Gujarat",
+      "t": "The village was declared the first round-the-clock solar powered village in 2022. It joins rooftop panels, a ground plant and batteries."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "Australia",
+      "t": "More than four million homes and small firms have rooftop solar. At midday the grid sometimes has too much power, so the country now supports home batteries."
+     }
+    ]
+   },
+   "pre": [
+    "The central subsidy is up to ₹78,000 for a system of 3 kW or more.",
+    "The scheme aims to give up to 300 units of free electricity a month.",
+    "Net metering adjusts the power sent to the grid against the power taken from it.",
+    "The nodal ministry is the Ministry of New and Renewable Energy."
+   ],
+   "mq": {
+    "text": "Rooftop solar has grown fast, but not equally. Discuss the obstacles and suggest measures.",
+    "gs": "GS3",
+    "marks": 10
+   }
   },
   {
    "id": "sewer-deaths",
@@ -589,7 +2075,146 @@
      "t": "The Hindu, 24 December 2026",
      "u": ""
     }
-   ]
+   ],
+   "background": "Replies in Parliament put the deaths since 1993 at 1,429. There were 51 in 2025. The government counts these as hazardous cleaning and not as manual scavenging, and workers' groups dispute both the count and the word. In Balram Singh (2023) the Supreme Court raised compensation for a death to ₹30 lakh.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Right to life",
+       "t": "A death in a sewer is avoidable, since machines and gas tests exist. Article 21 is directly involved."
+      },
+      {
+       "b": "Caste and work",
+       "t": "Most of the workers come from Dalit communities, so the issue is also one of Article 17."
+      },
+      {
+       "b": "Law exists",
+       "t": "The Act of 2013 bans manual scavenging and hazardous cleaning without protection."
+      },
+      {
+       "b": "NAMASTE scheme",
+       "t": "Begun in 2023, it lists sewer workers and gives safety kits, health cover and training."
+      },
+      {
+       "b": "Numbers reached",
+       "t": "The government reported about 90,000 workers verified and 87,000 safety kits given by August 2026."
+      },
+      {
+       "b": "Higher compensation",
+       "t": "The amount of ₹30 lakh recognises that the State has a duty and not only sympathy."
+      },
+      {
+       "b": "City health",
+       "t": "Safe cleaning of sewers prevents disease for everybody who lives above them."
+      },
+      {
+       "b": "New skills",
+       "t": "Machines can turn a feared task into a trained and better paid job."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Deaths continue",
+       "t": "Fifty-one persons died in 2025, more than 30 years after the first ban of 1993."
+      },
+      {
+       "b": "Disputed count",
+       "t": "Official and activist figures differ widely, so the size of the problem stays hidden."
+      },
+      {
+       "b": "Private work",
+       "t": "Many deaths happen in septic tanks of houses, hotels and factories, outside the municipal system."
+      },
+      {
+       "b": "Contractors",
+       "t": "Work is passed to small contractors who keep no list and give no gear."
+      },
+      {
+       "b": "Few convictions",
+       "t": "Police often record an accident, and employers are rarely punished under the Act."
+      },
+      {
+       "b": "Slow payment",
+       "t": "A report of October 2026 found full compensation in only a part of the cases noted that year."
+      },
+      {
+       "b": "Narrow lanes",
+       "t": "Large machines cannot enter old and poor localities."
+      },
+      {
+       "b": "Stigma",
+       "t": "Children of workers face insult at school and few other jobs are offered to the family."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Machine first",
+       "t": "No person should enter a sewer unless a rescue team, gas test and written order are present."
+      },
+      {
+       "b": "Small machines",
+       "t": "Cities need compact jetting units and robots for narrow lanes."
+      },
+      {
+       "b": "Emergency number",
+       "t": "One helpline should send a trained team to private septic tanks at a fixed price."
+      },
+      {
+       "b": "Fix the owner's duty",
+       "t": "The house, hotel or factory owner should share liability with the contractor."
+      },
+      {
+       "b": "Pay at once",
+       "t": "Compensation should reach the family within weeks and without repeated visits."
+      },
+      {
+       "b": "Use the right law",
+       "t": "Police should register cases under the Act of 2013 and the SC and ST Act where it applies."
+      },
+      {
+       "b": "Workers as owners",
+       "t": "Loans can help groups of workers to buy and run the machines."
+      },
+      {
+       "b": "Public list",
+       "t": "Each city should publish every death, the employer's name and the action taken."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Bandicoot robot, Kerala",
+      "t": "A start-up built a robot that opens and cleans a manhole from above. It was first used in Thiruvananthapuram in 2018 and now works in several States."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "Japan",
+      "t": "Sewer workers use gas meters, forced air and lifelines, and a trained supervisor stays outside. The task is regulated as skilled technical work."
+     }
+    ]
+   },
+   "pre": [
+    "The Act of 1993 banned dry latrines and manual scavenging. The Act of 2013 is wider and covers sewers and septic tanks.",
+    "The National Commission for Safai Karamcharis was set up in 1994. It now works as a non-statutory body.",
+    "NAMASTE stands for National Action for Mechanised Sanitation Ecosystem.",
+    "Hydrogen sulphide, methane and lack of oxygen are the main dangers inside a sewer."
+   ],
+   "mq": {
+    "text": "Why do deaths in sewers continue despite two laws and court orders? Suggest a plan to end them.",
+    "gs": "GS2",
+    "marks": 15
+   }
   },
   {
    "id": "chinakuri-mine",
@@ -600,14 +2225,157 @@
     "GS2"
    ],
    "title": "Mine disaster at Asansol raises questions of safety",
-   "text": "An accident on 13 December 2026 at Chinakuri Colliery in West Bengal killed at least 42 workers, and some were still missing. The Calcutta High Court has asked the Union, the State and Coal India when the promised compensation will be paid. Families allege excess blasting; the causes are not yet established.",
+   "text": "An explosion on 13 December 2026 at Chinakuri No. 3 Colliery in West Bengal killed at least 50 workers by the count reported on 23 December, and some were still missing. The Calcutta High Court has asked when the promised compensation will be paid. Unions allege that gas warnings were ignored; the causes are not yet established.",
    "from": "Newspaper",
    "src": [
     {
      "t": "The Hindu, 24 December 2026",
      "u": ""
+    },
+    {
+     "t": "Down To Earth, 23 December 2026",
+     "u": "https://www.downtoearth.org.in/mining/chinakuri-coal-mine-explosion-death-toll-rises-to-50-as-rescue-operations-continue"
     }
-   ]
+   ],
+   "background": "An explosion took place on 13 December 2026 at Chinakuri No. 3 Colliery near Asansol. The mine belongs to Eastern Coalfields Limited and was run by a private operator. The death toll reported by 23 December had risen to 50, and some workers were still missing. Methane is suspected, but the inquiry has not reported. Unions say that warnings about gas were ignored. This is an allegation and not yet a finding.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Safety returns to the agenda",
+       "t": "India depends on coal for most of its electricity, and the human cost must be part of the account."
+      },
+      {
+       "b": "Private operation",
+       "t": "The case tests the model in which a private company runs a mine that a public company owns."
+      },
+      {
+       "b": "Shared legal duty",
+       "t": "Owner, agent and manager all carry duties under mine safety law."
+      },
+      {
+       "b": "Old warning",
+       "t": "A gas explosion in the same complex killed 176 miners in 1958."
+      },
+      {
+       "b": "Contract labour",
+       "t": "Many of the dead were contract workers from Jharkhand, West Bengal and other States."
+      },
+      {
+       "b": "Rescue skill",
+       "t": "The NDRF, mine rescue teams and the Air Force worked together at great depth."
+      },
+      {
+       "b": "Quick action by police",
+       "t": "Ten accused, including senior persons of the operating firm, had been arrested by 24 December."
+      },
+      {
+       "b": "Courts",
+       "t": "The Calcutta High Court has asked when the promised compensation will be paid."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Deep and gassy mine",
+       "t": "The government had told Parliament in March 2026 that the deposits lay below 500 metres and carried risk."
+      },
+      {
+       "b": "Pressure for output",
+       "t": "Revenue-sharing contracts can reward tonnes more than safety."
+      },
+      {
+       "b": "Fear of speaking",
+       "t": "A contract worker who refuses to go down may lose the day's wage or the job."
+      },
+      {
+       "b": "Thin inspection",
+       "t": "One regulator must watch a large number of mines with limited staff."
+      },
+      {
+       "b": "Weak ventilation",
+       "t": "An explosion breaks the air system and makes later rescue harder."
+      },
+      {
+       "b": "Unclear control",
+       "t": "When owner and operator are different, each may blame the other."
+      },
+      {
+       "b": "Slow inquiries",
+       "t": "Reports of earlier accidents often came late and led to small penalties."
+      },
+      {
+       "b": "Family distress",
+       "t": "Relatives from other States wait without clear news, lodging or legal help."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Right to refuse",
+       "t": "A miner should be able to stop work in danger without losing pay."
+      },
+      {
+       "b": "Live gas sensors",
+       "t": "Readings should go at once to the operator, the owner and the regulator, and power should cut off by itself."
+      },
+      {
+       "b": "Safety before contract",
+       "t": "No old deep mine should reopen without an independent study of gas and rock."
+      },
+      {
+       "b": "Stronger regulator",
+       "t": "The Directorate General of Mines Safety needs more inspectors and surprise visits."
+      },
+      {
+       "b": "Joint liability",
+       "t": "The owner should stay answerable even when the work is given to an operator."
+      },
+      {
+       "b": "Worker inspectors",
+       "t": "Elected safety representatives should have access to all readings."
+      },
+      {
+       "b": "Fast payment",
+       "t": "Pay compensation from a fund first and recover it from the company later."
+      },
+      {
+       "b": "Publish the report",
+       "t": "The inquiry should be made public with a date for each corrective step."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Chasnala, 1975",
+      "t": "Water from an old working entered a mine near Dhanbad and killed more than 370 workers. Better maps of old mines became a central lesson."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "Soma, Turkey, 2014",
+      "t": "A fire in a coal mine killed 301 workers. Turkey ratified the ILO convention on mine safety in the next year. India has not ratified it, according to the last official position that we could find."
+     }
+    ]
+   },
+   "pre": [
+    "DGMS works under the Ministry of Labour and Employment and has its headquarters in Dhanbad.",
+    "The Occupational Safety, Health and Working Conditions Code, 2020 replaced the Mines Act, 1952 along with other laws.",
+    "Firedamp is mostly methane. It can explode when it forms roughly 5 to 15 per cent of the air.",
+    "The Raniganj coalfield in West Bengal is the oldest in India. Mining began there in 1774."
+   ],
+   "mq": {
+    "text": "Industrial disasters show failures of regulation more than of technology. Discuss with reference to mine safety.",
+    "gs": "GS3",
+    "marks": 15
+   }
   },
   {
    "id": "defence-park-hc",
@@ -624,6 +2392,10 @@
      "t": "The Hindu, 24 December 2026",
      "u": ""
     }
+   ],
+   "pre": [
+    "Article 300A was added by the 44th Amendment (1978), which removed property from the list of Fundamental Rights.",
+    "Compensation and rehabilitation follow the land acquisition law of 2013."
    ]
   },
   {
@@ -641,6 +2413,10 @@
      "t": "The Hindu, 24 December 2026",
      "u": ""
     }
+   ],
+   "pre": [
+    "The Act of 2021 created a national commission and State councils for allied and healthcare professions.",
+    "Public health is in the State List. Medical education is in the Concurrent List."
    ]
   },
   {
@@ -659,6 +2435,10 @@
      "t": "The Hindu, 24 December 2026",
      "u": ""
     }
+   ],
+   "pre": [
+    "Article 324 gives the Election Commission control over elections.",
+    "The Model Code of Conduct has no separate statute."
    ]
   },
   {
@@ -676,6 +2456,10 @@
      "t": "The Hindu, 24 December 2026",
      "u": ""
     }
+   ],
+   "pre": [
+    "The Indian National Science Academy is in New Delhi, the Indian Academy of Sciences in Bengaluru and the National Academy of Sciences in Prayagraj.",
+    "C.V. Raman founded the academy at Bengaluru in 1934."
    ]
   },
   {
@@ -694,6 +2478,10 @@
      "t": "The Hindu, 24 December 2026",
      "u": ""
     }
+   ],
+   "pre": [
+    "The Assam-Arakan basin holds India's oldest producing oil fields. Digboi began in 1889.",
+    "The Tura Formation is of Palaeocene to Eocene age."
    ]
   },
   {
@@ -711,6 +2499,10 @@
      "t": "The Hindu, 24 December 2026",
      "u": ""
     }
+   ],
+   "pre": [
+    "Most of India's coal is Gondwana coal of bituminous type.",
+    "The normative stock at power plants is fixed by the Central Electricity Authority."
    ]
   },
   {
@@ -728,6 +2520,10 @@
      "t": "The Hindu, 24 December 2026",
      "u": ""
     }
+   ],
+   "pre": [
+    "The Venice Commission is an advisory body of the Council of Europe on constitutional law.",
+    "It is not a body of the European Union."
    ]
   },
   {
@@ -781,6 +2577,10 @@
      "t": "The Hindu, 24 December 2026",
      "u": ""
     }
+   ],
+   "pre": [
+    "Ebola is a virus that spreads through body fluids. Fruit bats are the likely natural host.",
+    "The outbreak is declared over after 42 days, or two incubation periods."
    ]
   },
   {
@@ -803,7 +2603,150 @@
      "t": "The Hindu, 25 December 2026",
      "u": ""
     }
-   ]
+   ],
+   "background": "The IT ministry released the paper on 24 December 2026 and asked for comments until 31 January 2027. It argues that many harms come from how platforms are designed. It asks about a separate law, a regulator, protection for children, and ways of tracing the source of harmful messages. Intermediary rules already ask for quick removal of reported deepfakes.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Real harm",
+       "t": "Fraud, abuse of children, false accounts and deepfakes reach people inside their homes."
+      },
+      {
+       "b": "Design duty",
+       "t": "The paper looks at features such as endless scrolling and unknown contacts, and not only at single posts."
+      },
+      {
+       "b": "Child safety",
+       "t": "It suggests age-suitable access, parental control and no targeted advertising to children."
+      },
+      {
+       "b": "Old law",
+       "t": "The Information Technology Act dates from 2000, before social media and generative AI."
+      },
+      {
+       "b": "Digital arrest",
+       "t": "Clear duties may help to stop calls in which cheats pretend to be police."
+      },
+      {
+       "b": "Open process",
+       "t": "A consultation lets citizens, companies and experts speak before a Bill is drafted."
+      },
+      {
+       "b": "Audits",
+       "t": "Regular reports would show how a platform handles complaints."
+      },
+      {
+       "b": "Global trend",
+       "t": "The United Kingdom, the European Union and Australia already have special laws."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Free speech",
+       "t": "Fear of penalty may lead platforms to remove lawful criticism and satire."
+      },
+      {
+       "b": "Privacy",
+       "t": "Tracing the first sender may weaken end-to-end encryption for everybody."
+      },
+      {
+       "b": "Anonymity",
+       "t": "Whistle-blowers, women and minorities often need to hide their names."
+      },
+      {
+       "b": "Age checks",
+       "t": "Proof of age may force adults to hand over identity papers."
+      },
+      {
+       "b": "Government control",
+       "t": "A regulator chosen only by the executive would lack trust."
+      },
+      {
+       "b": "Small firms",
+       "t": "Heavy duties may suit large companies and burden Indian start-ups."
+      },
+      {
+       "b": "Overlap",
+       "t": "The IT Act, the data protection law, the BNS and sector rules already cover parts of the field."
+      },
+      {
+       "b": "Police capacity",
+       "t": "New offences achieve little if cyber cells cannot solve present cases."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Precise words",
+       "t": "Harm should be defined narrowly, as Shreya Singhal (2015) requires."
+      },
+      {
+       "b": "Independent body",
+       "t": "Members should be chosen by a panel that is not controlled by the government."
+      },
+      {
+       "b": "Duty by size",
+       "t": "The largest platforms should carry the heaviest duties."
+      },
+      {
+       "b": "Protect encryption",
+       "t": "Use reports by users and signals about accounts in place of breaking private messages."
+      },
+      {
+       "b": "Quick appeal",
+       "t": "A user whose post is removed should get reasons and a fast review."
+      },
+      {
+       "b": "Help for victims",
+       "t": "One window should remove content, freeze money and offer support."
+      },
+      {
+       "b": "Teach users",
+       "t": "Schools and panchayats should teach how to check a call, a video and a link."
+      },
+      {
+       "b": "Sunset and review",
+       "t": "The law should be reviewed by Parliament after three years."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Shreya Singhal, 2015",
+      "t": "The Supreme Court struck down Section 66A of the IT Act because words such as annoying were vague. It is the main lesson for any new law."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "United Kingdom",
+      "t": "The Online Safety Act of 2023 gives Ofcom power to fine a company up to 10 per cent of its worldwide revenue. Child safety duties began in July 2025, and fines for missing age checks followed."
+     },
+     {
+      "b": "Australia",
+      "t": "It has had an eSafety Commissioner since 2015 and began a minimum age of 16 for many social media accounts in December 2025."
+     }
+    ]
+   },
+   "pre": [
+    "Section 69A of the IT Act allows blocking for reasons linked to Article 19(2).",
+    "Section 79 gives platforms safe harbour if they exercise due diligence.",
+    "The national cyber crime helpline is 1930.",
+    "The Indian Cyber Crime Coordination Centre works under the Ministry of Home Affairs."
+   ],
+   "mq": {
+    "text": "Does India need a separate law on online safety? Examine the balance between protection, privacy and free speech.",
+    "gs": "GS2",
+    "marks": 15
+   }
   },
   {
    "id": "ai-law-paper",
@@ -845,6 +2788,10 @@
      "t": "The Hindu, 25 December 2026",
      "u": ""
     }
+   ],
+   "pre": [
+    "A Money Bill is defined in Article 110. The Speaker's certificate is final, but courts can review it in limited cases.",
+    "GST came through the 101st Amendment and began on 1 July 2017."
    ]
   },
   {
@@ -866,6 +2813,10 @@
      "t": "The Hindu, 25 December 2026",
      "u": ""
     }
+   ],
+   "pre": [
+    "Under Article 97 of the UN Charter the General Assembly appoints the Secretary-General on the recommendation of the Security Council.",
+    "A veto by a permanent member can stop a candidate."
    ]
   },
   {
@@ -883,6 +2834,10 @@
      "t": "The Hindu, 25 December 2026",
      "u": ""
     }
+   ],
+   "pre": [
+    "Seats for SCs and STs in the Lok Sabha are reserved by Article 330 and in Assemblies by Article 332.",
+    "Orders of the Delimitation Commission cannot be questioned in court under Article 329, subject to limited review."
    ]
   },
   {
@@ -900,6 +2855,10 @@
      "t": "The Hindu, 25 December 2026",
      "u": ""
     }
+   ],
+   "pre": [
+    "Net FDI is gross inflow minus money taken home by foreign firms and investment abroad by Indian firms.",
+    "FDI is recorded in the financial account of the balance of payments."
    ]
   },
   {
@@ -917,6 +2876,10 @@
      "t": "The Hindu, 25 December 2026",
      "u": ""
     }
+   ],
+   "pre": [
+    "Rare-earth magnets commonly use neodymium, iron and boron.",
+    "The Anusandhan National Research Foundation was set up under an Act of 2023."
    ]
   },
   {
@@ -934,6 +2897,10 @@
      "t": "The Indian Express, 24 December 2026",
      "u": ""
     }
+   ],
+   "pre": [
+    "The air quality commission for Delhi and nearby areas is statutory under an Act of 2021.",
+    "PM10 includes coarse dust. PM2.5 enters deep into the lungs."
    ]
   },
   {
@@ -951,6 +2918,10 @@
      "t": "The Indian Express, 24 December 2026",
      "u": ""
     }
+   ],
+   "pre": [
+    "Co-firing burns biomass pellets together with coal.",
+    "The SAMARTH mission promotes biomass in thermal power plants."
    ]
   },
   {
@@ -972,6 +2943,10 @@
      "t": "The Indian Express, 24 December 2026",
      "u": ""
     }
+   ],
+   "pre": [
+    "Olive ridley (Lepidochelys olivacea) is Vulnerable and is known for mass nesting called arribada.",
+    "Gahirmatha and Rushikulya in Odisha are major nesting beaches."
    ]
   },
   {
@@ -993,6 +2968,10 @@
      "t": "The Indian Express, 24 December 2026",
      "u": ""
     }
+   ],
+   "pre": [
+    "A foreign portfolio investor may hold less than 10% of a listed company. At 10% or more it counts as FDI.",
+    "SEBI became a statutory body under the SEBI Act, 1992."
    ]
   },
   {
@@ -1010,7 +2989,146 @@
      "t": "The Hindu, 25 December 2026",
      "u": ""
     }
-   ]
+   ],
+   "background": "Eklavya Model Residential Schools give free education from Class 6 to 12 to tribal children. The Lok Sabha was told in December 2026 that 7,028 teaching posts were vacant and that over a quarter of the 728 approved schools had not opened. The schools are run by a national society under the Ministry of Tribal Affairs.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Equal chance",
+       "t": "A good residential school can bring a child from a remote hamlet to university."
+      },
+      {
+       "b": "Safe place",
+       "t": "Food, lodging and health care come together under one roof."
+      },
+      {
+       "b": "Girls",
+       "t": "Half of the seats are for girls, who leave school early in many tribal areas."
+      },
+      {
+       "b": "Constitutional duty",
+       "t": "Article 46 asks the State to promote the education of Scheduled Tribes with special care."
+      },
+      {
+       "b": "Wide reach",
+       "t": "Blocks with at least half tribal population and 20,000 tribal people were to get a school."
+      },
+      {
+       "b": "Leaders",
+       "t": "Former students can become teachers, nurses and officers in their own areas."
+      },
+      {
+       "b": "Culture and sport",
+       "t": "The schools have places for local arts and sports."
+      },
+      {
+       "b": "National recruitment",
+       "t": "A common examination can bring a more even standard of teachers."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Missing teachers",
+       "t": "A new building without teachers does not give education."
+      },
+      {
+       "b": "Closed schools",
+       "t": "Land disputes, forest clearance and slow building work delay opening."
+      },
+      {
+       "b": "Language",
+       "t": "Teachers from distant States may not speak the child's language or Hindi of the region."
+      },
+      {
+       "b": "Remote posting",
+       "t": "Many teachers seek a transfer because of poor housing and distance."
+      },
+      {
+       "b": "Few seats",
+       "t": "The schools reach only a small part of tribal children, while village schools stay weak."
+      },
+      {
+       "b": "Safety",
+       "t": "Illness, sexual abuse and suicides in some tribal hostels show the need for better care."
+      },
+      {
+       "b": "Loss of roots",
+       "t": "Life away from home may weaken links with language and community."
+      },
+      {
+       "b": "Contract staff",
+       "t": "Guest teachers earn less and leave often."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Fill posts fast",
+       "t": "Hold recruitment every year and keep a waiting list."
+      },
+      {
+       "b": "Local teachers",
+       "t": "Give weight to knowledge of the tribal language and train local graduates."
+      },
+      {
+       "b": "Good housing",
+       "t": "Provide quarters, internet and an allowance for hard areas."
+      },
+      {
+       "b": "Open finished schools",
+       "t": "Publish the reason for delay and a date for each school."
+      },
+      {
+       "b": "Child protection",
+       "t": "Place a nurse, a counsellor and a woman warden in every hostel."
+      },
+      {
+       "b": "Parents' voice",
+       "t": "Committees should include mothers and village elders."
+      },
+      {
+       "b": "Bridge courses",
+       "t": "Teach in the mother tongue first and then in other languages."
+      },
+      {
+       "b": "Strengthen village schools",
+       "t": "The day school must improve too, since most children study there."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Odisha",
+      "t": "The State began mother-tongue based multilingual education in tribal languages in 2006-07. Research and field reports describe better attendance and participation in early classes."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "New Zealand",
+      "t": "Maori language nests and schools, begun in the 1980s, teach through the community's own language. They show that identity and achievement can grow together."
+     }
+    ]
+   },
+   "pre": [
+    "The Eklavya scheme started in 1997-98 with grants under Article 275(1).",
+    "NESTS stands for the National Education Society for Tribal Students.",
+    "Scheduled Tribes were 8.6 per cent of the population in 2011.",
+    "Article 350A asks States to provide primary education in the mother tongue for linguistic minorities."
+   ],
+   "mq": {
+    "text": "Buildings alone do not educate. Examine the problems of Eklavya schools and suggest reforms.",
+    "gs": "GS2",
+    "marks": 10
+   }
   },
   {
    "id": "banking-bill-panel",
@@ -1028,6 +3146,10 @@
      "t": "The Indian Express, 24 December 2026",
      "u": ""
     }
+   ],
+   "pre": [
+    "Department-related Standing Committees began in 1993. There are 24 with 31 members each.",
+    "The limit on foreign investment is now 74% in private banks and 20% in public banks."
    ]
   },
   {
@@ -1045,6 +3167,10 @@
      "t": "The Hindu, 25 December 2026",
      "u": ""
     }
+   ],
+   "pre": [
+    "Rare earths are 17 elements: 15 lanthanides with scandium and yttrium.",
+    "China leads both in mining and in processing of these elements."
    ]
   },
   {
@@ -1084,6 +3210,10 @@
      "t": "The Indian Express, 24 December 2026",
      "u": ""
     }
+   ],
+   "pre": [
+    "Lakshadweep is a group of coral islands. Kavaratti is its capital.",
+    "The Nine Degree Channel separates Minicoy from the main group."
    ]
   },
   {
@@ -1122,6 +3252,10 @@
      "t": "The Indian Express, 24 December 2026",
      "u": ""
     }
+   ],
+   "pre": [
+    "The Flag Code of India, 2002 and the Prevention of Insults to National Honour Act, 1971 protect the national flag.",
+    "S.R. Bommai (1994) called federalism a part of the basic structure."
    ]
   }
  ]

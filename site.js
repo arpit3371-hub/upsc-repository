@@ -261,16 +261,23 @@ async function loadMonth(m){
   if(!briefs[m])briefs[m]=await get(`months/${m}.json`).catch(()=>({news:[]}));
   while(loaded<idx.days.length&&idx.days[loaded].slice(0,7)>=m)await more();
 }
+let mt='';
+const mtier=x=>x.full||x.analysis?'main':x.pre?'snap':'brief';
+const mfull=x=>`<details class="mx"><summary>Read the full analysis</summary>${x.background?`<h4>Background</h4><p>${E(x.background)}</p>`:''}${x.analysis.map(a=>`<h4>${E(a.h)}</h4>${qp(a.points)}`).join('')}${x.cases?`<h4>Case study: India</h4>${qp(x.cases.india)}<h4>Case study: abroad</h4>${qp(x.cases.abroad)}`:''}${x.mq?`<h4>Mains practice question</h4><p>${E(x.mq.text)} <span class="mk">${E(x.mq.gs)}, ${x.mq.marks} marks, ${x.mq.marks>10?250:150} words</span></p>`:''}</details>`;
+const mrow=x=>`<li><time datetime="${E(x.date)}">${E(x.date.length>7?day(x.date).toLocaleDateString('en-IN',{day:'numeric',month:'short'}):day(x.date+'-01').toLocaleDateString('en-IN',{month:'short'}))}</time><div><h3>${x.full?`<a href="#i-${E(x.id)}">${E(x.title)}</a>`:E(x.title)}</h3><p>${E(x.text)}</p>${!x.full&&x.pre?`<div class="mp"><b>For Prelims</b><ul>${x.pre.map(t=>`<li>${E(t)}</li>`).join('')}</ul></div>`:''}${!x.full&&x.analysis?mfull(x):''}<div class="m">${gs(x.gs)}${x.full?`<a href="#i-${E(x.id)}">Read the full analysis</a>`:`${['Newspaper','Article','PPT'].includes(x.from)?`<span>${E(x.from)}</span>`:''}${(x.src||[]).map(r=>/^https:\/\//.test(r.u||'')?`<a href="${E(r.u)}" target="_blank" rel="noopener">${E(r.t)}</a>`:`<span>${E(r.t)}</span>`).join('')}`}</div></div></li>`;
+const mtext=x=>x.full||!(x.pre||x.analysis)?'':'\n'+[x.background,...(x.analysis||[]).flatMap(a=>[a.h+':',...a.points.map(p=>'- '+p.b+': '+p.t)]),...(x.cases?['Case studies:',...[...x.cases.india,...x.cases.abroad].map(p=>'- '+p.b+': '+p.t)]:[]),...(x.pre?['For Prelims:',...x.pre.map(t=>'- '+t)]:[]),x.mq&&'Mains: '+x.mq.text].filter(Boolean).join('\n');
 function monthView(){
   const m=mkey(),f=briefs[m]||{news:[]},all=[...issues.filter(i=>i.date.slice(0,7)==m).map(i=>({...i,text:i.summary,full:1})),...f.news].sort((a,b)=>a.date<b.date?1:a.date>b.date?-1:0);
   $('mth').textContent=`News of ${mname(m)}`;
   $('mchips').innerHTML=(idx.months||[]).map(x=>`<button data-month="${E(x)}" aria-pressed="${x==m}">${E(mname(x))}</button>`).join('');
   opts('mo-sub',all.map(x=>x.subject),'All subjects');
   const g=$('mo-gs').value,s=$('mo-sub').value,q=$('q-month').value.trim();
-  mrows=all.filter(x=>(!g||x.gs.includes(g))&&(!s||x.subject==s)&&(!q||has([x.title,x.text,x.subject,x.gs,x.from||''],q)));
+  mrows=all.filter(x=>(!g||x.gs.includes(g))&&(!s||x.subject==s)&&(!q||has([x.title,x.text,x.subject,x.gs,x.from||'',...(x.pre||[])],q)));
   $('mocount').textContent=(mrows.length?`${mrows.length} item${mrows.length==1?'':'s'}`:'Nothing matches. Try a shorter word or clear a filter.')+(f.partial?'. This month is covered only in part, because the site opened in December 2026.':'');
   $('mocopy').hidden=!mrows.length;
-  $('molist').innerHTML=[...new Set(mrows.map(x=>x.subject))].sort().map(s=>`<section class="mo"><h2>${E(s)}</h2><ul>${mrows.filter(x=>x.subject==s).map(x=>`<li><time datetime="${E(x.date)}">${E(x.date.length>7?day(x.date).toLocaleDateString('en-IN',{day:'numeric',month:'short'}):day(x.date+'-01').toLocaleDateString('en-IN',{month:'short'}))}</time><div><h3>${x.full?`<a href="#i-${E(x.id)}">${E(x.title)}</a>`:E(x.title)}</h3><p>${E(x.text)}</p><div class="m">${gs(x.gs)}${x.full?`<a href="#i-${E(x.id)}">Read the full analysis</a>`:`${['Newspaper','Article','PPT'].includes(x.from)?`<span>${E(x.from)}</span>`:''}${(x.src||[]).map(r=>/^https:\/\//.test(r.u||'')?`<a href="${E(r.u)}" target="_blank" rel="noopener">${E(r.t)}</a>`:`<span>${E(r.t)}</span>`).join('')}`}</div></div></li>`).join('')}</ul></section>`).join('');
+  const by=t=>mrows.filter(x=>mtier(x)==t),TT={main:'Main topics',snap:'Prelims snapshot',brief:'News in brief'};
+  $('mochips')?.remove();$('mchips').insertAdjacentHTML('afterend',`<div class="chips" id="mochips" role="group" aria-label="Part of the month">${[['','Everything'],...Object.entries(TT)].map(([k,t])=>`<button data-tier="${k}" aria-pressed="${mt==k}">${t}${k?` (${by(k).length})`:''}</button>`).join('')}</div>`);
+  $('molist').innerHTML=[...new Set(mrows.map(x=>x.subject))].sort().map(s=>{const g=Object.keys(TT).filter(t=>!mt||t==mt).map(t=>[t,by(t).filter(x=>x.subject==s)]).filter(r=>r[1].length);return g.length?`<section class="mo"><h2>${E(s)}</h2>${g.map(([t,r])=>`<p class="mt mt-${t}">${TT[t]}</p><ul>${r.map(mrow).join('')}</ul>`).join('')}</section>`:''}).join('');
 }
 const V={static:staticView,optional:optionalView,month:monthView,live:liveView,about:aboutView,prelims:prelimsView,mains:mainsView,today,issues:issuesView,bank:bankView,numbers:numbersView,saved:savedView};
 async function route(move){
@@ -309,8 +316,9 @@ addEventListener('click',e=>{
   else if(b.id=='bmore'){shown+=36;bankView()}
   else if('type'in d){type=d.type;shown=36;bankView();$('types').querySelector(`[data-type="${type}"]`).focus()}
   else if(d.pq){pans[d.pq]=+d.n;try{localStorage.setItem('aj-prelims',JSON.stringify(pans))}catch{};const p=pre.find(x=>x.id==d.pq);prelimsView();const w=$('q-'+p.id);if(w){w.tabIndex=-1;w.focus({preventScroll:true})}}
+  else if('tier' in d){mt=d.tier;monthView();$('mochips').querySelector(`[data-tier="${mt}"]`)?.focus()}
   else if(d.month){mon=d.month;$('mo-sub').value='';loadMonth(mon).then(()=>{monthView();$('mchips').querySelector(`[data-month="${mon}"]`)?.focus()})}
-  else if(b.id=='mocopy')copy($('mth').textContent+'\n\n'+mrows.map(x=>`${x.date.length>7?fmt(x.date):mname(x.date)} | ${x.subject} | ${x.gs.join(', ')}\n${x.title}\n${x.text}`).join('\n\n'),t=>{b.textContent=t;setTimeout(()=>b.textContent='Copy this list',2500)});
+  else if(b.id=='mocopy')copy($('mth').textContent+'\n\n'+mrows.filter(x=>!mt||mtier(x)==mt).map(x=>`${x.date.length>7?fmt(x.date):mname(x.date)} | ${x.subject} | ${x.gs.join(', ')}\n${x.title}\n${x.text}${mtext(x)}`).join('\n\n'),t=>{b.textContent=t;setTimeout(()=>b.textContent='Copy this list',2500)});
   else if('pk'in d){pk=d.pk;pn=20;pracView();$('prch').querySelector(`[data-pk="${pk}"]`).focus()}
   else if(b.id=='prmore'){pn+=20;pracView()}
   else if('sec'in d){const t=$('sec'+d.sec);t.scrollIntoView({behavior:calm?'auto':'smooth',block:'start'});t.querySelector('h2').focus({preventScroll:true})}

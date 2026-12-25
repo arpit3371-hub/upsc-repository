@@ -3054,5 +3054,71 @@
    "Public-private partnerships"
   ],
   "qa": 3
+ },
+ {
+  "id": "pa-accountability-control",
+  "opt": "public-administration",
+  "topic": "pa1l35",
+  "topics": [
+   "pa1l35",
+   "pa1l36",
+   "pa1l37",
+   "pa1l38"
+  ],
+  "gs": "Paper I",
+  "subject": "Accountability and Control",
+  "title": "Accountability and control over administration",
+  "summary": "What it means to answer for power, and how the legislature, the executive and the courts make the administration answer.",
+  "concepts": [
+   "Concepts of accountability and control",
+   "Legislative control",
+   "Executive control",
+   "Judicial control"
+  ],
+  "qa": 2
+ },
+ {
+  "id": "pa-citizen-administration",
+  "opt": "public-administration",
+  "topic": "pa1l39",
+  "topics": [
+   "pa1l39",
+   "pa1l40",
+   "pa1l41",
+   "pa1l42",
+   "pa1l43"
+  ],
+  "gs": "Paper I",
+  "subject": "Accountability and Control",
+  "title": "Citizen, media, interest groups and civil society",
+  "summary": "How citizens meet the State, and what the media, interest groups, voluntary organisations and civil society add to the control of administration.",
+  "concepts": [
+   "Citizen and administration",
+   "Role of the media",
+   "Interest groups",
+   "Voluntary organisations",
+   "Civil society"
+  ],
+  "qa": 2
+ },
+ {
+  "id": "pa-transparency-tools",
+  "opt": "public-administration",
+  "topic": "pa1l44",
+  "topics": [
+   "pa1l44",
+   "pa1l45",
+   "pa1l46"
+  ],
+  "gs": "Paper I",
+  "subject": "Accountability and Control",
+  "title": "Citizens' charters, right to information and social audit",
+  "summary": "Three instruments that let citizens hold the administration to its word, to its files and to its accounts.",
+  "concepts": [
+   "Citizens' charters",
+   "Right to information",
+   "Social audit"
+  ],
+  "qa": 2
  }
 ]

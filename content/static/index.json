@@ -3166,5 +3166,47 @@
    "Riggsian models and their critique"
   ],
   "qa": 3
+ },
+ {
+  "id": "pa-development-administration",
+  "opt": "public-administration",
+  "topic": "pa1l56",
+  "topics": [
+   "pa1l56",
+   "pa1l57",
+   "pa1l58",
+   "pa1l59"
+  ],
+  "gs": "Paper I",
+  "subject": "Development Dynamics",
+  "title": "Development, development administration and its critics",
+  "summary": "What development means, how the administration of development has changed, why some thinkers reject it altogether, and whether bureaucracy helps or hinders.",
+  "concepts": [
+   "Concept of development",
+   "Changing profile of development administration",
+   "The anti-development thesis",
+   "Bureaucracy and development"
+  ],
+  "qa": 2
+ },
+ {
+  "id": "pa-state-market-women",
+  "opt": "public-administration",
+  "topic": "pa1l60",
+  "topics": [
+   "pa1l60",
+   "pa1l61",
+   "pa1l62"
+  ],
+  "gs": "Paper I",
+  "subject": "Development Dynamics",
+  "title": "State and market, liberalisation, and women's self-help groups",
+  "summary": "The quarrel between a strong State and the market, what liberalisation did to administrations, and how women's groups became a movement and a programme.",
+  "concepts": [
+   "Strong State versus the market debate",
+   "Impact of liberalisation on administration in developing countries",
+   "Women and development: the self-help group movement"
+  ],
+  "qa": 2
  }
 ]

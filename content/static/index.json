@@ -2708,5 +2708,47 @@
    "Problems of religious minorities"
   ],
   "qa": 2
+ },
+ {
+  "id": "soc-visions-change",
+  "opt": "sociology",
+  "topic": "s2l28",
+  "topics": [
+   "s2l28",
+   "s2l29",
+   "s2l30"
+  ],
+  "gs": "Paper II",
+  "subject": "Social changes in India",
+  "title": "Visions of social change in India",
+  "summary": "Three instruments by which independent India hoped to change its society: the plan, the law and the school, and what each of them achieved.",
+  "concepts": [
+   "Development planning and the mixed economy",
+   "Constitution, law and social change",
+   "Education and social change"
+  ],
+  "qa": 2
+ },
+ {
+  "id": "soc-rural-transformation",
+  "opt": "sociology",
+  "topic": "s2l31",
+  "topics": [
+   "s2l31",
+   "s2l32",
+   "s2l33",
+   "s2l34"
+  ],
+  "gs": "Paper II",
+  "subject": "Social changes in India",
+  "title": "Rural and agrarian transformation in India",
+  "summary": "Rural development and cooperatives, the Green Revolution, the debate on modes of production, and the life of rural labour between bondage and migration.",
+  "concepts": [
+   "Programmes of rural development, cooperatives and poverty alleviation",
+   "The Green Revolution and social change",
+   "Changing modes of production in Indian agriculture",
+   "Rural labour, bondage and migration"
+  ],
+  "qa": 2
  }
 ]

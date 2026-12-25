@@ -2542,5 +2542,47 @@
    "Science, technology and social change"
   ],
   "qa": 1
+ },
+ {
+  "id": "soc-indian-perspectives",
+  "opt": "sociology",
+  "topic": "s2l1",
+  "topics": [
+   "s2l1",
+   "s2l2",
+   "s2l3"
+  ],
+  "gs": "Paper II",
+  "subject": "Introducing Indian society",
+  "title": "Perspectives on the study of Indian society",
+  "summary": "Three ways of studying India: Ghurye through texts and history, Srinivas through the village, Desai through class and colonialism.",
+  "concepts": [
+   "Indology: G.S. Ghurye",
+   "Structural functionalism: M.N. Srinivas",
+   "Marxist sociology: A.R. Desai"
+  ],
+  "qa": 1
+ },
+ {
+  "id": "soc-colonial-impact",
+  "opt": "sociology",
+  "topic": "s2l4",
+  "topics": [
+   "s2l4",
+   "s2l5",
+   "s2l6",
+   "s2l7"
+  ],
+  "gs": "Paper II",
+  "subject": "Introducing Indian society",
+  "title": "Impact of colonial rule on Indian society",
+  "summary": "How colonial rule changed classes, traditions and ideas in India, and how Indians answered with nationalism, protest and reform.",
+  "concepts": [
+   "Social background of Indian nationalism",
+   "Modernisation of Indian tradition",
+   "Protests and movements during the colonial period",
+   "Social reforms"
+  ],
+  "qa": 2
  }
 ]

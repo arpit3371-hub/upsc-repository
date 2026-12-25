@@ -372,4 +372,9 @@ let lastK='';addEventListener('hashchange',()=>{const k=location.hash,same=/^#op
     [stat,gsy,optl]=await Promise.all(['static/index.json','syllabus/gs.json','syllabus/optionals.json'].map(f=>get(f).catch(()=>[])));await more();get('quotes.json').then(d=>{qs=d.items||[];quoteDay()}).catch(()=>{});tracker();prof=await get('profile.json').catch(()=>prof);ready=true;$('load').hidden=true;$('upd').textContent='Last updated '+fmt(idx.updated);ticker();route();count();play();
   }catch{$('load').textContent='The issues did not load. Check your connection and reload the page.'}
 })();
+// What the helper (help.js) may use
+window.MM={$,E,get,rich,calm,copy,loadNote,nums:()=>nums,month:q=>{mt='';$('mo-sub').value='';$('mo-gs').value='';$('q-month').value=q;monthView()},bank:t=>{topic=t;type='';$('b-gs').value='';$('q-bank').value='';bankView()}};
 }
+// Ask Mimansa: the helper loads only when a reader opens it
+{const b=document.createElement('button');b.id='hopen';b.type='button';b.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H10l-5 4v-4H4z"/></svg>Ask Mimansa';document.body.append(b);
+b.addEventListener('click',()=>{if(window.hopenReady)return window.hopen();b.disabled=true;const s=document.createElement('script');s.src='help.js';s.onload=()=>{window.hopenReady=1;b.disabled=false;window.hopen()};s.onerror=()=>{b.disabled=false;b.lastChild.textContent='Could not load. Tap again'};document.head.append(s)})}

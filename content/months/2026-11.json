@@ -23,9 +23,144 @@
     }
    ],
    "pre": [
-    "National Health Accounts estimates are prepared by the National Health Systems Resource Centre for the Health Ministry.",
-    "Out-of-pocket expenditure is money that a family pays directly at the time of treatment."
-   ]
+    "The National Health Policy dates from 2017.",
+    "Out-of-pocket spending is payment by the family at the time of care, without insurance refund.",
+    "Anaemia Mukt Bharat uses a 6x6x6 plan of beneficiaries, actions and institutions.",
+    "Public health and hospitals are in the State List."
+   ],
+   "background": "National Health Accounts show who pays for health. For 2023-24 families paid 42.7 per cent of all health spending from their own pocket, against 64.2 per cent in 2013-14. Government spending rose to ₹4.14 lakh crore. A separate survey, reported in November 2026, tested blood from veins and found anaemia in 56 per cent of women.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Less burden",
+       "t": "Fewer families should fall into debt because of illness."
+      },
+      {
+       "b": "Larger public role",
+       "t": "Government spending has become as important as spending by families."
+      },
+      {
+       "b": "Insurance",
+       "t": "PM-JAY gives cover of ₹5 lakh for hospital care to eligible families."
+      },
+      {
+       "b": "Old age",
+       "t": "People above 70 can join health cover without an income test."
+      },
+      {
+       "b": "Better facts",
+       "t": "Regular accounts allow States to compare results."
+      },
+      {
+       "b": "True picture of anaemia",
+       "t": "Blood from a vein gives a more reliable test than a finger prick."
+      },
+      {
+       "b": "Women and children",
+       "t": "Lower anaemia improves learning, work and safe birth."
+      },
+      {
+       "b": "Economy",
+       "t": "Healthy people miss fewer days of work."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Below the goal",
+       "t": "Government spending is about 1.43 per cent of GDP, while the policy aimed at 2.5 by 2025."
+      },
+      {
+       "b": "Medicines",
+       "t": "Most family spending is on tablets, tests and outpatient visits, which insurance often leaves out."
+      },
+      {
+       "b": "Uneven States",
+       "t": "A poor person's cost depends on the State of residence."
+      },
+      {
+       "b": "Private hospitals",
+       "t": "High bills and extra tests can still follow."
+      },
+      {
+       "b": "Share is not amount",
+       "t": "The share fell, but the total paid by families rose to about ₹4.06 lakh crore."
+      },
+      {
+       "b": "Staff",
+       "t": "Rural centres lack specialists and nurses."
+      },
+      {
+       "b": "Many causes",
+       "t": "Low iron, worms, malaria, B12 and inherited illness all cause anaemia."
+      },
+      {
+       "b": "Tablets not taken",
+       "t": "Side effects and poor advice reduce use of iron tablets."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Primary care",
+       "t": "Put new money into local centres first."
+      },
+      {
+       "b": "Free medicine",
+       "t": "Buy in bulk and show stock on a board."
+      },
+      {
+       "b": "Cover for visits",
+       "t": "Add basic tests and outpatient medicine to public schemes."
+      },
+      {
+       "b": "Fair prices",
+       "t": "Display hospital rates and settle complaints."
+      },
+      {
+       "b": "Fill posts",
+       "t": "Give housing and career rewards for rural service."
+      },
+      {
+       "b": "Test and treat",
+       "t": "Find the cause of anaemia and check the result after treatment."
+      },
+      {
+       "b": "Better food",
+       "t": "Add eggs, pulses, greens and fortified food where suitable."
+      },
+      {
+       "b": "State targets",
+       "t": "Raise health spending towards 8 per cent of State budgets."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Tamil Nadu",
+      "t": "A State corporation has bought medicines in bulk since 1995 and supplies public hospitals. Free medicine lowers what a patient must pay."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "Thailand",
+      "t": "Universal cover began in 2002 with strong local hospitals and tax money. Payment from people's own pocket fell to about a tenth of health spending."
+     }
+    ]
+   },
+   "mq": {
+    "text": "Families pay a smaller share for health, but the burden is still heavy. Discuss.",
+    "gs": "GS2",
+    "marks": 15
+   }
   },
   {
    "id": "2611-electoral-rolls-after-the-special-intensive-revi",
@@ -966,13 +1101,153 @@
     "GS3"
    ],
    "title": "Long custody and bail under the UAPA",
-   "text": "The Supreme Court set up a three-judge Bench to decide whether long custody can override the bail bar in Section 43D(5) of the UAPA.",
+   "text": "The Supreme Court has sent to three judges the question whether long custody can override the bail bar in Section 43D(5) of the UAPA. On 16 December the special Bench said that it would first decide two pending bail pleas in January 2027.",
    "from": "Monthly compilation",
-   "src": [],
+   "src": [
+    {
+     "t": "Bar and Bench",
+     "u": "https://www.barandbench.com/news/will-hear-and-try-to-pass-order-on-umar-khalid-sharjeel-imam-bail-pleas-on-january-11-supreme-court"
+    }
+   ],
    "pre": [
-    "Section 43D(5) of the UAPA restricts bail if the accusation appears true at first sight.",
-    "K.A. Najeeb (2021) allowed bail when trial is unduly delayed."
-   ]
+    "Zahoor Ahmad Shah Watali (2019) told courts not to weigh evidence in detail at the bail stage.",
+    "The burden and the bail rules under the PMLA are in Section 45.",
+    "The UAPA extends the time for filing a charge sheet up to 180 days with court approval.",
+    "The NIA Act provides for special courts."
+   ],
+   "background": "Section 43D(5) of the UAPA stops bail when the accusation looks true at first sight. In K.A. Najeeb (2021) the Supreme Court allowed bail because the accused had waited for years without a trial. A later Bench gave less weight to delay. The question has gone to three judges. On 16 December 2026 the special Bench said that it would first decide two pending bail pleas in January 2027 and take up the wider legal question later.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Liberty",
+       "t": "A person who has not been convicted should not spend many years in prison."
+      },
+      {
+       "b": "One rule",
+       "t": "Different Benches had reached different results on similar facts."
+      },
+      {
+       "b": "Speedy trial",
+       "t": "Article 21 includes the right to a trial within a reasonable time."
+      },
+      {
+       "b": "Pressure to work faster",
+       "t": "Agencies must bring witnesses to court if delay can lead to bail."
+      },
+      {
+       "b": "National security",
+       "t": "A clear test also helps the State in truly dangerous cases."
+      },
+      {
+       "b": "Guidance to trial courts",
+       "t": "Lower courts need to know how much evidence they may examine at the bail stage."
+      },
+      {
+       "b": "Effect on other laws",
+       "t": "The answer may guide cases under the PMLA and the NDPS Act, which also restrict bail."
+      },
+      {
+       "b": "Public trust",
+       "t": "People accept strict laws more easily when courts watch their use."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Hard bar",
+       "t": "The judge looks mainly at the police case, so the defence has little room."
+      },
+      {
+       "b": "Many witnesses",
+       "t": "Some cases list hundreds of witnesses and thousands of pages."
+      },
+      {
+       "b": "Few special courts",
+       "t": "One court often handles many other matters."
+      },
+      {
+       "b": "Low conviction",
+       "t": "Official data for 2019-23 show 10,440 arrests and 335 convictions, though trials take years and the two numbers do not cover the same cases."
+      },
+      {
+       "b": "Real threats",
+       "t": "Release of a violent accused can put witnesses in danger."
+      },
+      {
+       "b": "Wide definitions",
+       "t": "Speech and protest may be read together with acts of terror."
+      },
+      {
+       "b": "Lost years",
+       "t": "A person who is acquitted rarely gets compensation."
+      },
+      {
+       "b": "Unequal help",
+       "t": "Well-known accused receive attention, and poor ones are forgotten."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Time limit",
+       "t": "Fix a period after which bail must be considered unless the accused caused the delay."
+      },
+      {
+       "b": "Day-to-day trial",
+       "t": "Special courts should hear these cases without long gaps."
+      },
+      {
+       "b": "Fewer witnesses",
+       "t": "Prosecutors should choose the most important evidence."
+      },
+      {
+       "b": "Strict conditions",
+       "t": "Use travel limits, reporting and protection of witnesses in place of long custody."
+      },
+      {
+       "b": "Early check",
+       "t": "A senior and independent authority should review sanction carefully."
+      },
+      {
+       "b": "Clear terms",
+       "t": "Separate violence and its support from peaceful opinion."
+      },
+      {
+       "b": "Compensation",
+       "t": "Create a simple remedy for wrongful long detention."
+      },
+      {
+       "b": "Yearly data",
+       "t": "Publish the time spent in custody, bail and final result in each case."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "K.A. Najeeb, 2021",
+      "t": "The accused had spent more than five years in custody and many witnesses were still to be heard. The Supreme Court upheld bail in spite of the strict clause."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "United Kingdom",
+      "t": "An independent reviewer reports every year on terrorism laws. Detention before charge in terror cases is limited to 14 days and needs a judge's approval."
+     }
+    ]
+   },
+   "mq": {
+    "text": "Can a strict bail law remain fair when trials take many years? Discuss with reference to the UAPA.",
+    "gs": "GS2",
+    "marks": 15
+   }
   },
   {
    "id": "2611-obc-creamy-layer-status-not-salary-alone",
@@ -1967,11 +2242,151 @@
    "title": "Indian Ocean Rim Association meets in New Delhi",
    "text": "India, chair for 2025 to 2027, hosted the Council of Ministers. The Delhi Communique backed freedom of navigation and the safety of seafarers. On 25 November the Colombo Security Conclave adopted a roadmap for 2026-27 in Male.",
    "from": "Monthly compilation",
-   "src": [],
+   "src": [
+    {
+     "t": "Colombo Times",
+     "u": "https://colombotimes.net/minister-herath-participates-in-the-25th-iora-council-of-ministers-meeting-in-new-delhi/"
+    }
+   ],
    "pre": [
-    "IORA was formed in 1997 and has its secretariat in Mauritius.",
-    "India is a founding member."
-   ]
+    "IORA was formed in 1997 and has its secretariat at Ebène in Mauritius.",
+    "Pakistan is not a member of IORA. China is a dialogue partner.",
+    "SAGAR was announced in 2015 and MAHASAGAR in 2025, both in Mauritius.",
+    "The Indian Ocean Naval Symposium began in 2008."
+   ],
+   "background": "India chairs the Indian Ocean Rim Association for 2025-27 and hosted its ministers in New Delhi on 27 November 2026. Two days earlier the security advisers of the Colombo Security Conclave met in Malé and adopted a roadmap for 2026-27. Both bodies deal with safe seas, crime, disasters and the ocean economy.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Trade route",
+       "t": "Most of India's trade by volume and much of its oil cross this ocean."
+      },
+      {
+       "b": "Seafarers",
+       "t": "Attacks near Hormuz and the Red Sea have killed and injured Indian crew."
+      },
+      {
+       "b": "Neighbours",
+       "t": "Small island States look for help in patrol, health and disaster relief."
+      },
+      {
+       "b": "Leadership",
+       "t": "The chair allows India to bring its own themes to the table."
+      },
+      {
+       "b": "Balance",
+       "t": "Partnership gives countries a choice beside Chinese loans and ports."
+      },
+      {
+       "b": "Blue economy",
+       "t": "Fishing, ports, tourism and marine science can create jobs."
+      },
+      {
+       "b": "Climate",
+       "t": "Cyclones and rising seas are common problems."
+      },
+      {
+       "b": "Data",
+       "t": "Shared pictures of ship movement help to catch smugglers and rescue crews."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Slow decisions",
+       "t": "Agreement of all members is needed, so strong steps are rare."
+      },
+      {
+       "b": "Little money",
+       "t": "The secretariat is small and projects are few."
+      },
+      {
+       "b": "Too many bodies",
+       "t": "Several groups do similar work without clear division."
+      },
+      {
+       "b": "Different interests",
+       "t": "Members include rivals and countries under sanctions."
+      },
+      {
+       "b": "Changing governments",
+       "t": "A new leader in an island State can turn policy around."
+      },
+      {
+       "b": "Illegal fishing",
+       "t": "Large foreign fleets take fish that coastal people need."
+      },
+      {
+       "b": "Limited ships",
+       "t": "The Indian Navy cannot be everywhere at once."
+      },
+      {
+       "b": "Weak follow-up",
+       "t": "Declarations seldom name an office and a date."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Choose three goals",
+       "t": "Focus on safety of crews, illegal fishing and disaster warning."
+      },
+      {
+       "b": "Fund the office",
+       "t": "Members should give regular money and staff."
+      },
+      {
+       "b": "Join the platforms",
+       "t": "Let one centre share data for all friendly groups."
+      },
+      {
+       "b": "Train and equip",
+       "t": "Provide boats, radars and repair along with training."
+      },
+      {
+       "b": "Fair finance",
+       "t": "Offer clear loans for useful projects without hidden terms."
+      },
+      {
+       "b": "Help crews",
+       "t": "Build a common system for rescue, medical care and unpaid wages."
+      },
+      {
+       "b": "Ocean science",
+       "t": "Share research ships and tsunami warnings."
+      },
+      {
+       "b": "Finish on time",
+       "t": "Complete promised projects before announcing new ones."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "IFC-IOR, Gurugram",
+      "t": "The Indian Navy opened this centre in 2018. Officers from partner countries work there and share information on suspicious ships."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "ReCAAP, Asia",
+      "t": "An agreement of 2006 set up an information centre in Singapore on piracy. Quick reporting among States made the Malacca Strait safer."
+     }
+    ]
+   },
+   "mq": {
+    "text": "India wants to be a preferred partner in the Indian Ocean. What limits this aim, and how can it be reached?",
+    "gs": "GS2",
+    "marks": 10
+   }
   },
   {
    "id": "2611-diaspora-and-tighter-mobility",
@@ -1986,9 +2401,144 @@
    "from": "Monthly compilation",
    "src": [],
    "pre": [
-    "A Non-Resident Indian is an Indian citizen who lives abroad. An OCI cardholder is a foreign citizen.",
-    "Pravasi Bharatiya Divas marks Gandhi's return on 9 January 1915."
-   ]
+    "Pravasi Bharatiya Divas began in 2003 after the L.M. Singhvi Committee.",
+    "It is kept on 9 January, the day Gandhi returned from South Africa in 1915.",
+    "An ECR passport needs emigration clearance for work in certain countries.",
+    "Remittances are recorded as secondary income in the current account."
+   ],
+   "background": "More than 3.5 crore people of Indian origin and Indian citizens live abroad. In 2026 stricter visa rules in several countries, wars in West Asia and Ukraine and fraud by agents made movement harder. The next Pravasi Bharatiya Divas is planned in Kolkata from 7 to 9 January 2027.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Money sent home",
+       "t": "India receives more remittances than any other country, about 135 billion dollars in 2024-25."
+      },
+      {
+       "b": "Family income",
+       "t": "Money from the Gulf pays for homes and schools in many districts."
+      },
+      {
+       "b": "Knowledge",
+       "t": "Returning workers bring skills, contacts and capital."
+      },
+      {
+       "b": "Influence",
+       "t": "Indian communities help to build friendly ties with many governments."
+      },
+      {
+       "b": "Services",
+       "t": "Skilled workers abroad support exports of software and health services."
+      },
+      {
+       "b": "Culture",
+       "t": "Food, films, yoga and festivals create a good image."
+      },
+      {
+       "b": "Legal routes",
+       "t": "Mobility agreements with Germany, Japan and others open safer ways."
+      },
+      {
+       "b": "Young population",
+       "t": "Other societies are growing old and need workers."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Visa barriers",
+       "t": "The United States put a fee of 100,000 dollars on certain new H-1B petitions in 2025."
+      },
+      {
+       "b": "War",
+       "t": "Sailors and workers have died in conflict zones."
+      },
+      {
+       "b": "False jobs",
+       "t": "Agents have sent people to scam centres and even into a foreign army."
+      },
+      {
+       "b": "Old law",
+       "t": "The Emigration Act dates from 1983 and does not suit today's movement."
+      },
+      {
+       "b": "Poor conditions",
+       "t": "Some workers lose their passports or wages to employers."
+      },
+      {
+       "b": "Student debt",
+       "t": "Families borrow heavily for courses with weak results."
+      },
+      {
+       "b": "Feeling against migrants",
+       "t": "Attacks and hostile speech have increased in some countries."
+      },
+      {
+       "b": "Return",
+       "t": "People who come back suddenly find few jobs that use their skill."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "New law",
+       "t": "Regulate agents, fees and contracts and punish cheating quickly."
+      },
+      {
+       "b": "Check before travel",
+       "t": "A public list should show approved agents and employers."
+      },
+      {
+       "b": "Training",
+       "t": "Teach language, rights and safety before departure."
+      },
+      {
+       "b": "More destinations",
+       "t": "Agree on skills with Europe, Japan and Australia."
+      },
+      {
+       "b": "Help abroad",
+       "t": "Increase labour officers, shelters and legal aid in missions."
+      },
+      {
+       "b": "Insurance",
+       "t": "Cover crew and workers for war, illness and return."
+      },
+      {
+       "b": "Support for returnees",
+       "t": "Recognise foreign experience and give credit for small firms."
+      },
+      {
+       "b": "Student advice",
+       "t": "Publish job results and costs of foreign courses."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "NORKA Roots, Keralam",
+      "t": "A State agency gives certificates, legal help, insurance and loans to migrants and to those who return."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "Philippines",
+      "t": "A separate department for migrant workers began in 2022. It joins training, contracts, welfare and help on return."
+     }
+    ]
+   },
+   "mq": {
+    "text": "Migration policy should protect workers as well as earn remittances. Discuss in the Indian context.",
+    "gs": "GS2",
+    "marks": 15
+   }
   },
   {
    "id": "2611-india-and-china-talk-on-the-eastern-sector",
@@ -2001,11 +2551,151 @@
    "title": "India and China talk on the eastern sector",
    "text": "A second round of Corps Commander-level talks for Arunachal Pradesh began, focusing on rules of engagement. India sanctioned 26 roads along the Line of Actual Control in the State.",
    "from": "Monthly compilation",
-   "src": [],
+   "src": [
+    {
+     "t": "The Wire",
+     "u": "https://m.thewire.in/article/security/india-china-held-military-talks-in-arunachal-mea/amp"
+    }
+   ],
    "pre": [
-    "The McMahon Line was drawn at the Simla Convention of 1914. China does not accept it.",
-    "The Line of Actual Control has western, middle and eastern sectors."
-   ]
+    "The Line of Actual Control has western, middle and eastern sectors. India counts its length as 3,488 km.",
+    "The Working Mechanism for Consultation and Coordination was set up in 2012.",
+    "Kibithoo is in the Anjaw district of Arunachal Pradesh.",
+    "Tawang is the birthplace of the sixth Dalai Lama."
+   ],
+   "background": "Senior army commanders of India and China held a second round of talks for the eastern sector from 8 November 2026. The first round had been in September at Wacha-Damai. They discussed rules for patrols and ways of avoiding friction before winter. Little has been made public about the result. The two countries have been repairing ties since the patrol arrangement of October 2024 in Ladakh.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Safety",
+       "t": "Clear rules can prevent a push or a stone from becoming a battle."
+      },
+      {
+       "b": "New sector",
+       "t": "Earlier talks dealt mainly with Ladakh, so a channel in the east fills a gap."
+      },
+      {
+       "b": "Direct line",
+       "t": "Local commanders can solve small matters quickly."
+      },
+      {
+       "b": "Trade",
+       "t": "Indian factories still buy many parts and materials from China."
+      },
+      {
+       "b": "Pilgrims and flights",
+       "t": "Travel links have returned step by step."
+      },
+      {
+       "b": "River",
+       "t": "Better contact may help in getting water data for the Brahmaputra."
+      },
+      {
+       "b": "Room for policy",
+       "t": "Lower tension lets India deal with other powers with more confidence."
+      },
+      {
+       "b": "Border people",
+       "t": "Villagers can graze animals and farm with less fear."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "No agreed line",
+       "t": "The two sides do not share the same map of the Line of Actual Control."
+      },
+      {
+       "b": "Troops remain",
+       "t": "Large forces and new buildings stay near the border."
+      },
+      {
+       "b": "Claim on Arunachal",
+       "t": "China uses its own names for places and questions Indian visits."
+      },
+      {
+       "b": "Trust",
+       "t": "The deaths at Galwan in 2020 broke rules that had worked for decades."
+      },
+      {
+       "b": "Trade gap",
+       "t": "India's deficit with China was about 99 billion dollars in 2024-25."
+      },
+      {
+       "b": "Supply pressure",
+       "t": "Limits on rare earths and machines have hurt Indian projects."
+      },
+      {
+       "b": "Help to Pakistan",
+       "t": "Chinese weapons and data strengthen Pakistan."
+      },
+      {
+       "b": "Secrecy",
+       "t": "Without public facts, rumours grow in border areas."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Exchange maps",
+       "t": "Begin with the points where patrols meet most often."
+      },
+      {
+       "b": "Buffer rules",
+       "t": "Announce patrol times and avoid night movement near disputed places."
+      },
+      {
+       "b": "Pull back in steps",
+       "t": "Move heavy weapons first and check the result together."
+      },
+      {
+       "b": "Roads and villages",
+       "t": "Improve roads, phones and work in border villages."
+      },
+      {
+       "b": "River data",
+       "t": "Ask for a new agreement that covers the whole year."
+      },
+      {
+       "b": "Reduce dependence",
+       "t": "Build Indian capacity in medicines, magnets and electronics."
+      },
+      {
+       "b": "Careful investment",
+       "t": "Allow useful Chinese capital with security checks."
+      },
+      {
+       "b": "Tell Parliament",
+       "t": "Give regular facts without revealing military details."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Agreements of 1993 and 1996",
+      "t": "They set rules on peace, force levels and firearms near the line. They worked for many years but failed at Galwan, which shows the need for checking."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "China and Russia",
+      "t": "After fighting on the Ussuri in 1969 they talked for many years. The last part of their long border was settled by agreements up to 2004 and marked by 2008."
+     }
+    ]
+   },
+   "mq": {
+    "text": "Border peace is a condition for better relations with China, not their result. Discuss.",
+    "gs": "GS2",
+    "marks": 15
+   }
   },
   {
    "id": "2611-free-trade-agreements-from-signing-to-using",
@@ -2016,13 +2706,153 @@
     "GS3"
    ],
    "title": "Free trade agreements: from signing to using",
-   "text": "The Prime Minister asked industry whether it had planned to use India's many trade agreements. The India-EU agreement, concluded in January 2026, was awaiting signature.",
+   "text": "The Prime Minister asked industry whether it had planned to use India's many trade agreements. The agreement with the European Union was signed in Brussels on 16 December 2026 and must still be ratified.",
    "from": "Monthly compilation",
-   "src": [],
+   "src": [
+    {
+     "t": "Bernama, India and EU sign agreement",
+     "u": "https://www.bernama.com/en/world/news.php?id=2649067"
+    }
+   ],
    "pre": [
-    "EFTA has four members: Switzerland, Norway, Iceland and Liechtenstein.",
-    "Rules of origin decide which goods can use a lower duty."
-   ]
+    "India left the RCEP talks in November 2019.",
+    "An early harvest scheme lowers duty on selected goods before the full agreement.",
+    "TEPA with EFTA has been in force since 1 October 2025.",
+    "A customs union has a common external tariff. A free trade area does not."
+   ],
+   "background": "India has signed several new trade agreements. The one with the United Kingdom came into force in July 2026, Oman's in June and New Zealand's in October. The agreement with the European Union was signed in Brussels on 16 December 2026 and still needs ratification. The Prime Minister has asked companies to use these agreements. Many exporters do not, because the rules are difficult.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "New markets",
+       "t": "Textiles, leather, gems and engineering goods gain lower duties."
+      },
+      {
+       "b": "Less dependence",
+       "t": "Several buyers protect India when one country raises tariffs."
+      },
+      {
+       "b": "Investment",
+       "t": "The EFTA countries promised to aim at 100 billion dollars over 15 years."
+      },
+      {
+       "b": "Cheaper inputs",
+       "t": "Industry can buy machines and materials at a lower price."
+      },
+      {
+       "b": "Services",
+       "t": "Professionals gain easier entry in some markets."
+      },
+      {
+       "b": "Standards",
+       "t": "Better quality for Europe also helps Indian consumers."
+      },
+      {
+       "b": "Farm products",
+       "t": "Fruit, rice, spices and sea food can reach more buyers."
+      },
+      {
+       "b": "Political ties",
+       "t": "Trade gives long-term weight to friendship."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Low use",
+       "t": "Many small firms do not know which duty applies to their goods."
+      },
+      {
+       "b": "Origin rules",
+       "t": "Proof of where each part was made needs time and money."
+      },
+      {
+       "b": "Imports rise faster",
+       "t": "After some earlier agreements India's deficit became larger."
+      },
+      {
+       "b": "Carbon charge",
+       "t": "The European Union can still charge for emissions in steel and aluminium."
+      },
+      {
+       "b": "Farmers and dairy",
+       "t": "Cheap imports can hurt millions of small producers."
+      },
+      {
+       "b": "Standards",
+       "t": "A shipment may be stopped for residue, labels or tests."
+      },
+      {
+       "b": "Ratification",
+       "t": "A signature does not open the market until legal steps are complete."
+      },
+      {
+       "b": "Lost revenue",
+       "t": "Lower duty reduces income for the budget in the first years."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "One help window",
+       "t": "Show the duty, the rule and the form for each product."
+      },
+      {
+       "b": "Digital certificate",
+       "t": "Issue proof of origin quickly and without repeated visits."
+      },
+      {
+       "b": "Sector teams",
+       "t": "Prepare a plan for textiles, food, medicines and engineering."
+      },
+      {
+       "b": "Laboratories",
+       "t": "Build accepted testing centres near clusters."
+      },
+      {
+       "b": "Safeguards",
+       "t": "Act fast when imports suddenly rise or goods are rerouted."
+      },
+      {
+       "b": "Green support",
+       "t": "Help small firms to measure and reduce carbon."
+      },
+      {
+       "b": "Review old pacts",
+       "t": "Improve the agreements with ASEAN and Korea."
+      },
+      {
+       "b": "Publish use",
+       "t": "Report each year how much trade used each agreement."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "India and the UAE",
+      "t": "Since May 2022 a quick certificate system and strong business contacts helped many exporters to use the agreement. Trade in goods grew to about 100 billion dollars in 2024-25."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "Vietnam",
+      "t": "It trained exporters and issued certificates online for its European and Pacific agreements. This helped firms to use lower duties in shoes, clothes and electronics."
+     }
+    ]
+   },
+   "mq": {
+    "text": "Signing trade agreements is easier than using them. Discuss the barriers faced by Indian exporters.",
+    "gs": "GS3",
+    "marks": 15
+   }
   },
   {
    "id": "2611-first-summit-of-the-us-china-and-russia",
@@ -2790,13 +3620,153 @@
     "GS3"
    ],
    "title": "Record exports, wide deficit",
-   "text": "Goods exports reached $49.47 billion in October and imports $89.35 billion, leaving a deficit of $39.88 billion. Net FDI was minus $4.95 billion in September.",
+   "text": "Goods exports reached a record $49.47 billion in October. In November imports rose to about $91.7 billion, and the goods deficit reached a record of about $49.6 billion. Oil and gold explain much of the rise.",
    "from": "Monthly compilation",
-   "src": [],
+   "src": [
+    {
+     "t": "Business Standard, 14 December 2026",
+     "u": "https://www.business-standard.com/economy/news/india-s-trade-deficit-balloons-to-record-49-6-billion-as-imports-surge-126121401381_1.html"
+    }
+   ],
    "pre": [
-    "The current account covers goods, services, income and transfers.",
-    "Services exports and remittances reduce India's goods deficit."
-   ]
+    "The current account includes goods, services, primary income and secondary income.",
+    "Net FDI is gross inflow minus repatriation and outward investment by residents.",
+    "Foreign exchange reserves include currency assets, gold, SDRs and the reserve position in the IMF.",
+    "SDRs were created by the IMF in 1969."
+   ],
+   "background": "Goods exports reached a record 49.47 billion dollars in October 2026, partly because firms sent goods early before new American duties. In November imports rose to about 91.7 billion dollars and the goods deficit to a record of about 49.6 billion. Oil and gold explain much of the rise. Services exports and money sent by Indians abroad reduce the total gap.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Export strength",
+       "t": "Phones, clothes and engineering goods found more buyers."
+      },
+      {
+       "b": "Services",
+       "t": "Software and business services earn over 40 billion dollars a month."
+      },
+      {
+       "b": "Remittances",
+       "t": "Money from workers abroad supports the current account."
+      },
+      {
+       "b": "Reserves",
+       "t": "Large reserves of foreign currency give time in a crisis."
+      },
+      {
+       "b": "Better mix",
+       "t": "High-value products reduce dependence on raw materials."
+      },
+      {
+       "b": "Jobs",
+       "t": "Exports of clothes and leather employ many women."
+      },
+      {
+       "b": "Portfolio money",
+       "t": "Foreign investors returned to Indian markets in November."
+      },
+      {
+       "b": "Learning",
+       "t": "Global buyers push firms towards better quality."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Oil",
+       "t": "India imports close to 90 per cent of its crude oil."
+      },
+      {
+       "b": "Gold",
+       "t": "High gold imports use foreign currency without adding to production."
+      },
+      {
+       "b": "Early shipping",
+       "t": "A record month may be followed by weaker ones."
+      },
+      {
+       "b": "Weak net FDI",
+       "t": "Money taken home and invested abroad can be larger than new investment in some months."
+      },
+      {
+       "b": "Quick capital",
+       "t": "Funds in shares and bonds can leave in days."
+      },
+      {
+       "b": "Few products",
+       "t": "Phone exports depend on a small number of firms."
+      },
+      {
+       "b": "Imported parts",
+       "t": "A part of export earnings goes back to pay for components."
+      },
+      {
+       "b": "Rupee",
+       "t": "A weaker rupee helps sellers but makes oil and food costlier."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Save oil",
+       "t": "Expand electric transport, public buses and domestic energy."
+      },
+      {
+       "b": "Better savings",
+       "t": "Offer safe choices in place of physical gold."
+      },
+      {
+       "b": "More buyers",
+       "t": "Use new trade agreements in Europe, the Gulf and Africa."
+      },
+      {
+       "b": "Make parts",
+       "t": "Support components for phones, solar and medicines."
+      },
+      {
+       "b": "Stable rules",
+       "t": "Give investors clear taxes and quick approvals."
+      },
+      {
+       "b": "Long-term money",
+       "t": "Prefer factories and roads to short-term debt."
+      },
+      {
+       "b": "Lower logistics cost",
+       "t": "Improve ports, rail freight and customs."
+      },
+      {
+       "b": "Help small exporters",
+       "t": "Give credit, insurance and testing at low cost."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Crisis of 1991",
+      "t": "Reserves had fallen to cover only a few weeks of imports. Gold was pledged, and reforms opened trade and investment. The lesson is to build strength before a shock."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "Vietnam",
+      "t": "Trade agreements, industrial parks and foreign investment turned it into a large exporter. Its high dependence on foreign firms and one big market is a warning."
+     }
+    ]
+   },
+   "mq": {
+    "text": "A record export month does not mean a strong external sector. Discuss.",
+    "gs": "GS3",
+    "marks": 15
+   }
   },
   {
    "id": "2611-labour-codes-at-one-year",
@@ -2810,9 +3780,144 @@
    "from": "Monthly compilation",
    "src": [],
    "pre": [
-    "The four codes came into force on 21 November 2025.",
-    "They cover wages, industrial relations, social security and occupational safety."
-   ]
+    "The four codes cover wages, industrial relations, social security and occupational safety.",
+    "Labour is in the Concurrent List. Regulation of mines and oilfields is in the Union List.",
+    "Article 43 speaks of a living wage and Article 43A of workers' share in management.",
+    "The Periodic Labour Force Survey began in 2017."
+   ],
+   "background": "Four labour codes came into force on 21 November 2025 and replaced 29 central laws. After one year the picture is mixed. Firms have fewer laws to follow, and gig workers are recognised. Real factory wages rose by only 0.7 per cent in 2024-25, and many States still had to complete their rules.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Simpler law",
+       "t": "One set of terms replaces many different definitions."
+      },
+      {
+       "b": "Minimum wage for all",
+       "t": "The right is no longer limited to listed occupations."
+      },
+      {
+       "b": "Gig workers",
+       "t": "App-based drivers and riders entered the law on social security."
+      },
+      {
+       "b": "Written appointment",
+       "t": "A letter helps a worker to prove the job and the wage."
+      },
+      {
+       "b": "Women",
+       "t": "Night work is possible with consent and safety measures."
+      },
+      {
+       "b": "Health check",
+       "t": "Yearly examination is planned for workers."
+      },
+      {
+       "b": "Larger firms",
+       "t": "A higher limit for permission may encourage factories to grow."
+      },
+      {
+       "b": "Formal jobs",
+       "t": "Fixed-term workers should get benefits like regular staff in the same work."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Easier removal",
+       "t": "Units with fewer than 300 workers can close or lay off without prior permission."
+      },
+      {
+       "b": "Weaker strike",
+       "t": "Notice rules make a legal strike difficult."
+      },
+      {
+       "b": "Most are informal",
+       "t": "Nearly nine in ten workers have no regular protection."
+      },
+      {
+       "b": "Slow rules",
+       "t": "Labour is a concurrent subject, so rights differ until States act."
+      },
+      {
+       "b": "Few inspectors",
+       "t": "A right without checking remains on paper."
+      },
+      {
+       "b": "Unclear floor wage",
+       "t": "A meaningful national floor has long been awaited."
+      },
+      {
+       "b": "Low pay",
+       "t": "Profits of companies grew faster than wages."
+      },
+      {
+       "b": "Unpaid family work",
+       "t": "A part of the rise in jobs is help in family farms and shops."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Set the floor",
+       "t": "Announce a national floor wage and change it with prices."
+      },
+      {
+       "b": "Complete rules",
+       "t": "States should publish them in simple language."
+      },
+      {
+       "b": "Fund for gig workers",
+       "t": "Collect a clear contribution from platforms and show each worker's account."
+      },
+      {
+       "b": "Smart inspection",
+       "t": "Use random checks and publish results."
+      },
+      {
+       "b": "Voice of workers",
+       "t": "Consult unions and small firms every six months."
+      },
+      {
+       "b": "Portable benefits",
+       "t": "Let a migrant carry insurance and provident fund to another State."
+      },
+      {
+       "b": "Reward good jobs",
+       "t": "Link industrial support with formal employment."
+      },
+      {
+       "b": "Skills",
+       "t": "Combine apprenticeship with a real contract and fair pay."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Tamil Nadu",
+      "t": "Factories for electronics and shoes employ large numbers of women, with hostels and buses nearby. Safety and freedom in hostels remain part of the test."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "Germany",
+      "t": "In large companies workers' representatives sit on supervisory boards. This helps to solve conflicts before a strike."
+     }
+    ]
+   },
+   "mq": {
+    "text": "Have the labour codes balanced flexibility for firms with security for workers? Examine after one year.",
+    "gs": "GS3",
+    "marks": 15
+   }
   },
   {
    "id": "2611-banking-provisioning-and-liquidity",
@@ -2824,11 +3929,151 @@
    "title": "Banking: provisioning and liquidity",
    "text": "The RBI cut the minimum daily cash reserve balance from 99% to 90% of the requirement from 1 December. The Expected Credit Loss model takes effect from 1 April 2027.",
    "from": "Monthly compilation",
-   "src": [],
+   "src": [
+    {
+     "t": "Outlook Business on expected credit loss",
+     "u": "https://www.outlookbusiness.com/economy-and-policy/ecl-framework-proposed-to-be-implemented-from-april-1-2027-rbi-governor"
+    }
+   ],
    "pre": [
-    "A loan becomes an NPA when payment is overdue for more than 90 days.",
-    "An expected credit loss system sets money aside before default."
-   ]
+    "CRR is kept as cash with the RBI. SLR is kept in liquid assets such as government securities.",
+    "A loan becomes non-performing when payment is overdue for more than 90 days.",
+    "Basel III asks for a capital conservation buffer.",
+    "The Banking Regulation Act dates from 1949 and the RBI Act from 1934."
+   ],
+   "background": "From 1 April 2027 Indian banks will have to set money aside for losses that they expect and not only for losses that have already appeared. The change is called expected credit loss. Banks may spread its effect on capital until 2030-31. The RBI also relaxed the daily balance that banks must keep under the cash reserve ratio from 1 December 2026.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Early warning",
+       "t": "A bank prepares for trouble before a loan fails."
+      },
+      {
+       "b": "Safer deposits",
+       "t": "Better buffers protect savers."
+      },
+      {
+       "b": "World standard",
+       "t": "Indian accounts come closer to IFRS 9."
+      },
+      {
+       "b": "Honest books",
+       "t": "Weak loans cannot be hidden for long."
+      },
+      {
+       "b": "Better lending",
+       "t": "Banks will study risk more carefully."
+      },
+      {
+       "b": "Low bad loans",
+       "t": "The change begins at a time when gross bad loans are at a low level."
+      },
+      {
+       "b": "Easier cash management",
+       "t": "A lower daily balance gives banks more freedom within the fortnight."
+      },
+      {
+       "b": "Lesson from the past",
+       "t": "The bad loan crisis of the last decade showed the cost of late action."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Lower profit",
+       "t": "Extra provisions reduce profit in the first years."
+      },
+      {
+       "b": "Pressure on public banks",
+       "t": "They may need more capital than others."
+      },
+      {
+       "b": "Less credit",
+       "t": "Small borrowers may face higher interest or refusal."
+      },
+      {
+       "b": "Data and models",
+       "t": "Estimates need long and clean records."
+      },
+      {
+       "b": "Judgment",
+       "t": "Two banks can value the same loan differently."
+      },
+      {
+       "b": "Large non-bank lenders",
+       "t": "Trouble in one company can spread, as IL&FS showed in 2018."
+      },
+      {
+       "b": "Low recovery",
+       "t": "A written-off loan is still a loss if little money returns."
+      },
+      {
+       "b": "Fraud",
+       "t": "Digital fraud can weaken trust even when loans are sound."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Slow start",
+       "t": "Use the transition period and check results each quarter."
+      },
+      {
+       "b": "Good data",
+       "t": "Share default data through credit information systems."
+      },
+      {
+       "b": "Protect small firms",
+       "t": "Expand credit guarantees and loans based on cash flow."
+      },
+      {
+       "b": "Independent check",
+       "t": "Test the models of each bank."
+      },
+      {
+       "b": "Capital plan",
+       "t": "Banks should raise capital before they need it."
+      },
+      {
+       "b": "Faster courts",
+       "t": "Reduce delay under the bankruptcy law and in debt tribunals."
+      },
+      {
+       "b": "Watch large lenders",
+       "t": "Apply strong rules to big non-bank companies."
+      },
+      {
+       "b": "Tell the public",
+       "t": "Publish write-offs and later recoveries in the same table."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Asset quality review, 2015",
+      "t": "The RBI asked banks to show their real bad loans. The figures rose at first, but recapitalisation and the bankruptcy law later improved the system."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "European Union",
+      "t": "When IFRS 9 began in 2018 banks could spread the effect on capital over five years. India is using a similar idea of transition."
+     }
+    ]
+   },
+   "mq": {
+    "text": "Setting money aside early makes banks safer but may slow credit. Discuss the expected credit loss system.",
+    "gs": "GS3",
+    "marks": 10
+   }
   },
   {
    "id": "2611-the-rice-paradox-record-stocks-rising-prices",
@@ -2842,9 +4087,144 @@
    "from": "Monthly compilation",
    "src": [],
    "pre": [
-    "The FCI was set up under an Act of 1964.",
-    "Virtual water is the water used to produce a good that is traded."
-   ]
+    "Rice is mainly a kharif crop and needs high temperature and water.",
+    "APEDA promotes exports of farm products under the Ministry of Commerce.",
+    "The Open Market Sale Scheme lets the FCI sell surplus grain.",
+    "Alternate wetting and drying reduces methane from paddy."
+   ],
+   "background": "India held a record 55.5 million tonnes of rice in the central pool on 1 October 2026. Prices in the market still rose after a weak monsoon. The government asked traders to declare stocks every week and planned larger sales from its stores. India is also the world's largest exporter of rice, so its decisions affect food prices in many countries.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Safety",
+       "t": "A large stock protects the poor in a bad year."
+      },
+      {
+       "b": "Ration system",
+       "t": "The food law needs regular grain for about 80 crore people."
+      },
+      {
+       "b": "Farm income",
+       "t": "Sure purchase supports paddy growers in several States."
+      },
+      {
+       "b": "World food",
+       "t": "Many countries in Africa and Asia depend on Indian rice."
+      },
+      {
+       "b": "Foreign exchange",
+       "t": "Rice exports earn over 11 billion dollars a year."
+      },
+      {
+       "b": "Tool against hoarding",
+       "t": "Weekly declaration shows who is holding grain."
+      },
+      {
+       "b": "Basmati",
+       "t": "A protected name gives a better price for a special product."
+      },
+      {
+       "b": "Nutrition",
+       "t": "Fortified rice can add iron and vitamins."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Water",
+       "t": "One kilogram of rice may need 3,000 litres of water or more in the field."
+      },
+      {
+       "b": "Falling wells",
+       "t": "Punjab and Haryana use groundwater faster than it returns."
+      },
+      {
+       "b": "Storage cost",
+       "t": "Extra stock costs money and may spoil."
+      },
+      {
+       "b": "Stock and shop",
+       "t": "Grain in a government store does not lower prices until it is sold in time."
+      },
+      {
+       "b": "Smoke and gas",
+       "t": "Paddy straw is burnt, and flooded fields release methane."
+      },
+      {
+       "b": "Sudden bans",
+       "t": "Export limits lose buyers and lower the farm price."
+      },
+      {
+       "b": "One crop",
+       "t": "Farmers avoid pulses and oilseeds because purchase is uncertain."
+      },
+      {
+       "b": "Unequal purchase",
+       "t": "A few States provide a large part of the grain bought."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Sell early",
+       "t": "Release rice when prices begin to rise and not after."
+      },
+      {
+       "b": "Clear rule",
+       "t": "Announce the price or stock level at which export limits will start."
+      },
+      {
+       "b": "Pay for less water",
+       "t": "Reward farmers who change crop or method."
+      },
+      {
+       "b": "Buy other crops",
+       "t": "Make purchase of pulses and millets as certain as rice."
+      },
+      {
+       "b": "Direct seeding",
+       "t": "Spread methods that save water, with support for weed control."
+      },
+      {
+       "b": "Right price of power",
+       "t": "Give cash support in place of unlimited free power for pumps."
+      },
+      {
+       "b": "Modern stores",
+       "t": "Use silos and move grain to States with shortage."
+      },
+      {
+       "b": "Grow in the right place",
+       "t": "Shift some paddy to eastern States with better rain."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Punjab's law of 2009",
+      "t": "Farmers may not transplant paddy before a fixed date. This saved some water, but a later harvest also shortened the time for clearing straw."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "Vietnam",
+      "t": "It plans one million hectares of low-emission rice in the Mekong Delta by 2030 with less water and less seed."
+     }
+    ]
+   },
+   "mq": {
+    "text": "India's rice success hides a water problem. Discuss with reference to stocks, prices and exports.",
+    "gs": "GS3",
+    "marks": 15
+   }
   },
   {
    "id": "2611-support-for-grid-scale-energy-storage",
@@ -2856,11 +4236,151 @@
    "title": "Support for grid-scale energy storage",
    "text": "The Cabinet approved viability gap funding of ₹14,500 crore for 92 GWh of storage: 60 GWh pumped storage, 30 GWh batteries and 2 GWh of new technologies.",
    "from": "Monthly compilation",
-   "src": [],
+   "src": [
+    {
+     "t": "PIB, 4 November 2026",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2332486&lang=1&reg=3"
+    }
+   ],
    "pre": [
-    "Pumped storage moves water uphill when power is cheap and releases it when demand is high.",
-    "Viability gap funding is a grant that makes a project financially possible."
-   ]
+    "GW measures power and GWh measures energy.",
+    "Pumped storage is the oldest and largest form of grid storage in the world.",
+    "Viability gap funding helps a project that is useful but not profitable alone.",
+    "The battery cell incentive covers advanced chemistry cells."
+   ],
+   "background": "Solar power is highest at noon, while people use most power in the evening. Storage moves energy from one time to another. On 4 November 2026 the Cabinet approved ₹14,500 crore for 92 GWh: 60 from pumped storage, 30 from batteries and 2 from new methods. The projects are expected to need about ₹97,600 crore in all, so most of the money must come from developers.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Evening power",
+       "t": "Solar energy can light homes after sunset."
+      },
+      {
+       "b": "Less waste",
+       "t": "Plants need not be switched off when there is too much sun."
+      },
+      {
+       "b": "Stable grid",
+       "t": "Batteries answer in less than a second."
+      },
+      {
+       "b": "Clean goal",
+       "t": "Storage makes the target of 500 GW of non-fossil capacity useful."
+      },
+      {
+       "b": "Fewer costly plants",
+       "t": "Less coal and gas is needed for short peaks."
+      },
+      {
+       "b": "Industry",
+       "t": "Rules on local content can support battery making."
+      },
+      {
+       "b": "Open bidding",
+       "t": "Competition can reduce the price."
+      },
+      {
+       "b": "Two methods",
+       "t": "Water stores energy for many hours, and batteries can be built quickly."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Weak buyers",
+       "t": "Power distribution companies carry heavy losses and may pay late."
+      },
+      {
+       "b": "Imported cells",
+       "t": "Batteries still depend on foreign minerals and technology."
+      },
+      {
+       "b": "Land and forests",
+       "t": "Pumped storage needs reservoirs, roads and consent of local people."
+      },
+      {
+       "b": "Long building time",
+       "t": "A hydro project may take five years or more."
+      },
+      {
+       "b": "No clear price",
+       "t": "Storage earns little if power costs the same all day."
+      },
+      {
+       "b": "Fire and waste",
+       "t": "Batteries need safe design and recycling."
+      },
+      {
+       "b": "Limited support",
+       "t": "Public money covers only about 15 per cent of the planned investment."
+      },
+      {
+       "b": "Heat",
+       "t": "Hot weather can reduce the life of batteries."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Time-based tariff",
+       "t": "Charge less at noon and more in the evening, and protect poor homes."
+      },
+      {
+       "b": "Repair discoms",
+       "t": "Reduce theft and pay subsidies on time."
+      },
+      {
+       "b": "Use old dams",
+       "t": "Add pumps to existing reservoirs before building new ones."
+      },
+      {
+       "b": "Fair market",
+       "t": "Pay storage for keeping the grid steady."
+      },
+      {
+       "b": "Local making",
+       "t": "Combine research, minerals and recycling."
+      },
+      {
+       "b": "Safety rules",
+       "t": "Set fire standards and train local crews."
+      },
+      {
+       "b": "Consent and benefit",
+       "t": "Share income with villages near a project."
+      },
+      {
+       "b": "Test new ideas",
+       "t": "Support heat, compressed air and sodium batteries on a small scale."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Tehri, Uttarakhand",
+      "t": "A pumped storage plant of 1,000 MW uses two reservoirs of the Tehri complex. It shows how an old project can serve a new need."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "South Australia",
+      "t": "The Hornsdale battery opened in 2017 after a large power failure. It helped to steady the grid and reduce the cost of support services."
+     }
+    ]
+   },
+   "mq": {
+    "text": "Without storage, more solar power may not mean more clean power. Discuss.",
+    "gs": "GS3",
+    "marks": 10
+   }
   },
   {
    "id": "2611-core-industries-grow-10-9-in-october",
@@ -3777,11 +5297,151 @@
    "title": "Great Nicobar: port in a biodiversity hotspot",
    "text": "The Calcutta High Court deferred to 13 January 2027 its hearing on alleged violations of the Forest Rights Act. A survey recorded 643 leatherback nests at Galathea Bay in 2023-24.",
    "from": "Monthly compilation",
-   "src": [],
+   "src": [
+    {
+     "t": "Scroll",
+     "u": "https://scroll.in/latest/1092727/great-nicobar-project-hc-upholds-maintainability-of-pleas-alleging-forest-rights-act-violations"
+    }
+   ],
    "pre": [
-    "Indira Point on Great Nicobar is India's southernmost point.",
-    "The Shompen are a particularly vulnerable tribal group of the island."
-   ]
+    "Great Nicobar is a biosphere reserve and joined the UNESCO network in 2013.",
+    "The leatherback is the largest living turtle and has no hard shell.",
+    "The Ten Degree Channel separates the Andaman and Nicobar groups.",
+    "The Nicobar megapode builds mounds of sand and leaves to warm its eggs."
+   ],
+   "background": "The project includes a port at Galathea Bay, an airport, a power plant and a township. It needs about 130 sq km of forest according to the clearance, and other reports in the court case speak of 166 sq km. The Calcutta High Court is hearing whether the Forest Rights Act was followed. The next date reported is 13 January 2027.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Location",
+       "t": "The island lies close to the route through the Malacca Strait."
+      },
+      {
+       "b": "Transhipment",
+       "t": "Indian containers now often change ships at Colombo or Singapore."
+      },
+      {
+       "b": "Defence",
+       "t": "A stronger airfield and port help in watching the sea."
+      },
+      {
+       "b": "Services",
+       "t": "Islanders need better health, schools and transport."
+      },
+      {
+       "b": "Disaster support",
+       "t": "A good port and airfield can speed relief after a tsunami."
+      },
+      {
+       "b": "Trade income",
+       "t": "Fees now paid to foreign ports may stay in India."
+      },
+      {
+       "b": "Jobs",
+       "t": "Building and running the port can create work."
+      },
+      {
+       "b": "Regional role",
+       "t": "India can help ships and neighbours in the eastern Indian Ocean."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Turtles",
+       "t": "Galathea Bay is one of the most important nesting beaches of the leatherback in the region."
+      },
+      {
+       "b": "Old forest",
+       "t": "New trees in another State cannot replace an island rainforest."
+      },
+      {
+       "b": "Shompen",
+       "t": "A small community with little outside contact may face disease and loss of land."
+      },
+      {
+       "b": "Consent",
+       "t": "The Tribal Council withdrew its earlier agreement in 2022."
+      },
+      {
+       "b": "Earthquake",
+       "t": "The island is in the highest risk area. The tsunami of 2004 lowered parts of its coast."
+      },
+      {
+       "b": "New settlers",
+       "t": "A large township would change the balance of population and water use."
+      },
+      {
+       "b": "Market doubt",
+       "t": "Success needs shipping lines that already use strong ports."
+      },
+      {
+       "b": "Closed reports",
+       "t": "Some findings were kept from the public for reasons of security."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Settle rights first",
+       "t": "Complete the process under the Forest Rights Act with real information."
+      },
+      {
+       "b": "Move the port",
+       "t": "Study sites that avoid the nesting beach."
+      },
+      {
+       "b": "Independent science",
+       "t": "Let outside experts check turtle, coral and earthquake data."
+      },
+      {
+       "b": "Protect the Shompen",
+       "t": "Keep strict limits on contact, roads and tourism."
+      },
+      {
+       "b": "Small steps",
+       "t": "Separate defence needs from the large township."
+      },
+      {
+       "b": "Publish",
+       "t": "Share all reports that do not harm security."
+      },
+      {
+       "b": "Compare",
+       "t": "Test the traffic forecast against Vizhinjam and other ports."
+      },
+      {
+       "b": "Stop point",
+       "t": "Set limits for damage at which work must halt."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Vizhinjam, Keralam",
+      "t": "India's first deep-water transhipment port began commercial work in December 2024. It serves part of the same need, though fishers protested about the coast."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "Galápagos, Ecuador",
+      "t": "Strict limits on settlement, ships and visitors protect a unique island group. Income comes mainly from controlled tourism."
+     }
+    ]
+   },
+   "mq": {
+    "text": "Can a strategic project on a fragile island respect nature and tribal rights? Discuss the case of Great Nicobar.",
+    "gs": "GS3",
+    "marks": 15
+   }
   },
   {
    "id": "2611-tigers-cheetahs-and-elephants",
@@ -3795,9 +5455,144 @@
    "from": "Monthly compilation",
    "src": [],
    "pre": [
-    "Project Tiger began in 1973 and Project Elephant in 1992.",
-    "The first cheetahs from Namibia reached Kuno in September 2022."
-   ]
+    "The National Tiger Conservation Authority was formed under a change of 2006 in the Wild Life Act.",
+    "Section 38V deals with the Tiger Conservation Plan.",
+    "Cheetahs came from Namibia in 2022 and South Africa in 2023.",
+    "The elephant is the national heritage animal of India, declared in 2010."
+   ],
+   "background": "India has about three-quarters of the world's wild tigers and more than half of all Asian elephants. In November 2026 Maharashtra withdrew the conservation plans of four tiger reserves that were waiting for approval, after complaints that they delayed roads and other works. India also reported 62 cheetahs, of which 43 were born in the country.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "World duty",
+       "t": "The survival of the tiger depends mostly on India."
+      },
+      {
+       "b": "Forest and water",
+       "t": "A protected reserve also protects streams and carbon."
+      },
+      {
+       "b": "Legal plan",
+       "t": "The Wild Life Act asks for a conservation plan for each tiger reserve."
+      },
+      {
+       "b": "Corridors",
+       "t": "Safe paths prevent small groups from breeding only among themselves."
+      },
+      {
+       "b": "Recovery",
+       "t": "Births of cheetahs and release of bustards bring hope."
+      },
+      {
+       "b": "Science",
+       "t": "DNA from dung gave the first such national count of elephants: 22,446."
+      },
+      {
+       "b": "Local income",
+       "t": "Guides, homestays and crafts can earn from wildlife."
+      },
+      {
+       "b": "Culture",
+       "t": "Tigers and elephants are part of art, faith and memory."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Roads and mines",
+       "t": "Works cut corridors and bring noise and light."
+      },
+      {
+       "b": "Withdrawal of plans",
+       "t": "A reserve without an approved plan is weaker against new projects."
+      },
+      {
+       "b": "Human loss",
+       "t": "Elephants and people both die where fields and paths meet."
+      },
+      {
+       "b": "Late payment",
+       "t": "Families wait months for compensation."
+      },
+      {
+       "b": "Electric fences",
+       "t": "Illegal live wires kill elephants and other animals."
+      },
+      {
+       "b": "Cheetah risk",
+       "t": "Space, prey and disease will decide whether the group can last."
+      },
+      {
+       "b": "Bustards",
+       "t": "Power lines are dangerous for a bird that has fewer than 200 individuals."
+      },
+      {
+       "b": "Displacement",
+       "t": "Tribal people may lose homes without proper consent."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Approve soon",
+       "t": "The national authority and the State should finish plans within a fixed time."
+      },
+      {
+       "b": "Avoid first",
+       "t": "Move a road before thinking of a bridge or tunnel."
+      },
+      {
+       "b": "Animal passages",
+       "t": "Build and maintain crossings where animals already walk."
+      },
+      {
+       "b": "Early alert",
+       "t": "Use cameras, phones and local watchers near villages."
+      },
+      {
+       "b": "Pay in days",
+       "t": "Send compensation straight to the account after a quick check."
+      },
+      {
+       "b": "Respect rights",
+       "t": "Recognise community forest rights and share tourism income."
+      },
+      {
+       "b": "Restore habitat",
+       "t": "Remove Lantana and bring back grass and water."
+      },
+      {
+       "b": "Safe wires",
+       "t": "Put lines underground or mark them in bustard areas."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "NH-44, Pench",
+      "t": "Large underpasses allow tigers, wild dogs and deer to cross below the highway. Cameras have recorded regular use."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "Kenya",
+      "t": "Beehive fences keep many elephants away from fields and give farmers honey. The method is cheap but needs care and water for bees."
+     }
+    ]
+   },
+   "mq": {
+    "text": "Conservation fails when people and corridors are left out. Discuss with recent examples.",
+    "gs": "GS3",
+    "marks": 15
+   }
   },
   {
    "id": "2611-cyclone-akvan",
@@ -3812,9 +5607,144 @@
    "from": "Monthly compilation",
    "src": [],
    "pre": [
-    "A cyclonic storm has winds of 62 to 88 km an hour.",
-    "Cyclones in the northern hemisphere turn anticlockwise."
-   ]
+    "Cyclones of the north Indian Ocean are named from a list of 13 countries. Iran gave the name Akvan.",
+    "A severe cyclonic storm has winds of 89 to 117 km an hour.",
+    "The Prime Minister chairs the National Disaster Management Authority.",
+    "Warm water above about 26.5 degrees Celsius helps a cyclone to form."
+   ],
+   "background": "Cyclone Akvan weakened before it crossed the coast near Gopalpur on 20 November 2026. It brought heavy rain to Odisha and West Bengal. India now loses far fewer lives in cyclones than in 1999, when the super cyclone in Odisha killed about 10,000 people. Loss of homes, crops and power lines is still large.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Lives saved",
+       "t": "Forecasts and evacuation have reduced deaths greatly."
+      },
+      {
+       "b": "Trust",
+       "t": "People leave their homes when earlier warnings were correct."
+      },
+      {
+       "b": "Local shelters",
+       "t": "Schools and halls near the coast give safe space."
+      },
+      {
+       "b": "Phone alerts",
+       "t": "Messages can now reach people in a chosen area and language."
+      },
+      {
+       "b": "Trained force",
+       "t": "The NDRF and State teams arrive before the storm."
+      },
+      {
+       "b": "Institutions",
+       "t": "The law of 2005 created national, State and district authorities."
+      },
+      {
+       "b": "Regional help",
+       "t": "India's weather office also warns other countries around the ocean."
+      },
+      {
+       "b": "Learning",
+       "t": "Each storm improves plans for the next one."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Fast growth",
+       "t": "Warm water can turn a weak storm into a strong one within a day."
+      },
+      {
+       "b": "West coast",
+       "t": "The Arabian Sea has seen more strong storms in recent years."
+      },
+      {
+       "b": "Money lost",
+       "t": "Poor families lose boats, animals and savings."
+      },
+      {
+       "b": "Flood in cities",
+       "t": "Drains are too small, and wetlands have been filled."
+      },
+      {
+       "b": "Lost mangroves",
+       "t": "The coast loses its natural wall."
+      },
+      {
+       "b": "Weak houses",
+       "t": "Many homes cannot stand strong wind."
+      },
+      {
+       "b": "Little insurance",
+       "t": "Fishers and small traders are rarely covered."
+      },
+      {
+       "b": "Forgotten groups",
+       "t": "Old, disabled and migrant people may miss a warning."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Say what it will do",
+       "t": "Tell people which road will flood and when power may stop."
+      },
+      {
+       "b": "Strong wires",
+       "t": "Put main lines underground in the worst places."
+      },
+      {
+       "b": "Plant mangroves",
+       "t": "Restore them with local groups and protect old ones."
+      },
+      {
+       "b": "Safe homes",
+       "t": "Build roofs and walls according to wind risk."
+      },
+      {
+       "b": "Cover for losses",
+       "t": "Offer simple insurance with quick payment."
+      },
+      {
+       "b": "Practise",
+       "t": "Hold drills each year with schools and fishing villages."
+      },
+      {
+       "b": "Coast rules",
+       "t": "Keep new buildings away from the most dangerous belt."
+      },
+      {
+       "b": "Include all",
+       "t": "Keep a list of people who need help to move."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Odisha",
+      "t": "After 1999 the State formed its own disaster authority, built several hundred shelters and trained volunteers. During Fani in 2019 it moved over ten lakh people."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "Bangladesh",
+      "t": "Tens of thousands of volunteers carry warnings from door to door. Deaths have fallen from hundreds of thousands in 1970 to small numbers in recent storms."
+     }
+    ]
+   },
+   "mq": {
+    "text": "India has learned to save lives in cyclones. Now it must protect livelihoods. Discuss.",
+    "gs": "GS3",
+    "marks": 10
+   }
   },
   {
    "id": "2611-yamuna-treated-as-one-ecosystem",
@@ -3892,11 +5822,155 @@
    "title": "Tuberculosis: a missed target, a rejected patent",
    "text": "WHO said about 10.6 million people developed TB in 2025. India missed its 2025 goal of ending TB. The Patent Office rejected a patent on the BPaL drug combination, opening the way for cheaper generics.",
    "from": "Monthly compilation",
-   "src": [],
+   "src": [
+    {
+     "t": "DD News on the WHO report",
+     "u": "https://ddnews.gov.in/en/india-records-38-decline-in-tb-mortality-94-treatment-success-rate-who-report/"
+    },
+    {
+     "t": "RATIONS trial, PubMed",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/37567200/"
+    }
+   ],
    "pre": [
-    "TB is caused by the bacterium Mycobacterium tuberculosis.",
-    "Section 3(d) of the Patents Act prevents patents on small changes without better effect."
-   ]
+    "TB is an airborne disease caused by a bacterium. It mainly affects the lungs.",
+    "Section 3(d) and Section 25 of the Patents Act deal with minor changes and with opposition to a patent.",
+    "Novartis (2013) is the leading case on Section 3(d).",
+    "SDG target 3.3 is to end the TB epidemic by 2030."
+   ],
+   "background": "The WHO report of November 2026 says that TB deaths in India fell from 28 to 18 per lakh people between 2015 and 2025. The number of reported cases was 25.3 lakh. The WHO held back its estimate of new infections for India until district data are studied. India did not reach its own goal of ending TB by 2025. According to reports, the Patent Office also refused a patent on a new drug combination for resistant TB.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Fewer deaths",
+       "t": "A fall of 38 per cent is slightly better than the world average of 35."
+      },
+      {
+       "b": "Treatment works",
+       "t": "Treatment success was reported at about 94 per cent."
+      },
+      {
+       "b": "World goal",
+       "t": "About a quarter of all cases are in India, so world success depends on it."
+      },
+      {
+       "b": "Shorter cure",
+       "t": "The new combination can treat many resistant cases in six months with tablets."
+      },
+      {
+       "b": "Lower price",
+       "t": "Without a patent, more firms may make the medicine."
+      },
+      {
+       "b": "Indian test",
+       "t": "Truenat, made in India, gives a quick result in small centres."
+      },
+      {
+       "b": "Food support",
+       "t": "Patients receive ₹1,000 a month for nutrition."
+      },
+      {
+       "b": "Community help",
+       "t": "Citizens and firms can support a patient with food baskets."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Missed target",
+       "t": "The aim of 2025 was far more ambitious than the result."
+      },
+      {
+       "b": "Unknown number",
+       "t": "Without a new estimate it is hard to judge progress."
+      },
+      {
+       "b": "Late diagnosis",
+       "t": "Many patients visit several doctors before the right test."
+      },
+      {
+       "b": "Private clinics",
+       "t": "Some cases are not reported or not treated by the right method."
+      },
+      {
+       "b": "Resistance",
+       "t": "India has the largest number of patients with drug-resistant TB."
+      },
+      {
+       "b": "Poor food and homes",
+       "t": "Hunger, smoke and crowded rooms help the disease."
+      },
+      {
+       "b": "Lost wages",
+       "t": "A family may lose income for months even when medicine is free."
+      },
+      {
+       "b": "Shame",
+       "t": "Fear of being avoided makes people hide the illness."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Test at first visit",
+       "t": "Use molecular tests for everyone with a long cough."
+      },
+      {
+       "b": "Look actively",
+       "t": "Check workers, prisoners, miners and family members of patients."
+      },
+      {
+       "b": "Work with private doctors",
+       "t": "Give free tests and medicine and make reporting simple."
+      },
+      {
+       "b": "Better food",
+       "t": "Extend food support to the whole family."
+      },
+      {
+       "b": "Never miss a dose",
+       "t": "Prevent shortage of medicine in States."
+      },
+      {
+       "b": "Open data",
+       "t": "Publish the new estimate and yearly report."
+      },
+      {
+       "b": "Fight risk factors",
+       "t": "Join TB care with diabetes, tobacco and HIV services."
+      },
+      {
+       "b": "Vaccine research",
+       "t": "Support trials of new vaccines and local production."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "RATIONS trial, Jharkhand",
+      "t": "Food for families of TB patients reduced new cases among household contacts by 39 to 48 per cent. The study was published in The Lancet in 2023."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "Peru",
+      "t": "Better testing, supervised treatment and support for poor families lowered TB strongly in the 1990s. Social help proved as important as medicine."
+     }
+    ]
+   },
+   "mq": {
+    "text": "Tuberculosis is a disease of poverty as much as of bacteria. Discuss India's progress.",
+    "gs": "GS2",
+    "marks": 15
+   }
   },
   {
    "id": "2611-ai-and-india",
@@ -3910,9 +5984,144 @@
    "from": "Monthly compilation",
    "src": [],
    "pre": [
-    "The IndiaAI Mission was approved in March 2024 with over ₹10,300 crore.",
-    "The term artificial intelligence was used by John McCarthy for the Dartmouth meeting of 1956."
-   ]
+    "The IndiaAI Mission has seven pillars, including compute, datasets, skills and safe AI.",
+    "A large language model predicts the next part of a text from patterns in data.",
+    "India hosted the AI Impact Summit in February 2026 in New Delhi.",
+    "The data protection law applies to digital personal data."
+   ],
+   "background": "India has skilled engineers, many users and a public mission for AI with over ₹10,300 crore. It still depends on foreign chips, cloud services and large models. New data centres bring investment, but people near one large campus at Visakhapatnam have gone to court on land and environment.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Better services",
+       "t": "AI can help doctors, farmers and teachers where experts are few."
+      },
+      {
+       "b": "Indian languages",
+       "t": "Speech tools can serve people who do not read English."
+      },
+      {
+       "b": "Small firms",
+       "t": "Automation can reduce cost and improve quality."
+      },
+      {
+       "b": "Shared computers",
+       "t": "Public access to chips helps students and start-ups."
+      },
+      {
+       "b": "Science",
+       "t": "AI speeds up work on medicines, weather and materials."
+      },
+      {
+       "b": "Control over data",
+       "t": "Local storage can protect sensitive information."
+      },
+      {
+       "b": "Voice in the world",
+       "t": "India can speak for countries that are users and not owners of AI."
+      },
+      {
+       "b": "New work",
+       "t": "Data, testing and maintenance create new jobs."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Foreign chips",
+       "t": "Export limits of another country can stop a project."
+      },
+      {
+       "b": "Few owners",
+       "t": "A handful of companies control models and cloud services."
+      },
+      {
+       "b": "Water and power",
+       "t": "Large centres need cooling and a steady supply."
+      },
+      {
+       "b": "Few permanent jobs",
+       "t": "A data centre employs many builders and few regular staff."
+      },
+      {
+       "b": "Language gap",
+       "t": "Small languages have little digital text."
+      },
+      {
+       "b": "Job loss",
+       "t": "Routine work in software and support may shrink."
+      },
+      {
+       "b": "False content",
+       "t": "Voices and pictures can be copied for fraud."
+      },
+      {
+       "b": "Bias",
+       "t": "A model trained on unequal data can treat people unequally."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Public computers",
+       "t": "Give fair access and publish who receives it."
+      },
+      {
+       "b": "Language data",
+       "t": "Collect speech with consent and pay the speakers."
+      },
+      {
+       "b": "Clean centres",
+       "t": "Approve sites only with a plan for water and renewable power."
+      },
+      {
+       "b": "Local hearing",
+       "t": "Consult people before land is given."
+      },
+      {
+       "b": "Skills",
+       "t": "Train workers in new tasks before old ones disappear."
+      },
+      {
+       "b": "Test risky systems",
+       "t": "Check health, police and credit tools before use."
+      },
+      {
+       "b": "Indian chips",
+       "t": "Support design and open standards step by step."
+      },
+      {
+       "b": "Many partners",
+       "t": "Build supply links with more than one country."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Bhashini",
+      "t": "The public language platform gives translation and speech tools in Indian languages. Offices and firms can build services on it."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "Singapore",
+      "t": "AI Verify, started in 2022, gives companies tools to test fairness and safety. It joins trust with support for business."
+     }
+    ]
+   },
+   "mq": {
+    "text": "India should aim to be a maker of AI and not only its largest user. Discuss.",
+    "gs": "GS3",
+    "marks": 15
+   }
   },
   {
    "id": "2611-india-s-space-sector",
@@ -3926,9 +6135,144 @@
    "from": "Monthly compilation",
    "src": [],
    "pre": [
-    "IN-SPACe authorises private space activity. NSIL is the commercial arm.",
-    "The Indian Space Policy was issued in 2023."
-   ]
+    "PSLV has four stages with solid and liquid fuel in turn.",
+    "IN-SPACe gives permission, and NSIL is the commercial company of the Department of Space.",
+    "The Outer Space Treaty dates from 1967.",
+    "FDI up to 100 per cent is allowed in some space activities, with different limits for the automatic route."
+   ],
+   "background": "Two flights of the PSLV failed, in May 2025 and January 2026, because of trouble in the third stage. ISRO has tested a changed stage. The first PSLV built by industry has moved to 2027. Private companies, a small rocket, human spaceflight and a deep-sea vehicle are also being prepared.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Useful satellites",
+       "t": "Farming, weather, maps, fishing and disaster relief depend on them."
+      },
+      {
+       "b": "Own navigation",
+       "t": "NavIC reduces dependence on foreign signals."
+      },
+      {
+       "b": "Private firms",
+       "t": "New companies build rockets, satellites and data services."
+      },
+      {
+       "b": "Low cost",
+       "t": "India is known for doing science within a small budget."
+      },
+      {
+       "b": "Human flight",
+       "t": "Gaganyaan develops life support, safety and medicine."
+      },
+      {
+       "b": "Defence",
+       "t": "Watching borders and seas needs regular satellite pictures."
+      },
+      {
+       "b": "Deep sea",
+       "t": "Matsya-6000 is designed for three persons and a depth of 6,000 metres."
+      },
+      {
+       "b": "Inspiration",
+       "t": "Young people choose science after a visible success."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Failure",
+       "t": "Lost satellites cost money, time and trust."
+      },
+      {
+       "b": "Few launches",
+       "t": "India launches much less often than the United States or China."
+      },
+      {
+       "b": "Imported parts",
+       "t": "About 60 per cent of the cost of a satellite was reported to be imported."
+      },
+      {
+       "b": "Slow transfer",
+       "t": "Industry needs years to learn a complete rocket."
+      },
+      {
+       "b": "No full law",
+       "t": "Licence and damage rules rest mainly on policy."
+      },
+      {
+       "b": "NavIC gaps",
+       "t": "Some older satellites had faulty clocks and need replacement."
+      },
+      {
+       "b": "Young firms",
+       "t": "Investors avoid long and risky projects."
+      },
+      {
+       "b": "Space waste",
+       "t": "Old pieces threaten working satellites."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Explain failure",
+       "t": "Publish the main cause and the correction."
+      },
+      {
+       "b": "Regular orders",
+       "t": "Let the government buy launches and data from Indian firms."
+      },
+      {
+       "b": "Parts at home",
+       "t": "Support chips, sensors and special materials."
+      },
+      {
+       "b": "Pass a law",
+       "t": "Define licence, safety, insurance and responsibility."
+      },
+      {
+       "b": "Reusable rockets",
+       "t": "Continue landing tests and new engines."
+      },
+      {
+       "b": "Protect science",
+       "t": "Keep money for research beside commercial work."
+      },
+      {
+       "b": "Safe human flight",
+       "t": "Give priority to safety and not to a date."
+      },
+      {
+       "b": "Clean space",
+       "t": "Move old satellites and track waste."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Chandrayaan-2 to Chandrayaan-3",
+      "t": "The lander crashed in 2019. ISRO studied the fault, made the lander stronger and landed near the lunar south pole on 23 August 2023."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "NASA and private companies",
+      "t": "Fixed payment for each completed stage helped new firms to carry cargo and crew. The State became a customer and shared the risk."
+     }
+    ]
+   },
+   "mq": {
+    "text": "India's space programme must become reliable, frequent and shared with industry. Discuss.",
+    "gs": "GS3",
+    "marks": 15
+   }
   },
   {
    "id": "2611-antimicrobial-resistance",
@@ -3943,9 +6287,144 @@
    "from": "Monthly compilation",
    "src": [],
    "pre": [
-    "Resistance grows when microbes survive a medicine and multiply.",
-    "India's first national action plan covered 2017 to 2021."
-   ]
+    "Schedule H1 came into force in 2014 and asks shops to keep a record.",
+    "The Red Line on a strip warns that the medicine needs a prescription.",
+    "Colistin was banned in food animals in 2019.",
+    "Antibiotics act against bacteria and not against viruses."
+   ],
+   "background": "Microbes change so that medicines no longer kill them. A world study estimated that resistant bacteria directly caused 1.27 million deaths in 2019. The Health Ministry has proposed stricter control on antimicrobials. A study by IIT Madras found many resistance genes on surfaces in the Chennai Metro. The presence of genes does not mean that every passenger will fall ill.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Modern medicine",
+       "t": "Operations, cancer care and childbirth need antibiotics that work."
+      },
+      {
+       "b": "Newborns",
+       "t": "Resistant infection is a serious danger in the first weeks of life."
+      },
+      {
+       "b": "Whole system",
+       "t": "People, animals, food and rivers are linked."
+      },
+      {
+       "b": "Cost",
+       "t": "Resistant illness needs longer care and costlier medicine."
+      },
+      {
+       "b": "World role",
+       "t": "India makes and uses a large quantity of antibiotics."
+      },
+      {
+       "b": "Better rules",
+       "t": "Control of sales can reduce wrong use."
+      },
+      {
+       "b": "Early watch",
+       "t": "Testing sewage and surfaces can show danger before hospitals do."
+      },
+      {
+       "b": "Own research",
+       "t": "A new Indian antibiotic, nafithromycin, shows that discovery is possible."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Easy purchase",
+       "t": "Many shops sell antibiotics without a prescription."
+      },
+      {
+       "b": "Unfinished doses",
+       "t": "People stop medicine when they feel better."
+      },
+      {
+       "b": "Doctors under pressure",
+       "t": "Patients demand a quick cure, even for a virus."
+      },
+      {
+       "b": "Farms",
+       "t": "Animals may receive antibiotics to grow faster."
+      },
+      {
+       "b": "Factory waste",
+       "t": "Medicine in rivers trains bacteria to resist."
+      },
+      {
+       "b": "Few tests",
+       "t": "Small hospitals cannot find out which medicine will work."
+      },
+      {
+       "b": "Little profit",
+       "t": "Companies earn less from a drug that should be used rarely."
+      },
+      {
+       "b": "Two problems",
+       "t": "Some people overuse antibiotics, and others cannot get the right one."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Real prescriptions",
+       "t": "Record sales digitally and check shops without notice."
+      },
+      {
+       "b": "Good hospitals",
+       "t": "Form a team in each hospital to guide the choice of antibiotic."
+      },
+      {
+       "b": "Clean care",
+       "t": "Hand washing, water and vaccines prevent infection."
+      },
+      {
+       "b": "Farm rules",
+       "t": "End use for growth and train farmers."
+      },
+      {
+       "b": "Limit in water",
+       "t": "Set and check a safe level for factory waste."
+      },
+      {
+       "b": "Quick tests",
+       "t": "Provide simple tests in district laboratories."
+      },
+      {
+       "b": "Reward discovery",
+       "t": "Pay for access to a new drug and not for the number of doses."
+      },
+      {
+       "b": "One plan",
+       "t": "Health, animal and environment departments should share data."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Operation AMRITH, Keralam",
+      "t": "Surprise checks and public messages target shops that sell antibiotics without a prescription. The State had made its own action plan in 2018."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "United Kingdom",
+      "t": "The health service pays a fixed yearly fee for some new antibiotics. The company earns even if doctors use the drug rarely."
+     }
+    ]
+   },
+   "mq": {
+    "text": "Antimicrobial resistance is a slow pandemic. Discuss with a One Health approach.",
+    "gs": "GS3",
+    "marks": 15
+   }
   },
   {
    "id": "2611-india-s-first-h5n1-vaccine-for-poultry",
@@ -3959,9 +6438,144 @@
    "from": "Monthly compilation",
    "src": [],
    "pre": [
-    "H5N1 is a type of influenza A virus. H and N stand for haemagglutinin and neuraminidase.",
-    "One Health links human, animal and environmental health."
-   ]
+    "H5N1 is an influenza A virus and was first found in humans in Hong Kong in 1997.",
+    "H stands for haemagglutinin and N for neuraminidase.",
+    "BSL-4 is the highest level of laboratory safety.",
+    "The National One Health Mission joins several ministries."
+   ],
+   "background": "The National Institute of High Security Animal Diseases at Bhopal has developed India's first vaccine against H5N1 bird flu for poultry. India has so far mainly killed birds near an outbreak and paid the farmer. The virus has reached cattle in the United States and many wild animals, so countries are looking for better ways of control.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Fewer birds killed",
+       "t": "Vaccines can prevent large losses."
+      },
+      {
+       "b": "Small farmers",
+       "t": "Families depend on a few birds for food and income."
+      },
+      {
+       "b": "Human safety",
+       "t": "Less virus in birds lowers the chance of human infection."
+      },
+      {
+       "b": "Own capacity",
+       "t": "India need not wait for a foreign vaccine in an emergency."
+      },
+      {
+       "b": "Cheap protein",
+       "t": "Eggs are important for children and mothers."
+      },
+      {
+       "b": "One Health",
+       "t": "The work joins animal, human and environmental science."
+      },
+      {
+       "b": "Research",
+       "t": "High-security laboratories gain experience."
+      },
+      {
+       "b": "Trade planning",
+       "t": "India can prepare rules before a large outbreak."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Hidden infection",
+       "t": "A vaccinated bird may carry virus without clear signs."
+      },
+      {
+       "b": "Changing virus",
+       "t": "The vaccine must match new types."
+      },
+      {
+       "b": "Export",
+       "t": "Buyers may refuse birds unless infection and vaccination can be separated."
+      },
+      {
+       "b": "Many small flocks",
+       "t": "Reaching each backyard is difficult."
+      },
+      {
+       "b": "Late reports",
+       "t": "Farmers hide disease when payment is slow."
+      },
+      {
+       "b": "Few laboratories",
+       "t": "Samples travel far and take time."
+      },
+      {
+       "b": "Live markets",
+       "t": "Birds from many places mix in crowded cages."
+      },
+      {
+       "b": "Wild birds",
+       "t": "Migration can bring the virus again."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Risk areas first",
+       "t": "Begin near wetlands and large poultry centres."
+      },
+      {
+       "b": "Use a marker test",
+       "t": "Separate vaccinated birds from infected ones."
+      },
+      {
+       "b": "Watch closely",
+       "t": "Continue sampling after vaccination."
+      },
+      {
+       "b": "Pay at once",
+       "t": "Quick compensation encourages early reporting."
+      },
+      {
+       "b": "Clean markets",
+       "t": "Fix rest days, washing and separate cages."
+      },
+      {
+       "b": "Regional laboratories",
+       "t": "Build safe testing in every zone."
+      },
+      {
+       "b": "Protect workers",
+       "t": "Give masks, flu vaccine and health checks."
+      },
+      {
+       "b": "Update",
+       "t": "Compare the vaccine with new samples every year."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Nipah in Kozhikode, 2018",
+      "t": "Fast laboratory support, tracing of contacts and isolation stopped the outbreak within weeks. The same team spirit is needed for bird flu."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "France",
+      "t": "It began vaccinating ducks in October 2023 with strict checks. The number of outbreaks then fell sharply, though some countries limited imports."
+     }
+    ]
+   },
+   "mq": {
+    "text": "Should India move from killing birds to vaccinating them? Examine in the light of the new H5N1 vaccine.",
+    "gs": "GS3",
+    "marks": 10
+   }
   },
   {
    "id": "2611-supercomputers-china-on-top",
@@ -4037,11 +6651,151 @@
    "title": "Agnipath revised",
    "text": "The Cabinet kept the 25% regular absorption after four years and offered the rest an optional second tour of two years. Those willing who meet the selection criteria can then join as regular soldiers.",
    "from": "Monthly compilation",
-   "src": [],
+   "src": [
+    {
+     "t": "ANI, 4 November 2026",
+     "u": "https://aninews.in/news/national/general-news/union-cabinet-approves-two-year-8216second-tour-of-duty8217-for-agniveers-under-agnipath-scheme-rajnath-singh20261104160253/"
+    }
+   ],
    "pre": [
-    "The scheme was announced in June 2022.",
-    "Those recruited are called Agniveers and serve for four years."
-   ]
+    "Agnipath covers soldiers, sailors and airmen below officer rank.",
+    "Seva Nidhi is a tax-free package on leaving.",
+    "The Agniveers rank below the regular ranks in a separate category.",
+    "The Supreme Court refused in 2023 to disturb the Delhi High Court judgment that upheld the scheme."
+   ],
+   "background": "Under the scheme of 2022 soldiers serve for four years, and up to a quarter are kept. On 4 November 2026 the Cabinet kept this rule and added a choice for the others. They may serve two more years with better pay and a larger package. They can then apply again for regular service if they meet the conditions. The change does not make every Agniveer permanent.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Second chance",
+       "t": "A good soldier can prove ability for a longer time."
+      },
+      {
+       "b": "Better training",
+       "t": "Six years allow more practice with drones, radios and complex weapons."
+      },
+      {
+       "b": "Young army",
+       "t": "Fresh recruits keep the average age low."
+      },
+      {
+       "b": "Experience stays",
+       "t": "Units do not lose all trained persons after four years."
+      },
+      {
+       "b": "Review of policy",
+       "t": "The government changed the scheme after experience and criticism."
+      },
+      {
+       "b": "Civil skills",
+       "t": "Discipline and technical skill can help in later work."
+      },
+      {
+       "b": "Choice",
+       "t": "A person may leave with money or continue."
+      },
+      {
+       "b": "Savings",
+       "t": "Shorter service limits part of the pension cost."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Uncertain future",
+       "t": "The final chance still depends on places and selection."
+      },
+      {
+       "b": "Two groups",
+       "t": "Soldiers doing the same work may have different benefits."
+      },
+      {
+       "b": "Unit spirit",
+       "t": "Frequent change can weaken trust built over years."
+      },
+      {
+       "b": "Lost job quota",
+       "t": "Those who take the second period may lose some reserved chances after four years."
+      },
+      {
+       "b": "Cost",
+       "t": "If many are kept, savings will be smaller than planned."
+      },
+      {
+       "b": "Pension and disability",
+       "t": "Families want equal care after death or injury."
+      },
+      {
+       "b": "Gorkhas",
+       "t": "Nepal has not allowed recruitment under the scheme."
+      },
+      {
+       "b": "Early data",
+       "t": "The first group is only now completing four years."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Clear marks",
+       "t": "Publish the weight of fitness, conduct, skill and field service."
+      },
+      {
+       "b": "Appeal",
+       "t": "Give reasons and a review to those not selected."
+      },
+      {
+       "b": "Equal care",
+       "t": "Treat injury and death in service in the same way for all."
+      },
+      {
+       "b": "Study results",
+       "t": "Place a report on readiness and retention before Parliament."
+      },
+      {
+       "b": "Certificates",
+       "t": "Give recognised skill and education credit."
+      },
+      {
+       "b": "Real jobs",
+       "t": "Check whether promised posts in police and industry are filled."
+      },
+      {
+       "b": "Strong units",
+       "t": "Keep teams together for training and operations."
+      },
+      {
+       "b": "Talk with Nepal",
+       "t": "Look for an arrangement that both sides can accept."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Short service officers",
+      "t": "India has long used officers on limited service. Many later built good careers, but benefits after service remained a subject of dispute."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "United States",
+      "t": "Soldiers sign for a fixed number of years and may renew. Education support under the GI Bill helps those who leave."
+     }
+    ]
+   },
+   "mq": {
+    "text": "Does the change in Agnipath balance youth, skill and security of service? Examine.",
+    "gs": "GS3",
+    "marks": 10
+   }
   },
   {
    "id": "2611-cyber-fraud-new-rbi-draft-rules",
@@ -4053,11 +6807,151 @@
    "title": "Cyber fraud: new RBI draft rules",
    "text": "Customers may name a trusted person who must approve large transfers, and use a stop switch to block all future debits at once.",
    "from": "Monthly compilation",
-   "src": [],
+   "src": [
+    {
+     "t": "TaxGuru, text of the RBI draft",
+     "u": "https://taxguru.in/rbi/rbi-draft-directions-2026-propose-digital-payment-stop-switch-trusted-person-authentication.html"
+    }
+   ],
    "pre": [
-    "The helpline for cyber fraud is 1930.",
-    "A mule account is used to pass stolen money."
-   ]
+    "Digital arrest does not exist in Indian law.",
+    "Phishing uses false messages to obtain secrets. Vishing uses voice calls.",
+    "Chakshu on the Sanchar Saathi portal is for reporting suspected fraud messages.",
+    "I4C works under the Ministry of Home Affairs."
+   ],
+   "background": "People lost over ₹22,800 crore to cyber fraud in 2024. Many were cheated by fear or false friendship and sent the money themselves. In a draft of 23 November 2026 the RBI proposed two tools. A trusted person may have to approve a large payment within an hour, and a stop switch can block all payments at once. These are proposals and not yet final rules.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Time to think",
+       "t": "Fraud works through hurry, and a delay breaks it."
+      },
+      {
+       "b": "Help for older people",
+       "t": "A family member can notice a trick."
+      },
+      {
+       "b": "Control",
+       "t": "One button can stop further loss."
+      },
+      {
+       "b": "Trust",
+       "t": "People will use digital payment if they feel safe."
+      },
+      {
+       "b": "Shared duty",
+       "t": "Banks must watch unusual behaviour and not only blame customers."
+      },
+      {
+       "b": "Quick report",
+       "t": "Helpline 1930 can freeze money in the first hours."
+      },
+      {
+       "b": "Better tools",
+       "t": "Computer models can find accounts used to pass stolen money."
+      },
+      {
+       "b": "Security",
+       "t": "Fraud money may support other organised crime."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Fast movement",
+       "t": "Money passes through many accounts within minutes."
+      },
+      {
+       "b": "Rented accounts",
+       "t": "Poor persons give their account for a small payment."
+      },
+      {
+       "b": "Crime from abroad",
+       "t": "Gangs work in countries where Indian police cannot act alone."
+      },
+      {
+       "b": "Few experts",
+       "t": "Local police stations lack trained staff."
+      },
+      {
+       "b": "Privacy",
+       "t": "A trusted person may learn about private payments."
+      },
+      {
+       "b": "Inconvenience",
+       "t": "Real urgent payments can be delayed."
+      },
+      {
+       "b": "Weak small lenders",
+       "t": "Smaller companies have poor computer safety."
+      },
+      {
+       "b": "Shame",
+       "t": "Victims do not report because they fear blame."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Fusion centres",
+       "t": "Banks, telephone companies and police should work in one room."
+      },
+      {
+       "b": "Check mule accounts",
+       "t": "Warn and close them, and arrest those who organise them."
+      },
+      {
+       "b": "Shared liability",
+       "t": "A bank that ignored clear signs should pay a part of the loss."
+      },
+      {
+       "b": "Local messages",
+       "t": "Say in each language that no police officer arrests anyone by video call."
+      },
+      {
+       "b": "Safe design",
+       "t": "Show the real name and risk before payment."
+      },
+      {
+       "b": "Work with ASEAN",
+       "t": "Rescue trapped workers and close scam centres."
+      },
+      {
+       "b": "Train police",
+       "t": "Give each district tools for digital evidence."
+      },
+      {
+       "b": "Support victims",
+       "t": "Offer advice and legal help without blame."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "MuleHunter.AI",
+      "t": "The RBI Innovation Hub built this tool to find suspected mule accounts. Several banks have begun to use it."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "Singapore",
+      "t": "Police and banks work together in an Anti-Scam Centre. Since 2023 customers can lock a part of their savings against digital transfer."
+     }
+    ]
+   },
+   "mq": {
+    "text": "Digital fraud is a problem of human behaviour as well as technology. Discuss and suggest measures.",
+    "gs": "GS3",
+    "marks": 15
+   }
   },
   {
    "id": "2611-china-and-pakistan-hold-a-joint-army-exercise",
@@ -4072,9 +6966,144 @@
    "from": "Monthly compilation",
    "src": [],
    "pre": [
-    "The Karakoram Highway crosses the Khunjerab Pass.",
-    "The Shaksgam Valley was ceded by Pakistan to China in 1963. India does not accept this."
-   ]
+    "Pakistan gave the Shaksgam Valley to China under an agreement of 1963, which India rejects.",
+    "BeiDou is China's satellite navigation system.",
+    "The Chief of Defence Staff heads the Department of Military Affairs.",
+    "The Siachen Glacier lies in the Karakoram range."
+   ],
+   "background": "The armies of China and Pakistan trained together in Xinjiang in October 2026 under the name Karakoram-2026. It was described as their first joint army training of this type and dealt with high mountains, drones and counter-terrorism. China is also Pakistan's main supplier of weapons. Indian planners therefore study the danger of pressure on two borders at the same time.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Clear warning",
+       "t": "India must plan for cooperation between two neighbours with nuclear weapons."
+      },
+      {
+       "b": "Mountain skill",
+       "t": "Training in high areas is relevant to Ladakh and Jammu and Kashmir."
+      },
+      {
+       "b": "Drones",
+       "t": "New machines have changed the cost and speed of fighting."
+      },
+      {
+       "b": "Data",
+       "t": "Satellite and radar information can be shared in a crisis."
+      },
+      {
+       "b": "Border roads",
+       "t": "India has approved more roads near the Line of Actual Control."
+      },
+      {
+       "b": "Joint forces",
+       "t": "The danger supports the case for closer work among Army, Navy and Air Force."
+      },
+      {
+       "b": "Own weapons",
+       "t": "Dependence on foreign parts is a risk in a long conflict."
+      },
+      {
+       "b": "Diplomacy",
+       "t": "India must keep talking to China while preparing for defence."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Technology gap",
+       "t": "Pakistan receives systems that it could not build alone."
+      },
+      {
+       "b": "Two long borders",
+       "t": "Troops and stores are divided over difficult land."
+      },
+      {
+       "b": "Fewer aircraft",
+       "t": "The Air Force has fewer squadrons than its approved strength of 42."
+      },
+      {
+       "b": "China's roads",
+       "t": "Rail and air bases in Tibet allow fast movement."
+      },
+      {
+       "b": "Territory",
+       "t": "CPEC passes through areas under Pakistani occupation that belong to India."
+      },
+      {
+       "b": "Third country",
+       "t": "China's ties with Bangladesh raise concern near the Siliguri corridor."
+      },
+      {
+       "b": "Cost",
+       "t": "Money is needed for pensions, new weapons and health at the same time."
+      },
+      {
+       "b": "False alarm",
+       "t": "Too much fear can lead to a wrong step in a crisis."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Joint command",
+       "t": "Agree on theatre commands and common stores."
+      },
+      {
+       "b": "Air defence",
+       "t": "Build cheap answers to many drones at once."
+      },
+      {
+       "b": "Faster purchase",
+       "t": "Shorten trials and pay firms on time."
+      },
+      {
+       "b": "Research",
+       "t": "Support engines, sensors and secure chips."
+      },
+      {
+       "b": "Strong villages",
+       "t": "Keep border people in their homes with work and services."
+      },
+      {
+       "b": "Siliguri routes",
+       "t": "Create more than one road, rail and water link to the North-East."
+      },
+      {
+       "b": "Open channels",
+       "t": "Keep hotlines working with both neighbours."
+      },
+      {
+       "b": "Friends",
+       "t": "Share sea and space information with trusted partners."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Kargil, 1999",
+      "t": "The review committee under K. Subrahmanyam found gaps in intelligence and joint planning. Many later reforms began from its report."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "NATO",
+      "t": "Members train with common signals, fuel and command. Practice in peace makes joint action possible, although India does not seek such an alliance."
+     }
+    ]
+   },
+   "mq": {
+    "text": "How should India prepare for a two-front challenge without closing the door to diplomacy?",
+    "gs": "GS3",
+    "marks": 15
+   }
   },
   {
    "id": "2611-manipur-and-the-anti-naxal-theatre",
@@ -4084,13 +7113,148 @@
     "GS3"
    ],
    "title": "Manipur and the anti-Naxal theatre",
-   "text": "The inquiry into the 2023 violence got a sixth extension, to 20 May 2027. The CRPF moved a battalion from Sukma to Manipur, the first such withdrawal.",
+   "text": "Assembly figures put the toll of the violence since May 2023 at 306 killed and 49 missing up to 31 August 2026. The inquiry got a sixth extension, to 20 May 2027. The CRPF moved a battalion from Sukma to Manipur.",
    "from": "Monthly compilation",
    "src": [],
    "pre": [
-    "Loktak Lake in Manipur is known for floating masses called phumdis.",
-    "Article 371C has special provisions for Manipur."
-   ]
+    "Article 371C provides for a committee of members from the hill areas of Manipur.",
+    "The Suspension of Operations agreement with Kuki-Zo groups dates from 2008.",
+    "India's border with Myanmar is 1,643 km long and touches four States.",
+    "AFSPA was passed in 1958."
+   ],
+   "background": "Violence between communities began in Manipur on 3 May 2023. Figures given in the Assembly put the toll at 306 killed and 49 missing up to 31 August 2026. More than 60,000 were displaced, and about 24,000 were reported to be still in camps in November. Clashes between Naga and Kuki groups since February 2026 have caused more deaths. President's Rule ended in February 2026 when an elected government took office. The inquiry commission has received another extension, up to 20 May 2027.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Peace for families",
+       "t": "Thousands still wait to return to their homes."
+      },
+      {
+       "b": "Border State",
+       "t": "Manipur shares a border with Myanmar, where there is civil war."
+      },
+      {
+       "b": "Act East",
+       "t": "Roads to South-East Asia pass through this region."
+      },
+      {
+       "b": "Elected rule",
+       "t": "A government chosen by voters can open talks again."
+      },
+      {
+       "b": "Facts",
+       "t": "A fair inquiry can separate truth from rumour."
+      },
+      {
+       "b": "Children",
+       "t": "Schooling and health suffer in relief camps."
+      },
+      {
+       "b": "National unity",
+       "t": "Fair treatment of small communities builds trust in the Union."
+      },
+      {
+       "b": "Control of drugs",
+       "t": "Poppy fields and smuggling support armed groups."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Deep mistrust",
+       "t": "Communities live in separate areas and avoid each other's roads."
+      },
+      {
+       "b": "Stolen weapons",
+       "t": "Many weapons taken from police stores have not returned."
+      },
+      {
+       "b": "Demands in conflict",
+       "t": "Claims on land, Scheduled Tribe status and separate administration are difficult to join."
+      },
+      {
+       "b": "Many armed groups",
+       "t": "One agreement does not cover everyone."
+      },
+      {
+       "b": "Slow justice",
+       "t": "Cases and the inquiry have taken years."
+      },
+      {
+       "b": "New clashes",
+       "t": "Violence has also affected Naga and Kuki areas."
+      },
+      {
+       "b": "Refugees and border",
+       "t": "People cross to escape war, and tracking is difficult."
+      },
+      {
+       "b": "False news",
+       "t": "Videos and rumours restart anger."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Talk in steps",
+       "t": "Begin with roads, medicine and return of bodies and goods."
+      },
+      {
+       "b": "Collect weapons",
+       "t": "Combine amnesty for return with firm action later."
+      },
+      {
+       "b": "Safe return",
+       "t": "Rebuild homes with mixed peace committees and police."
+      },
+      {
+       "b": "Fast justice",
+       "t": "Give priority to murder and sexual violence."
+      },
+      {
+       "b": "Fair land process",
+       "t": "Discuss forest, hill and valley land with records."
+      },
+      {
+       "b": "Work for farmers",
+       "t": "Offer market support to those who leave poppy."
+      },
+      {
+       "b": "Report on time",
+       "t": "Publish the commission's findings and the action taken."
+      },
+      {
+       "b": "Women's groups",
+       "t": "Include women's organisations of all communities in talks."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Mizoram, 1986",
+      "t": "The accord between the government and the Mizo National Front ended twenty years of conflict. Former rebels entered democratic politics."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "Northern Ireland, 1998",
+      "t": "The Good Friday Agreement joined shared government, release of prisoners, police reform and giving up of weapons. Peace needed many years of patient work."
+     }
+    ]
+   },
+   "mq": {
+    "text": "Peace in Manipur needs justice, dialogue and safe return together. Discuss.",
+    "gs": "GS3",
+    "marks": 15
+   }
   },
   {
    "id": "2611-drug-trafficking",
@@ -4104,9 +7268,144 @@
    "from": "Monthly compilation",
    "src": [],
    "pre": [
-    "The NDPS Act was passed in 1985.",
-    "The Golden Crescent covers Afghanistan, Iran and Pakistan. The Golden Triangle covers Myanmar, Laos and Thailand."
-   ]
+    "The Narcotics Control Bureau was set up in 1986.",
+    "MANAS is the national helpline on 1933.",
+    "Nasha Mukt Bharat Abhiyaan began in 2020.",
+    "Heroin is made from opium. Methamphetamine and MDMA are synthetic."
+   ],
+   "background": "India lies between two old areas of opium production and near new factories of synthetic drugs. In November 2026 police in Keralam broke a network selling MDMA, and more than 70 kg of heroin was seized in Chennai. Drugs now arrive by sea, drone, parcel and hidden websites.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Health of youth",
+       "t": "Addiction harms study, work and family life."
+      },
+      {
+       "b": "Security",
+       "t": "Armed groups use drug money to buy weapons."
+      },
+      {
+       "b": "Coast and border",
+       "t": "Large sea loads show the need for joint patrols."
+      },
+      {
+       "b": "Constitutional duty",
+       "t": "Article 47 asks the State to prevent harmful drugs."
+      },
+      {
+       "b": "Honest business",
+       "t": "Traffickers hide behind normal firms and accounts."
+      },
+      {
+       "b": "World law",
+       "t": "India has joined the three main UN drug conventions."
+      },
+      {
+       "b": "Disease",
+       "t": "Shared needles spread HIV and hepatitis."
+      },
+      {
+       "b": "Care",
+       "t": "Many users can return to normal life with treatment."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Synthetic drugs",
+       "t": "A small laboratory can make a large amount."
+      },
+      {
+       "b": "Drones",
+       "t": "They cross a fence at night and are hard to see."
+      },
+      {
+       "b": "Hidden sales",
+       "t": "Encrypted messages and digital money cover the seller."
+      },
+      {
+       "b": "Small users in jail",
+       "t": "Police often catch the user and miss the organiser."
+      },
+      {
+       "b": "Few centres",
+       "t": "Treatment and trained doctors are not available in many districts."
+      },
+      {
+       "b": "Slow courts",
+       "t": "Samples and witnesses are lost in long cases."
+      },
+      {
+       "b": "Corruption",
+       "t": "A few officials may help the network."
+      },
+      {
+       "b": "Shame",
+       "t": "Families hide addiction until it becomes severe."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Follow the money",
+       "t": "Seize property of organisers after due process."
+      },
+      {
+       "b": "Sea control",
+       "t": "Join the Navy, Coast Guard, customs and States."
+      },
+      {
+       "b": "Watch chemicals",
+       "t": "Track the materials used to make synthetic drugs."
+      },
+      {
+       "b": "Treat users",
+       "t": "Send a dependent person to care before punishment."
+      },
+      {
+       "b": "Schools",
+       "t": "Teach refusal skills and listen to young people without fear."
+      },
+      {
+       "b": "Better evidence",
+       "t": "Fill posts in laboratories and record searches on video."
+      },
+      {
+       "b": "Border technology",
+       "t": "Use sensors and anti-drone tools with local patrols."
+      },
+      {
+       "b": "Neighbours",
+       "t": "Share information with Myanmar, Sri Lanka, Iran and Gulf countries."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Mundra, 2021",
+      "t": "Nearly 3,000 kg of heroin from Afghanistan was found in containers marked as talc. It showed how normal trade can be used."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "Portugal",
+      "t": "Since 2001 possession of a small amount for own use is treated as a health matter and not a crime. Trafficking remains a crime. HIV among users fell strongly."
+     }
+    ]
+   },
+   "mq": {
+    "text": "Should drug policy punish suppliers and treat users? Discuss in the Indian context.",
+    "gs": "GS3",
+    "marks": 15
+   }
   },
   {
    "id": "2611-defence-modernisation",
@@ -4182,13 +7481,153 @@
     "GS4"
    ],
    "title": "Reform of entrance examinations",
-   "text": "A task force held consultations; most States backed weightage for Class 12 marks in NEET-UG, more than one attempt a year and a computer-based test.",
+   "text": "A task force led by Nandan Nilekani is studying NEET-UG: the mode of the test, more than one attempt and weight for Class 12 marks. Its report was expected at the end of December or in January 2027.",
    "from": "Monthly compilation",
-   "src": [],
+   "src": [
+    {
+     "t": "Careers360",
+     "u": "https://news.careers360.com/centre-extends-tenure-of-nandan-nilekani-led-exam-reform-panel-january-2027-neet-ug-exam"
+    }
+   ],
    "pre": [
-    "The National Testing Agency was set up in 2017 as a society.",
-    "The Public Examinations (Prevention of Unfair Means) Act was passed in 2024."
-   ]
+    "The National Testing Agency is a society formed in 2017.",
+    "The Act of 2024 does not punish candidates under its main offences. It targets organisers and service providers.",
+    "Education is in the Concurrent List.",
+    "The NCRB publishes data on suicides under the Home Ministry."
+   ],
+   "background": "Leaks and pressure have damaged trust in entrance examinations. A task force led by Nandan Nilekani is studying the future of NEET-UG. Its report was expected at the end of December 2026 or in January 2027. Ideas under study include a choice between computer and paper, more than one attempt and use of Class 12 marks. No final decision had been announced by 25 December.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Fair chance",
+       "t": "A poor student with talent should not lose a seat to a cheat."
+      },
+      {
+       "b": "Large number",
+       "t": "More than 20 lakh students take NEET-UG."
+      },
+      {
+       "b": "Less fear",
+       "t": "A second attempt reduces the weight of one bad day."
+      },
+      {
+       "b": "Real schooling",
+       "t": "Board marks may bring students back to class."
+      },
+      {
+       "b": "Safer papers",
+       "t": "Digital systems reduce printing and transport."
+      },
+      {
+       "b": "Strong law",
+       "t": "The Act of 2024 punishes organised cheating severely."
+      },
+      {
+       "b": "Health",
+       "t": "Less pressure can save young lives."
+      },
+      {
+       "b": "Better doctors",
+       "t": "Knowledge, interest and care matter more than speed alone."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Different boards",
+       "t": "Marks from different States are not easy to compare."
+      },
+      {
+       "b": "Computer gap",
+       "t": "Rural students may have less practice."
+      },
+      {
+       "b": "Many sessions",
+       "t": "Papers of different days must be made equal by a clear method."
+      },
+      {
+       "b": "Coaching",
+       "t": "Rich families can buy more help in every system."
+      },
+      {
+       "b": "Insiders",
+       "t": "Leaks often begin with staff, printers or centre owners."
+      },
+      {
+       "b": "Language",
+       "t": "A small mistake in translation can harm thousands."
+      },
+      {
+       "b": "State demand",
+       "t": "Tamil Nadu argues that NEET is unfair to its rural students."
+      },
+      {
+       "b": "Slow results",
+       "t": "Court cases can delay a full academic year."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Try first",
+       "t": "Test a new mode on a small scale before national use."
+      },
+      {
+       "b": "Practice centres",
+       "t": "Give free computer practice in every block."
+      },
+      {
+       "b": "Own centres",
+       "t": "Use public institutions with trained staff and cameras."
+      },
+      {
+       "b": "Open method",
+       "t": "Explain how scores of different sessions are joined."
+      },
+      {
+       "b": "Independent review",
+       "t": "Publish an audit after each examination."
+      },
+      {
+       "b": "Better schools",
+       "t": "Fill teacher posts in science and support weak students."
+      },
+      {
+       "b": "Counsellors",
+       "t": "Place trained counsellors in schools, hostels and coaching centres."
+      },
+      {
+       "b": "Calm rules",
+       "t": "Limit coaching hours and false advertisements."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "NEET-UG, 2024",
+      "t": "After leaks and disputed marks, the Supreme Court did not cancel the whole examination, because a systemic failure was not proved. A committee under K. Radhakrishnan then proposed reforms."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "United States",
+      "t": "The SAT can be taken several times a year and is now digital. Colleges also look at school work. Critics still point to the advantage of rich families."
+     }
+    ]
+   },
+   "mq": {
+    "text": "An honest examination needs good schools as well as secure papers. Discuss.",
+    "gs": "GS2",
+    "marks": 10
+   }
   },
   {
    "id": "2611-equity-rules-on-campus",
@@ -4199,13 +7638,153 @@
     "GS2"
    ],
    "title": "Equity rules on campus",
-   "text": "The Centre told the Supreme Court that it plans a committee to revisit the UGC equity regulations, 2026, which the Court has stayed.",
+   "text": "The Supreme Court had stayed the UGC equity regulations of 2026 in January. On 7 December the Centre said that a committee had been formed to review them, and the Court expected a report within eight weeks.",
    "from": "Monthly compilation",
-   "src": [],
+   "src": [
+    {
+     "t": "LiveLaw, 7 December 2026",
+     "u": "https://www.livelaw.in/top-stories/committee-constituted-to-review-ugc-equity-regulations-2026-ugc-tells-supreme-court-561448"
+    }
+   ],
    "pre": [
-    "The UGC became a statutory body under an Act of 1956.",
-    "Article 15(4) allows special provisions for socially and educationally backward classes, SCs and STs."
-   ]
+    "Article 17 abolishes untouchability, and its practice is an offence.",
+    "The UGC Act was passed in 1956.",
+    "Articles 15(4) and 15(5) allow special provisions in education.",
+    "The SC and ST Act of 1989 was made stronger in 2015 and 2018."
+   ],
+   "background": "The UGC notified new rules on equity in January 2026 to prevent discrimination on campuses. The Supreme Court stayed them on 29 January because parts seemed unclear. The rules of 2012 continue for now. On 7 December the Centre said that a committee had been formed, and the Court expected its report in eight weeks. An application has questioned the members of the committee.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Equal dignity",
+       "t": "A student should not be judged by a surname or a quota."
+      },
+      {
+       "b": "Real cases",
+       "t": "The deaths of Rohith Vemula and Payal Tadvi led their mothers to go to court."
+      },
+      {
+       "b": "Duty of the college",
+       "t": "Officers must act and cannot call it a private matter."
+      },
+      {
+       "b": "Support",
+       "t": "An equal opportunity centre can help with study, money and language."
+      },
+      {
+       "b": "Time limits",
+       "t": "Fast inquiry prevents silence and pressure."
+      },
+      {
+       "b": "Constitution",
+       "t": "Articles 15, 17 and 46 ask for protection of weaker groups."
+      },
+      {
+       "b": "Data",
+       "t": "Records can show where students leave and why."
+      },
+      {
+       "b": "Learning",
+       "t": "Mixed groups improve understanding among students."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Unclear words",
+       "t": "A rule must say which act is an offence."
+      },
+      {
+       "b": "Who is covered",
+       "t": "Critics ask why some students were left out of the definition."
+      },
+      {
+       "b": "Different purpose",
+       "t": "Others answer that caste discrimination mainly affects certain groups."
+      },
+      {
+       "b": "Fear of false cases",
+       "t": "Accused persons need a fair hearing."
+      },
+      {
+       "b": "Fear of complaint",
+       "t": "A student may worry about marks and future letters."
+      },
+      {
+       "b": "Conflict of interest",
+       "t": "An internal committee may protect the institution."
+      },
+      {
+       "b": "Weak training",
+       "t": "Many teachers do not see indirect discrimination."
+      },
+      {
+       "b": "Politics",
+       "t": "Loud debate can hide the students who need help."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Clear definition",
+       "t": "Name caste-based acts and protect every person from discrimination."
+      },
+      {
+       "b": "Independent member",
+       "t": "Include a person from outside with legal knowledge."
+      },
+      {
+       "b": "Fair steps",
+       "t": "Give notice, hearing, reasons and an appeal."
+      },
+      {
+       "b": "Protect the complainant",
+       "t": "Prevent revenge in marks, hostel and research."
+      },
+      {
+       "b": "Early help",
+       "t": "Provide mentors and bridge courses from the first week."
+      },
+      {
+       "b": "Teach teachers",
+       "t": "Use real cases in regular training."
+      },
+      {
+       "b": "Publish numbers",
+       "t": "Report complaints and results without names."
+      },
+      {
+       "b": "Broad talks",
+       "t": "Hear students of all groups before new rules are made."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Thorat Committee, 2007",
+      "t": "It studied AIIMS in Delhi and reported separation and unfair treatment of SC and ST students. Its work influenced later rules."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "United States",
+      "t": "Title VI of the Civil Rights Act bars discrimination on race, colour and national origin in programmes with federal money. A student can complain to an outside office."
+     }
+    ]
+   },
+   "mq": {
+    "text": "How can a campus protect weaker groups and also give a fair hearing to all? Discuss the UGC equity rules.",
+    "gs": "GS2",
+    "marks": 10
+   }
   },
   {
    "id": "2611-unpaid-care-work-to-be-counted",
@@ -4220,9 +7799,144 @@
    "from": "Monthly compilation",
    "src": [],
    "pre": [
-    "India held Time Use Surveys in 2019 and 2024.",
-    "Under the present national accounts most unpaid care is outside GDP."
-   ]
+    "Mission Shakti has two parts, Sambal for safety and Samarthya for empowerment.",
+    "Paid maternity leave is 26 weeks for the first two children under the change of 2017.",
+    "Article 42 asks for just conditions of work and maternity relief.",
+    "Unpaid household services for own use are outside the production boundary of GDP."
+   ],
+   "background": "The Time Use Survey of 2024 found that women between 15 and 59 who take part in domestic work spend about 289 minutes a day on it, and men about 88. The statistics ministry will add questions on unpaid care to its regular surveys. The share of women in the labour force has risen, but many work without pay in family farms and shops.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Hidden work seen",
+       "t": "A number can bring care into budgets and plans."
+      },
+      {
+       "b": "Growth",
+       "t": "More paid work for women increases national income."
+      },
+      {
+       "b": "Fair homes",
+       "t": "Data can start a talk about sharing tasks."
+      },
+      {
+       "b": "Care jobs",
+       "t": "Nurseries and elder care employ many people."
+      },
+      {
+       "b": "Children",
+       "t": "Good care improves health and learning."
+      },
+      {
+       "b": "Older people",
+       "t": "Families need support as people live longer."
+      },
+      {
+       "b": "Better cities",
+       "t": "Buses, water and lights near home save women's time."
+      },
+      {
+       "b": "Law",
+       "t": "The Maternity Benefit Act gives paid leave and asks larger workplaces for crèches."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Double day",
+       "t": "A woman may finish paid work and begin again at home."
+      },
+      {
+       "b": "Low quality jobs",
+       "t": "A rise in family help is not the same as good employment."
+      },
+      {
+       "b": "Few crèches",
+       "t": "Small towns and villages have little safe childcare."
+      },
+      {
+       "b": "Cost on employer",
+       "t": "Some firms avoid hiring young women because they pay for leave."
+      },
+      {
+       "b": "Social habits",
+       "t": "Men who care are still laughed at in many places."
+      },
+      {
+       "b": "Unsafe travel",
+       "t": "Fear limits the jobs that a woman can accept."
+      },
+      {
+       "b": "Low pay for care",
+       "t": "Nurses, helpers and ASHAs receive little."
+      },
+      {
+       "b": "Counting problem",
+       "t": "Several tasks are done together, and surveys may miss them."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Childcare near work",
+       "t": "Join anganwadis with day care."
+      },
+      {
+       "b": "Share the cost",
+       "t": "Pay maternity benefits through social insurance."
+      },
+      {
+       "b": "Leave for fathers",
+       "t": "Give paid time that cannot be transferred."
+      },
+      {
+       "b": "Save time",
+       "t": "Provide water, clean fuel and good roads."
+      },
+      {
+       "b": "Safe transport",
+       "t": "Improve buses, lights and last-mile travel."
+      },
+      {
+       "b": "Fair care jobs",
+       "t": "Give training, contracts and minimum wages."
+      },
+      {
+       "b": "Separate account",
+       "t": "Show the value of unpaid work beside GDP."
+      },
+      {
+       "b": "Teach sharing",
+       "t": "Schools and media can show men in caring roles."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "SEWA childcare, Gujarat",
+      "t": "Cooperative centres care for children of informal women workers through the day. Mothers could work longer and earn more."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "Quebec, Canada",
+      "t": "Low-fee childcare from 1997 raised employment among mothers of small children. Quality and number of places remained important issues."
+     }
+    ]
+   },
+   "mq": {
+    "text": "Counting unpaid care is the first step and sharing it is the second. Discuss.",
+    "gs": "GS1",
+    "marks": 15
+   }
   },
   {
    "id": "2611-an-ageing-keralam",
@@ -4237,9 +7951,144 @@
    "from": "Monthly compilation",
    "src": [],
    "pre": [
-    "The Maintenance and Welfare of Parents and Senior Citizens Act was passed in 2007.",
-    "A society is called ageing when over 7 per cent of people are 65 or older."
-   ]
+    "The National Policy on Older Persons was issued in 1999.",
+    "The helpline for older persons is 14567.",
+    "The old-age dependency ratio compares people above 60 or 65 with those of working age.",
+    "Article 41 speaks of public help in old age."
+   ],
+   "background": "Keralam is ageing earlier than most of India. The share of people above 60 is expected to rise from 13 per cent in 2011 to 23 per cent in 2036. The State has created a separate department for older people. India as a whole had about 14.9 crore older persons in 2022 and may have 34.7 crore by 2050.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Longer life",
+       "t": "Ageing is also a success of health and education."
+      },
+      {
+       "b": "Early lesson",
+       "t": "Other States can prepare by watching Keralam."
+      },
+      {
+       "b": "One office",
+       "t": "A department can join health, pensions and safety."
+      },
+      {
+       "b": "Experience",
+       "t": "Older people can teach, volunteer and guide."
+      },
+      {
+       "b": "New work",
+       "t": "Home care, devices and housing create jobs."
+      },
+      {
+       "b": "Local bodies",
+       "t": "Panchayats know who lives alone."
+      },
+      {
+       "b": "Health cover",
+       "t": "People above 70 can use a public insurance of ₹5 lakh."
+      },
+      {
+       "b": "Law",
+       "t": "The Act of 2007 gives parents a legal claim to maintenance."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Little income",
+       "t": "Most people worked without a pension."
+      },
+      {
+       "b": "Small central pension",
+       "t": "The central share of ₹200 to ₹500 a month has changed little."
+      },
+      {
+       "b": "Women alone",
+       "t": "Women live longer and often have no property."
+      },
+      {
+       "b": "Loneliness",
+       "t": "Children work in other States and countries."
+      },
+      {
+       "b": "Long illness",
+       "t": "Dementia, diabetes and weak bones need daily care."
+      },
+      {
+       "b": "Few experts",
+       "t": "There are not enough doctors and nurses for old age."
+      },
+      {
+       "b": "Abuse",
+       "t": "Neglect and theft inside families are often hidden."
+      },
+      {
+       "b": "Fewer workers",
+       "t": "A smaller working group must support more older people."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Basic pension",
+       "t": "Raise it and link it with prices."
+      },
+      {
+       "b": "Care at home",
+       "t": "Train paid helpers and support family carers."
+      },
+      {
+       "b": "Special clinics",
+       "t": "Begin old-age care in each district hospital."
+      },
+      {
+       "b": "Day centres",
+       "t": "Offer company, food and exercise near home."
+      },
+      {
+       "b": "Safe streets",
+       "t": "Build ramps, benches, lights and easy buses."
+      },
+      {
+       "b": "Digital help",
+       "t": "Train volunteers to assist with phones and banks."
+      },
+      {
+       "b": "Useful roles",
+       "t": "Invite older people to schools and libraries."
+      },
+      {
+       "b": "Prepare for care costs",
+       "t": "Study a public insurance for long-term care."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Palliative care, Keralam",
+      "t": "Local volunteers, nurses and panchayats visit patients at home. The network is known in many countries."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "Japan",
+      "t": "Compulsory insurance for long-term care began in 2000. It pays for help at home, day centres and nursing homes. Its cost has grown with age."
+     }
+    ]
+   },
+   "mq": {
+    "text": "India must prepare for ageing before it becomes rich. Discuss with lessons from Keralam.",
+    "gs": "GS1",
+    "marks": 15
+   }
   },
   {
    "id": "2611-vitamin-b12-deficiency",
@@ -4267,11 +8116,151 @@
    "title": "North and South Block to become a museum",
    "text": "The Cabinet committee approved ₹3,230 crore for the Yuge Yugeen Bharat National Museum. Ancestral remains of Nagas returned to Kohima from Oxford.",
    "from": "Monthly compilation",
-   "src": [],
+   "src": [
+    {
+     "t": "The Wire on the Naga ancestors",
+     "u": "https://m.thewire.in/article/history/naga-ancestors-laid-to-rest-in-india-after-their-return-from-a-british-museum"
+    }
+   ],
    "pre": [
-    "Herbert Baker designed North Block and South Block. Edwin Lutyens designed the present Rashtrapati Bhavan.",
-    "The capital moved from Calcutta after the announcement of 1911."
-   ]
+    "The Antiquities and Art Treasures Act was passed in 1972. An antiquity is at least 100 years old, or 75 for manuscripts.",
+    "The UNESCO Convention of 1970 deals with illegal trade in cultural property.",
+    "The Dancing Girl from Mohenjo-daro was made of bronze by the lost-wax method.",
+    "Herbert Baker designed the two Secretariat blocks."
+   ],
+   "background": "The Cabinet committee approved ₹3,230 crore on 11 November 2026 to turn North Block and South Block into the Yuge Yugeen Bharat National Museum. The first gallery is planned for August 2027. In the same month the remains of 39 Naga ancestors came home from the Pitt Rivers Museum in Oxford. They were buried in Kohima on 30 November.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "New use",
+       "t": "Historic offices will open to the public."
+      },
+      {
+       "b": "Long story",
+       "t": "A museum can show five thousand years with many regions and faiths."
+      },
+      {
+       "b": "Return of objects",
+       "t": "Stolen and removed heritage can come home."
+      },
+      {
+       "b": "Respect",
+       "t": "Human remains are not display objects for their families."
+      },
+      {
+       "b": "Learning",
+       "t": "Children can see what they read in books."
+      },
+      {
+       "b": "Tourism",
+       "t": "A good museum brings visitors, work and pride."
+      },
+      {
+       "b": "Skills",
+       "t": "Conservation needs scientists, craft workers and designers."
+      },
+      {
+       "b": "Diplomacy",
+       "t": "Culture builds ties with other countries."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "One story",
+       "t": "A national museum may leave out weak or uncomfortable voices."
+      },
+      {
+       "b": "Old buildings",
+       "t": "Climate control and fire safety are difficult to add."
+      },
+      {
+       "b": "Moving objects",
+       "t": "Delicate items can be damaged during transfer."
+      },
+      {
+       "b": "Missing records",
+       "t": "India has no complete list of its objects abroad."
+      },
+      {
+       "b": "Theft",
+       "t": "Many temples and small sites have no guard or photograph."
+      },
+      {
+       "b": "Old law",
+       "t": "The Act of 1972 has slow registration and weak control."
+      },
+      {
+       "b": "Distance",
+       "t": "Most people cannot travel to Delhi."
+      },
+      {
+       "b": "Staff",
+       "t": "Museums lack trained curators and conservators."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Many voices",
+       "t": "Include regional, tribal, women's and working people's history."
+      },
+      {
+       "b": "Safe move",
+       "t": "Test, photograph and insure each object before transfer."
+      },
+      {
+       "b": "Digital record",
+       "t": "Make a public list with images and origin."
+      },
+      {
+       "b": "Research on origin",
+       "t": "Set up a team that studies how objects left India."
+      },
+      {
+       "b": "New law",
+       "t": "Improve registration, trade control and return."
+      },
+      {
+       "b": "Local museums",
+       "t": "Send travelling exhibitions to small towns."
+      },
+      {
+       "b": "Community consent",
+       "t": "Decide with the people concerned how sacred things are treated."
+      },
+      {
+       "b": "Easy access",
+       "t": "Provide low fees, many languages and support for disabled visitors."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Pathur Nataraja",
+      "t": "The Chola bronze was stolen from Tamil Nadu and returned from London in 1991 after a famous court case. The temple itself was heard as a claimant."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "Benin Bronzes",
+      "t": "Germany began to return objects taken from the kingdom of Benin to Nigeria in 2022. Research on origin came first."
+     }
+    ]
+   },
+   "mq": {
+    "text": "A national museum should show many pasts and not one. Discuss with reference to the new museum in Delhi.",
+    "gs": "GS1",
+    "marks": 10
+   }
   },
   {
    "id": "2611-janjatiya-gaurav-diwas",
@@ -4285,9 +8274,144 @@
    "from": "Monthly compilation",
    "src": [],
    "pre": [
-    "The day is kept on 15 November, the birth date of Birsa Munda (1875).",
-    "His movement is called the Ulgulan, 1899-1900."
-   ]
+    "Birsa Munda was born at Ulihatu in 1875 and died in Ranchi jail in 1900.",
+    "The Santhal Hul of 1855-56 was led by Sidhu and Kanhu.",
+    "Article 342 deals with the list of Scheduled Tribes.",
+    "Mundari and Santali belong to the Austroasiatic family."
+   ],
+   "background": "Janjatiya Gaurav Diwas is kept on 15 November, the birthday of Birsa Munda. He led the Ulgulan of 1899-1900 against loss of land, forced labour and outside control in Chotanagpur. In 2026 the main event was at Gadchiroli in Maharashtra. In the same month damage to a sacred grove in Keonjhar in Odisha led to protest.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Fuller history",
+       "t": "Tribal struggles enter the story of freedom."
+      },
+      {
+       "b": "Land rights",
+       "t": "The movement was followed by the Chotanagpur Tenancy Act of 1908."
+      },
+      {
+       "b": "Self-respect",
+       "t": "Young people see their own heroes in public life."
+      },
+      {
+       "b": "Welfare",
+       "t": "PM-JANMAN works with 75 particularly vulnerable groups."
+      },
+      {
+       "b": "Forest care",
+       "t": "Sacred groves protect rare plants, water and birds."
+      },
+      {
+       "b": "Languages",
+       "t": "Songs and stories keep knowledge that is not in books."
+      },
+      {
+       "b": "Local rule",
+       "t": "PESA and forest rights give a role to the Gram Sabha."
+      },
+      {
+       "b": "Living culture",
+       "t": "Festivals and crafts can also earn income."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Symbol only",
+       "t": "A day of honour does not return land."
+      },
+      {
+       "b": "Displacement",
+       "t": "Mines, dams and parks have moved many tribal families."
+      },
+      {
+       "b": "Weak consent",
+       "t": "Village meetings are sometimes held only on paper."
+      },
+      {
+       "b": "Loss of language",
+       "t": "Children often study in a language that they do not speak at home."
+      },
+      {
+       "b": "Attack on sites",
+       "t": "Sacred places without a map are easy to damage."
+      },
+      {
+       "b": "Faith in the Census",
+       "t": "Many groups ask for a separate code for Sarna."
+      },
+      {
+       "b": "One picture",
+       "t": "More than 700 tribes are shown as if they were the same."
+      },
+      {
+       "b": "Services",
+       "t": "Health and school results are below the national average."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Give titles",
+       "t": "Complete individual and community forest claims."
+      },
+      {
+       "b": "Map groves",
+       "t": "Record them with consent and protect them by local rules."
+      },
+      {
+       "b": "Real meetings",
+       "t": "Record who came, what was asked and what was decided."
+      },
+      {
+       "b": "Mother tongue",
+       "t": "Use tribal languages in early classes."
+      },
+      {
+       "b": "Tribal museums",
+       "t": "Let communities choose objects and stories."
+      },
+      {
+       "b": "Fair tourism",
+       "t": "Keep income and control in the village."
+      },
+      {
+       "b": "Fast cases",
+       "t": "Act quickly against attacks and land fraud."
+      },
+      {
+       "b": "Local officers",
+       "t": "Recruit and train more people from the area."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Niyamgiri, Odisha",
+      "t": "In 2013 the Dongria Kondh voted in twelve Gram Sabhas against mining on their sacred hill. Faith, forest and law came together."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "New Zealand",
+      "t": "An Act of 2014 gave legal personality to Te Urewera, the homeland of the Tuhoe people. A joint board now cares for it."
+     }
+    ]
+   },
+   "mq": {
+    "text": "Honouring tribal heroes has meaning only when tribal rights are secure. Discuss.",
+    "gs": "GS1",
+    "marks": 10
+   }
   },
   {
    "id": "2611-underwater-finds-at-poompuhar",
@@ -4301,9 +8425,144 @@
    "from": "Monthly compilation",
    "src": [],
    "pre": [
-    "Poompuhar, or Kaveripoompattinam, was a port of the early Cholas.",
-    "It is described in Pattinappalai and Silappadikaram."
-   ]
+    "Poompuhar lies where the Kaveri meets the sea in Mayiladuthurai district.",
+    "Pattinappalai, Silappadikaram and Manimekalai describe the port.",
+    "Arikamedu near Puducherry was linked with Roman trade.",
+    "The Periplus of the Erythraean Sea describes ports of the first century CE."
+   ],
+   "background": "Archaeologists of Tamil Nadu explored the sea near Poompuhar in three stages between September 2025 and September 2026. They reported more than 250 pieces of pottery, ring wells and part of a torpedo jar, a type of vessel linked with West Asia. Poompuhar was an early Chola port described in Tamil literature.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Text and earth",
+       "t": "Finds can test what the poems say."
+      },
+      {
+       "b": "Old trade",
+       "t": "West Asian jars show links across the ocean."
+      },
+      {
+       "b": "Changing coast",
+       "t": "Drowned remains help to study sea level and erosion."
+      },
+      {
+       "b": "New methods",
+       "t": "Sonar, robots and three-dimensional pictures make mapping safer."
+      },
+      {
+       "b": "Regional history",
+       "t": "The early south receives more space in the national story."
+      },
+      {
+       "b": "Skills",
+       "t": "Archaeologists learn diving, and scientists learn history."
+      },
+      {
+       "b": "Tourism",
+       "t": "A good museum can support the local economy."
+      },
+      {
+       "b": "Warning",
+       "t": "The loss of an old port speaks to coastal cities today."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Dark water",
+       "t": "Mud and waves limit work to a few weeks."
+      },
+      {
+       "b": "Dating",
+       "t": "Pottery alone cannot fix the exact age of a structure."
+      },
+      {
+       "b": "Quick claims",
+       "t": "Media may announce a lost city before study is complete."
+      },
+      {
+       "b": "Few divers",
+       "t": "India has very few trained underwater archaeologists."
+      },
+      {
+       "b": "Damage",
+       "t": "Trawling, dredging and ports can destroy a site."
+      },
+      {
+       "b": "Weak institution",
+       "t": "The national underwater wing has had long periods of little work."
+      },
+      {
+       "b": "Salt",
+       "t": "Objects from the sea decay fast after removal."
+      },
+      {
+       "b": "No treaty",
+       "t": "India has not joined the UNESCO Convention of 2001."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Protect first",
+       "t": "Mark sites on sea maps before dredging or fishing works."
+      },
+      {
+       "b": "Publish data",
+       "t": "Share dates and methods with other experts."
+      },
+      {
+       "b": "Train",
+       "t": "Start courses with the Navy and ocean institutes."
+      },
+      {
+       "b": "Laboratory",
+       "t": "Prepare treatment for wet wood, metal and pottery."
+      },
+      {
+       "b": "Keep in place",
+       "t": "Leave objects under water when this is the safer choice."
+      },
+      {
+       "b": "Include fishers",
+       "t": "They know the bottom of the sea and can report finds."
+      },
+      {
+       "b": "Museum",
+       "t": "Use models and films so that visitors do not disturb the site."
+      },
+      {
+       "b": "Study the treaty",
+       "t": "Examine the gains and duties of joining the Convention."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Dwarka, Gujarat",
+      "t": "Work under S.R. Rao from the 1980s found stone structures and anchors. Their exact age is still discussed, which shows the need for patience."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "Vasa Museum, Sweden",
+      "t": "A warship of 1628 was raised in 1961. Many years of treatment saved the wood, and the museum is now among the most visited in Scandinavia."
+     }
+    ]
+   },
+   "mq": {
+    "text": "Underwater archaeology can change our view of early India, but it needs caution. Discuss with reference to Poompuhar.",
+    "gs": "GS1",
+    "marks": 10
+   }
   },
   {
    "id": "2611-india-biennale-at-purana-qila",
@@ -4336,6 +8595,478 @@
     "The Venice Biennale began in 1895.",
     "The Kochi-Muziris Biennale began in 2012."
    ]
+  },
+  {
+   "id": "2611-indus-waters-treaty-in-abeyance",
+   "date": "2026-11",
+   "subject": "International relations",
+   "gs": [
+    "GS2"
+   ],
+   "title": "Indus Waters Treaty remains in abeyance",
+   "text": "A Pakistani minister visited New Delhi for an SCO event, but there were no talks on the treaty. A Court of Arbitration held on 31 August 2026 that the treaty cannot be suspended by one side. India rejected the award and repeated its position in December.",
+   "from": "Monthly compilation",
+   "src": [
+    {
+     "t": "Newsonair on an earlier award",
+     "u": "https://www.newsonair.gov.in/india-rejects-supplemental-award-given-by-illegally-constituted-court-of-arbitration-under-indus-waters-treaty"
+    },
+    {
+     "t": "Outlook",
+     "u": "https://www.outlookindia.com/national/india-rejects-court-of-arbitration-award-on-indus-waters-treaty"
+    }
+   ],
+   "background": "India placed the treaty of 1960 in abeyance on 23 April 2025 after the terrorist attack at Pahalgam. On 31 August 2026 a Court of Arbitration held that the treaty remains in force and cannot be suspended by one side. India rejected the award and says that the court was wrongly formed. In December 2026 India repeated that the treaty will stay in abeyance until Pakistan ends support for terrorism in a credible way.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Security message",
+       "t": "India links cooperation with an end to terrorism."
+      },
+      {
+       "b": "Use of rights",
+       "t": "India can now look again at storage and power projects on the western rivers."
+      },
+      {
+       "b": "Jammu and Kashmir",
+       "t": "Farmers and towns there received limited benefit from the old limits."
+      },
+      {
+       "b": "Old design",
+       "t": "The treaty did not consider melting glaciers, floods and today's population."
+      },
+      {
+       "b": "Review",
+       "t": "Talks could bring modern rules on ecology and data."
+      },
+      {
+       "b": "Unused water",
+       "t": "India has worked to use more of its share of the eastern rivers."
+      },
+      {
+       "b": "Pressure",
+       "t": "Pakistan depends heavily on the Indus system for farms and food."
+      },
+      {
+       "b": "Legal clarity",
+       "t": "The case makes India prepare a strong position in international law."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "No exit clause",
+       "t": "The treaty can be changed by a new agreement of both governments."
+      },
+      {
+       "b": "Small storage",
+       "t": "India cannot hold back large flows without many years of construction."
+      },
+      {
+       "b": "Image",
+       "t": "Water used as pressure may bring criticism from other countries."
+      },
+      {
+       "b": "Risk to people",
+       "t": "Lack of flood data can cost lives on both sides."
+      },
+      {
+       "b": "China's example",
+       "t": "India is itself downstream on the Brahmaputra."
+      },
+      {
+       "b": "Difficult mountains",
+       "t": "Earthquakes, silt and landslides raise the cost of dams."
+      },
+      {
+       "b": "Court awards",
+       "t": "Pakistan will use the award in world bodies, even if India does not accept it."
+      },
+      {
+       "b": "Conflict",
+       "t": "Pakistan has described a stop of its water as a very serious act."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Finish projects",
+       "t": "Complete lawful works such as Pakal Dul, Kiru, Kwar and Ratle safely."
+      },
+      {
+       "b": "Use eastern rivers",
+       "t": "Improve canals and storage in Punjab, Jammu and Rajasthan."
+      },
+      {
+       "b": "Seek a new text",
+       "t": "Offer talks on climate, data and quick dispute settlement when conditions allow."
+      },
+      {
+       "b": "Warn of floods",
+       "t": "Share life-saving information through diplomatic channels."
+      },
+      {
+       "b": "Explain the law",
+       "t": "Present India's case clearly to friendly States."
+      },
+      {
+       "b": "Basin plan",
+       "t": "Study glaciers, groundwater and hydropower together."
+      },
+      {
+       "b": "Local benefit",
+       "t": "Give people near dams power, jobs and fair compensation."
+      },
+      {
+       "b": "Consistent principle",
+       "t": "Apply the same idea of fair notice in talks with China."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Shahpurkandi dam",
+      "t": "The project on the Ravi was completed in 2024 after long delay. It helps Punjab and Jammu to use water that belongs to India under the treaty."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "Mekong River Commission",
+      "t": "Four lower countries have shared data since 1995. China, upstream, is not a full member. The case shows both the use and the weakness of river bodies."
+     }
+    ]
+   },
+   "pre": [
+    "The Ravi, Beas and Sutlej are the eastern rivers. The Indus, Jhelum and Chenab are the western rivers.",
+    "The World Bank helped to make the treaty and signed it for limited purposes.",
+    "A technical difference goes to a Neutral Expert and a legal dispute to a Court of Arbitration.",
+    "Kishenganga is on a tributary of the Jhelum, and Ratle is on the Chenab."
+   ],
+   "mq": {
+    "text": "Can a water treaty stand apart from terrorism? Examine India's position on the Indus Waters Treaty.",
+    "gs": "GS2",
+    "marks": 15
+   }
+  },
+  {
+   "id": "2611-transgender-identity-before-the-court",
+   "date": "2026-11",
+   "subject": "Society",
+   "gs": [
+    "GS2",
+    "GS1"
+   ],
+   "title": "Transgender identity: self-declaration or medical board?",
+   "text": "An amendment of 2026 removed the clause on self-perceived identity from the transgender persons law. Petitions challenge it. On 15 December the Supreme Court protected doctors who give lawful care with consent and fixed a two-day final hearing.",
+   "from": "Monthly compilation",
+   "src": [
+    {
+     "t": "Supreme Court Observer",
+     "u": "https://www.scobserver.in/cases/challenge-to-the-transgender-persons-amendment-act-2026/"
+    },
+    {
+     "t": "LiveLaw",
+     "u": "https://www.livelaw.in/top-stories/supreme-court-transgender-persons-amendment-act-validity-challenge-562594"
+    }
+   ],
+   "background": "In NALSA (2014) the Supreme Court recognised the right to decide one's own gender. An amendment that received assent on 30 March 2026 removed the clause on self-perceived identity and brought in a medical board. Petitions challenge it. The government says that a check is needed against wrong use. The matter was sent to a Bench of three judges. In December the Court gave interim protection to doctors who provide lawful care with consent and fixed a final hearing.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Dignity",
+       "t": "Identity papers affect study, work, travel and medical care."
+      },
+      {
+       "b": "Earlier judgment",
+       "t": "NALSA rested on equality, liberty, expression and non-discrimination."
+      },
+      {
+       "b": "Privacy",
+       "t": "Puttaswamy (2017) protects personal choices about the body and identity."
+      },
+      {
+       "b": "Welfare",
+       "t": "A certificate opens the way to scholarships and shelters."
+      },
+      {
+       "b": "Clear law",
+       "t": "Hospitals and offices need to know which rule they must follow."
+      },
+      {
+       "b": "Protection of care",
+       "t": "Doctors should not fear a case for proper treatment."
+      },
+      {
+       "b": "Democratic voice",
+       "t": "Correct papers help a person to vote."
+      },
+      {
+       "b": "Public debate",
+       "t": "The case can bring facts in place of fear."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Medical control",
+       "t": "A board may treat identity as an illness."
+      },
+      {
+       "b": "Delay",
+       "t": "People in small towns may have to travel far for examination."
+      },
+      {
+       "b": "Privacy risk",
+       "t": "Reports on patients can reach persons who should not see them."
+      },
+      {
+       "b": "Narrow groups",
+       "t": "Some transgender men and others may not fit the listed categories."
+      },
+      {
+       "b": "Old certificates",
+       "t": "People need certainty that earlier papers remain valid."
+      },
+      {
+       "b": "Concern on misuse",
+       "t": "The State fears false claims to benefits."
+      },
+      {
+       "b": "Special spaces",
+       "t": "Sports, prisons and shelters raise questions that need careful evidence."
+      },
+      {
+       "b": "Daily exclusion",
+       "t": "Family rejection, begging and violence continue whatever the law says."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Simple process",
+       "t": "Use a declaration with a light check against fraud."
+      },
+      {
+       "b": "Protect data",
+       "t": "Collect only what is needed and punish leaks."
+      },
+      {
+       "b": "Keep old papers",
+       "t": "Confirm the validity of certificates already given."
+      },
+      {
+       "b": "Listen first",
+       "t": "Involve transgender persons in rules and boards."
+      },
+      {
+       "b": "Rules by context",
+       "t": "Decide sport and shelter questions separately with evidence."
+      },
+      {
+       "b": "Health care",
+       "t": "Train doctors in public hospitals."
+      },
+      {
+       "b": "Work and homes",
+       "t": "Expand skill training and safe houses."
+      },
+      {
+       "b": "School safety",
+       "t": "Act against bullying and support families."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Karnataka, 2021",
+      "t": "The State gave one per cent horizontal reservation to transgender persons in certain government posts. It shows how recognition can lead to work."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "Argentina",
+      "t": "A law of 2012 lets a person change the recorded gender by a declaration without surgery or a medical report."
+     }
+    ]
+   },
+   "pre": [
+    "NALSA v. Union of India was decided by Justices K.S. Radhakrishnan and A.K. Sikri.",
+    "The main Act was passed in 2019, and the National Council was formed in 2020.",
+    "Garima Greh are shelter homes under the SMILE scheme.",
+    "The WHO moved gender incongruence out of mental disorders in ICD-11."
+   ],
+   "mq": {
+    "text": "Should legal gender depend on self-declaration or on a medical board? Examine with reference to constitutional values.",
+    "gs": "GS2",
+    "marks": 15
+   }
+  },
+  {
+   "id": "2611-gana-sanghas-and-the-mother-of-democracy",
+   "date": "2026-11",
+   "subject": "Art and culture",
+   "gs": [
+    "GS1"
+   ],
+   "title": "Gana-sanghas and the phrase mother of democracy",
+   "text": "Constitution Day renewed a debate on early Indian assemblies. The gana-sanghas of about the sixth century BCE were governed by heads of clans who met and discussed, but most people had no voice in them.",
+   "from": "Monthly compilation",
+   "src": [],
+   "background": "On Constitution Day in November 2026 the phrase mother of democracy was debated again. Around the sixth century BCE some regions of north India were ruled by assemblies of clans called gana-sanghas. The Vajjis with their centre at Vaishali are the best known. Historians value them as early examples of government by discussion, and also point out who was left out.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Discussion",
+       "t": "Leaders met, debated and sometimes voted."
+      },
+      {
+       "b": "No single king",
+       "t": "Power was shared among heads of families."
+      },
+      {
+       "b": "Old roots",
+       "t": "Indian political thought was not limited to monarchy."
+      },
+      {
+       "b": "Buddhist sources",
+       "t": "The Mahaparinibbana Sutta praises the Vajjis for meeting often and in harmony."
+      },
+      {
+       "b": "Rules of assembly",
+       "t": "Methods of debate also influenced the Buddhist order."
+      },
+      {
+       "b": "Village records",
+       "t": "Inscriptions at Uttaramerur describe selection by lot in Chola times."
+      },
+      {
+       "b": "Hall of debate",
+       "t": "The Anubhava Mantapa of the twelfth century welcomed people of different backgrounds."
+      },
+      {
+       "b": "Civic pride",
+       "t": "A true story can support democratic habits today."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Few members",
+       "t": "Only heads of ruling clans had a voice."
+      },
+      {
+       "b": "Workers excluded",
+       "t": "Slaves, labourers and most women were outside."
+      },
+      {
+       "b": "Not rights",
+       "t": "There was no equal vote and no law of equal citizens."
+      },
+      {
+       "b": "Late texts",
+       "t": "Many descriptions were written after the events."
+      },
+      {
+       "b": "Loose words",
+       "t": "Republic, oligarchy and democracy do not mean the same."
+      },
+      {
+       "b": "Pride may mislead",
+       "t": "Politics can turn a careful finding into a slogan."
+      },
+      {
+       "b": "Defeat",
+       "t": "Magadha absorbed many of these states."
+      },
+      {
+       "b": "Comparison",
+       "t": "Athens also excluded women, slaves and foreigners, so both need care."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Honest teaching",
+       "t": "Show achievement and exclusion in the same lesson."
+      },
+      {
+       "b": "Read sources",
+       "t": "Let students compare texts, coins and inscriptions."
+      },
+      {
+       "b": "Protect sites",
+       "t": "Care for Vaishali, Uttaramerur and Basavakalyan."
+      },
+      {
+       "b": "More research",
+       "t": "Support archaeology of early towns."
+      },
+      {
+       "b": "Many traditions",
+       "t": "Study tribal councils and village assemblies too."
+      },
+      {
+       "b": "Better assemblies",
+       "t": "Use the lesson of regular meetings in Parliament and Gram Sabhas."
+      },
+      {
+       "b": "Open debate",
+       "t": "Welcome disagreement among historians."
+      },
+      {
+       "b": "Link with Ambedkar",
+       "t": "Remember that political equality needs social equality."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Uttaramerur, Tamil Nadu",
+      "t": "Inscriptions of Parantaka I from about 919-921 CE give rules for choosing committee members by pot tickets. They set conditions of property, age and conduct."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "Athens",
+      "t": "From 508 BCE Cleisthenes created an assembly and a council of 500 chosen by lot. Only adult male citizens could take part."
+     }
+    ]
+   },
+   "pre": [
+    "The sabha and the samiti are named in Vedic texts.",
+    "Vaishali was the place of the second Buddhist council.",
+    "The Shakyas, Mallas and Koliyas were also gana-sanghas.",
+    "Punch-marked coins are among the earliest Indian coins."
+   ],
+   "mq": {
+    "text": "Were the gana-sanghas democracies? Examine their features and limits.",
+    "gs": "GS1",
+    "marks": 15
+   }
   }
  ]
 }

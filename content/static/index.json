@@ -2962,5 +2962,51 @@
    "Participative management: McGregor, Likert and Argyris"
   ],
   "qa": 2
+ },
+ {
+  "id": "pa-decision-communication",
+  "opt": "public-administration",
+  "topic": "pa1l17",
+  "topics": [
+   "pa1l17",
+   "pa1l18",
+   "pa1l19",
+   "pa1l20"
+  ],
+  "gs": "Paper I",
+  "subject": "Administrative behaviour",
+  "title": "Decision-making, communication and morale",
+  "summary": "How decisions are really made and how they can be improved, how messages travel and get lost in organisations, and what holds the spirit of a service together.",
+  "concepts": [
+   "The process of decision-making",
+   "Techniques of decision-making",
+   "Communication",
+   "Morale"
+  ],
+  "qa": 2
+ },
+ {
+  "id": "pa-motivation-leadership",
+  "opt": "public-administration",
+  "topic": "pa1l21",
+  "topics": [
+   "pa1l21",
+   "pa1l22",
+   "pa1l23",
+   "pa1l24",
+   "pa1l25"
+  ],
+  "gs": "Paper I",
+  "subject": "Administrative behaviour",
+  "title": "Motivation and leadership",
+  "summary": "What moves people to work, from Maslow to public service motivation, and what makes some of them able to move others, from traits to transformational and servant leadership.",
+  "concepts": [
+   "Motivation: content theories",
+   "Motivation: process theories",
+   "Motivation: contemporary theories",
+   "Leadership: traditional theories",
+   "Leadership: modern theories"
+  ],
+  "qa": 2
  }
 ]

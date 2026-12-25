@@ -665,6 +665,21 @@
   ]
  },
  {
+  "id": "governance-accountability",
+  "topic": "b16",
+  "gs": "GS2",
+  "subject": "Governance",
+  "title": "Governance, transparency, accountability and e-governance",
+  "summary": "Meaning and features of good governance, answerability, and the gains and limits of e-governance, in full chapters.",
+  "concepts": [
+   "Governance and good governance: meaning, features and debate",
+   "Transparency and accountability: the machinery of answerability",
+   "E-governance: models, applications and achievements in India",
+   "Limits and potential of e-governance: inclusion, rights and the road ahead"
+  ],
+  "qa": 2
+ },
+ {
   "id": "economy-growth-planning-employment",
   "topic": "c01",
   "topics": [
@@ -1065,7 +1080,8 @@
    "Systems theory, functionalism and rational choice",
    "Marxist, feminist and postcolonial approaches",
    "Decline and resurgence of political theory"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "psir-theories-of-state",
@@ -1086,7 +1102,8 @@
    "Post-colonial theory of the State",
    "Feminist theory of the State",
    "The State in the age of globalisation"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "psir-justice-rawls",
@@ -1106,7 +1123,8 @@
    "Sen's idea of justice and the capability approach",
    "Gender, family and justice",
    "Social justice in India"
-  ]
+  ],
+  "qa": 1
  },
  {
   "id": "psir-equality",

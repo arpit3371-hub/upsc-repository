@@ -81,7 +81,120 @@
     "licence": "GODL-India",
     "licenceUrl": "",
     "page": "https://commons.wikimedia.org/wiki/File:Glimpse_of_the_new_Parliament_Building%2C_in_New_Delhi.jpg"
-   }
+   },
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Equal voters",
+       "t": "New boundaries can reduce large differences inside a State."
+      },
+      {
+       "b": "State balance",
+       "t": "The share of each State stays the same until after 2051."
+      },
+      {
+       "b": "Women's seats",
+       "t": "The reservation for women can begin after this exercise."
+      },
+      {
+       "b": "Closer members",
+       "t": "More seats mean fewer people for each member."
+      },
+      {
+       "b": "SC and ST seats",
+       "t": "Reserved seats will also be fixed again."
+      },
+      {
+       "b": "Constitutional process",
+       "t": "At least half of the States ratified the amendment."
+      },
+      {
+       "b": "Judicial leadership",
+       "t": "The commission is headed by a present or former judge of the Supreme Court, with election officers as members."
+      },
+      {
+       "b": "Planning",
+       "t": "States and parties know the rule before the next general election."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Unequal States",
+       "t": "A member in one State will still represent many more people than in another."
+      },
+      {
+       "b": "Old data",
+       "t": "The Census of 2011 is used while a new Census is under way."
+      },
+      {
+       "b": "Bigger House",
+       "t": "More members may receive less time to speak."
+      },
+      {
+       "b": "Fear of unfair lines",
+       "t": "A boundary can weaken a community or a party."
+      },
+      {
+       "b": "Limited challenge",
+       "t": "Article 329 restricts court cases on delimitation."
+      },
+      {
+       "b": "Cost",
+       "t": "More members need offices, staff and local funds."
+      },
+      {
+       "b": "Rajya Sabha",
+       "t": "Its weight falls in a joint sitting when the Lok Sabha grows."
+      },
+      {
+       "b": "Lost place",
+       "t": "A leader's known constituency may disappear or become reserved."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Open maps",
+       "t": "Publish data, first drafts and reasons in local languages."
+      },
+      {
+       "b": "Public hearings",
+       "t": "Hear citizens in each region and not only parties."
+      },
+      {
+       "b": "Clear principles",
+       "t": "Keep villages, communities and transport links together where possible."
+      },
+      {
+       "b": "More sittings",
+       "t": "Give a larger House more days and stronger committees."
+      },
+      {
+       "b": "Support new women leaders",
+       "t": "Train and fund candidates from ordinary families."
+      },
+      {
+       "b": "Protect small groups",
+       "t": "Check whether a line divides tribal or minority areas unfairly."
+      },
+      {
+       "b": "Federal talk",
+       "t": "Use the Inter-State Council to discuss representation after 2051."
+      },
+      {
+       "b": "Correct errors",
+       "t": "Create a quick and neutral way to repair factual mistakes."
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "cec-appointments",
@@ -161,7 +274,120 @@
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "page": "https://commons.wikimedia.org/wiki/File:Building_of_The_Supreme_Court_of_India.jpg"
-   }
+   },
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Fair elections",
+       "t": "People must trust the person who conducts the contest."
+      },
+      {
+       "b": "Neutral selection",
+       "t": "The case asks whether the government may have two of three votes."
+      },
+      {
+       "b": "Larger bench",
+       "t": "A question on the Constitution will be decided by five judges."
+      },
+      {
+       "b": "Meaning of independence",
+       "t": "The answer may define the least protection needed for the Commission."
+      },
+      {
+       "b": "Role of Parliament",
+       "t": "The Court must decide how far a law can depart from a constitutional principle."
+      },
+      {
+       "b": "Opposition voice",
+       "t": "The Leader of the Opposition has a place, but it may not change the result."
+      },
+      {
+       "b": "Other bodies",
+       "t": "The judgment can guide appointments to other watch institutions."
+      },
+      {
+       "b": "History",
+       "t": "Several committees had asked for a wider selection process."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Long wait",
+       "t": "Commissioners continue to work while the question is open."
+      },
+      {
+       "b": "Judges in selection",
+       "t": "Some say that the Chief Justice should not take part in an executive choice."
+      },
+      {
+       "b": "No perfect panel",
+       "t": "A neutral person can also make a poor choice."
+      },
+      {
+       "b": "Secret names",
+       "t": "Citizens know little about the shortlist."
+      },
+      {
+       "b": "Politics",
+       "t": "Each side may judge the law by who is in power."
+      },
+      {
+       "b": "Unequal removal",
+       "t": "The other commissioners have less protection than the Chief."
+      },
+      {
+       "b": "Later posts",
+       "t": "There is no full bar on work under government after retirement."
+      },
+      {
+       "b": "Trust",
+       "t": "A legal answer may not end political doubt."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Early hearing",
+       "t": "Decide the case before the next large round of elections."
+      },
+      {
+       "b": "Balanced committee",
+       "t": "Include a member who is chosen by neither side alone."
+      },
+      {
+       "b": "Two votes needed",
+       "t": "Ask for support beyond the government for each appointment."
+      },
+      {
+       "b": "Publish standards",
+       "t": "State experience, integrity and possible conflicts."
+      },
+      {
+       "b": "Equal protection",
+       "t": "Give all commissioners the same rule of removal."
+      },
+      {
+       "b": "Own secretariat",
+       "t": "Provide independent staff and secure funds."
+      },
+      {
+       "b": "Break after office",
+       "t": "Fix a period before a new public post."
+      },
+      {
+       "b": "Explain decisions",
+       "t": "Regular reasons and data build trust between elections."
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rbi-food-inflation",
@@ -246,7 +472,120 @@
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
     "page": "https://commons.wikimedia.org/wiki/File:Street_vegetable_vendor_in_India.jpg"
-   }
+   },
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Pressure on homes",
+       "t": "Food prices rose by about 9 per cent and hurt poor families most."
+      },
+      {
+       "b": "Law",
+       "t": "The inflation target asks the RBI to act when prices stay high."
+      },
+      {
+       "b": "Rural effect",
+       "t": "Inflation was 6.74 per cent in villages and 5.46 per cent in towns."
+      },
+      {
+       "b": "Two causes",
+       "t": "The case helps to separate high demand from low supply."
+      },
+      {
+       "b": "Expectations",
+       "t": "A rate rise can stop firms and workers from expecting endless increases."
+      },
+      {
+       "b": "Rupee",
+       "t": "It may support the currency when oil is costly."
+      },
+      {
+       "b": "Growth",
+       "t": "GDP growth of 7.9 per cent gave the RBI some room."
+      },
+      {
+       "b": "Farm warning",
+       "t": "The primary sector grew by only 1.2 per cent."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Wrong tool for onions",
+       "t": "Higher interest cannot make rain or open a cold store."
+      },
+      {
+       "b": "Costlier loans",
+       "t": "Homes and small firms pay more."
+      },
+      {
+       "b": "Delay",
+       "t": "The effect on prices may come after many months."
+      },
+      {
+       "b": "Weather",
+       "t": "A new shock can cancel the gain."
+      },
+      {
+       "b": "Wages",
+       "t": "Pay may not rise as fast as food."
+      },
+      {
+       "b": "Public budget",
+       "t": "Interest on government debt grows."
+      },
+      {
+       "b": "Average figure",
+       "t": "One index hides different prices in States and cities."
+      },
+      {
+       "b": "New series",
+       "t": "People need time to compare the base of 2024 with older data."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Joint plan",
+       "t": "Let the RBI handle demand and the government handle supply."
+      },
+      {
+       "b": "Early stocks",
+       "t": "Release grain and pulses before the peak."
+      },
+      {
+       "b": "Cold chain",
+       "t": "Build storage for vegetables near farms."
+      },
+      {
+       "b": "Timely imports",
+       "t": "Change duty early and announce an end date."
+      },
+      {
+       "b": "Water and seeds",
+       "t": "Support farmers after a weak monsoon."
+      },
+      {
+       "b": "Protect the poor",
+       "t": "Add pulses and oil to food support for a short time."
+      },
+      {
+       "b": "Credit guarantee",
+       "t": "Help good small firms through costly months."
+      },
+      {
+       "b": "Clear message",
+       "t": "Explain which signs would lead to a pause."
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "india-us-trade",
@@ -335,7 +674,120 @@
     "licence": "CC BY 2.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
     "page": "https://commons.wikimedia.org/wiki/File:The_port_of_Mundra_in_Gujarat.jpg"
-   }
+   },
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Largest market",
+       "t": "The United States buys more Indian goods than any other country."
+      },
+      {
+       "b": "Certainty",
+       "t": "A deal can end sudden changes in tariff."
+      },
+      {
+       "b": "Labour work",
+       "t": "Textiles, leather and gems may keep jobs."
+      },
+      {
+       "b": "Protected farms",
+       "t": "The government says that dairy, cereals and genetically modified food are safeguarded."
+      },
+      {
+       "b": "Wider goal",
+       "t": "The two countries want trade of 500 billion dollars by 2030."
+      },
+      {
+       "b": "Technology",
+       "t": "Trade peace supports cooperation in chips and defence."
+      },
+      {
+       "b": "Energy",
+       "t": "Purchases can add another source of oil and gas."
+      },
+      {
+       "b": "Bargain",
+       "t": "A clause lets either side adjust if tariffs change."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Unknown rate",
+       "t": "Reports give 17 per cent, but neither side published it in the first statement."
+      },
+      {
+       "b": "Not in force",
+       "t": "Legal text and approvals are still needed."
+      },
+      {
+       "b": "Section 301",
+       "t": "Two American cases can still lead to duty."
+      },
+      {
+       "b": "Apple growers",
+       "t": "A lower duty on a fixed quantity may reduce prices in hill States."
+      },
+      {
+       "b": "Large promise",
+       "t": "Buying 500 billion dollars of goods in five years may not be realistic."
+      },
+      {
+       "b": "Dependence",
+       "t": "One big buyer can again use tariffs as pressure."
+      },
+      {
+       "b": "Small exporters",
+       "t": "They may not know the new rules of origin."
+      },
+      {
+       "b": "World rules",
+       "t": "Bilateral deals can weaken equal treatment under the WTO."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Publish terms",
+       "t": "Place the full text and effects before Parliament."
+      },
+      {
+       "b": "Farm safeguard",
+       "t": "Stop or limit imports when prices fall below a safe level."
+      },
+      {
+       "b": "Help growers",
+       "t": "Support storage, better apples and quick payment."
+      },
+      {
+       "b": "Settle cases",
+       "t": "Ask for a written end or limit to Section 301 action."
+      },
+      {
+       "b": "More markets",
+       "t": "Use agreements with Europe, the Gulf and others."
+      },
+      {
+       "b": "Exporter desk",
+       "t": "Give one place for rules, papers and disputes."
+      },
+      {
+       "b": "Flexible purchase",
+       "t": "Treat the buying goal as an aim and not a duty."
+      },
+      {
+       "b": "Yearly review",
+       "t": "Compare jobs, prices and trade before the next stage."
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "un-sg-deadlock",
@@ -410,7 +862,120 @@
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
     "page": "https://commons.wikimedia.org/wiki/File:UN-Sicherheitsrat_-_UN_Security_Council_-_New_York_City_-_2014_01_06.jpg"
-   }
+   },
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "A legal bridge",
+       "t": "A caretaker keeps the work of the United Nations going."
+      },
+      {
+       "b": "First woman",
+       "t": "Catherine Pollard is the first woman to take charge, though only for a short time."
+      },
+      {
+       "b": "Assembly's role",
+       "t": "All members approved the step and were not only watching the Council."
+      },
+      {
+       "b": "Veto made visible",
+       "t": "The public can see how five States control the final choice."
+      },
+      {
+       "b": "Peace work",
+       "t": "Missions, aid and appeals need a person with authority."
+      },
+      {
+       "b": "Rule used",
+       "t": "Article 97 gives a path through the Council and the Assembly."
+      },
+      {
+       "b": "Reform debate",
+       "t": "The case strengthens demands for an open process."
+      },
+      {
+       "b": "Small States",
+       "t": "A caretaker from Guyana shows that experience can come from any country."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Limited power",
+       "t": "A temporary head may avoid large decisions."
+      },
+      {
+       "b": "Short time",
+       "t": "January and February may not be enough for agreement."
+      },
+      {
+       "b": "Eleven failures",
+       "t": "Reports counted many failed test votes."
+      },
+      {
+       "b": "Hidden bargaining",
+       "t": "Permanent members can trade support for posts."
+      },
+      {
+       "b": "Lost trust",
+       "t": "A long delay weakens the voice of the office."
+      },
+      {
+       "b": "Money crisis",
+       "t": "The next head will also face unpaid dues."
+      },
+      {
+       "b": "Many wars",
+       "t": "Mediation suffers when the chair is uncertain."
+      },
+      {
+       "b": "No duty to explain",
+       "t": "A State need not give a reason for a negative vote."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Fixed date",
+       "t": "Finish selection at least two months before a term ends."
+      },
+      {
+       "b": "Public reasons",
+       "t": "Ask each permanent member to explain its objection."
+      },
+      {
+       "b": "More than one name",
+       "t": "The Council can send two candidates to the Assembly."
+      },
+      {
+       "b": "One longer term",
+       "t": "A single term can reduce pressure before reappointment."
+      },
+      {
+       "b": "Fair chance",
+       "t": "Encourage qualified women and candidates from missing regions."
+      },
+      {
+       "b": "Caretaker plan",
+       "t": "Write a clear rule for the powers of a temporary head."
+      },
+      {
+       "b": "Protect daily work",
+       "t": "Give senior officers continuing authority in relief and peacekeeping."
+      },
+      {
+       "b": "India's part",
+       "t": "Support openness with other countries of the Global South."
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "agri-concurrent",
@@ -490,7 +1055,120 @@
     "licence": "CC BY-SA 2.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
     "page": "https://commons.wikimedia.org/wiki/File:Agriculture_in_India%2C_Farmer_Punjab.jpg"
-   }
+   },
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Large livelihood",
+       "t": "Agriculture supports the largest group of workers in India."
+      },
+      {
+       "b": "National questions",
+       "t": "Prices, climate, trade and water cross State borders."
+      },
+      {
+       "b": "Swaminathan report",
+       "t": "The National Commission on Farmers supported a move to the Concurrent List."
+      },
+      {
+       "b": "Common market",
+       "t": "A shared rule may help produce move freely."
+      },
+      {
+       "b": "Research",
+       "t": "National laboratories and funds can work with States on one plan."
+      },
+      {
+       "b": "Crisis",
+       "t": "Drought, pests and floods may need quick joint action."
+      },
+      {
+       "b": "Clear powers",
+       "t": "A change could end arguments about which entry supports a law."
+      },
+      {
+       "b": "Lesson of 2020",
+       "t": "The farm laws showed the danger of acting without wide consent."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Local difference",
+       "t": "Soil, water and crops change from one district to another."
+      },
+      {
+       "b": "Federal fear",
+       "t": "States may lose control over a central part of their economy."
+      },
+      {
+       "b": "Already strong Union",
+       "t": "Food trade, money and imports are largely influenced from Delhi."
+      },
+      {
+       "b": "No quick cure",
+       "t": "A new list does not give a farmer water, credit or a fair price."
+      },
+      {
+       "b": "Difficult amendment",
+       "t": "Two-thirds support and consent of half the States may be required."
+      },
+      {
+       "b": "Other changed subjects",
+       "t": "Education and forests also show the tension of concurrent control."
+      },
+      {
+       "b": "Market power",
+       "t": "A national market can help large buyers more than small farmers."
+      },
+      {
+       "b": "Trust",
+       "t": "Farmers remember that the laws of 2020 were made without enough talk."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Farmer council",
+       "t": "Create a regular Union-State body like the GST Council, but with farmers' voices."
+      },
+      {
+       "b": "Model laws",
+       "t": "Let States choose and change them to local needs."
+      },
+      {
+       "b": "Pay for goals",
+       "t": "Link central funds with water, soil and income and not with one crop."
+      },
+      {
+       "b": "Common data",
+       "t": "Share prices, weather and disease warnings at once."
+      },
+      {
+       "b": "Use present powers",
+       "t": "Improve credit, insurance and research before changing the Constitution."
+      },
+      {
+       "b": "State experiments",
+       "t": "Study success from Odisha millets or Telangana seeds and spread it by choice."
+      },
+      {
+       "b": "Protect small farmers",
+       "t": "Support groups, storage and fast payment."
+      },
+      {
+       "b": "Discuss openly",
+       "t": "Place any amendment before States and farmers for several months."
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "toll-fee",
@@ -569,7 +1247,120 @@
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "page": "https://commons.wikimedia.org/wiki/File:Road_Toll_Plaza_National_Highway_11_India_March_2015.jpg"
-   }
+   },
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Fair exchange",
+       "t": "A road user should receive the service for which money is taken."
+      },
+      {
+       "b": "Right to move",
+       "t": "The Court linked a badly kept road with Article 19(1)(d)."
+      },
+      {
+       "b": "Pressure to repair",
+       "t": "Loss of toll income gives a company a reason to work fast."
+      },
+      {
+       "b": "Safety",
+       "t": "Holes, missing lights and diversions cause accidents."
+      },
+      {
+       "b": "Flexible remedy",
+       "t": "Toll can be stopped or reduced in proportion to the problem."
+      },
+      {
+       "b": "Equal rule",
+       "t": "Public agencies must also obey the standard they set."
+      },
+      {
+       "b": "Lower cost",
+       "t": "Better roads save fuel, time and vehicles."
+      },
+      {
+       "b": "Citizen voice",
+       "t": "A road user can ask for quality and not only for free travel."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Measuring quality",
+       "t": "One bad stretch may affect a long road in different ways."
+      },
+      {
+       "b": "Contract disputes",
+       "t": "A company can claim that delay came from land or weather."
+      },
+      {
+       "b": "Loans",
+       "t": "Lower toll may trouble banks that financed the road."
+      },
+      {
+       "b": "Slow proof",
+       "t": "A traveller cannot go to court for each hole."
+      },
+      {
+       "b": "Uneven checks",
+       "t": "Remote roads receive fewer inspections."
+      },
+      {
+       "b": "Late refund",
+       "t": "Money already paid is difficult to return."
+      },
+      {
+       "b": "Public cost",
+       "t": "The government may have to pay a company under the contract."
+      },
+      {
+       "b": "Local passes",
+       "t": "People living near a plaza may still pay often for short journeys."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Road score",
+       "t": "Use regular tests for surface, safety, water and toilets."
+      },
+      {
+       "b": "Automatic cut",
+       "t": "Reduce the fee when the score falls below a fixed level."
+      },
+      {
+       "b": "Open board",
+       "t": "Show the contractor, repair date, collection and complaint number."
+      },
+      {
+       "b": "Outside audit",
+       "t": "Change inspectors and publish pictures with location."
+      },
+      {
+       "b": "Clear contract",
+       "t": "Share risks for land delay, flood and poor work fairly."
+      },
+      {
+       "b": "Fast repair",
+       "t": "Give a short time for holes and lights before a penalty begins."
+      },
+      {
+       "b": "Digital refund",
+       "t": "Return part of the fee through the tag when a road is closed."
+      },
+      {
+       "b": "Local relief",
+       "t": "Offer simple passes to nearby residents, buses and emergency vehicles."
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "aravalli",
@@ -653,7 +1444,120 @@
     "licence": "CC BY 2.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
     "page": "https://commons.wikimedia.org/wiki/File:An_aerial_view_of_Udaipur_and_Aravali_hills_Rajasthan_India_2012.jpg"
-   }
+   },
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Natural wall",
+       "t": "The hills slow the spread of desert sand towards the plains."
+      },
+      {
+       "b": "Water",
+       "t": "Broken rock helps rain to enter the ground."
+      },
+      {
+       "b": "Wildlife",
+       "t": "The range links habitats from Gujarat to Delhi."
+      },
+      {
+       "b": "Old land",
+       "t": "It is among the oldest mountain systems in the world."
+      },
+      {
+       "b": "Air",
+       "t": "Trees and stable soil can reduce dust."
+      },
+      {
+       "b": "Better definition",
+       "t": "The panel showed that a height of 100 metres would leave out 94.4 per cent of the landforms studied."
+      },
+      {
+       "b": "Rule of law",
+       "t": "A clear map helps honest people and officers."
+      },
+      {
+       "b": "Science in court",
+       "t": "Judges can use expert study to understand nature."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Low hills ignored",
+       "t": "A small ridge may be important for water and animals."
+      },
+      {
+       "b": "Mining income",
+       "t": "Workers and States depend on stone and minerals."
+      },
+      {
+       "b": "Illegal work",
+       "t": "Blasting may continue at night after a ban."
+      },
+      {
+       "b": "City growth",
+       "t": "Roads, farm houses and waste enter the hills."
+      },
+      {
+       "b": "Four governments",
+       "t": "Gujarat, Rajasthan, Haryana and Delhi may use different records."
+      },
+      {
+       "b": "Private land",
+       "t": "Owners need to know which activity is allowed."
+      },
+      {
+       "b": "Slow repair",
+       "t": "A broken hill cannot grow again."
+      },
+      {
+       "b": "Local needs",
+       "t": "A total ban without work can push poor families into illegal mining."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Map the whole system",
+       "t": "Include slope, rock, water, forest and wildlife with height."
+      },
+      {
+       "b": "No-go areas",
+       "t": "Protect recharge zones and animal paths first."
+      },
+      {
+       "b": "One authority",
+       "t": "Share satellite data and enforcement among the four governments."
+      },
+      {
+       "b": "Watch quickly",
+       "t": "Use night patrol, transport permits and public pictures."
+      },
+      {
+       "b": "Restore old pits",
+       "t": "Plant native species and guide water safely."
+      },
+      {
+       "b": "New work",
+       "t": "Train miners for restoration, tourism and other building material."
+      },
+      {
+       "b": "Control buildings",
+       "t": "Stop approvals inside protected parts."
+      },
+      {
+       "b": "Local guardians",
+       "t": "Pay village groups for care and reporting."
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "cop31",
@@ -733,7 +1637,120 @@
     "licence": "CC BY 2.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
     "page": "https://commons.wikimedia.org/wiki/File:Antalya_Harbour.jpg"
-   }
+   },
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Common room",
+       "t": "Almost all countries still discuss climate at one table."
+      },
+      {
+       "b": "Finance talks",
+       "t": "A separate work programme on climate finance was reported as adopted."
+      },
+      {
+       "b": "Adaptation",
+       "t": "Protection from heat, floods and drought received attention."
+      },
+      {
+       "b": "India's group",
+       "t": "India spoke for the Like-Minded Developing Countries."
+      },
+      {
+       "b": "Trade concern",
+       "t": "It opposed measures such as the carbon border charge of the European Union."
+      },
+      {
+       "b": "Public pressure",
+       "t": "A failed main text shows people where governments disagree."
+      },
+      {
+       "b": "Link with science",
+       "t": "The meeting followed a report that warming will pass 1.5 degrees."
+      },
+      {
+       "b": "Work outside the text",
+       "t": "States, cities and firms can still act together."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "No main agreement",
+       "t": "Countries could not accept one central decision."
+      },
+      {
+       "b": "Money without base",
+       "t": "A plan to triple adaptation finance lacks an agreed starting point."
+      },
+      {
+       "b": "Weak promises",
+       "t": "Present plans still lead to far more warming than the goal."
+      },
+      {
+       "b": "Rich and poor",
+       "t": "They disagree about past responsibility and present duty."
+      },
+      {
+       "b": "American exit",
+       "t": "A large emitter has moved away from the Paris system."
+      },
+      {
+       "b": "Consensus",
+       "t": "A few countries can stop progress for all."
+      },
+      {
+       "b": "Late meetings",
+       "t": "Small delegations struggle when talks run for extra days."
+      },
+      {
+       "b": "Trust",
+       "t": "Old promises of finance were met late."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Clear money rules",
+       "t": "Fix the baseline, donor share and yearly report."
+      },
+      {
+       "b": "More grants",
+       "t": "Vulnerable countries should not receive only loans."
+      },
+      {
+       "b": "Small coalitions",
+       "t": "Willing States can act faster on methane, grids and forests."
+      },
+      {
+       "b": "Fair transition",
+       "t": "Support coal workers before mines close."
+      },
+      {
+       "b": "Early warning",
+       "t": "Give all countries simple alerts for storms and heat."
+      },
+      {
+       "b": "Trade dialogue",
+       "t": "Count domestic carbon cost and avoid double charges."
+      },
+      {
+       "b": "Better process",
+       "t": "Share texts early and support poor delegations."
+      },
+      {
+       "b": "Act at home",
+       "t": "India can improve storage, public transport, cooling and forests without waiting."
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "women-work",
@@ -816,7 +1833,120 @@
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "page": "https://commons.wikimedia.org/wiki/File:Women_planting_seedlings_at_a_paddy_field_of_Assam.jpg"
-   }
+   },
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "More participation",
+       "t": "The female rate rose to 36.1 per cent in November."
+      },
+      {
+       "b": "Rural strength",
+       "t": "Four in ten rural women above 15 were in the labour force."
+      },
+      {
+       "b": "Family income",
+       "t": "A second earner can protect a home from a shock."
+      },
+      {
+       "b": "Voice",
+       "t": "Own income can improve choice and safety."
+      },
+      {
+       "b": "Growth",
+       "t": "Skills of women remain a large unused strength."
+      },
+      {
+       "b": "Monthly facts",
+       "t": "New data help to see changes quickly."
+      },
+      {
+       "b": "Lower unemployment",
+       "t": "The total rate fell from 4.9 to 4.7 per cent in the month."
+      },
+      {
+       "b": "Policy attention",
+       "t": "Figures can direct money to transport, care and training."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Quality of work",
+       "t": "Unpaid help on a family farm is also counted as employment."
+      },
+      {
+       "b": "Urban gap",
+       "t": "Only 26.4 per cent of urban women were in the labour force."
+      },
+      {
+       "b": "Urban unemployment",
+       "t": "The rate for women in towns was 8.2 per cent."
+      },
+      {
+       "b": "Season",
+       "t": "Sowing or harvest may change one month's figure."
+      },
+      {
+       "b": "Double duty",
+       "t": "Paid work often adds to care at home."
+      },
+      {
+       "b": "Safety",
+       "t": "Dark roads and poor transport limit choice."
+      },
+      {
+       "b": "Low pay",
+       "t": "Women remain in work with small income and little security."
+      },
+      {
+       "b": "Marriage and childbirth",
+       "t": "Many leave work and cannot return."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Better jobs",
+       "t": "Bring factories, health services and offices nearer to towns."
+      },
+      {
+       "b": "Childcare",
+       "t": "Extend safe centres to match working hours."
+      },
+      {
+       "b": "Transport",
+       "t": "Provide regular buses, lights and safe last-mile travel."
+      },
+      {
+       "b": "Skills",
+       "t": "Train women for electronics, repair, care and digital work."
+      },
+      {
+       "b": "Equal pay",
+       "t": "Check wages and unfair hiring."
+      },
+      {
+       "b": "Shared care",
+       "t": "Give leave to fathers and flexible hours to both parents."
+      },
+      {
+       "b": "Farm rights",
+       "t": "Put land, credit and training in women's names."
+      },
+      {
+       "b": "Honest data",
+       "t": "Publish paid work, hours and income beside the participation rate."
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "heritage-ppp",
@@ -894,7 +2024,120 @@
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "page": "https://commons.wikimedia.org/wiki/File:Front_View_of_Humayun%27s_tomb_01.jpg"
-   }
+   },
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "More care",
+       "t": "Private money can improve toilets, light, guides and access."
+      },
+      {
+       "b": "Many sites",
+       "t": "India has over 3,600 centrally protected monuments, and few receive large funds."
+      },
+      {
+       "b": "Tourism",
+       "t": "Better service can create work near a monument."
+      },
+      {
+       "b": "Clear limit",
+       "t": "Conservation remains with trained public experts."
+      },
+      {
+       "b": "New visitors",
+       "t": "Good information can explain a site to children and disabled persons."
+      },
+      {
+       "b": "Lesser-known places",
+       "t": "Joining sites in one project can help more than famous monuments."
+      },
+      {
+       "b": "Investment office",
+       "t": "One cell can answer questions and check proposals."
+      },
+      {
+       "b": "Public pride",
+       "t": "People protect a place that they understand and use."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Profit first",
+       "t": "A company may prefer shops and events to quiet care."
+      },
+      {
+       "b": "High fee",
+       "t": "Poor visitors may lose access to their own past."
+      },
+      {
+       "b": "Famous sites only",
+       "t": "Remote monuments may not attract any partner."
+      },
+      {
+       "b": "Wrong building",
+       "t": "Lights, noise or roads can harm an old structure."
+      },
+      {
+       "b": "Local loss",
+       "t": "Hawkers and guides may be removed."
+      },
+      {
+       "b": "Long contract",
+       "t": "A mistake can continue for 15 years."
+      },
+      {
+       "b": "Weak checks",
+       "t": "The Archaeological Survey has many vacant posts and wide duties."
+      },
+      {
+       "b": "One story",
+       "t": "A private guide may simplify a difficult history."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Conservation veto",
+       "t": "Let experts stop any work that can harm the site."
+      },
+      {
+       "b": "Fair ticket",
+       "t": "Keep low prices and free days for students."
+      },
+      {
+       "b": "Local share",
+       "t": "Reserve work and shops for nearby people."
+      },
+      {
+       "b": "Limit visitors",
+       "t": "Fix a safe number for fragile places."
+      },
+      {
+       "b": "Open contract",
+       "t": "Publish duties, income, complaints and inspection."
+      },
+      {
+       "b": "Join strong and weak",
+       "t": "Use income from a famous site to support a small one."
+      },
+      {
+       "b": "Fill posts",
+       "t": "Strengthen archaeologists, engineers and guards first."
+      },
+      {
+       "b": "End clause",
+       "t": "Cancel a contract quickly after serious damage or exclusion."
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "anti-doping",
@@ -977,7 +2220,120 @@
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "page": "https://commons.wikimedia.org/wiki/File:Manohar_C_Watsa_Stadium_IITM_Synthetic_Track.jpg"
-   }
+   },
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Fair contest",
+       "t": "A clean athlete should not lose to a drug."
+      },
+      {
+       "b": "Health",
+       "t": "Banned substances can harm the heart, liver and mind."
+      },
+      {
+       "b": "Protect the young",
+       "t": "Punishment is higher when the athlete is below 18."
+      },
+      {
+       "b": "Real sellers",
+       "t": "The Bill targets those who supply and organise drugs."
+      },
+      {
+       "b": "World sport",
+       "t": "Strong rules help India to host and join major events."
+      },
+      {
+       "b": "Medical exception",
+       "t": "Genuine treatment remains protected."
+      },
+      {
+       "b": "Values",
+       "t": "Effort, honesty and respect are part of sport."
+      },
+      {
+       "b": "Common standard",
+       "t": "India prepares for the World Anti-Doping Code that applies from 2027."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Innocent error",
+       "t": "A cough medicine or unsafe supplement can contain a banned item."
+      },
+      {
+       "b": "Pressure",
+       "t": "A coach may force a young person who fears losing a place."
+      },
+      {
+       "b": "Strict criminal process",
+       "t": "Offences are cognisable and non-bailable, which can lead to early arrest."
+      },
+      {
+       "b": "Federal concern",
+       "t": "Some members object to central searches without State consent."
+      },
+      {
+       "b": "Few laboratories",
+       "t": "Delay can harm both justice and a career."
+      },
+      {
+       "b": "Low awareness",
+       "t": "Rural athletes may not understand long English lists."
+      },
+      {
+       "b": "Police skill",
+       "t": "Sports medicine cases need special knowledge."
+      },
+      {
+       "b": "Demand for medals",
+       "t": "Rewards may lead officials to close their eyes."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Teach early",
+       "t": "Explain medicines and rights in local languages."
+      },
+      {
+       "b": "Safe supplements",
+       "t": "Test products and publish a simple approved list."
+      },
+      {
+       "b": "Quick laboratories",
+       "t": "Add quality testing in different regions."
+      },
+      {
+       "b": "Protect athletes",
+       "t": "Separate a frightened child from the person who supplied the drug."
+      },
+      {
+       "b": "Fair search",
+       "t": "Record reasons and involve trained local officers."
+      },
+      {
+       "b": "Watch coaches",
+       "t": "Check their history and give athletes a safe complaint line."
+      },
+      {
+       "b": "Better support",
+       "t": "Provide doctors, food experts and mental health help."
+      },
+      {
+       "b": "Change rewards",
+       "t": "Honour clean conduct and long development and not only medals."
+      }
+     ]
+    }
+   ]
   }
  ],
  "bank": [],

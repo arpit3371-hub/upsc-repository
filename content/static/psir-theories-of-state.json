@@ -127,7 +127,7 @@
    "u": ""
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "concepts": [
   {
    "h": "The State and sovereignty",
@@ -260,6 +260,40 @@
     "India's experience confirms this. Since 1991 the State has left many industries but built **digital public infrastructure**, regulators and welfare systems. It negotiates over data, trade and climate with new weight. The conclusion may be that the State is not in retreat but on **new ground**. What matters is its **capacity**, and to whom it answers."
    ],
    "src": "Stanford Encyclopedia of Philosophy, entries on sovereignty and global justice"
+  }
+ ],
+ "qa": [
+  {
+   "q": "Examine the Marxist theory of the State with special reference to the debate between Miliband and Poulantzas. Is it still useful for understanding the Indian State?",
+   "marks": 20,
+   "words": 400,
+   "paras": [
+    "Marxist theory refuses to see the State as a neutral judge above society. It asks which social relations the State protects and whose power it organises. Marxists agree that the capitalist State is connected with class rule. They disagree about how the connection works and how much freedom politics possesses. The debate between Ralph Miliband and Nicos Poulantzas is the best known form of this disagreement.",
+    "**Marx and Engels** left two suggestions. The Communist Manifesto calls the executive of the modern State \"a committee for managing the common affairs of the whole bourgeoisie\". This is the origin of the **instrumental** view. In his study of Louis Bonaparte, however, Marx described a State that stood at some distance from a divided bourgeoisie. From this comes the idea of **relative autonomy**. **Lenin** stressed coercion and the need to break the old State machine, while **Gramsci** showed that rule in advanced societies also depends on consent, or hegemony, in schools, churches and the press.",
+    "In The State in Capitalist Society (1969) **Ralph Miliband** answered the pluralist claim that power is widely spread. He examined the persons at the top of the civil service, army, courts and business. Their background, education and outlook connected them with one another. The State could therefore be studied through facts about its elite. This was a strong reply to American political science on its own empirical ground.",
+    "**Nicos Poulantzas** thought that Miliband had accepted the opponent's question. It does not matter, he argued, whether ministers and capitalists went to the same school. The **structure** of capitalism forces any State to secure the conditions of accumulation. For exactly this reason the State may act against particular capitalists, for example through labour law, in order to preserve the system as a whole. Later he described the State as the condensation of a balance of class forces, which gives struggle a place inside the State itself.",
+    "The two views have opposite weaknesses. Miliband can explain persons and networks but may reduce a system to its members. Poulantzas explains limits but can make human choice disappear. **Bob Jessop's** strategic-relational approach tries to join them. Structures favour some strategies more than others, yet actors can learn and change the field. Weberians such as **Theda Skocpol** go further and insist that officials have interests and capacities of their own. Feminists and Dalit thinkers add that gender and caste are not simply effects of class.",
+    "For **India** the theory remains useful if it is used with care. **Hamza Alavi** saw in postcolonial societies an overdeveloped State, inherited from colonial rule and standing between several property-owning classes. **Pranab Bardhan** described an uneasy coalition of industrial capitalists, rich farmers and public professionals, whose competition for subsidies limits investment. Decisions on land, labour law and bank credit still invite the question of who benefits. At the same time universal suffrage, reservation and welfare rights show that the poor can use the State and not only suffer it. **Partha Chatterjee's** political society captures these daily negotiations.",
+    "Marxist theory is therefore weaker as a complete explanation than as a persistent question. It reminds us to look behind the language of general interest. The Indian State is neither the servant of one class nor an impartial referee. It is a field with unequal starting positions, on which class meets caste, gender, bureaucracy and the ballot."
+   ],
+   "plus": [
+    {
+     "b": "Core text",
+     "t": "The Communist Manifesto calls the modern State's executive \"a committee for managing the common affairs of the whole bourgeoisie\"."
+    },
+    {
+     "b": "Contrast",
+     "t": "Robert Dahl's Who Governs? (1961) found dispersed influence in New Haven. Miliband wrote against this pluralist picture."
+    },
+    {
+     "b": "Indian scholars",
+     "t": "Use Alavi, Bardhan, Achin Vanaik and Sudipta Kaviraj, each with one clear idea."
+    },
+    {
+     "b": "Concept",
+     "t": "Relative autonomy means limited independence from the dominant class. It does not mean neutrality."
+    }
+   ]
   }
  ]
 }

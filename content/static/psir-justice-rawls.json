@@ -92,7 +92,7 @@
   }
  ],
  "opt": "psir",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "concepts": [
   {
    "h": "The idea and types of justice",
@@ -217,6 +217,39 @@
     "The best summary remains the warning of 25 November 1949. In politics we would have equality and **\"in social and economic life we will have inequality\"**. Social justice is the work of removing that **contradiction**, and it cannot be left to law alone."
    ],
    "src": "Constitution of India; Constituent Assembly debate, 25 November 1949; Ambedkar, Annihilation of Caste"
+  }
+ ],
+ "qa": [
+  {
+   "q": "Critically examine Rawls's difference principle. How would Nozick and Sen respond to it?",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "The difference principle says that social and economic inequalities are just only if they work to the greatest benefit of the least advantaged. It belongs to the second principle of **John Rawls's** A Theory of Justice (1971) and comes after equal basic liberties and fair equality of opportunity. It neither demands equal incomes nor accepts whatever the market produces. It asks a society to justify its inequalities to those who have least.",
+    "Rawls derives it from the **original position**. Behind a **veil of ignorance** people do not know their class, talents, religion or plan of life. Since they might turn out to be the poorest, they would choose rules that make the worst outcome as good as possible, a reasoning called **maximin**. Behind the argument stands a moral idea. Natural talent and social birth are arbitrary from a moral point of view. A gifted person may earn more, but only within an arrangement that also improves the life of others.",
+    "The first doubts concern the argument itself. **John Harsanyi** held that rational persons behind the veil would maximise average welfare and would not think only of the worst case. **G.A. Cohen** criticised Rawls from the left. If talented people work harder only when they are paid far more, their demand makes the inequality necessary. A just society needs an ethos in personal choices as well as just institutions.",
+    "**Robert Nozick** rejects the whole search for a pattern. In Anarchy, State, and Utopia (1974) holdings are just if they were acquired and transferred justly, or if past wrongs were rectified. In his example many people freely pay to watch Wilt Chamberlain play. The result is unequal, but whose right has been violated? To keep the preferred pattern the State would have to interfere continually with free choices. The reply on behalf of Rawls is that property and contract themselves rest on public institutions, and that present holdings often carry the history of conquest, slavery and caste.",
+    "**Amartya Sen** shares Rawls's concern for the poor but asks a different question. Primary goods are means. A disabled person and a healthy person with the same income do not have the same freedom to move, learn or take part. Justice should look at **capabilities**, at what people are really able to do and be. In The Idea of Justice (2009) he also doubts the need for a perfect scheme. We can remove a clear injustice by comparison and public reasoning, as the distinction between niti and nyaya suggests.",
+    "In India the principle gives moral support to free education, public health and special opportunity for disadvantaged groups. Yet **Ambedkar** reminds us that the least advantaged suffer not only from low income but from degraded status. A better account joins Rawls's demand for justification, Nozick's warning about personal liberty and Sen's attention to real lives, and adds the dignity that caste denies."
+   ],
+   "plus": [
+    {
+     "b": "Order of principles",
+     "t": "Equal basic liberties come first, then fair equality of opportunity, then the difference principle."
+    },
+    {
+     "b": "Quote to use",
+     "t": "Rawls: \"Each person possesses an inviolability founded on justice that even the welfare of society as a whole cannot override.\""
+    },
+    {
+     "b": "Nozick",
+     "t": "His third principle, rectification, can open the door to repair for past injustice, including caste and colonial rule."
+    },
+    {
+     "b": "Sen",
+     "t": "The story of three children and a flute shows that need, effort and enjoyment can support different just claims."
+    }
+   ]
   }
  ]
 }

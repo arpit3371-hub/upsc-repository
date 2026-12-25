@@ -128,7 +128,7 @@
    "u": ""
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "concepts": [
   {
    "h": "Meaning, nature and uses of political theory",
@@ -222,6 +222,35 @@
     "The resurgence became visible in the 1960s and 1970s. The civil rights movement, protest against the war in Vietnam and student revolt brought back arguments about justice, obligation and civil disobedience. **John Rawls's A Theory of Justice (1971)** then gave normative theory a new method and a new centre. **Robert Nozick**, the communitarians, feminists and multiculturalists built their work by replying to him. **Habermas** and the later Frankfurt School revived critical theory in Europe. **Easton** himself, in 1969, called for a post-behavioural concern with values.",
     "What returned was not the same as what had declined. Classical theory offered **one complete vision** of human life. Contemporary theory is more modest and plural. It works on particular problems such as recognition, migration, climate and technology, and it stays in touch with empirical research. Some regret this loss of scale, while others see it as honesty about diversity.",
     "The debate has an Indian side. **Bhikhu Parekh** pointed out the **poverty of Indian political theory** after independence, in spite of a rich political life. Later work by **Partha Chatterjee**, **Rajeev Bhargava** and **Gopal Guru** on political society, secularism and dignity has answered him in part. The decline, in the end, was a crisis of confidence and not of need."
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "\"Reports of the death of political theory were premature.\" Discuss the decline and resurgence of normative political theory.",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "In the middle of the twentieth century several scholars believed that political theory had lost its creative power. The claim was not that people had stopped writing about politics. It was that the great question of how we ought to live together seemed to have disappeared from the study of politics. The later history shows something different. One style of theory declined, while the need for normative argument survived and returned in new forms.",
+    "**David Easton** gave the best-known account of decline. In The Political System (1953) he complained that theorists lived \"parasitically\" on ideas a century old and retold their history in place of building new theory. **Alfred Cobban** saw a loss of practical purpose, since earlier thinkers had written in order to influence events. In 1956 **Peter Laslett** wrote that \"for the moment, anyway, political philosophy is dead\". Two intellectual movements supported this mood. **Logical positivism** treated statements about values as expressions of feeling, and **behaviouralism** preferred facts that could be observed and counted.",
+    "The picture was incomplete even then. **Leo Strauss** argued that political life always contains opinions about the good, so that a science without values cannot understand its own subject. **Hannah Arendt**, **Michael Oakeshott** and **Eric Voegelin** were writing major works during the supposed funeral. **Isaiah Berlin** gave the deepest answer. As long as human ends conflict, he held, questions of value cannot be settled by observation or calculation alone, and political theory will have work to do.",
+    "The decisive public return came with **John Rawls's** A Theory of Justice (1971). It showed that one could argue about just institutions with system and precision. **Robert Nozick** replied with a defence of individual rights, communitarians questioned Rawls's picture of the person, and **Habermas** renewed the idea of public reason. Events helped as much as books. Civil rights struggles, war and student protest made silence about values look like a choice. In 1969 **Easton** himself spoke of a post-behavioural revolution and asked for relevance and action.",
+    "The resurgence also changed the voice of theory. Feminist, multicultural and postcolonial writers asked who had been absent from the old canon. In India **Bhikhu Parekh** spoke of the poverty of political theory after independence, but **Partha Chatterjee**, **Rajeev Bhargava** and **Gopal Guru** have since developed concepts such as political society, principled distance and humiliation from Indian experience. Critics may answer that much theory is now divided into small academic debates and rarely guides citizens.",
+    "Political theory did not die, then, but lost its claim to offer one complete vision for everyone. Its present strength lies in clarifying concepts, testing arguments and bringing excluded experience into the open. In a time of artificial intelligence, climate danger and deep inequality, the question of what we ought to do has become more urgent, not less."
+   ],
+   "plus": [
+    {
+     "b": "Quote to use",
+     "t": "Laslett, 1956: \"for the moment, anyway, political philosophy is dead\". The words \"for the moment\" are important."
+    },
+    {
+     "b": "Critical link",
+     "t": "Strauss compared the new political science with a person who fiddled while Rome burned."
+    },
+    {
+     "b": "Indian application",
+     "t": "Gopal Guru asks why some groups in India are treated as producers of theory and others only as objects of data."
+    }
    ]
   }
  ]

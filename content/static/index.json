@@ -3142,5 +3142,29 @@
    "Administrative tribunals"
   ],
   "qa": 3
+ },
+ {
+  "id": "pa-comparative-administration",
+  "opt": "public-administration",
+  "topic": "pa1l51",
+  "topics": [
+   "pa1l51",
+   "pa1l52",
+   "pa1l53",
+   "pa1l54",
+   "pa1l55"
+  ],
+  "gs": "Paper I",
+  "subject": "Comparative Public Administration",
+  "title": "Comparative public administration, ecology and Riggs",
+  "summary": "Why the same office works differently in different countries, how politics and administration are related around the world, and what Riggs made of it.",
+  "concepts": [
+   "Historical and sociological factors affecting administrative systems",
+   "Administration and politics in different countries",
+   "Current status of comparative public administration",
+   "Ecology and administration",
+   "Riggsian models and their critique"
+  ],
+  "qa": 3
  }
 ]

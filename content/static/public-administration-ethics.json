@@ -1,0 +1,408 @@
+{
+ "id": "public-administration-ethics",
+ "topic": "d06",
+ "gs": "GS4",
+ "subject": "Ethics",
+ "title": "Ethics in public administration",
+ "summary": "Problems, dilemmas, law and conscience, accountability, stronger values and ethical use of AI, in full chapters.",
+ "intro": "Officers use power that belongs to the people. This note explains the state of ethics in administration, common dilemmas, law and conscience, accountability, ways of strengthening values, and the use of machines in government.",
+ "sections": [
+  {
+   "h": "Quick revision",
+   "paras": [],
+   "table": {
+    "head": [
+     "Idea",
+     "Main point",
+     "Use in an answer"
+    ],
+    "rows": [
+     [
+      "Wilson (1887)",
+      "Administration is separate from politics",
+      "State it, then show its limit"
+     ],
+     [
+      "Appleby (1952)",
+      "Administrators share in governing",
+      "Officers need moral qualities"
+     ],
+     [
+      "Rohr (1978)",
+      "Regime values",
+      "Use the Preamble as guide"
+     ],
+     [
+      "Friedrich and Finer",
+      "Inner duty or outside control",
+      "Accountability needs both"
+     ],
+     [
+      "Thompson (1980)",
+      "Problem of many hands",
+      "Fix each person's share"
+     ],
+     [
+      "Walzer (1973)",
+      "Dirty hands",
+      "A hard choice still leaves guilt"
+     ],
+     [
+      "Klitgaard",
+      "Monopoly plus discretion minus accountability",
+      "Reduce chances for bribes"
+     ]
+    ]
+   }
+  }
+ ],
+ "concepts": [
+  {
+   "h": "Ethics in public administration: status and problems",
+   "q": "Assess the status of ethics in public administration in India. What are the main problems?",
+   "paras": [
+    "In 1887 **Woodrow Wilson**, later President of the United States, wrote an essay with which the study of public administration is said to begin. The field of administration, he argued, is a field of business and lies outside the proper sphere of politics. Politicians decide, and officials carry out. If this were the whole truth, officials would need skill and no ethics. But nobody who has worked in a district believes it. The person who decides which village gets the first tanker, how a rule is read and which complaint is taken up is making moral choices all day. **Paul Appleby**, who advised the government of India on administration in the 1950s, answered in Morality and Administration in Democratic Government (1952) that administrators share in governing and therefore need qualities of mind and character, not only technique.",
+    "Administrative ethics means the standards by which the use of **public power** is judged. **Edmund Burke** expressed its root in 1790: \"All persons possessing any portion of power ought to be strongly and awfully impressed with an idea that they act in trust\". An officer does not own the office, just as a guardian does not own the property of a child. The American scholar **John Rohr** suggested in Ethics for Bureaucrats (1978) that officials should look for guidance in **regime values**, the values of the constitution they have sworn to uphold. For India these are written in the Preamble. They are justice, liberty, equality, fraternity and dignity.",
+    "What is the **present status**? A fair picture has a bright and a dark side. On the bright side there are institutions which many countries lack: a Comptroller and Auditor General, an Election Commission, a Vigilance Commission, courts that quash arbitrary orders, and since 2005 a law under which a labourer can ask for the muster roll. Digital payment has removed many hands between the treasury and the citizen. The average time in which the central departments settle a public grievance was reported at 13 days in 2026, against 157 days in 2014. During the floods in Kerala and Assam and during the pandemic thousands of officials worked far beyond their duty.",
+    "On the dark side stands the experience of ordinary people. In the **Corruption Perceptions Index** for 2025, published in February 2026, India was placed 91st among 182 countries with 39 points of a possible 100. The index measures the opinion of experts and business people and not corruption itself, and this limitation should always be stated. But it has hardly moved in ten years. In August 2026 a parliamentary committee of inquiry found three charges proved against a former High Court judge in whose residence burnt currency had been discovered, and showed that no institution is beyond temptation.",
+    "The **problems** can be arranged in five groups. The first is **corruption** in its classical form, money for service or for silence. The **Santhanam Committee** noted in 1964 that corruption had increased to such an extent that people had started losing faith in the integrity of public administration. The second is **collusion** between officials, politicians, contractors and criminals, which the report of **N.N. Vohra** described in 1993. Here the individual bribe has become a system of monthly shares, and an honest officer is regarded as a disturbance.",
+    "The third is **indifference**. More citizens are harmed by files that nobody moves than by files that are sold. The economist **Gunnar Myrdal** spoke in Asian Drama (1968) of the **soft State**, which passes many laws and enforces few. In the fourth group belongs the **misuse of discretion**, postings and contracts for one's own people, cases against opponents and mildness towards friends. The fifth is an **attitude** inherited from colonial times, in which the citizen appears as a petitioner. In **Lucknow Development Authority v. M.K. Gupta (1993)** the Supreme Court held that a public authority can be made to pay compensation for harassing a citizen, and that the amount should be recovered from the officials responsible. The judgment is seldom applied.",
+    "Why do the problems **persist** although everybody condemns them? One reason lies in **incentives**. An honest mistake can lead to a vigilance case, while delay is never punished. A clever officer therefore learns to ask for one more report. Another is **transfer** as a silent punishment. A third is the cost of **politics**, which has to be recovered from somewhere. A fourth is the slowness of **justice**. If a trial lasts fifteen years, the accused will have retired with honours. A fifth is social. Many people who complain about corruption ask an uncle in the department to speed up their own case. Administration cannot remain far above the society from which it comes.",
+    "**Scholars** have tried to locate responsibility. In a famous debate of 1940 and 1941 **Carl Friedrich** maintained that officials are guided best by professional standards and an inner sense of duty, since modern government is too complicated for control from outside. **Herman Finer** replied that inner control without external punishment leads to abuse of power. India has examples for both. The Right to Information Act is Finer's idea. The officer who goes to the flooded village at night although nobody has ordered it is Friedrich's. **Dennis Thompson** added in 1980 the problem of **many hands**. When twenty people have signed, nobody feels responsible. He insisted that persons can be held responsible for their contribution even if they were not the only cause.",
+    "**A short case.** In a municipal office a building plan takes eleven months. An applicant complains to you, the new Commissioner. Nobody has asked for a bribe. Each of the nine desks has kept the file for five weeks and added a remark. You could punish the last desk. A better inquiry asks why nine desks are necessary. You reduce them to three, publish a time limit, let the plan be deemed approved in simple cases after thirty days, and take responsibility for the first mistakes that will occur. You also examine a sample of quick approvals, since speed can be bought as well. **Many wrongs in administration have no villain. They have a procedure that allows everybody to be innocent.**",
+    "The status of ethics can be summed up in a sentence. India has good principles, many rules, uneven practice and a public that has become more demanding. The last is the most hopeful element, because in a democracy standards rise when citizens refuse to lower theirs."
+   ],
+   "src": "Santhanam Committee and Second Administrative Reforms Commission reports as reported; Corruption Perceptions Index 2025; Supreme Court cases as reported; Edmund Burke's Reflections on Wikiquote"
+  },
+  {
+   "h": "Ethical concerns and dilemmas in government and private institutions",
+   "q": "Discuss the ethical concerns and dilemmas that arise in government and private institutions.",
+   "paras": [
+    "A pharmacist in a public hospital knows that the stock of a medicine for children will run out on Thursday. The director has forbidden him to tell patients, in order to avoid panic. A software engineer in a private firm knows that the application sends the location of users to an advertiser, although the notice says the opposite. One is paid by the State and the other by shareholders. Their difficulty is the same. Both owe something to the institution and something to people who trust it without knowing.",
+    "An **ethical concern** is a situation in which a value is in danger. A **dilemma** is one in which two values cannot both be satisfied. In **government** the most common concerns are the misuse of power, partiality, secrecy, waste, and disrespect for the citizen. The dilemmas are more subtle. Should an officer obey a lawful policy that he considers harmful? Should a policeman reveal the name of an informer to a court? Should relief be given to a family that does not fulfil the conditions, although others who do not have been refused? May a small rule be broken in order to save a large project?",
+    "The American philosopher **Michael Walzer** called one of them the problem of **dirty hands** in an essay of 1973. A politician who wishes to do good will sometimes have to do something wrong, for example to bargain with a corrupt party leader in order to end a violent conflict. Walzer did not conclude that everything is allowed. He wanted such a person to do what is necessary, to know that it was wrong, and to accept guilt. Someone who feels no discomfort should not hold power. The essay is useful for administrators because it rejects two easy answers, that the end justifies the means and that clean hands are all that matters.",
+    "In **private institutions** the first question is to whom a company is responsible. **Milton Friedman** wrote in 1970 that the social responsibility of business is to increase its profits, within the rules of the game, without deception or fraud. This is stricter than it is often made to appear, for many scandals consist precisely in deception. Others, following **Edward Freeman's** Strategic Management of 1984, speak of **stakeholders**. Employees, customers, suppliers, neighbours and nature have a claim, since they bear the risks. The typical concerns are safety, honest information, fair wages, discrimination, privacy, conflicts of interest, insider trading and the influence of money on politics.",
+    "**Examples** show how such concerns become disasters. In April 2013 the **Rana Plaza** building near Dhaka collapsed. Cracks had been seen the day before. The bank and the shops on the lower floors closed, and the garment workers above were ordered back to their machines. More than eleven hundred people died, sewing for well-known brands which declared that they had known nothing. In the case of the **Boeing 737 MAX** a new control system could push the nose of the aircraft down, and pilots had not been properly told of it. Two crashes in 2018 and 2019 killed 346 people. In both cases there was no single decision to kill. There were schedules, costs, silence and somebody who had raised a doubt and was not heard.",
+    "Certain dilemmas appear in **both** worlds. **Whistle-blowing** sets loyalty against the safety of others. It is justified, according to the philosopher **Richard De George**, if serious harm is threatened, if superiors have been informed and have done nothing, if there is documentary evidence, and if there is a reasonable chance that speaking will prevent the harm. **Confidentiality** protects patients, customers and witnesses, and is also used to hide wrongdoing. **Affirmative measures** bring fairness to groups and can appear unfair to an individual. **Harassment** at the workplace, which the Supreme Court recognised in **Vishaka (1997)** as a violation of equality and dignity, places a victim before the choice between justice and career.",
+    "**Professions** have dilemmas of their own. A **doctor** may have to decide between telling the truth and protecting a patient from despair. In **Samira Kohli (2008)** the Supreme Court insisted on real consent, which requires adequate information, and held that consent for a diagnosis is not consent for an operation. A **journalist** must weigh the public interest against the pain of a family. A **lawyer** defends a person whom he believes to be guilty, because a trial without a defence would endanger the innocent. A **scientist** may be asked to delay a finding that hurts a sponsor. A **teacher** knows that strict marking will cost a poor student the scholarship.",
+    "Do public and private ethics **differ**? They share honesty, respect and keeping promises. They differ in **power**, since the State can take away liberty and property. They differ in **purpose**, since the State serves all and the firm serves chosen customers. And they differ in **accountability**, for one can change one's telephone company and not one's police. The border has become less clear. Private companies run prisons, tolls, ration systems and data centres on behalf of the State. When they exercise a public function they should be bound by public standards, including transparency and the prohibition of arbitrariness.",
+    "How should an **institution** deal with dilemmas? It should first admit that they exist. In many offices the only answer to a question is that there is no question. Hospitals have **ethics committees** in which a lay person sits beside the experts. Some companies have an ombudsperson outside the hierarchy. Regular discussion of cases, written guidance on frequent conflicts, protection for those who raise doubts, and a leader who says openly when he was wrong create a climate in which a concern is expressed before it becomes a report of inquiry.",
+    "**A short case.** You are the head of quality in a company that supplies midday meals to four hundred schools under a government contract. A laboratory finds traces of a pesticide above the limit in one batch of oil. The result arrives at six in the evening. The oil has been used that morning, no child is ill, and the contract is due for renewal next week. Your manager proposes a second test and silence until then. The law requires notification without delay. The conflict is between the welfare of children and the fear for five hundred jobs. You stop the use of the oil at once, inform the district authority and the schools the same evening, advise which symptoms to look for, ask for the second test in parallel, trace the supplier, and give the manager in writing the reasons why silence would be both wrong and stupid. **Parents forgive an error that they are told about. They do not forgive having been the last to know.**"
+   ],
+   "src": "Reference entries on Volkswagen, the Boeing 737 MAX, the Rana Plaza collapse and Michael Walzer's dirty hands; Vishaka and Samira Kohli judgments as reported"
+  },
+  {
+   "h": "Laws, rules, regulations and conscience as sources of guidance",
+   "q": "Examine laws, rules, regulations and conscience as sources of ethical guidance. What should be done when they conflict?",
+   "paras": [
+    "An officer who does not know what to do has two teachers. One is outside, printed, dated and signed. The other is within and speaks without being asked. The first consists of laws, rules and regulations, the second is called conscience. Each has corrected the other in the course of history, and each has been wrong.",
+    "**Laws** are made by the legislature and express, at least in principle, what the community has decided after public debate. As a source of guidance they have great advantages. They are known in advance. They are the same for all. They can be challenged in court. They protect the officer, who can say to a powerful visitor that he would gladly help but is not permitted to. The highest law is the **Constitution**, and no other text is so rich in moral content. Equality before the law, the prohibition of untouchability, the dignity read into Article 21 and the duties of Article 51A form a complete course in ethics for those who read them as such.",
+    "**Rules and regulations** are made under the authority of a law. They descend to detail: how a tender is opened, how many days an applicant has, which gift must be reported. They translate a principle into conduct on a Tuesday morning. The Conduct Rules of the All India Services demand integrity and devotion to duty, and then speak of employment of near relatives, of shares, of gifts and of articles in the press. Below them are **circulars, manuals and conventions**. Many of the best traditions of the services have never been written down, such as that a departing officer leaves an honest note for the successor.",
+    "The **limits** of these outer sources are as clear as their merits. Laws are general, and life is particular. They follow events, as the law on data followed the sale of data. They can contradict each other. They may be bad. And they can be obeyed in such a way that their purpose is defeated. The sociologist **Robert Merton** described in 1940 the displacement of goals. A rule that was made as a means becomes an end, and the officer who has filled every column is satisfied although the family has not eaten. A person who is guided only by rules will ask what he can get away with where the rule is silent.",
+    "**Conscience** is the capacity to judge one's own acts as right or wrong. For **Joseph Butler** in the eighteenth century it was a faculty placed in us with natural authority. For **Sigmund Freud** it was the voice of parents that we have swallowed. **Gandhi** spoke of the still small voice within, and declared that in matters of conscience the law of majority has no place. Its advantages are that it is present everywhere, also where no camera is, that it reacts to the unforeseen, and that it can resist a wicked command. On 16 March 1968 no regulation told the pilot **Hugh Thompson** to land his helicopter between American soldiers and the villagers of My Lai. His conscience did.",
+    "But conscience is **fallible**. It has been formed by family, caste and party. The man who killed Gandhi believed that he had acted from conscience. It may be asleep, as it was in those who watched. It may be bribed by self-interest, which is the best of all lawyers. And it is private, so that citizens cannot know in advance how the officer's conscience will decide. A State in which each official followed only an inner voice would be as arbitrary as one ruled by a prince. **Hannah Arendt** noticed besides that in totalitarian times the conscience of respectable people simply changed sides, together with the laws.",
+    "The sources therefore need **one another**. Law without conscience becomes the obedience of **Eichmann**, who claimed to have done nothing but his duty. Conscience without law becomes the zeal of the fanatic. The best picture is perhaps that of a map and a compass. The map shows the roads that others have found. The compass shows the direction where the road ends. A traveller with only one of them will be lost sooner or later.",
+    "What should be done when they **conflict**? First one should examine whether the conflict is **real**. Very often the rule contains an exception, and the officer has not read it. Secondly one should examine one's **conscience**. Would I feel the same if the applicant belonged to another community? Thirdly one can use lawful **discretion** and record the reasons. Fourthly one should try to **change** the rule through a proposal with facts. Fifthly one may ask to be **relieved** of a task. Sixthly one must **refuse** an order that is manifestly illegal or inhuman, openly and in writing. The higher norm prevails over the lower, the Constitution over the statute and the statute over the circular. An officer who refuses to carry out an unconstitutional circular is not disobeying the law but obeying it.",
+    "Private **religious or moral conviction** is a special case. May a doctor refuse to perform a lawful abortion? Many countries allow conscientious objection, on the condition that the patient is informed and sent to another doctor in time, and that an emergency has priority. For an officer the limit is narrower. A registrar who refuses to register a marriage between persons of different faiths deprives citizens of a right, for in the place of the office there is no second registrar next door.",
+    "Indian **courts** have used the inner spirit of laws in order to correct their letter. In **Maneka Gandhi (1978)** the Supreme Court held that a procedure established by law has to be fair, just and reasonable. A law that merely exists is not enough. In **K.S. Puttaswamy (2017)** the majority formally overruled the judgment of 1976 which had denied citizens the protection of habeas corpus during the Emergency. The lonely dissent of Justice **H.R. Khanna**, who lost the office of Chief Justice because of it, had become the law after forty-one years. It is the finest Indian example of a conscience that spoke in the language of law.",
+    "**A short case.** The rules of a hostel for tribal girls prescribe that a student who is absent for seven days without permission must be removed. A girl of fourteen returns after ten days. She had run away from a marriage arranged by her uncle and had been hiding with a teacher. The warden, who is strict and honest, has already typed the order. Law, rule and conscience seem to disagree. In reality the rule presupposes absence without good reason, the Prohibition of Child Marriage Act protects the girl, and conscience only has to insist that somebody asks her where she was. You cancel the order, record the reason, inform the child marriage officer and the police, and amend the rule so that no girl will be removed before she has been heard. **The rule was not wrong. It had been applied before anybody had put a question.**"
+   ],
+   "src": "Constitution of India; All India Services (Conduct) Rules, 1968; reference entries on Eichmann in Jerusalem and Hugh Thompson; judgments named as reported"
+  },
+  {
+   "h": "Accountability and ethical governance",
+   "q": "What is accountability? How do institutions and citizens secure ethical governance in India?",
+   "paras": [
+    "\"If men were angels, no government would be necessary\", wrote **James Madison** in 1788. \"If angels were to govern men, neither external nor internal controls on government would be necessary\". Since those who govern are human beings, a constitution must enable them to control the governed and oblige them to control themselves. The whole theory of accountability is contained in these lines.",
+    "**Accountability** means that those who exercise power must explain and justify what they have done and bear the consequences. It has **three elements**, information, explanation and sanction. If one is missing the chain breaks. A report that nobody reads is information without accountability. A debate that leads to nothing is explanation without accountability. A punishment without a hearing is not accountability but revenge. **Responsibility** is related and not identical. It is the duty to act, and it can be shared or delegated. The obligation to answer remains with the person at the top. **Answerability** without **enforceability** is one of the most frequent diseases of public life.",
+    "Several **kinds** are usually distinguished. **Vertical** accountability runs from the government to the citizens, through elections, media and movements. **Horizontal** accountability exists between institutions, such as Parliament, courts, the auditor and the commissions. **Diagonal** or social accountability brings citizens into the room of the institutions, as in a public hearing. According to its object it may be political, administrative, legal, financial or **moral**. The last is owed to one's own conscience and to those who trusted.",
+    "In **India** Parliament asks questions and examines expenditure in committees. The **Comptroller and Auditor General**, whom Ambedkar called probably the most important officer under the Constitution, reports on waste and fraud. In December 2025 the audit of the national skill development scheme found that more than ninety-four per cent of the records contained no valid bank account, among them one consisting only of the number one repeated eleven times. The **Vigilance Commission**, founded on the recommendation of the Santhanam Committee, supervises inquiries. The **Lokpal**, created by an Act of 2013 and filled only in 2019, can examine complaints even against ministers. Its record has been modest. Few cases have led to prosecution, and in 2026 the Supreme Court was asked to clarify its procedure for granting sanction.",
+    "The **courts** have extended accountability in several directions. In **Vineet Narain (1997)** they supervised an investigation until it was carried out. In **Common Cause (1996)** a minister who had distributed petrol stations to favourites was called to account, and the Court spoke of discretion as a public trust. In **Sita Soren (2024)** seven judges held that a legislator who accepts a bribe for a vote or a speech cannot hide behind parliamentary privilege. In **February 2024** the electoral bond scheme was struck down, because voters have a right to know who finances parties.",
+    "**Citizens** themselves have invented some of the best instruments. In Rajasthan the **Mazdoor Kisan Shakti Sangathan** began in the 1990s to read out muster rolls and bills at public hearings called jan sunwai. Dead people had received wages, and dams had been paid for that nobody could find. From this grew the demand for the right to information and the **social audit**, which became part of the law on rural employment. Andhra Pradesh created an independent unit for it, and Meghalaya passed a law of its own in 2017. Citizen report cards, first used in Bengaluru by **Samuel Paul**, compared departments in the way customers compare shops.",
+    "**Ethical governance** is more than accountability. It means that the ends, the means and the style of government are morally acceptable. The usual marks of **good governance**, participation, rule of law, transparency, responsiveness, consensus, equity, effectiveness and accountability, can be fulfilled formally while a village is destroyed with due procedure. Ethical governance asks in addition whether the weakest have been heard, whether promises are kept, whether language is truthful, and whether power is used with restraint. **E-governance** can assist it and cannot replace it. A computer that refuses politely is still a refusal.",
+    "There are also **dangers** in accountability. Too many controls produce fear. Officers who are watched by six agencies stop deciding, and this is known as policy paralysis. Targets are met on paper. Media trials punish before the hearing. For this reason the law of 2018 introduced **Section 17A** of the Prevention of Corruption Act, which requires permission before a decision of an official may be investigated. In January 2026 two judges of the Supreme Court disagreed on it. Justice **B.V. Nagarathna** would have struck it down as a shield for the corrupt. Justice **K.V. Viswanathan** would have kept it on the condition that the Lokpal or Lokayukta decides. The matter has gone to a larger bench. The dispute shows how difficult it is to protect the honest without protecting the dishonest at the same time.",
+    "The philosopher **Onora O'Neill** warned in her Reith Lectures of 2002 that a culture of suspicion can destroy the trust that it is meant to restore. Intelligent accountability, she said, gives professionals room for judgment and then demands an honest account of it. For Indian conditions this might mean fewer reports, clearer purposes, real hearings, quick decisions on complaints and protection for errors made in good faith.",
+    "**A short case.** A bridge has collapsed two years after its opening, and four people have died. The engineer blames the contractor, the contractor blames the sand, the department blames the flood, and the minister promises strict action. As the head of the inquiry you begin with the three elements. Information: all tests, bills and inspection notes are published. Explanation: every person who signed is heard, in public and with counsel. Sanction: responsibility is divided according to contribution, from the junior who certified without looking to the senior who cut the time for curing concrete. You recommend compensation at once, the recovery of the loss, and a change in the system by which the same firm designs, builds and tests. And you name the clerk who had asked in a note whether the river sand had been examined, and who had been told to mind his own business. **Accountability should find the guilty. It should also find the one person who was right.**"
+   ],
+   "src": "Madison, Federalist 51, Project Gutenberg; Supreme Court cases as reported; reports on CPGRAMS, social audit and the Lokpal, 2026"
+  },
+  {
+   "h": "Strengthening ethical and moral values in governance",
+   "q": "How can ethical and moral values be strengthened in governance? Suggest individual, institutional and social measures.",
+   "paras": [
+    "After every scandal there is a call for better people. It is understandable and only half right. If good people are placed in a bad system, some will leave, some will be broken and many will adapt. If bad people are placed in a good system, they will look for the gap. Values are strengthened when work is done on **three levels** at once, on the person, on the institution and on society.",
+    "On the level of the **person** everything begins with **recruitment**. An examination can test knowledge of ethics and not ethics itself. Some countries use structured interviews on past conduct, situational tests and references. **Training** follows. It is effective when it resembles the training of doctors, with real cases, supervised practice and discussion of errors, and ineffective when it consists of speeches. **Mission Karmayogi**, begun in 2020, moves from rule-based to role-based training and includes behavioural competencies. The most influential teacher, however, is the **first superior**. A probationer who sees that the Collector pays for his own tea has learned something that no academy can teach.",
+    "The individual can also **educate himself**. Reading biographies, keeping a diary, serving in a village, practising silence or prayer, and having friends outside the service who are not impressed by the red light have helped many. The Stoics recommended to review each evening what one had done badly, what well and what one had left undone. The modern officer could add a fourth question: whom did I not notice?",
+    "On the level of the **institution** the first instrument is a clear and short **code of ethics**, discussed with those to whom it applies. The Second Administrative Reforms Commission recommended this in 2007, together with a law on public services that would have made the values binding. It has not been passed. The second is **protection**. In **T.S.R. Subramanian (2013)** the Supreme Court asked for civil services boards, fixed tenure and written instructions. The third is a safe channel for **whistle-blowers**. The Act of 2014 had still not been brought into force in 2026, so that the older resolution under the Vigilance Commission has to serve.",
+    "The fourth consists of **simplification**. Every unnecessary permission is a small shop for bribes. The philosopher of corruption control, **Robert Klitgaard**, advised to reduce monopoly and discretion and to increase accountability. A driving licence issued without a personal visit, a land record that can be printed at home and a published queue have removed more temptation than many raids. The fifth is **example** at the top. Assets are declared, foreign journeys are published, and those who have a conflict of interest leave the room. The sixth is **swift and certain** consequences. The criminologist **Cesare Beccaria** taught in 1764 that the certainty of a punishment, even if moderate, makes a stronger impression than the fear of a more terrible one combined with the hope of impunity.",
+    "The seventh is **recognition**. Organisations speak endlessly about offenders and hardly ever about the decent. Prizes for innovation go to projects with good photographs. A quiet transfer system without money, a school in which every post is filled, or a police station in which nobody was beaten for a year are achievements too. The psychologist **Barry Schwartz** has spoken of moral exemplars and of the danger that rules and incentives alone crowd out the wish to do right for its own sake.",
+    "On the level of **society** the family and the school lay the foundation, as described in the note on the human interface. The **media** can investigate or entertain. **Citizens** have the duty not to offer what they do not want to be asked for. Since 2018 the giver of a bribe is liable to punishment as well, except where he was compelled and reports it within seven days. **Politics** has a special responsibility, because administration imitates it. Transparent party finance, inner-party democracy and faster trials of legislators would do more for the ethics of the services than another circular.",
+    "**Technology** is a powerful ally with a double face. Electronic tenders, direct transfers, satellite pictures of roads and open data make cheating more difficult. The same systems can exclude the poor, spy on critics and hide responsibility behind a password. Each new instrument should therefore be examined with the question who will be harmed if it fails, and how that person can reach a human being.",
+    "**International experience** offers suggestions and no recipe. **Hong Kong** broke a deeply corrupt police force after 1974 with an independent commission that combined investigation, prevention and education. **Singapore** joined high salaries with severe punishment. **Sweden** has trusted since 1766 in the publicity of official documents. **Georgia** dismissed almost its entire traffic police in one year after 2003. What these cases have in common is political will at the top, a visible beginning with powerful persons, simplification, and involvement of the public. What cannot be copied is their size and circumstances.",
+    "**Is there a danger** in moral programmes? There is. Campaigns of purification have been used to remove opponents. A culture of denunciation destroys trust. Values imposed by order become a new subject for hypocrisy. The aim should be modest, not to create saints but to make it easier to be decent than to be otherwise.",
+    "**A short case.** You take over a regional transport office that is notorious. Agents stand at the gate, and everyone knows the price list. In the first week an anonymous letter lists all shares. You could ask for a raid, which would give you a headline and a frightened office that starts again after a month. You first remove the opportunity: tests with cameras, appointments online with a helper for those who cannot use them, results on the same day, a board with fees at the gate in large letters. You rotate the desks, speak with each employee alone, and tell them that the past will be investigated by others and the future by you. You ask the three who are known as clean to lead the counters. You invite the agents to register as paid helpers with a fixed fee. After two months you hand over the evidence on those who did not stop. **You have not waited for people to become better. You have made the better conduct the normal one**, and some of them were relieved."
+   ],
+   "src": "Second Administrative Reforms Commission, Fourth Report, as reported; reports on Mission Karmayogi, whistle-blower protection and civil services boards; Supreme Court cases as reported"
+  },
+  {
+   "h": "Artificial intelligence, data and the ethics of the machine-assisted State",
+   "q": "What ethical questions arise when governments use artificial intelligence and data?",
+   "paras": [
+    "In the Netherlands thousands of parents, many of them with a migrant background, received letters in the 2010s asking them to repay the entire childcare allowance of several years, because a system had classified them as suspected of fraud. About 26,000 parents were wrongly accused. Families lost houses, and marriages broke. In January 2021 the government resigned. In Australia an automated programme known as **Robodebt** compared yearly income divided by weeks with the actual payments, and demanded debts from hundreds of thousands of poor people that they did not owe. It was found to be unlawful. No official in either country had hated the poor. A calculation had been trusted more than the persons concerned.",
+    "Governments use **artificial intelligence** and large collections of data for good reasons. Machines can recognise tuberculosis on an X-ray in a village without a radiologist, warn of a flood, translate a form into Santhali, detect a false invoice and find children who have left school. They do not become tired and do not ask for a bribe. The question is not whether they should be used but under which **moral conditions**.",
+    "The first condition concerns **fairness**. A system learns from the past. If the police of a city have for decades stopped young men of a certain quarter, the data will show that crime lives there, and the machine will send the police again. This is called **bias**, and it is the more dangerous because it wears the coat of mathematics. The second concerns **explanation**. A citizen has the right to know why a pension was stopped. An answer that the algorithm decided is not a reason within the meaning of Article 14. The third concerns **responsibility**. If the programmer, the vendor, the department and the clerk each point to the other, we have before us the old problem of many hands with one more hand, which cannot blush.",
+    "The fourth concerns **privacy**. In **Puttaswamy (2017)** the Supreme Court demanded that an intrusion rest on a law, serve a legitimate aim, be proportionate and contain safeguards. The Digital Personal Data Protection Act of 2023 regulates consent and gives the State wide exemptions. In 2026 the Supreme Court agreed to examine the use of **facial recognition** by the police at protest meetings. The fifth is **human dignity**. **Kant** would say that a person who is only a score has been treated as a thing. There should be decisions, on liberty, on life, on the removal of a child, that no machine takes alone.",
+    "India has its own **example**. In Telangana a system called **Samagra Vedika** joined many databases in order to find persons who did not deserve a food security card. Between 2014 and 2019 more than eighteen lakh cards were cancelled. An investigation by journalists, among them the Reporters' Collective, described families who had been confused with the owner of a car of the same name. After the Supreme Court had ordered a check in the field, a part of those rejected was found to be eligible. The number was moderate. For each family it was a hundred per cent.",
+    "The **India AI Governance Guidelines** of November 2025 formulated seven principles, among them trust, people first, fairness, accountability, explanation, and safety. They call for human oversight above all where a decision has a high risk or cannot be reversed. They are not legally binding. In December 2026 the ministry asked the public whether a special law is needed and who should be responsible when a software agent acts on somebody's behalf. The **European Union** has chosen a law that forbids certain uses, such as social scoring by the State, and imposes duties on others according to risk.",
+    "For the individual **official** new dilemmas arise. May one use a chatbot to write a report on a colleague? May a professor let a machine evaluate a thesis? The wrong does not lie in the instrument. A dictionary is an instrument as well. It lies in the **deception** about who has judged, in the handing over of confidential material, and in the loss of care which the other person was entitled to expect. A useful rule is to disclose the use, to check every statement, to protect data, and to sign only what one has understood.",
+    "The **automation bias** described by psychologists makes this difficult. People trust a machine even against the evidence of their own eyes. Under pressure the human in the loop becomes a human who presses the button. Oversight must therefore have time, competence and the authority to say no. Officers should be praised for overruling the system with reasons, and the number of such cases should be recorded. If it is zero, there is no oversight.",
+    "**Principles for practice** can be derived. Before introducing a system one should ask whether the problem is one that calculation can solve. An **impact assessment** should be made with those affected. The code and the error rates should be open to examination. No benefit should be stopped before the person has been informed and heard. Mistakes must be corrected quickly and compensated. Contracts must not allow a company to hide behind trade secrets. And there must always be a **door with a human being** behind it.",
+    "**A short case.** You are the Secretary for Social Welfare. A company offers a system that will identify false claims for disability pensions, with an accuracy of ninety-six per cent. The finance department is enthusiastic. You calculate. Of five lakh pensioners four per cent would be twenty thousand persons, each of them blind, deaf or paralysed, who would have to prove that they exist. You ask whether the error is spread evenly, and learn that it is larger for those in the hills whose records are old. You accept the system as an **indicator** and not as a judge. Its list is sent to doctors and social workers, who visit the persons. Payments continue until the visit. The company is paid for correct results and pays for false ones. Results are published by district. **A machine may point its finger at somebody. Only a human being who has looked into the face of that person should be allowed to take away the bread.**"
+   ],
+   "src": "India AI Governance Guidelines, 2025, as reported; reference entries on Robodebt and the Dutch childcare benefits scandal; Oxford Human Rights Hub and Pulitzer Center on Samagra Vedika"
+  }
+ ],
+ "traps": [
+  "Do not call the Corruption Perceptions Index a count of bribes. It measures opinion.",
+  "Do not say that Section 17A has been struck down. Two judges differed in January 2026 and a larger bench will decide.",
+  "Do not treat a computer as responsible. The department answers for it."
+ ],
+ "q": {
+  "text": "Accountability without fear is the real test of ethical governance. Discuss.",
+  "marks": 10,
+  "frame": [
+   "Introduction: power as trust.",
+   "Three elements: information, explanation, sanction.",
+   "Danger: too many controls stop decisions.",
+   "Balance: reasoned orders, tenure, quick inquiry.",
+   "Conclusion: protect honest error and punish fraud."
+  ]
+ },
+ "sources": [
+  {
+   "t": "Constitution of India",
+   "u": "https://legislative.gov.in/constitution-of-india/"
+  },
+  {
+   "t": "Second Administrative Reforms Commission, Fourth Report: Ethics in Governance",
+   "u": "https://darpg.gov.in/arc-reports"
+  },
+  {
+   "t": "The Seven Principles of Public Life, UK Government",
+   "u": "https://www.gov.uk/government/publications/the-7-principles-of-public-life"
+  },
+  {
+   "t": "Supreme Court Observer, case summaries",
+   "u": "https://www.scobserver.in/"
+  },
+  {
+   "t": "Stanford Encyclopedia of Philosophy",
+   "u": "https://plato.stanford.edu/"
+  },
+  {
+   "t": "Wikiquote, for the source and wording of quotations",
+   "u": "https://en.wikiquote.org/"
+  }
+ ],
+ "updated": "2026-12-25",
+ "qa": [
+  {
+   "q": "(a) What are the main ethical problems in Indian public administration? (b) How can accountability be made strong without making officers afraid to decide?",
+   "marks": 15,
+   "words": 250,
+   "intro": "Public office is power held in trust. Good laws exist, but indifference, misuse of discretion and weak consequences still harm citizens.",
+   "parts": [
+    {
+     "h": "(a) Ethical problems",
+     "points": [
+      {
+       "b": "Corruption",
+       "t": "India ranked 91st of 182 countries in the Corruption Perceptions Index 2025, though the index measures opinion."
+      },
+      {
+       "b": "Collusion",
+       "t": "The Vohra report of 1993 described links between crime, politics and officials."
+      },
+      {
+       "b": "Indifference",
+       "t": "Many files are not sold but simply left to lie."
+      },
+      {
+       "b": "Soft State",
+       "t": "Gunnar Myrdal used this term for States that make laws and do not enforce them."
+      },
+      {
+       "b": "Misuse of discretion",
+       "t": "Contracts and postings may go to one's own people."
+      },
+      {
+       "b": "Many hands",
+       "t": "When twenty persons sign, nobody feels responsible, as Dennis Thompson explained."
+      },
+      {
+       "b": "Transfers",
+       "t": "A sudden transfer can punish an honest officer without any charge."
+      },
+      {
+       "b": "Colonial attitude",
+       "t": "The citizen is still often treated as a petitioner."
+      },
+      {
+       "b": "Slow justice",
+       "t": "A trial of many years removes the fear of punishment."
+      }
+     ]
+    },
+    {
+     "h": "(b) Balanced accountability",
+     "points": [
+      {
+       "b": "Three elements",
+       "t": "Information, explanation and sanction must work together."
+      },
+      {
+       "b": "Reasoned orders",
+       "t": "A written reason protects both citizen and officer."
+      },
+      {
+       "b": "Honest mistakes",
+       "t": "Rules should separate a fair error of judgment from fraud."
+      },
+      {
+       "b": "Prior approval debate",
+       "t": "In January 2026 the Supreme Court was divided on Section 17A, which shows how hard this balance is."
+      },
+      {
+       "b": "Fixed tenure",
+       "t": "T.S.R. Subramanian (2013) asked for civil services boards and minimum tenure."
+      },
+      {
+       "b": "Social audit",
+       "t": "Public reading of bills, begun by MKSS in Rajasthan, finds false entries early."
+      },
+      {
+       "b": "Independent audit",
+       "t": "CAG reports need quick action by Parliament and departments."
+      },
+      {
+       "b": "Fewer reports",
+       "t": "Onora O'Neill asks for intelligent accountability that leaves room for judgment."
+      },
+      {
+       "b": "Protection",
+       "t": "Those who point out wrong need a law that is actually in force."
+      }
+     ]
+    }
+   ],
+   "close": "Accountability should help the honest and find the dishonest. Clear reasons, quick inquiries and open records can do both.",
+   "plus": [
+    {
+     "b": "Quote",
+     "t": "\"If men were angels, no government would be necessary.\" (James Madison, 1788)"
+    },
+    {
+     "b": "Quote",
+     "t": "\"All persons possessing any portion of power ought to be strongly and awfully impressed with an idea that they act in trust.\" (Edmund Burke, 1790)"
+    },
+    {
+     "b": "Case law",
+     "t": "Lucknow Development Authority v. M.K. Gupta (1993) allowed compensation for harassment by officials."
+    },
+    {
+     "b": "Debate",
+     "t": "Friedrich trusted inner responsibility, while Finer demanded control from outside."
+    }
+   ]
+  },
+  {
+   "q": "(a) How do law and conscience guide a public servant? (b) What ethical issues arise when artificial intelligence is used in governance?",
+   "marks": 10,
+   "words": 150,
+   "intro": "Rules give public guidance, and conscience gives direction where rules end. New technology makes both more important.",
+   "parts": [
+    {
+     "h": "(a) Law and conscience",
+     "points": [
+      {
+       "b": "Constitution first",
+       "t": "It carries the highest public values, such as equality and dignity."
+      },
+      {
+       "b": "Certainty",
+       "t": "Law is known in advance and is the same for all."
+      },
+      {
+       "b": "Limits of rules",
+       "t": "A rule cannot foresee each case, and may be followed without serving its purpose."
+      },
+      {
+       "b": "Inner check",
+       "t": "Conscience works even when nobody is watching."
+      },
+      {
+       "b": "Fallible conscience",
+       "t": "It may carry prejudice, so it must be tested by facts and equality."
+      },
+      {
+       "b": "Real conflict",
+       "t": "First look for an exception, then record reasons and seek change."
+      },
+      {
+       "b": "Refusal",
+       "t": "A clearly illegal or inhuman order must be refused in writing."
+      }
+     ]
+    },
+    {
+     "h": "(b) AI in governance",
+     "points": [
+      {
+       "b": "Bias",
+       "t": "A system trained on unfair records can repeat old discrimination."
+      },
+      {
+       "b": "Reasons",
+       "t": "A citizen has a right to know why a benefit was stopped."
+      },
+      {
+       "b": "Wrong exclusion",
+       "t": "Samagra Vedika in Telangana removed some eligible families from food lists."
+      },
+      {
+       "b": "Responsibility",
+       "t": "The department must answer for the machine it uses."
+      },
+      {
+       "b": "Privacy",
+       "t": "Puttaswamy (2017) asks for law, need, proportion and safeguards."
+      },
+      {
+       "b": "Human control",
+       "t": "India's guidelines of 2025 call for human oversight in high-risk decisions."
+      },
+      {
+       "b": "Hearing first",
+       "t": "No pension or ration should stop before the person is heard."
+      }
+     ]
+    }
+   ],
+   "close": "A machine may help to find facts, but a responsible person must decide. Law and conscience meet in that signature.",
+   "plus": [
+    {
+     "b": "Example",
+     "t": "Justice H.R. Khanna's dissent of 1976 was accepted by the Court in 2017."
+    },
+    {
+     "b": "Foreign case",
+     "t": "About 26,000 Dutch parents were wrongly accused of childcare benefit fraud."
+    },
+    {
+     "b": "Term",
+     "t": "Automation bias is the habit of trusting a machine against one's own eyes."
+    }
+   ]
+  }
+ ]
+}

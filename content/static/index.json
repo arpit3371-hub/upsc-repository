@@ -983,6 +983,73 @@
   "qa": 2
  },
  {
+  "id": "public-administration-ethics",
+  "topic": "d06",
+  "gs": "GS4",
+  "subject": "Ethics",
+  "title": "Ethics in public administration",
+  "summary": "Problems, dilemmas, law and conscience, accountability, stronger values and ethical use of AI, in full chapters.",
+  "concepts": [
+   "Ethics in public administration: status and problems",
+   "Ethical concerns and dilemmas in government and private institutions",
+   "Laws, rules, regulations and conscience as sources of guidance",
+   "Accountability and ethical governance",
+   "Strengthening ethical and moral values in governance",
+   "Artificial intelligence, data and the ethics of the machine-assisted State"
+  ],
+  "qa": 2
+ },
+ {
+  "id": "probity-in-governance",
+  "topic": "d07",
+  "gs": "GS4",
+  "subject": "Ethics",
+  "title": "Probity in governance",
+  "summary": "Public trust, RTI, codes, citizen's charters, work culture, public funds and corruption, in full chapters.",
+  "concepts": [
+   "Public service and the philosophical basis of governance and probity",
+   "Information sharing, transparency and the Right to Information",
+   "Codes of ethics and codes of conduct",
+   "Citizen's charters, work culture and quality of service delivery",
+   "Utilisation of public funds",
+   "The challenge of corruption"
+  ],
+  "qa": 2
+ },
+ {
+  "id": "corporate-international-ethics",
+  "topic": "d08",
+  "gs": "GS4",
+  "subject": "Ethics",
+  "title": "Corporate governance and international ethics",
+  "summary": "Ethics between States, aid and foreign funds, corporate governance and CSR, in full chapters.",
+  "concepts": [
+   "Ethical issues in international relations",
+   "Ethics of international funding and aid",
+   "Corporate governance",
+   "Business ethics and corporate social responsibility"
+  ],
+  "qa": 2
+ },
+ {
+  "id": "ethics-case-studies",
+  "topic": "d09",
+  "gs": "GS4",
+  "subject": "Ethics",
+  "title": "Case studies in ethics",
+  "summary": "A method for case studies and six full cases with issues, options, action and reasons.",
+  "concepts": [
+   "How to solve a case study: a method with a worked model",
+   "Case 1: The unsafe hospital and the date of inauguration",
+   "Case 2: The bribe that would save the project",
+   "Case 3: The mob, the rumour and the constable",
+   "Case 4: Land, forest and the consent of the village",
+   "Case 5: Duty at home, duty in the office",
+   "Case 6: The data that would win the prize"
+  ],
+  "qa": 2
+ },
+ {
   "id": "psir-political-theory",
   "opt": "psir",
   "topic": "p1a1",

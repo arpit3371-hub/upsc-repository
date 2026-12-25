@@ -3120,5 +3120,27 @@
    "Social audit"
   ],
   "qa": 2
+ },
+ {
+  "id": "pa-administrative-law",
+  "opt": "public-administration",
+  "topic": "pa1l47",
+  "topics": [
+   "pa1l47",
+   "pa1l48",
+   "pa1l49",
+   "pa1l50"
+  ],
+  "gs": "Paper I",
+  "subject": "Administrative Law",
+  "title": "Administrative law: meaning, Dicey, delegated legislation and tribunals",
+  "summary": "The law that gives power to the administration and keeps it within bounds, from Dicey's suspicion to the tribunals law of 2026.",
+  "concepts": [
+   "Meaning, scope and significance",
+   "Dicey on administrative law",
+   "Delegated legislation",
+   "Administrative tribunals"
+  ],
+  "qa": 3
  }
 ]

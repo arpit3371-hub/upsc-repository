@@ -2432,7 +2432,8 @@
    "Gender, ethnicity and race as dimensions of stratification",
    "Social mobility"
   ],
-  "qa": 1
+  "qa": 2,
+  "updated": null
  },
  {
   "id": "soc-work",
@@ -2452,7 +2453,8 @@
    "Formal and informal organisation of work",
    "Labour and society"
   ],
-  "qa": 1
+  "qa": 2,
+  "updated": null
  },
  {
   "id": "soc-politics",
@@ -2474,7 +2476,8 @@
    "Nation, State, citizenship, democracy, civil society and ideology",
    "Protest, collective action, movements and revolution"
   ],
-  "qa": 1
+  "qa": 2,
+  "updated": null
  },
  {
   "id": "soc-religion",
@@ -2495,7 +2498,8 @@
    "Religion and science; secularisation",
    "Religious revivalism and fundamentalism"
   ],
-  "qa": 1
+  "qa": 2,
+  "updated": null
  },
  {
   "id": "soc-kinship",
@@ -2518,7 +2522,8 @@
    "Patriarchy and the sexual division of labour",
    "Contemporary trends in family and marriage"
   ],
-  "qa": 1
+  "qa": 2,
+  "updated": null
  },
  {
   "id": "soc-change",
@@ -2541,7 +2546,8 @@
    "Agents of social change, education and social change",
    "Science, technology and social change"
   ],
-  "qa": 1
+  "qa": 2,
+  "updated": null
  },
  {
   "id": "soc-indian-perspectives",

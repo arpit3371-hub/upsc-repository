@@ -2796,5 +2796,77 @@
    "Secularisation in India"
   ],
   "qa": 2
+ },
+ {
+  "id": "soc-movements-india",
+  "opt": "sociology",
+  "topic": "s2l44",
+  "topics": [
+   "s2l44",
+   "s2l45",
+   "s2l46",
+   "s2l47",
+   "s2l48"
+  ],
+  "gs": "Paper II",
+  "subject": "Social changes in India",
+  "title": "Social movements in modern India",
+  "summary": "Peasants and farmers, women, Dalits and backward classes, defenders of nature, and movements of ethnicity and identity.",
+  "concepts": [
+   "Peasants' and farmers' movements",
+   "The women's movement",
+   "Backward classes and Dalit movements",
+   "Environmental movements",
+   "Ethnicity and identity movements"
+  ],
+  "qa": 2
+ },
+ {
+  "id": "soc-population-india",
+  "opt": "sociology",
+  "topic": "s2l49",
+  "topics": [
+   "s2l49",
+   "s2l50",
+   "s2l51",
+   "s2l52"
+  ],
+  "gs": "Paper II",
+  "subject": "Social changes in India",
+  "title": "Population dynamics in India",
+  "summary": "Size, growth and composition of the population, births, deaths and migration, population policy, and the new questions of ageing, sex ratios, child health and reproductive health.",
+  "concepts": [
+   "Size, growth, composition and distribution",
+   "Components of growth: birth, death and migration",
+   "Population policy and family planning",
+   "Emerging issues: ageing, sex ratios, child and infant mortality, reproductive health"
+  ],
+  "qa": 2
+ },
+ {
+  "id": "soc-challenges-transformation",
+  "opt": "sociology",
+  "topic": "s2l53",
+  "topics": [
+   "s2l53",
+   "s2l54",
+   "s2l55",
+   "s2l56",
+   "s2l57",
+   "s2l58"
+  ],
+  "gs": "Paper II",
+  "subject": "Social changes in India",
+  "title": "Challenges of social transformation in India",
+  "summary": "Displacement and the environment, poverty and inequality, violence against women, caste conflicts, communalism and revivalism, and the unequal chances of education.",
+  "concepts": [
+   "Crisis of development: displacement, environment and sustainability",
+   "Poverty, deprivation and inequalities",
+   "Violence against women",
+   "Caste conflicts",
+   "Ethnic conflicts, communalism and religious revivalism",
+   "Illiteracy and disparities in education"
+  ],
+  "qa": 2
  }
 ]

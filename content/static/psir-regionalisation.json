@@ -184,5 +184,34 @@
    "u": "https://www.iisd.org/itn/2026/09/09/united-states-declines-to-renew-usmca-at-first-joint-review-triggering-annual-reviews/"
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-25",
+ "qa": [
+  {
+   "q": "Why has regional integration succeeded in Europe and South-East Asia more than in South Asia? Compare the EU, ASEAN and SAARC.",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "Between the nation, which is too small for many problems, and the world, which is too large for agreement, lies the region. In Europe about 60 per cent of trade takes place within the Union, in South-East Asia more than 20 per cent. In South Asia the share is around 5 per cent. The difference cannot be explained by geography. It has political roots.",
+    "The **European Union** began with a clear problem, the wars between France and Germany. **Robert Schuman** proposed in 1950 to join coal and steel, so that a war would become \"materially impossible\". Functionalists such as Mitrany and neofunctionalists explain how one field pulls the next. **Andrew Moravcsik** stresses bargains among States. In any case Europe created common law, courts and money. It gave up part of its sovereignty in order to recover influence. Britain's departure shows that the process can also be reversed.",
+    "**ASEAN** took another road. Founded in 1967, it wanted peace among neighbours and distance from the great powers. The ASEAN way means non-interference, consultation and consensus. There is no strong court and no common money. Low demands kept everyone at the table. Growing economies then gave the regional market a content. The weakness appears in Myanmar and in the South China Sea, where politeness cannot replace a decision.",
+    "**SAARC** was founded at Dhaka in 1985. Its charter demands unanimity and excludes bilateral disputes, that is, the subjects that matter most. The conflict between India and Pakistan blocks each step. India is larger than all the others together and touches nearly all of them, while they hardly touch each other. Economies are similar, and hostility to a neighbour wins votes. No summit has been held since 2014.",
+    "Three **conditions** emerge from the comparison. The main rivals must reach an understanding, as France and Germany did and as Indonesia accepted restraint in ASEAN. Trade must offer visible gains to several members. And external support should help, as American aid did in Europe. South Asia lacks the first and has allowed politics to destroy the second. **Constantino Xavier** therefore prefers BIMSTEC. Others, like **Suhasini Haidar**, regret that the idea of South Asia has faded.",
+    "Neither model can be copied. South Asia may begin with small things that no nationalist needs to fear: grids, river data, flood warning, student visas and medicines. **C. Raja Mohan** has argued that trade is the key to a new neighbourhood policy. If Indian markets become a daily interest of the neighbours, institutions can follow. Europe started with coal and not with poetry, although some poetry helped later."
+   ],
+   "plus": [
+    {
+     "b": "Theory",
+     "t": "Björn Hettne and Fredrik Söderbaum use the word regionness."
+    },
+    {
+     "b": "Economics",
+     "t": "Jacob Viner distinguished trade creation from trade diversion."
+    },
+    {
+     "b": "Data",
+     "t": "RCEP has been in force since 2022. India left the talks in 2019."
+    }
+   ]
+  }
+ ]
 }

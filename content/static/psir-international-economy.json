@@ -202,5 +202,34 @@
    "u": "https://www.weforum.org/stories/2026/04/mc14-yaounde-wto-trade/"
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-25",
+ "qa": [
+  {
+   "q": "Trace the evolution of the global trading order from the GATT to the crisis of the WTO. Why has the demand for a fair economic order survived?",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "In July 1944 delegates met at Bretton Woods to prevent a return of the 1930s, when each country had raised tariffs and made its neighbours poorer. They created the IMF and the World Bank. A planned trade organisation failed in the American Congress, and a provisional agreement took its place. From this modest beginning grew one of the most successful and most disputed regimes of the modern world.",
+    "The **GATT** was signed by 23 countries on 30 October 1947. Its heart was the rule of the most favoured nation, joined with national treatment. In eight rounds industrial tariffs of rich countries fell to a few per cent. **John Ruggie** called the bargain of these years embedded liberalism: open trade abroad together with employment and welfare at home. Agriculture and textiles, in which poor countries could compete, long remained outside.",
+    "The Uruguay Round (1986 to 1994) created the **WTO**, with rules for services and intellectual property and a strong settlement of disputes. A small State could now win a case against a great one. The new subjects also cut deeper into domestic policy. The TRIPS agreement forced India to change its patent law, although Section 3(d) and the Novartis judgment of 2013 used the freedom that was left. The Doha Round of 2001 promised development and broke down in 2008 over protection for poor farmers.",
+    "Today the regime is in **crisis**. The Appellate Body has not worked since December 2019. Washington uses tariffs under its own laws. The conference at Yaounde in March 2026 ended without a declaration. **Prabhash Ranjan** wrote in The Hindu that it revealed cracks in the rules-based system, and **Biswajit Dhar** called it a failure in the Economic and Political Weekly. Groups of willing members write their own rules, while others see consensus disappear.",
+    "The demand for a **fair order** is older than the WTO. **Raúl Prebisch** had argued that prices of raw materials tend to fall in relation to those of industrial goods. In 1974 the General Assembly adopted the declaration on a New International Economic Order. It asked for sovereignty over resources, better prices, technology and a voice in finance. The debt crisis ended this phase. The questions returned with vaccines, climate finance and food stocks. Critics rightly add that unfair domestic elites also kept countries poor.",
+    "The demand survives because its reason survives: those who are most affected by the rules have the least influence on them. But a weak WTO will not make trade fairer. It will leave the small alone with the strong. **Developing countries need the house of rules and a new distribution of rooms.** India can help if it joins its defence of food security with practical proposals on disputes, digital trade and the poorest members."
+   ],
+   "plus": [
+    {
+     "b": "Theory",
+     "t": "Charles Kindleberger held that an open economy needs a stabiliser."
+    },
+    {
+     "b": "Concept",
+     "t": "Robert Triffin explained the weakness of an order built on one national currency."
+    },
+    {
+     "b": "Exception",
+     "t": "The GATT and the WTO allow free trade areas as exceptions from equal treatment."
+    }
+   ]
+  }
+ ]
 }

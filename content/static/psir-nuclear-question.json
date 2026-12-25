@@ -118,7 +118,7 @@
   }
  ],
  "opt": "psir",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "concepts": [
   {
    "h": "From Bhabha to Pokhran I: the making of an option, 1944-1974",
@@ -185,6 +185,35 @@
     "The Indian position has moved from **outside the gate** to the **threshold**. It wants to enter without kneeling. Whether the gate is still worth entering, after the failed review of 2026 and the end of the last arms treaty, is a question that did not exist when India began to knock."
    ],
    "src": "Reference entries on the India-US civil nuclear agreement and the Nuclear Suppliers Group; PIB backgrounder on the SHANTI Act, 2025"
+  }
+ ],
+ "qa": [
+  {
+   "q": "Evaluate India's nuclear doctrine. Should India give up the policy of no first use?",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "India calls its nuclear weapons political instruments of deterrence and not weapons for fighting a war. The official doctrine of 4 January 2003 expresses this in a few sentences: credible minimum deterrence, no first use, massive retaliation, and control by the civilian leadership. The most disputed of these is **no first use**.",
+    "The doctrine grew from a **long hesitation**. **Homi Bhabha** created the option, and Nehru asked for a halt of tests in 1954. China's bomb of 1964 changed the debate. India refused the NPT of 1968 because it divided nations into two classes. The test of 1974 was called peaceful. In May 1998 the government cited a nuclear neighbour and its help for Pakistan. **Scott Sagan's** models of security, domestic politics and prestige each explain a part. **Kanti Bajpai** argued that none of the threats required the bomb.",
+    "The case **for keeping** the pledge is strong. It lowers the danger of accident and panic, since India need not strike early in a crisis. It supports civilian control and a smaller arsenal. It gave India a reputation that helped in the waiver of the Nuclear Suppliers Group in 2008. With the submarine Arihant the triad was declared complete in 2018. A State that can answer after an attack does not need to begin.",
+    "**Critics** give three reasons against it. Pakistan has small battlefield weapons meant to stop an Indian advance. Massive retaliation against a small strike may not be believed. China's arsenal has grown to about 620 warheads, against about 190 for India and 170 for Pakistan, according to SIPRI in 2026. **Bharat Karnad** wants the pledge dropped. **Vipin Narang** pointed in 2017 to signs of a possible change, and Ministers Parrikar and Rajnath Singh spoke of future circumstances.",
+    "Would a **change** help? A first strike on Pakistan would have to find every weapon, and one mistake could destroy cities. Against China it would be madness. Doubt about India's intentions would also push Pakistan to use its weapons earlier. The real weakness lies in the word massive. Many experts prefer a promise of certain and punitive retaliation, which leaves room for judgment. Regular review, survivable submarines and safe communication matter more than an aggressive sentence.",
+    "India should therefore **keep no first use and refine the rest**. It should also continue its old demand for a treaty against first use and for disarmament, however distant this may be. **Nuclear deterrence works through fear. A wise doctrine makes the adversary certain about our answer and calm about our intention.**"
+   ],
+   "plus": [
+    {
+     "b": "Date",
+     "t": "The nuclear tests were held on 11 and 13 May 1998."
+    },
+    {
+     "b": "Law",
+     "t": "The SHANTI Act of December 2025 changed the civil nuclear law and came into force on 24 December 2026."
+    },
+    {
+     "b": "Quote idea",
+     "t": "Bernard Brodie wrote in 1946 that the chief purpose of the military must now be to avert wars."
+    }
+   ]
   }
  ]
 }

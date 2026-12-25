@@ -221,5 +221,34 @@
    "u": "https://plato.stanford.edu/entries/realism-intl-relations/"
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-25",
+ "qa": [
+  {
+   "q": "Explain the concept of security and its widening and deepening. Is human security a useful idea?",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "Few words in politics are used so often and defined so seldom as security. **Arnold Wolfers** gave a careful description. In an objective sense it is the absence of threats to acquired values, in a subjective sense the absence of fear that they will be attacked. The definition leaves open whose values and which threats are meant. The history of the concept is the history of these two questions.",
+    "The **traditional** view answered clearly. The State must be protected against military attack. It also revealed a tragedy. **John Herz** named it the security dilemma in 1950: the arms that calm one side frighten the other. **Robert Jervis** showed in 1978 that the dilemma is severe when offence has the advantage and offensive weapons cannot be told apart from defensive ones. India and Pakistan have lived in this situation since 1947.",
+    "**Widening** adds new sectors. **Barry Buzan**, in People, States and Fear (1983), and the Copenhagen School distinguish military, political, economic, societal and environmental security. A country may be safe from tanks and still be endangered by a blocked strait, a virus or a drying river. Buzan's regional security complex explains why neighbours matter most. The same school warns that calling an issue a security matter lifts it out of normal politics and may excuse extraordinary measures.",
+    "**Deepening** changes the person to be protected. The Human Development Report of 1994, connected with **Mahbub ul Haq**, placed the individual at the centre and spoke of freedom from fear and freedom from want. The State can itself be the danger, as many victims of civil war and dictatorship know. Feminist writers point out that a peaceful border may exist beside violence at home.",
+    "**Critics** of human security have two objections. If everything is security, the word loses its edge and gives no order of priority. And powerful States may use the suffering of persons as a reason for intervention. The experience of Libya in 2011 strengthened this fear. Yet the older idea has its own failure. A State may buy the newest aircraft while more citizens die of heat, hunger and polluted air than in any war.",
+    "For **India** both levels are necessary. Soldiers at the Line of Actual Control and nurses in a flooded district protect the same republic. Human security is most useful as a question put to every defence and development plan: who will be safer, and who will pay? **It does not replace the security of the State. It reminds the State why it should exist.**"
+   ],
+   "plus": [
+    {
+     "b": "Concept",
+     "t": "A security complex is a group of States whose security cannot be considered apart."
+    },
+    {
+     "b": "Example",
+     "t": "Energy and food became security questions for India when Hormuz was closed in 2026."
+    },
+    {
+     "b": "Link",
+     "t": "Compare Nye's soft power: attraction can also protect a State."
+    }
+   ]
+  }
+ ]
 }

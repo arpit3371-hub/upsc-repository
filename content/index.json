@@ -19,6 +19,11 @@
  "log": [
   {
    "date": "2026-12-25",
+   "text": "PSIR Paper II is complete with model answers: 19 topics, from comparative politics to India and West Asia.",
+   "ref": "s-psir-india-powers"
+  },
+  {
+   "date": "2026-12-25",
    "text": "New helper: choose Ask Mimansa on any page to search the whole website, get the link, or report a problem.",
    "ref": ""
   },
@@ -160,11 +165,6 @@
   {
    "date": "2026-12-24",
    "text": "GS1 completed: art and culture, society, geography, resources and natural hazards in detailed chapters.",
-   "ref": ""
-  },
-  {
-   "date": "2026-12-24",
-   "text": "GS1 history in full chapters: modern India, the freedom struggle, India after independence and world history.",
    "ref": ""
   }
  ],

@@ -153,5 +153,34 @@
    "u": ""
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-25",
+ "qa": [
+  {
+   "q": "Has globalisation led to a retreat of the State? Discuss the main positions.",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "Goods, money, images and diseases cross borders at a speed that no customs officer can follow. From this observation many concluded in the 1990s that the territorial State had passed its best days. Three decades later governments close borders, control the export of chips and rescue banks. The question of the retreat has to be asked again.",
+    "**David Held** and **Anthony McGrew** sorted the debate into three positions. Hyperglobalists such as **Kenichi Ohmae** saw markets take over from States. **Susan Strange**, in The Retreat of the State (1996), argued that authority had passed to markets, large firms, banks, rating agencies and even mafias. Capital can leave overnight. Governments therefore compete in low taxes and soft rules, and **Thomas Friedman** spoke of a golden straitjacket in which the economy grows and politics shrinks.",
+    "**Sceptics** answer with facts. **Paul Hirst and Grahame Thompson** held that the world economy was hardly more open than in 1913 and that trade takes place mostly between a few rich regions. **Linda Weiss**, in The Myth of the Powerless State (1998), showed that strong States use globalisation for their own ends. In 2008 the bankers ran to their national governments, and in 2020 every country closed its own borders.",
+    "**Transformationalists** offer the most convincing account. The State does not disappear but changes. **Saskia Sassen** shows that globalisation is made inside the State, by finance ministries and courts that rewrite national law. **Robert Cox** observed that agencies tied to the world economy gain, while those for labour and welfare lose. Power moves up to regional bodies and sideways to firms, and yet public anger remains addressed to the national government.",
+    "Recent years add a fourth idea. **Henry Farrell and Abraham Newman** speak of weaponised interdependence. Those who control the centres of finance or technology can use networks as arms. Sanctions, tariffs and export controls show the State not as a victim of globalisation but as its armed traffic police. This power is unequal. Washington and Beijing can close a gate, while a small debtor can only wait in front of it.",
+    "**India's** path illustrates the change. After 1991 the State withdrew from many factories and became a regulator, negotiator and builder of digital infrastructure. It stayed out of RCEP in 2019 and signed agreements with other partners later. The State has therefore not retreated everywhere. It has left some fields, entered others and lost some freedom of choice. The democratic question is whether citizens can still influence the decisions that matter."
+   ],
+   "plus": [
+    {
+     "b": "Quote",
+     "t": "Marx and Engels wrote in 1848 that cheap goods are the heavy artillery which \"batters down all Chinese walls\"."
+    },
+    {
+     "b": "Scholar",
+     "t": "Dani Rodrik's work is useful for the tension between globalisation, sovereignty and democracy."
+    },
+    {
+     "b": "Developing world",
+     "t": "Thandika Mkandawire spoke of a choiceless democracy under loan conditions."
+    }
+   ]
+  }
+ ]
 }

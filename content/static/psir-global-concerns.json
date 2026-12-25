@@ -206,5 +206,34 @@
    "u": "https://www.v-dem.net/documents/75/V-Dem_Institute_Democracy_Report_2026_lowres.pdf"
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-25",
+ "qa": [
+  {
+   "q": "Are human rights universal or culturally relative? Discuss with reference to Asian values and feminist and Third World critiques.",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "On 10 December 1948 forty-eight States voted for the Universal Declaration of Human Rights, none voted against and eight abstained. It begins with the sentence that all human beings are born free and equal in dignity and rights. Since then the word universal has been praised and suspected. Does it describe all of mankind, or does it hide the voice of the West?",
+    "The **universalist** case is strong. The Declaration was not written by Europeans alone. **Hansa Mehta** of India asked that it speak of all human beings and not of all men. Torture hurts in the same way in every language. Those who demand rights most urgently, prisoners, minorities and women, usually live where governments call them foreign. The covenants of 1966 joined civil and political with economic, social and cultural rights.",
+    "**Relativists** hold that every society has its own idea of the good. In the 1990s **Lee Kuan Yew** and **Mahathir Mohamad** defended Asian values: order, family and duty before the individual. **Amartya Sen** answered that Asia has no single tradition and that the argument is mostly used by rulers and seldom by prisoners. Ashoka and the Buddha belong to Asia as much as any strict minister. Culture is a conversation with many voices, and power often chooses which voice is called authentic.",
+    "The **Third World** critique is more serious. Powerful States speak of rights in the countries of their enemies and are silent about their friends. Intervention has been defended in the name of rights and has left destroyed cities. The right to development and the third generation of solidarity rights proposed by **Karel Vasak** seek to correct this. The critique condemns hypocrisy. It does not show that the victims were wrong to want protection.",
+    "**Feminists** enlarge the idea from another side. For a long time violence at home was treated as a private or cultural matter. CEDAW of 1979 and the Beijing conference of 1995 made clear that women's rights are human rights. **Uma Narayan**, in Dislocating Cultures (1997), examines at the same time how the cultures and feminist aims of the Third World have been misrepresented. A tradition has a history, and the women inside it take part in the argument about its meaning.",
+    "A defensible position joins a **universal core** with many ways of realising it. Life, freedom from torture and slavery, and equal dignity need no passport. Their foundations may be found in the Upanishads, the Quran, Kant or Ambedkar. India's Constitution shows such a translation, with fundamental rights beside directives and group rights. **Rights are universal not because the West discovered them, but because no people has yet been found who enjoys humiliation.**"
+   ],
+   "plus": [
+    {
+     "b": "Concept",
+     "t": "Vasak's three generations are liberty, equality and solidarity."
+    },
+    {
+     "b": "Data",
+     "t": "V-Dem reported in March 2026 that there were 92 autocracies and 87 democracies. India disputes such expert indices."
+    },
+    {
+     "b": "Resolution",
+     "t": "Security Council Resolution 1325 of 2000 concerns women, peace and security."
+    }
+   ]
+  }
+ ]
 }

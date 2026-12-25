@@ -199,5 +199,34 @@
    "u": ""
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-25",
+ "qa": [
+  {
+   "q": "Is the present world unipolar, bipolar or multipolar? Examine with reference to the change since 1991.",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "When the red flag over the Kremlin was lowered on 25 December 1991, one power remained without a rival. Today American tariffs, Chinese factories, Russian armies and Gulf energy influence the same day's news. Yet it is not easy to say how many poles the world has. The answer depends on what is counted: military force, economic size, technology or the ability to refuse.",
+    "After 1991 **Charles Krauthammer** spoke of the unipolar moment. **Francis Fukuyama** saw the end point of ideological evolution in liberal democracy, while **Samuel Huntington** expected conflict between civilisations. **William Wohlforth** thought the dominance of one power stable, since nobody could hope to challenge it. **John Ikenberry** described a liberal hegemony accepted because it bound itself by rules. **Waltz** expected others to balance sooner or later.",
+    "The **moment passed** for several reasons. The war in Iraq in 2003 damaged legitimacy, and the crash of 2008 came from the heart of the system. The withdrawal from Kabul in August 2021 showed the limits of force. China became the workshop of the world and a military rival at sea. American politics itself turned against the order it had built, with tariffs on friends and withdrawal from international bodies.",
+    "Is the result **bipolar**? In economic size, research and arms the United States and China stand far ahead of all others. **Graham Allison** warned of the Thucydides trap between a rising and a ruling power. But the two economies are connected, blocs are loose, and many States refuse to choose. Is it **multipolar**? Russia, Europe, India, Japan and the Gulf States influence regions and issues. None of them matches the first two in all fields.",
+    "**Shivshankar Menon** therefore wrote in 2026 that the world is between orders, and he doubts the official Indian claim that multipolarity has arrived. **Happymon Jacob** adds a practical view. For India neither a friendship nor a war between America and China is good, but a managed rivalry leaves room. Others use words such as heteropolar for a world in which firms and platforms also hold power. The variety of names shows that the old vocabulary no longer fits.",
+    "The best answer distinguishes **levels**. Military reach remains largely American, the economy is close to bipolar, and diplomacy is becoming multipolar. Order, however, means more than the number of poles. It means rules that the strong accept. Here the present is poorer than the recent past. **India should prepare for many poles without mistaking a crowd for an order.**"
+   ],
+   "plus": [
+    {
+     "b": "Date",
+     "t": "The Non-Aligned Movement was founded at Belgrade in 1961 in a bipolar world."
+    },
+    {
+     "b": "Critic",
+     "t": "Noam Chomsky used the older word empire for American dominance."
+    },
+    {
+     "b": "Historian's debate",
+     "t": "Orthodox, revisionist and post-revisionist schools explain the origin of the Cold War differently."
+    }
+   ]
+  }
+ ]
 }

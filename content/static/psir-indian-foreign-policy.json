@@ -164,5 +164,34 @@
    "u": "https://www.pmindia.gov.in/en/news_updates/brics-new-delhi-declaration-building-for-resilience-innovation-cooperation-and-sustainability-september-12-2026/"
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-25",
+ "qa": [
+  {
+   "q": "\"Indian foreign policy has moved from non-alignment to multi-alignment.\" Is this change or continuity?",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "In 1961 India stood at Belgrade between two blocs. In 2026 it hosted BRICS in New Delhi and met the leaders of the Quad in Manila within a few weeks. The first policy kept away from camps, the second enters several rooms at once. The words are different. The question is whether the purpose has changed.",
+    "**Continuity** is visible in the aim of autonomy. For Nehru non-alignment was no neutrality but the right to judge each question on its merits. A poor country needed American wheat, British engineers and Soviet steel plants. Multi-alignment repeats this wish for free choice with greater means. India still joins no military alliance. On Ukraine and on the war around Iran it refused to take a side and spoke with both.",
+    "The **changes** are just as real. The economic crisis and the end of the Soviet Union in 1991 forced a new beginning. Narasimha Rao opened the economy, sent an ambassador to Israel and began Look East. Vajpayee tested nuclear weapons, and Manmohan Singh won the agreement with Washington. Since 2014 personal summitry, trade agreements and the open use of force have marked policy. In The India Way (2020) **S. Jaishankar** speaks of advancing national interest by exploiting opportunities created by global contradictions. Nehru would have understood the interest and disliked the tone.",
+    "**Determinants** explain both. Geography gives India two difficult land borders and a great ocean. More than four fifths of its oil is imported, and about nine million Indians live in the Gulf. Domestic politics speaks through Tamil Nadu, West Bengal and Kerala. The world order sets the frame. In a bipolar world distance gave freedom. In a fluid world connections give it.",
+    "**Critics** disagree about the result. **Ashley Tellis** argued in Foreign Affairs in 2025 that India overrates its power and that its dislike of alliances will hold it back. **Nirupama Rao** replied that India knows its limits very well. **Shyam Saran** wrote in Global Asia in March 2026 that strategic autonomy is being tested by cracks with America and a growing distance from China. Another criticism concerns values. Interest has become clearer, while the old moral voice has become selective.",
+    "The change is therefore one of **method more than of aim**. Non-alignment said no to two blocs. Multi-alignment says yes to several partners, on conditions. It will succeed if India brings capacity to each table and can also accept the cost of refusing. **Autonomy is not proved by the number of invitations. It is proved when a friend asks for something and the answer is no.**"
+   ],
+   "plus": [
+    {
+     "b": "Constitution",
+     "t": "Article 51 asks for international peace, respect for law and settlement of disputes by arbitration."
+    },
+    {
+     "b": "Phases",
+     "t": "Nehru, Indira Gandhi, 1991, 1998, 2008 and 2014 are useful turning points."
+    },
+    {
+     "b": "Institution",
+     "t": "The National Security Council was set up in 1998. The Foreign Service remains small for a country of this size."
+    }
+   ]
+  }
+ ]
 }

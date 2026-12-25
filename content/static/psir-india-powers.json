@@ -195,5 +195,39 @@
    "u": "https://theprint.in/economy/china-surpasses-us-as-indias-largest-trading-partner-in-fy26-trade-gap-swells-to-usd-112-16-bn/2905892/"
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-25",
+ "qa": [
+  {
+   "q": "\"India's relations with the United States and China are two sides of one strategic problem.\" Critically examine.",
+   "marks": 20,
+   "words": 400,
+   "paras": [
+    "India wants American technology and markets, and it wants a quiet border with China. If it moves close to Washington, Beijing sees a coalition. If it moves towards Beijing, Washington asks about its reliability. The two relations are therefore connected. But they also have histories and interests of their own, which disappear if each is treated only as an answer to the other.",
+    "The **American relation** changed from distance to partnership. **Dennis Kux** called the two countries estranged democracies. After the tests of 1998 a serious dialogue began. The nuclear agreement of 2005 to 2008 ended India's isolation. Defence trade, four basic agreements and the Quad followed. The motive was no secret. **Ashley Tellis** defended strategic altruism, since a strong India served American interest, and later warned of a bad bet, because India would not fight at America's side over Taiwan.",
+    "The **crisis of 2025** showed how thin the ice was. American tariffs on Indian goods reached 50 per cent, half of them as a punishment for buying Russian oil. The two sides announced the conclusion of an interim deal in December 2026. **Brahma Chellaney** wrote in June 2026 that Washington wants India as a weight against China and yet resists its leadership in its own region. A common rival does not make two countries agree on trade, Pakistan or visas.",
+    "The **Chinese relation** rests on an unsettled border of about 3,500 kilometres and a growing gap in power. Rajiv Gandhi's visit in 1988 separated the border from other relations. This arrangement ended in the Galwan valley in June 2020, when twenty Indian soldiers died. An understanding on patrols came in October 2024, and flights and pilgrims returned. Disengagement has taken place, de-escalation has not. **Vijay Gokhale** speaks of armed coexistence, and he adds that Beijing sees India through its rivalry with Washington. This supports the statement in the question.",
+    "**Trade** complicates every simple strategy. China sold India far more than it bought in 2025-26, and the deficit reached about 112 billion dollars. Medicines, electronics and solar panels depend on Chinese parts. India therefore cannot decouple quickly, just as it cannot replace the American market for its services. It needs both economies while it distrusts the military power of one and the political mood of the other.",
+    "Other partners give **room for manoeuvre**. Russia supplies spare parts, oil and a vote in the Security Council. Japan offers investment and naval cooperation without quarrel, Europe a large market under the agreement signed on 16 December 2026. **Happymon Jacob** argues that neither a friendship nor a war between America and China would serve India, while a managed rivalry leaves it space. **Shyam Saran** sees strategic autonomy tested from both sides.",
+    "The statement is thus **half true**. The triangle exists, and it narrows Indian choices. But India's problem is finally its own capacity. A strong industrial base, safe borders and trusted neighbours would improve its position towards both. **A country that has nothing but a balancing act depends on the steadiness of others. A country with its own weight can stand.**"
+   ],
+   "plus": [
+    {
+     "b": "Date",
+     "t": "The India-US joint statement on civil nuclear cooperation is of 18 July 2005."
+    },
+    {
+     "b": "Date",
+     "t": "The 25th round of the Special Representatives of India and China was held in August 2026."
+    },
+    {
+     "b": "Phrase",
+     "t": "Shinzo Abe spoke in Delhi in August 2007 of the confluence of the two seas."
+    },
+    {
+     "b": "Data",
+     "t": "GTRI estimated in December 2026 that about 53 per cent of India's goods exports to the United States could face an extra duty of 17 per cent."
+    }
+   ]
+  }
+ ]
 }

@@ -177,5 +177,34 @@
    "u": "https://en.wikipedia.org/wiki/Responsibility_to_protect"
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-25",
+ "qa": [
+  {
+   "q": "\"The United Nations was not created to take mankind to heaven, but to save it from hell.\" Evaluate its record and the prospects of reform.",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "The sentence is credited to Dag Hammarskjöld, the second Secretary-General. It protects the organisation from two false judgments. Those who expect a world government will always be disappointed. Those who see only its failures forget the wars that were shortened and the children who were vaccinated. The record must be examined field by field.",
+    "In **peace and security** success depended on the great powers. During the Cold War the Council was mostly blocked, and peacekeeping was invented outside the text of the Charter, in an imaginary Chapter six and a half. After 1988 Namibia, Mozambique and Cambodia counted among the successes. Rwanda in 1994 and Srebrenica in 1995 were moral catastrophes. The Brahimi Report of 2000 demanded clear mandates and adequate means. The Responsibility to Protect, adopted in 2005, lost much of its credit in Libya.",
+    "In **development and norms** the balance is better. The World Health Organization ended smallpox. UNICEF, the food programme and the refugee agency reach places where no government goes. The Universal Declaration changed the language of politics. **David Mitrany** hoped that such common work would slowly make war absurd. Politics has never been kept out, however, as the American departures from UNESCO and the WHO show.",
+    "The **present crisis** is severe. A permanent member has waged war on Ukraine since 2022. The war against Iran in 2026 began without the Council. Money is short, so that about a quarter of the troops in nine missions were to be sent home. The Council could not agree on a new Secretary-General. A caretaker will begin the year 2027.",
+    "**Reform** is blocked by the Charter itself. Under Article 108 a change needs two-thirds of the members and all five permanent ones. The G4 ask for new permanent seats, Uniting for Consensus rejects them, and the African Union demands at least two with full rights. **Kishore Mahbubani** has suggested semi-permanent members that share seats in turn. In September 2026 the G4 again demanded talks on a written text. **Amrita Narlikar** noted in the Indian Express that demands of the South for fair institutions are old and were often answered with lectures.",
+    "Smaller **steps** need no amendment: a debate after each veto, regular payment, consultation of troop contributors and open selection of leaders. They will not remove the privilege of 1945. They may keep the organisation alive until the powerful need it again. **The United Nations is a mirror of its members. Breaking the mirror would improve nobody's face.**"
+   ],
+   "plus": [
+    {
+     "b": "Charter",
+     "t": "The Preamble speaks of saving succeeding generations \"from the scourge of war\"."
+    },
+    {
+     "b": "Enlargement",
+     "t": "The Council was enlarged only once, in force since 1965, from eleven to fifteen members."
+    },
+    {
+     "b": "Document",
+     "t": "The Pact for the Future of September 2024 calls reform urgent."
+    }
+   ]
+  }
+ ]
 }

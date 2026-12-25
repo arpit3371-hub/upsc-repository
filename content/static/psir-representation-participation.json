@@ -150,5 +150,34 @@
    "u": "https://plato.stanford.edu/entries/political-representation/"
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-25",
+ "qa": [
+  {
+   "q": "\"Parties are losing their hold, and movements are taking their place.\" Critically examine in advanced and developing societies.",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "Representative democracy was built on parties. They gathered interests, selected leaders and formed governments. In many countries their members have grown old and their voters unfaithful. At the same time streets and screens fill quickly with protest. Does this mean that movements are replacing parties? The evidence suggests a change of roles more than a replacement.",
+    "The **crisis of parties** is best documented in rich democracies. **Otto Kirchheimer** saw in the 1960s that mass parties were becoming catch-all parties. **Richard Katz and Peter Mair** spoke of cartel parties which live on public money and move away from society. Mair described the result as ruling the void. **Robert Michels** had given an older reason: \"Who says organization, says oligarchy.\" Turnout has fallen most among the poor and the young.",
+    "**Movements** offer another form of participation. **Charles Tilly** described them as campaigns by which ordinary people make collective claims. **Alain Touraine**, Claus Offe and Jürgen Habermas saw in the peace, women's and ecological movements something new, concerned with identity and autonomy. **Ronald Inglehart** connected them with post-material values. They are quick, creative and able to put a silent subject on the agenda.",
+    "In **developing societies** the picture differs. Movements for environment or women are often struggles for survival. Landless workers in Brazil occupied estates, and the women of Chipko fought for fuel and water. Parties, too, may be young and strong because they carry caste, language or region into the State. In India the poor have long voted as much as the rich or more. Movements here often become parties, or parties absorb them.",
+    "Movements also have **limits**. They can say no more easily than they can prepare a budget. They depend on resources, leaders and political opportunity, as McAdam and Tarrow showed. **Mancur Olson** explained why large groups with a common interest may never organise. A movement answers to no voter. Populists fill the gap between both forms. **Jan-Werner Müller** sees danger in their claim to be the only true people, while **Ernesto Laclau** finds in populism the voice of unheard demands.",
+    "Parties and movements therefore need each other. The movement brings truth from below, the party turns it into law and accepts responsibility. Where parties close their doors, protest becomes the only language. Where movements despise institutions, their victories remain moods. **A healthy democracy is noisy outside parliament and serious within it.**"
+   ],
+   "plus": [
+    {
+     "b": "Concept",
+     "t": "Hanna Pitkin separates formal, descriptive, symbolic and substantive representation."
+    },
+    {
+     "b": "Theory",
+     "t": "Duverger's law connects plurality voting with two parties. India is the well-known exception."
+    },
+    {
+     "b": "Argument",
+     "t": "Anne Phillips defends the presence of excluded groups in decision-making bodies."
+    }
+   ]
+  }
+ ]
 }

@@ -119,7 +119,7 @@
   }
  ],
  "opt": "psir",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "concepts": [
   {
    "h": "Idealism and the liberal tradition",
@@ -228,6 +228,40 @@
     "**Are these theories, or criticisms?** Opponents say that they explain few concrete decisions. Their authors reply that to show what others hide is a result. For an answer on Ukraine, climate or Kashmir the rule may be simple. Begin with **power and interest**, add **institutions and economy**, and then ask whose voice and which **meanings** were left out."
    ],
    "src": "Reference entries on Alexander Wendt, Hedley Bull, J. Ann Tickner, Cynthia Enloe, postcolonial international relations and Amitav Acharya"
+  }
+ ],
+ "qa": [
+  {
+   "q": "\"Anarchy is what States make of it.\" Compare the realist and constructivist understanding of international politics.",
+   "marks": 20,
+   "words": 400,
+   "paras": [
+    "There is no world government that can arrest an aggressor. All theories of international relations begin with this fact, which they call anarchy. They disagree about what follows from it. For realists it forces States into fear and competition. For constructivists it has no fixed meaning until States give it one through their conduct. **Alexander Wendt** put this view into a famous sentence in 1992.",
+    "**Classical realism** looked first at human nature. Thucydides explained the war of the Greeks by the growth of Athenian power and the alarm it caused in Sparta. **Hans Morgenthau**, in Politics Among Nations (1948), defined interest in terms of power and warned against moral crusades. **E.H. Carr** had shown in 1939 how utopian hope can hide the interests of satisfied powers. Realism thus began as a teaching of prudence and not as praise of war.",
+    "**Kenneth Waltz** made it a theory of structure. In Theory of International Politics (1979) the system consists of anarchy, similar units and the distribution of capabilities. As the market forces firms to behave in certain ways, so the system rewards self-help and produces balances of power. **John Mearsheimer** went further and expected great powers to seek dominance because they can never be sure of others. The strength of this view is its simplicity. Democracies and dictatorships arm alike when they are afraid.",
+    "**Constructivism** became strong when the Cold War ended without a battle and no theory of power had expected it. Wendt remarked that five hundred British nuclear weapons are less threatening to the United States than five North Korean ones. The material fact is the same or worse. The meaning differs. Interests are formed in interaction. In Social Theory of International Politics (1999) he described three cultures of anarchy, in which others are seen as enemies, rivals or friends. **Martha Finnemore and Kathryn Sikkink** showed how norms against slavery and landmines spread through long persuasion.",
+    "Each side finds **weaknesses** in the other. Realists ask who will trust a friendly meaning when the neighbour doubles its army. Words are cheap, and intentions change. Constructivists reply that realism cannot explain change and treats a historical experience as a law of nature. The **English School** offers a bridge. **Hedley Bull**, in The Anarchical Society (1977), held that States form a society with common rules even without a government. Feminists such as **Cynthia Enloe** ask both sides whose security is meant when they speak of the State.",
+    "**South Asia** can be read in both ways. India and Pakistan live in a security dilemma, in which the defence of one is the threat of the other. Yet their rivalry is not only a matter of numbers. Partition, religion and memories of war give each weapon its meaning. India does not fear French missiles, although they could reach it. With China power has grown unequal, and at the same time each side has learned to read the other's roads as intentions. A change of capability alone will not bring peace, and a change of words alone will not either.",
+    "The two theories should be used **together**. Realism describes the pressure under which leaders act, constructivism the glasses through which they see it. Prudence demands preparation for danger. Wisdom demands care that our preparations do not create the enemy we expect. **Anarchy is therefore not simply what one State makes of it. It is what several States, armed and with long memories, make of it together.**"
+   ],
+   "plus": [
+    {
+     "b": "Classical text",
+     "t": "Thucydides, Kautilya, Machiavelli and Hobbes are counted among the ancestors of realism."
+    },
+    {
+     "b": "Liberal view",
+     "t": "Kant's Perpetual Peace (1795) names republics, a federation of free States and hospitality."
+    },
+    {
+     "b": "Marxist view",
+     "t": "Lenin called imperialism the monopoly stage of capitalism."
+    },
+    {
+     "b": "Global South",
+     "t": "Ask whose history the main theories have made universal."
+    }
+   ]
   }
  ]
 }

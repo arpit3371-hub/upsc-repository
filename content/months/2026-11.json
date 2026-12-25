@@ -39,9 +39,144 @@
    "from": "Monthly compilation",
    "src": [],
    "pre": [
-    "Article 326 provides for adult suffrage. The voting age became 18 by the 61st Amendment (1988).",
-    "Form 6 adds a name, Form 7 objects to or deletes a name, and Form 8 corrects or shifts an entry."
-   ]
+    "Section 21 of the Representation of the People Act, 1950 deals with preparation and revision of rolls.",
+    "The Electoral Registration Officer prepares the roll of an Assembly constituency.",
+    "Article 325 says that no person can be left out of the roll on grounds of religion, race, caste or sex.",
+    "National Voters' Day is 25 January, the date on which the Commission was set up in 1950."
+   ],
+   "background": "The Election Commission checked the rolls house by house through a Special Intensive Revision. In 13 States and Union Territories the number of electors fell from 49.61 crore to 45.22 crore. A Special Summary Revision followed, with final rolls due on 4 January 2027. Supporters see a cleaner roll. Critics fear that genuine voters were removed. The Commission told officers on 25 November to correct doubtful entries by field visits and not by software matching alone.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Base of elections",
+       "t": "A roll with dead, shifted or double entries can be used for false voting."
+      },
+      {
+       "b": "Trust in results",
+       "t": "A correct roll reduces disputes in seats that are won by a few hundred votes."
+      },
+      {
+       "b": "Constitutional duty",
+       "t": "Article 324 gives the Commission control over the preparation of rolls."
+      },
+      {
+       "b": "New voters",
+       "t": "Four qualifying dates a year help young people to join soon after they turn 18."
+      },
+      {
+       "b": "Way back",
+       "t": "A person who was left out can apply again with Form 6 and an explanation."
+      },
+      {
+       "b": "Local check",
+       "t": "Booth officers and party agents can compare the list with the people who really live there."
+      },
+      {
+       "b": "Better planning",
+       "t": "An exact roll helps to decide the number of booths, machines and staff."
+      },
+      {
+       "b": "Review by courts",
+       "t": "The Supreme Court heard complaints and asked for faster decisions on appeals in West Bengal."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Wrongful removal",
+       "t": "Migrants, tenants, married women who moved and homeless people are most at risk."
+      },
+      {
+       "b": "Papers",
+       "t": "The poor often lack the listed documents, although they have voted for many years."
+      },
+      {
+       "b": "False objections",
+       "t": "In Mustafabad in Delhi 36 of 37 deletion forms that were checked were reported to be false."
+      },
+      {
+       "b": "Machine errors",
+       "t": "Software can match two different persons with the same name and age."
+      },
+      {
+       "b": "Burden of proof",
+       "t": "Lal Babu Hussein (1995) held that a person already on the roll must be heard before removal."
+      },
+      {
+       "b": "Overworked staff",
+       "t": "Booth officers, often school teachers, had to cover every house in a few weeks."
+      },
+      {
+       "b": "Doubt about fairness",
+       "t": "Several parties and a former Chief Election Commissioner have asked for an outside audit."
+      },
+      {
+       "b": "Short time",
+       "t": "Appeals may be decided after the election, when the right to vote has already been lost."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Notice first",
+       "t": "Send a message and a letter, and hold a hearing before any name is deleted."
+      },
+      {
+       "b": "Reasons in public",
+       "t": "Publish the list of deleted names with reasons at each booth."
+      },
+      {
+       "b": "Open audit",
+       "t": "Independent experts should test the software and a sample of deletions."
+      },
+      {
+       "b": "Punish false forms",
+       "t": "Section 31 of the Act of 1950 can be used against knowingly false statements."
+      },
+      {
+       "b": "Special camps",
+       "t": "Help women, migrants, tribal people and transgender voters before final publication."
+      },
+      {
+       "b": "Link with records",
+       "t": "Death registers can remove names of the dead without troubling the living."
+      },
+      {
+       "b": "Support for officers",
+       "t": "Pay booth officers fairly and free them from school work for the period."
+      },
+      {
+       "b": "Fixed calendar",
+       "t": "Finish intensive revision long before an election is due."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Bihar, 2025",
+      "t": "During the revision in Bihar the Supreme Court asked the Commission to accept Aadhaar as an extra proof of identity and to publish the deleted names with reasons."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "Canada",
+      "t": "A permanent register is updated from tax, driving and other public records with safeguards, so that citizens rarely have to apply."
+     }
+    ]
+   },
+   "mq": {
+    "text": "A clean roll must not become a closed roll. Discuss with reference to the Special Intensive Revision.",
+    "gs": "GS2",
+    "marks": 15
+   }
   },
   {
    "id": "2611-immunity-for-election-commissioners-under-challe",
@@ -51,13 +186,157 @@
     "GS2"
    ],
    "title": "Immunity for Election Commissioners under challenge",
-   "text": "The Supreme Court issued notice on petitions against Section 16 of the 2023 Act, which gives present and former Election Commissioners immunity from civil and criminal proceedings for official acts. Article 324(5) protects the CEC from removal except in the manner of a Supreme Court judge.",
+   "text": "Petitions challenge Section 16 of the Act of 2023, which protects present and former Election Commissioners from civil and criminal cases for official acts. The Supreme Court issued notice in November and, on 7 December, fixed the final hearing for January 2027.",
    "from": "Monthly compilation",
-   "src": [],
+   "src": [
+    {
+     "t": "Morung Express, 7 December 2026",
+     "u": "https://www.morungexpress.com/sc-fixes-january-for-final-hearing-on-pleas-challenging-blanket-immunity-to-cec-ecs-under-2023-law"
+    },
+    {
+     "t": "Section 16, text",
+     "u": "https://www.advocatekhoj.com/library/bareacts/chiefelection2023/16.php"
+    }
+   ],
    "pre": [
-    "Article 324(5) says that the Chief Election Commissioner can be removed only like a judge of the Supreme Court.",
-    "Anoop Baranwal (2023) set up an interim selection panel with the Chief Justice until Parliament made a law."
-   ]
+    "Article 324(2) leaves the number of Election Commissioners to the President. It has been a body of three since 1993.",
+    "T.N. Seshan v. Union of India (1995) held that all three members have equal votes.",
+    "The term is six years or until the age of 65, whichever is earlier.",
+    "State Election Commissions under Article 243K conduct panchayat elections."
+   ],
+   "background": "Section 16 of the Act of 2023 protects present and former election commissioners from civil and criminal cases for acts done in official duty. Petitions say that this breaks Articles 14 and 19. On 7 December 2026 a Bench led by the Chief Justice said that the matter would be listed for final hearing in January 2027. The way in which commissioners are chosen is a separate question before a Constitution Bench.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Firm referee",
+       "t": "A commissioner must be able to act against a powerful party without fear of private cases."
+      },
+      {
+       "b": "Large task",
+       "t": "The general election of 2024 had about 97 crore electors, the largest in the world."
+      },
+      {
+       "b": "Protection of office",
+       "t": "Judges are protected for judicial acts under an Act of 1985, although that law keeps room for action by a competent authority."
+      },
+      {
+       "b": "Stops false cases",
+       "t": "Many small complaints in different towns could stop the work of the Commission."
+      },
+      {
+       "b": "Existing safeguard",
+       "t": "Article 329 already directs election disputes to an election petition."
+      },
+      {
+       "b": "Security of tenure",
+       "t": "The Chief Election Commissioner can be removed only like a judge of the Supreme Court."
+      },
+      {
+       "b": "Clear test",
+       "t": "The Court can now explain what counts as an official act."
+      },
+      {
+       "b": "Wider lesson",
+       "t": "The judgment may guide immunity for other constitutional offices."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Wide words",
+       "t": "Protection for life can cover a serious wrong if it was done in the name of duty."
+      },
+      {
+       "b": "Equal law",
+       "t": "Most public servants can be prosecuted after sanction. A complete bar is stronger."
+      },
+      {
+       "b": "Later addition",
+       "t": "The clause was not in the Bill of August 2023. It was added before the Act was passed in December."
+      },
+      {
+       "b": "Weak position of two members",
+       "t": "Election Commissioners can be removed on the advice of the Chief, so they have less security."
+      },
+      {
+       "b": "Selection doubt",
+       "t": "The Act gives the government two of the three places on the selection committee."
+      },
+      {
+       "b": "Loss of trust",
+       "t": "Immunity looks different when a large part of the Opposition questions the referee."
+      },
+      {
+       "b": "No bar on later posts",
+       "t": "A retired commissioner may accept another office under the government."
+      },
+      {
+       "b": "Budget",
+       "t": "Expenses of the Commission are voted by Parliament and are not charged on the Consolidated Fund."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Good faith only",
+       "t": "Protection should cover honest acts and exclude fraud, bribery and clear bias."
+      },
+      {
+       "b": "Prior check",
+       "t": "A panel of judges could decide whether a complaint is serious enough to proceed."
+      },
+      {
+       "b": "Equal tenure",
+       "t": "All three commissioners should have the same protection from removal."
+      },
+      {
+       "b": "Neutral selection",
+       "t": "A member from outside the government should have a real voice."
+      },
+      {
+       "b": "Reasons",
+       "t": "The Commission should publish reasons for major orders within a fixed time."
+      },
+      {
+       "b": "Cooling period",
+       "t": "Bar government posts for some years after retirement."
+      },
+      {
+       "b": "Independent budget",
+       "t": "Charge the expenses on the Consolidated Fund."
+      },
+      {
+       "b": "Regular talks",
+       "t": "Hold open meetings with all parties before large changes."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "T.N. Seshan, 1990-96",
+      "t": "He enforced the Model Code with firmness and pushed for voter identity cards. Public trust came from conduct and not from legal immunity."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "South Africa",
+      "t": "A panel that includes the head of the Constitutional Court and other independent persons recommends names, and the National Assembly takes part in the choice."
+     }
+    ]
+   },
+   "mq": {
+    "text": "Independence needs protection, but protection must not end accountability. Discuss with reference to election commissioners.",
+    "gs": "GS2",
+    "marks": 10
+   }
   },
   {
    "id": "2611-judicial-diversity-and-pendency",
@@ -71,9 +350,144 @@
    "from": "Monthly compilation",
    "src": [],
    "pre": [
-    "Judges of the Supreme Court are appointed under Article 124 and judges of High Courts under Article 217.",
-    "The collegium grew from the Second (1993) and Third (1998) Judges Cases."
-   ]
+    "Fathima Beevi was the first woman judge of the Supreme Court, in 1989.",
+    "A removal motion needs the signature of 100 members of the Lok Sabha or 50 of the Rajya Sabha.",
+    "The Judges (Inquiry) Act dates from 1968.",
+    "The strength of the Supreme Court is fixed by Parliament under Article 124."
+   ],
+   "background": "Former Chief Justice B.R. Gavai wrote to the President asking for more diversity in the Supreme Court. The debate comes with two other problems: more than five crore cases are waiting in all courts, and the process to remove a judge is slow. Justice Yashwant Varma resigned in April 2026 before the motion against him could be decided.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Public trust",
+       "t": "People accept a court more easily when it reflects the society that it judges."
+      },
+      {
+       "b": "Different experience",
+       "t": "A judge who knows discrimination or village life may notice facts that others miss."
+      },
+      {
+       "b": "Women",
+       "t": "Women are only about 14 per cent of High Court judges, so talent is being lost."
+      },
+      {
+       "b": "Equality",
+       "t": "Article 14 and the Preamble support equal chance in public office."
+      },
+      {
+       "b": "Role models",
+       "t": "A young lawyer from a poor family can hope to reach the Bench."
+      },
+      {
+       "b": "Regional voice",
+       "t": "Judges from different States bring knowledge of local law and language."
+      },
+      {
+       "b": "Better debate",
+       "t": "A mixed Bench tests its own ideas before it writes a judgment."
+      },
+      {
+       "b": "Link with reform",
+       "t": "The question leads to clear criteria for selection."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "No reservation",
+       "t": "The Constitution does not provide quotas in the higher judiciary, and the Collegium does not publish its criteria."
+      },
+      {
+       "b": "Little data",
+       "t": "Regular official data on the background of judges are limited."
+      },
+      {
+       "b": "Merit debate",
+       "t": "Some fear that identity may be placed above ability. Others answer that present choices are not neutral."
+      },
+      {
+       "b": "Narrow entry",
+       "t": "Most judges come from senior practice, where family contacts matter."
+      },
+      {
+       "b": "Vacancies",
+       "t": "About one-third of High Court posts have often been empty, so delay grows."
+      },
+      {
+       "b": "Two-sided delay",
+       "t": "The government and the Collegium both hold names for long periods."
+      },
+      {
+       "b": "Difficult removal",
+       "t": "No judge of the higher judiciary has been removed by Parliament so far. A resignation ends the process."
+      },
+      {
+       "b": "Late posts",
+       "t": "Offices accepted soon after retirement can create doubt about earlier judgments."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Publish criteria",
+       "t": "State the standards of merit, integrity and diversity in simple words."
+      },
+      {
+       "b": "Wider search",
+       "t": "Invite names from district courts, universities and smaller cities."
+      },
+      {
+       "b": "Yearly report",
+       "t": "Release data on gender, region and social background."
+      },
+      {
+       "b": "Time limits",
+       "t": "Fix dates for each stage in the Memorandum of Procedure."
+      },
+      {
+       "b": "Support women",
+       "t": "Provide childcare, safe chambers and flexible hours at the Bar."
+      },
+      {
+       "b": "Complaints body",
+       "t": "A permanent body with judges and independent persons can examine complaints fairly."
+      },
+      {
+       "b": "District judges",
+       "t": "Promote more judges from the lower courts, where women are better represented."
+      },
+      {
+       "b": "Cooling period",
+       "t": "Set a gap before a retired judge can accept a government post."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Justice V. Ramaswami, 1993",
+      "t": "An inquiry found charges proved, but the motion failed because many members did not vote. It shows why a purely political final stage is weak."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "United Kingdom",
+      "t": "The Judicial Appointments Commission has lay members, invites open applications and publishes diversity figures."
+     }
+    ]
+   },
+   "mq": {
+    "text": "Diversity in the higher judiciary strengthens its legitimacy without weakening merit. Examine.",
+    "gs": "GS2",
+    "marks": 15
+   }
   },
   {
    "id": "2611-is-dissent-defection",
@@ -87,9 +501,144 @@
    "from": "Monthly compilation",
    "src": [],
    "pre": [
-    "The Tenth Schedule was added by the 52nd Amendment (1985).",
-    "The 91st Amendment (2003) removed protection for a split by one-third of a party."
-   ]
+    "Paragraph 2 of the Tenth Schedule gives the grounds of disqualification and Paragraph 4 deals with merger.",
+    "A nominated member may join a party within six months of taking the seat.",
+    "Ravi S. Naik (1994) held that giving up membership can be inferred from conduct.",
+    "The Dinesh Goswami Committee (1990) proposed that the President or Governor decide on the advice of the Election Commission."
+   ],
+   "background": "The case comes from the split in the Shiv Sena in 2022. One side says that members who opposed their leaders were expressing dissent inside the party. The other side says that their conduct meant leaving it. The Tenth Schedule punishes a member who gives up party membership or votes against the whip. It also protects a merger agreed by two-thirds of the legislature party.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Stable government",
+       "t": "The law stopped single members from changing sides again and again for office."
+      },
+      {
+       "b": "Respect for voters",
+       "t": "Many people vote for a party's programme and expect the member to keep to it."
+      },
+      {
+       "b": "Budget and laws",
+       "t": "A government can plan its work when its majority is certain."
+      },
+      {
+       "b": "Less buying of votes",
+       "t": "The risk of losing the seat raises the price of open defection."
+      },
+      {
+       "b": "Upheld by the Court",
+       "t": "Kihoto Hollohan (1992) accepted the law as a fair limit on members."
+      },
+      {
+       "b": "Smaller cabinets",
+       "t": "The 91st Amendment limits ministers to 15 per cent of the House."
+      },
+      {
+       "b": "Judicial review",
+       "t": "Courts can examine the final decision of the Speaker."
+      },
+      {
+       "b": "Need for clarity",
+       "t": "A ruling can draw the line between honest dissent and leaving a party."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Silence of members",
+       "t": "A member may lose the seat for voting by conscience on an ordinary Bill."
+      },
+      {
+       "b": "Large groups escape",
+       "t": "Two-thirds can call their move a merger, while one member is punished."
+      },
+      {
+       "b": "Resignation route",
+       "t": "Members can resign, bring down a government and stand again."
+      },
+      {
+       "b": "Slow Speakers",
+       "t": "Petitions may wait until the term of the House is almost over."
+      },
+      {
+       "b": "Party loyalty of the Speaker",
+       "t": "The judge of the case usually belongs to one of the parties."
+      },
+      {
+       "b": "Power of leaders",
+       "t": "The whip strengthens a few leaders, and there is little democracy inside parties."
+      },
+      {
+       "b": "Two versions of the party",
+       "t": "It is hard to decide which group is the real party after a split."
+      },
+      {
+       "b": "Weak debate",
+       "t": "Parliament loses value when each vote is known before the discussion."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Limit the whip",
+       "t": "Use it only for confidence motions, budgets and matters in the election promise."
+      },
+      {
+       "b": "Independent judge",
+       "t": "A tribunal or the Election Commission should advise on disqualification."
+      },
+      {
+       "b": "Three months",
+       "t": "Set a clear time limit for a decision."
+      },
+      {
+       "b": "Close the merger gap",
+       "t": "Protect a merger only when the party organisation also agrees."
+      },
+      {
+       "b": "Cooling period",
+       "t": "A defector should not become a minister until elected again and for a fixed time."
+      },
+      {
+       "b": "Free votes",
+       "t": "Allow voting by conscience on social and moral questions."
+      },
+      {
+       "b": "Party elections",
+       "t": "Regular internal elections give dissent a proper place."
+      },
+      {
+       "b": "Public reasons",
+       "t": "A member who leaves should explain it to voters in writing."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Manipur, 2020",
+      "t": "In Keisham Meghachandra Singh the Supreme Court said that Speakers should normally decide within three months and asked Parliament to think about an independent tribunal."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "United Kingdom",
+      "t": "A member can change party and keep the seat. Voters judge the act at the next election, and parties use persuasion more than law."
+     }
+    ]
+   },
+   "mq": {
+    "text": "Has the anti-defection law saved stability at the cost of deliberation? Examine.",
+    "gs": "GS2",
+    "marks": 15
+   }
   },
   {
    "id": "2611-online-takedowns-rise-sharply",
@@ -102,11 +651,151 @@
    "title": "Online takedowns rise sharply",
    "text": "Meta restricted 54.39 lakh pieces of content and accounts in India in January to June 2026 under local laws. The IT Amendment Rules, 2026 cut the time to act on a court order or government notice from 36 hours to three, and added rules on labelling AI-generated content.",
    "from": "Monthly compilation",
-   "src": [],
+   "src": [
+    {
+     "t": "Digital Watch",
+     "u": "https://dig.watch/updates/meity-summons-meta-facebook-instagram-takedowns"
+    }
+   ],
    "pre": [
-    "Section 69A of the IT Act allows blocking on limited grounds.",
-    "Section 79 gives safe harbour to intermediaries who exercise due diligence."
-   ]
+    "The IT Act, 2000 followed the UNCITRAL Model Law on Electronic Commerce.",
+    "Section 69A blocking was upheld in Shreya Singhal because it has procedural safeguards.",
+    "Grievance Appellate Committees hear appeals from users under the IT Rules.",
+    "CERT-In works under Section 70B of the IT Act."
+   ],
+   "background": "Amended rules of February 2026 cut the time for removing content after a court order or a written government notice from 36 hours to three. Meta reported that it restricted about 54.4 lakh items in India between January and June 2026, against about 41,000 in the previous six months. It said that most were identical copies found by automatic tools. The ministry later asked the company to explain large mistakes.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Speed of harm",
+       "t": "A false video or a call for violence can spread across the country in minutes."
+      },
+      {
+       "b": "Child safety",
+       "t": "Quick removal limits the damage when abuse material is shared."
+      },
+      {
+       "b": "Fraud",
+       "t": "Fake investment pages and police calls can be stopped before more people lose money."
+      },
+      {
+       "b": "Labels on AI content",
+       "t": "Marking artificial content helps voters and viewers to judge it."
+      },
+      {
+       "b": "Duty of platforms",
+       "t": "Legal protection under Section 79 depends on due care by the company."
+      },
+      {
+       "b": "Written orders",
+       "t": "A notice or a court order creates a record that can be examined later."
+      },
+      {
+       "b": "Public data",
+       "t": "Transparency reports let citizens see the size of removals."
+      },
+      {
+       "b": "Common direction",
+       "t": "Other democracies are also placing duties on large platforms."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Remove first",
+       "t": "In three hours a company may delete lawful speech to avoid risk."
+      },
+      {
+       "b": "Machines misread",
+       "t": "Automatic tools may not understand satire, news or a regional language."
+      },
+      {
+       "b": "No notice",
+       "t": "Users are often not told who asked for removal and why."
+      },
+      {
+       "b": "Secret orders",
+       "t": "Blocking rules keep requests confidential, so it is hard to appeal."
+      },
+      {
+       "b": "Many offices",
+       "t": "Several agencies can send notices, and standards may differ."
+      },
+      {
+       "b": "Rules in place of law",
+       "t": "Large changes came through rules and not through a debate in Parliament."
+      },
+      {
+       "b": "Journalists",
+       "t": "Reports on protests or officials may disappear at the time when they matter most."
+      },
+      {
+       "b": "Even leaders are hit",
+       "t": "A post by the Prime Minister was briefly restricted in July 2026, which shows the scale of error."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Sort by danger",
+       "t": "Three hours for terror, child abuse and grave violence, and more time for the rest."
+      },
+      {
+       "b": "Tell the user",
+       "t": "Give the reason, the legal ground and the way to appeal."
+      },
+      {
+       "b": "Human review",
+       "t": "A trained person should examine content of public interest."
+      },
+      {
+       "b": "Independent check",
+       "t": "A committee with a judicial member should review government requests."
+      },
+      {
+       "b": "One record",
+       "t": "Keep every request on one portal and publish the numbers for each agency."
+      },
+      {
+       "b": "Restore quickly",
+       "t": "Wrongly removed content should return with an apology and a report."
+      },
+      {
+       "b": "New law",
+       "t": "Replace the Act of 2000 after open consultation."
+      },
+      {
+       "b": "Digital learning",
+       "t": "Teach people to test a claim before they share it."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Shreya Singhal, 2015",
+      "t": "The Supreme Court struck down Section 66A as vague. It also held that a platform must act on a court order or government notice and not on every private complaint."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "European Union",
+      "t": "The Digital Services Act asks large platforms to give reasons for removal and offers users a route to outside dispute bodies."
+     }
+    ]
+   },
+   "mq": {
+    "text": "Fast removal protects people only if it is also fair. Discuss with reference to the IT rules of 2026.",
+    "gs": "GS2",
+    "marks": 15
+   }
   },
   {
    "id": "2611-the-24-hour-rule-runs-from-detention",
@@ -118,11 +807,155 @@
    "title": "The 24-hour rule runs from detention",
    "text": "The Supreme Court held that the 24 hours within which an arrested person must be produced before a magistrate run from the time liberty is first curtailed, not from the formal arrest memo. This protects Article 22(2).",
    "from": "Monthly compilation",
-   "src": [],
+   "src": [
+    {
+     "t": "The Wire",
+     "u": "https://m.thewire.in/article/law/period-within-which-person-to-be-produced-before-magistrate-starts-from-detention-not-arrest-supreme-court"
+    },
+    {
+     "t": "ThePrint",
+     "u": "https://theprint.in/judiciary/detention-magistrate-arrest/3091670/"
+    }
+   ],
    "pre": [
-    "Article 22(2) asks that an arrested person be produced before a magistrate within 24 hours, not counting travel time.",
-    "Clause (1) of Article 22 gives the right to know the grounds of arrest and to consult a lawyer."
-   ]
+    "Article 22(1) and (2) do not apply to enemy aliens or to persons under preventive detention.",
+    "Section 187 of the BNSS deals with remand beyond 24 hours.",
+    "Section 479 of the BNSS allows release of undertrials after half, or for first offenders one-third, of the maximum term, with exceptions.",
+    "Arnesh Kumar (2014) warned against automatic arrest for offences punishable up to seven years."
+   ],
+   "background": "On 5 November 2026 Justices Ujjal Bhuyan and Atul S. Chandurkar held that the period of 24 hours begins when a person is actually detained. Police cannot call the first hours an inquiry and write a formal arrest memo later. The Court overruled contrary views of some High Courts. Only the time of the journey to the magistrate is left out.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Real liberty",
+       "t": "The Constitution protects a person and not a date on a form."
+      },
+      {
+       "b": "Danger of first hours",
+       "t": "Torture and forced confession are most likely before a judge has seen the person."
+      },
+      {
+       "b": "Closes a gap",
+       "t": "Informal questioning at a police station can no longer be left out of the count."
+      },
+      {
+       "b": "Role of magistrate",
+       "t": "The judge must record the time of detention and check whether it was reasonable."
+      },
+      {
+       "b": "Clear result",
+       "t": "A person held longer without production has to be released from that custody."
+      },
+      {
+       "b": "One rule",
+       "t": "Different views of High Courts gave different rights in different States."
+      },
+      {
+       "b": "Link with BNSS",
+       "t": "The ruling gives full meaning to Section 58 of the new procedure law."
+      },
+      {
+       "b": "Discipline",
+       "t": "Good record keeping also protects honest officers from false claims."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "No witness",
+       "t": "A poor person may not be able to prove when the police stopped them."
+      },
+      {
+       "b": "Missing cameras",
+       "t": "CCTV in some stations is absent, switched off or not stored."
+      },
+      {
+       "b": "Busy courts",
+       "t": "A magistrate may sign a remand in a few minutes without asking questions."
+      },
+      {
+       "b": "Remote places",
+       "t": "Distance, forests and bad roads delay production."
+      },
+      {
+       "b": "Complex cases",
+       "t": "Investigators say that large terror and drug cases need more time at the start."
+      },
+      {
+       "b": "Preventive detention",
+       "t": "Article 22(3) leaves such detention outside this protection."
+      },
+      {
+       "b": "Little compensation",
+       "t": "Few people receive money for illegal hours in custody."
+      },
+      {
+       "b": "Low awareness",
+       "t": "Families do not know that they can demand the time and place of detention."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Time stamp",
+       "t": "Enter the first moment of control in a digital register with place and name of officer."
+      },
+      {
+       "b": "Inform family",
+       "t": "Send an automatic message to a relative at once."
+      },
+      {
+       "b": "Working cameras",
+       "t": "Test CCTV each week and store recordings safely."
+      },
+      {
+       "b": "Questions by the judge",
+       "t": "Ask each person when they were taken and whether they were hurt."
+      },
+      {
+       "b": "Lawyer on duty",
+       "t": "Legal aid should be available at the police station at night."
+      },
+      {
+       "b": "Use video with care",
+       "t": "It may help in remote areas, but the judge must be able to speak to the person alone."
+      },
+      {
+       "b": "Fixed compensation",
+       "t": "Set a simple amount for illegal detention and recover it from those at fault."
+      },
+      {
+       "b": "Training",
+       "t": "Teach new officers that detention begins with control and not with paper."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "D.K. Basu, 1996",
+      "t": "The Supreme Court asked for an arrest memo, a witness, information to a relative and medical checks. The new ruling adds the clock."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "United Kingdom",
+      "t": "The Act of 1984 on police evidence uses a custody record and a custody officer who does not belong to the investigation. Reviews are fixed by the hour."
+     }
+    ]
+   },
+   "mq": {
+    "text": "The first hours of custody decide whether rights are real. Discuss in the light of the ruling of November 2026.",
+    "gs": "GS2",
+    "marks": 10
+   }
   },
   {
    "id": "2611-long-custody-and-bail-under-the-uapa",
@@ -152,11 +985,155 @@
    "title": "OBC creamy layer: status, not salary alone",
    "text": "The Supreme Court reaffirmed its judgment of 11 March 2026 that creamy layer status cannot be decided only on parental salary income. Completed selections and seniority will not be disturbed.",
    "from": "Monthly compilation",
-   "src": [],
+   "src": [
+    {
+     "t": "SCC Online",
+     "u": "https://www.scconline.com/blog/post/2026/03/13/sc-creamy-layer-status-of-obc-candidates-parental-salary/"
+    },
+    {
+     "t": "LawBeat",
+     "u": "https://lawbeat.in/supreme-court-judgments/obc-reservation-supreme-court-clarifies-march-11-judgment-protects-concluded-selections-and-appointments-1654969"
+    }
+   ],
    "pre": [
-    "The creamy layer rule for OBCs came from Indra Sawhney (1992).",
-    "The income limit has been ₹8 lakh a year since 2017."
-   ]
+    "The creamy layer idea was accepted in Indra Sawhney (1992) with 27 per cent reservation for OBCs.",
+    "The rules are in an Office Memorandum of 8 September 1993.",
+    "The National Commission for Backward Classes got constitutional status under Article 338B by the 102nd Amendment (2018).",
+    "Agricultural income and salary are left out of the income and wealth test of 1993."
+   ],
+   "background": "Children of socially advanced OBC families do not get reservation. The rules of 1993 looked mainly at the post held by the parents. A letter of 2004 was later used to count the salary of parents in public companies and private firms, while the salary of government employees was not counted. On 11 March 2026 the Supreme Court held that salary alone cannot decide the matter. In November it said that completed selections would not be reopened.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Equal treatment",
+       "t": "Children of a clerk in a bank and a clerk in an office should not be judged by different tests."
+      },
+      {
+       "b": "Rule over letter",
+       "t": "An explanatory letter cannot change the policy that it explains."
+      },
+      {
+       "b": "True purpose",
+       "t": "Social position, and not one year's income, was the idea behind the test."
+      },
+      {
+       "b": "Relief to families",
+       "t": "Children of teachers and clerks outside government gain a fair chance."
+      },
+      {
+       "b": "Certainty",
+       "t": "Protection of old selections avoids years of new cases."
+      },
+      {
+       "b": "Better targeting",
+       "t": "The advanced group stays outside, so help can reach those behind."
+      },
+      {
+       "b": "Pressure to act",
+       "t": "The government must settle which posts are equal, a task pending for two decades."
+      },
+      {
+       "b": "Wider debate",
+       "t": "The case returns attention to groups that have received almost nothing."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Missing list",
+       "t": "Many public and private posts have no agreed equal in government."
+      },
+      {
+       "b": "Old limit",
+       "t": "The income line of ₹8 lakh has not changed since 2017, while prices and pay have risen."
+      },
+      {
+       "b": "Uneven benefit",
+       "t": "Data given to the Rohini Commission showed that about a quarter of OBC communities took about 97 per cent of central jobs and seats."
+      },
+      {
+       "b": "Hard cases",
+       "t": "Income from business, land and private work is difficult to check."
+      },
+      {
+       "b": "False papers",
+       "t": "A certificate can be arranged by hiding property."
+      },
+      {
+       "b": "Late relief",
+       "t": "Some candidates have lost years and cannot return to the career they had won."
+      },
+      {
+       "b": "Different States",
+       "t": "State lists and rules do not always match the central list."
+      },
+      {
+       "b": "Social pressure",
+       "t": "Any new line will leave somebody just outside it."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "One order",
+       "t": "Publish a full table of equal posts for companies, banks, universities and private work."
+      },
+      {
+       "b": "Regular review",
+       "t": "Change the income limit every three years with prices."
+      },
+      {
+       "b": "Use census data",
+       "t": "Caste data from the Census can guide a fair division into groups."
+      },
+      {
+       "b": "Check wealth",
+       "t": "Compare certificates with tax, land and company records."
+      },
+      {
+       "b": "Time-bound relief",
+       "t": "Give affected candidates a decision before the next selection."
+      },
+      {
+       "b": "Clear form",
+       "t": "Explain the test in one page with examples."
+      },
+      {
+       "b": "Role of the Commission",
+       "t": "The National Commission for Backward Classes should review the working each year."
+      },
+      {
+       "b": "Public data",
+       "t": "Release figures on which communities receive jobs and seats."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Rohini Commission, 2017-23",
+      "t": "It was asked to study division of the OBC quota. Its data showed that nearly a thousand communities had received no central job or seat."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "Brazil",
+      "t": "The law of 2012 reserves half of the seats in federal universities for students of public schools and then uses income and race inside that share."
+     }
+    ]
+   },
+   "mq": {
+    "text": "Should the creamy layer be decided by income, status or both? Examine with reference to recent rulings.",
+    "gs": "GS2",
+    "marks": 10
+   }
   },
   {
    "id": "2611-census-2027-first-digital-census",
@@ -494,9 +1471,14 @@
     "GS2"
    ],
    "title": "India and the United States after the midterms",
-   "text": "The Democrats won both the House and the Senate on 3 November. On 25 November the US Trade Representative proposed a tariff of up to 25% on India after a Section 301 probe into excess capacity, which could fall to 17% with a trade agreement. India denied any structural excess capacity.",
+   "text": "The Democrats won both the House and the Senate on 3 November. On 25 November the US Trade Representative proposed a tariff of up to 25% on India after a Section 301 probe into excess capacity. In mid-December the two countries announced the substantial conclusion of an interim trade deal. The government expects a rate of 17%, but the Section 301 cases are still open.",
    "from": "Monthly compilation",
-   "src": [],
+   "src": [
+    {
+     "t": "Business Standard, December 2026",
+     "u": "https://www.business-standard.com/economy/news/india-us-interim-trade-deal-what-happens-to-the-two-section-301-probes-126121500359_1.html"
+    }
+   ],
    "pre": [
     "Section 301 of the US Trade Act of 1974 deals with unfair trade practices.",
     "The US House of Representatives has 435 voting members with two-year terms."
@@ -512,11 +1494,151 @@
    "title": "India and Nepal re-imagine their partnership",
    "text": "Prime Minister Balendra Shah made his first bilateral visit abroad to India on 22 and 23 November. The joint vision covers the economy, energy, health, technology, agriculture and sports.",
    "from": "Monthly compilation",
-   "src": [],
+   "src": [
+    {
+     "t": "The Kathmandu Post, 24 November 2026",
+     "u": "https://kathmandupost.com/national/2026/11/24/seven-takeaways-from-prime-minister-balendra-shah-s-india-visit"
+    }
+   ],
    "pre": [
-    "The Treaty of Peace and Friendship was signed in 1950.",
-    "The Kali river forms part of the border near Lipulekh."
-   ]
+    "Nepal shares borders with Uttarakhand, Uttar Pradesh, Bihar, West Bengal and Sikkim.",
+    "The Arun is a tributary of the Kosi and rises in Tibet.",
+    "The Lipulekh pass joins Uttarakhand with Tibet.",
+    "The Kosi Agreement was signed in 1954 and the Gandak Agreement in 1959."
+   ],
+   "background": "Prime Minister Balendra Shah visited Delhi on 22 and 23 November 2026. He had come to office after the youth movement of 2025 and an election. India promised about ₹15,000 crore: ₹3,500 crore in grants and ₹11,500 crore as credit in rupees. Eight agreements were signed. The two sides said that they would work on boundary questions, but announced no solution.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "First visit",
+       "t": "A new leader chose India for his first bilateral journey, which gave both sides a fresh start."
+      },
+      {
+       "b": "Close economies",
+       "t": "India is Nepal's largest partner in trade and transit."
+      },
+      {
+       "b": "Power",
+       "t": "The foundation of the 669 MW Lower Arun project was laid, and Indian buyers give Nepal a market."
+      },
+      {
+       "b": "Relief",
+       "t": "Grants will help to rebuild after the floods of 2026."
+      },
+      {
+       "b": "Links",
+       "t": "New rail, road and pipeline projects can cut the cost of travel and fuel."
+      },
+      {
+       "b": "Open border",
+       "t": "Families, workers and pilgrims cross without a visa under an old arrangement."
+      },
+      {
+       "b": "Youth",
+       "t": "An offshore campus of an IIT and cooperation in technology speak to a young country."
+      },
+      {
+       "b": "Balance with China",
+       "t": "Work finished on time is a stronger answer than words."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Boundary",
+       "t": "Kalapani, Lipulekh and Limpiyadhura remain disputed since Nepal's map of 2020."
+      },
+      {
+       "b": "Vague document",
+       "t": "The vision has few binding duties and no dates for several projects."
+      },
+      {
+       "b": "Unread report",
+       "t": "The report of the Eminent Persons Group on old treaties has not been accepted or published."
+      },
+      {
+       "b": "Old delays",
+       "t": "The Pancheshwar project has waited since the Mahakali Treaty of 1996."
+      },
+      {
+       "b": "Loan and not gift",
+       "t": "The larger part of the package has to be repaid."
+      },
+      {
+       "b": "Gorkha soldiers",
+       "t": "Recruitment to the Indian Army has stopped since the Agnipath scheme of 2022."
+      },
+      {
+       "b": "National pride",
+       "t": "Suspicion of India helps some politicians in Nepal at election time."
+      },
+      {
+       "b": "Floods",
+       "t": "Rivers bring sand and water across the border, and each side blames the other."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Finish on time",
+       "t": "A joint team should publish progress every three months."
+      },
+      {
+       "b": "Quiet talks",
+       "t": "Discuss the boundary with maps and history and without speeches."
+      },
+      {
+       "b": "Read the report",
+       "t": "Receive the Eminent Persons report and discuss it openly."
+      },
+      {
+       "b": "Shared warning",
+       "t": "Send river data and flood alerts in real time."
+      },
+      {
+       "b": "Power trade",
+       "t": "Let Nepal sell power to Bangladesh through Indian lines as a normal practice."
+      },
+      {
+       "b": "Fair trade",
+       "t": "Help Nepal to export more, since its deficit with India is large."
+      },
+      {
+       "b": "Soldiers",
+       "t": "Find a respectful answer on Gorkha service and pensions."
+      },
+      {
+       "b": "People first",
+       "t": "Improve border posts, health links and scholarships."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Motihari-Amlekhgunj pipeline",
+      "t": "India completed South Asia's first cross-border oil pipeline in 2019, before the planned date. It lowered transport cost and built trust."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "Bhutan",
+      "t": "Indian finance and an assured buyer made hydropower one of Bhutan's main sources of income. Both sides gained, though Bhutan now also worries about debt."
+     }
+    ]
+   },
+   "mq": {
+    "text": "India and Nepal share an open border but not an open mind on old disputes. Discuss after the visit of November 2026.",
+    "gs": "GS2",
+    "marks": 10
+   }
   },
   {
    "id": "2611-manila-summits-asean-east-asia-summit-and-the-qu",
@@ -528,11 +1650,151 @@
    "title": "Manila summits: ASEAN, East Asia Summit and the Quad",
    "text": "The Prime Minister attended the 23rd ASEAN-India Summit and the 21st East Asia Summit in Manila, and then the Quad Leaders' Summit.",
    "from": "Monthly compilation",
-   "src": [],
+   "src": [
+    {
+     "t": "Open magazine",
+     "u": "https://openthemagazine.com/world/quad-summit-in-manila-india-us-japan-and-australia-push-back-against-economic-coercion"
+    }
+   ],
    "pre": [
-    "ASEAN was founded in 1967 by the Bangkok Declaration. Its secretariat is in Jakarta.",
-    "Timor-Leste became its 11th member in October 2025."
-   ]
+    "India became a sectoral partner of ASEAN in 1992 and a full dialogue partner in 1995.",
+    "The East Asia Summit began in 2005 and India was a founding participant.",
+    "ASEAN has 11 members after Timor-Leste joined in 2025.",
+    "The Permanent Court of Arbitration gave its award on the South China Sea in July 2016."
+   ],
+   "background": "On 16 and 17 November 2026 the Prime Minister attended the 23rd ASEAN-India Summit, the 21st East Asia Summit and a meeting of Quad leaders in Manila. ASEAN and India agreed on better preparation for disasters. The Quad met at the level of leaders for the first time since 2024 and opposed economic pressure and change by force.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Return to the table",
+       "t": "Presence at the highest level shows that Act East is still a priority."
+      },
+      {
+       "b": "Trade",
+       "t": "ASEAN is one of India's largest trading partners, with trade of about 122 billion dollars."
+      },
+      {
+       "b": "Sea routes",
+       "t": "Much of India's eastern trade passes near the Malacca Strait."
+      },
+      {
+       "b": "Disaster help",
+       "t": "Joint exercises can save lives in a region of storms and earthquakes."
+      },
+      {
+       "b": "Quad revived",
+       "t": "Four democracies met in spite of quarrels over tariffs."
+      },
+      {
+       "b": "Supply chains",
+       "t": "The group criticised sudden export limits, which matter for minerals and chips."
+      },
+      {
+       "b": "Cyber crime",
+       "t": "Scam centres in the region have trapped Indian workers and cheated Indian citizens."
+      },
+      {
+       "b": "Defence ties",
+       "t": "BrahMos missiles for the Philippines show a deeper level of trust."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Trade gap",
+       "t": "India buys far more from ASEAN than it sells."
+      },
+      {
+       "b": "Slow review",
+       "t": "Talks to change the goods agreement of 2009 have taken years."
+      },
+      {
+       "b": "Outside large pacts",
+       "t": "India is not in RCEP or the CPTPP and may lose place in supply chains."
+      },
+      {
+       "b": "Divided ASEAN",
+       "t": "Members differ on China and on the military rulers of Myanmar."
+      },
+      {
+       "b": "Sea dispute",
+       "t": "China does not accept the award of 2016, and a code of conduct is not complete."
+      },
+      {
+       "b": "Unsure America",
+       "t": "Decisions in Washington can change the weight of the Quad quickly."
+      },
+      {
+       "b": "Late roads",
+       "t": "The Trilateral Highway and Kaladan are behind schedule."
+      },
+      {
+       "b": "Many meetings",
+       "t": "Statements are frequent and money for projects is less visible."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Complete the review",
+       "t": "Agree on origin rules and better entry for Indian goods and services."
+      },
+      {
+       "b": "Build the links",
+       "t": "Fix dates and security for the road through Myanmar."
+      },
+      {
+       "b": "Coast guards",
+       "t": "Offer training, sea charts and radar to smaller States."
+      },
+      {
+       "b": "Digital payment",
+       "t": "Connect more ASEAN countries with UPI."
+      },
+      {
+       "b": "Rescue channel",
+       "t": "Set up one office with ASEAN police for victims of cyber slavery."
+      },
+      {
+       "b": "Quad for public goods",
+       "t": "Focus on health, cables, minerals and disaster relief."
+      },
+      {
+       "b": "Law of the sea",
+       "t": "Support a code of conduct based on UNCLOS that respects other users."
+      },
+      {
+       "b": "Students and travel",
+       "t": "Expand direct flights, scholarships and Buddhist circuits."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Operation Sagar Bandhu, 2025",
+      "t": "India sent ships, aircraft and rescue teams to Sri Lanka after Cyclone Ditwah in November 2025. Such help gives meaning to talk of partnership."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "ASEAN's AHA Centre",
+      "t": "The coordination centre in Jakarta, set up in 2011, joins members in disaster response. It shows how a shared office can work without a common army."
+     }
+    ]
+   },
+   "mq": {
+    "text": "India's presence in the Indo-Pacific will be judged by delivery and not by attendance. Discuss.",
+    "gs": "GS2",
+    "marks": 15
+   }
   },
   {
    "id": "2611-india-and-bangladesh-extradition-and-a-river-tre",
@@ -542,13 +1804,157 @@
     "GS2"
    ],
    "title": "India and Bangladesh: extradition and a river treaty",
-   "text": "Dhaka said it will seek the extradition of former Prime Minister Sheikh Hasina; India called extradition a legal matter. The Ganga Waters Treaty of 1996 expires in December 2026 and talks have stalled.",
+   "text": "The Ganga Water Treaty of 1996 ended on 12 December 2026 without a renewal or an interim arrangement. Dhaka also seeks the extradition of former Prime Minister Sheikh Hasina, and India says that the matter is being handled through legal channels.",
    "from": "Monthly compilation",
-   "src": [],
+   "src": [
+    {
+     "t": "The Statesman",
+     "u": "https://www.thestatesman.com/world/30-year-ganga-water-treaty-expires-india-bangladesh-yet-to-agree-on-new-deal-1503673676.html"
+    },
+    {
+     "t": "ANI, 22 December 2026",
+     "u": "https://www.aninews.in/news/world/asia/position-remains-same-mea-reiterates-stand-on-hasinas-extradition-request-urges-bangladesh-to-shun-violence20261222192321/"
+    }
+   ],
    "pre": [
-    "The Ganga Water Treaty of 1996 was signed for 30 years.",
-    "The Farakka Barrage in West Bengal sends water to the Hooghly."
-   ]
+    "Farakka Barrage began work in 1975 and sends water to the Bhagirathi-Hooghly.",
+    "India and Bangladesh share 54 rivers. The Joint Rivers Commission was set up in 1972.",
+    "The extradition treaty of 2013 has an exception for political offences, but not for murder.",
+    "The Teesta rises in Sikkim and joins the Jamuna in Bangladesh."
+   ],
+   "background": "The Ganga Water Treaty of 12 December 1996 ended after 30 years on 12 December 2026. By 21 December no renewal or interim arrangement had been announced. India says that talks continue through existing channels, and Dhaka wants a new committee. A second question is Sheikh Hasina, who has been in India since August 2024. A tribunal in Dhaka sentenced her to death in her absence in November 2025. India says that the request for her extradition is being handled through legal channels.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Water for millions",
+       "t": "The dry-season flow at Farakka matters for farms, fish and drinking water on both sides."
+      },
+      {
+       "b": "Longest border",
+       "t": "The two countries share about 4,096 km, so mistrust has a direct cost."
+      },
+      {
+       "b": "North-East",
+       "t": "Routes through Bangladesh can shorten the way to Tripura, Mizoram and Assam."
+      },
+      {
+       "b": "Security",
+       "t": "Cooperation against armed groups made the North-East safer in the past."
+      },
+      {
+       "b": "Trade",
+       "t": "Bangladesh is India's largest trading partner in South Asia."
+      },
+      {
+       "b": "Model treaty",
+       "t": "The agreement of 1996 survived changes of government in both countries."
+      },
+      {
+       "b": "Rule of law",
+       "t": "Extradition must follow law and not political pleasure."
+      },
+      {
+       "b": "Regional image",
+       "t": "A fair arrangement would help India in talks with China on its own upstream worries."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Legal gap",
+       "t": "Without a treaty there is no fixed formula for sharing the lean flow."
+      },
+      {
+       "b": "Less water",
+       "t": "Use upstream and change in climate have made the dry months harder."
+      },
+      {
+       "b": "Teesta",
+       "t": "The draft of 2011 has not been signed because West Bengal objects."
+      },
+      {
+       "b": "Hard choice",
+       "t": "Sending a former guest to a death sentence is difficult, and refusal hurts ties."
+      },
+      {
+       "b": "Public anger",
+       "t": "Politicians on both sides use the other country as an easy target."
+      },
+      {
+       "b": "New friends",
+       "t": "Dhaka is buying Chinese aircraft and has warmer ties with Pakistan."
+      },
+      {
+       "b": "Border deaths",
+       "t": "Firing and illegal crossings bring grief and suspicion."
+      },
+      {
+       "b": "Minority safety",
+       "t": "Attacks on minorities in Bangladesh cause strong feelings in India."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Interim formula",
+       "t": "Continue the old sharing for a few seasons while a new text is written."
+      },
+      {
+       "b": "Whole river",
+       "t": "Include Nepal, dry-season storage, silt and ecology in the talks."
+      },
+      {
+       "b": "Open data",
+       "t": "Publish the daily flow at Farakka and at the Hardinge Bridge."
+      },
+      {
+       "b": "Take the State along",
+       "t": "West Bengal should be part of the team from the start."
+      },
+      {
+       "b": "Separate the issues",
+       "t": "Do not make water depend on the case of one leader."
+      },
+      {
+       "b": "Legal process",
+       "t": "Decide on extradition through court and treaty, with attention to fair trial."
+      },
+      {
+       "b": "Meet all sides",
+       "t": "Keep contact with every party, students and business groups."
+      },
+      {
+       "b": "Safer border",
+       "t": "Joint patrols and non-lethal means should be the rule."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Land Boundary Agreement, 2015",
+      "t": "Parliament passed the 100th Amendment without opposition. Enclaves were exchanged, and people could choose their citizenship."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "Albufeira Convention",
+      "t": "Spain and Portugal agreed in 1998 on their shared rivers, with minimum flows and a joint commission. The arrangement continues through changes of government."
+     }
+    ]
+   },
+   "mq": {
+    "text": "Water should not wait for politics. Discuss the way ahead after the end of the Ganga treaty.",
+    "gs": "GS2",
+    "marks": 15
+   }
   },
   {
    "id": "2611-indian-ocean-rim-association-meets-in-new-delhi",
@@ -760,11 +2166,151 @@
    "title": "PLI schemes at six years",
    "text": "A NITI Aayog and IIM Ahmedabad study found investment of ₹2.40 lakh crore (76% of target) but only 8.49 lakh jobs (28% of target) up to March 2026. Incentives paid were 18.51% of the ₹1.91 lakh crore outlay.",
    "from": "Monthly compilation",
-   "src": [],
+   "src": [
+    {
+     "t": "Business Standard, 12 November 2026",
+     "u": "https://www.business-standard.com/industry/news/pli-schemes-boost-manufacturing-but-msme-gains-remain-largely-indirect-126111201644_1.html"
+    }
+   ],
    "pre": [
-    "The production-linked scheme pays an incentive on extra sales for a fixed period.",
-    "It began in 2020 with mobile phones, medicines and medical devices."
-   ]
+    "The incentive is usually a share of extra sales over a base year.",
+    "WTO rules forbid subsidies that depend on exports or on the use of local goods.",
+    "The scheme for advanced battery cells is one of the 14 schemes.",
+    "The Electronics Component Manufacturing Scheme was approved in 2025."
+   ],
+   "background": "The production-linked incentive pays firms for extra sales in chosen industries. Fourteen schemes were approved from March 2020 with ₹1.91 lakh crore. A study by NITI Aayog and IIM Ahmedabad, released on 12 November 2026, looked at results up to March 2026. Investment reached 76 per cent of the target, production 64 per cent and jobs only 28 per cent.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "New investment",
+       "t": "Firms put in about ₹2.40 lakh crore."
+      },
+      {
+       "b": "Large output",
+       "t": "Production under the schemes was about ₹22.66 lakh crore."
+      },
+      {
+       "b": "Mobile phones",
+       "t": "India moved from importing most phones to exporting them in large numbers."
+      },
+      {
+       "b": "Medicines",
+       "t": "Support for basic drug materials reduces dependence on one country."
+      },
+      {
+       "b": "Pay for results",
+       "t": "The government pays only after a firm invests and sells more."
+      },
+      {
+       "b": "Food jobs",
+       "t": "Food processing created about 3.29 lakh jobs, the highest number among the sectors."
+      },
+      {
+       "b": "Supply chains",
+       "t": "Global companies found a second base besides China."
+      },
+      {
+       "b": "Learning",
+       "t": "The study gives facts on what works before new money is spent."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Few jobs",
+       "t": "About 8.49 lakh jobs were reported against a goal of 30.18 lakh."
+      },
+      {
+       "b": "Slow payment",
+       "t": "Only 18.5 per cent of the money had been paid out."
+      },
+      {
+       "b": "Assembly",
+       "t": "Many parts are still imported, so the value added at home is limited."
+      },
+      {
+       "b": "Uneven success",
+       "t": "Electronics, telecom and medicines did well, while several others stayed behind."
+      },
+      {
+       "b": "Small firms",
+       "t": "Gains for small enterprises were mostly indirect."
+      },
+      {
+       "b": "Hard targets",
+       "t": "Some conditions were too high for the size of the market."
+      },
+      {
+       "b": "Cheap imports",
+       "t": "Excess capacity abroad pushes prices down in solar and steel."
+      },
+      {
+       "b": "Would it have happened anyway",
+       "t": "It is difficult to know which investment came only because of the incentive."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Jobs first",
+       "t": "Move new support to textiles, leather, toys and food."
+      },
+      {
+       "b": "Parts and materials",
+       "t": "Link incentives with components made in India."
+      },
+      {
+       "b": "Quick claims",
+       "t": "Use one portal and a fixed date for payment."
+      },
+      {
+       "b": "Help small firms",
+       "t": "Set lower limits and shared testing centres."
+      },
+      {
+       "b": "Drop weak schemes",
+       "t": "Close or change a scheme that does not work."
+      },
+      {
+       "b": "Skills",
+       "t": "Train workers near the factories before they open."
+      },
+      {
+       "b": "Basics",
+       "t": "Reduce the cost of power, land, transport and court cases."
+      },
+      {
+       "b": "Open data",
+       "t": "Publish firm-wise results in one common form each year."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Mobile phones",
+      "t": "Phased duties, the incentive and large orders brought assembly to Tamil Nadu, Karnataka and Uttar Pradesh. The next test is to make more of the parts here."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "South Korea",
+      "t": "In the 1960s and 1970s the State gave cheap credit but asked firms to meet export goals. Support could be withdrawn from those that failed."
+     }
+    ]
+   },
+   "mq": {
+    "text": "Incentives have brought factories but not enough jobs. Discuss with reference to the PLI schemes.",
+    "gs": "GS3",
+    "marks": 15
+   }
   },
   {
    "id": "2611-critical-minerals-building-material-security",
@@ -776,11 +2322,151 @@
    "title": "Critical minerals: building material security",
    "text": "China brought in export licences for some capital goods. India approved ₹2,814 crore to support processing of lithium and nickel, and prohibited exports of battery black mass on 11 November.",
    "from": "Monthly compilation",
-   "src": [],
+   "src": [
+    {
+     "t": "BigMint",
+     "u": "https://www.bigmint.co/insights/detail/india-prohibits-lithium-ion-battery-black-mass-exports-to-boost-domestic-recycling-807341"
+    }
+   ],
    "pre": [
-    "India named 30 critical minerals in 2023.",
-    "The National Critical Mineral Mission was approved in January 2025."
-   ]
+    "Khanij Bidesh India Limited was formed by NALCO, Hindustan Copper and MECL.",
+    "The Mines and Minerals Act was changed in 2023 so that the Centre can auction critical minerals.",
+    "Rare earths include the 15 lanthanides with scandium and yttrium. Monazite sand is an Indian source.",
+    "The lithium triangle covers parts of Argentina, Bolivia and Chile."
+   ],
+   "background": "Lithium, nickel, cobalt and rare earths are needed for batteries, magnets, chips and weapons. China leads in refining and has used export permits as pressure. On 4 November 2026 the Cabinet approved ₹2,814 crore to help plants that process lithium and nickel. On 10 November India prohibited the export of black mass, the powder from crushed batteries.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Clean energy",
+       "t": "Batteries and solar plants cannot grow without these minerals."
+      },
+      {
+       "b": "Defence",
+       "t": "Missiles, drones and aircraft use rare-earth magnets."
+      },
+      {
+       "b": "Bargaining power",
+       "t": "A country that can refine at home is harder to threaten."
+      },
+      {
+       "b": "Value from waste",
+       "t": "Old batteries contain lithium, nickel and cobalt that can be used again."
+      },
+      {
+       "b": "New industry",
+       "t": "Processing brings skilled work and new technology."
+      },
+      {
+       "b": "Partners",
+       "t": "The Quad and other groups are looking for sources outside China."
+      },
+      {
+       "b": "Mission",
+       "t": "The National Critical Mineral Mission covers search, mining, processing and recycling."
+      },
+      {
+       "b": "Lower risk",
+       "t": "Several sources protect car and electronics factories from sudden stops."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Refining gap",
+       "t": "Even countries with ore often depend on China for processing."
+      },
+      {
+       "b": "Import dependence",
+       "t": "India imports almost all of its lithium, cobalt and nickel."
+      },
+      {
+       "b": "Weak auctions",
+       "t": "The lithium block at Reasi did not attract enough bidders in 2024."
+      },
+      {
+       "b": "High cost",
+       "t": "Power, finance and small size make Indian processing expensive."
+      },
+      {
+       "b": "Pollution",
+       "t": "Acids, dust and radioactive waste can harm people and water."
+      },
+      {
+       "b": "Informal recycling",
+       "t": "Many batteries are broken by hand without protection."
+      },
+      {
+       "b": "Long wait",
+       "t": "A mine may need ten years or more from search to production."
+      },
+      {
+       "b": "Ban is not enough",
+       "t": "Stopping exports helps only if good recycling plants exist at home."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Search faster",
+       "t": "Give better geological data and fair returns to explorers."
+      },
+      {
+       "b": "Buy abroad",
+       "t": "Take shares in mines in Australia, Argentina, Chile and Africa."
+      },
+      {
+       "b": "Assured buyers",
+       "t": "Long contracts can make a new plant possible."
+      },
+      {
+       "b": "Keep a reserve",
+       "t": "Store a few months' supply of the most risky minerals."
+      },
+      {
+       "b": "Collect batteries",
+       "t": "Use deposits and producer duties to bring old batteries back."
+      },
+      {
+       "b": "Clean process",
+       "t": "Set strict rules for acid, water and waste from the first day."
+      },
+      {
+       "b": "Research",
+       "t": "Support sodium batteries and magnets with fewer rare earths."
+      },
+      {
+       "b": "Local consent",
+       "t": "Share income with villages and respect forest rights."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "KABIL in Argentina, 2024",
+      "t": "A public joint company signed for five lithium blocks in Catamarca province. It is India's first lithium exploration project abroad."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "Japan after 2010",
+      "t": "A stop in Chinese supplies led Japan to support an Australian producer, build stocks and use less rare earth. Its dependence fell, though it did not end."
+     }
+    ]
+   },
+   "mq": {
+    "text": "Mineral security depends more on processing than on mining. Discuss in the Indian context.",
+    "gs": "GS3",
+    "marks": 15
+   }
   },
   {
    "id": "2611-states-cash-transfers-squeeze-budgets",
@@ -793,11 +2479,151 @@
    "title": "States' cash transfers squeeze budgets",
    "text": "A PRS study of 128 schemes found that States will spend about ₹4 lakh crore on unconditional cash transfers in 2026-27, about 1% of GDP and more than double the level of 2022-23.",
    "from": "Monthly compilation",
-   "src": [],
+   "src": [
+    {
+     "t": "PRS, State of State Finances 2026-27",
+     "u": "https://prsindia.org/files/budget/budget_state_finance_report/2026/SOSF_2026-27.pdf"
+    }
+   ],
    "pre": [
-    "Article 293 deals with borrowing by States.",
-    "Revenue deficit is revenue spending minus revenue receipts."
-   ]
+    "Article 293 deals with borrowing by States. Consent of the Union is needed if a State owes it money.",
+    "S. Subramaniam Balaji (2013) held that election promises are not a corrupt practice under the law.",
+    "The FRBM framework suggests a fiscal deficit of 3 per cent for States.",
+    "JAM stands for Jan Dhan, Aadhaar and mobile."
+   ],
+   "background": "PRS Legislative Research studied 128 schemes that give money without conditions. States plan to spend about ₹4 lakh crore on them in 2026-27, about one per cent of GDP. The share was 0.6 per cent in 2022-23. Nearly 90 per cent goes to schemes for women and to social pensions. In seven States such transfers are more than half of all subsidy and transfer spending.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Women's choice",
+       "t": "Money in her own account gives a woman more say at home."
+      },
+      {
+       "b": "Unpaid work",
+       "t": "The payment gives some recognition to care work."
+      },
+      {
+       "b": "Old age",
+       "t": "Pensions protect people who have no savings or family support."
+      },
+      {
+       "b": "Less leakage",
+       "t": "Direct transfer avoids several middlemen."
+      },
+      {
+       "b": "Freedom",
+       "t": "A family can decide whether it needs food, medicine or school books."
+      },
+      {
+       "b": "Local demand",
+       "t": "Poor families spend soon and nearby, which helps small shops."
+      },
+      {
+       "b": "Help in crisis",
+       "t": "A ready list allows quick support after a flood or a loss of work."
+      },
+      {
+       "b": "Simple",
+       "t": "Cash costs less to deliver than goods."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Pressure on budgets",
+       "t": "Fixed payments grow each year and are hard to reduce."
+      },
+      {
+       "b": "Less for assets",
+       "t": "Roads, schools and hospitals may lose money."
+      },
+      {
+       "b": "Election time",
+       "t": "Amounts are often announced shortly before voting."
+      },
+      {
+       "b": "Services remain weak",
+       "t": "Cash cannot buy a good school where there is none."
+      },
+      {
+       "b": "Errors",
+       "t": "Some poor people are missed, and some better-off people receive money."
+      },
+      {
+       "b": "No review",
+       "t": "Few schemes have a clear goal or an end date."
+      },
+      {
+       "b": "Low own income",
+       "t": "States depend on borrowing and central funds and collect little property tax."
+      },
+      {
+       "b": "Lost value",
+       "t": "A fixed amount buys less each year when prices rise."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Honest budget",
+       "t": "Show the cost for five years before a scheme begins."
+      },
+      {
+       "b": "One register",
+       "t": "Use a single list to prevent double payment and missing families."
+      },
+      {
+       "b": "Review",
+       "t": "Test results every three years and publish them."
+      },
+      {
+       "b": "Join with services",
+       "t": "Link cash with childcare, health and skill training."
+      },
+      {
+       "b": "Better taxes",
+       "t": "Improve property tax and user charges for those who can pay."
+      },
+      {
+       "b": "Protect investment",
+       "t": "Set a minimum share for capital spending."
+      },
+      {
+       "b": "Clear promises",
+       "t": "Parties should explain how they will pay for a promise."
+      },
+      {
+       "b": "Right to appeal",
+       "t": "A person who is removed from the list should be heard within weeks."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Odisha, KALIA",
+      "t": "The scheme of 2018-19 gave support to small farmers and landless families. Checks later removed people who did not qualify. It shows both the use and the difficulty of targeting."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "Brazil, Bolsa Familia",
+      "t": "Payments are linked with school attendance and health visits and use a single national register. Studies found less poverty at a cost of a small share of GDP."
+     }
+    ]
+   },
+   "mq": {
+    "text": "Cash transfers can empower people or replace services. Examine with reference to State budgets.",
+    "gs": "GS3",
+    "marks": 15
+   }
   },
   {
    "id": "2611-poverty-and-targeting",
@@ -808,13 +2634,153 @@
     "GS3"
    ],
    "title": "Poverty and targeting",
-   "text": "A World Bank brief put extreme poverty at $3 a day at 2.6% in 2022-23, down from 27.1% in 2011-12. A study of the free food grain scheme found that 13.2% of beneficiary households should not have been included.",
+   "text": "A World Bank brief put extreme poverty at $3 a day at 2.6%, down from 27.1% in 2011-12. Reports date the latest figure to 2022-23 or 2023-24, and better measurement explains a part of the fall. A study of the free food grain scheme reported that 13.2% of beneficiary households did not qualify.",
    "from": "Monthly compilation",
-   "src": [],
+   "src": [
+    {
+     "t": "PIB factsheet",
+     "u": "https://www.pib.gov.in/FactsheetDetails.aspx?Id=151240&reg=3&lang=1"
+    }
+   ],
    "pre": [
-    "The World Bank raised its extreme poverty line to 3 dollars a day (2021 prices) in June 2025.",
-    "NITI Aayog's Multidimensional Poverty Index uses health, education and living standards."
-   ]
+    "The Tendulkar method gave 21.9 per cent for 2011-12. The Rangarajan group gave 29.5 per cent.",
+    "The Food Security Act of 2013 covers up to 75 per cent of rural and 50 per cent of urban people.",
+    "Antyodaya families receive 35 kg a month and priority persons 5 kg each.",
+    "The Gini coefficient is 0 for perfect equality and 1 for complete inequality."
+   ],
+   "background": "A World Bank brief says that extreme poverty in India fell from 27.1 per cent in 2011-12 to 2.6 per cent. The line is 3 dollars a day in 2021 prices adjusted for buying power. Reports differ on whether the latest figure belongs to 2022-23 or 2023-24, and the Bank itself says that better measurement explains a part of the fall. At the line of 4.20 dollars, 16.1 per cent were poor. A study for the food ministry reported that 13.2 per cent of families receiving free grain did not qualify.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Large fall",
+       "t": "Hundreds of millions of people now live above the lowest line."
+      },
+      {
+       "b": "Food security",
+       "t": "Free grain for about 80 crore people prevented hunger in hard years."
+      },
+      {
+       "b": "Better living",
+       "t": "Toilets, power, gas and bank accounts improved daily life."
+      },
+      {
+       "b": "Rural gain",
+       "t": "The gap in spending between village and city became smaller."
+      },
+      {
+       "b": "World goal",
+       "t": "Progress in India has a strong effect on global poverty figures."
+      },
+      {
+       "b": "Better data",
+       "t": "New consumption surveys ended a gap of more than ten years."
+      },
+      {
+       "b": "Savings",
+       "t": "Removing those who do not qualify can free grain and money for nutrition."
+      },
+      {
+       "b": "New question",
+       "t": "Policy can move from survival to good health, skills and work."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "No official line",
+       "t": "India has not adopted a new poverty line since the one used for 2011-12."
+      },
+      {
+       "b": "Survey changes",
+       "t": "New methods record more spending, so old and new figures are not fully comparable."
+      },
+      {
+       "b": "Near the line",
+       "t": "One illness or failed crop can push a family back."
+      },
+      {
+       "b": "Low wages",
+       "t": "Many workers have seen little rise in real pay."
+      },
+      {
+       "b": "Missing people",
+       "t": "The food law still uses the population of 2011, so many families are outside."
+      },
+      {
+       "b": "Two errors",
+       "t": "Reducing wrong inclusion can increase wrong exclusion of the poor."
+      },
+      {
+       "b": "Inequality",
+       "t": "Consumption surveys often miss the richest, so the gap may be larger."
+      },
+      {
+       "b": "Unequal States",
+       "t": "Poverty is concentrated in a few States and among some groups."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Set a line",
+       "t": "An expert body should fix a clear national measure and update it."
+      },
+      {
+       "b": "Use the new Census",
+       "t": "Revise food lists as soon as population figures are ready."
+      },
+      {
+       "b": "Hear before removal",
+       "t": "Visit the family and allow an appeal before stopping grain."
+      },
+      {
+       "b": "Better food",
+       "t": "Add pulses, oil and local millets to the ration."
+      },
+      {
+       "b": "Decent work",
+       "t": "Support industries that need many workers."
+      },
+      {
+       "b": "Health cover",
+       "t": "Reduce medical costs, which push families into debt."
+      },
+      {
+       "b": "Carry the ration",
+       "t": "Improve One Nation One Ration Card for migrants."
+      },
+      {
+       "b": "Extra help for the poorest",
+       "t": "Join an asset, training and cash for the last families."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Chhattisgarh, ration reform",
+      "t": "From 2004 the State gave shops to local bodies, moved grain to the door and used computers and public display. Leakage fell sharply."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "BRAC, Bangladesh",
+      "t": "Since 2002 the graduation programme has given very poor women an asset, training and a small allowance. Trials in several countries found lasting gains."
+     }
+    ]
+   },
+   "mq": {
+    "text": "Extreme poverty has fallen, but insecurity remains. Discuss.",
+    "gs": "GS3",
+    "marks": 15
+   }
   },
   {
    "id": "2611-record-exports-wide-deficit",
@@ -1185,11 +3151,155 @@
    "title": "Delhi's winter air and the clean air programme",
    "text": "Stage III curbs were invoked in Delhi-NCR. The pollution board set an emission limit of 50 mg per cubic metre for 17 highly polluting industries. Funding is in doubt after the 16th Finance Commission ended air-quality grants for million-plus cities.",
    "from": "Monthly compilation",
-   "src": [],
+   "src": [
+    {
+     "t": "The Wire, 19 December 2026",
+     "u": "https://thewire.in/environment/rs-20000-crore-clean-air-programme-overlooked-harmful-pollutants-report"
+    },
+    {
+     "t": "PRS, 16th Finance Commission",
+     "u": "https://prsindia.org/policy/report-summaries/report-of-the-16th-finance-commission-for-2026-31"
+    }
+   ],
    "pre": [
-    "The National Clean Air Programme began in 2019.",
-    "GRAP has four stages, from Poor to Severe Plus."
-   ]
+    "The Air Quality Index has six classes from Good to Severe.",
+    "The Commission for Air Quality Management became statutory in 2021.",
+    "The Air (Prevention and Control of Pollution) Act was passed in 1981.",
+    "A temperature inversion means that warm air lies above cold air and stops mixing."
+   ],
+   "background": "Each winter cold and still air holds smoke and dust close to the ground. The Graded Response Action Plan sets steps for four levels of bad air. In November 2026 Stage III was used in the National Capital Region. December brought both very poor days and an unusually clean day after wind. The first National Clean Air Programme has ended, no successor had been announced by 19 December, and the 16th Finance Commission did not continue special air grants for large cities.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Health",
+       "t": "Fine particles reach the lungs and blood and harm children and old people most."
+      },
+      {
+       "b": "Economic loss",
+       "t": "Illness, lost school days and stopped work cost families and firms."
+      },
+      {
+       "b": "One air",
+       "t": "A commission for the whole region recognises that smoke does not stop at a State border."
+      },
+      {
+       "b": "Known steps",
+       "t": "The plan tells offices in advance what to do at each level."
+      },
+      {
+       "b": "Cleaner engines",
+       "t": "BS-VI fuel and electric buses reduce smoke at the source."
+      },
+      {
+       "b": "Industry",
+       "t": "A limit of 50 mg per cubic metre was set for 17 highly polluting types of industry."
+      },
+      {
+       "b": "Public attention",
+       "t": "Daily figures allow citizens to ask questions."
+      },
+      {
+       "b": "Climate gain",
+       "t": "Many actions for clean air also reduce warming."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Late action",
+       "t": "Emergency steps begin when people are already breathing bad air."
+      },
+      {
+       "b": "Whole basin",
+       "t": "Towns and villages outside Delhi also have polluted air but fewer monitors."
+      },
+      {
+       "b": "Wrong focus",
+       "t": "The first programme measured mainly PM10, while PM2.5 is more dangerous."
+      },
+      {
+       "b": "Farm smoke",
+       "t": "Farmers have a short time between paddy and wheat and need cheap choices."
+      },
+      {
+       "b": "Money",
+       "t": "The future of city funds is uncertain, and some earlier money was not used."
+      },
+      {
+       "b": "Weak boards",
+       "t": "Pollution boards lack staff to visit factories and sites."
+      },
+      {
+       "b": "Unequal burden",
+       "t": "Workers lose wages when construction stops."
+      },
+      {
+       "b": "Many sources",
+       "t": "Vehicles, dust, waste fires, industry and cooking smoke need different answers."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Act all year",
+       "t": "Reduce smoke at the source and use emergency steps only as a last resort."
+      },
+      {
+       "b": "Regional law",
+       "t": "Give binding targets to all States that share the same air."
+      },
+      {
+       "b": "Measure PM2.5",
+       "t": "Link money with a fall in fine particles."
+      },
+      {
+       "b": "Transport",
+       "t": "Add buses, safe footpaths and last-mile links."
+      },
+      {
+       "b": "Straw",
+       "t": "Buy straw at a sure price and support other crops."
+      },
+      {
+       "b": "Clean cooking",
+       "t": "Help poor homes to use gas or electricity through the year."
+      },
+      {
+       "b": "Protect workers",
+       "t": "Pay a basic wage when work is stopped by order."
+      },
+      {
+       "b": "New programme",
+       "t": "Announce the next clean air plan with money and yearly goals."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Green fuel for buses, Delhi",
+      "t": "After orders in M.C. Mehta, buses and autos moved to compressed natural gas by about 2002. Air improved for some years, until growth in vehicles removed the gain."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "Beijing",
+      "t": "Between 2013 and 2017 the city and its neighbours cut coal use, moved factories and limited vehicles. PM2.5 fell by about 35 per cent."
+     }
+    ]
+   },
+   "mq": {
+    "text": "Delhi's air needs a regional and year-round plan. Discuss with reference to the end of the first clean air programme.",
+    "gs": "GS3",
+    "marks": 15
+   }
   },
   {
    "id": "2611-a-very-strong-el-nino",
@@ -1202,11 +3312,151 @@
    "title": "A very strong El Nino",
    "text": "The US weather agency said El Nino will stay strong to very strong through January to March 2027. India's southwest monsoon was 12.6% below the long period average.",
    "from": "Monthly compilation",
-   "src": [],
+   "src": [
+    {
+     "t": "NOAA, ENSO discussion",
+     "u": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
+    }
+   ],
    "pre": [
-    "El Niño is the warming of the central and eastern equatorial Pacific.",
-    "La Niña is its cool phase. The Southern Oscillation Index measures the pressure change."
-   ]
+    "El Niño weakens the trade winds and the Walker circulation.",
+    "The Niño 3.4 region lies in the central Pacific near the Equator.",
+    "A positive Indian Ocean Dipole means a warmer western Indian Ocean and can help the monsoon.",
+    "The Southern Oscillation compares pressure at Tahiti and Darwin."
+   ],
+   "background": "El Niño is a warming of the central and eastern Pacific near the Equator. In December 2026 the US weather agency said that a strong to very strong event was likely to last through January to March 2027. India's southwest monsoon of 2026 was about 12 per cent below normal, the largest shortfall since 2015. El Niño raises the risk of a weak monsoon but does not decide it alone.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Farming",
+       "t": "Nearly half of the sown area depends directly on rain."
+      },
+      {
+       "b": "Food prices",
+       "t": "Pulses, vegetables and oilseeds become costly after a poor monsoon."
+      },
+      {
+       "b": "Water",
+       "t": "Low reservoirs affect winter crops, cities and hydropower."
+      },
+      {
+       "b": "Health",
+       "t": "A hot spring can bring heat illness and more demand for power."
+      },
+      {
+       "b": "Early warning",
+       "t": "The event was visible months ahead, so plans could be made."
+      },
+      {
+       "b": "World effect",
+       "t": "Drought in one region and floods in another can disturb food trade."
+      },
+      {
+       "b": "Fisheries",
+       "t": "Warm water off Peru reduces nutrients and fish catch."
+      },
+      {
+       "b": "Climate record",
+       "t": "Strong El Niño years often add to global heat."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Not a rule",
+       "t": "In 1997 a very strong El Niño was followed by a normal Indian monsoon."
+      },
+      {
+       "b": "Other factors",
+       "t": "The Indian Ocean Dipole, snow and local winds also matter."
+      },
+      {
+       "b": "Uneven loss",
+       "t": "Some districts can be dry while others have floods."
+      },
+      {
+       "b": "Poor farmers",
+       "t": "Families without irrigation lose first and recover last."
+      },
+      {
+       "b": "Groundwater",
+       "t": "Farmers pump more in dry years and leave less for the next."
+      },
+      {
+       "b": "Slow insurance",
+       "t": "Claims often arrive after the farmer has borrowed again."
+      },
+      {
+       "b": "Animals",
+       "t": "Fodder and drinking water become short."
+      },
+      {
+       "b": "Warming link",
+       "t": "Scientists are still studying how climate change will alter El Niño."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "District plans",
+       "t": "Keep seed, fodder and crop choices ready before the season."
+      },
+      {
+       "b": "Food stocks",
+       "t": "Sell grain in the market early and allow imports of pulses in time."
+      },
+      {
+       "b": "Save soil water",
+       "t": "Use ponds, mulching and drip irrigation."
+      },
+      {
+       "b": "Heat plans",
+       "t": "Change work hours and open cool rooms in towns."
+      },
+      {
+       "b": "Better forecasts",
+       "t": "Improve ocean observation and give advice for each block."
+      },
+      {
+       "b": "Fast payment",
+       "t": "Use satellite data to settle insurance within weeks."
+      },
+      {
+       "b": "Suitable crops",
+       "t": "Promote millets and pulses in dry areas."
+      },
+      {
+       "b": "Protect wells",
+       "t": "Fix village limits for pumping in bad years."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Drought plans by CRIDA",
+      "t": "The institute at Hyderabad has helped to prepare contingency plans for about 650 districts. They advise which crop to sow when the rain is late."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "Peru",
+      "t": "A national commission studies El Niño and issues alerts. Ministries then prepare fishing limits, health teams and river work."
+     }
+    ]
+   },
+   "mq": {
+    "text": "El Niño is a warning and not a sentence. Discuss its effect on India and the need for preparation.",
+    "gs": "GS1",
+    "marks": 10
+   }
   },
   {
    "id": "2611-new-rules-for-solid-and-battery-waste",
@@ -1220,9 +3470,144 @@
    "from": "Monthly compilation",
    "src": [],
    "pre": [
-    "The Solid Waste Management Rules, 2026 ask for separation into four streams: wet, dry, sanitary and special care.",
-    "Extended Producer Responsibility makes the producer answer for used goods."
-   ]
+    "Special-care waste includes items such as paint, bulbs, mercury thermometers and medicines.",
+    "Extended Producer Responsibility is an idea based on the polluter pays principle.",
+    "Bio-CNG is purified biogas with a high share of methane.",
+    "The Central Pollution Control Board was formed under the Water Act of 1974."
+   ],
+   "background": "The Solid Waste Management Rules, 2026 came into force on 1 April 2026. Homes must keep wet, dry, sanitary and special-care waste apart. The rules cover villages as well as cities and place more duty on large producers of waste. Separate rules of 2022 deal with electronics and batteries. Cities and towns generated about 1.7 lakh tonnes a day in 2021-22, according to the Central Pollution Control Board.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Cleaner towns",
+       "t": "Separate waste can be composted, recycled or treated safely."
+      },
+      {
+       "b": "Less methane",
+       "t": "Food waste in dumps produces a strong greenhouse gas."
+      },
+      {
+       "b": "Raw material",
+       "t": "Metals and plastic can return to industry."
+      },
+      {
+       "b": "Villages included",
+       "t": "Rural areas now have plastic, sanitary and medical waste too."
+      },
+      {
+       "b": "Large producers",
+       "t": "Hotels, colonies and institutions must take care of their own waste."
+      },
+      {
+       "b": "Producer duty",
+       "t": "Companies pay for goods after use, so they have a reason to design better."
+      },
+      {
+       "b": "Jobs",
+       "t": "Collection and repair can give safe work to many people."
+      },
+      {
+       "b": "Health",
+       "t": "Fewer fires and mosquitoes mean less illness nearby."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Mixed waste",
+       "t": "Families lose interest when a truck mixes what they have separated."
+      },
+      {
+       "b": "Old dumps",
+       "t": "Large hills of waste still burn and leak in many cities."
+      },
+      {
+       "b": "Weak money",
+       "t": "Small towns cannot pay for plants, vehicles and staff."
+      },
+      {
+       "b": "Informal workers",
+       "t": "Waste pickers may lose income when a company takes over."
+      },
+      {
+       "b": "Danger of e-waste",
+       "t": "Wires and boards are often burnt or put in acid."
+      },
+      {
+       "b": "False certificates",
+       "t": "Recycling can be shown on paper without real work."
+      },
+      {
+       "b": "Sanitary waste",
+       "t": "Homes and collectors lack safe bags and bins."
+      },
+      {
+       "b": "Solar panels",
+       "t": "Old panels will soon become a large new stream."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Start at home",
+       "t": "Give simple bins and explain the four types in local language."
+      },
+      {
+       "b": "Separate transport",
+       "t": "Use vehicles with sections, and collect each type on a fixed day."
+      },
+      {
+       "b": "Include pickers",
+       "t": "Give identity cards, safety gear and contracts to their groups."
+      },
+      {
+       "b": "Fair fee",
+       "t": "Charge large producers more and protect the poor."
+      },
+      {
+       "b": "Use compost",
+       "t": "Test its quality and help farmers to buy it."
+      },
+      {
+       "b": "Trace goods",
+       "t": "Follow batteries and electronics from sale to recycling."
+      },
+      {
+       "b": "Right to repair",
+       "t": "Make parts and manuals available so that goods last longer."
+      },
+      {
+       "b": "Public score",
+       "t": "Show each ward its rate of separation every month."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Indore",
+      "t": "Daily door-to-door collection of separate waste, steady public contact and a large bio-gas plant kept the city at the top of the cleanliness ranking for many years."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "South Korea",
+      "t": "Homes pay by the volume or weight of waste, and food waste is collected apart. Almost all food waste is now recycled into feed, compost or energy."
+     }
+    ]
+   },
+   "mq": {
+    "text": "Separation at source decides the success of all later steps in waste management. Discuss the rules of 2026.",
+    "gs": "GS3",
+    "marks": 10
+   }
   },
   {
    "id": "2611-the-siang-project-and-its-critics",
@@ -1233,13 +3618,153 @@
     "GS3"
    ],
    "title": "The Siang project and its critics",
-   "text": "The 11,200 MW project in Arunachal Pradesh faced resistance from the Adi community at Geku, where the survey was done under police protection.",
+   "text": "The 11,200 MW project in Arunachal Pradesh faces resistance from the Adi community. In December the Centre said that the present work is a pre-feasibility study and not a decision to build a dam.",
    "from": "Monthly compilation",
-   "src": [],
+   "src": [
+    {
+     "t": "ThePrint",
+     "u": "https://theprint.in/india/arunachal-siang-project-sparks-protests-political-confrontations-in-2026-centre-defends-dam/3133284"
+    }
+   ],
    "pre": [
-    "The Yarlung Tsangpo is called Siang in Arunachal Pradesh and Brahmaputra in Assam.",
-    "It joins the Dibang and Lohit before it is called Brahmaputra."
-   ]
+    "The river is called Yarlung Tsangpo in Tibet and Siang in Arunachal Pradesh.",
+    "The Adi live mainly in the Siang valley. Solung is one of their main festivals.",
+    "The Dam Safety Act was passed in 2021.",
+    "India and China have no water-sharing treaty for the Brahmaputra. They had only memoranda on flood-season data."
+   ],
+   "background": "The proposed project in Arunachal Pradesh would have 11,200 MW and a very large reservoir. The government says that the present work is only a pre-feasibility study and not a decision to build. A team from several ministries met villagers from 17 to 21 December 2026. Many Adi people fear the loss of land and culture, and further protests were announced. China is building a very large project on the same river upstream.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Water safety",
+       "t": "A reservoir could store sudden water from upstream and release it in the dry season."
+      },
+      {
+       "b": "Clean power",
+       "t": "The State has the largest hydropower potential in India."
+      },
+      {
+       "b": "Flood control",
+       "t": "Storage may reduce peak floods in Assam."
+      },
+      {
+       "b": "Border presence",
+       "t": "Roads and services would strengthen a remote border region."
+      },
+      {
+       "b": "Income",
+       "t": "The State would receive free power and taxes."
+      },
+      {
+       "b": "Support for the grid",
+       "t": "Hydropower can balance solar and wind."
+      },
+      {
+       "b": "Data",
+       "t": "A study can give facts that are missing in the present debate."
+      },
+      {
+       "b": "Bargaining",
+       "t": "A clear Indian plan may help in talks with China."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Lost villages",
+       "t": "Adi surveys estimate that at least 27 villages would be under water."
+      },
+      {
+       "b": "Consent",
+       "t": "Land belongs to clans and villages by custom. A study under police guard damages trust."
+      },
+      {
+       "b": "Earthquakes",
+       "t": "The region had an earthquake of about magnitude 8.6 in 1950."
+      },
+      {
+       "b": "Rare nature",
+       "t": "The Eastern Himalaya is a world hotspot of species."
+      },
+      {
+       "b": "Silt and slides",
+       "t": "Landslides and glacial floods can fill or break a dam."
+      },
+      {
+       "b": "Below the dam",
+       "t": "Fish, fields and islands in Assam depend on natural floods."
+      },
+      {
+       "b": "High cost",
+       "t": "Large dams in the Himalaya often take longer and cost more than planned."
+      },
+      {
+       "b": "Uncertain use",
+       "t": "It is not proved that one dam could safely absorb a sudden wave from upstream."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Ask first",
+       "t": "No survey should take place without a free and informed decision of the village."
+      },
+      {
+       "b": "No force",
+       "t": "Withdraw armed guards from meetings and use the local language."
+      },
+      {
+       "b": "Whole basin study",
+       "t": "Look at all dams together and publish the full report."
+      },
+      {
+       "b": "Compare choices",
+       "t": "Study smaller projects, flood warning and wetlands beside the large dam."
+      },
+      {
+       "b": "Independent experts",
+       "t": "Include earthquake, river and social scientists chosen with local agreement."
+      },
+      {
+       "b": "Share gains",
+       "t": "Offer land for land, a share of income and long-term jobs if people agree."
+      },
+      {
+       "b": "Talk with China",
+       "t": "Ask for data through the year and notice of sudden release."
+      },
+      {
+       "b": "Early warning",
+       "t": "Build sensors and sirens now, whether or not a dam is built."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Teesta-III, Sikkim, 2023",
+      "t": "A flood from South Lhonak lake destroyed the dam at Chungthang in October 2023. It showed how quickly a Himalayan project can be lost."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "Norway",
+      "t": "Local communities receive licence fees, taxes and a part of the power from hydro projects. People accept a plant more easily when gains stay near it."
+     }
+    ]
+   },
+   "mq": {
+    "text": "Can a dam for national security be built without local consent? Examine the case of the Siang.",
+    "gs": "GS3",
+    "marks": 15
+   }
   },
   {
    "id": "2611-great-nicobar-port-in-a-biodiversity-hotspot",

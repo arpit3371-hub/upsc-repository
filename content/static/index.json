@@ -2584,5 +2584,45 @@
    "Social reforms"
   ],
   "qa": 2
+ },
+ {
+  "id": "soc-village-agrarian",
+  "opt": "sociology",
+  "topic": "s2l8",
+  "topics": [
+   "s2l8",
+   "s2l9",
+   "s2l10"
+  ],
+  "gs": "Paper II",
+  "subject": "Social structure in India",
+  "title": "Rural and agrarian social structure",
+  "summary": "What the Indian village is and is not, who holds the land and who works on it, and what land reform changed.",
+  "concepts": [
+   "The idea of the Indian village and village studies",
+   "Agrarian social structure and the evolution of land tenure",
+   "Land reforms and their social effects"
+  ],
+  "qa": 2
+ },
+ {
+  "id": "soc-caste-system",
+  "opt": "sociology",
+  "topic": "s2l11",
+  "topics": [
+   "s2l11",
+   "s2l12",
+   "s2l13"
+  ],
+  "gs": "Paper II",
+  "subject": "Social structure in India",
+  "title": "The caste system",
+  "summary": "How Ghurye, Srinivas, Dumont and Béteille understood caste, what its features are today, and what untouchability is and does.",
+  "concepts": [
+   "Perspectives on caste: Ghurye, Srinivas, Dumont and Béteille",
+   "Features of the caste system and how they change",
+   "Untouchability: forms and perspectives"
+  ],
+  "qa": 2
  }
 ]

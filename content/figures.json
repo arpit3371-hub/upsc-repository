@@ -232,6 +232,26 @@
       "t": "Public and Policy, guide to the scheme",
       "u": "https://publicandpolicy.com/schemes/pradhan-mantri-garib-kalyan-anna-yojana-pmgkay/"
      }
+    },
+    {
+     "l": "Average farm holding",
+     "v": "0.96 hectares",
+     "d": "Agriculture Census 2021-22",
+     "n": "It was 1.08 hectares in 2015-16 and is below one hectare for the first time. About 88.4% of holdings are smaller than two hectares.",
+     "s": {
+      "t": "Rural Voice on the 11th Agriculture Census",
+      "u": "https://eng.ruralvoice.in/national/total-cultivated-area-increases-2.64-percent-to-161.99-million-hectares-average-holding-declines-to-0.96-hectares.html"
+     }
+    },
+    {
+     "l": "Farm holdings in the names of women",
+     "v": "19.5%",
+     "d": "Agriculture Census 2021-22",
+     "n": "The share was 13.96% in 2015-16. It counts holdings and not area.",
+     "s": {
+      "t": "Rural Voice on the 11th Agriculture Census",
+      "u": "https://eng.ruralvoice.in/national/total-cultivated-area-increases-2.64-percent-to-161.99-million-hectares-average-holding-declines-to-0.96-hectares.html"
+     }
     }
    ]
   },

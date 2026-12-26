@@ -315,7 +315,7 @@
    "u": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-26",
  "concepts": [
   {
    "h": "The nature of Indian federalism",
@@ -471,6 +471,95 @@
     {
      "b": "Example",
      "t": "The withdrawal of the farm laws in 2021 showed the cost of weak consultation."
+    }
+   ]
+  },
+  {
+   "q": "(a) In what situations may Parliament make laws on the subjects of the State List? (b) How do the courts settle conflicts between Union and State laws?",
+   "marks": 10,
+   "words": 150,
+   "intro": "The Seventh Schedule gives public order, police, health and agriculture to the States. The Constitution still opens the State List to Parliament in five defined situations, and leaves overlaps to be settled by the courts.",
+   "parts": [
+    {
+     "h": "(a) When Parliament may enter",
+     "points": [
+      {
+       "b": "Resolution of the Rajya Sabha",
+       "t": "Under Article 249 the Rajya Sabha may resolve, by two thirds of the members present and voting, that a law on a State subject is necessary in the national interest."
+      },
+      {
+       "b": "National emergency",
+       "t": "Article 250 lets Parliament legislate on any State subject while a proclamation of emergency is in operation."
+      },
+      {
+       "b": "Request of States",
+       "t": "Under Article 252 two or more States may ask for a common law. It binds only them and the States that adopt it later, as with the Wildlife Act of 1972."
+      },
+      {
+       "b": "Treaties",
+       "t": "Article 253 allows a law on any subject to carry out a treaty or international decision. The Environment (Protection) Act rests on it."
+      },
+      {
+       "b": "President's rule",
+       "t": "When President's rule is in force in a State, the powers of its legislature are exercisable by or under the authority of Parliament."
+      },
+      {
+       "b": "Lists can be changed",
+       "t": "The 42nd Amendment of 1976 moved five subjects, including education and forests, to the Concurrent List. This was a lasting shift and needed the amending procedure."
+      },
+      {
+       "b": "Assessment",
+       "t": "The entry points protect national needs, but the States fear overuse. Consultation in the Inter-State Council would make their use more acceptable."
+      }
+     ]
+    },
+    {
+     "h": "(b) How conflicts are settled",
+     "points": [
+      {
+       "b": "Arbiter",
+       "t": "The Supreme Court decides disputes between the Union and the States under Article 131, so neither side is judge in its own cause."
+      },
+      {
+       "b": "Pith and substance",
+       "t": "The court asks what a law is really about. If its substance falls within the competence of the legislature, an incidental touch on another list does not matter."
+      },
+      {
+       "b": "Colourable legislation",
+       "t": "A legislature cannot do indirectly what it may not do directly. The court looks behind the form of the law to its true object."
+      },
+      {
+       "b": "Territorial link",
+       "t": "A State may legislate only for its own territory, unless there is a sufficient connection between the State and the object of the law."
+      },
+      {
+       "b": "Repugnancy",
+       "t": "If Union and State laws on a concurrent subject contradict each other, the Union law prevails under Article 254."
+      },
+      {
+       "b": "President's assent",
+       "t": "A State law reserved for the President that has received assent prevails in that State, until Parliament makes a new law on the matter."
+      },
+      {
+       "b": "Residuary field",
+       "t": "What is found in no list belongs to Parliament under Article 248, which settles claims over new subjects."
+      }
+     ]
+    }
+   ],
+   "close": "The scheme leans towards the Union, yet each exception has a condition attached to it. Federal trust grows when Parliament uses these powers rarely and after consultation.",
+   "plus": [
+    {
+     "b": "K.C. Wheare",
+     "t": "He called the Indian system quasi-federal, a unitary State with subsidiary federal features."
+    },
+    {
+     "b": "Granville Austin",
+     "t": "He saw a new kind of federation made for Indian needs and used the expression cooperative federalism."
+    },
+    {
+     "b": "Administrative duty",
+     "t": "Articles 256 and 257 require the States to comply with Union laws, and the Union may give directions."
     }
    ]
   }

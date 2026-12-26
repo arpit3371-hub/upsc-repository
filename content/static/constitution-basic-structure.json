@@ -278,7 +278,7 @@
    "u": ""
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-26",
  "concepts": [
   {
    "h": "Amendment of the Constitution: Article 368",
@@ -419,6 +419,95 @@
     {
      "b": "Scholar",
      "t": "Dietrich Conrad's ideas on implied limits influenced the argument in Indian courts."
+    }
+   ]
+  },
+  {
+   "q": "(a) Explain how the procedure of Article 368 grades the difficulty of amending the Constitution. (b) How have constitutional amendments mirrored the political history of India?",
+   "marks": 10,
+   "words": 150,
+   "intro": "A constitution must be able to change, yet not at the will of a passing majority. Article 368 and the provisions outside it answer this with a graded procedure, and the 107 amendments made by December 2026 show how it has worked.",
+   "parts": [
+    {
+     "h": "(a) A graded procedure",
+     "points": [
+      {
+       "b": "Simple majority",
+       "t": "Changes such as forming States, creating or abolishing Legislative Councils and citizenship rules need only an ordinary majority. The text does not treat them as amendments under Article 368."
+      },
+      {
+       "b": "Special majority",
+       "t": "Most provisions, including Fundamental Rights and Directive Principles, need more than half of the total membership of each house and two thirds of the members present and voting."
+      },
+      {
+       "b": "Consent of States",
+       "t": "Provisions that carry the federal balance, such as the lists of the Seventh Schedule and the election of the President, also need ratification by at least half of the State legislatures."
+      },
+      {
+       "b": "No joint sitting",
+       "t": "Each house must pass the Bill separately. If they disagree, the Bill fails, so a government without strength in the Rajya Sabha has to persuade others."
+      },
+      {
+       "b": "Bound assent",
+       "t": "Since the 24th Amendment of 1971 the President must give assent and can neither refuse nor return the Bill. The decision rests with elected legislators."
+      },
+      {
+       "b": "Silences in the text",
+       "t": "No time limit is laid down for ratification by the States, and the text does not say whether a State may withdraw its consent."
+      },
+      {
+       "b": "Limit by the Court",
+       "t": "Kesavananda (1973) allows every part to be amended but not the basic structure to be altered, and Minerva Mills (1980) treated the limited power itself as a basic feature."
+      }
+     ]
+    },
+    {
+     "h": "(b) A mirror of political history",
+     "points": [
+      {
+       "b": "Social reform",
+       "t": "The First Amendment of 1951 protected land reform and reservation, widened the restrictions on speech and created the Ninth Schedule."
+      },
+      {
+       "b": "Language and region",
+       "t": "The Seventh Amendment of 1956 carried out the reorganisation of States, and later amendments brought in Goa, Pondicherry and Sikkim."
+      },
+      {
+       "b": "Conflict with the courts",
+       "t": "After Golaknath (1967) Parliament passed the 24th and 25th Amendments to regain its power over Fundamental Rights."
+      },
+      {
+       "b": "Emergency",
+       "t": "The 42nd Amendment of 1976 changed more than fifty provisions, restricted judicial review and lengthened the life of the Lok Sabha to six years."
+      },
+      {
+       "b": "Restoration",
+       "t": "The 43rd and 44th Amendments of 1977 and 1978 undid most of this and made it harder to declare an emergency."
+      },
+      {
+       "b": "Clean politics",
+       "t": "The 52nd Amendment of 1985 acted against defection, and the 91st limited the size of ministries."
+      },
+      {
+       "b": "Deeper democracy",
+       "t": "The 61st Amendment lowered the voting age, the 73rd and 74th of 1992 built local self-government, and the 86th made education a right."
+      }
+     ]
+    }
+   ],
+   "close": "The number of amendments alone does not show weakness, because the document regulates many details. The graded procedure and the basic structure doctrine together have let the Constitution change without losing its identity.",
+   "plus": [
+    {
+     "b": "Comparison: United States",
+     "t": "Three quarters of the States must ratify, and there have been only twenty-seven amendments in more than two centuries."
+    },
+    {
+     "b": "Comparison: Australia",
+     "t": "The people decide in a referendum, and most proposals have failed."
+    },
+    {
+     "b": "Nehru in the Assembly",
+     "t": "He warned that a rigid and permanent constitution would stop the growth of a living people."
     }
    ]
   }

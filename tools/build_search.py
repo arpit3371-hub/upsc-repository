@@ -72,3 +72,6 @@ for r, c in zip(R, C):
     out.append(r[:6] + [' '.join(k)])
 json.dump(dict(built=days[0], recs=out), open(B + 'search.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 print(N, 'entries', os.path.getsize(B + 'search.json') // 1024, 'KB')
+# What "Check my copy" knows is built from the same content
+import runpy
+runpy.run_path(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'build_facts.py'), run_name='__main__')

@@ -360,7 +360,6 @@ value additions ¦ मूल्य संवर्धन
 # Check my copy
 Check my copy ¦ मेरी कॉपी जाँचें
 Write it yourself and get it marked ¦ स्वयं लिखें और जँचवाएँ
-Upload the photos or PDF of your answer, or type it. The marking follows the last words of the question, covers each part of its demand and shows remarks on your own copy, as an examiner would write them. ¦ अपने उत्तर की फ़ोटो या PDF अपलोड करें, या उसे टाइप करें। जाँच प्रश्न के निर्देश-शब्दों के अनुसार होती है, माँग के हर भाग को देखती है और परीक्षक की तरह आपकी कॉपी पर ही टिप्पणियाँ दिखाती है।
 The question ¦ प्रश्न
 Write the question exactly as it was asked ¦ प्रश्न ठीक वैसा ही लिखें जैसा पूछा गया है
 Or choose one from Mimansa ¦ या Mimansa से कोई प्रश्न चुनें
@@ -385,33 +384,19 @@ Or type your answer ¦ या अपना उत्तर टाइप कर�
 Remove ¦ हटाएँ
 The check ¦ जाँच
 Mark my copy ¦ मेरी कॉपी जाँचें
-Instant check only ¦ केवल त्वरित जाँच
 Stop ¦ रोकें
-Your copy goes to Claude under your own Claude account, which asks for your permission first. This website does not keep it. ¦ आपकी कॉपी आपके अपने Claude खाते से Claude को जाती है, जो पहले आपकी अनुमति माँगता है। यह वेबसाइट उसे नहीं रखती।
-Instant check of the typed answer ¦ टाइप किए उत्तर की त्वरित जाँच
-Open full marking of photos ¦ फ़ोटो की पूरी जाँच खोलें
-The full marking reads handwriting and writes remarks. It works in the copy of Mimansa on Claude, where you sign in with your Claude account and choose “Check my copy” in the menu. This page alone can check only a typed answer, on your own device. ¦ पूरी जाँच हस्तलेख पढ़कर टिप्पणियाँ लिखती है। वह Claude पर मौजूद Mimansa की प्रति में चलती है, जहाँ अपने Claude खाते से साइन इन करके मेनू में “मेरी कॉपी जाँचें” चुनें। यह पृष्ठ केवल टाइप किए उत्तर को आपके अपने उपकरण पर जाँच सकता है।
 Reading the pages. ¦ पृष्ठ पढ़े जा रहे हैं।
 One or more files could not be opened. Use clear JPG or PNG photos, or a PDF without a password. ¦ एक या अधिक फ़ाइलें नहीं खुलीं। स्पष्ट JPG या PNG फ़ोटो, या बिना पासवर्ड की PDF दें।
 Write or choose the question first. ¦ पहले प्रश्न लिखें या चुनें।
 Add photos of your answer, or type at least 20 words. ¦ अपने उत्तर की फ़ोटो जोड़ें, या कम से कम 20 शब्द टाइप करें।
-This view cannot send photos. Please type the answer. ¦ यहाँ से फ़ोटो नहीं भेजी जा सकती। कृपया उत्तर टाइप करें।
-The examiner is reading your copy. This can take one to three minutes. ¦ परीक्षक आपकी कॉपी पढ़ रहा है। इसमें एक से तीन मिनट लग सकते हैं।
 Stopped. ¦ रोक दिया गया।
-Claude was not allowed for this page. Allow it and press the button again, or use the instant check. ¦ इस पृष्ठ के लिए Claude की अनुमति नहीं मिली। अनुमति देकर फिर बटन दबाएँ, या त्वरित जाँच करें।
-Your Claude account has reached its limit for now. Please try again later. ¦ आपके Claude खाते की सीमा अभी पूरी हो गई है। कुछ देर बाद फिर प्रयास करें।
-Please sign in to Claude again. ¦ कृपया Claude में फिर साइन इन करें।
 A photo could not be used. Take it again in good light. ¦ एक फ़ोटो काम नहीं आई। अच्छी रोशनी में फिर लें।
-The marking came back incomplete. Please press the button again. ¦ जाँच अधूरी आई। कृपया फिर बटन दबाएँ।
-The marking did not finish. Check your connection and try again. ¦ जाँच पूरी नहीं हुई। इंटरनेट जाँचकर फिर प्रयास करें।
 This page did not load. Check your connection and open it again. ¦ यह पृष्ठ नहीं खुला। इंटरनेट जाँचकर फिर खोलें।
 Outstanding ¦ उत्कृष्ट
 Very good ¦ बहुत अच्छा
 Good ¦ अच्छा
 Average, can improve ¦ औसत, सुधार संभव
 Needs more work ¦ अधिक मेहनत चाहिए
-Reading the copy: ¦ कॉपी का पठन:
-Some words could not be read. A clearer photo gives a fairer marking. ¦ कुछ शब्द नहीं पढ़े जा सके। स्पष्ट फ़ोटो से जाँच अधिक सही होती है।
 Marks by segment ¦ खंडवार अंक
 Demand of the question ¦ प्रश्न की माँग
 Content and coverage ¦ विषयवस्तु और व्यापकता
@@ -442,42 +427,13 @@ Add here ¦ यहाँ जोड़ें
 Language ¦ भाषा
 Points you could add ¦ जो बिंदु जोड़े जा सकते हैं
 Value addition for this answer ¦ इस उत्तर के लिए मूल्य संवर्धन
-In the model answer on Mimansa ¦ Mimansa के आदर्श उत्तर में है
-Check this in a standard source before you use it ¦ प्रयोग से पहले मानक स्रोत में जाँच लें
-A stronger beginning and end ¦ अधिक प्रभावी आरंभ और अंत
-Correct solution in short ¦ संक्षेप में सही हल
 For your next answer ¦ अगले उत्तर के लिए
 What was read from your handwriting ¦ आपके हस्तलेख से क्या पढ़ा गया
 Copy the marking ¦ जाँच कॉपी करें
 Check another answer ¦ दूसरा उत्तर जाँचें
-This marking is written by Claude, an AI, and can be wrong. The UPSC does not publish its marking scheme, so the segments and marks are a guide by Mimansa and not an official score. Show important answers to a teacher as well. ¦ यह जाँच Claude नामक AI लिखता है और इसमें गलती हो सकती है। UPSC अपनी अंक-योजना प्रकाशित नहीं करता, इसलिए खंड और अंक Mimansa का मार्गदर्शन हैं, आधिकारिक अंक नहीं। महत्त्वपूर्ण उत्तर किसी शिक्षक को भी दिखाएँ।
-Instant check ¦ त्वरित जाँच
-This counts what can be counted. It does not judge whether the content is right and gives no marks. ¦ यह केवल गिनी जा सकने वाली बातें गिनता है। विषयवस्तु सही है या नहीं, यह नहीं बताता और अंक नहीं देता।
-Paragraphs or points: ¦ अनुच्छेद या बिंदु:
-Short enough ¦ उचित लंबाई
-Your first block is long. Two or three sentences are enough. ¦ आपका पहला भाग लंबा है। दो-तीन वाक्य पर्याप्त हैं।
-A closing paragraph was found ¦ समापन अनुच्छेद मिला
-No clear conclusion was found. Add two sentences that answer the question. ¦ स्पष्ट निष्कर्ष नहीं मिला। प्रश्न का उत्तर देने वाले दो वाक्य जोड़ें।
-Articles, sections and Acts: ¦ अनुच्छेद, धाराएँ और अधिनियम:
-Cases and judgments: ¦ वाद और निर्णय:
-Committees and reports: ¦ समितियाँ और रिपोर्ट:
-Data: ¦ आँकड़े:
-Examples: ¦ उदाहरण:
-None found ¦ कोई नहीं मिला
-Compared with the model answer ¦ आदर्श उत्तर से तुलना
-Look at these again: ¦ इन्हें फिर देखें:
-Only words are compared, so a point written in other words may be shown here by mistake. ¦ केवल शब्दों की तुलना होती है, इसलिए दूसरे शब्दों में लिखा बिंदु भी यहाँ गलती से दिख सकता है।
-Type at least 20 words of your answer first. ¦ पहले अपने उत्तर के कम से कम 20 शब्द टाइप करें।
-The instant check reads typed text only. Type your answer, or use the full marking for photos. ¦ त्वरित जाँच केवल टाइप किया पाठ पढ़ती है। उत्तर टाइप करें, या फ़ोटो के लिए पूरी जाँच चुनें।
 ~^about ([\d,]+) words for (\d+) marks$ ¦ $2 अंकों के लिए लगभग $1 शब्द
 ~^(\d+) words of about (\d+)$ ¦ लगभग $2 में से $1 शब्द
 ~^(.*?) ?words, the guide is (.+)$ ¦ $1 शब्द, मार्गदर्शक सीमा $2
-~^(\d+) words, short of (\d+)$ ¦ $1 शब्द, $2 से कम
-~^(\d+) words, over (\d+)\. Cut the weakest points\.$ ¦ $1 शब्द, $2 से अधिक। सबसे कमज़ोर बिंदु हटाएँ।
-~^(\d+) words, right for (\d+) marks$ ¦ $1 शब्द, $2 अंकों के लिए सही
-~^(\d+) blocks of text$ ¦ $1 भाग
-~^(\d+) found$ ¦ $1 मिले
-~^(\d+) of (\d+) key ideas seem to be present\.$ ¦ $2 में से $1 मुख्य विचार मौजूद लगते हैं।
 ~^out of (\d+)$ ¦ $1 में से
 ~^Page (\d+)$ ¦ पृष्ठ $1
 ~^Page (\d+) of your answer$ ¦ आपके उत्तर का पृष्ठ $1
@@ -486,34 +442,123 @@ The instant check reads typed text only. Type your answer, or use the full marki
 What do you want to check? ¦ आप क्या जँचवाना चाहते हैं?
 One answer ¦ एक उत्तर
 Whole test copy, up to 60 pages ¦ पूरी टेस्ट कॉपी, 60 पृष्ठ तक
-Paste the question paper. Leave it empty if the questions stand in your copy ¦ प्रश्नपत्र यहाँ चिपकाएँ। प्रश्न कॉपी में ही लिखे हों तो इसे खाली छोड़ें
-Or add a photo or PDF of the question paper ¦ या प्रश्नपत्र की फ़ोटो या PDF जोड़ें
 Reading the question paper. ¦ प्रश्नपत्र पढ़ा जा रहा है।
 The questions are in the box above. Please check them. ¦ प्रश्न ऊपर के बॉक्स में आ गए हैं। कृपया उन्हें जाँच लें।
 Mark the whole copy ¦ पूरी कॉपी जाँचें
 Continue the marking ¦ जाँच जारी रखें
 Remove this copy ¦ यह कॉपी हटाएँ
-A copy of 60 pages needs about 30 requests and can take 20 to 40 minutes. It uses a good part of your Claude limit. You can stop at any time and continue later: the text read so far and the marks stay on this device until you remove them. ¦ 60 पृष्ठों की कॉपी में लगभग 30 अनुरोध और 20 से 40 मिनट लग सकते हैं। इसमें आपके Claude खाते की सीमा का बड़ा भाग लगता है। आप कभी भी रोककर बाद में जारी रख सकते हैं: अब तक पढ़ा गया पाठ और अंक इसी उपकरण पर रहते हैं, जब तक आप उन्हें न हटाएँ।
 Add the photos or the PDF of the copy first. ¦ पहले कॉपी की फ़ोटो या PDF जोड़ें।
 Finding the questions and answers. ¦ प्रश्न और उत्तर पहचाने जा रहे हैं।
 Marking the answers. ¦ उत्तर जाँचे जा रहे हैं।
-Writing the summary. ¦ सारांश लिखा जा रहा है।
 The work done so far is kept. Press the button to continue. ¦ अब तक का काम सुरक्षित है। जारी रखने के लिए बटन दबाएँ।
 Marking goes on ¦ जाँच जारी है
-Done well ¦ जो अच्छा रहा
-What cost marks ¦ अंक कहाँ कटे
-Plan for the next two weeks ¦ अगले दो सप्ताह की योजना
-Attempt and time ¦ प्रयास और समय
 Marks by question ¦ प्रश्नवार अंक
 Question ¦ प्रश्न
 Result ¦ परिणाम
 Waiting ¦ शेष है
 Not attempted ¦ नहीं किया
 Each answer ¦ हर उत्तर
-The question was not written in full, so it was understood from the answer. Paste the question paper for a fairer marking. ¦ प्रश्न पूरा नहीं लिखा था, इसलिए उसे उत्तर से समझा गया। अधिक सही जाँच के लिए प्रश्नपत्र चिपकाएँ।
 ~^(\d+) of (\d+) questions attempted$ ¦ $2 में से $1 प्रश्न किए गए
 ~^(\d+) pages added$ ¦ $1 पृष्ठ जोड़े गए
 ~^Only the first (\d+) pages were taken\.$ ¦ केवल पहले $1 पृष्ठ लिए गए।
+Upload the photos or PDF of your answer, or type it. It is read and marked on your own device with the notes, model answers, judgments and figures of Mimansa. Nothing is sent anywhere. ¦ अपने उत्तर की फ़ोटो या PDF अपलोड करें, या उसे टाइप करें। उत्तर आपके अपने उपकरण पर ही पढ़ा और Mimansa के नोट्स, आदर्श उत्तरों, निर्णयों और आँकड़ों से जाँचा जाता है। कुछ भी कहीं नहीं भेजा जाता।
+Paste the question paper, one question on each line with its number and marks ¦ प्रश्नपत्र यहाँ चिपकाएँ, हर पंक्ति में एक प्रश्न, उसकी संख्या और अंक सहित
+Or take the questions from a PDF of the question paper ¦ या प्रश्नपत्र की PDF से प्रश्न लें
+No questions could be taken from this PDF. It may be a scan. Please paste or type them. ¦ इस PDF से प्रश्न नहीं लिए जा सके। शायद यह स्कैन है। कृपया उन्हें चिपकाएँ या टाइप करें।
+Quick reading: faster and lighter, with more mistakes ¦ त्वरित पठन: तेज़ और हल्का, पर अधिक गलतियाँ
+Photos, text and marks stay on this device. The first time, the reader is downloaded (about 120 MB, better on Wi-Fi). After that it is kept on the device. ¦ फ़ोटो, पाठ और अंक इसी उपकरण पर रहते हैं। पहली बार पाठक-प्रोग्राम डाउनलोड होता है (लगभग 120 MB, Wi-Fi बेहतर)। उसके बाद वह उपकरण पर ही रहता है।
+A copy of 60 pages takes about 10 to 40 minutes, depending on the device. Keep this page open. You can stop and continue. ¦ 60 पृष्ठों की कॉपी में उपकरण के अनुसार लगभग 10 से 40 मिनट लगते हैं। यह पृष्ठ खुला रखें। आप रोककर फिर जारी रख सकते हैं।
+Getting the reader ready. This is needed only once. ¦ पाठक-प्रोग्राम तैयार हो रहा है। यह केवल एक बार होता है।
+lines ¦ पंक्तियाँ
+Minutes left: ¦ शेष मिनट:
+Marking the answer. ¦ उत्तर जाँचा जा रहा है।
+The reader could not start or a page could not be read. Check your connection, close other tabs and try again. A typed answer always works. ¦ पाठक-प्रोग्राम शुरू नहीं हुआ या कोई पृष्ठ नहीं पढ़ा जा सका। इंटरनेट जाँचें, दूसरे टैब बंद करें और फिर प्रयास करें। टाइप किया उत्तर हमेशा जाँचा जा सकता है।
+Paste the question paper first, one question on each line. The page needs it to know what was asked. ¦ पहले प्रश्नपत्र चिपकाएँ, हर पंक्ति में एक प्रश्न। क्या पूछा गया था, यह जानने के लिए वह आवश्यक है।
+The marks are worked out by a program from the notes and model answers of Mimansa. It compares ideas, facts and structure. It does not understand an answer as a person does, and it can misread handwriting. The UPSC does not publish its marking scheme, so this is a guide and not an official score. Show important answers to a teacher as well. ¦ अंक एक प्रोग्राम Mimansa के नोट्स और आदर्श उत्तरों से निकालता है। वह विचारों, तथ्यों और संरचना की तुलना करता है। वह उत्तर को मनुष्य की तरह नहीं समझता और हस्तलेख गलत भी पढ़ सकता है। UPSC अपनी अंक-योजना प्रकाशित नहीं करता, इसलिए यह मार्गदर्शन है, आधिकारिक अंक नहीं। महत्त्वपूर्ण उत्तर किसी शिक्षक को भी दिखाएँ।
+~^Only a part of the (\d+) marks could be given here\. The rest needs a teacher\.$ ¦ $1 अंकों में से केवल एक भाग यहाँ दिया जा सका। शेष के लिए शिक्षक चाहिए।
+Read more on Mimansa ¦ Mimansa पर और पढ़ें
+Parts of the handwriting were hard to read, so the marks may be too low. Correct the text below and mark again. ¦ हस्तलेख के कुछ भाग कठिनाई से पढ़े गए, इसलिए अंक कम हो सकते हैं। नीचे पाठ सुधारकर फिर जाँचें।
+How the model answer begins and ends ¦ आदर्श उत्तर कैसे शुरू और समाप्त होता है
+Compared with this model answer: ¦ इस आदर्श उत्तर से तुलना की गई:
+Compared with this chapter: ¦ इस अध्याय से तुलना की गई:
+Correct wrong words here and mark again. Better text gives fairer marks. ¦ यहाँ गलत शब्द सुधारें और फिर जाँचें। सही पाठ से अंक अधिक सही मिलते हैं।
+Mark again with these corrections ¦ इन सुधारों के साथ फिर जाँचें
+The copy as a whole ¦ पूरी कॉपी
+What to work on first ¦ पहले किस पर काम करें
+Pages ¦ पृष्ठ
+First page ¦ पहला पृष्ठ
+Last page ¦ अंतिम पृष्ठ
+Check the pages of each answer. If a page number is wrong, change it and press the button below the table. ¦ हर उत्तर के पृष्ठ देख लें। कोई पृष्ठ संख्या गलत हो तो उसे बदलें और सारणी के नीचे का बटन दबाएँ।
+Mark again with these pages ¦ इन पृष्ठों के साथ फिर जाँचें
+The other side is missing or too thin. Add the limits, the criticism or the opposite view. ¦ दूसरा पक्ष नहीं है या बहुत कम है। सीमाएँ, आलोचना या विपरीत मत जोड़ें।
+There is no clear judgement. Say in one line what you finally hold. ¦ स्पष्ट निर्णय नहीं है। एक पंक्ति में बताएँ कि अंततः आपका मत क्या है।
+Causes and effects are not joined. Show what leads to what. ¦ कारण और प्रभाव जुड़े नहीं हैं। दिखाएँ कि किससे क्या होता है।
+Examples are missing. Give at least one for each main point. ¦ उदाहरण नहीं हैं। हर मुख्य बिंदु के लिए कम से कम एक दें।
+Few steps are suggested. Name who should do what. ¦ सुझाव कम हैं। बताएँ कि किसे क्या करना चाहिए।
+The two sides are not set against each other. Use the same headings for both. ¦ दोनों पक्ष आमने-सामने नहीं रखे गए। दोनों के लिए समान शीर्षक रखें।
+Dates are missing. A development needs its turning points with years. ¦ तिथियाँ नहीं हैं। विकास बताते समय महत्त्वपूर्ण मोड़ वर्ष सहित दें।
+The proofs are thin. Add facts, cases or reports. ¦ प्रमाण कम हैं। तथ्य, निर्णय या रिपोर्ट जोड़ें।
+This part is answered. ¦ इस भाग का उत्तर दिया गया है।
+This part is touched, but not finished. ¦ इस भाग को छुआ गया है, पर पूरा नहीं किया गया।
+This part is touched, but not finished. Words of the question that do not appear: ¦ इस भाग को छुआ गया है, पर पूरा नहीं किया गया। प्रश्न के ये शब्द नहीं मिले:
+This part has hardly been answered. ¦ इस भाग का उत्तर लगभग नहीं दिया गया।
+Not marked. ¦ अंक नहीं दिए गए।
+Not marked. A teacher should follow the steps. ¦ अंक नहीं दिए गए। चरण किसी शिक्षक को देखने चाहिए।
+Not marked. The page cannot follow a calculation. ¦ अंक नहीं दिए गए। यह पृष्ठ गणना नहीं समझ सकता।
+Not marked. Mimansa has no notes on this question yet, so the content must be judged by a teacher. ¦ अंक नहीं दिए गए। इस प्रश्न पर Mimansa में अभी नोट्स नहीं हैं, इसलिए विषयवस्तु किसी शिक्षक को देखनी चाहिए।
+All parts are answered in the way the question asks. ¦ सभी भागों का उत्तर प्रश्न की माँग के अनुसार दिया गया है।
+The question is not really answered yet. Read its parts below. ¦ प्रश्न का उत्तर अभी वास्तव में नहीं दिया गया। नीचे उसके भाग देखें।
+The question is answered in part. ¦ प्रश्न का उत्तर आंशिक रूप से दिया गया है।
+The beginning leads straight into the subject. ¦ आरंभ सीधे विषय में ले जाता है।
+The beginning is too long. Two or three sentences are enough. ¦ आरंभ बहुत लंबा है। दो-तीन वाक्य पर्याप्त हैं।
+The beginning does not name the subject of the question. ¦ आरंभ में प्रश्न के विषय का नाम नहीं है।
+The beginning is general. Start with a definition, an Article, a date or a fact. ¦ आरंभ सामान्य है। किसी परिभाषा, अनुच्छेद, तिथि या तथ्य से शुरू करें।
+~^(\d+) sides of the subject were found:$ ¦ विषय के $1 पक्ष मिले:
+~^(\d+) key ideas are complete and (\d+) are half said\. About (\d+) are needed for these marks\.$ ¦ $1 मुख्य विचार पूरे हैं और $2 आधे कहे गए हैं। इन अंकों के लिए लगभग $3 चाहिए।
+Marks were taken for the errors shown below. ¦ नीचे दिखाई गई त्रुटियों के लिए अंक काटे गए।
+One piece of evidence was found: ¦ एक प्रमाण मिला:
+~^(\d+) pieces of evidence were found:$ ¦ $1 प्रमाण मिले:
+No Article, case, committee, report, scholar or figure was found. ¦ कोई अनुच्छेद, निर्णय, समिति, रिपोर्ट, विद्वान या आँकड़ा नहीं मिला।
+~^The answer has (\d+) words\. About (\d+) are expected\.$ ¦ उत्तर में $1 शब्द हैं। लगभग $2 अपेक्षित हैं।
+~^The answer has (\d+) words, more than the (\d+) expected\.$ ¦ उत्तर में $1 शब्द हैं, जो अपेक्षित $2 से अधिक हैं।
+Too many short points. This paper wants connected paragraphs. ¦ छोटे बिंदु बहुत अधिक हैं। इस प्रश्नपत्र में जुड़े हुए अनुच्छेद चाहिए।
+Length and order are suitable. ¦ लंबाई और क्रम उपयुक्त हैं।
+Use short headings and points, so that the examiner finds each idea. ¦ छोटे शीर्षक और बिंदु लिखें, ताकि परीक्षक को हर विचार मिल जाए।
+The end answers the question. ¦ अंत प्रश्न का उत्तर देता है।
+There is an end, but it does not give your answer to the question. ¦ समापन है, पर वह प्रश्न का आपका उत्तर नहीं देता।
+No real conclusion was found. ¦ वास्तविक निष्कर्ष नहीं मिला।
+Check the year. On Mimansa this stands with another year: ¦ वर्ष जाँचें। Mimansa पर यह दूसरे वर्ष के साथ है:
+Check the majority. On Mimansa it stands as: ¦ बहुमत जाँचें। Mimansa पर यह इस प्रकार है:
+A relevant key idea, clearly said: ¦ प्रासंगिक मुख्य विचार, स्पष्ट रूप से कहा गया:
+A relevant key idea, clearly said. ¦ प्रासंगिक मुख्य विचार, स्पष्ट रूप से कहा गया।
+This idea is only half said. Complete it: ¦ यह विचार आधा ही कहा गया है। इसे पूरा करें:
+Name the subject of the question in your first sentence. ¦ पहले वाक्य में प्रश्न के विषय का नाम लें।
+Begin with something exact: a definition, an Article, a date or a figure. ¦ किसी सटीक बात से शुरू करें: परिभाषा, अनुच्छेद, तिथि या आँकड़ा।
+This is a general phrase. Replace it with a fact or an example. ¦ यह सामान्य वाक्यांश है। इसकी जगह कोई तथ्य या उदाहरण दें।
+A claim without support. Name the scholar, the work or an Indian example. ¦ बिना समर्थन का कथन। विद्वान, कृति या भारतीय उदाहरण का नाम दें।
+A claim without support. Add a case, an Article, a committee or a figure. ¦ बिना समर्थन का कथन। कोई निर्णय, अनुच्छेद, समिति या आँकड़ा जोड़ें।
+This sentence is very long. Cut it into two. ¦ यह वाक्य बहुत लंबा है। इसे दो में बाँटें।
+Close the answer here with two sentences: your judgement, and one step ahead. ¦ यहाँ दो वाक्यों से उत्तर समाप्त करें: आपका निर्णय और आगे का एक कदम।
+Say here plainly what your answer to the question is. ¦ यहाँ साफ़ लिखें कि प्रश्न का आपका उत्तर क्या है।
+This text does not answer the question, or too little of it could be read. ¦ यह पाठ प्रश्न का उत्तर नहीं देता, या इसका बहुत कम भाग पढ़ा जा सका।
+No part of the answer is strong yet. ¦ उत्तर का कोई भाग अभी मज़बूत नहीं है।
+~^Your strongest part is (.+)\.$ ¦ आपका सबसे मज़बूत भाग: @1।
+~^Most marks can be gained in (.+)\.$ ¦ सबसे अधिक अंक यहाँ बढ़ सकते हैं: @1।
+the demand of the question ¦ प्रश्न की माँग
+the beginning ¦ आरंभ
+the content ¦ विषयवस्तु
+the evidence ¦ प्रमाण
+order and length ¦ क्रम और लंबाई
+the conclusion ¦ निष्कर्ष
+Check the facts marked in red. ¦ लाल रंग से चिह्नित तथ्य जाँचें।
+The answer has the turns that this kind of question needs. ¦ उत्तर में वे मोड़ हैं जिनकी ऐसे प्रश्न को आवश्यकता होती है।
+Underline every part of the question and the direction word before you write. Give each part its own heading. ¦ लिखने से पहले प्रश्न के हर भाग और निर्देश-शब्द को रेखांकित करें। हर भाग को अपना शीर्षक दें।
+Write the first two sentences around a definition, an Article, a date or a figure. ¦ पहले दो वाक्य किसी परिभाषा, अनुच्छेद, तिथि या आँकड़े पर लिखें।
+Before you write, list the key ideas in the margin. Learn the missing points shown above. ¦ लिखने से पहले हाशिये में मुख्य विचार लिख लें। ऊपर दिखाए गए छूटे बिंदु याद करें।
+Carry every main claim by a scholar and the work. ¦ हर मुख्य कथन को विद्वान और उसकी कृति से पुष्ट करें।
+Give every main point one proof: an Article, a case, a committee or a figure. ¦ हर मुख्य बिंदु को एक प्रमाण दें: अनुच्छेद, निर्णय, समिति या आँकड़ा।
+Practise with a clock and keep to the word limit. ¦ घड़ी के साथ अभ्यास करें और शब्द-सीमा में रहें।
+Keep two minutes for the end: one sentence of judgement and one step ahead. ¦ अंत के लिए दो मिनट रखें: एक वाक्य निर्णय का और एक आगे के कदम का।
 # direction words
 Critically examine ¦ समालोचनात्मक परीक्षण कीजिए
 Look closely at the claim, give its strong and its weak side with evidence, and end with a reasoned judgement. ¦ कथन को ध्यान से परखें, प्रमाण सहित उसका सबल और दुर्बल पक्ष दें, और तर्कपूर्ण निर्णय से समाप्त करें।

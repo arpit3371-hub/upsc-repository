@@ -100,7 +100,7 @@ const gcDay=n=>new Date(n*864e5).toISOString().slice(0,10);
 const gcPath=n=>'/day/'+gcDay(n);
 const gcGet=async n=>{const r=await fetch(`${gcu}/counter/${encodeURIComponent(gcPath(n))}.json`);if(r.status==404)return 0;if(!r.ok)throw Error(r.status);return+String((await r.json()).count).replace(/\D/g,'')||0};
 function tracker(){
-  if(!gcu||location.hostname!='arpit3371-hub.github.io')return;
+  if(!gcu||!/^https:/.test(location.protocol)||/(^|\.)(claude\.(ai|com)|claudeusercontent\.com|localhost)$/.test(location.hostname))return;
   if(location.hash=='#owner'){store('aj-owner','1');history.replaceState(null,'',location.pathname)}
   if(store('aj-owner')!='1'){if(!navigator.webdriver)new Image().src=`${gcu}/count?p=${encodeURIComponent(gcPath(istDay()))}&t=${encodeURIComponent('Visitors on '+gcDay(istDay()))}&r=${encodeURIComponent(document.referrer)}&s=${innerWidth}&rnd=${Date.now()}`;return}
   const b=document.createElement('details');b.className='trk';
@@ -321,7 +321,7 @@ function monthView(){
 // Check my copy loads its own script when it is first opened
 let ckq=null;
 const checkGo=()=>{checkView();if(ckq){const[l,q]=ckq;ckq=null;checkOpen(l,q)}};
-const checkPage=()=>{if(window.checkView)return checkGo();const s=document.createElement('script');s.src='check.js';s.onload=checkGo;s.onerror=()=>{$('v-check').innerHTML='<p>This page did not load. Check your connection and open it again.</p>'};document.head.append(s)};
+const checkPage=()=>{if(window.checkView)return checkGo();const fail=()=>{$('v-check').innerHTML='<p>This page did not load. Check your connection and open it again.</p>'},add=(u,f)=>{const s=document.createElement('script');s.src=u;s.onload=f;s.onerror=fail;document.head.append(s)};add('mark.js',()=>add('check.js',checkGo))};
 const V={check:checkPage,static:staticView,optional:optionalView,month:monthView,live:liveView,about:aboutView,prelims:prelimsView,mains:mainsView,today,issues:issuesView,bank:bankView,numbers:numbersView,saved:savedView};
 async function route(move){
   if(!ready)return;

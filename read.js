@@ -1,0 +1,76 @@
+// The reader of "Check my copy": finds the lines on a page, reads handwriting, and turns sentences into numbers that can be compared.
+// It runs in the background on the student's own device. No page leaves the device.
+importScripts('lib/reader/ort.wasm.min.js');
+ort.env.wasm.numThreads=1;ort.env.wasm.wasmPaths=new URL('lib/reader/',location.href).href;
+const HF='https://huggingface.co/Xenova/',SRC={enc:HF+'trocr-small-handwritten/resolve/main/onnx/encoder_model_fp16.onnx',dec:HF+'trocr-small-handwritten/resolve/main/onnx/decoder_model_merged_quantized.onnx',mini:HF+'all-MiniLM-L6-v2/resolve/main/onnx/model_quantized.onnx'},SIZE=/*sizes*/{enc:43954313,dec:40527613,mini:22972370,find:1780590,fast:12171359}/*end*/;
+// The large files are fetched once and then kept by the browser
+async function file(k,on){
+  const c=await caches.open('mimansa-reader-2').catch(()=>null),own=new URL('lib/reader/'+k+'.onnx',location.href).href,hit=await c?.match(own);
+  if(hit)return new Uint8Array(await hit.arrayBuffer());
+  for(const u of[SRC[k],own])if(u)try{const r=await fetch(u);if(!r.ok||!r.body)continue;const o=new Uint8Array(SIZE[k]),rd=r.body.getReader();let n=0;for(;;){const{done,value}=await rd.read();if(done)break;if(n+value.length>o.length)throw Error('size');o.set(value,n);n+=value.length;on?.(value.length)}
+    if(n!=o.length)throw Error('size');await c?.put(own,new Response(o)).catch(()=>{});return o}catch(e){if(u==own)throw e}throw Error('load')}
+const opt={executionProviders:['wasm'],graphOptimizationLevel:'all'};
+let R=null,M=null,Q=null;const J=u=>fetch(u).then(r=>r.json());
+const quick=on=>Q??=(async()=>{const[f,r,c]=await Promise.all([file('find',on),file('fast',on),J('lib/reader/letters.json')]);return{f:await ort.InferenceSession.create(f,opt),r:await ort.InferenceSession.create(r,opt),c}})().catch(e=>{Q=null;throw e});
+const reader=on=>R??=(async()=>{const[a,b,p,w]=await Promise.all([file('enc',on),file('dec',on),J('lib/reader/pieces.json'),J('lib/reader/words.json')]);return{e:await ort.InferenceSession.create(a,opt),d:await ort.InferenceSession.create(b,opt),p}})().catch(e=>{R=null;throw e});
+const mini=on=>M??=(async()=>{const[a,w]=await Promise.all([file('mini',on),J('lib/reader/words.json')]);return{s:await ort.InferenceSession.create(a,opt),v:new Map(w.map((x,i)=>[x,i]))}})().catch(e=>{M=null;throw e});
+
+// Where text stands on a page. The finder gives a map of text; joined spots of it become pieces, pieces become lines
+async function find(b){
+  const{f}=await quick(),k=Math.min(1.6,1280/Math.max(b.width,b.height)),W=Math.max(32,Math.round(b.width*k/32)*32),H=Math.max(32,Math.round(b.height*k/32)*32),c=new OffscreenCanvas(W,H),x=c.getContext('2d',{willReadFrequently:true});x.imageSmoothingQuality='high';x.drawImage(b,0,0,W,H);
+  const d=x.getImageData(0,0,W,H).data,N=W*H,t=new Float32Array(3*N);for(let i=0;i<N;i++){t[i]=(d[i*4+2]/255-.485)/.229;t[N+i]=(d[i*4+1]/255-.456)/.224;t[2*N+i]=(d[i*4]/255-.406)/.225}
+  const o=await f.run({[f.inputNames[0]]:new ort.Tensor('float32',t,[1,3,H,W])}),p=o[f.outputNames[0]].data,L=new Int32Array(N),B=[],st=new Int32Array(N);let n=0;
+  const kx=b.width/W,ky=b.height/H;
+  for(let s=0;s<N;s++){if(p[s]<=.25||L[s])continue;n++;let q=0,c=0,sp=0,sx=0,sy=0;const X=[],Y=[];st[q++]=s;L[s]=n;while(q){const i=st[--q],u=i%W,v=(i-u)/W;c++;sp+=p[i];sx+=u;sy+=v;X.push(u);Y.push(v);if(u&&!L[i-1]&&p[i-1]>.25){L[i-1]=n;st[q++]=i-1}if(u<W-1&&!L[i+1]&&p[i+1]>.25){L[i+1]=n;st[q++]=i+1}if(v&&!L[i-W]&&p[i-W]>.25){L[i-W]=n;st[q++]=i-W}if(v<H-1&&!L[i+W]&&p[i+W]>.25){L[i+W]=n;st[q++]=i+W}}
+    if(c<14||sp/c<.42)continue;const mx=sx/c,my=sy/c;let a=0,e=0,z=0,x0=1e9,x1=-1,y0=1e9,y1=-1;for(let i=0;i<c;i++){const u=X[i]-mx,v=Y[i]-my;a+=u*u;e+=v*v;z+=u*v;x0=Math.min(x0,X[i]);x1=Math.max(x1,X[i]+1);y0=Math.min(y0,Y[i]);y1=Math.max(y1,Y[i]+1)}
+    let g=0;if(x1-x0>1.6*(y1-y0))g=Math.tan(Math.max(-.5,Math.min(.5,.5*Math.atan2(2*z,a-e))));let v0=1e9,v1=-1e9;for(let i=0;i<c;i++){const v=Y[i]-my-(X[i]-mx)*g;v0=Math.min(v0,v);v1=Math.max(v1,v)}
+    const w=x1-x0,h=Math.min(v1-v0+1,c/w*1.25+1),r=h*w*1.5/(2*(h+w));B.push({x0:(x0-r)*kx,x1:(x1+r)*kx,y:my*ky,mx:mx*kx,t:g*ky/kx,h:(h+2*r)*ky})}
+  return rows(B)}
+const med=a=>{const b=[...a].sort((x,y)=>x-y);return b.length?b[b.length>>1]:0};
+function rows(B){if(!B.length)return[];const m=med(B.map(b=>b.h)),T=med(B.filter(b=>b.x1-b.x0>3*b.h).map(b=>b.t)),at=(b,x)=>b.y+(x-b.mx)*b.t,R=[];
+  for(const b of B.filter(b=>b.h>m*.35).sort((a,c)=>a.y-a.mx*T-c.y+c.mx*T)){let best=null,bs=.45;for(const r of R.slice(-8))for(const a of r){const gap=Math.max(b.x0-a.x1,a.x0-b.x1);if(gap<-.5*Math.min(b.x1-b.x0,a.x1-a.x0)||gap>2.4*Math.max(a.h,b.h))continue;const xm=b.x0>a.x0?(b.x0+a.x1)/2:(a.x0+b.x1)/2,ov=1-Math.abs(at(a,xm)-at(b,xm))/((a.h+b.h)/2);if(ov>bs){bs=ov;best=r}}best?best.push(b):R.push([b])}
+  return R.map(r=>r.sort((a,c)=>a.x0-c.x0))}
+// One line or one piece of it, turned level and cut out
+function strip(b,r,H){const x0=Math.min(...r.map(a=>a.x0)),x1=Math.max(...r.map(a=>a.x1));let W=0,sx=0,sy=0,h=0;const P=[];for(const a of r){const w=a.x1-a.x0;h+=a.h*w;for(const v of[a.x0,a.x1]){const y=a.y+(v-a.mx)*a.t;P.push([v,y,w]);W+=w;sx+=w*v;sy+=w*y}}h=Math.max(h/(W/2),med(r.map(a=>a.h)));sx/=W;sy/=W;
+  let xx=0,xy=0;for(const[u,v,w]of P){xx+=w*(u-sx)**2;xy+=w*(u-sx)*(v-sy)}const s=x1-x0>1.5*h&&xx?xy/xx:0,dv=Math.max(...P.map(([u,v])=>Math.abs(v-sy-s*(u-sx)))),hh=h*1.24+Math.min(dv,h*.35),l=x0-h*.1,w=x1-x0+h*.2,c=new OffscreenCanvas(Math.max(16,Math.min(2400,Math.round(w*H/hh))),H),x=c.getContext('2d',{willReadFrequently:true}),kx=c.width/w,ky=H/hh,top=sy-s*(sx-l)-hh/2;
+  x.fillStyle='#fff';x.fillRect(0,0,c.width,H);x.imageSmoothingQuality='high';x.setTransform(kx,-s*ky,0,ky,-l*kx,(s*l-top)*ky);x.drawImage(b,0,0);x.setTransform(1,0,0,1,0,0);return{c,x,y:(sy+s*((x0+x1)/2-sx))/b.height*100}}
+// The fast reader: letters straight from the picture
+async function fast(b,r){const{r:R,c}=await quick(),s=strip(b,r,48),W=Math.max(24,Math.min(1600,Math.ceil(s.c.width/8)*8)),t=new OffscreenCanvas(W,48),x=t.getContext('2d',{willReadFrequently:true});x.drawImage(s.c,0,0,W,48);const d=x.getImageData(0,0,W,48).data,N=W*48,p=new Float32Array(3*N);for(let i=0;i<N;i++){p[i]=d[i*4+2]/127.5-1;p[N+i]=d[i*4+1]/127.5-1;p[2*N+i]=d[i*4]/127.5-1}
+  const o=(await R.run({[R.inputNames[0]]:new ort.Tensor('float32',p,[1,3,48,W])}))[R.outputNames[0]],V=o.dims[2],q=o.data;let l=0,S='',k=0,n=0;for(let i=0;i<o.dims[1];i++){let m=0,v=-1;for(let j=0;j<V;j++)if(q[i*V+j]>v){v=q[i*V+j];m=j}if(m&&m!=l){S+=c[m-1];k+=v;n++}l=m}return{t:S.trim(),c:n?k/n:0,y:s.y}}
+// Photos are grey and unevenly lit; the reader was taught on white paper. The paper becomes white, pale printed rules fade, ink stays
+function white(x,W,H){const D=x.getImageData(0,0,W,H),d=D.data,S=40,cw=Math.ceil(W/S)+1,ch=Math.ceil(H/S)+1,B=new Float32Array(cw*ch),G=i=>.4*d[i]+.4*d[i+1]+.2*d[i+2];
+  for(let r=0;r<ch;r++)for(let c=0;c<cw;c++){const h=new Uint16Array(256);let n=0;for(let y=Math.max(0,(r-1)*S);y<Math.min(H,(r+1)*S);y+=2)for(let i=Math.max(0,(c-1)*S);i<Math.min(W,(c+1)*S);i+=2){h[G((y*W+i)*4)|0]++;n++}let k=n*.3,v=255;for(;v>0&&k>0;v--)k-=h[v];B[r*cw+c]=Math.max(60,v)}
+  for(let y=0;y<H;y++){const fy=y/S,r=fy|0,b=fy-r;for(let i=0;i<W;i++){const fx=i/S,c=fx|0,a=fx-c,bg=(B[r*cw+c]*(1-a)+B[r*cw+c+1]*a)*(1-b)+(B[(r+1)*cw+c]*(1-a)+B[(r+1)*cw+c+1]*a)*b,k=(y*W+i)*4,v=d[k]-d[k+1]>34&&d[k]-d[k+2]>18?255:Math.max(0,Math.min(255,(G(k)/bg-.2)/.62*255));d[k]=d[k+1]=d[k+2]=v}}
+  x.putImageData(D,0,0)}
+async function careful(b,r){const s=strip(b,r,112);white(s.x,s.c.width,112);const c=new OffscreenCanvas(384,384),x=c.getContext('2d',{willReadFrequently:true});x.imageSmoothingQuality='high';x.drawImage(s.c,0,0,384,384);const d=x.getImageData(0,0,384,384).data,o=new Float32Array(3*147456);for(let i=0;i<147456;i++)for(let j=0;j<3;j++)o[j*147456+i]=d[i*4+j]/127.5-1;return read(o)}
+async function read(px){
+  const{e,d,p}=await reader(),h=(await e.run({pixel_values:new ort.Tensor('float32',px,[1,3,384,384])})).last_hidden_state,T=(t,v,s)=>new ort.Tensor(t,v,s);
+  let f={input_ids:T('int64',[2n],[1,1]),encoder_hidden_states:h,use_cache_branch:T('bool',[false],[1])},ids=[],pr=0;
+  for(let i=0;i<6;i++)for(const a of['decoder','encoder'])for(const b of['key','value'])f[`past_key_values.${i}.${a}.${b}`]=T('float32',new Float32Array(0),[1,8,0,32]);
+  for(let s=0;s<70;s++){const r=await d.run(f),l=r.logits.data,V=r.logits.dims[2],o=l.length-V;let m=0,mv=-1e9;for(let i=0;i<V;i++)if(l[o+i]>mv){mv=l[o+i];m=i}
+    let z=0;for(let i=0;i<V;i++)z+=Math.exp(l[o+i]-mv);pr-=Math.log(z);if(m==2)break;ids.push(m);
+    const g={input_ids:T('int64',[BigInt(m)],[1,1]),encoder_hidden_states:h,use_cache_branch:T('bool',[true],[1])};for(let i=0;i<6;i++)for(const b of['key','value']){g[`past_key_values.${i}.decoder.${b}`]=r[`present.${i}.decoder.${b}`];g[`past_key_values.${i}.encoder.${b}`]=s?f[`past_key_values.${i}.encoder.${b}`]:r[`present.${i}.encoder.${b}`]}f=g;
+    if(ids.length>12&&ids.slice(-4).join()==ids.slice(-8,-4).join())break}
+  return{t:ids.map(i=>p[i]||'').join('').replace(/▁/g,' ').trim(),c:Math.exp(pr/Math.max(1,ids.length))}}
+// Two readings of one line are joined word by word. Words that exist, and sure readings, win
+let LX=null;const low=t=>t.toLowerCase().replace(/[^\p{L}\p{N}]/gu,''),ed=(a,b)=>{let p=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){const c=[i];for(let j=1;j<=b.length;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]!=b[j-1]));p=c}return p[b.length]};
+const lex=w=>{const k=low(w);if(!k)return .3;if(/^\d+$/.test(k))return .7;if(LX.has(k))return 1;for(const s of['s','ed','ing','ly','es'])if(k.endsWith(s)&&LX.has(k.slice(0,-s.length)))return .85;return 0},sc=p=>{const w=p.split(' ').filter(Boolean);return w.length?w.reduce((a,x)=>a+lex(x),0)/w.length:0};
+function join(t,ct,p,cp){if(!p)return t;if(!t)return p;const A=t.split(/\s+/),B=p.split(/\s+/),n=A.length,m=B.length,c=(x,y)=>{x=low(x)||x;y=low(y)||y;return ed(x,y)/Math.max(1,x.length,y.length)},D=[],F=[];
+  for(let i=0;i<=n;i++){D.push([]);F.push([]);for(let j=0;j<=m;j++){if(!i&&!j){D[0][0]=0;continue}let b=1e9,f='';const g=(v,k)=>{if(v<b){b=v;f=k}};if(i&&j)g(D[i-1][j-1]+c(A[i-1],B[j-1])*1.2,'s');if(i)g(D[i-1][j]+.7,'d');if(j)g(D[i][j-1]+.7,'i');if(i>1&&j)g(D[i-2][j-1]+c(A[i-2]+A[i-1],B[j-1])*1.2+.1,'2');if(i&&j>1)g(D[i-1][j-2]+c(A[i-1],B[j-2]+B[j-1])*1.2+.1,'1');D[i][j]=b;F[i][j]=f}}
+  if(D[n][m]/Math.max(n,m)>.65&&ct<.9)return p;const R=[];let i=n,j=m;while(i||j){const f=F[i][j];if(f=='s')R.push([A[--i],B[--j]]);else if(f=='d')R.push([A[--i],'']);else if(f=='i')R.push(['',B[--j]]);else if(f=='2'){R.push([A[i-2]+' '+A[i-1],B[j-1]]);i-=2;j--}else{R.push([A[i-1],B[j-2]+' '+B[j-1]]);i--;j-=2}}
+  const o=[];for(const[x,y]of R.reverse()){if(low(x)==low(y)){o.push(/[A-Z]/.test(y)?y:x||y);continue}if(!x){if(sc(y)>.8&&cp>.75&&low(y).length>2)o.push(y);continue}if(!y){if(low(x)&&(ct>.55||sc(x)>.8&&ct>.4))o.push(x);continue}o.push(sc(x)+ct*.5+.08>=sc(y)+cp*.5?x:y)}
+  return o.join(' ')}
+async function page(B,deep,tell){const b=await createImageBitmap(B,{imageOrientation:'from-image'}),L=await find(b),o=[];if(!LX){const[a,f]=await Promise.all([J('lib/reader/words.json'),J('content/facts.json')]);LX=new Set([...a.filter(w=>/^[a-z]{2,}$/.test(w)),...f.words.toLowerCase().split(' '),'a','i'])}
+  for(const r of L){const P=[];for(const a of r.reduce((o,q)=>{const l=o.at(-1);l&&q.x0-l.at(-1).x1<q.h*.55?l.push(q):o.push([q]);return o},[]))P.push(await fast(b,a));const p={t:P.map(x=>x.t).filter(Boolean).join(' '),c:P.length?P.reduce((a,x)=>a+x.c*x.t.length,0)/Math.max(1,P.reduce((a,x)=>a+x.t.length,0)):0};let t=p.t,c=p.c;
+    if(deep&&t.length>1&&!(c>.95&&sc(t)>.9)){const q=await careful(b,r);t=join(q.t,q.c,p.t,p.c);c=Math.max(c,q.c)}
+    const s=strip(b,r,8).y;if(t)o.push({y:s,t,c});tell(o.length,L.length)}
+  b.close();return o}
+// Sentences as numbers (English)
+function pieces(v,s){const o=[101];for(const w of s.toLowerCase().normalize('NFD').replace(/\p{Mn}/gu,'').match(/[\p{L}\p{N}]+|[^\s\p{L}\p{N}]/gu)||[]){let a=0,t=[],ok=1;while(a<w.length){let z=w.length,h=null;for(;z>a;z--){const q=(a?'##':'')+w.slice(a,z);if(v.has(q)){h=v.get(q);break}}if(h===null){ok=0;break}t.push(h);a=z}o.push(...(ok?t:[100]));if(o.length>90)break}o.push(102);return o}
+async function embed(A){const{s,v}=await mini(),out=[];for(const t of A){const i=pieces(v,t),n=i.length,b=a=>new ort.Tensor('int64',BigInt64Array.from(a.map(BigInt)),[1,n]),h=(await s.run({input_ids:b(i),attention_mask:b(i.map(()=>1)),token_type_ids:b(i.map(()=>0))})).last_hidden_state.data,e=new Float32Array(384);for(let k=0;k<n;k++)for(let j=0;j<384;j++)e[j]+=h[k*384+j];let l=0;for(const x of e)l+=x*x;l=Math.sqrt(l)||1;out.push(e.map(x=>x/l))}return out}
+onmessage=async({data:m})=>{try{
+  const on=n=>postMessage({id:m.id,got:n});let r;
+  if(m.do=='ready')r=await(m.what=='mini'?mini(on):m.what=='fast'?quick(on):reader(on)).then(()=>1);
+  else if(m.do=='embed')r=await embed(m.a);
+  else if(m.do=='page')r=await page(m.b,m.deep,(a,b)=>postMessage({id:m.id,line:a,of:b}));
+  postMessage({id:m.id,r})}catch(e){postMessage({id:m.id,e:String(e?.message||e)})}};

@@ -38,6 +38,23 @@ words = sorted(w for w, c in wc.items() if c >= 3 and (w.lower() == w or wc[w.lo
 low = {w for w in wc if w[0].islower()}
 for k in names:      # a single word that is also an ordinary word is no name
     names[k] = collections.Counter({m: c for m, c in names[k].items() if ' ' in m and not all(x.lower().rstrip('s') in low or x.lower() in low for x in re.findall('[A-Za-z]{3,}', m)) or ' ' not in m and m.lower() not in low and m.lower().rstrip('s') not in low})
-out = dict(bank=bank, names={k: [n for n, c in v.most_common(400)] for k, v in names.items()}, years=yrs, words=' '.join(words))
+gen = [w for w in json.load(open('lib/reader/words.json', encoding='utf-8'))[1000:3800] if w and w.isascii() and w.isalpha() and len(w) > 4]      # everyday words, never a key word by themselves
+# technical words: they stand in titles and bold terms again and again, or carry the ending of a concept, and are no everyday words
+bt = collections.Counter(); al = collections.Counter()
+def walk(x, k=''):
+    if isinstance(x, str):
+        for w in set(re.findall(r"[a-z][a-z-]{4,}", x)): al[w] += 1
+        for b in ([x] if k in ('title', 't', 'h') and len(x) < 90 else re.findall(r'\*\*(.{3,60}?)\*\*', x)):
+            for w in set(re.findall(r"[a-z][a-z-]{4,}", b.lower())): bt[w] += 1
+    elif isinstance(x, dict):
+        for a, b in x.items(): walk(b, a)
+    elif isinstance(x, list):
+        for b in x: walk(b, k)
+for f in glob.glob('content/static/*.json'):
+    if not f.endswith('index.json'): walk(json.load(open(f, encoding='utf-8')))
+G = set(gen) | {w for w in json.load(open('lib/reader/words.json', encoding='utf-8'))[1000:7500] if w and w.isascii() and re.search('(ing|ly|ed|er|est)$', w)}
+END = re.compile(r'(ism|isms|archy|cracy|ology|isation|ivity|hegemony|ibility|alism|ative|ical|ality|ation)$')
+tech = sorted(w for w in al if w not in G and not re.search('(ly|ing|ed)$', w) and ((bt[w] >= 2 and bt[w] / al[w] >= .05) or (END.search(w) and al[w] >= 4 and bt[w] >= 1) or re.search('(ism|cracy|archy)$', w) and al[w] >= 3))
+out = dict(bank=bank, tech=' '.join(tech), names={k: [n for n, c in v.most_common(400)] for k, v in names.items()}, years=yrs, words=' '.join(words))
 json.dump(out, open(B + 'facts.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 print(len(bank), 'entries', {k: len(v) for k, v in out['names'].items()}, len(yrs), 'years', len(words), 'words', os.path.getsize(B + 'facts.json') // 1024, 'KB')

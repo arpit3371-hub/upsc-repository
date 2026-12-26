@@ -31,10 +31,10 @@ const solv=()=>st.t=='opt'&&st.s&&SOLVE.includes(st.o);
 const lim=()=>st.t=='essay'?1100:st.m<=10?Math.round(st.m*15/10)*10:st.m<=15?250:st.t=='opt'?400:250;
 // Segments of the marking and their share. The Commission publishes no marking scheme, so these are Mimansa's own
 const SG0=['demand','intro','body','value','form','close'],
- SN={std:['Demand of the question','Introduction','Content and coverage','Evidence and value addition','Structure and presentation','Conclusion'],
+ SN={std:['Demand of the question','Introduction','Content, concepts and key words','Evidence and value addition','Flow and structure','Conclusion'],
   sol:['Understanding of the problem','Given data and principle','Method and working','Accuracy, units and diagrams','Neatness and order','Final result'],
   essay:['Understanding of the topic','Introduction','Range and depth of ideas','Examples, quotations and evidence','Flow, order and language','Conclusion']},
- SH={std:{10:[2,1,4,1.5,.5,1],15:[2.5,1.5,6.5,2.5,.5,1.5],20:[3.5,2,8.5,3,1.5,1.5]},sol:{10:[1.5,1.5,4,1.5,.5,1],15:[2,2,6,3,.5,1.5],20:[2.5,2.5,8.5,4,1,1.5]},essay:{125:[20,10,40,20,25,10]}};
+ SH={std:{10:[2,1,4,1,1,1],15:[2.5,1.5,6.5,2,1,1.5],20:[3.5,2,8.5,2.5,2,1.5]},sol:{10:[1.5,1.5,4,1.5,.5,1],15:[2,2,6,3,.5,1.5],20:[2.5,2.5,8.5,4,1,1.5]},essay:{125:[20,10,40,20,25,10]}};
 const MAXP=64; // a full test booklet of 60 pages and a few more
 const mode=()=>st.t=='essay'?'essay':solv()?'sol':'std',shares=()=>{const T=SH[mode()];if(T[st.m])return T[st.m];const b=mode()=='essay'?125:15,a=T[b].map(v=>Math.max(.5,Math.round(v*st.m/b*2)/2));a[2]=Math.max(.5,st.m-a.reduce((x,y,i)=>i==2?x:x+y,0));return a},names=()=>SN[mode()];
 const ES=[['Essay topic','Find the question hidden in the topic, take a clear line on it, and carry that line through the whole essay.',['An opening scene, story or idea that leads to the topic','What the topic means, and your central line','Several sides: person, society, history, economy, polity, nature, technology, ethics','The strongest opposite view, and your reply','An end that returns to the opening']]],SO=[['Solve or derive','Write what is given, name the principle, show each step, and state the result with its unit.',['Given data and what is to be found','Principle or formula, with symbols explained','Steps in order','Result with unit and a quick check']]];
@@ -182,7 +182,7 @@ const SURE=.7;
 const OUT=e=>e.seg.reduce((a,s)=>a+(s.skip?0:s.max),0);
 function show(){
   const{r,B}=res,e=score(r),out=OUT(e);
-  $('ck-out').innerHTML=`<section class="ckr"><div class="ckh"><div class="ckm"><b>${e.tot}</b><span>out of ${out}</span></div><div><h2>${band(e.tot/out*100)}</h2><p>${say(r.overall)}</p>${out<st.m?`<p class="warn">Only a part of the ${st.m} marks could be given here. The rest needs a teacher.</p>`:''}</div></div>${report(r,B,'')}<div class="row"><button data-ck="copy">Copy the marking</button><button class="quiet" data-ck="new">Check another answer</button></div>${foot}</section>`;
+  $('ck-out').innerHTML=`<section class="ckr"><div class="ckh"><div class="ckm"><b>${e.tot}</b><span>out of ${out}</span></div><div><h2>${band(e.tot/out*100)}</h2><p>${say(r.overall)}</p>${out<st.m?`<p class="warn">Only a part of the ${st.m} marks could be given here. The rest needs a teacher.</p>`:''}</div></div>${report(r,B,'')}<div class="row"><button data-ck="pdf">Download the checked copy</button><button class="quiet" data-ck="copy">Copy the marking</button><button class="quiet" data-ck="new">Check another answer</button></div>${foot}</section>`;
   $('ck-out').focus({preventScroll:true});$('ck-out').scrollIntoView({block:'start',behavior:calm?'auto':'smooth'})}
 // Everything below the total, for one answer. k keeps the numbers of several answers apart
 function report(r,B,k){
@@ -199,17 +199,55 @@ function report(r,B,k){
   ${B&&r.sure<SURE?`<p class="warn" data-sure="${r.sure.toFixed(2)}">Much of this handwriting could not be read well, so the marks are not reliable yet and are probably too low. Correct the text under “What was read from your handwriting” and mark again.</p>`:B?`<i hidden data-sure="${r.sure.toFixed(2)}"></i>`:''}
   <h2>Marks by segment</h2><table class="ckg"><tbody>${seg.map(s=>`<tr><th scope="row">${s.n}</th><td>${s.skip?'–':`<b>${s.got}</b> / ${s.max}<i><u style="width:${s.got/s.max*100}%"></u></i>`}</td><td>${say(s.note)}</td></tr>`).join('')}</tbody></table>
   <h2>Demand of the question</h2><p><strong><span>${FO[D.followed]||'Direction word'}</span>:</strong> ${dir(st.q).map(d=>`<span>${d[1]}</span>`).join(', ')}</p><p>${say(D.note)}</p>${li(arr(r.parts),p=>`<li class="c-${CO[p.covered]?p.covered:'partial'}"><strong><span>${CO[p.covered]||CO.partial}</span>:</strong> <b>${say(p.ask)}</b> <span>${say(p.note)}</span></li>`)}${sol?'':`<p><strong>Length:</strong> <span>${say(r.words)} words, the guide is ${es?'1,000 to 1,200':L}</span></p>`}
-  <h2>Remarks on your copy</h2>${sheet}
+  <h2>Remarks on your copy</h2>${sheet}${ending(r)}
   ${arr(r.missing).length?`<h2>Points you could add</h2>${li(arr(r.missing),x=>`<li>${x.b?`<strong>${say(x.b)}.</strong> `:''}<span>${say(x.t)}</span> ${site(x)}</li>`)}`:''}
   ${arr(r.value).length?`<h2>Value addition for this answer</h2>${li(arr(r.value),x=>`<li><strong>${say(x.b)}.</strong> <span>${say(x.t)}</span> ${site(x)}</li>`)}`:''}
   ${r.better?.intro||r.better?.close?`<h2>How the model answer begins and ends</h2><div class="ans">${r.better.intro?`<p><strong>Introduction:</strong> <span>${say(r.better.intro)}</span></p>`:''}${r.better.close?`<p><strong>Conclusion:</strong> <span>${say(r.better.close)}</span></p>`:''}</div>`:''}
   ${r.from?`<p class="usrc"><span>${r.from.kind=='answer'?'Compared with this model answer:':'Compared with this chapter:'}</span> <a href="#${E(r.from.link)}">${E(r.from.ti)}</a></p>`:''}
+  ${r.keys?.used?.length||r.keys?.add?.length?`<h2>Key words</h2>${r.keys.used.length?`<p><strong>Used:</strong> <span>${r.keys.used.map(E).join(', ')}</span></p>`:''}${r.keys.add.length?`<p><strong>Could be added:</strong> <span>${r.keys.add.map(E).join(', ')}</span></p>`:''}`:''}
   <h2>For your next answer</h2><ol class="pts">${arr(r.next).slice(0,5).map(x=>`<li>${say(x)}</li>`).join('')}</ol>
   ${B?`<details class="ckp"><summary>What was read from your handwriting</summary><p>Correct wrong words here and mark again. Better text gives fairer marks.</p>${B.map(p=>`<label>Page ${p.p}<textarea data-tr="${p.p}" rows="8">${E(p.b.map(b=>b.t).join('\n'))}</textarea></label>`).join('')}<div class="row"><button class="quiet" data-ck="again" data-i="${E(k)}">Mark again with these corrections</button></div></details>`:''}
 `}
 const cut=a=>job.B.filter(p=>p.p>=a.at[0][0]&&p.p<=a.at[1][0]).map(p=>({p:p.p,b:p.b.filter((_,i)=>(p.p>a.at[0][0]||i>=a.at[0][1])&&(p.p<a.at[1][0]||i<=a.at[1][1]))}));
 const score=r=>{const sh=shares(),es=st.t=='essay',seg=SG0.map((id,i)=>{const g=arr(r.segments).find(s=>s?.id==id)||{};return{id,n:names()[i],max:sh[i],got:Math.max(0,Math.min(sh[i],half(+g.got||0))),note:g.note,skip:!!g.skip}});return{seg,tot:seg.reduce((a,s)=>a+(s.skip?0:s.got),0)}};
-const band=pc=>pc>=56?'Outstanding':pc>=49?'Very good':pc>=40?'Good':pc>=30?'Average, can improve':'Needs more work';
+// The closing remark, as a teacher writes it under the answer
+const last=r=>{const s=id=>arr(r.segments).find(x=>x.id==id)?.note,tail=x=>Array.isArray(x)?x:[x];return[...arr(r.overall),...tail(s('body')).filter(x=>/^(The concepts|Few key|The answer desc|The key words)/.test(x)),...tail(s('form')).filter(x=>/^(The answer flows|The flow|The points stand)/.test(x))]},
+  adds=r=>[...arr(r.missing).slice(0,4),...arr(r.value).slice(0,2)];
+const ending=r=>{const A=adds(r),K=r.keys?.add||[];return`<div class="ckend"><h3>Closing remark</h3><p>${last(r).map(x=>`<span>${say(x)}</span>`).join(' ')}</p>${A.length?`<h3>Add these points</h3><ul>${A.map(x=>`<li>${x.b&&!String(x.t).startsWith(x.b)?`<span>${say(x.b)}</span>: `:''}<span>${say(x.t)}</span></li>`).join('')}</ul>`:''}${K.length?`<h3>Add these key words</h3><p>${K.map(E).join(', ')}</p>`:''}</div>`};
+// The checked copy as a PDF: every page with the remarks written beside it, then a sheet with marks and points for each answer. Made on the device
+async function checked(tell){
+  tell('Writing the remarks.');await Promise.all(['24px Pen','24px Pen'].map((f,i)=>document.fonts.load(f,i?'अक':'Aa')));
+  const W=1500,PW=1000,RED='#b0121c',COL={good:'#13713a',error:RED,vague:RED,add:'#0b4c94',language:'#6a3d9a'},tr=x=>Array.isArray(x)?x.map(tr).join(' '):T(String(x??'')),out=[],m=document.createElement('canvas').getContext('2d');
+  const wrap=(t,w,f)=>{m.font=f;const L=[];let l='';for(const x of String(t).split(/\s+/)){if(l&&m.measureText(l+' '+x).width>w){L.push(l);l=x}else l=l?l+' '+x:x}if(l)L.push(l);return L};
+  const sheet=(h)=>{const c=document.createElement('canvas');c.width=W;c.height=Math.ceil(h);const g=c.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,W,h);g.textBaseline='alphabetic';return[c,g]},keep=async c=>{out.push({w:c.width,h:c.height,d:new Uint8Array(await(await new Promise(r=>c.toBlob(r,'image/jpeg',.82))).arrayBuffer())});c.width=c.height=1};
+  const ANS=st.all?job.A.filter(a=>a.r).map(a=>as(a,()=>({r:a.r,e:score(a.r),q:a.q,no:a.no,B:cut(a)}))):[{r:res.r,e:score(res.r),q:st.q.trim(),no:'',B:res.B}],bodies=ANS.map(a=>arr(a.r.remarks).slice(0,24).map(x=>({...x,...spot(x),a})));
+  // remarks in the margin: each at its line, pushed down when the one above needs room
+  const margin=(R,H)=>{let y=20;const f='25px Pen, cursive';return R.sort((a,b)=>a.top-b.top).map(x=>{const L=wrap(tr(x.note),W-PW-70,f),at=Math.max(y,x.top/100*H-6);y=at+34*L.length+42;return{x,L,at,end:y}})};
+  const ink=(g,N,H)=>{let was=-99;for(const{x,L,at}of N){const c=COL[kd(x.kind)],py=Math.max(x.top/100*H,was+36);was=py;g.strokeStyle=g.fillStyle=c;g.lineWidth=2.5;g.beginPath();g.moveTo(PW-34,py);g.quadraticCurveTo(PW,py,PW+22,at+22);g.stroke();
+      g.font='bold 34px sans-serif';g.lineWidth=5;g.beginPath();const k=kd(x.kind);if(k=='good'){g.moveTo(PW-72,py-2);g.lineTo(PW-60,py+13);g.lineTo(PW-36,py-20);g.stroke()}else if(k=='error'){g.moveTo(PW-66,py-13);g.lineTo(PW-42,py+13);g.moveTo(PW-42,py-13);g.lineTo(PW-66,py+13);g.stroke()}else g.fillText(k=='add'?'+':k=='language'?'~':'?',PW-62,py+12);
+      g.font='bold 20px sans-serif';g.fillText(T(KI[k][1]),PW+30,at+24);g.font='25px Pen, cursive';L.forEach((l,i)=>g.fillText(l,PW+30,at+56+i*34))}};
+  const used=pages.length?pages.map((p,i)=>i).filter(i=>ANS.some(a=>a.B?.some(q=>q.p==i+1))):[];
+  if(used.length&&ANS[0].B)for(const i of used){tell(`${T('Page')} ${i+1} / ${pages.length}`);const im=await createImageBitmap(pages[i].b),H=im.height*PW/im.width,N=margin(bodies.flat().filter(x=>x.pg===i),H),[c,g]=sheet(Math.max(H,(N.at(-1)?.end||0)+20));g.drawImage(im,0,0,PW,H);im.close();g.strokeStyle='#d8b4b6';g.lineWidth=2;g.beginPath();g.moveTo(PW+8,0);g.lineTo(PW+8,c.height);g.stroke();ink(g,N,H);await keep(c)}
+  else for(const[j,a]of ANS.entries()){ // a typed answer: the text on the left
+    const t=a.B?a.B.map(p=>p.b.map(b=>b.t).join('\n')).join('\n'):st.text.trim(),f='25px Georgia, serif',P=t.split(/\n+/).map(p=>wrap(p,PW-130,f)),H=P.reduce((x,p)=>x+p.length*42+22,80);let y=70;const Y=[];P.forEach(p=>{p.forEach(l=>{Y.push([l,y]);y+=42});y+=22});
+    const R=bodies[j].map(x=>{const q=String(x.quote||'').toLowerCase().split(/\s+/).slice(0,4).join(' '),all=Y.map(l=>l[0]).join(' ').toLowerCase();let at=all.indexOf(q),k=0;for(;k<Y.length-1&&at>Y[k][0].length;k++)at-=Y[k][0].length+1;return{...x,top:(Y[Math.min(k,Y.length-1)][1]-8)/H*100}}),N=margin(R,H),[c,g]=sheet(Math.max(H,(N.at(-1)?.end||0)+20));g.fillStyle='#1a1a1a';g.font=f;Y.forEach(([l,y])=>g.fillText(l,40,y));ink(g,N,H);await keep(c)}
+  for(const a of ANS){const o=[],put=(t,f,c,x=60,w=W-120,lh=36,gap=0)=>{for(const l of wrap(t,w,f))o.push([l,f,c,x,lh]);if(gap)o.push(['','',c,x,gap])},h=t=>put(T(t),'bold 28px sans-serif','#1a1a1a',60,W-120,44),pen='27px Pen, cursive',tot=a.e.tot,mx=OUT(a.e);
+    put((a.no?a.no+'  ':'')+a.q,'bold 28px Georgia, serif','#1a1a1a',60,W-420,40,30);while(o.reduce((x,l)=>x+l[4],0)<190)o.push(['','','',0,20]);
+    if(a.B&&a.r.sure<SURE)put(T('Much of this handwriting could not be read well, so the marks are not reliable yet and are probably too low.'),'bold 24px sans-serif',RED,60,W-120,34,24);
+    h('Marks by segment');a.e.seg.forEach(s=>put(`${T(s.n)}:  ${s.skip?'–':s.got+' / '+s.max}`,'25px sans-serif','#1a1a1a',60,W-120,38));o.push(['','','',0,22]);
+    h('Closing remark');put(last(a.r).map(tr).join(' '),pen,RED,60,W-120,40,22);
+    const M=[...arr(a.r.missing),...arr(a.r.value)];if(M.length){h('Add these points');M.forEach(x=>put('+  '+(x.b&&!String(x.t).startsWith(x.b)?tr(x.b)+': ':'')+tr(x.t),pen,COL.add,60,W-120,38,8));o.push(['','','',0,16])}
+    if(a.r.keys?.add?.length){h('Add these key words');put(a.r.keys.add.join(', '),pen,COL.add,60,W-120,40,22)}
+    if(arr(a.r.next).length){h('For your next answer');arr(a.r.next).forEach((x,i)=>put(`${i+1}.  ${tr(x)}`,pen,RED,60,W-120,38,6))}
+    put(T('The marks are worked out by a program and are a guide, not an official score.')+' Mimansa: Where Inquiry Meets UPSC, by Arpit Jain','20px sans-serif','#666',60,W-120,30);
+    const H=o.reduce((x,l)=>x+l[4],0)+130,[c,g]=sheet(H);let y=80;for(const[t,f,cl,x,lh]of o){if(t){g.font=f;g.fillStyle=cl;g.fillText(t,x,y)}y+=lh}
+    g.strokeStyle=g.fillStyle=RED;g.lineWidth=6;g.beginPath();g.ellipse(W-190,130,120,88,-.08,0,7);g.stroke();g.textAlign='center';g.font='58px Pen, cursive';g.fillText(`${tot} / ${mx}`,W-190,150);await keep(c)}
+  const F=bind(out),u=URL.createObjectURL(F),l=document.createElement('a');l.href=u;l.download='checked-copy.pdf';document.body.append(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),6e4);window.ckFile=F}
+// A plain PDF with one picture on each page
+function bind(I){const enc=new TextEncoder(),P=[],at=[];let n=0;const w=x=>{const b=typeof x=='string'?enc.encode(x):x;P.push(b);n+=b.length},ob=(i,f)=>{at[i]=n;w(i+' 0 obj\n');f();w('\nendobj\n')};w('%PDF-1.4\n');ob(1,()=>w('<</Type/Catalog/Pages 2 0 R>>'));ob(2,()=>w(`<</Type/Pages/Count ${I.length}/Kids[${I.map((_,i)=>3+i*3+' 0 R').join(' ')}]>>`));
+  I.forEach((p,i)=>{const k=3+i*3,W=720,H=(W*p.h/p.w).toFixed(1),s=`q ${W} 0 0 ${H} 0 0 cm /I Do Q`;ob(k,()=>w(`<</Type/Page/Parent 2 0 R/MediaBox[0 0 ${W} ${H}]/Resources<</XObject<</I ${k+1} 0 R>>>>/Contents ${k+2} 0 R>>`));ob(k+1,()=>{w(`<</Type/XObject/Subtype/Image/Width ${p.w}/Height ${p.h}/ColorSpace/DeviceRGB/BitsPerComponent 8/Filter/DCTDecode/Length ${p.d.length}>>\nstream\n`);w(p.d);w('\nendstream')});ob(k+2,()=>w(`<</Length ${s.length}>>\nstream\n${s}\nendstream`))});
+  const x=n,c=3+I.length*3;w(`xref\n0 ${c}\n0000000000 65535 f \n${Array.from({length:c-1},(_,i)=>String(at[i+1]).padStart(10,'0')+' 00000 n \n').join('')}trailer\n<</Size ${c}/Root 1 0 R>>\nstartxref\n${x}\n%%EOF`);return new Blob(P,{type:'application/pdf'})}
+const band=pc=>pc>=59?'Outstanding':pc>=54?'Very good':pc>=46?'Good':pc>=30?'Average, can improve':'Needs more work';
 function board(){
   if(!job?.A)return;const o=$('ck-out'),op=[...o.querySelectorAll('details[data-a][open]')].map(d=>d.dataset.a),A=job.A,E1=A.map(a=>a.r?as(a,()=>{const e=score(a.r);return{...e,out:OUT(e)}}):null),done=A.reduce((x,a,i)=>x+(a.r?E1[i].out:a.at?0:a.m),0),tot=E1.reduce((x,e)=>x+(e?.tot||0),0),pend=A.some(a=>a.at&&!a.r),np=job.n;
   // the pattern of the whole copy: which segment earns and which loses, over all answers
@@ -219,7 +257,7 @@ function board(){
   ${!pend&&P.length?`<h2>The copy as a whole</h2><table class="ckg"><tbody>${P.map(x=>`<tr><th scope="row">${x.n}</th><td><b>${x.g}</b> / ${x.m}<i><u style="width:${x.v*100}%"></u></i></td><td></td></tr>`).join('')}</tbody></table>${plan.length?`<h3>What to work on first</h3><ol class="pts">${plan.map(x=>`<li>${say(x)}</li>`).join('')}</ol>`:''}`:''}
   <h2>Marks by question</h2><p>Check the pages of each answer. If a page number is wrong, change it and press the button below the table.</p><div class="scroll"><table class="ckq"><thead><tr><th>Question</th><th>Pages</th><th>Marks</th><th>Result</th></tr></thead><tbody>${A.map((a,i)=>`<tr><th scope="row"><button class="link" data-ck="goq" data-i="${i}">${say(a.no)||i+1}</button> <span>${say(a.q.slice(0,130))}${a.q.length>130?'…':''}</span></th><td class="mp">${sel(i,0,a.at?.[0][0])} ${sel(i,1,a.at?.[1][0])}</td><td>${a.r?`<b>${E1[i].tot}</b> / ${E1[i].out}`:`${a.m}`}</td><td>${a.r?band(E1[i].tot/E1[i].out*100):a.at?'Waiting':'Not attempted'}</td></tr>`).join('')}</tbody></table></div><div class="row"><button class="quiet" data-ck="remap">Mark again with these pages</button></div>
   <h2>Each answer</h2>${A.map((a,i)=>a.r?`<details class="cka" id="cka${i}" data-a="${i}"${op.includes(''+i)?' open':''}><summary><b>${say(a.no)}</b> <span>${E1[i].tot} / ${E1[i].out}</span></summary><p class="cq2">${say(a.q)}</p>${as(a,()=>report(a.r,cut(a),'q'+i+'-'))}</details>`:'').join('')}
-  <div class="row"><button data-ck="copy">Copy the marking</button></div>${foot}</section>`}
+  <div class="row">${pend?'':'<button data-ck="pdf">Download the checked copy</button>'}<button class="quiet" data-ck="copy">Copy the marking</button></div>${foot}</section>`}
 const plain=()=>{const o=$('ck-out');o.querySelectorAll('details').forEach(d=>d.open=true);const t=o.innerText;return(st.all?'':st.q.trim()+'\n\n')+t};
 // Corrected text goes back into the page it came from
 function fix(box){box.querySelectorAll('[data-tr]').forEach(t=>{const p=+t.dataset.tr,L=t.value.split('\n').filter(x=>x.trim()),put=(b,o)=>L.map((x,i)=>({y:(b[i]||b.at(-1)||{y:5}).y,t:x,c:b[i]?.t==x?b[i].c:1}));
@@ -235,6 +273,7 @@ async function click(e){
   else if(k=='again'){if(busy)return;const box=b.closest('details');box.dataset.i=(b.dataset.i.match(/\d+/)||[''])[0];fix(box);if(st.all){delete job.A[+box.dataset.i].r;store();begin(each)}else begin(async say=>{say('Marking the answer.');res={r:await markOne(BL(),true,say),B:BL()};show()})}
   else if(k=='pick'){await pick(b.dataset.l,b.dataset.q);b.closest('details').open=false;ask()}
   else if(k=='pin'){e.preventDefault();const n=$('ckr'+b.dataset.i);n.scrollIntoView({block:'nearest',behavior:calm?'auto':'smooth'});document.querySelectorAll('.ckn .on').forEach(x=>x.classList.remove('on'));n.classList.add('on')}
+  else if(k=='pdf'){if(busy||b.disabled)return;b.disabled=true;const t=b.textContent;try{await checked(x=>b.textContent=x)}catch(e){console.warn(e);b.textContent='The file could not be made. Try again.';await new Promise(r=>setTimeout(r,2500))}b.disabled=false;b.textContent=t}
   else if(k=='copy')copy(plain(),t=>{b.textContent=t;setTimeout(()=>b.textContent='Copy the marking',2500)});
   else if(k=='new'){pages=[];res=null;st.text='';st.q='';st.s=0;st.ref=null;$('ck-out').innerHTML='';thumbs();ask();$('ck-q').focus()}
 }

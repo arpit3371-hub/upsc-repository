@@ -2,3 +2,4 @@ What "Check my copy" uses to read handwriting and compare sentences. Everything 
 enc.onnx, dec.onnx, pieces.json: TrOCR small, handwritten (Microsoft, MIT licence), converted by the Xenova project.
 mini.onnx, words.json: all-MiniLM-L6-v2 (sentence-transformers, Apache License 2.0), converted by the Xenova project.
 ort*: ONNX Runtime Web (Microsoft, MIT licence). ../pdf*.js: PDF.js (Mozilla, Apache License 2.0).
+../pen-en.woff2, ../pen-hi.woff2: Kalam, the hand in which the remarks are written (Indian Type Foundry, SIL Open Font License 1.1).

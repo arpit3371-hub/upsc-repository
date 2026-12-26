@@ -35,49 +35,48 @@ const SG0=['demand','intro','body','value','form','close'],
   sol:['Understanding of the problem','Given data and principle','Method and working','Accuracy, units and diagrams','Neatness and order','Final result'],
   essay:['Understanding of the topic','Introduction','Range and depth of ideas','Examples, quotations and evidence','Flow, order and language','Conclusion']},
  SH={std:{10:[2,1,4,1,1,1],15:[2.5,1.5,6.5,2,1,1.5],20:[3.5,2,8.5,2.5,2,1.5]},sol:{10:[1.5,1.5,4,1.5,.5,1],15:[2,2,6,3,.5,1.5],20:[2.5,2.5,8.5,4,1,1.5]},essay:{125:[20,10,40,20,25,10]}};
-const MAXP=64; // a full test booklet of 60 pages and a few more
+const MAXP=120;
 const mode=()=>st.t=='essay'?'essay':solv()?'sol':'std',shares=()=>{const T=SH[mode()];if(T[st.m])return T[st.m];const b=mode()=='essay'?125:15,a=T[b].map(v=>Math.max(.5,Math.round(v*st.m/b*2)/2));a[2]=Math.max(.5,st.m-a.reduce((x,y,i)=>i==2?x:x+y,0));return a},names=()=>SN[mode()];
 const ES=[['Essay topic','Find the question hidden in the topic, take a clear line on it, and carry that line through the whole essay.',['An opening scene, story or idea that leads to the topic','What the topic means, and your central line','Several sides: person, society, history, economy, polity, nature, technology, ethics','The strongest opposite view, and your reply','An end that returns to the opening']]],SO=[['Solve or derive','Write what is given, name the principle, show each step, and state the result with its unit.',['Given data and what is to be found','Principle or formula, with symbols explained','Steps in order','Result with unit and a quick check']]];
-let st={q:'',m:15,t:'gs2',o:'psir',s:0,ref:null,text:'',all:0},job=null,pages=[],busy=0,stopped=0,res=null,recs=null;
+let st={q:'',m:15,t:'gs2',o:'psir',s:0,ref:null,text:'',all:1,au:1},job=null,pages=[],busy=0,stopped=0,res=null,recs=null;
 const words=s=>(s.trim().match(/\S+/g)||[]).length;
 const dir=q=>{if(st.t=='essay')return ES.map(x=>[0,...x]);if(solv())return SO.map(x=>[0,...x]);const P=parts(q),all=DW.filter(d=>P.some(p=>one(p).includes(d)));return all.slice(0,4)};
 const one=q=>{let a=DW.filter(d=>d[0].test(q));if(/critically|आलोचनात्मक|समालोचनात्मक/i.test(q))a=a.filter(d=>!/^(Examine|Analyse|Evaluate or assess|Discuss|Comment)$/.test(d[1]));const w=a.filter(d=>d[1]!='Direct question');return(w.length?w:a).slice(0,2)};
 const parts=q=>{const p=q.split(/(?=\([a-e]\)\s)/).map(s=>s.trim()).filter(s=>/^\([a-e]\)/.test(s));if(p.length>1)return p;const s=q.replace(/\s+/g,' ').match(/[^.?!।]+[.?!।]+["”]?/g)||[q];return s.map(x=>x.trim()).filter(x=>x.length>8)};
 function view(){
   const v=$('v-check');if(v.dataset.on){ask();return}v.dataset.on=1;
-  v.innerHTML=`<h1>Check my copy</h1><p>Upload the photos or PDF of your answer, or type it. It is read and marked on your own device with the notes, model answers, judgments and figures of Mimansa. Nothing is sent anywhere.</p>
+  v.innerHTML=`<h1>Check my copy</h1><p>Put in the PDF of your copy. The questions are read from the copy itself, each answer is found and marked with the notes, model answers, judgments and figures of Mimansa, and you get the checked copy back. Everything happens on your own device. Nothing is sent anywhere.</p>
   <ol class="ck">
-  <li><h2>The question</h2>
-    <div class="chips" role="group" aria-label="What do you want to check?"><button data-ck="one">One answer</button><button data-ck="all">Whole test copy, up to 60 pages</button></div>
-    <label for="ck-q"><span id="ck-ql"></span><textarea id="ck-q" rows="3" maxlength="30000"></textarea></label>
-    <label class="ckf2" id="ck-qfl" for="ck-qf">Or take the questions from a PDF of the question paper<input id="ck-qf" type="file" accept="application/pdf"></label><p id="ck-qm" role="status"></p>
+  <li><h2>Your copy</h2>
+    <label class="ckf" for="ck-f"><b>Choose the PDF of your copy</b><span>One answer or a full test, with the questions written or printed on it. Photos of the pages work too.</span><input id="ck-f" type="file" accept="application/pdf,image/jpeg,image/png,image/webp" multiple></label><p id="ck-fm" role="status"></p><div id="ck-pg" class="ckpg"></div>
+    <div class="tools two ckt"><label for="ck-t">Paper<select id="ck-t"><option value="auto">Find it from the copy</option>${TYP.map(([k,n])=>`<option value="${k}">${n}</option>`).join('')}</select></label><label for="ck-o" id="ck-ol">Optional subject<select id="ck-o"></select></label></div>
+    <label class="ckx1" for="ck-n" id="ck-nl"><input type="checkbox" id="ck-n"> This is a numerical, proof or derivation</label>
+    <label class="ckx1" for="ck-fast"><input type="checkbox" id="ck-fast"> Quick reading: faster and lighter, with more mistakes</label></li>
+  <li><h2>The check</h2><div id="ck-go"></div><div id="ck-bar" hidden><i></i></div><p id="ck-msg" role="status"></p></li></ol>
+  <details class="ckp" id="ck-ty"><summary>No PDF? Type an answer instead</summary>
+    <label for="ck-q">The question<textarea id="ck-q" rows="3" maxlength="6000"></textarea></label>
     <details class="ckp" id="ck-pk"><summary>Or choose one from Mimansa</summary><label for="ck-s">Search the questions<input id="ck-s" type="search" autocomplete="off"></label><ul id="ck-l"></ul></details>
-    <div class="tools two ckt"><label for="ck-t">Paper<select id="ck-t">${TYP.map(([k,n])=>`<option value="${k}">${n}</option>`).join('')}</select></label><label for="ck-m" id="ck-ml">Marks<select id="ck-m"></select></label></div>
-    <label for="ck-o" id="ck-ol">Optional subject<select id="ck-o"></select></label><label class="ckx1" for="ck-n" id="ck-nl"><input type="checkbox" id="ck-n"> This is a numerical, proof or derivation</label>
-    <div id="ck-d" role="status"></div></li>
-  <li><h2>Your answer</h2>
-    <label class="ckf" for="ck-f"><b>Add photos or a PDF</b><span>One photo for each page, in order, in good light.</span><input id="ck-f" type="file" accept="image/jpeg,image/png,image/webp,application/pdf" multiple></label><label class="ckx1" for="ck-fast"><input type="checkbox" id="ck-fast"> Quick reading: faster and lighter, with more mistakes</label><p id="ck-fm" role="status"></p><div id="ck-pg" class="ckpg"></div>
-    <label for="ck-a" id="ck-al">Or type your answer<textarea id="ck-a" rows="9" maxlength="20000"></textarea></label><p id="ck-w"></p></li>
-  <li><h2>The check</h2><div id="ck-go"></div><div id="ck-bar" hidden><i></i></div><p id="ck-msg" role="status"></p></li></ol><div id="ck-out" tabindex="-1"></div>`;
+    <label for="ck-m" id="ck-ml">Marks<select id="ck-m"></select></label><div id="ck-d" role="status"></div>
+    <label for="ck-a" id="ck-al">Your answer<textarea id="ck-a" rows="9" maxlength="20000"></textarea></label><p id="ck-w"></p><div class="row"><button data-ck="full">Mark the typed answer</button></div><p id="ck-tm" role="status"></p></details><div id="ck-out" tabindex="-1"></div>`;
   $('ck-q').addEventListener('input',()=>{st.q=$('ck-q').value;st.ref=null;ask()});
   const O=MM.opts(),og=l=>O.filter(o=>!!o.lit==l).map(o=>`<option value="${E(o.id)}">${E(o.name)}</option>`).join('');$('ck-o').innerHTML=`<optgroup label="Subjects">${og(false)}</optgroup><optgroup label="Literature">${og(true)}</optgroup>`;
-  $('ck-t').addEventListener('change',()=>{st.t=$('ck-t').value;st.ref=null;ask()});$('ck-o').addEventListener('change',()=>{st.o=$('ck-o').value;st.ref=null;ask()});$('ck-n').addEventListener('change',()=>{st.s=$('ck-n').checked?1:0;ask()});$('ck-m').addEventListener('change',()=>{st.m=+$('ck-m').value;ask()});
+  const other=()=>{st.ref=null;if(job&&!busy&&!st.au){job.t=st.t;job.o=st.o;job.A.forEach(a=>delete a.r);store();board()}ask()};$('ck-t').addEventListener('change',()=>{const v=$('ck-t').value;st.au=v=='auto'?1:0;if(!st.au)st.t=v;other()});$('ck-o').addEventListener('change',()=>{st.o=$('ck-o').value;other()});$('ck-n').addEventListener('change',()=>{st.s=$('ck-n').checked?1:0;other()});$('ck-m').addEventListener('change',()=>{st.m=+$('ck-m').value;ask()});
   $('ck-a').addEventListener('input',()=>{st.text=$('ck-a').value;ask()});
-  $('ck-f').addEventListener('change',e=>add([...e.target.files]));$('ck-qf').addEventListener('change',e=>paper([...e.target.files]));
+  $('ck-f').addEventListener('change',e=>add([...e.target.files]));
   $('ck-s').addEventListener('input',seek);
-  v.addEventListener('click',click);try{const o=JSON.parse(localStorage.getItem('aj-copy')||'null');if(o?.B&&!job){job=o;job.old=1;st.all=1;st.t=o.t;st.o=o.o}}catch{}ask();ready();if(job)board();
+  v.addEventListener('click',click);try{const o=JSON.parse(localStorage.getItem('aj-copy')||'null');if(o?.B&&!job){job=o;job.old=1;st.t=o.t;st.o=o.o}}catch{}ask();ready();if(job)board();
 }
 function ready(){go()}
 function go(){
   const e=$('ck-go');if(!e)return;const left=job&&job.A.some(a=>a.at&&!a.r);
-  e.innerHTML=`<div class="row"><button data-ck="${st.all?'whole':'full'}"${busy?' disabled':''}>${st.all?left||pages.some(p=>p.r)&&!job?'Continue the marking':'Mark the whole copy':'Mark my copy'}</button>${busy?'<button class="quiet" data-ck="stop">Stop</button>':''}${job&&!busy?'<button class="quiet" data-ck="drop">Remove this copy</button>':''}</div>${AWAY?`<p class="warn"><span>Photos are read on the main website. A typed answer can be marked here.</span> <a href="${MAIN}" target="_blank" rel="noopener">Open the main website</a></p>`:''}<p>Photos, text and marks stay on this device. The first time, the reader is downloaded (about 120 MB, better on Wi-Fi). After that it is kept on the device.</p>${st.all?'<p>A copy of 60 pages takes about 10 to 40 minutes, depending on the device. Keep this page open. You can stop and continue.</p>':''}`;
+  const wait_=job&&job.A.some(a=>words(a.q)<3);
+  e.innerHTML=`<div class="row"><button data-ck="whole"${busy?' disabled':''}>${left&&!wait_||pages.some(p=>p.r)&&!job?'Continue the marking':'Check my copy'}</button>${busy?'<button class="quiet" data-ck="stop">Stop</button>':''}${job&&!busy?'<button class="quiet" data-ck="drop">Remove this copy</button>':''}</div>${AWAY?`<p class="warn"><span>Photos are read on the main website. A typed answer can be marked here.</span> <a href="${MAIN}" target="_blank" rel="noopener">Open the main website</a></p>`:''}<p>Photos, text and marks stay on this device. The first time, the reader is downloaded (about 120 MB, better on Wi-Fi). After that it is kept on the device.</p>${pages.length>8?'<p>A long copy takes about 10 to 40 minutes, depending on the device. Keep this page open. You can stop and continue.</p>':''}`;
 }
 function ask(){
-  const M=st.t=='essay'?[125]:st.t=='case'?[20]:[10,15,20];if(!M.includes(st.m))st.m=M.length>1?15:M[0];const q=st.q.trim(),d=dir(q),L=lim(),w=words(st.text),P=parts(q),two=st.t!='essay'&&st.t!='case'&&P.length>1,al=!!st.all;document.querySelectorAll('#v-check .chips button').forEach(b=>b.setAttribute('aria-pressed',(b.dataset.ck=='all')==al));
-  $('ck-ql').textContent=al?'Paste the question paper, one question on each line with its number and marks':'Write the question exactly as it was asked';for(const[i,h]of[['ck-qfl',!al],['ck-pk',al],['ck-ml',al],['ck-al',al],['ck-w',al]])$(i).hidden=h;go();
-  $('ck-m').innerHTML=M.map(m=>`<option>${m}</option>`).join('');$('ck-ol').hidden=st.t!='opt';$('ck-nl').hidden=al||st.t!='opt'||!SOLVE.includes(st.o);$('ck-o').value=st.o;$('ck-n').checked=!!st.s;
-  if($('ck-q').value!=st.q)$('ck-q').value=st.q;$('ck-m').value=st.m;$('ck-t').value=st.t;if($('ck-a').value!=st.text)$('ck-a').value=st.text;
-  $('ck-d').innerHTML=al||q.length<8?'':`<div class="ans"><h3>What this question asks</h3>${two?`<ol>${P.map(p=>{const o=solv()?[]:one(p);return`<li>${E(p)}${o.length?`<br><strong>${o.map(x=>`<span>${x[1]}</span>`).join(', ')}:</strong> <span>${o[0][2]}</span>`:''}</li>`}).join('')}</ol>`:d.length?d.map(x=>`<p><strong><span>${x[1]}</span>:</strong> <span>${x[2]}</span></p>`).join(''):'<p>No direction word was found. Check that the question is complete.</p>'}${d.length?`<p><strong>A frame that fits:</strong></p><ul>${d[two&&!solv()?d.length-1:0][3].map(x=>`<li>${x}</li>`).join('')}</ul>`:''}${solv()?'':`<p><strong>Length:</strong> <span>about ${L} words for ${st.m} marks</span></p>`}${st.ref?'<p>Your copy will also be compared with the model answer on Mimansa.</p>':''}</div>`;
+  const M=st.t=='essay'?[125]:st.t=='case'?[20]:[10,15,20];if(!M.includes(st.m))st.m=M.length>1?15:M[0];const q=st.q.trim(),d=dir(q),L=lim(),w=words(st.text),P=parts(q),two=st.t!='essay'&&st.t!='case'&&P.length>1;go();
+  $('ck-m').innerHTML=M.map(m=>`<option>${m}</option>`).join('');$('ck-ol').hidden=st.au||st.t!='opt';$('ck-nl').hidden=st.au||st.t!='opt'||!SOLVE.includes(st.o);$('ck-o').value=st.o;$('ck-n').checked=!!st.s;
+  if($('ck-q').value!=st.q)$('ck-q').value=st.q;$('ck-m').value=st.m;$('ck-t').value=st.au?'auto':st.t;if($('ck-a').value!=st.text)$('ck-a').value=st.text;
+  $('ck-d').innerHTML=q.length<8?'':`<div class="ans"><h3>What this question asks</h3>${two?`<ol>${P.map(p=>{const o=solv()?[]:one(p);return`<li>${E(p)}${o.length?`<br><strong>${o.map(x=>`<span>${x[1]}</span>`).join(', ')}:</strong> <span>${o[0][2]}</span>`:''}</li>`}).join('')}</ol>`:d.length?d.map(x=>`<p><strong><span>${x[1]}</span>:</strong> <span>${x[2]}</span></p>`).join(''):'<p>No direction word was found. Check that the question is complete.</p>'}${d.length?`<p><strong>A frame that fits:</strong></p><ul>${d[two&&!solv()?d.length-1:0][3].map(x=>`<li>${x}</li>`).join('')}</ul>`:''}${solv()?'':`<p><strong>Length:</strong> <span>about ${L} words for ${st.m} marks</span></p>`}${st.ref?'<p>Your copy will also be compared with the model answer on Mimansa.</p>':''}</div>`;
   $('ck-w').textContent=w?solv()?`${w} words`:`${w} words of about ${L}`:'';
 }
 // ---- choosing a question
@@ -89,29 +88,29 @@ async function seek(){
 async function pick(link,q){
   let c=null;if(link[0]=='m'){c=find(link);if(c){st.t=c.essay?'essay':c.paper=='GS4'?(c.case?'case':'eth'):({GS1:'gs1',GS2:'gs2',GS3:'gs3'}[c.paper]||'gs2');st.q=(c.case?c.case+'\n\n':'')+c.q}}
   else{const n=await loadNote(link.slice(2));c=(n?.qa||[]).find(a=>a.q==q);if(c){st.t=n.opt?'opt':n.gs=='GS4'?'eth':({GS1:'gs1',GS2:'gs2',GS3:'gs3'}[n.gs]||'gs2');if(n.opt)st.o=n.opt;st.s=0;st.q=c.q}}
-  if(!c)return;st.m=[10,15,20,125].includes(+c.marks)?+c.marks:15;st.ref=c;st.link=link;
+  if(!c)return;st.m=[10,15,20,125].includes(+c.marks)?+c.marks:15;st.ref=c;st.link=link;st.au=0;
 }
-async function open(link,q){view();await pick(link,q);ask();$('ck-q').focus({preventScroll:true})}
+async function open(link,q){view();await pick(link,q);$('ck-ty').open=true;ask();$('ck-q').focus({preventScroll:true})}
 // ---- photos and PDF pages, made smaller on the device
 const script=u=>new Promise((y,n)=>{const s=document.createElement('script');s.src=u;s.onload=y;s.onerror=n;document.head.append(s)});
+// Text that stands in the PDF itself, line by line with its height on the page. A page without a picture is a typed page
+async function layer(p,b){const L=[];for(const t of(await p.getTextContent()).items){if(!t.str.trim())continue;const[,y]=b.convertToViewportPoint(t.transform[4],t.transform[5]),v=y/b.height*100-1,l=L.find(l=>Math.abs(l.y-v)<.8);l?l.t+=(/\s$/.test(l.t)?'':' ')+t.str:L.push({y:v,t:t.str})}
+  L.sort((a,b)=>a.y-b.y);const n=L.reduce((a,l)=>a+words(l.t),0);if(n<4)return null;const O=pdfjsLib.OPS,f=(await p.getOperatorList()).fnArray,img=f.includes(O.paintImageXObject)||f.includes(O.paintJpegXObject)||f.includes(O.paintInlineImageXObject);return{L:L.map(l=>({y:l.y,t:l.t.replace(/\s+/g,' ').trim(),c:1})),typed:!img&&n>25}}
 async function pdf(f,cb){
   if(!window.pdfjsLib){await script('lib/pdf.min.js');await script('lib/pdf.worker.min.js')}
   const d=await pdfjsLib.getDocument({data:await f.arrayBuffer(),isEvalSupported:false}).promise;let n=0;
-  for(let i=1;i<=Math.min(d.numPages,MAXP);i++){const p=await d.getPage(i),b=p.getViewport({scale:1}),v=p.getViewport({scale:1600/Math.max(b.width,1)}),c=document.createElement('canvas');c.width=v.width;c.height=v.height;await p.render({canvasContext:c.getContext('2d'),viewport:v}).promise;p.cleanup();await cb(c);n++}d.destroy();return n}
+  for(let i=1;i<=Math.min(d.numPages,MAXP);i++){const p=await d.getPage(i),b=p.getViewport({scale:1}),v=p.getViewport({scale:1600/Math.max(b.width,1)}),c=document.createElement('canvas');c.width=v.width;c.height=v.height;await p.render({canvasContext:c.getContext('2d'),viewport:v}).promise;const x=await layer(p,b).catch(()=>null);p.cleanup();await cb(c,x);n++}d.destroy();return n}
 async function pic(f,cb){const b=await createImageBitmap(f,{imageOrientation:'from-image'}),k=Math.min(1,1600/b.width,2600/b.height),c=document.createElement('canvas');c.width=b.width*k;c.height=b.height*k;c.getContext('2d').drawImage(b,0,0,c.width,c.height);b.close();await cb(c)}
 const blob=c=>new Promise(r=>c.toBlob(r,'image/jpeg',.88));
 const load=(f,cb)=>f.type=='application/pdf'||/\.pdf$/i.test(f.name)?pdf(f,cb):pic(f,cb);
 async function add(fs){
   const m=$('ck-fm');let bad=0,over=0;job=null;drop();
   for(const f of fs){if(f.size>3e8){bad++;continue}
-    try{await load(f,async c=>{if(pages.length>=MAXP){over=1;return}const t=document.createElement('canvas'),k=220/c.width;t.width=220;t.height=c.height*k;t.getContext('2d').drawImage(c,0,0,t.width,t.height);
-      pages.push({b:await blob(c),u:c.toDataURL('image/jpeg',.7),t:t.toDataURL('image/jpeg',.6),land:c.height<c.width});c.width=c.height=1;m.textContent=`${T('Reading the pages.')} ${pages.length}`})}catch(e){console.warn(e);bad++}}
-  $('ck-f').value='';m.textContent=bad?'One or more files could not be opened. Use clear JPG or PNG photos, or a PDF without a password.':over?`Only the first ${MAXP} pages were taken.`:pages.length?`${pages.length} pages added`:'';if(pages.length>8&&!st.all&&st.t!='essay'){st.all=1;ask()}thumbs();go()}
+    try{await load(f,async(c,x)=>{if(pages.length>=MAXP){over=1;return}const t=document.createElement('canvas'),k=220/c.width;t.width=220;t.height=c.height*k;t.getContext('2d').drawImage(c,0,0,t.width,t.height);
+      pages.push({b:await blob(c),u:c.toDataURL('image/jpeg',.7),t:t.toDataURL('image/jpeg',.6),land:c.height<c.width,flat:c.height<c.width*.5,x:x?.L,r:x?.typed?x.L:undefined});c.width=c.height=1;m.textContent=`${T('Reading the pages.')} ${pages.length}`})}catch(e){console.warn(e);bad++}}
+  $('ck-f').value='';m.textContent=bad?'One or more files could not be opened. Use clear JPG or PNG photos, or a PDF without a password.':over?`Only the first ${MAXP} pages were taken.`:pages.length?`${pages.length} pages added`:'';$('ck-out').innerHTML='';thumbs();go()}
 const thumbs=()=>{$('ck-pg').innerHTML=pages.map((p,i)=>`<figure><img src="${p.t}" alt="Page ${i+1} of your answer" loading="lazy"><figcaption><span>Page ${i+1}</span> <button class="link" data-ck="del" data-i="${i}">Remove</button></figcaption></figure>`).join('')};
 const drop=()=>{try{localStorage.removeItem('aj-copy')}catch{}},store=()=>{if(job)try{localStorage.setItem('aj-copy',JSON.stringify({...job,old:undefined}))}catch{}};
-async function paper(fs){const m=$('ck-qm');m.textContent='Reading the question paper.';try{if(!window.pdfjsLib){await script('lib/pdf.min.js');await script('lib/pdf.worker.min.js')}const d=await pdfjsLib.getDocument({data:await fs[0].arrayBuffer(),isEvalSupported:false}).promise;let o='';for(let i=1;i<=Math.min(12,d.numPages);i++){const c=await(await d.getPage(i)).getTextContent();let y=null;for(const t of c.items){if(y!==null&&Math.abs(t.transform[5]-y)>4)o+='\n';else if(o&&!/\s$/.test(o))o+=' ';o+=t.str;y=t.transform[5]}o+='\n'}
-    const q=paperQ(o);if(q.length<2)throw 0;st.q=q.map(x=>`${x.no}. ${x.q} (${x.m})`).join('\n');m.textContent='The questions are in the box above. Please check them.';ask()}catch{m.textContent='No questions could be taken from this PDF. It may be a scan. Please paste or type them.'}$('ck-qf').value=''}
-
 // The copy of the site on Claude cannot carry the reader's large files, so photos are read on the main website
 const MAIN='https://arpit3371-hub.github.io/upsc-repository/#check',AWAY=/(^|\.)(claude\.(ai|com)|claudeusercontent\.com)$/.test(location.hostname);
 // ---- the readers in the background. One on a phone, up to three on a computer
@@ -139,22 +138,83 @@ async function markOne(B,hand,say){
 const why=e=>{const m=String(e?.message||e);return m=='stop'?'Stopped.':'The reader could not start or a page could not be read. Check your connection, close other tabs and try again. A typed answer always works.'};
 const bar=(a,b)=>{$('ck-bar').hidden=!b;if(b)$('ck-bar').firstChild.style.width=100*a/b+'%'};
 // Every page once; finished pages are kept
-async function favs(){const o=new Set(),q=st.all?st.q:st.q;for(const w of (q.match(/[A-Za-z]{3,}/g)||[]))o.add(w.toLowerCase());try{const qs=st.all?paperQ(st.q).map(a=>a.q):[st.q];await know(false);for(const x of qs.slice(0,25)){const f=await refer(x,false);for(const p of f?.P||[])for(const w of (p.b+' '+p.t).match(/[A-Za-z]{4,}/g)||[])o.add(w.toLowerCase())}}catch(e){console.warn(e)}return[...o].slice(0,3000)}
-async function readAll(say){const fav=await favs();
+async function favs(Q){const o=new Set();try{await know(false);for(const q of Q.slice(0,25)){for(const w of(q.match(/[A-Za-z]{3,}/g)||[]))o.add(w.toLowerCase());const f=st.au?await guess([q],1):await refer(q,false);for(const p of f?.P||[])for(const w of(p.b+' '+p.t).match(/[A-Za-z]{4,}/g)||[])o.add(w.toLowerCase())}}catch(e){console.warn(e)}return[...o].slice(0,3000)}
+async function readAll(say){await know(false).catch(()=>{});let fav=await favs(st.q.trim().length>7?[st.q]:[]);
   const Q=pages.map((p,i)=>i).filter(i=>!pages[i].r),n=pages.length,t0=Date.now();let lines=0,done=n-Q.length;if(!Q.length)return;
   await load1('fast',say);let deep=!$('ck-fast').checked;if(deep)try{await load1('careful',say)}catch(e){if(stopped)throw e;console.warn(e);deep=false}
   const tell=()=>{const s=(Date.now()-t0)/1000,k=done-(n-Q0),left=k>0?s/k*(n-done):0;say(`${T('Reading the pages.')} ${done} / ${n}. ${lines} ${T('lines')}. ${left>90?`${T('Minutes left:')} ${Math.ceil(left/60)}.`:''}`);bar(done+.02,n)},Q0=Q.length;tell();
-  const one=async i=>{if(i)await run(i,{do:'ready',what:'fast'}).then(()=>deep&&run(i,{do:'ready',what:'careful'}));for(let k;(k=Q.shift())!==undefined;){let l0=0;const r=await run(i,{do:'page',b:pages[k].b,deep,fav},{line:a=>{lines+=a-l0;l0=a;tell()}});pages[k].r=r.map(x=>({y:x.y,t:x.t,c:x.c}));done++;tell()}};
+  const one=async i=>{if(i)await run(i,{do:'ready',what:'fast'}).then(()=>deep&&run(i,{do:'ready',what:'careful'}));for(let k;(k=Q.shift())!==undefined;){let l0=0;const r=await run(i,{do:'page',b:pages[k].b,deep,fav},{line:a=>{lines+=a-l0;l0=a;tell()}});pages[k].r=r;done++;tell();const f=asked(BL().filter(p=>p.p==k+1)).A;if(f.length&&!pages[k].flat&&n<=12&&deep){const w=await favs(f.map(a=>a.q));if(w.length>40)pages[k].r=await run(i,{do:'page',b:pages[k].b,deep,fav:w}).catch(e=>{if(stopped)throw e;return r});fav=[...new Set([...w,...fav])].slice(0,4000)}else if(f.length)fav=[...new Set([...await favs(f.map(a=>a.q)),...fav])].slice(0,4000)}};
   await Promise.all(Array.from({length:Math.min(MAXW,Q.length)},(_,i)=>one(i)))}
-const BL=()=>pages.map((p,i)=>({p:i+1,b:p.r||[]})),typed=()=>[{p:1,b:st.text.trim().split(/\n+/).filter(x=>x.trim()).map((t,i)=>({y:i,t}))}];
-async function begin(f){if(busy)return;const m=$('ck-msg'),say=t=>m.textContent=t;busy=1;stopped=0;go();const lock=await navigator.wakeLock?.request('screen').catch(()=>null);try{await f(say);say('')}catch(e){console.warn(e);say(T(why(e))+(pages.some(p=>p.r)?' '+T('The work done so far is kept. Press the button to continue.'):''))}lock?.release?.();bar(0,0);busy=0;go()}
+const BL=()=>pages.map((p,i)=>({p:i+1,b:p.r||[],x:p.x,flat:p.flat})),typed=()=>[{p:1,b:st.text.trim().split(/\n+/).filter(x=>x.trim()).map((t,i)=>({y:i,t}))}];
+async function begin(f,out='ck-msg'){if(busy)return;const m=$(out),say=t=>m.textContent=t;busy=1;stopped=0;go();const lock=await navigator.wakeLock?.request('screen').catch(()=>null);try{await f(say);say('')}catch(e){console.warn(e);say(T(why(e))+(pages.some(p=>p.r)?' '+T('The work done so far is kept. Press the button to continue.'):''))}lock?.release?.();bar(0,0);busy=0;go()}
 async function full(){
-  if(st.q.trim().length<8){$('ck-msg').textContent='Write or choose the question first.';return $('ck-q').focus()}
-  if(!pages.length&&words(st.text)<20){$('ck-msg').textContent='Add photos of your answer, or type at least 20 words.';return}
-  await begin(async say=>{const P=pages.length>0;if(P)await readAll(say);say('Marking the answer.');const B=P?BL():typed();if(P&&words(B.map(p=>p.b.map(b=>b.t).join(' ')).join(' '))<8)throw Error('empty');res={r:await markOne(B,P,say),B:P?B:null};show()})}
-// ---- a whole test copy
-function paperQ(t){const o=[];for(const l of t.split(/\n+/)){const s=l.trim();if(!s)continue;const m=/^(?:Q(?:uestion)?\s*\.?\s*)?(\d{1,2}\s*(?:\(?[a-e]\)?)?|\([a-e]\))\s*[.):\-]*\s+(.{6,})$/i.exec(s);if(m){let no=m[1].replace(/\s+/g,'');if(/^\(/.test(no)&&o.length)no=(o.at(-1).no.match(/^\d+/)||[''])[0]+no;o.push({no,q:m[2]})}else if(o.length)o.at(-1).q+=' '+s;else o.push({no:'1',q:s})}
-  return o.map(x=>{const m=/[([]?\s*(\d{1,3})\s*(?:marks?|अंक|m)?\s*[)\]]?\s*$/i.exec(x.q),v=m&&[5,10,12,15,20,25,50,125].includes(+m[1])&&/[([]|marks?|अंक/i.test(m[0])?+m[1]:0;return{no:x.no,q:v?x.q.slice(0,m.index).trim():x.q,m:v||(st.t=='essay'?125:15)}}).slice(0,40)}
+  if(st.q.trim().length<8){$('ck-tm').textContent='Write or choose the question first.';return $('ck-q').focus()}
+  if(words(st.text)<20){$('ck-tm').textContent='Type at least 20 words of your answer.';return}
+  $('ck-tm').textContent='';st.all=0;await begin(async say=>{say('Marking the answer.');if(st.au){await know(isH(st.text));await guess([st.q])}ask();res={r:await markOne(typed(),false,say),B:null};show()},'ck-tm')}
+// ---- the questions are read from the copy itself
+const ASK=/\b(critically|examine|evaluate|assess|analy[sz]e|discuss|comment|explain|elucidate|illustrate|justify|substantiate|compare|contrast|distinguish|differentiate|describe|trace|enumerate|highlight|bring out|account for|give reasons|suggest|identify|clarify|write (?:a |an |short )?(?:note|essay)|to what extent|how far|do you (?:agree|think)|what (?:is|are|do|does|was|were|role)|how (?:is|are|do|does|did|has|have|can)|why (?:is|are|do|does|did|has|have|was|were))\b|(?:कीजिए|कीजिये|करें|बताइए|लिखिए|समझाइए|दीजिए)/i;
+const MKS=/[\[({]?\s*1?(\d{1,3})\s*[-–]?\s*(?:m[aeo][a-z]{0,2}ks?|mks?|अंक|m\b)\s*[\])}]?|[\[(]\s*1?(10|12|15|20|25|50|125)\s*[\])]?\s*$|\b1?(10|12|15|20|125)\s*[\])]\s*$/i,WDS=/(\d{2,4})\s*(?:words?|शब्द)/i,HEAD=/\bU\W{0,3}P\W{0,3}S\W{0,3}C\b|question no|write any ?thing|in this part|general studies|^\W*page\b|^\W*\d{1,3}\W*$|candidate|roll no|do not write|इस भाग|प्रश्न संख्या/i;
+const mval=t=>{const w=WDS.exec(t),m=MKS.exec(t.replace(WDS,' '));let v=0;if(m){const r=(m[1]||m[2]||m[3]||'');for(const x of[m[0].replace(/\D/g,''),r,r.slice(1)])if([5,10,12,15,20,25,50,125].includes(+x)){v=+x;break}}if(!v&&w){const n=+w[1];v=n>=900?125:n>=350?20:n>=200?15:n>=100?10:0}return v},open_=t=>MKS.test(t)||WDS.test(t);
+const share_=t=>{const w=(t.match(/[A-Za-z]{3,}/g)||[]);return w.length?w.filter(x=>MK.has(x)||MK.has(x.replace(/(s|ed|ing|ly)$/i,''))).length/w.length:0};
+// Finds every question on the pages. A question is known by its number or its Q, its direction word, its marks and its place on the page
+function asked(B){
+  const U=[];for(const p of B){const L=p.b.map((b,i)=>({p:p.p,i,y:b.y,t:b.t,f:(b.f||b.t).replace(/\b[1lI][oO](?=\W*m)/g,'10').replace(/\b[lI]5(?=\W*m)/g,'15').replace(/([\[({]?\s*1?(?:5|10|12|15|20|25|50))\s*m[ao][nrvm][a-z]{1,2}\W{0,3}$/i,'$1 marks)'),c:b.c??1,h:b.h,flat:p.flat}));
+    // printed text that stands in the PDF is surer than any reading
+    for(const x of p.x||[])if(words(x.t)>2&&(isH(x.t)||share_(x.t)>=.8)){const n=L.filter(l=>Math.abs(l.y-x.y)<1.6).sort((a,b)=>Math.abs(a.y-x.y)-Math.abs(b.y-x.y))[0];if(n){n.t=n.f=x.t;n.c=1}else L.push({p:p.p,i:-1,y:x.y,t:x.t,f:x.t,c:1,flat:p.flat})}
+    L.sort((a,b)=>a.y-b.y);let k=0;for(const l of L){l.head=HEAD.test(l.t)&&words(l.t)<9&&!ASK.test(l.t);l.n=l.head||words(l.t)<3?k:k++;U.push(l)}}
+  const Q=[];let last=-1;
+  const lone=/^\W*1?(10|12|15|20|25|50|125)\W*$/,ansr=/^\W*(ans(wer)?|उत्तर|introduction|intro)\b/i,qno=/^\W*(q(ue|uestion)?(?![a-z])|\(?\d{1,3}\s*[.)\]:]\s*\S)/i;
+  for(let k=0;k<U.length;k++){const u=U[k];if(k<=last||u.head)continue;const s=u.t.replace(/^[^\p{L}\p{N}("“'‘]+/u,'');
+    let m=/^(?:q(?:ue|ues|uestion)?(?![a-z])|प्रश्न)\s*(?:no\.?)?\s*[.:\-–]*\s*\(?(\d{1,3})?\s*[.):\-–]*\s*(?:\(?([a-e])\s*[).:])?[.):\-–\s]*/i.exec(s),v=m?3:0;
+    if(!m&&(m=/^\(?(\d{1,3})\s*[.)\]:\-–]+\s*(?:\(?([a-e])\s*[).])?\s*/.exec(s)))v=1.5;else if(!m&&(m=/^\(([a-e])\)\s*/i.exec(s))){v=1.5;m=[m[0],'',m[1]]}
+    if(!m&&u.n<2&&(m=/^[ao09g@&]\s*[-–:.]\s+/i.exec(s)))v=1.5;
+    const top=u.n<3,front=top&&u.p==B[0]?.p;if(!v&&!top)continue;
+    // the end of the question: its marks, or the end of the sentence that asks
+    let e=-1,acc='',hard=0;const bare=t=>t.replace(MKS,' '),text=x=>{const t=x.f!=x.t&&(mval(x.f)&&!mval(x.t)&&share_(bare(x.f))>.7||share_(bare(x.f))>=share_(bare(x.t))&&words(x.f)>=words(bare(x.t))-1)?x.f:x.t;return x.c<.86?MK.mend(t):t};for(let j=k;j<Math.min(U.length,k+9);j++){const x=U[j];if(x.p>u.p+1||x.p>u.p&&U[j-1]&&(U[j+3]?.p==u.p))break;if(j>k){if(x.head&&!lone.test(x.t))continue;if(ansr.test(x.t)||qno.test(x.t)&&!lone.test(x.t))break}
+      acc+=(acc?' ':'')+(j==k?text({...x,t:s,f:x.f.replace(/^[^\p{L}\p{N}("“'‘]+/u,'')}).slice(m?m[0].length:0):text(x));const nx=U.slice(j+1,j+4).find(y=>!y.head||lone.test(y.t)),nt=nx?.t||'',part_=/\((b|c|d|ii|iii)\)/i.test(nt.slice(0,40))||/^\W*(b|c|d)\)/i.test(nt);
+      if(open_(x.t)||open_(x.f)||open_(acc.slice(-60))||e>=0&&lone.test(x.t)){hard=1;e=j;if(nx&&(lone.test(nt)||/^\W*(marks?|words?)\W*$/i.test(nt)))continue;break}
+      const on=/^[a-zऀ-ॿ]/.test(nt.trim())||part_||/\([b-e]\)\W*$/i.test(x.t)||!!nx&&open_(nt)&&words(nt)<14;
+      if(ASK.test(acc)||/\?/.test(acc)){const stop=/[.?।!:]["”’')]*\s*$/.test(x.t);
+        if(stop){e=j;if(part_||nx&&(open_(nt)||lone.test(nt))&&!qno.test(nt)||x.c>.95&&nx?.c>.95&&ASK.test(nt)&&!qno.test(nt))continue;break}
+        if(!on&&!/[.?](\s|$)/.test(nt.slice(0,70))&&!/\b(of|the|and|in|to|a|an|with|for|on|by|or|as|its|between|from|that|is|how|what|why|when)\W*$/i.test(x.t)&&!/\([b-e]\)\W*$/i.test(x.t)&&words(acc)>4){e=j;break}}
+      if(e>=0&&!on&&!open_(nt))break}
+    if(e<0){if(ASK.test(acc)&&v>=3&&words(acc)>4)e=k;else continue}
+    const d=ASK.test(acc),q=/\?/.test(acc),lead=/\?["”’)]*\s*$/.test(acc.trim())||acc.split(/(?<=[.?!।]["”’]?)\s+|\([a-e]\)\s*/).some(x=>{const i=x.search(ASK);return i>=0&&(i<14||/(कीजिए|कीजिये|करें|बताइए|लिखिए|समझाइए|दीजिए)/.test(x))}),A0=Q.at(-1),next=m?.[1]&&A0&&+m[1]>(parseInt(A0.no)||0)&&+m[1]<(parseInt(A0.no)||0)+4&&k-A0.e>7&&lead;
+    const sc=v+(hard?2.5:0)+(d?1.5:0)+(q?.7:0)+(v&&top||front?.8:0)+(front?.7:0)+(u.flat?1:0)+(next?.8:0);
+    if(sc<3.5||!v&&!hard&&!(front&&lead)||v<3&&!hard&&!lead||!d&&!q&&!hard||words(acc)<4)continue;
+    let sub=(m?.[2]||'').toLowerCase();if(sub=='a'&&/\(b\)/i.test(acc)){acc='(a) '+acc;sub=''}
+    const mk=mval(U[e].t)||mval(U[e].f)||mval(acc)||(lone.exec(U[e].t)||[])[1]||0;
+    let t=acc.replace(/([a-z])([A-Z])/g,'$1 $2').replace(/\s+([,.;:?!)])/g,'$1').replace(/#/g,'').replace(/\(?\s*(?:answer|write)?\s*(?:in|about)?\s*(?:about)?\s*\d{2,4}\s*words?\s*\)?/ig,' ').replace(/[\[({]?\s*\b1?\d{1,3}\s*[-–]?\s*(?:m[aeo][a-z]{0,2}ks?|mks?|अंक)(?![a-z])\s*[\])}]?/ig,' ').replace(/\s+/g,' ').trim();
+    if(hard)t=t.replace(/[\s([{:\-]*(\b1?(10|12|15|20|25|50|125)\b)?[\s)\]:]*$/,'').replace(/[\s([{:\-]+$/,'').trim();
+    t=t[0].toUpperCase()+t.slice(1);Q.push({k,e,no:m?.[1]?m[1]+sub:sub?'('+sub+')':'',q:/[?।!.]["”’')]*$/.test(t)?t:t+'.',m:+mk||0});last=e}
+  // one question printed again on the next page is one question
+  const A=[];for(const q of Q){const w=new Set(MK.qtok(q.q)),b=A.find(a=>a.no==q.no&&MK.qtok(a.q).filter(x=>w.has(x)).length>=Math.max(2,w.size*.6));if(b)(b.more??=[]).push([q.k,q.e]);else A.push(q)}
+  let no=0;for(const a of A){if(!a.no)a.no=String(no+1);else if(a.no[0]=='('&&no)a.no=no+a.no;no=parseInt(a.no)||no}
+  const off=new Set();for(const a of A)for(const[x,y]of[[a.k,a.e],...(a.more||[])]){for(let k=x;k<=y;k++)off.add(k);const p=U[x].p;if(U[x].flat)U.forEach((u,k)=>{if(u.p==p)off.add(k)});else if(U[x].c>.95){const up=U.map((u,k)=>k).filter(k=>U[k].p==p&&k<x&&!off.has(k));if(up.length<6)for(const k of up)if(U[k].head||U[k].c<.9&&share_(U[k].t)<.5)off.add(k)}}
+  U.forEach((u,k)=>{if(u.i<0||u.h||u.head&&u.n<2)off.add(k)});
+  return{A,U,off}}
+// Where each answer stands: from its question to the next one. A list of questions at the front is taken as the question paper
+async function place(B){
+  const{A,U,off}=asked(B);if(!A.length)return[];const len=(x,y)=>{let n=0;for(let k=x;k<y;k++)if(!off.has(k))n+=words(U[k].t);return n},end=i=>i+1<A.length?A[i+1].k:U.length;
+  let L=0;while(L<A.length&&len(A[L].e+1,end(L))<12)L++;
+  if(L>2&&A.length-L<L*.5){const N=A.slice(0,Math.max(L,1)).concat(A.slice(L).filter(a=>!A.slice(0,L).some(b=>b.no==a.no))),from=A[L-1].e+1,C=B.map(p=>({p:p.p,b:p.b.map((b,i)=>({...b,i}))}));const R=C.map(p=>({p:p.p,b:p.b.filter(b=>{const k=U.findIndex(u=>u.p==p.p&&u.i==b.i);return k>=from&&!off.has(k)})})).filter(p=>p.b.length);
+    const Z=N.map(a=>({no:a.no,q:a.q,m:a.m||0}));await share(Z,R);for(const a of Z)if(a.at)a.at=a.at.map(([p,i])=>[p,R.find(x=>x.p==p).b[i].i]);return Z.map(a=>size(a,a.at?300:0))}
+  return A.map((a,i)=>{const K=[];for(let k=a.e+1;k<end(i);k++)if(!off.has(k))K.push(k);const n=K.reduce((x,k)=>x+words(U[k].t),0),f=U[K[0]],g=U[K.at(-1)];return size({no:a.no,q:a.q,m:a.m,at:n>7?[[f.p,f.i],[g.p,g.i]]:null},n)})}
+// Marks that are not written on the copy are judged from the length of the answer
+const size=(a,n)=>a.m?a:{...a,m:n>700?125:n>450&&st.t=='opt'?20:n>195?15:10,g:1};
+const KEEP=[['gs1'],['gs2'],['gs3'],['eth'],['opt','psir'],['opt','sociology'],['opt','public-administration']];
+// The paper is found by the questions themselves: where on Mimansa do they belong?
+async function guess(Q,one){const V=KEEP.map(()=>0);for(const q of Q){const g=MK.nearest(q,'gs',''),add=(x,w)=>{const n=/GS ?([1-4])/.exec(x?.r.sub||'');if(n)V[+n[1]-1]+=x.s*w};add(g.A[0],1.9);g.C.slice(0,3).forEach((x,i)=>add(x,i?.4:1));
+    for(let i=4;i<7;i++){const r=MK.nearest(q,'opt',KEEP[i][1]);V[i]+=(r.A[0]?.s||0)*1.9+(r.C[0]?.s||0)+(r.C[1]?.s||0)*.4+(r.C[2]?.s||0)*.4}}
+  const i=V.indexOf(Math.max(...V));if(V[i]>0||one){const[t,o]=KEEP[i];if(one){const k={t:st.t,o:st.o};st.t=t;if(o)st.o=o;const p=refer(Q[0],false);Object.assign(st,k);return p}st.t=t;if(o)st.o=o}return V}
+// or by the name on the cover or at the head of a page
+async function paperOf(B,A){const H=[];B.forEach((p,n)=>{(p.x||[]).slice(0,n?3:40).forEach(x=>H.push(x.t));p.b.forEach((b,i)=>{if(b.h||i<(n?2:8))H.push(b.t)})});const T_=H.filter(t=>words(t)<14&&!ASK.test(t)).join('\n');
+  let m=/(?:general\s*studies|\bG\.?\s?S\.?)\W{0,3}(?:paper)?\W{0,3}(IV|I{1,3}|[1-4])\b/i.exec(T_);if(m){const n={I:1,II:2,III:3,IV:4}[m[1].toUpperCase()]||+m[1];st.t=['gs1','gs2','gs3','eth'][n-1];return}
+  if(/\bethics\b.*\b(integrity|aptitude)\b/i.test(T_)){st.t='eth';return}
+  if(/\bP\.?S\.?I\.?R\b|political science/i.test(T_)){st.t='opt';st.o='psir';return}if(/pub(lic)?\W{0,2}ad(ministratio)?n?/i.test(T_)){st.t='opt';st.o='public-administration';return}
+  const o=MM.opts().find(o=>{const n=o.name.replace(/\s*\(.*/,'');return n.length>5&&T_.split('\n').some(t=>t.length<n.length*1.7+8&&t.toLowerCase().includes(n.toLowerCase()))});if(o){st.t='opt';st.o=o.id;return}
+  if(T_.split('\n').some(t=>/\bessay\b/i.test(t)&&words(t)<6)||A.length&&A.every(a=>a.m==125)){st.t='essay';return}
+  await guess(A.map(a=>a.q))}
 const as=(a,f)=>{const k={q:st.q,m:st.m,t:st.t,ref:st.ref};Object.assign(st,{q:a.q,m:a.m,t:st.t=='eth'&&a.m==20?'case':st.t=='case'&&a.m<20?'eth':st.t,ref:null});const back=()=>Object.assign(st,k);let r;try{r=f()}catch(e){back();throw e}return r?.then?r.finally(back):(back(),r)};
 // Which lines belong to which question: numbers written at the start of a line, and the words of the answer
 async function share(A,B){
@@ -166,12 +226,17 @@ async function share(A,B){
   let j=S.indexOf(Math.max(...S));const at=new Array(N);for(let k=N-1;k>=0;k--){at[k]=j;if(back[k])j=back[k][j]}
   A.forEach((a,j)=>{const I=at.map((x,k)=>x==j?k:-1).filter(k=>k>=0);a.at=null;if(!I.length)return;let b=[I[0],I[0]],c=b;for(const k of I.slice(1)){if(k-c[1]<=4)c[1]=k;else{if(c[1]-c[0]>b[1]-b[0])b=c;c=[k,k]}}if(c[1]-c[0]>b[1]-b[0])b=c;if(b[1]-b[0]<2&&N>20)return;a.at=[[U[b[0]].p,U[b[0]].i],[U[b[1]].p,U[b[1]].i]]})}
 async function whole(){
-  if(!job&&!pages.length){$('ck-msg').textContent='Add the photos or the PDF of the copy first.';return}
-  const qs=paperQ(st.q);if(!job&&!qs.length){$('ck-msg').textContent='Paste the question paper first, one question on each line. The page needs it to know what was asked.';return $('ck-q').focus()}
-  await begin(async say=>{if(!job){await readAll(say);say('Finding the questions and answers.');const B=BL();job={B,t:st.t,o:st.o,q:st.q,n:pages.length,A:qs};await share(job.A,B);store()}
+  if(!job&&!pages.length){$('ck-msg').textContent='Choose the PDF of your copy first.';return}
+  st.all=1;const own=st.q.trim();
+  await begin(async say=>{if(!job){await readAll(say);say('Finding the questions and answers.');const B=BL();await know(isH(B.slice(0,4).map(p=>p.b.map(b=>b.t).join(' ')).join(' ')));
+      if(words(B.map(p=>p.b.map(b=>b.t).join(' ')).join(' '))<8)throw Error('empty');
+      let A=await place(B);if(!A.length){const E_=B.filter(p=>p.b.some(b=>!b.h)),f=E_[0]||B[0],l=E_.at(-1)||B.at(-1);A=[{no:'1',q:own.length>7?own:'',m:own.length>7?st.m:0,at:[[f.p,Math.max(0,f.b.findIndex(b=>!b.h))],[l.p,l.b.length-1]]}].map(a=>size(a,words(B.map(p=>p.b.map(b=>b.t).join(' ')).join(' '))))}
+      if(st.au&&A[0].q)await paperOf(B,A);if(st.t=='opt')A=A.map(a=>a.g&&a.at?size({...a,m:0},words(cut2(a,B).map(p=>p.b.map(b=>b.t).join(' ')).join(' '))):a);
+      job={B:B.map(p=>({p:p.p,b:p.b.map(b=>({y:b.y,t:b.t,c:b.c}))})),t:st.t,o:st.o,au:st.au,n:pages.length,A};store();ask()}
     else{st.t=job.t;st.o=job.o}
-    await each(say)})}
-async function each(say){const n=job.A.filter(a=>a.at).length;board();for(const a of job.A)if(a.at&&!a.r){if(stopped)throw Error('stop');say(`${T('Marking the answers.')} ${job.A.filter(x=>x.r).length} / ${n}.`);bar(job.A.filter(x=>x.r).length,n);a.r=await as(a,()=>markOne(cut(a),true,say));store();board()}board()}
+    await each(say);const n=job.A.filter(a=>a.r);if(n.length==1){const d=$('ck-out').querySelector('details.cka');if(d)d.open=true}
+    if(n.length){$('ck-out').focus({preventScroll:true});$('ck-out').scrollIntoView({block:'start',behavior:calm?'auto':'smooth'})}})}
+async function each(say){const n=job.A.filter(a=>a.at).length;board();for(const a of job.A)if(a.at&&!a.r&&words(a.q)>2){if(stopped)throw Error('stop');say(`${T('Marking the answers.')} ${job.A.filter(x=>x.r).length} / ${n}.`);bar(job.A.filter(x=>x.r).length,n);a.r=await as(a,()=>markOne(cut(a),true,say));store();board()}board()}
 const KI={good:['✓','Good'],error:['✗','Error'],vague:['?','Make it exact'],add:['+','Add here'],language:['≈','Language']},kd=k=>KI[k]?k:'vague';
 const half=n=>Math.round(n*2)/2,arr=a=>Array.isArray(a)?a:[],say=x=>Array.isArray(x)?x.filter(v=>v!==''&&v!=null).map(v=>`<span>${say(v)}</span>`).join(' '):E(typeof x=='string'||typeof x=='number'?x:'');
 const note=(x,i,k)=>`<li id="ckr${k}${i}" class="k-${kd(x.kind)}"><b class="kn">${i+1}</b><div><strong>${KI[kd(x.kind)][1]}</strong>${x.quote?`<q>${say(x.quote)}</q>`:''}<p>${say(x.note)}</p></div></li>`;
@@ -208,7 +273,7 @@ function report(r,B,k){
   <h2>For your next answer</h2><ol class="pts">${arr(r.next).slice(0,5).map(x=>`<li>${say(x)}</li>`).join('')}</ol>
   ${B?`<details class="ckp"><summary>What was read from your handwriting</summary><p>Correct wrong words here and mark again. Better text gives fairer marks.</p>${B.map(p=>`<label>Page ${p.p}<textarea data-tr="${p.p}" rows="8">${E(p.b.map(b=>b.t).join('\n'))}</textarea></label>`).join('')}<div class="row"><button class="quiet" data-ck="again" data-i="${E(k)}">Mark again with these corrections</button></div></details>`:''}
 `}
-const cut=a=>job.B.filter(p=>p.p>=a.at[0][0]&&p.p<=a.at[1][0]).map(p=>({p:p.p,b:p.b.filter((_,i)=>(p.p>a.at[0][0]||i>=a.at[0][1])&&(p.p<a.at[1][0]||i<=a.at[1][1]))}));
+const cut2=(a,B)=>B.filter(p=>p.p>=a.at[0][0]&&p.p<=a.at[1][0]).map(p=>({p:p.p,b:p.b.filter((_,i)=>(p.p>a.at[0][0]||i>=a.at[0][1])&&(p.p<a.at[1][0]||i<=a.at[1][1]))})),cut=a=>cut2(a,job.B);
 const score=r=>{const sh=shares(),es=st.t=='essay',seg=SG0.map((id,i)=>{const g=arr(r.segments).find(s=>s?.id==id)||{};return{id,n:names()[i],max:sh[i],got:Math.max(0,Math.min(sh[i],half(+g.got||0))),note:g.note,skip:!!g.skip}});return{seg,tot:seg.reduce((a,s)=>a+(s.skip?0:s.got),0)}};
 // The closing remark, as a teacher writes it under the answer
 const last=r=>{const s=id=>arr(r.segments).find(x=>x.id==id)?.note,tail=x=>Array.isArray(x)?x:[x];return[...arr(r.overall),...tail(s('body')).filter(x=>/^(The concepts|Few key|The answer desc|The key words)/.test(x)),...tail(s('form')).filter(x=>/^(The answer flows|The flow|The points stand)/.test(x))]},
@@ -249,33 +314,36 @@ function bind(I){const enc=new TextEncoder(),P=[],at=[];let n=0;const w=x=>{cons
   const x=n,c=3+I.length*3;w(`xref\n0 ${c}\n0000000000 65535 f \n${Array.from({length:c-1},(_,i)=>String(at[i+1]).padStart(10,'0')+' 00000 n \n').join('')}trailer\n<</Size ${c}/Root 1 0 R>>\nstartxref\n${x}\n%%EOF`);return new Blob(P,{type:'application/pdf'})}
 const band=pc=>pc>=59?'Outstanding':pc>=54?'Very good':pc>=46?'Good':pc>=30?'Average, can improve':'Needs more work';
 function board(){
-  if(!job?.A)return;const o=$('ck-out'),op=[...o.querySelectorAll('details[data-a][open]')].map(d=>d.dataset.a),A=job.A,E1=A.map(a=>a.r?as(a,()=>{const e=score(a.r);return{...e,out:OUT(e)}}):null),done=A.reduce((x,a,i)=>x+(a.r?E1[i].out:a.at?0:a.m),0),tot=E1.reduce((x,e)=>x+(e?.tot||0),0),pend=A.some(a=>a.at&&!a.r),np=job.n;
+  if(!job?.A)return;const o=$('ck-out'),op=[...o.querySelectorAll('details[data-a][open]')].map(d=>d.dataset.a),A=job.A,E1=A.map(a=>a.r?as(a,()=>{const e=score(a.r);return{...e,out:OUT(e)}}):null),done=A.reduce((x,a,i)=>x+(a.r?E1[i].out:a.at?0:+a.m||0),0),tot=E1.reduce((x,e)=>x+(e?.tot||0),0),did=E1.reduce((x,e)=>x+(e?.out||0),0),ask_=a=>words(a.q)<3,pend=A.some(a=>a.at&&!a.r&&!ask_(a)),none=A.some(a=>a.at&&ask_(a)),np=job.n,pn=st.t=='opt'?(MM.opts().find(o=>o.id==st.o)||{}).name:(TYP.find(x=>x[0]==st.t)||[])[1];
   // the pattern of the whole copy: which segment earns and which loses, over all answers
   const G={};E1.forEach(e=>e?.seg.forEach((g,i)=>{if(!g.skip){const x=G[i]??={n:g.n,g:0,m:0};x.g+=g.got;x.m+=g.max}}));const P=Object.values(G).map(x=>({...x,v:x.g/x.m})).sort((a,b)=>b.v-a.v),tips={};A.forEach(a=>arr(a.r?.next).forEach((t,i)=>tips[t]=(tips[t]||0)+3-i));const plan=Object.entries(tips).sort((a,b)=>b[1]-a[1]).slice(0,4).map(x=>x[0]),miss=A.filter(a=>!a.at);
   const sel=(i,k,v)=>`<select data-map="${i}" data-k="${k}" aria-label="${k?'Last page':'First page'}"><option value="">–</option>${Array.from({length:np},(_,p)=>`<option${v==p+1?' selected':''}>${p+1}</option>`).join('')}</select>`;
-  o.innerHTML=`<section class="ckr"><div class="ckh"><div class="ckm"><b>${tot}</b><span>out of ${done}</span></div><div><h2>${pend?'Marking goes on':band(tot/Math.max(1,done)*100)}</h2><p><span>${A.length-miss.length} of ${A.length} questions attempted</span></p></div></div>
+  o.innerHTML=`<section class="ckr"><div class="ckh"><div class="ckm">${done?`<b>${tot}</b><span>out of ${done}</span>`:'<b>?</b>'}</div><div><h2>${none&&!tot?'Write the question':pend?'Marking goes on':band(tot/Math.max(1,did)*100)}</h2><p><span>${A.length-miss.length} of ${A.length} questions attempted</span>${miss.length&&did?`. <span>In the attempted answers: ${tot} of ${did}</span>`:''}</p></div></div>
   ${!pend&&P.length?`<h2>The copy as a whole</h2><table class="ckg"><tbody>${P.map(x=>`<tr><th scope="row">${x.n}</th><td><b>${x.g}</b> / ${x.m}<i><u style="width:${x.v*100}%"></u></i></td><td></td></tr>`).join('')}</tbody></table>${plan.length?`<h3>What to work on first</h3><ol class="pts">${plan.map(x=>`<li>${say(x)}</li>`).join('')}</ol>`:''}`:''}
-  <h2>Marks by question</h2><p>Check the pages of each answer. If a page number is wrong, change it and press the button below the table.</p><div class="scroll"><table class="ckq"><thead><tr><th>Question</th><th>Pages</th><th>Marks</th><th>Result</th></tr></thead><tbody>${A.map((a,i)=>`<tr><th scope="row"><button class="link" data-ck="goq" data-i="${i}">${say(a.no)||i+1}</button> <span>${say(a.q.slice(0,130))}${a.q.length>130?'…':''}</span></th><td class="mp">${sel(i,0,a.at?.[0][0])} ${sel(i,1,a.at?.[1][0])}</td><td>${a.r?`<b>${E1[i].tot}</b> / ${E1[i].out}`:`${a.m}`}</td><td>${a.r?band(E1[i].tot/E1[i].out*100):a.at?'Waiting':'Not attempted'}</td></tr>`).join('')}</tbody></table></div><div class="row"><button class="quiet" data-ck="remap">Mark again with these pages</button></div>
+  <h2>Questions read from your copy</h2>${none?'<p class="warn">The question could not be found on this copy. Write it in the box, set the marks and press the button below the table.</p>':''}<p><span>Paper</span>: <b>${E(pn||'')}</b>. <span>${job.au?'If the paper is wrong, choose the right one above.':''}</span></p><p>Compare each question with your copy. You can correct the words, the marks and the pages. Then press the button below the table.</p><div class="scroll"><table class="ckq"><thead><tr><th>Question</th><th>Pages</th><th>Marks</th><th>Result</th></tr></thead><tbody>${A.map((a,i)=>`<tr><th scope="row"><button class="link" data-ck="goq" data-i="${i}">${E(a.no)||i+1}</button><textarea data-q="${i}" rows="${Math.min(6,Math.max(2,Math.ceil(a.q.length/46)))}" aria-label="Question ${i+1}" data-en>${E(a.q)}</textarea></th><td class="mp">${sel(i,0,a.at?.[0][0])} ${sel(i,1,a.at?.[1][0])}</td><td>${a.r?`<b>${E1[i].tot}</b> / `:''}<select data-m="${i}" aria-label="Marks">${[...new Set([5,10,12,15,20,25,50,125,+a.m||15])].sort((x,y)=>x-y).map(m=>`<option${m==a.m?' selected':''}>${m}</option>`).join('')}</select>${a.g?'<small>Marks not found on the copy</small>':''}</td><td>${a.r?band(E1[i].tot/E1[i].out*100):a.at?ask_(a)?'Question missing':'Waiting':'Not attempted'}</td></tr>`).join('')}</tbody></table></div><div class="row"><button class="quiet" data-ck="remap">Mark again with these corrections</button><button class="quiet" data-ck="addq">Add a question that was missed</button></div>
   <h2>Each answer</h2>${A.map((a,i)=>a.r?`<details class="cka" id="cka${i}" data-a="${i}"${op.includes(''+i)?' open':''}><summary><b>${say(a.no)}</b> <span>${E1[i].tot} / ${E1[i].out}</span></summary><p class="cq2">${say(a.q)}</p>${as(a,()=>report(a.r,cut(a),'q'+i+'-'))}</details>`:'').join('')}
   <div class="row">${pend?'':'<button data-ck="pdf">Download the checked copy</button>'}<button class="quiet" data-ck="copy">Copy the marking</button></div>${foot}</section>`}
 const plain=()=>{const o=$('ck-out');o.querySelectorAll('details').forEach(d=>d.open=true);const t=o.innerText;return(st.all?'':st.q.trim()+'\n\n')+t};
 // Corrected text goes back into the page it came from
 function fix(box){box.querySelectorAll('[data-tr]').forEach(t=>{const p=+t.dataset.tr,L=t.value.split('\n').filter(x=>x.trim()),put=(b,o)=>L.map((x,i)=>({y:(b[i]||b.at(-1)||{y:5}).y,t:x,c:b[i]?.t==x?b[i].c:1}));
   if(st.all){const a=job.A[+box.dataset.i],J=job.B.find(x=>x.p==p),part=cut(a).find(x=>x.p==p).b,i=J.b.indexOf(part[0]),N=put(part);J.b.splice(i,part.length,...N);const d=N.length-part.length;for(const q of job.A)if(q.at)for(const e of q.at)if(e[0]==p&&e[1]>=i+part.length-1)e[1]+=d}else pages[p-1].r=put(pages[p-1].r)})}
+// What the student corrected in the table: words, marks and pages of each question. Changed answers are marked again
+function keep(){const D=x=>document.querySelector('#ck-out '+x),out=[];job.A.forEach((a,i)=>{const q=D(`[data-q="${i}"]`)?.value.replace(/\s+/g,' ').trim()??a.q,m=+D(`[data-m="${i}"]`)?.value||a.m,x=+D(`[data-map="${i}"][data-k="0"]`)?.value||0,y=Math.max(x,+D(`[data-map="${i}"][data-k="1"]`)?.value||x);
+  if(!q&&!x)return;if(q!=a.q||m!=a.m){a.q=q;a.m=m;delete a.g;delete a.r}if(!x){a.at=null;delete a.r}else if(!a.at||a.at[0][0]!=x||a.at[1][0]!=y){a.at=[[x,0],[y,9999]];delete a.r}out.push(a)});job.A=out}
 async function click(e){
   const b=e.target.closest('[data-ck]');if(!b)return;const k=b.dataset.ck;
   if(k=='full')full();else if(k=='whole')whole();else if(k=='stop')halt();
-  else if(k=='one'||k=='all'){if(busy)return;st.all=k=='all'?1:0;$('ck-out').innerHTML='';ask();go();if(st.all)board()}
+  else if(k=='addq'){if(busy)return;keep();job.A.push({no:String(job.A.length+1),q:'',m:10,at:[[1,0],[1,9999]]});store();board();$('ck-out').querySelector(`[data-q="${job.A.length-1}"]`)?.focus()}
   else if(k=='drop'){job=null;drop();pages.forEach(p=>delete p.r);$('ck-out').innerHTML='';go()}
   else if(k=='goq'){const d=$('cka'+b.dataset.i);if(d){d.open=true;d.scrollIntoView({block:'start',behavior:calm?'auto':'smooth'})}}
   else if(k=='del'){if(busy)return;pages.splice(+b.dataset.i,1);if(job){job=null;drop()}thumbs();go()}
-  else if(k=='remap'){if(busy)return;document.querySelectorAll('[data-map]').forEach(s=>{if(s.dataset.k=='1')return;const a=job.A[+s.dataset.map],t=document.querySelector(`[data-map="${s.dataset.map}"][data-k="1"]`),x=+s.value,y=Math.max(x,+t.value||x);if(!x){a.at=null;delete a.r;return}if(a.at&&a.at[0][0]==x&&a.at[1][0]==y)return;a.at=[[x,0],[y,9999]];delete a.r});store();begin(each)}
+  else if(k=='remap'){if(busy)return;keep();store();begin(each)}
   else if(k=='again'){if(busy)return;const box=b.closest('details');box.dataset.i=(b.dataset.i.match(/\d+/)||[''])[0];fix(box);if(st.all){delete job.A[+box.dataset.i].r;store();begin(each)}else begin(async say=>{say('Marking the answer.');res={r:await markOne(BL(),true,say),B:BL()};show()})}
   else if(k=='pick'){await pick(b.dataset.l,b.dataset.q);b.closest('details').open=false;ask()}
   else if(k=='pin'){e.preventDefault();const n=$('ckr'+b.dataset.i);n.scrollIntoView({block:'nearest',behavior:calm?'auto':'smooth'});document.querySelectorAll('.ckn .on').forEach(x=>x.classList.remove('on'));n.classList.add('on')}
   else if(k=='pdf'){if(busy||b.disabled)return;b.disabled=true;const t=b.textContent;try{await checked(x=>b.textContent=x)}catch(e){console.warn(e);b.textContent='The file could not be made. Try again.';await new Promise(r=>setTimeout(r,2500))}b.disabled=false;b.textContent=t}
   else if(k=='copy')copy(plain(),t=>{b.textContent=t;setTimeout(()=>b.textContent='Copy the marking',2500)});
-  else if(k=='new'){pages=[];res=null;st.text='';st.q='';st.s=0;st.ref=null;$('ck-out').innerHTML='';thumbs();ask();$('ck-q').focus()}
+  else if(k=='new'){res=null;st.text='';st.q='';st.s=0;st.ref=null;$('ck-out').innerHTML='';ask();$('ck-q').focus()}
 }
 window.ckLang=()=>{recs=null;st.ref=null;const v=$('v-check');if(v.dataset.on){delete v.dataset.on;const n=v.cloneNode(false);v.replaceWith(n);if(!n.hidden){view();thumbs()}}};
 window.checkView=view;window.checkOpen=open;

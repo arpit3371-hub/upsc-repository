@@ -171,5 +171,5 @@ async function mark({q,m,t,o,solve,B,hand,ref,embed,dirs,parts,shares,lim}){
     words:n,segments:seg,directive:{followed:df1>=.99?'yes':df1>=.4?'partly':'no',note:lacks.length?lacks.map(k=>LACK[k]):'The answer has the turns that this kind of question needs.'},parts:PT,
     keys:{used:used.filter(real).map(k=>k.w).slice(0,14),add:KW.filter(k=>!used.includes(k)&&k.n>=1.5&&real(k)).map(k=>k.w).slice(0,10)},flow,concept,kwv,remarks:rem.sort((a,b)=>a.ord-b.ord).slice(0,big||es?22:16).map(({u,ord,...x})=>x),missing,value,better:{intro:ref?.intro||'',close:ref?.close||''},next:rank.slice(0,3).map(([k])=>TIP[k]),
     from:ref?{kind:ref.kind,ti:ref.ti,link:ref.link}:null,transcript:hand?B.map(p=>p.b.map(b=>b.t).join('\n')).join('\n\n'):''}}
-return{init,nearest,proper,widen,fromAnswer,fromNotes,mark,tk,mend,idf,words,near,norm,sum,uniq,qtok}})();
+return{init,nearest,proper,widen,fromAnswer,fromNotes,mark,tk,mend,idf,words,near,norm,sum,uniq,qtok,has:w=>!voc||voc.all.has(w.toLowerCase())}})();
 if(typeof module!='undefined')module.exports=MK;

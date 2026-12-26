@@ -439,20 +439,13 @@ Check another answer ¦ दूसरा उत्तर जाँचें
 ~^Page (\d+) of your answer$ ¦ आपके उत्तर का पृष्ठ $1
 ~^Page (\d+) of your answer, marked$ ¦ आपके उत्तर का जाँचा हुआ पृष्ठ $1
 ~^Remark (\d+)$ ¦ टिप्पणी $1
-What do you want to check? ¦ आप क्या जँचवाना चाहते हैं?
 One answer ¦ एक उत्तर
-Whole test copy, up to 60 pages ¦ पूरी टेस्ट कॉपी, 60 पृष्ठ तक
-Reading the question paper. ¦ प्रश्नपत्र पढ़ा जा रहा है।
-The questions are in the box above. Please check them. ¦ प्रश्न ऊपर के बॉक्स में आ गए हैं। कृपया उन्हें जाँच लें।
-Mark the whole copy ¦ पूरी कॉपी जाँचें
 Continue the marking ¦ जाँच जारी रखें
 Remove this copy ¦ यह कॉपी हटाएँ
-Add the photos or the PDF of the copy first. ¦ पहले कॉपी की फ़ोटो या PDF जोड़ें।
 Finding the questions and answers. ¦ प्रश्न और उत्तर पहचाने जा रहे हैं।
 Marking the answers. ¦ उत्तर जाँचे जा रहे हैं।
 The work done so far is kept. Press the button to continue. ¦ अब तक का काम सुरक्षित है। जारी रखने के लिए बटन दबाएँ।
 Marking goes on ¦ जाँच जारी है
-Marks by question ¦ प्रश्नवार अंक
 Question ¦ प्रश्न
 Result ¦ परिणाम
 Waiting ¦ शेष है
@@ -461,19 +454,13 @@ Each answer ¦ हर उत्तर
 ~^(\d+) of (\d+) questions attempted$ ¦ $2 में से $1 प्रश्न किए गए
 ~^(\d+) pages added$ ¦ $1 पृष्ठ जोड़े गए
 ~^Only the first (\d+) pages were taken\.$ ¦ केवल पहले $1 पृष्ठ लिए गए।
-Upload the photos or PDF of your answer, or type it. It is read and marked on your own device with the notes, model answers, judgments and figures of Mimansa. Nothing is sent anywhere. ¦ अपने उत्तर की फ़ोटो या PDF अपलोड करें, या उसे टाइप करें। उत्तर आपके अपने उपकरण पर ही पढ़ा और Mimansa के नोट्स, आदर्श उत्तरों, निर्णयों और आँकड़ों से जाँचा जाता है। कुछ भी कहीं नहीं भेजा जाता।
-Paste the question paper, one question on each line with its number and marks ¦ प्रश्नपत्र यहाँ चिपकाएँ, हर पंक्ति में एक प्रश्न, उसकी संख्या और अंक सहित
-Or take the questions from a PDF of the question paper ¦ या प्रश्नपत्र की PDF से प्रश्न लें
-No questions could be taken from this PDF. It may be a scan. Please paste or type them. ¦ इस PDF से प्रश्न नहीं लिए जा सके। शायद यह स्कैन है। कृपया उन्हें चिपकाएँ या टाइप करें।
 Quick reading: faster and lighter, with more mistakes ¦ त्वरित पठन: तेज़ और हल्का, पर अधिक गलतियाँ
 Photos, text and marks stay on this device. The first time, the reader is downloaded (about 120 MB, better on Wi-Fi). After that it is kept on the device. ¦ फ़ोटो, पाठ और अंक इसी उपकरण पर रहते हैं। पहली बार पाठक-प्रोग्राम डाउनलोड होता है (लगभग 120 MB, Wi-Fi बेहतर)। उसके बाद वह उपकरण पर ही रहता है।
-A copy of 60 pages takes about 10 to 40 minutes, depending on the device. Keep this page open. You can stop and continue. ¦ 60 पृष्ठों की कॉपी में उपकरण के अनुसार लगभग 10 से 40 मिनट लगते हैं। यह पृष्ठ खुला रखें। आप रोककर फिर जारी रख सकते हैं।
 Getting the reader ready. This is needed only once. ¦ पाठक-प्रोग्राम तैयार हो रहा है। यह केवल एक बार होता है।
 lines ¦ पंक्तियाँ
 Minutes left: ¦ शेष मिनट:
 Marking the answer. ¦ उत्तर जाँचा जा रहा है।
 The reader could not start or a page could not be read. Check your connection, close other tabs and try again. A typed answer always works. ¦ पाठक-प्रोग्राम शुरू नहीं हुआ या कोई पृष्ठ नहीं पढ़ा जा सका। इंटरनेट जाँचें, दूसरे टैब बंद करें और फिर प्रयास करें। टाइप किया उत्तर हमेशा जाँचा जा सकता है।
-Paste the question paper first, one question on each line. The page needs it to know what was asked. ¦ पहले प्रश्नपत्र चिपकाएँ, हर पंक्ति में एक प्रश्न। क्या पूछा गया था, यह जानने के लिए वह आवश्यक है।
 The marks are worked out by a program from the notes and model answers of Mimansa. It compares ideas, facts and structure. It does not understand an answer as a person does, and it can misread handwriting. The UPSC does not publish its marking scheme, so this is a guide and not an official score. Show important answers to a teacher as well. ¦ अंक एक प्रोग्राम Mimansa के नोट्स और आदर्श उत्तरों से निकालता है। वह विचारों, तथ्यों और संरचना की तुलना करता है। वह उत्तर को मनुष्य की तरह नहीं समझता और हस्तलेख गलत भी पढ़ सकता है। UPSC अपनी अंक-योजना प्रकाशित नहीं करता, इसलिए यह मार्गदर्शन है, आधिकारिक अंक नहीं। महत्त्वपूर्ण उत्तर किसी शिक्षक को भी दिखाएँ।
 ~^Only a part of the (\d+) marks could be given here\. The rest needs a teacher\.$ ¦ $1 अंकों में से केवल एक भाग यहाँ दिया जा सका। शेष के लिए शिक्षक चाहिए।
 Read more on Mimansa ¦ Mimansa पर और पढ़ें
@@ -712,3 +699,22 @@ Begin with the concept itself: say what it means, or describe what the question 
 Begin with an idea, a story or a thought that leads into the topic. ¦ किसी विचार, कहानी या चिंतन से शुरू करें जो विषय तक ले जाए।
 Open with the concept: two or three sentences on what it means and what the question is about. ¦ अवधारणा से आरंभ करें: दो-तीन वाक्यों में उसका अर्थ और प्रश्न का विषय बताएँ।
 Open with an idea, a story or a thought, and lead from it into the topic. ¦ किसी विचार, कहानी या चिंतन से आरंभ करें और उससे विषय तक आएँ।
+Put in the PDF of your copy. The questions are read from the copy itself, each answer is found and marked with the notes, model answers, judgments and figures of Mimansa, and you get the checked copy back. Everything happens on your own device. Nothing is sent anywhere. ¦ अपनी कॉपी की PDF डालें। प्रश्न कॉपी से ही पढ़े जाते हैं, हर उत्तर पहचानकर Mimansa के नोट्स, आदर्श उत्तरों, निर्णयों और आँकड़ों से जाँचा जाता है, और जाँची हुई कॉपी आपको वापस मिलती है। सब कुछ आपके अपने उपकरण पर होता है। कुछ भी कहीं नहीं भेजा जाता।
+Your copy ¦ आपकी कॉपी
+Choose the PDF of your copy ¦ अपनी कॉपी की PDF चुनें
+One answer or a full test, with the questions written or printed on it. Photos of the pages work too. ¦ एक उत्तर हो या पूरा टेस्ट, प्रश्न उस पर लिखे या छपे हों। पृष्ठों की फ़ोटो भी चलेंगी।
+Find it from the copy ¦ कॉपी से अपने-आप पहचानें
+No PDF? Type an answer instead ¦ PDF नहीं है? उत्तर टाइप करें
+Mark the typed answer ¦ टाइप किया उत्तर जाँचें
+Choose the PDF of your copy first. ¦ पहले अपनी कॉपी की PDF चुनें।
+Type at least 20 words of your answer. ¦ अपने उत्तर के कम से कम 20 शब्द टाइप करें।
+A long copy takes about 10 to 40 minutes, depending on the device. Keep this page open. You can stop and continue. ¦ लंबी कॉपी में उपकरण के अनुसार लगभग 10 से 40 मिनट लगते हैं। यह पृष्ठ खुला रखें। आप रोककर फिर जारी रख सकते हैं।
+Questions read from your copy ¦ आपकी कॉपी से पढ़े गए प्रश्न
+The question could not be found on this copy. Write it in the box, set the marks and press the button below the table. ¦ इस कॉपी पर प्रश्न नहीं मिला। उसे बॉक्स में लिखें, अंक चुनें और तालिका के नीचे का बटन दबाएँ।
+If the paper is wrong, choose the right one above. ¦ यदि प्रश्नपत्र गलत पहचाना गया है, तो ऊपर सही चुनें।
+Compare each question with your copy. You can correct the words, the marks and the pages. Then press the button below the table. ¦ हर प्रश्न को अपनी कॉपी से मिलाएँ। आप शब्द, अंक और पृष्ठ सुधार सकते हैं। फिर तालिका के नीचे का बटन दबाएँ।
+Marks not found on the copy ¦ कॉपी पर अंक नहीं मिले
+Question missing ¦ प्रश्न नहीं मिला
+Write the question ¦ प्रश्न लिखें
+Add a question that was missed ¦ छूटा हुआ प्रश्न जोड़ें
+~^In the attempted answers: ([\d.]+) of ([\d.]+)$ ¦ किए गए उत्तरों में: $2 में से $1

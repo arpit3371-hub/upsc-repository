@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "groups": [
   {
    "id": "economy",
@@ -329,6 +329,16 @@
       "t": "ANI",
       "u": "https://aninews.in/news/national/general-news/74-airports-in-2014-to-166-in-2026-pm-modi-stresses-12-years-of-extraordinary-progress-in-aviation20260801140136/"
      }
+    },
+    {
+     "l": "Merchant fleet under the Indian flag",
+     "v": "1,609 ships, 14.33 million GT",
+     "d": "Middle of 2026",
+     "n": "Only about 1.2% of world ownership. Use it for maritime security and freight costs.",
+     "s": {
+      "t": "The Hindu, 26 December 2026",
+      "u": ""
+     }
     }
    ]
   },
@@ -590,6 +600,16 @@
       "t": "The420 on I4C data",
       "u": "https://the420.in/india-cyber-fraud-losses-i4c-data-statewise-investment-scams/"
      }
+    },
+    {
+     "l": "Strategic roads near the China border",
+     "v": "55 of 62 complete",
+     "d": "Public Accounts Committee, December 2026",
+     "n": "Pair it with days open in a year, because snow and slides close finished roads.",
+     "s": {
+      "t": "The Policy Edge on the Committee's report",
+      "u": "https://www.policyedge.in/p/55-of-62-indiachina-border-roads-complete-parliamentary-panel-seeks-quality-checks-and-bro-overhaul"
+     }
     }
    ]
   },
@@ -773,6 +793,16 @@
      "s": {
       "t": "ANI on the VB-G RAM G Act",
       "u": "https://aninews.in/news/national/politics/centre-notifies-viksit-bharat-g-ram-g-act-rural-households-to-get-125-days-of-guaranteed-employment-from-july-1-shivraj-singh-chouhan20260511142917/"
+     }
+    },
+    {
+     "l": "Unconditional cash transfers by States",
+     "v": "About ₹4 lakh crore, near 1% of GDP",
+     "d": "Budgets of 2026-27, 128 schemes",
+     "n": "Up from 0.6% of GDP in 2022-23. Use it for welfare and fiscal prudence.",
+     "s": {
+      "t": "PRS, State of State Finances 2026-27",
+      "u": "https://prsindia.org/files/budget/budget_state_finance_report/2026/SOSF_2026-27.pdf"
      }
     }
    ]

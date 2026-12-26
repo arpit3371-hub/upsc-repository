@@ -1,6 +1,6 @@
 {
  "title": "Mimansa: Where Inquiry Meets UPSC",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "exam": [
   {
    "label": "Prelims 2027",
@@ -12,11 +12,22 @@
   }
  ],
  "days": [
+  "2026-12-26",
   "2026-12-25",
   "2026-12-24",
   "2026-12-23"
  ],
  "log": [
+  {
+   "date": "2026-12-26",
+   "text": "News of 26 December: 11 issues in depth, 8 Prelims questions, 5 Mains answers and 4 new value additions.",
+   "ref": "i-hasina-ganga"
+  },
+  {
+   "date": "2026-12-26",
+   "text": "Six more issues for 25 December, from protests by foreigners to cash schemes for women, with 3 Prelims questions and 2 Mains answers.",
+   "ref": "i-oci-protest"
+  },
   {
    "date": "2026-12-25",
    "text": "Public Administration, Paper I, Unit 9 (Personnel Administration): 11 chapters from human resource development to administrative ethics, with 6 model answers.",
@@ -155,16 +166,6 @@
   {
    "date": "2026-12-25",
    "text": "PSIR: first model answers, on political theory, the State and Rawls.",
-   "ref": ""
-  },
-  {
-   "date": "2026-12-25",
-   "text": "New GS2 note: governance, transparency, accountability and e-governance, with model answers.",
-   "ref": "s-governance-accountability"
-  },
-  {
-   "date": "2026-12-25",
-   "text": "All 18 older news issues now have Significance, Limitations and Measures with 8 points each.",
    "ref": ""
   }
  ],

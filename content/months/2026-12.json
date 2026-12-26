@@ -3253,6 +3253,143 @@
     "The Flag Code of India, 2002 and the Prevention of Insults to National Honour Act, 1971 protect the national flag.",
     "S.R. Bommai (1994) called federalism a part of the basic structure."
    ]
+  },
+  {
+   "id": "rail-ham-odisha",
+   "date": "2026-12-24",
+   "subject": "Economy",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Railways use the hybrid annuity model for the first time",
+   "text": "The Cabinet approved two coal lines in Odisha of about 163 km at ₹11,220 crore. Railways will pay 40% during construction. The private builder brings the other 60%, gets it back in instalments with interest, and maintains the line for 15 years. Railways keep the risk of traffic.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "Business Standard",
+     "u": "https://www.business-standard.com/industry/news/cabinet-odisha-railway-projects-ppp-model-budhapank-luburi-balaram-putagadia-126122400687_1.html"
+    },
+    {
+     "t": "The Indian Express, 25 December 2026",
+     "u": ""
+    }
+   ],
+   "pre": [
+    "The lines are Budhapank-Luburi (113 km) and Balaram-Putagadia-Tentuloi (50 km), near the Talcher coalfields.",
+    "In the hybrid annuity model the government pays part of the cost in advance and the rest in yearly instalments."
+   ]
+  },
+  {
+   "id": "toll-regulator-pac",
+   "date": "2026-12-23",
+   "subject": "Governance",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "title": "Public Accounts Committee asks again for a toll regulator",
+   "text": "The Committee wants a review by NITI Aayog within four months and a study of an independent tariff body for highways. It says that base rates of 2008 cannot be used for ever. The ministry did not accept automatic refund of toll on incomplete roads, and the Committee has asked for a refund system linked to FASTag.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Hindu, 26 December 2026",
+     "u": ""
+    }
+   ],
+   "pre": [
+    "The Public Accounts Committee has 22 members: 15 from the Lok Sabha and 7 from the Rajya Sabha.",
+    "AERA, the airport tariff regulator, is the model that the Committee named in 2025."
+   ]
+  },
+  {
+   "id": "mobility-34",
+   "date": "2026-12-24",
+   "subject": "International relations",
+   "gs": [
+    "GS2"
+   ],
+   "title": "India has 34 mobility pacts with 30 countries, says the minister",
+   "text": "The External Affairs Minister told the Rajya Sabha that these agreements cover students, skilled workers and return of illegal migrants, and include Britain, Germany, Italy and Australia. In June 2026 the number given was 28 with 26 countries. There is no such pact with the United States, where visa rules have become stricter.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Indian Express, 25 December 2026",
+     "u": ""
+    },
+    {
+     "t": "All India Radio, 30 June 2026",
+     "u": "https://newsonair.gov.in/india-signs-28-migration-and-mobility-partnership-agreements-with-26-countries-eam-jaishankar/"
+    }
+   ],
+   "pre": [
+    "The mobility partnership with the United Kingdom dates from 2021 and that with Germany from 2022."
+   ]
+  },
+  {
+   "id": "private-bills-154",
+   "date": "2026-12-24",
+   "subject": "Polity",
+   "gs": [
+    "GS2"
+   ],
+   "title": "A record 154 private members' Bills in one day",
+   "text": "Members of the Lok Sabha introduced 154 private members' Bills on 24 December, more than the earlier record of 145 on 3 December 2021. One of them asks for repeal of the Places of Worship Act, 1991. Only 14 such Bills have become law since 1952, the last in 1970.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Hindu, 26 December 2026",
+     "u": ""
+    },
+    {
+     "t": "ThePrint on private members' Bills",
+     "u": "https://theprint.in/india/governance/only-14-private-member-bills-have-become-laws-since-1952-2-discussed-in-past-20-years/144377/"
+    }
+   ],
+   "pre": [
+    "A private member is any member who is not a minister.",
+    "Private members' business in the Lok Sabha is normally taken up on Fridays."
+   ]
+  },
+  {
+   "id": "ladakh-councils",
+   "date": "2026-12-25",
+   "subject": "Polity",
+   "gs": [
+    "GS2"
+   ],
+   "title": "Nominated members may decide who leads Ladakh's hill councils",
+   "text": "The administration nominated 13 members to five of Ladakh's autonomous hill councils before their first meetings on 28 December. The Congress won 50 of 97 seats that voted, but nominated members also have a vote. The party has criticised the choice; the administration says that women, nomads and small communities are represented.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Hindu, 26 December 2026",
+     "u": ""
+    }
+   ],
+   "pre": [
+    "Ladakh became a Union Territory without a legislature on 31 October 2019."
+   ]
+  },
+  {
+   "id": "silver-notice",
+   "date": "2026-12-25",
+   "subject": "Security",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Interpol's Silver Notice used in a drug case",
+   "text": "The Narcotics Control Bureau obtained a Silver Notice to trace the property of a person accused in a mephedrone network. This newer kind of notice helps police to find and track assets linked to crime in other countries.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Hindu, 26 December 2026",
+     "u": ""
+    }
+   ],
+   "pre": [
+    "A Red Notice asks for the location and provisional arrest of a wanted person. A Silver Notice deals with assets.",
+    "Interpol has its headquarters at Lyon in France."
+   ]
   }
  ]
 }

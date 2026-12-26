@@ -3907,5 +3907,478 @@
   "gs": [
    "GS3"
   ]
+ },
+ {
+  "id": "louis-de-raedt",
+  "type": "case",
+  "title": "Louis De Raedt v. Union of India",
+  "meta": "Supreme Court, 2 judges, 24 July 1991",
+  "topics": [
+   "b01",
+   "b20"
+  ],
+  "gist": "A foreigner has the protection of Article 21 but no right to reside and settle in India, because Article 19(1)(e) speaks of citizens.",
+  "use": "Rights of foreigners, citizenship, OCI debate.",
+  "line": "Life is protected for every person; residence is a right of citizens.",
+  "src": "(1991) 3 SCC 554",
+  "link": {
+   "t": "Refworld, text of the judgment",
+   "u": "https://www.refworld.org/node/18622"
+  },
+  "checked": "2026-12-25",
+  "gs": [
+   "GS2"
+  ]
+ },
+ {
+  "id": "lakshminarayanan",
+  "type": "case",
+  "title": "K. Lakshminarayanan v. Union of India",
+  "meta": "Supreme Court, 3 judges, 6 December 2018",
+  "topics": [
+   "b05",
+   "b02"
+  ],
+  "gist": "The Centre may nominate members to the Puducherry Assembly without consulting the local government, and such members vote like elected ones, even on a motion of no confidence.",
+  "use": "Union Territories, nominated members, federal balance.",
+  "line": "In Puducherry a nominated vote weighs as much as an elected one.",
+  "src": "Civil Appeal decided on 6 December 2018",
+  "link": {
+   "t": "PRS explainer",
+   "u": "https://prsindia.org/articles-by-prs-team/explained-the-trust-vote-in-puducherry"
+  },
+  "checked": "2026-12-25",
+  "gs": [
+   "GS2"
+  ]
+ },
+ {
+  "id": "balaji-freebies",
+  "type": "case",
+  "title": "S. Subramaniam Balaji v. State of Tamil Nadu",
+  "meta": "Supreme Court, 2 judges, 5 July 2013",
+  "topics": [
+   "b07",
+   "c03"
+  ],
+  "gist": "Promises in an election manifesto are not a corrupt practice under Section 123 of the Representation of the People Act. In 2022 the Court sent the question to three judges.",
+  "use": "Freebies, cash transfers, election reform, fiscal prudence.",
+  "line": "The law on election promises is settled for now and doubted at the same time.",
+  "src": "(2013) 9 SCC 659",
+  "link": {
+   "t": "Text of the judgment, ADR",
+   "u": "https://www.adrindia.org/sites/default/files/SC_judgment_on_manifesto_July_05_2013.pdf"
+  },
+  "checked": "2026-12-25",
+  "gs": [
+   "GS2",
+   "GS3"
+  ]
+ },
+ {
+  "id": "hsieh-klenow",
+  "type": "study",
+  "title": "The Life Cycle of Plants in India and Mexico",
+  "meta": "Chang-Tai Hsieh and Peter Klenow, Quarterly Journal of Economics, 2014",
+  "topics": [
+   "c01",
+   "c08"
+  ],
+  "gist": "An American plant of forty years employs more than seven times as many workers as a new one. Plants in India and Mexico grow far less with age, which may lower productivity in manufacturing by about 25%.",
+  "use": "MSMEs, missing middle, employment, productivity.",
+  "line": "In India a factory often grows old without growing up.",
+  "src": "Quarterly Journal of Economics, 2014",
+  "link": {
+   "t": "NBER digest",
+   "u": "https://www.nber.org/digest/oct12/life-cycle-plants-india-and-mexico"
+  },
+  "checked": "2026-12-25",
+  "gs": [
+   "GS3"
+  ]
+ },
+ {
+  "id": "pucl-encounter",
+  "type": "case",
+  "title": "PUCL v. State of Maharashtra",
+  "meta": "Supreme Court, 2 judges, 23 September 2014",
+  "topics": [
+   "b01",
+   "b06",
+   "c20"
+  ],
+  "gist": "Sixteen directions for deaths in police firing: an FIR, investigation by the CID or another police station, a magistrate's inquiry, information to the rights commission and no early reward.",
+  "use": "Encounters, Article 21, police accountability.",
+  "line": "A bullet cannot take the place of a verdict.",
+  "src": "(2014) 10 SCC 635",
+  "link": {
+   "t": "LiveLaw on the 16 guidelines",
+   "u": "https://www.livelaw.in/16-guidelines-issued-supreme-court-matter-investigation-police-encounters"
+  },
+  "checked": "2026-12-26",
+  "gs": [
+   "GS2",
+   "GS4"
+  ]
+ },
+ {
+  "id": "sirpurkar",
+  "type": "committee",
+  "title": "Justice V.S. Sirpurkar Commission",
+  "meta": "Appointed by the Supreme Court in December 2019. Report made public on 20 May 2022",
+  "topics": [
+   "b09",
+   "c20"
+  ],
+  "gist": "Found that four accused in the Hyderabad case of 2019 were deliberately fired upon, and advised that ten police personnel be tried for murder and for destroying evidence.",
+  "use": "Encounters, commissions of inquiry, ethics of policing.",
+  "line": "The first official story of a shooting is a claim to be tested.",
+  "src": "Report of 28 January 2022",
+  "link": {
+   "t": "ThePrint on the findings",
+   "u": "https://theprint.in/india/shots-fired-to-kill-why-hyderabad-encounter-panel-wants-10-cops-booked-for-murder/964614"
+  },
+  "checked": "2026-12-26",
+  "gs": [
+   "GS2",
+   "GS4"
+  ]
+ },
+ {
+  "id": "ndma-crowd",
+  "type": "report",
+  "title": "Managing Crowd at Events and Venues of Mass Gathering",
+  "meta": "National Disaster Management Authority, 2014",
+  "topics": [
+   "b10"
+  ],
+  "gist": "A guide for States and organisers. It asks for capacity planning, study of risks, control of flow, communication, medical readiness and clear responsibility before the crowd arrives.",
+  "use": "Stampedes, pilgrimages, urban events, disaster prevention.",
+  "line": "A crowd is managed at the gate of planning and not at the gate of the temple.",
+  "src": "NDMA guide, 2014",
+  "link": {
+   "t": "Text of the guide",
+   "u": "https://sdma.goa.gov.in/sites/default/files/2022-05/managingcrowdsguide.pdf"
+  },
+  "checked": "2026-12-26",
+  "gs": [
+   "GS3",
+   "GS1"
+  ]
+ },
+ {
+  "id": "dimasa-2019",
+  "type": "case",
+  "title": "State of Meghalaya v. All Dimasa Students Union",
+  "meta": "Supreme Court, 2 judges, 3 July 2019",
+  "topics": [
+   "c14",
+   "b12"
+  ],
+  "gist": "The Court dealt with rat-hole coal mining on tribal and private land in Meghalaya. Mining there needs a lease and must obey the mining laws, and the State was told to deposit ₹100 crore for restoration.",
+  "use": "Sixth Schedule, illegal mining, environment.",
+  "line": "Custom may own the hill, but the law must enter the mine.",
+  "src": "(2019) 8 SCC 177",
+  "link": {
+   "t": "SCC Online report",
+   "u": "https://www.scconline.com/blog/post/2019/07/03/sc-directs-meghalaya-govt-to-deposit-rs-100-crore-fine-for-illegal-coal-mining/"
+  },
+  "checked": "2026-12-26",
+  "gs": [
+   "GS3",
+   "GS2"
+  ]
+ },
+ {
+  "id": "ima-ccmp",
+  "type": "case",
+  "title": "Indian Medical Association v. State of Maharashtra",
+  "meta": "Bombay High Court, 21 December 2026",
+  "topics": [
+   "b13",
+   "b02"
+  ],
+  "gist": "Struck down a State law that let homoeopaths practise modern medicine after a one-year course, because standards of medical education belong to Parliament. On hold until 31 January 2027.",
+  "use": "Health standards, division of powers, pith and substance.",
+  "line": "Rural patients need more doctors and not a lower standard of doctor.",
+  "src": "Bombay High Court, Justices Chagla and Dubash",
+  "link": {
+   "t": "Verdictum",
+   "u": "https://www.verdictum.in/bombay-high-court/indian-medical-association-v-state-of-maharashtra-homoeopathy-to-allopathy-law-1628258"
+  },
+  "checked": "2026-12-24",
+  "gs": [
+   "GS2"
+  ]
+ },
+ {
+  "id": "bhuria",
+  "type": "committee",
+  "title": "Bhuria Committee",
+  "meta": "Panchayats in Scheduled Areas, 1995",
+  "topics": [
+   "b02",
+   "b12"
+  ],
+  "gist": "Asked for legal recognition of the Gram Sabha as the main centre of tribal self-government, with control over natural resources and settlement of disputes. It led to the PESA Act of 1996.",
+  "use": "Tribal self-rule, PESA, Fifth Schedule areas.",
+  "line": "The Bhuria Committee placed the village meeting, and not the office, at the centre of tribal governance.",
+  "src": "Committee report, January 1995",
+  "link": {
+   "t": "NIRDPR assessment of PESA",
+   "u": "http://nirdpr.org.in/nird_docs/srsc/srsc230217-15.pdf"
+  },
+  "checked": "2026-12-24",
+  "gs": [
+   "GS2"
+  ]
+ },
+ {
+  "id": "karachi-1931",
+  "type": "study",
+  "title": "Karachi Resolution of the Congress",
+  "meta": "1931, session chaired by Vallabhbhai Patel",
+  "topics": [
+   "a03",
+   "b01"
+  ],
+  "gist": "The Congress joined political freedom with social and economic rights: adult franchise, free and compulsory primary education, a living wage for workers and State ownership or control of key industries. Many of these ideas later appear in the Constitution.",
+  "use": "Freedom struggle, roots of Fundamental Rights and Directive Principles.",
+  "line": "At Karachi the freedom struggle said what freedom was for.",
+  "src": "Indian National Congress, Karachi session",
+  "link": {
+   "t": "Text of the resolution, Constitution of India archive",
+   "u": "https://www.constitutionofindia.net/historical-constitution/karachi-resolution-1931/"
+  },
+  "checked": "2026-12-24",
+  "gs": [
+   "GS1",
+   "GS2"
+  ]
+ },
+ {
+  "id": "svamitva",
+  "type": "study",
+  "title": "SVAMITVA scheme",
+  "meta": "Property cards for village homes",
+  "topics": [
+   "c07",
+   "c13"
+  ],
+  "gist": "Drones map village homes so that owners get a legal record. By August 2026 surveys were complete in 3.30 lakh villages and about 2.72 crore property cards had reached owners.",
+  "use": "Land records, rural credit, technology in governance.",
+  "line": "A property card turns a home into an asset that a bank can recognise.",
+  "src": "Ministry of Panchayati Raj",
+  "link": {
+   "t": "PIB, August 2026",
+   "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294294&reg=48&lang=2"
+  },
+  "checked": "2026-12-24",
+  "gs": [
+   "GS3",
+   "GS2"
+  ]
+ },
+ {
+  "id": "devolution-index",
+  "type": "report",
+  "title": "Panchayat Devolution Index 2024",
+  "meta": "Ministry of Panchayati Raj and IIPA, released February 2025",
+  "topics": [
+   "b02",
+   "b16"
+  ],
+  "gist": "Ranks States on six dimensions: framework, functions, finances, functionaries, capacity building and accountability. Karnataka came first, followed by Kerala and Tamil Nadu.",
+  "use": "Panchayati Raj, the three Fs, comparison between States.",
+  "line": "Elections gave villages a voice. Funds and staff will give them a government.",
+  "src": "Status of Devolution to Panchayats in States, 2024",
+  "link": {
+   "t": "PIB document on the ranking",
+   "u": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/feb/doc2025213501601.pdf"
+  },
+  "checked": "2026-12-24",
+  "gs": [
+   "GS2"
+  ]
+ },
+ {
+  "id": "state-laws-2025",
+  "type": "report",
+  "title": "How long State legislatures sit",
+  "meta": "PRS Annual Review of State Laws, 2025",
+  "topics": [
+   "b05"
+  ],
+  "gist": "State legislatures sat for 24 days on average in 2025, from 43 days in Odisha to seven in Nagaland. In six States with data, only 5% of Bills introduced were sent to committees.",
+  "use": "State legislatures, quality of law-making, federalism.",
+  "line": "A legislature that meets for 24 days cannot question a government that works for 365.",
+  "src": "PRS Legislative Research",
+  "link": {
+   "t": "PRS review",
+   "u": "https://prsindia.org/legislatures/states/annual-review-of-state-laws/annual-review-of-state-laws-2025"
+  },
+  "checked": "2026-12-24",
+  "gs": [
+   "GS2"
+  ]
+ },
+ {
+  "id": "tribunals-2026",
+  "type": "law",
+  "title": "Tribunals Reforms Act, 2026",
+  "meta": "Act 17 of 2026, assent on 13 August 2026",
+  "topics": [
+   "b03",
+   "b09"
+  ],
+  "gist": "Replaces the Act of 2021, whose main provisions the Supreme Court had struck down in November 2025. Sets up a National Tribunals Commission of a chairperson and four members, two judicial and two technical, covering sixteen tribunals.",
+  "use": "Independence of tribunals, separation of powers, judicial reform.",
+  "line": "A tribunal earns trust when its largest litigant does not choose its judges.",
+  "src": "Tribunals Reforms Act, 2026",
+  "link": {
+   "t": "SCC Online on the Bill",
+   "u": "https://www.scconline.com/blog/post/2026/08/11/lok-sabha-passes-tribunals-reforms-bill-2026/"
+  },
+  "checked": "2026-12-24",
+  "gs": [
+   "GS2"
+  ]
+ },
+ {
+  "id": "third-judges",
+  "type": "case",
+  "title": "In re Special Reference No. 1 of 1998",
+  "meta": "Supreme Court, nine judges, 28 October 1998. Known as the Third Judges case",
+  "topics": [
+   "b06",
+   "b03"
+  ],
+  "gist": "An opinion under Article 143. The Chief Justice must consult the four seniormost judges for appointments to the Supreme Court, where the judgment of 1993 had spoken of two.",
+  "use": "Judicial appointments, separation of powers, advisory jurisdiction.",
+  "line": "The Collegium stands on judgments and not on the words of the Constitution.",
+  "src": "(1998) 7 SCC 739",
+  "link": {
+   "t": "Three Judges Cases",
+   "u": "https://en.wikipedia.org/wiki/Three_Judges_Cases"
+  },
+  "checked": "2026-12-25",
+  "gs": [
+   "GS2"
+  ]
+ },
+ {
+  "id": "lc-172",
+  "type": "committee",
+  "title": "Law Commission of India, 172nd Report",
+  "meta": "Review of Rape Laws, March 2000. Chair: Justice B.P. Jeevan Reddy",
+  "topics": [
+   "b12",
+   "a07"
+  ],
+  "gist": "Advised replacing rape with a wider, gender-neutral offence of sexual assault, a new offence of unlawful sexual contact, and an end to questions about a victim's general moral character.",
+  "use": "Reform of criminal law, women and child safety, equal protection.",
+  "line": "The report asked for a law built on consent and not on the sex of the victim.",
+  "src": "172nd Report, submitted on 25 March 2000",
+  "link": {
+   "t": "Full text",
+   "u": "https://cdnbbsr.s3waas.gov.in/s3ca0daec69b5adc880fb464895726dbdf/uploads/2022/08/2022082487.pdf"
+  },
+  "checked": "2026-12-25",
+  "gs": [
+   "GS2",
+   "GS1"
+  ]
+ },
+ {
+  "id": "white-industries",
+  "type": "case",
+  "title": "White Industries Australia Ltd v. Republic of India",
+  "meta": "Investment treaty tribunal, final award of 30 November 2011",
+  "topics": [
+   "c10",
+   "c08",
+   "b20"
+  ],
+  "gist": "India had to pay because its courts had taken more than nine years over an Australian company's arbitral award. The tribunal used a promise of 'effective means' borrowed from the India-Kuwait treaty.",
+  "use": "Investment treaties, judicial delay, ease of doing business.",
+  "line": "Slow courts at home can become a bill from abroad.",
+  "src": "UNCITRAL arbitration under the India-Australia treaty",
+  "link": {
+   "t": "IISD, implications of the award",
+   "u": "https://www.iisd.org/itn/2012/04/13/the-white-industries-arbitration-implications-for-indias-investment-treaty-program/"
+  },
+  "checked": "2026-12-25",
+  "gs": [
+   "GS3",
+   "GS2"
+  ]
+ },
+ {
+  "id": "u-thant-1961",
+  "type": "foreign",
+  "title": "U Thant as acting Secretary-General",
+  "meta": "United Nations, 3 November 1961",
+  "topics": [
+   "b21",
+   "b19"
+  ],
+  "gist": "After Dag Hammarskjöld died in a plane crash in 1961, the Security Council recommended and the General Assembly appointed U Thant of Burma to act for the rest of the term. He was given a full appointment in November 1962.",
+  "use": "UN reform, vacancies at the top, role of smaller countries.",
+  "line": "The Charter is silent on a vacancy, so the UN had to invent a rule in a crisis.",
+  "src": "Security Council Resolution 168; General Assembly Resolution 1640 (XVI)",
+  "link": {
+   "t": "1961 selection",
+   "u": "https://en.wikipedia.org/wiki/1961_United_Nations_Secretary-General_selection"
+  },
+  "checked": "2026-12-25",
+  "gs": [
+   "GS2"
+  ]
+ },
+ {
+  "id": "three-stage",
+  "type": "study",
+  "title": "India's three-stage nuclear programme",
+  "meta": "Designed by Homi Bhabha in the 1950s",
+  "topics": [
+   "c12",
+   "c09"
+  ],
+  "gist": "First stage: natural uranium in heavy water reactors. Second stage: plutonium in fast breeder reactors. Third stage: thorium, of which India has large deposits.",
+  "use": "Energy security, self-reliance in technology, nuclear power.",
+  "line": "The programme was built around what India has much of, which is thorium.",
+  "src": "Reference entry on the programme",
+  "link": {
+   "t": "India's three-stage nuclear power programme",
+   "u": "https://en.wikipedia.org/wiki/India%27s_three-stage_nuclear_power_programme"
+  },
+  "checked": "2026-12-25",
+  "gs": [
+   "GS3"
+  ]
+ },
+ {
+  "id": "china-rivers",
+  "type": "report",
+  "title": "India-China data sharing on shared rivers",
+  "meta": "Flood-season data on the Brahmaputra; agreement lapsed in 2023",
+  "topics": [
+   "b18",
+   "a14",
+   "a15"
+  ],
+  "gist": "China used to send water-level data on the Yarlung Tsangpo in the flood season. India told Parliament that this stopped in June 2023. In August 2026 India again asked for data and for a meeting of the expert-level body.",
+  "use": "India-China relations, water security, disaster warning.",
+  "line": "On a shared river, missing data is also a hazard.",
+  "src": "Statements in Parliament as reported",
+  "link": {
+   "t": "Phayul, India seeks river data",
+   "u": "https://phayul.com/india-seeks-river-data-from-china-as-mega-dam-construction-advances-on-tibets-yarlung-river/"
+  },
+  "checked": "2026-12-25",
+  "gs": [
+   "GS2",
+   "GS3"
+  ]
  }
 ]

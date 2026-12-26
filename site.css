@@ -18,6 +18,9 @@ p{margin:0;max-width:75ch}a{color:var(--link)}button,input,select{font-family:in
 .name strong{display:block;font:700 28px/1.15 var(--serif)}.name em{display:block;font-style:normal;font-size:15px;line-height:1.35;color:var(--soft)}.name small{display:block;font-size:14px;line-height:1.35;color:var(--soft)}
 .toplinks{font-size:15px;padding-bottom:12px}.toplinks a{display:inline-block;padding:8px 0}
 #menu{display:none}
+/* Hindi switch */
+#lang{order:1;min-height:42px;min-width:92px;margin-bottom:12px;padding:0 16px;border:2px solid var(--brand);border-radius:4px;background:#fff;color:var(--brand);font:600 17px/1.2 Mukta,var(--sans);cursor:pointer}#lang:hover{background:var(--brand);color:#fff}#lang:disabled{opacity:.6;cursor:progress}.toplinks{margin-left:auto}.top nav{order:2}
+#hinote{max-width:none;padding-block:7px;font-size:15px;color:var(--soft);background:var(--wash);border-bottom:1px solid var(--line)}
 .top nav{flex:0 0 100vw;margin-inline:calc(50% - 50vw);padding-inline:max(16px,calc((100vw - 1200px)/2));display:flex;border-block:1px solid var(--line);background:#fff}
 .top nav a{position:relative;padding:11px 12px;color:var(--ink);text-decoration:none;font-size:15.5px;font-weight:600;white-space:nowrap;border-bottom:3px solid transparent}
 .top nav a:first-child{margin-left:-12px}.top nav a:hover{color:var(--link)}.top nav a[aria-current]{border-color:var(--brand);color:var(--brand)}
@@ -187,7 +190,7 @@ footer{background:#f2f2f2;border-top:1px solid var(--line)}.foot{padding-block:2
 
 @media(max-width:1140px){.top nav{overflow-x:auto}.top nav a{padding-inline:10px;font-size:15px}}
 @media(max-width:980px){.cols,.read,.herotext{grid-template-columns:minmax(0,1fr)}.figs{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 20px}.lvs,.livehome{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:760px){#menu{display:block;min-height:42px;padding:0 14px;margin-bottom:12px;border:1px solid #9a9a9a;border-radius:4px;background:#fff;color:var(--ink);font-size:16px;font-weight:600;cursor:pointer}.toplinks{display:none}
+@media(max-width:760px){#menu{display:block;order:1;min-height:42px;padding:0 14px;margin-bottom:12px;border:1px solid #9a9a9a;border-radius:4px;background:#fff;color:var(--ink);font-size:16px;font-weight:600;cursor:pointer}.toplinks{display:none}
 .top nav{display:none;overflow:visible;padding-block:4px}.top nav.open{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}.top nav a,.top nav a:first-child{margin:0;padding:11px 0;font-size:16px;white-space:normal;border-bottom:1px solid var(--line)}.top nav a[aria-current]{border-color:var(--line)}
 .top:not(:has(nav.open)){border-bottom:1px solid var(--line)}.name i{width:46px;height:46px}.name strong{font-size:24px}.name small{display:none}
 .bows,.explore{grid-template-columns:1fr 1fr}.bows a:first-child{grid-column:1/-1}.arcade{grid-template-columns:1fr 1fr;gap:14px}.arcade button:last-child{grid-column:1/-1}.arcade button:last-child img{display:none}.arcade button:last-child .cr{display:none}.arcade button:last-child{padding-top:10px}}
@@ -204,3 +207,8 @@ footer{background:#f2f2f2;border-top:1px solid var(--line)}.foot{padding-block:2
 .mo .mp{margin:10px 0 0;font-size:16px}.mo .mp ul,.mo .mx ul{list-style:disc;padding-left:20px;margin:6px 0 0}.mo .mp li,.mo .mx li{display:list-item;padding:0;border:0;margin:0 0 6px;font-size:16px;line-height:1.6}
 .mx{margin:12px 0 0;border-top:1px solid var(--line)}.mx summary{cursor:pointer;color:var(--link);font-weight:600;padding:11px 0;min-height:44px}.mx h4{margin:18px 0 4px;font-size:18px}.mx .mk{color:var(--soft);white-space:nowrap}
 #mochips{margin-top:10px}
+
+@media(max-width:480px){.name{flex:1 0 100%}#lang,#menu{min-width:112px}}
+/* Hindi text needs a little more height and a Hindi typeface first */
+:root:lang(hi){--sans:Mukta,"Source Sans 3","Noto Sans Devanagari","Nirmala UI",sans-serif;--serif:Martel,"Source Serif 4","Noto Serif Devanagari",serif}
+:lang(hi) body{line-height:1.7}:lang(hi) :is(h1,h2,h3,h4){line-height:1.45}:lang(hi) .name strong{line-height:1.35}

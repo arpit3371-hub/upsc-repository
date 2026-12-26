@@ -360,3 +360,5 @@ value additions ¦ मूल्य संवर्धन
 ~^(\d+) words$ ¦ $1 शब्द
 ~^(\d+) entries$ ¦ $1 प्रविष्टियाँ
 ~^(\d+) questions?$ ¦ $1 प्रश्न
+~^(\d+) right, (\d+) wrong of (\d+)\. Score with one-third negative marking: (.+) marks?$ ¦ $3 में से $1 सही, $2 गलत। एक-तिहाई ऋणात्मक अंकन के साथ अंक: $4
+~^(On target|Missed): the answer is (.+)$ ¦ @1: सही उत्तर $2 है

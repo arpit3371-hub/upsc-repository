@@ -31,8 +31,27 @@ function examClock(){
   clearTimeout(clockT);tick();
 }
 const day=d=>{const[y,m,x]=String(d).split('-').map(Number);return new Date(y,m-1,x)};
-const fmt=d=>day(d).toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'});
-const get=p=>fetch('content/'+p,{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(p);return r.json()});
+const fmt=d=>day(d).toLocaleDateString(loc(),{day:'numeric',month:'long',year:'numeric'});
+const raw=p=>fetch('content/'+p,{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(p);return r.json()});
+// One-click Hindi. content/hi/ holds the same files in Hindi (made by tools/hindi.py); a missing file opens in English
+let lg='en',ut={},up=[];try{lg=/[?&]hi\b/.test(location.search)||localStorage.getItem('aj-lang')=='hi'?'hi':'en'}catch{}
+const get=p=>lg=='hi'?raw('hi/'+p).catch(()=>raw(p)):raw(p);
+const loc=()=>lg=='hi'?'hi-IN':'en-IN';
+const T=s=>{if(lg!='hi')return s;const k=s.replace(/\s+/g,' ').trim();if(!k)return s;let v=ut[k];
+  if(v===undefined)for(const[r,t]of up){const m=r.exec(k);if(m){v=t.replace(/([$@])(\d)/g,(_,a,n)=>a=='@'?T(m[n]):m[n]);break}}
+  return v===undefined?s:s.match(/^\s*/)[0]+v+s.match(/\s*$/)[0]};
+const TL=t=>lg!='hi'?t:t.split('\n').map(l=>{const w=T(l);if(w!=l)return w;const m=/^(- )?([A-Z][A-Za-z ]{2,24}:)( .+)$/.exec(l);return m?(m[1]||'')+T(m[2])+m[3]:l}).join('\n');
+const LA=['placeholder','aria-label','title','label'],olds=new Map();
+const tn=n=>{if(!/[A-Za-z]{2}/.test(n.data)||n.parentElement?.closest('script,style,[data-en],textarea'))return;const v=T(n.data);if(v!=n.data){olds.set(n,n.data);n.data=v}};
+const ta=e=>{for(const a of LA){const v=e.getAttribute(a);if(v&&/[A-Za-z]{2}/.test(v)){const w=T(v);if(w!=v){const o=olds.get(e)||{};o[a]=v;olds.set(e,o);e.setAttribute(a,w)}}}};
+const tw=r=>{if(r.nodeType==3)return tn(r);if(r.nodeType!=1)return;ta(r);r.querySelectorAll('[placeholder],[aria-label],[title],[label]').forEach(ta);const w=document.createTreeWalker(r,4);let n;while(n=w.nextNode())tn(n)};
+const eye=new MutationObserver(l=>{for(const m of l){if(m.type=='characterData')tn(m.target);else m.addedNodes.forEach(tw)}if(olds.size>9000)for(const n of olds.keys())if(!n.isConnected)olds.delete(n)});
+async function setLang(){
+  const hi=lg=='hi',b=$('lang');document.documentElement.lang=lg;b.textContent=hi?'English':'हिन्दी';b.lang=hi?'en':'hi';b.setAttribute('aria-label',hi?'Read the website in English':'पूरी वेबसाइट हिन्दी में पढ़ें');$('hinote').hidden=!hi;
+  if(!hi){eye.disconnect();for(const[n,o]of olds){if(typeof o=='string')n.data=o;else for(const a in o)n.setAttribute(a,o[a])}olds.clear();return}
+  if(!up.length){const d=await raw('hi/ui.json');ut=d.t;up=d.p.map(([r,t])=>[RegExp(r),t])}
+  tw(document.body);eye.observe(document.body,{childList:true,subtree:true,characterData:true});
+}
 const has=(o,q)=>{const t=JSON.stringify(o).toLowerCase();return q.toLowerCase().split(/\s+/).every(w=>t.includes(w))};
 const gs=a=>(a||[]).map(g=>`<b>${E(g)}</b>`).join('');
 const item=i=>`<a class="item" href="#i-${E(i.id)}">${pic(i)?`<span class="ph">${pic(i)}${tag(i.image)}</span>`:''}<div><div class="m">${gs(i.gs)}<span>${E(i.subject)}</span><span>${E(fmt(i.date))}</span>${read.includes(i.id)?'<span class="done">Read</span>':''}</div><h3>${E(i.title)}</h3><p>${E(i.summary)}</p></div></a>`;
@@ -53,7 +72,7 @@ const dia=(a,b,c,la='Thesis',lb='Antithesis')=>`<div class="dia"><div><h2>${la}<
 let at=0,flip=0,held=calm,timer;
 function spot(){
   const l=issues.slice(0,6);if(!l.length)return;at=(at+l.length)%l.length;const i=l[at];
-  $('spot').innerHTML=`${pic(i,'bg')}${tag(i.image,1)}<div class="sb"><div class="m">${gs(i.gs)}<span>${E(i.subject)}</span></div><h2><a href="#i-${E(i.id)}">${E(i.title)}</a></h2><div class="sides"><button data-side="0" aria-pressed="${!flip}">For</button><button data-side="1" aria-pressed="${!!flip}">Against</button></div><p>${E((flip?i.antithesis:i.thesis).split(/(?<=[.?!])\s/).slice(0,2).join(' '))}</p><div class="sn"><button data-go="-1" aria-label="Previous issue">Back</button><span>${at+1} of ${l.length}</span><button data-go="1" aria-label="Next issue">Next</button><button data-hold aria-pressed="${held}">${held?'Play':'Pause'}</button></div></div>`;
+  $('spot').innerHTML=`${pic(i,'bg')}${tag(i.image,1)}<div class="sb"><div class="m">${gs(i.gs)}<span>${E(i.subject)}</span></div><h2><a href="#i-${E(i.id)}">${E(i.title)}</a></h2><div class="sides"><button data-side="0" aria-pressed="${!flip}">For</button><button data-side="1" aria-pressed="${!!flip}">Against</button></div><p>${E((flip?i.antithesis:i.thesis).split(/(?<=[.?!।])\s/).slice(0,2).join(' '))}</p><div class="sn"><button data-go="-1" aria-label="Previous issue">Back</button><span>${at+1} of ${l.length}</span><button data-go="1" aria-label="Next issue">Next</button><button data-hold aria-pressed="${held}">${held?'Play':'Pause'}</button></div></div>`;
 }
 function play(){clearInterval(timer);if(!held)timer=setInterval(()=>{if(document.hidden||$('v-today').hidden||$('spot').matches(':hover,:focus-within'))return;at++;flip=0;spot()},7000)}
 let qn=-1,picked=-1,score=0,asked=0;
@@ -68,7 +87,7 @@ const LC={Sanskrit:'sa',Tamil:'ta',Awadhi:'awa',Pali:'pi',Latin:'la',German:'de'
 const istDay=(ms=Date.now())=>Math.floor((ms+198e5)/864e5);
 function quoteDay(){
   clearTimeout(qT);if(!qs.length)return;
-  const n=istDay(),q=qs[n%qs.length],s=q.k=='s',en=q.l=='English';
+  const n=istDay(),q=qs[n%qs.length],s=q.k=='s',en=q.l=='English'&&!q.e;
   $('qday').innerHTML=`<figure class="qd${s?' sh':''}"><figcaption>${s?'Shloka':'Quote'} of the day <span>${E(q.t)}</span></figcaption><blockquote${LC[q.l]?` lang="${LC[q.l]}"`:''}>${E(q.o).replace(/\n/g,'<br>')}</blockquote>${en?'':`<p>${E(q.e)}</p>`}<cite>${q.a?`<b>${E(q.a)}</b>, `:''}${E(q.w)}${en?'':` <span>${E(q.l)}</span>`}</cite>${q.p?`<p class="pron"><b>Pronunciation:</b> ${E(q.p).replace(/\n/g,'<br>')}</p>`:''}</figure>`;
   qT=setTimeout(quoteDay,Math.min((n+1)*864e5-198e5-Date.now()+500,36e5));
 }
@@ -91,7 +110,7 @@ function tracker(){
   now();setInterval(()=>{if(!document.hidden)now()},3e5);
   b.addEventListener('toggle',async()=>{if(!b.open)return;const d=b.lastElementChild,n=n0();d.textContent='Loading…';
     try{const v=await Promise.all([...Array(7)].map((_,i)=>gcGet(n-i))),m=Math.max(1,...v);
-      d.innerHTML=`<ol>${v.map((x,i)=>`<li><span>${i?i==1?'Yesterday':new Date((n-i)*864e5).toLocaleDateString('en-IN',{day:'numeric',month:'short',timeZone:'UTC'}):'Today'}</span><i><u style="width:${x/m*100}%"></u></i><b>${f(x)}</b></li>`).join('')}</ol><p>These numbers can be up to 4 hours old. The full report is always current.</p><a href="${gcu}" target="_blank" rel="noopener">Open full report</a><button type="button">Hide on this device</button>`;
+      d.innerHTML=`<ol>${v.map((x,i)=>`<li><span>${i?i==1?'Yesterday':new Date((n-i)*864e5).toLocaleDateString(loc(),{day:'numeric',month:'short',timeZone:'UTC'}):'Today'}</span><i><u style="width:${x/m*100}%"></u></i><b>${f(x)}</b></li>`).join('')}</ol><p>These numbers can be up to 4 hours old. The full report is always current.</p><a href="${gcu}" target="_blank" rel="noopener">Open full report</a><button type="button">Hide on this device</button>`;
       d.querySelector('button').onclick=()=>{store('aj-owner',null);b.remove()}
     }catch{d.textContent='The numbers could not be loaded. Please try again later.'}});
 }
@@ -275,7 +294,7 @@ let prof={name:'Arpit Jain',role:'Founder of Mimansa, researcher and PhD scholar
 const aboutView=()=>{const ss=(prof.sections||[]).filter(s=>s.items?.length);$('v-about').innerHTML=`<div class="who"><div class="mono" aria-hidden="true"><img src="img/logo-seal.svg" alt=""></div><div><h1>${E(prof.name)}</h1><p class="lead">${E(prof.role)}</p><p>${prof.about?E(prof.about):'Profile details will be added soon.'}</p><a class="tg" href="https://t.me/upsccontentnotes" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 4 2.500 11.300l5.700 1.900L18 7l-7.500 7.700-.3 4.800 3-3 4 3z"/></svg>Join our Telegram</a></div></div>${ss.map(s=>`<section class="card"><h2>${E(s.title)}</h2><ul>${s.items.map(i=>i.u&&/^https:\/\//.test(i.u)?`<li><a href="${E(i.u)}" target="_blank" rel="noopener">${E(i.t)}</a></li>`:`<li>${E(i.t||i)}</li>`).join('')}</ul></section>`).join('')}<h2>Mimansa: Where Inquiry Meets UPSC</h2><p>Mimansa means deep inquiry. It is also the name of one of the six classical schools of Indian philosophy. Each issue here is studied in the same spirit: facts first, then thesis, antithesis and synthesis.</p><h2>Explore Mimansa</h2><div class="explore">${[['static',stat.filter(n=>!n.opt).length,'static notes'],['optional',stat.filter(n=>n.opt).length,'PSIR notes'],['issues',issues.length,'issues in depth'],['prelims',pre.length,'Prelims questions'],['mains',mains.length,'Mains answers'],['bank',bank.length,'value additions']].map(([k,n,t])=>`<a href="#${k}"><b>${n}</b>${t}</a>`).join('')}</div>`};
 // Monthly news: content/months/YYYY-MM.json plus every full issue dated in that month
 let mon='',briefs={},mrows=[];
-const mname=m=>day(m+'-01').toLocaleDateString('en-IN',{month:'long',year:'numeric'});
+const mname=m=>day(m+'-01').toLocaleDateString(loc(),{month:'long',year:'numeric'});
 const mkey=()=>mon||(idx.months||[])[0]||String(idx.updated).slice(0,7);
 async function loadMonth(m){
   if(!briefs[m])briefs[m]=await get(`months/${m}.json`).catch(()=>({news:[]}));
@@ -284,7 +303,7 @@ async function loadMonth(m){
 let mt='';
 const mtier=x=>x.full||x.analysis?'main':x.pre?'snap':'brief';
 const mfull=x=>`<details class="mx"><summary>Read the full analysis</summary>${x.background?`<h4>Background</h4><p>${E(x.background)}</p>`:''}${x.analysis.map(a=>`<h4>${E(a.h)}</h4>${qp(a.points)}`).join('')}${x.cases?`<h4>Case study: India</h4>${qp(x.cases.india)}<h4>Case study: abroad</h4>${qp(x.cases.abroad)}`:''}${x.mq?`<h4>Mains practice question</h4><p>${E(x.mq.text)} <span class="mk">${E(x.mq.gs)}, ${x.mq.marks} marks, ${x.mq.marks>10?250:150} words</span></p>`:''}</details>`;
-const mrow=x=>`<li><time datetime="${E(x.date)}">${E(x.date.length>7?day(x.date).toLocaleDateString('en-IN',{day:'numeric',month:'short'}):day(x.date+'-01').toLocaleDateString('en-IN',{month:'short'}))}</time><div><h3>${x.full?`<a href="#i-${E(x.id)}">${E(x.title)}</a>`:E(x.title)}</h3><p>${E(x.text)}</p>${!x.full&&x.pre?`<div class="mp"><b>For Prelims</b><ul>${x.pre.map(t=>`<li>${E(t)}</li>`).join('')}</ul></div>`:''}${!x.full&&x.analysis?mfull(x):''}<div class="m">${gs(x.gs)}${x.full?`<a href="#i-${E(x.id)}">Read the full analysis</a>`:`${['Newspaper','Article','PPT'].includes(x.from)?`<span>${E(x.from)}</span>`:''}${(x.src||[]).map(r=>/^https:\/\//.test(r.u||'')?`<a href="${E(r.u)}" target="_blank" rel="noopener">${E(r.t)}</a>`:`<span>${E(r.t)}</span>`).join('')}`}</div></div></li>`;
+const mrow=x=>`<li><time datetime="${E(x.date)}">${E(x.date.length>7?day(x.date).toLocaleDateString(loc(),{day:'numeric',month:'short'}):day(x.date+'-01').toLocaleDateString(loc(),{month:'short'}))}</time><div><h3>${x.full?`<a href="#i-${E(x.id)}">${E(x.title)}</a>`:E(x.title)}</h3><p>${E(x.text)}</p>${!x.full&&x.pre?`<div class="mp"><b>For Prelims</b><ul>${x.pre.map(t=>`<li>${E(t)}</li>`).join('')}</ul></div>`:''}${!x.full&&x.analysis?mfull(x):''}<div class="m">${gs(x.gs)}${x.full?`<a href="#i-${E(x.id)}">Read the full analysis</a>`:`${['Newspaper','Article','PPT'].includes(x.from)?`<span>${E(x.from)}</span>`:''}${(x.src||[]).map(r=>/^https:\/\//.test(r.u||'')?`<a href="${E(r.u)}" target="_blank" rel="noopener">${E(r.t)}</a>`:`<span>${E(r.t)}</span>`).join('')}`}</div></div></li>`;
 const mtext=x=>x.full||!(x.pre||x.analysis)?'':'\n'+[x.background,...(x.analysis||[]).flatMap(a=>[a.h+':',...a.points.map(p=>'- '+p.b+': '+p.t)]),...(x.cases?['Case studies:',...[...x.cases.india,...x.cases.abroad].map(p=>'- '+p.b+': '+p.t)]:[]),...(x.pre?['For Prelims:',...x.pre.map(t=>'- '+t)]:[]),x.mq&&'Mains: '+x.mq.text].filter(Boolean).join('\n');
 function monthView(){
   const m=mkey(),f=briefs[m]||{news:[]},all=[...issues.filter(i=>i.date.slice(0,7)==m).map(i=>({...i,text:i.summary,full:1})),...f.news].sort((a,b)=>a.date<b.date?1:a.date>b.date?-1:0);
@@ -327,9 +346,10 @@ async function more(){
   lives.sort((a,b)=>a.date<b.date?1:a.date>b.date?-1:0);
   issues.sort((a,b)=>a.date<b.date?1:a.date>b.date?-1:0);
 }
-async function copy(t,done){try{await navigator.clipboard.writeText(t);done('Copied')}catch{done('Copy was blocked. Select the text and copy it.')}}
+async function copy(t,done){t=TL(t);try{await navigator.clipboard.writeText(t);done('Copied')}catch{done('Copy was blocked. Select the text and copy it.')}}
 addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+  if(b.id=='lang'){lg=lg=='hi'?'en':'hi';store('aj-lang',lg);return boot(1)}
   if('gs'in d){paper=d.gs;today();$('arcade').querySelector(`[data-gs="${paper}"]`).focus({preventScroll:true})}
   else if(d.goTopic){topic=d.goTopic;type='';$('b-gs').value='';$('q-bank').value='';location.hash='bank'}
   else if('topic'in d){topic=d.topic===topic?'':d.topic;type='';shown=36;$('b-gs').value='';$('q-bank').value='';bankView();$('bcount').scrollIntoView({block:'center',behavior:calm?'auto':'smooth'})}
@@ -366,14 +386,20 @@ $('op-s').addEventListener('change',e=>{$('q-op').value='';location.hash='option
 for(const i of['p-sub','p-fmt'])$(i).addEventListener('input',()=>ready&&prelimsView());
 for(const i of['q-bank','b-gs'])$(i).addEventListener('input',()=>ready&&bankView());
 let lastK='';addEventListener('hashchange',()=>{const k=location.hash,same=/^#optional/.test(k)&&/^#optional/.test(lastK);lastK=k;route(!same)});
-(async()=>{
+async function boot(again){
+  const lb=$('lang');lb.disabled=true;
+  if(again){clearInterval(timer);ready=false;loaded=0;issues=[];quiz=[];pre=[];lives=[];mains=[];opd={};kf=null;prac=null;for(const k in briefs)delete briefs[k];topic='';picked=-1;document.querySelectorAll('.tools select:not(#op-s)').forEach(x=>x.value='');document.querySelectorAll('.tools input').forEach(x=>x.value='')}
   try{
+    await setLang().catch(()=>{lg='en';store('aj-lang','en');return setLang()});
     [idx,bank,nums,syl]=await Promise.all([get('index.json'),get('bank.json'),get('numbers.json'),get('syllabus.json')]);
-    [stat,gsy,optl]=await Promise.all(['static/index.json','syllabus/gs.json','syllabus/optionals.json'].map(f=>get(f).catch(()=>[])));await more();get('quotes.json').then(d=>{qs=d.items||[];quoteDay()}).catch(()=>{});tracker();prof=await get('profile.json').catch(()=>prof);ready=true;$('load').hidden=true;$('upd').textContent='Last updated '+fmt(idx.updated);ticker();route();count();play();
-  }catch{$('load').textContent='The issues did not load. Check your connection and reload the page.'}
-})();
+    [stat,gsy,optl]=await Promise.all(['static/index.json','syllabus/gs.json','syllabus/optionals.json'].map(f=>get(f).catch(()=>[])));await more();get('quotes.json').then(d=>{qs=d.items||[];quoteDay()}).catch(()=>{});if(!again)tracker();prof=await get('profile.json').catch(()=>prof);ready=true;$('load').hidden=true;$('upd').textContent='Last updated '+fmt(idx.updated);ticker();examClock();await route();count();play();
+    window.hlang?.();
+  }catch{$('load').hidden=false;$('load').textContent='The issues did not load. Check your connection and reload the page.'}
+  lb.disabled=false;
+}
+boot();
 // What the helper (help.js) may use
-window.MM={$,E,get,rich,calm,copy,loadNote,nums:()=>nums,month:q=>{mt='';$('mo-sub').value='';$('mo-gs').value='';$('q-month').value=q;monthView()},bank:t=>{topic=t;type='';$('b-gs').value='';$('q-bank').value='';bankView()}};
+window.MM={$,E,T,hi:()=>lg=='hi',get,rich,calm,copy,loadNote,nums:()=>nums,month:q=>{mt='';$('mo-sub').value='';$('mo-gs').value='';$('q-month').value=q;monthView()},bank:t=>{topic=t;type='';$('b-gs').value='';$('q-bank').value='';bankView()}};
 }
 // Ask Mimansa: the helper loads only when a reader opens it
 {const b=document.createElement('button');b.id='hopen';b.type='button';b.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H10l-5 4v-4H4z"/></svg>Ask Mimansa';document.body.append(b);

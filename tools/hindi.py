@@ -14,6 +14,8 @@ SKIP = {'id','u','updated','gs','value','unit','o','p','report','telegram','emai
 ID = re.compile(r'^[a-z0-9]+(?:-[a-z0-9]+)*$')
 def keep(d, k):
     "True when the text under key k of the object d stays in English"
+    if k == 'answer' and isinstance(d[k], (dict, list)): return False   # a model answer, not the number of an option
+    if k == 'p' and 'o' not in d: return False                          # a period in a chart
     if k in SKIP: return True
     if k == 't' and 'u' in d: return True                 # names of sources
     if k == 'l' and 'o' in d: return True                 # language of a quotation
@@ -131,34 +133,78 @@ def fixes():
 
 # ---- checks. A sentence that fails keeps its English until a better Hindi is found
 DG = str.maketrans('०१२३४५६७८९', '0123456789')
-def nums(t): return collections.Counter(x.replace(',', '').rstrip('.') for x in re.findall(r'\d[\d,]*(?:\.\d+)?', t.translate(DG)))
+def _n(x): x = x.replace(',', '').rstrip('.'); return x.rstrip('0').rstrip('.') if '.' in x else x
+def nums(t): return collections.Counter(_n(x) for x in re.findall(r'\d[\d,]*(?:\.\d+)?', t.translate(DG)))
+def indian(en):
+    "1.2 million -> 12 lakh, 761 million -> 76.1 crore, as Hindi readers count"
+    def f(m):
+        v = float(m.group(1).replace(',', '')) * (1e6 if m.group(2)[0] in 'mM' else 1e9); u, n = ('lakh crore', 1e12) if v >= 1e12 else ('crore', 1e7) if v >= 1e7 else ('lakh', 1e5)
+        return f'{v / n:.6f}'.rstrip('0').rstrip('.') + ' ' + u
+    return re.sub(r'(\d[\d,]*(?:\.\d+)?) (million|billion)\b', f, en)
+_N = r'(\d[\d,]*(?:\.\d+)?)[ -]*'
+UE = [('lakh crore', 1e12), ('thousand crore', 1e10), ('crore', 1e7), ('lakh', 1e5), ('trillion', 1e12), ('billion', 1e9), ('million', 1e6), ('thousand', 1e3)]
+UH = [('लाख करोड़', 1e12), ('हज़?ार करोड़', 1e10), ('करोड़', 1e7), ('लाख', 1e5), ('ट्रिलियन|खरब', 1e12), ('अरब|बिलियन', 1e9), ('मिलियन', 1e6), ('हज़?ार', 1e3)]
+def amounts(t, U):
+    out = []; R = re.compile(_N + '(' + '|'.join(u for u, _ in U) + ')')
+    for n, u in R.findall(t.translate(DG)):
+        v = next(v for k, v in U if re.fullmatch(k, u)); out.append(float(n.replace(',', '')) * (1e11 if u == 'खरब' else v))
+    return out
+def units(en, h):
+    "every amount in the English (55.5 million) must stand in the Hindi at the same size (5.55 करोड़)"
+    a, b = amounts(en, UE), amounts(h, UH) + [float(x.replace(',', '')) for x in re.findall(r'\d[\d,]*(?:\.\d+)?', h)]
+    near = lambda x, y: abs(x - y) <= .006 * x
+    return all(any(near(x, y) for y in b) for x in a) and (not a or all(any(near(y, x) for x in a + [float(z.replace(',', '')) for z in re.findall(r'\d[\d,]*(?:\.\d+)?', en)]) for y in amounts(h, UH)))
+QTY = re.compile(r'(\d[\d,]*(?:\.\d+)?)\s*(?:करोड़|लाख|हजार|हज़ार|अरब|प्रतिशत|फीसदी|%)')
+QTE = re.compile(r'(\d[\d,]*(?:\.\d+)?)[ -]*(?:crore|lakh|per cent|percent|%)')
 NEG = re.compile(r"\b(not|no|never|cannot|neither|nor|without|nobody|nothing|none|unless|except)\b|n['’]t\b", re.I)
 NEGH = re.compile(r'नहीं|\bन\b|(?:^|\s)न(?:\s|$)|मत\b|बिना|बगैर|बग़ैर|नही|सिवाय|अतिरिक्त|छोड़कर|अलावा|जब तक|रहित|विहीन|के बजाय|बिनु|शून्य|कोई भी|अभाव|नाहीं|ना |गैर|ग़ैर|अ\w+|के सिवा|रोक|असमर्थ|मुक्त|निषेध|कभी|इनकार|कम |विफल|वंचित|निर्')
+_w = lambda x: re.compile(r'(?<![\u0900-\u0963\u0966-\u097f])(?:' + x + r')(?![\u0900-\u0963\u0966-\u097f])')
+# the model can slip into Maithili, Bhojpuri, Marathi, Nepali, Sanskrit and others that share the script
+OTHER = _w('अछि|छथि|छल|छलाह|छलनि|छैक|कयल|कएल|सकैत|होइत|एहि|ओहि|एकर|ओकर|जाहि|केर|लेल|गेल|भेल|अपन|आओर|करैत|रहल|दऽ|बाटे|बाड़न|खातिर|आहे|आहेत|आणि|होते|झाला|झाली|झाले|नाही|च्या|साठी|मध्ये|किंवा|हे|या|छन्|गर्न|गर्ने|गरेको|हरू|हुन्छ|भएको|छन|रूपमा|अस्ति|भवति|सन्ति|इति|एवम्|तथैव|आसीत्|मे|कें|सँ|सं|ओ|तँ|नञि|जे|ई|हुनकर|हुनका'.replace('|हे|', '|').replace('|या|', '|').replace('|होते|', '|').replace('|इति|', '|').replace('|सं|', '|').replace('|ओ|', '|').replace('|जे|', '|').replace('|ई|', '|').replace('|एवम्|', '|').replace('|खातिर|', '|').replace('|छन|', '|'))
+HFW = _w('है|हैं|था|थी|थे|का|की|के|में|को|से|ने|और|पर|हो|होगा|होगी|होंगे|या|कि|इस|एवं|तथा')
 def bad(en, h):
     if not h: return 'empty'
     if not re.search('[\u0900-\u097f]', h): return '' if len(en.split()) < 5 else 'latin'
-    a, b = nums(en), nums(h)
-    if any(b[k] < 1 for k in a if len(k) > 1 or '.' in k): return 'number'
+    b = nums(h); W = {'2.5': 'ढाई', '1.5': 'डेढ़', '0.5': 'आध'}
+    miss = lambda a: any(b[k] < 1 and not (k in W and W[k] in h) for k in a if len(k) > 1 or '.' in k)
+    a = nums(en)
+    if miss(a):
+        en = indian(en); a = nums(en)
+        if miss(a): return 'number'
+    if not re.search(r'million|billion|trillion|thousand', en):
+        if any(not b[_n(x)] for x in QTE.findall(en)): return 'number'
+        if not re.search(r'\b(one|two|three|four|five|six|seven|eight|nine|ten|hundred|half|third|quarter|fifth|tenth)\b', en, re.I) and any(not a[_n(x)] for x in QTY.findall(h)): return 'extra number'
     if any(b[k] and not a[k] and len(k) > 2 for k in b): return 'extra number'
+    if not units(en, h): return 'unit'
     if NEG.search(en) and not NEGH.search(h): return 'negation'
+    if OTHER.search(h): return 'other language'
     w = h.split(); n = len(en.split())
-    if n > 5 and (len(w) > 2.6 * n + 6 or len(w) < .45 * n): return 'length'
+    if n > 13 and len(re.findall('[,;:]', en)) < 3 and not HFW.search(h): return 'other language'
+    if n > 5 and (len(w) > 2.6 * n + 6 or len(w) < (.3 if n < 12 else .45) * n): return 'length'
     if re.search(r'(\S+(?:\s+\S+){0,4})(?:\s+\1){3,}', h): return 'loop'
     if '<' in h or 'ID' in h and 'ID' not in en: return 'tag'
     return ''
 def mend(en, h):
     "puts back commas, points and spaces inside numbers, guided by the English"
     h = h.translate(DG)
+    m = re.match(r'\d+\.\d+(?:\.\d+)* (?=[A-Z])', en)      # numbered headings of the syllabus
+    if m: h = m.group(0) + re.sub(r'^\d+\.?\s?\d*\.?\d*\s+(?=[^\d])', '', h)
+    for big, small in (('करोड़', 'लाख'), ('लाख', 'हज़?ार')):      # 5 लाख 51 हजार -> 5.51 लाख
+        h = re.sub(r'(?<![\d.,])(\d+) ' + big + r' (\d{1,2}) ' + small + r'(?![\u0900-\u097f])', lambda m: f'{m.group(1)}.{int(m.group(2)):02d} {big}', h)
     for n in sorted(set(re.findall(r'\d+(?:[.,]\d+)+', en)), key=len, reverse=True):
         h = re.sub(r'(?<![\d.,])' + r'[.,]\s*'.join(re.split('[.,]', n)) + r'(?![\d])', n, h)
+    E = set(re.findall(r'\d+', en))
+    def L(m):
+        p = re.split(r',\s*', m.group(0)); return ', '.join(p) if m.group(0) not in en and all(x in E for x in p) else m.group(0)
+    h = re.sub(r'(?<![\d.])\d+(?:,\s*\d+)+(?![\d.])', L, h)
     for a, b in re.findall(r'(\d+),\D{0,14}?(\d+)', en): h = re.sub(r'(?<![\d,.])' + a + ',' + b + r'(?!\d)', a + ', ' + b, h) if a + ',' + b not in en else h
     return h
 LET = dict(zip('ए बी सी डी ई एफ जी एच आई जे के एल एम एन ओ पी क्यू आर एस टी यू वी डब्ल्यू एक्स वाई जेड'.split(), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ')); LET.update({'जेड': 'Z', 'ज़ेड': 'Z', 'वाय': 'Y', 'डब्लू': 'W', 'जै': 'J'})
 _L = '(?:' + '|'.join(sorted(LET, key=len, reverse=True)) + ')'
-SPELT = re.compile(r'(?<![\u0900-\u097f])' + _L + r'(?:\. ?|-| )(?:' + _L + r'(?:\. ?|-| ))*' + _L + r'(?![\u0900-\u097f])\.?')
+SPELT = re.compile(r'(?<![\u0900-\u0963\u0966-\u097f])' + _L + r'(?:\. ?|-| )(?:' + _L + r'(?:\. ?|-| ))*' + _L + r'(?![\u0900-\u0963\u0966-\u097f])\.?')
 def abbr(en, h):
     "spelt-out letters (यू. पी. आई.) go back to the usual short form (UPI)"
-    caps = set(re.findall(r'[A-Z][A-Z&-]*[A-Z]', en)) | {x.replace('.', '') for x in re.findall(r'(?:[A-Z]\.){2,}', en)}
+    caps = set(re.findall(r'[A-Z][A-Z&-]*[A-Z]', en))
     def f(m):
         L = ''.join(LET[x] for x in re.findall(_L, m.group(0)))
         for c in caps:
@@ -224,8 +270,7 @@ def hin(s, T, FX):
         out += h + j
     return out.rstrip(' ')
 def conv(o, T, FX, top=''):
-    if isinstance(o, list): return [conv(v, T, FX, top) for v in o]
-    if not isinstance(o, dict): return o
+    if not isinstance(o, dict): return lists(o, T, FX)
     r = {}
     for k, v in o.items():
         if isinstance(v, str):
@@ -307,20 +352,39 @@ def search():
         ks = sorted(c, key=lambda w: -(1 + math.log(c[w])) * math.log(1 + len(H) / df[w]))[:70]
         out.append(h[:6] + [k + ' ' + ' '.join(ks), e[1]])
     json.dump(dict(recs=out), open(B + 'hi/search.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':')); print(len(out), 'Hindi search entries', os.path.getsize(B + 'hi/search.json') // 1024, 'KB')
+HOLD = '37 43 57 63 73 83 93 47 53 67 87 97'.split()
+def mask(en):
+    "difficult figures give way to simple ones for the translation, then come back"
+    en = indian(en); L = []
+    def f(m):
+        x = m.group(0)
+        if re.fullmatch(r'(1[5-9]|20)\d\d|\d', x): return x
+        free = [q for q in HOLD if q not in en and q not in [a for a, _ in L]]
+        if not free: return x
+        L.append((free[0], x)); return free[0]
+    return re.sub(r'(?<![\w.,-])\d+(?:[.,]\d+)*(?![\w-])', f, en), L
 def retry():
-    "second model for the sentences whose Hindi failed the checks"
-    T = allmem(); FX = fixes(); todo = []; seen = set(); why = collections.Counter()
-    for f in files():
-        for t in need(f):
-            if t in seen or t in FX: continue
-            seen.add(t); hs = T.get(key(t))
-            if hs and choose(t, T, FX) is None: todo.append(t); why[bad(t, hs[0])] += 1
-    print(len(todo), dict(why), flush=True)
-    m = Model(os.environ['HI_MODEL'], int(os.environ.get('HI_BEAM', '5'))); n = 0
-    with open(M + 'z-retry.jsonl', 'a', encoding='utf-8') as o:
-        for i in range(0, len(todo), 400):
-            for t, h in zip(todo[i:i + 400], m(todo[i:i + 400])): n += not bad(t, mend(t, h)); o.write(json.dumps([key(t), h], ensure_ascii=False) + '\n')
-    print('now good:', n)
+    "for the Hindi that failed the checks: figures held back, then a wider search, then a second model"
+    FX = fixes(); base = os.environ['HI_MODEL']; second = os.environ.get('HI_MODEL2')
+    for model, beam, hold in ((base, 5, 1), (base, 5, 0), (second, 5, 1), (second, 5, 0)):
+        if not model: continue
+        T = allmem(); todo = []; seen = set(); why = collections.Counter()
+        for f in files():
+            for t in need(f):
+                if t in seen or t in FX: continue
+                seen.add(t); hs = T.get(key(t))
+                if hs and choose(t, T, FX) is None: todo.append(t); why[bad(t, mend(t, hs[0]))] += 1
+        print(os.path.basename(model), 'hold' if hold else 'plain', len(todo), dict(why), flush=True)
+        if not todo: return
+        m = Model(model, beam); n = 0
+        with open(M + 'z-retry.jsonl', 'a', encoding='utf-8') as o:
+            for i in range(0, len(todo), 400):
+                c = todo[i:i + 400]; K = [mask(t) if hold else (t, []) for t in c]
+                for t, (_, L), h in zip(c, K, m([k[0] for k in K])):
+                    h = h.translate(DG)
+                    for a, b in L: h = re.sub(r'(?<![\d.,])' + a + r'(?![\d])', b, h, count=1)
+                    if not bad(t, mend(t, h)): n += 1; o.write(json.dumps([key(t), h], ensure_ascii=False) + '\n')
+        print('  now good:', n, flush=True); del m
 def report(k=40):
     T = allmem(); FX = fixes(); n = 0
     for f in files():

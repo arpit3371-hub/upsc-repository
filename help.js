@@ -1,20 +1,23 @@
 // Ask Mimansa: a helper that answers only from the content of this website, always with a link.
 // It runs on the reader's device. Questions are not sent anywhere.
 (()=>{
-const {$,E,get,rich,calm,copy,loadNote}=MM;
+const {$,E,T,hi,get,rich,calm,copy,loadNote}=MM;
 let hx=null,hf=null,hdf=null,hb=null,hv=null,hbusy=0,hrep=null,hlast=null;
 const HST=new Set("a an the of in on at to for from by with and or but if is are was were be been being it its this that these those as not no nor so than then there here he she they them his her their we you i our your my me us who whom which what when where why how do does did done has have had can could may might must shall should will would about into over under after before between through during more most much many few some any all each every other another such only own same very also just even both either neither one two three four five first second third new old made make makes became become he's say says said while because until still never often always".split(' ')),
  HASK=new Set('explain tell give find show search need want please help meaning define definition discuss describe examine latest current recent information info detail details note notes topic about know regarding related upsc link data figure number statistic statistics fact india indian'.split(' ')),
  HAB={imr:'infant mortality rate',mmr:'maternal mortality ratio',tfr:'total fertility rate',gdp:'gdp growth',cpi:'retail inflation',npa:'gross npa banks',fdi:'fdi inflow',msme:'msme',lwe:'left-wing extremism naxal',naxal:'left-wing extremism naxal',naxalism:'left-wing extremism naxal',ec:'election commission',eci:'election commission',cec:'chief election commissioner election commission',dpsp:'directive principles',fr:'fundamental rights',fd:'fundamental duties',pil:'public interest litigation',cag:'comptroller auditor general',upsc:'union public service commission',pri:'panchayati raj',shg:'self-help groups',shgs:'self-help groups',ngo:'ngo civil society',ngos:'ngo civil society',rte:'right to education',rti:'right to information',nep:'national education policy',hdi:'human development index',ghi:'global hunger index',unsc:'un security council',un:'united nations',cad:'current account deficit',ucc:'uniform civil code',onoe:'one nation one election simultaneous',afspa:'armed forces special powers',pesa:'pesa gram sabha',jjm:'tap water jal jeevan',lac:'line of actual control china',loc:'line of control pakistan',fta:'trade agreement',ai:'artificial intelligence',ir:'international relations',nfhs:'nfhs stunting',ews:'economically weaker sections',sc:'scheduled castes',st:'scheduled tribes',obc:'backward classes',dbt:'direct benefit transfer',cop:'cop31 climate conference',caa:'citizenship amendment',nhrc:'national human rights commission',emperor:'emperor',pm:'prime minister',cm:'chief minister',mp:'members of parliament',isro:'space isro',rbi:'reserve bank rbi',gst:'gst',wto:'wto',who:'world health organization',iwt:'indus waters treaty'},
  HT={c:'Note',t:'Note',p:'Revision',a:'Model answer',i:'News analysis',m:'Mains question',l:'Live',q:'Prelims question',n:'Monthly news',b:'Value addition',f:'Key figure',y:'Syllabus topic'};
-const hN=s=>s.toLowerCase().normalize('NFD').replace(/\p{Mn}/gu,'');
+// The rules for Hindi words also stand in tools/hindi.py
+const HSH=new Set('का की के को से में पर और या है हैं था थी थे हो होता होती होते हुआ हुई हुए कि यह ये वह वे इस उस इन उन इसका इसकी इसके उसका उसकी उसके इसे उसे जो जिस जिन तो भी ही न नहीं ने एक दो तक लिए साथ बाद पहले अपने अपनी अपना कर करना करने करता करती करते किया किए गया गई गए जाता जाती जाते रहा रही रहे सकता सकती सकते द्वारा बीच जब तब जहां वहां यहां क्या क्यों कैसे कौन कब कहां कुछ सभी हर अधिक बहुत लेकिन परंतु किंतु बताओ बताइए बताएं समझाओ समझाइए दीजिए चाहिए मुझे बारे विषय'.split(' '));
+const hN=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f\u093c]/g,'').replace(/\u0901/g,'\u0902');
 function hS(w){if(/^\d+$/.test(w)||w.length<4)return w;
+  if(w>'\u0900')return w.replace(/(ियों|ियां|ाओं|ाएं|ुओं|ों|ें|ओं|एं|ी|ा|े|ि|ो|ु|ू)$/,'');
   if(w.endsWith('ies')&&w.length>4)w=w.slice(0,-3)+'y';else if(w.endsWith('sses'))w=w.slice(0,-2);else if(w.endsWith('s')&&!/(ss|us|is)$/.test(w))w=w.slice(0,-1);
   if(w.endsWith('ing')&&w.length>6)w=w.slice(0,-3);else if(w.endsWith('ed')&&w.length>5)w=w.slice(0,-2);
   if(w.endsWith('e')&&w.length>4)w=w.slice(0,-1);return w}
-const hW=s=>(hN(s).replace(/['’]s/g,'').replace(/['’]/g,'').match(/[a-z0-9]+/g)||[]).filter(w=>!HST.has(w)&&(w.length>1||/\d/.test(w))),hK=s=>hW(s).map(hS);
+const hW=s=>(hN(s).replace(/['’]s/g,'').replace(/['’]/g,'').match(/[a-z0-9]+|[\u0900-\u0963\u0971-\u097f]+/g)||[]).filter(w=>!HST.has(w)&&!HSH.has(w)&&(w.length>1||/\d/.test(w))),hK=s=>hW(s).map(hS);
 async function hload(){if(hx)return;const[a,b]=await Promise.all([get('search.json'),get('help.json')]);hf=b;hdf=new Map();
-  hx=a.recs.map(([t,ti,sub,link,j,g,k])=>{const r={t,ti,sub,link,j,g,T:new Set(hK(ti)),S:new Set(hK(sub)),K:new Map(k.split(' ').map((w,i)=>[w,i]))};for(const w of new Set([...r.T,...r.S,...r.K.keys()]))hdf.set(w,(hdf.get(w)||0)+1);return r});
+  hx=a.recs.map(([t,ti,sub,link,j,g,k,en])=>{const r={t,ti,sub,link,j,g,T:new Set(hK(ti+' '+(en||''))),S:new Set(hK(sub)),K:new Map(k.split(' ').map((w,i)=>[w,i]))};for(const w of new Set([...r.T,...r.S,...r.K.keys()]))hdf.set(w,(hdf.get(w)||0)+1);return r});
   for(const n of MM.nums())if(!hx.some(r=>r.link=='n-'+n.id))hx.push({t:'f',ti:n.label,sub:n.asof,link:'n-'+n.id,j:'',g:n.value+n.unit,T:new Set(hK(n.label)),S:new Set(),K:new Map()})}
 // Small spelling mistakes: the nearest word that the website really uses
 function hfix(w){if(hdf.has(w)||w.length<5||/\d/.test(w))return w;let best=null,bs=9;const lim=w.length>7?2:1;
@@ -24,7 +27,7 @@ function hfix(w){if(hdf.has(w)||w.length<5||/\d/.test(w))return w;let best=null,
 function hparse(s){const w=hW(s),o=[];for(const x of w){const e=HAB[x];if(e)hW(e).forEach(y=>o.push(hS(y)));else if(!HASK.has(x))o.push(hfix(hS(x)))}
   if(!o.length)w.forEach(x=>o.push(hfix(hS(x))));return[...new Set(o)]}
 function hfind(s){const q=hparse(s);if(!q.length)return{q,r:[]};const N=hx.length,id=w=>Math.log(1+N/(hdf.get(w)||.3)),tot=q.reduce((a,w)=>a+id(w),0),ph=q.join(' ');
-  const fig=/\b(how many|how much|rate|ratio|percent|percentage|number|figure|data|statistic|rank|index|share|total|size|amount|value|latest)\b|%/i.test(s),ask=/\b(question|answer|model answer|pyq|write)\b/i.test(s),nws=/\b(news|latest|recent|current|today|2026|month)\b/i.test(s);
+  const fig=/\b(how many|how much|rate|ratio|percent|percentage|number|figure|data|statistic|rank|index|share|total|size|amount|value|latest)\b|%|दर|अनुपात|प्रतिशत|कितन|संख्या|आ[ँं]कड|सूचकांक/i.test(s),ask=/\b(question|answer|model answer|pyq|write)\b|प्रश्न|उत्तर/i.test(s),nws=/\b(news|latest|recent|current|today|2026|month)\b/i.test(s);
   const r=[];for(const x of hx){let v=0,m=0,tm=0;for(const w of q){const i=id(w),k=x.K.get(w);let z=0;if(x.T.has(w)){z=6;tm+=i}else if(x.S.has(w))z=2.6;if(k!==undefined)z+=2.4*(1-k/140);if(z){v+=z*i;m+=i}}
     if(!m)continue;const c=m/tot;v*=c*c;if(tm)v*=1+.9*(tm/tot)*Math.min(1,(q.length+.6)/(x.T.size||1));if(q.length>1&&[...x.T].join(' ').includes(ph))v*=1.35;
     if(x.t=='f')v*=fig?1.7:q.length<3?.95:.7;if(x.t=='a'||x.t=='m')v*=ask?1.6:.62;if(x.t=='q')v*=ask?.9:.4;if(x.t=='y')v*=.3;if(x.t=='p')v*=.75;if(x.t=='n'||x.t=='i')v*=nws?1.35:.95;if(x.t=='t')v*=1.05;
@@ -33,9 +36,9 @@ function hfind(s){const q=hparse(s);if(!q.length)return{q,r:[]};const N=hx.lengt
 // The best few sentences of a chapter for the words asked
 async function hpass(x,q){let P=[];if(x.link.startsWith('s-')){const n=await loadNote(x.link.slice(2));if(!n)return x.g;if(/^cx/.test(x.j))P=n.concepts?.[+x.j.slice(2)]?.paras||[];else if(x.t=='t')P=[n.intro,...(n.concepts?.[0]?.paras||[])];else if(x.t=='a'){const a=(n.qa||[]).find(a=>a.q==x.ti);P=a?.paras||[a?.intro||x.g]}}
   if(!P.length)return x.g;let b=0,bs=-1;P.forEach((p,i)=>{const w=hK(p),set=new Set(w);let v=q.reduce((a,t)=>a+(set.has(t)?Math.log(1+hx.length/(hdf.get(t)||1)):0),0);if(!i)v*=1.12;if(v>bs){bs=v;b=i}});
-  const S=P[b].match(/[^.?!]+(?:[.?!]+["”)*]*\s*|$)/g)||[P[b]];let k=0,ks=-1;S.forEach((t,i)=>{const set=new Set(hK(t)),v=q.filter(w=>set.has(w)).length-(i*.05);if(v>ks){ks=v;k=i}});
+  const S=P[b].match(/[^.?!।]+(?:[.?!।]+["”)*]*\s*|$)/g)||[P[b]];let k=0,ks=-1;S.forEach((t,i)=>{const set=new Set(hK(t)),v=q.filter(w=>set.has(w)).length-(i*.05);if(v>ks){ks=v;k=i}});
   k=Math.max(0,Math.min(k,S.length-3));let o='';for(let i=k;i<S.length&&o.length<430;i++)o+=S[i];return(k?'… ':'')+o.trim()+(k+1<S.length&&o.length<P[b].slice(P[b].indexOf(S[k])).length-2?' …':'')}
-const hL=x=>/^[nbimlqy]$/.test(x.t)?x.sub:HT[x.t]+'. '+x.sub;
+const hL=x=>/^[nbimlqy]$/.test(x.t)?x.sub:T(HT[x.t])+(hi()?', ':'. ')+x.sub;
 const hA=(x,t)=>`<a href="#${E(x.link)}" data-hj="${E(x.j)}" data-ht="${x.t}">${E(t||x.ti)}</a>`;
 function hsay(h,me){const d=document.createElement('div');d.className=me?'hm me':'hm';d.innerHTML=h;$('hlog').append(d);d.scrollIntoView({block:me?'end':'start',behavior:calm?'auto':'smooth'});return d}
 const hchips=a=>`<div class="hc">${a.map(([t,v])=>`<button data-hq="${E(v||t)}">${E(t)}</button>`).join('')}</div>`;
@@ -43,11 +46,12 @@ const hfaq=s=>{const w=new Set(hW(s).filter(x=>!/^(website|site|mimansa|page|ple
 const hfaqs=f=>`<p>${E(f.a)}</p>${f.l.length||f.tg?`<ul class="hl">${f.l.map(([t,l])=>`<li><a href="#${E(l)}" data-hj="">${E(t)}</a></li>`).join('')}${f.tg?`<li><a href="${E(hf.telegram)}" target="_blank" rel="noopener">Join the Telegram channel</a></li>`:''}</ul>`:''}`;
 async function hans(s){
   const R=/\b(report|complain|complaint|grievance|mistake|error|wrong|incorrect|typo|broken|not (?:working|opening|loading)|doesn.?t (?:work|open|load)|bug|suggestion|suggest|feedback|contact|redress\w*|shikayat)\b/i,words=hW(s);
-  if(/^(hi|hii+|hello|hey|namaste|namaskar|good (morning|evening|afternoon))\b/i.test(s.trim())&&words.length<3)return hsay('<p>Hello. Which topic, figure or question are you looking for?</p>');
+  if(/^नम(स्ते|स्कार)/.test(s.trim())||/^(hi|hii+|hello|hey|namaste|namaskar|good (morning|evening|afternoon))\b/i.test(s.trim())&&words.length<3)return hsay('<p>Hello. Which topic, figure or question are you looking for?</p>');
   if(/^(thanks|thank you|thankyou|ok|okay|great|nice)\b/i.test(s.trim())&&words.length<4)return hsay('<p>You are welcome. Ask me anything else you need for your preparation.</p>');
-  if(/[\u0900-\u097F]/.test(s)&&!words.length)return hsay('<p>The website is in English, so please type your question in English letters. For example: <b>federalism</b> or <b>infant mortality rate</b>.</p>');
+  if(/[\u0900-\u097F]/.test(s)&&!hi())return hsay('<p>हिन्दी में खोजने के लिए पहले पृष्ठ के ऊपर <b>हिन्दी</b> बटन दबाएँ, फिर यही प्रश्न पूछें।</p><p>To search in Hindi, first press the <b>हिन्दी</b> button at the top of the page.</p>');
+  if(/गलती|ग़लत|गलत|त्रुटि|शिकायत|सुझाव/.test(s)&&(s.trim().split(/\s+/).length<4||/वेबसाइट|साइट|पृष्ठ|पेज|लिंक|मुझे/.test(s)))return hstart(s);
   if(R.test(s)&&(words.length<4&&!/\be-?mail\b/i.test(s)||/\b(this|the|your|site|website|page|link|answer|figure|note|there is|i want|i have|how (?:do|can|to))\b/i.test(s)&&!/\b(grievance redressal|error of|contact language)\b/i.test(s)))return hstart(s);
-  const[f,fs]=hfaq(s);if(f&&fs>=.6&&(words.length>1||fs==1)&&/\b(you|website|site|mimansa|download|pdf|save|saved|update|updated|telegram|free|login|account|e-?mail|mail id|founder|arpit|practi[cs]e|mcq|quiz|test|optional|model answers?|monthly|magazine|how (?:do|can|to) (?:i|use)|sources?|verified|help)\b/i.test(s))return hsay(hfaqs(f));
+  const[f,fs]=hfaq(s);if(f&&fs>=.6&&(words.length>1||fs==1)&&/\b(you|website|site|mimansa|download|pdf|save|saved|update|updated|telegram|free|login|account|e-?mail|mail id|founder|arpit|practi[cs]e|mcq|quiz|test|optional|model answers?|monthly|magazine|how (?:do|can|to) (?:i|use)|sources?|verified|help)\b|वेबसाइट|साइट|मीमांसा|डाउनलोड|पीडीएफ|सहेज|टेलीग्राम|निःशुल्क|मुफ्त|शुल्क|संस्थापक|ईमेल|मासिक|अभ्यास/i.test(s))return hsay(hfaqs(f));
   const{q,fig,r}=hfind(s),top=r[0];
   if(!top||top.c<.5){hlast=s;const near=r.slice(0,3);return hsay(`<p>I could not find a clear answer to this on Mimansa.</p>${near.length?`<p>The nearest pages are:</p><ul class="hl">${near.map(({x})=>`<li>${hA(x)}<small>${E(hL(x))}</small></li>`).join('')}</ul>`:''}<p>Try fewer or simpler words, or ask us to add the topic.</p>${hchips([['Ask us to add this topic','::add'],['Report a problem','::rep']])}`)}
   let h='';const F=r.filter(a=>a.x.t=='f'&&a.c>=(fig?.6:.8)&&a.v>top.v*.32).slice(0,3),used=new Set(F.map(a=>a.x));
@@ -91,5 +95,5 @@ function hopen(){let p=$('help');if(!p){p=document.createElement('section');p.id
     else if('hcopy'in d)copy(b.closest('.hm').dataset.body,m=>{b.textContent=m;setTimeout(()=>b.textContent='Copy the report',2500)});
     else if(b.tagName=='A'&&b.getAttribute('href')[0]=='#'&&b.getAttribute('href').length>1){if('#'+location.hash.slice(1)==b.getAttribute('href')&&d.hj)e.preventDefault();hgo(b);if(!d.hj&&innerWidth<760)hclose()}})}
   p.hidden=false;$('hopen').hidden=true;$('hq').focus({preventScroll:true});hload().catch(()=>{})}
-window.hopen=hopen;window.MMfind=s=>hload().then(()=>hfind(s));
+window.hopen=hopen;window.hlang=()=>{hx=null;if(hopenReady&&$('help')&&!$('help').hidden)hload().catch(()=>{})};window.MMfind=s=>hload().then(()=>hfind(s));
 })();

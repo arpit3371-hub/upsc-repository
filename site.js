@@ -223,7 +223,7 @@ function noteBody(x){
   ${x.concepts?`<section class="cx"><h2>The chapter in detail</h2>${x.concepts.map((c,i)=>`<details id="cx${i}" open><summary>${E(c.h)}</summary><p class="cq"><strong>Question it prepares you for:</strong> ${E(c.q)}</p>${c.paras.map((t,k)=>`<p>${rich(t)}</p>${k==1?dgm(c.dia):''}`).join('')}${c.src?`<p class="cs"><strong>Checked against:</strong> ${E(c.src)}</p>`:''}</details>`).join('')}</section>`:''}
   ${rv.length?`<section class="cx rvs"><h2>Points for quick revision</h2><p>Short lists for the days before the examination. Read the chapter first.</p>${rv.map(c=>`<details><summary>${E(c.h)}</summary>${secb(c)}</details>`).join('')}</section>`:''}
   <section class="trap"><h2>${x.gs=='GS4'||x.opt?'Common mistakes':'Prelims traps'}</h2>${list(x.traps)}</section>
-  ${(x.qa||[]).length?`<section class="cx qas" id="qa"><h2>${x.qa.length>1?'Questions with model answers':'Question with model answer'}</h2>${x.qa.map(c=>`<details open><summary>${E(c.q)}</summary><p class="cq">${E(c.marks)} marks, ${E(c.words)} words in the examination. ${c.paras?'The answer below is fuller than you can write, so keep its line of argument and its scholars.':'The answer below gives more points than you need, so choose the best.'}</p>${c.paras?c.paras.map(t=>`<p>${rich(t)}</p>`).join(''):''}${c.intro?`<p><strong>Introduction.</strong> ${E(c.intro)}</p>`:''}${(c.parts||[]).map(g=>`<h3>${E(g.h)}</h3>${qp(g.points)}`).join('')}${c.close?`<p><strong>Conclusion.</strong> ${E(c.close)}</p>`:''}${c.plus?.length?`<h3>To enrich the answer</h3>${qp(c.plus)}`:''}</details>`).join('')}</section>`:''}
+  ${(x.qa||[]).length?`<section class="cx qas" id="qa"><h2>${x.qa.length>1?'Questions with model answers':'Question with model answer'}</h2>${x.qa.map(c=>`<details open><summary>${E(c.q)}</summary><button class="link ckb" data-check="s-${E(x.id)}" data-q="${E(c.q)}">Write it yourself and get it marked</button><p class="cq">${E(c.marks)} marks, ${E(c.words)} words in the examination. ${c.paras?'The answer below is fuller than you can write, so keep its line of argument and its scholars.':'The answer below gives more points than you need, so choose the best.'}</p>${c.paras?c.paras.map(t=>`<p>${rich(t)}</p>`).join(''):''}${c.intro?`<p><strong>Introduction.</strong> ${E(c.intro)}</p>`:''}${(c.parts||[]).map(g=>`<h3>${E(g.h)}</h3>${qp(g.points)}`).join('')}${c.close?`<p><strong>Conclusion.</strong> ${E(c.close)}</p>`:''}${c.plus?.length?`<h3>To enrich the answer</h3>${qp(c.plus)}`:''}</details>`).join('')}</section>`:''}
   <section class="ans"><h2>Write this answer</h2><p class="qt">${E(x.q.text)} (${E(x.q.marks)} marks)</p><ol>${x.q.frame.map(f=>`<li>${E(f)}</li>`).join('')}</ol></section>
   ${vs.length?`<section><h2>Value addition for this topic</h2><div class="stgrid">${vs.slice(0,6).map(b=>`<a class="stn" href="#b-${E(b.id)}"><small>${E(TY[b.type]?.[1])}</small><b>${E(b.title)}</b><span>${E(b.line)}</span></a>`).join('')}</div></section>`:''}
   ${nx.length?`<section><h2>More ${E(lab)} notes</h2><div class="stgrid">${nx.map(n=>`<a class="stn" href="#s-${E(n.id)}"><small>${E(n.subject)}</small><b>${E(n.title)}</b><span>${E(n.summary)}</span></a>`).join('')}</div></section>`:''}
@@ -288,7 +288,7 @@ function pracView(){
   $('prlist').innerHTML=l.slice(0,pn).map(p=>p.answer?`<details class="pr"><summary>${head(p)}<em>Answer</em></summary><div class="pa"><p><strong>Introduction.</strong> ${E(p.answer.intro)}</p>${pts(p.answer.points)}<p><strong>Conclusion.</strong> ${E(p.answer.close)}</p></div></details>`:`<div class="pr"><div class="nq">${head(p)}</div></div>`).join('');
   $('prmore').hidden=l.length<=pn;
 }
-const mbody=x=>`<a class="back" href="#mains">All Mains questions</a><div class="m"><b>${E(x.paper)}</b><span>${E(x.topic)}</span><span>${E(x.marks)} marks</span><span>${E(x.words)} words</span></div><h1 class="mq">${E(x.q)}</h1>${x.case?`<div class="ans"><h2>The case</h2><p>${E(x.case)}</p></div>`:''}<div class="row">${save('m-'+x.id)}<button class="quiet" data-copy="m-${E(x.id)}">Copy answer</button></div><div class="ans"><h2>Approach</h2>${list(x.approach)}</div><h2>Model answer</h2>${x.essay?`<div class="essay">${x.essay.map(p=>`<p>${E(p)}</p>`).join('')}</div>`:`<p><strong>Introduction.</strong> ${E(x.intro)}</p>${x.parts.map(p=>`<section><h2>${E(p.h)}</h2><ol class="pts">${p.points.map(t=>`<li><strong>${E(t.b)}.</strong> ${E(t.t)}</li>`).join('')}</ol></section>`).join('')}<p><strong>Conclusion.</strong> ${E(x.close)}</p>`}${issueLink(x)}<h2>Sources</h2>${srcs(x.sources)}`;
+const mbody=x=>`<a class="back" href="#mains">All Mains questions</a><div class="m"><b>${E(x.paper)}</b><span>${E(x.topic)}</span><span>${E(x.marks)} marks</span><span>${E(x.words)} words</span></div><h1 class="mq">${E(x.q)}</h1>${x.case?`<div class="ans"><h2>The case</h2><p>${E(x.case)}</p></div>`:''}<div class="row">${save('m-'+x.id)}<button class="quiet" data-copy="m-${E(x.id)}">Copy answer</button><button class="quiet" data-check="m-${E(x.id)}" data-q="">Check my copy</button></div><div class="ans"><h2>Approach</h2>${list(x.approach)}</div><h2>Model answer</h2>${x.essay?`<div class="essay">${x.essay.map(p=>`<p>${E(p)}</p>`).join('')}</div>`:`<p><strong>Introduction.</strong> ${E(x.intro)}</p>${x.parts.map(p=>`<section><h2>${E(p.h)}</h2><ol class="pts">${p.points.map(t=>`<li><strong>${E(t.b)}.</strong> ${E(t.t)}</li>`).join('')}</ol></section>`).join('')}<p><strong>Conclusion.</strong> ${E(x.close)}</p>`}${issueLink(x)}<h2>Sources</h2>${srcs(x.sources)}`;
 let prof={name:'Arpit Jain',role:'Founder of Mimansa, researcher and PhD scholar',sections:[]};
 // content/profile.json: about = text; sections = [{title, items:[text or {t,u}]}]
 const aboutView=()=>{const ss=(prof.sections||[]).filter(s=>s.items?.length);$('v-about').innerHTML=`<div class="who"><div class="mono" aria-hidden="true"><img src="img/logo-seal.svg" alt=""></div><div><h1>${E(prof.name)}</h1><p class="lead">${E(prof.role)}</p><p>${prof.about?E(prof.about):'Profile details will be added soon.'}</p><a class="tg" href="https://t.me/upsccontentnotes" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 4 2.500 11.300l5.700 1.900L18 7l-7.500 7.700-.3 4.800 3-3 4 3z"/></svg>Join our Telegram</a></div></div>${ss.map(s=>`<section class="card"><h2>${E(s.title)}</h2><ul>${s.items.map(i=>i.u&&/^https:\/\//.test(i.u)?`<li><a href="${E(i.u)}" target="_blank" rel="noopener">${E(i.t)}</a></li>`:`<li>${E(i.t||i)}</li>`).join('')}</ul></section>`).join('')}<h2>Mimansa: Where Inquiry Meets UPSC</h2><p>Mimansa means deep inquiry. It is also the name of one of the six classical schools of Indian philosophy. Each issue here is studied in the same spirit: facts first, then thesis, antithesis and synthesis.</p><h2>Explore Mimansa</h2><div class="explore">${[['static',stat.filter(n=>!n.opt).length,'static notes'],['optional',stat.filter(n=>n.opt).length,'PSIR notes'],['issues',issues.length,'issues in depth'],['prelims',pre.length,'Prelims questions'],['mains',mains.length,'Mains answers'],['bank',bank.length,'value additions']].map(([k,n,t])=>`<a href="#${k}"><b>${n}</b>${t}</a>`).join('')}</div>`};
@@ -318,7 +318,11 @@ function monthView(){
   $('mochips')?.remove();$('mchips').insertAdjacentHTML('afterend',`<div class="chips" id="mochips" role="group" aria-label="Part of the month">${[['','Everything'],...Object.entries(TT)].map(([k,t])=>`<button data-tier="${k}" aria-pressed="${mt==k}">${t}${k?` (${by(k).length})`:''}</button>`).join('')}</div>`);
   $('molist').innerHTML=[...new Set(mrows.map(x=>x.subject))].sort().map(s=>{const g=Object.keys(TT).filter(t=>!mt||t==mt).map(t=>[t,by(t).filter(x=>x.subject==s)]).filter(r=>r[1].length);return g.length?`<section class="mo"><h2>${E(s)}</h2>${g.map(([t,r])=>`<p class="mt mt-${t}">${TT[t]}</p><ul>${r.map(mrow).join('')}</ul>`).join('')}</section>`:''}).join('');
 }
-const V={static:staticView,optional:optionalView,month:monthView,live:liveView,about:aboutView,prelims:prelimsView,mains:mainsView,today,issues:issuesView,bank:bankView,numbers:numbersView,saved:savedView};
+// Check my copy loads its own script when it is first opened
+let ckq=null;
+const checkGo=()=>{checkView();if(ckq){const[l,q]=ckq;ckq=null;checkOpen(l,q)}};
+const checkPage=()=>{if(window.checkView)return checkGo();const s=document.createElement('script');s.src='check.js';s.onload=checkGo;s.onerror=()=>{$('v-check').innerHTML='<p>This page did not load. Check your connection and open it again.</p>'};document.head.append(s)};
+const V={check:checkPage,static:staticView,optional:optionalView,month:monthView,live:liveView,about:aboutView,prelims:prelimsView,mains:mainsView,today,issues:issuesView,bank:bankView,numbers:numbersView,saved:savedView};
 async function route(move){
   if(!ready)return;
   let k=location.hash.slice(1);const mm=/^month(?:-(\d{4}-\d\d))?$/.exec(k);if(mm){if(mm[1]&&(idx.months||[]).includes(mm[1]))mon=mm[1];k='month';await loadMonth(mkey())}
@@ -326,7 +330,7 @@ async function route(move){
   const isItem=/^[sibnml]-/.test(k),v=isItem?'item':V[k]?k:'today';
   if(k[0]=='s'&&isItem)await loadNote(k.slice(2));
   while(isItem&&k[0]!='s'&&!find(k)&&loaded<idx.days.length)await more();
-  for(const s of['static','optional','today','month','live','about','prelims','mains','issues','bank','numbers','saved','item'])$('v-'+s).hidden=s!=v;
+  for(const s of['check','static','optional','today','month','live','about','prelims','mains','issues','bank','numbers','saved','item'])$('v-'+s).hidden=s!=v;
   isItem?itemView(k):V[v]();
   const cur=isItem?{s:stat.find(n=>'s-'+n.id==k)?.opt?'optional':'static',i:'issues',b:'bank',n:'numbers',m:'mains',l:'live'}[k[0]]:v;
   document.querySelectorAll('nav a,.name').forEach(a=>a.getAttribute('href')=='#'+cur?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
@@ -349,6 +353,7 @@ async function more(){
 async function copy(t,done){t=TL(t);try{await navigator.clipboard.writeText(t);done('Copied')}catch{done('Copy was blocked. Select the text and copy it.')}}
 addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+  if(d.check){ckq=[d.check,d.q];location.hash='check';return}
   if(b.id=='lang'){lg=lg=='hi'?'en':'hi';store('aj-lang',lg);return boot(1)}
   if('gs'in d){paper=d.gs;today();$('arcade').querySelector(`[data-gs="${paper}"]`).focus({preventScroll:true})}
   else if(d.goTopic){topic=d.goTopic;type='';$('b-gs').value='';$('q-bank').value='';location.hash='bank'}
@@ -393,13 +398,13 @@ async function boot(again){
     await setLang().catch(()=>{lg='en';store('aj-lang','en');return setLang()});
     [idx,bank,nums,syl]=await Promise.all([get('index.json'),get('bank.json'),get('numbers.json'),get('syllabus.json')]);
     [stat,gsy,optl]=await Promise.all(['static/index.json','syllabus/gs.json','syllabus/optionals.json'].map(f=>get(f).catch(()=>[])));await more();get('quotes.json').then(d=>{qs=d.items||[];quoteDay()}).catch(()=>{});if(!again)tracker();prof=await get('profile.json').catch(()=>prof);ready=true;$('load').hidden=true;$('upd').textContent='Last updated '+fmt(idx.updated);ticker();examClock();await route();count();play();
-    window.hlang?.();
+    window.hlang?.();window.ckLang?.();
   }catch{$('load').hidden=false;$('load').textContent='The issues did not load. Check your connection and reload the page.'}
   lb.disabled=false;
 }
 boot();
 // What the helper (help.js) may use
-window.MM={$,E,T,hi:()=>lg=='hi',get,rich,calm,copy,loadNote,nums:()=>nums,month:q=>{mt='';$('mo-sub').value='';$('mo-gs').value='';$('q-month').value=q;monthView()},bank:t=>{topic=t;type='';$('b-gs').value='';$('q-bank').value='';bankView()}};
+window.MM={$,E,T,hi:()=>lg=='hi',get,rich,calm,copy,loadNote,find,opts:()=>optl,nums:()=>nums,month:q=>{mt='';$('mo-sub').value='';$('mo-gs').value='';$('q-month').value=q;monthView()},bank:t=>{topic=t;type='';$('b-gs').value='';$('q-bank').value='';bankView()}};
 }
 // Ask Mimansa: the helper loads only when a reader opens it
 {const b=document.createElement('button');b.id='hopen';b.type='button';b.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H10l-5 4v-4H4z"/></svg>Ask Mimansa';document.body.append(b);

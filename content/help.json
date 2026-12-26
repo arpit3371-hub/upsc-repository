@@ -4,6 +4,16 @@
  "contact": [],
  "faq": [
   {
+   "k": "check my copy evaluate evaluation answer checking marking upload handwritten answer sheet marks essay optional copy correction",
+   "a": "Open Check my copy. Write or choose the question, add photos or a PDF of your answer, or type it. The marking covers one answer or a whole test copy of up to 60 pages, for every GS paper, the essay and every optional subject. Photos are read only in the copy of Mimansa on Claude, with your own Claude account. The marks are a guide written by an AI, not an official score.",
+   "l": [
+    [
+     "Check my copy",
+     "check"
+    ]
+   ]
+  },
+  {
    "k": "what can you do how to use helper chat ask mimansa help who are you bot agent ai robot",
    "a": "I search everything on this website: notes, news analysis, monthly news, value additions, key figures and model answers. Type a topic, a question or a figure you need, and I show the passage with its link. I am a search helper and not a teacher, so I never write answers of my own.",
    "l": [

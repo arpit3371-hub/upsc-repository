@@ -3463,5 +3463,27 @@
    "Bureaucracy and development"
   ],
   "qa": 3
+ },
+ {
+  "id": "pa-public-sector-undertakings",
+  "opt": "public-administration",
+  "topic": "pa2l13",
+  "topics": [
+   "pa2l13",
+   "pa2l14",
+   "pa2l15",
+   "pa2l16"
+  ],
+  "gs": "Paper II",
+  "subject": "Public Sector Undertakings",
+  "title": "Public sector undertakings",
+  "summary": "Why the Indian State became an owner of factories, banks and airlines, in which legal forms it owns them, why autonomy is promised and withheld, and what liberalisation and privatisation have changed.",
+  "concepts": [
+   "Public sector in modern India",
+   "Forms of public sector undertakings",
+   "Autonomy, accountability and control",
+   "Impact of liberalisation and privatisation"
+  ],
+  "qa": 3
  }
 ]

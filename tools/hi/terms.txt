@@ -162,3 +162,6 @@ statements? ¦ बयान (\d) ¦ कथन \1
 [Cc]onsider the following ¦ विचार करें ¦ विचार कीजिए
 [Ss]uggest ¦ सुझाव दें।?$ ¦ सुझाव दीजिए।
 CrPC|Code of Criminal ¦ सी\. आर\. पी\. सी\. ¦ CrPC
+Mimansa ¦ (मीमांसा|मिमांसा|मिमंसा|मीमंसा|मिमान्सा) ¦ Mimansa
+Where Inquiry Meets UPSC ¦ जहाँ .*UPSC.* ¦ Where Inquiry Meets UPSC
+Arpit Jain ¦ अर्पित जैन ¦ Arpit Jain

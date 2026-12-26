@@ -211,4 +211,6 @@ footer{background:#f2f2f2;border-top:1px solid var(--line)}.foot{padding-block:2
 @media(max-width:480px){.name{flex:1 0 100%}#lang,#menu{min-width:112px}}
 /* Hindi text needs a little more height and a Hindi typeface first */
 :root:lang(hi){--sans:Mukta,"Source Sans 3","Noto Sans Devanagari","Nirmala UI",sans-serif;--serif:Martel,"Source Serif 4","Noto Serif Devanagari",serif}
-:lang(hi) body{line-height:1.7}:lang(hi) :is(h1,h2,h3,h4){line-height:1.45}:lang(hi) .name strong{line-height:1.35}
+:lang(hi) body{line-height:1.7}:lang(hi) :is(h1,h2,h3,h4){line-height:1.45}
+/* The name, tagline and founder's line keep their English look */
+.plate{--sans:"Source Sans 3","Noto Sans",Arial,sans-serif;--serif:"Source Serif 4",Georgia,serif;font-family:var(--sans)}

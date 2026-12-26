@@ -35,6 +35,9 @@ DROP = set('Factory Act|Amending Act|Finance Act|National Commission|Singh Commi
 yrs = {a: int(c.most_common(1)[0][0]) for a, c in Y.items() if len(c) == 1 and sum(c.values()) > 1 and a not in DROP}
 wc = collections.Counter(re.findall(r"[A-Za-z][a-z]{2,}", re.sub(r'\*\*', '', allt)))
 words = sorted(w for w, c in wc.items() if c >= 3 and (w.lower() == w or wc[w.lower()] == 0))
+low = {w for w in wc if w[0].islower()}
+for k in names:      # a single word that is also an ordinary word is no name
+    names[k] = collections.Counter({m: c for m, c in names[k].items() if ' ' in m and not all(x.lower().rstrip('s') in low or x.lower() in low for x in re.findall('[A-Za-z]{3,}', m)) or ' ' not in m and m.lower() not in low and m.lower().rstrip('s') not in low})
 out = dict(bank=bank, names={k: [n for n, c in v.most_common(400)] for k, v in names.items()}, years=yrs, words=' '.join(words))
 json.dump(out, open(B + 'facts.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 print(len(bank), 'entries', {k: len(v) for k, v in out['names'].items()}, len(yrs), 'years', len(words), 'words', os.path.getsize(B + 'facts.json') // 1024, 'KB')

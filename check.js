@@ -127,10 +127,10 @@ let data=null,dlang='';
 async function know(h){const l=h?'hi':'en';if(data&&dlang==l)return data;const g=p=>fetch('content/'+(h?'hi/':'')+p).then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>fetch('content/'+p).then(r=>r.json()));const[a,f,k]=await Promise.all([g('search.json'),fetch('content/facts.json').then(r=>r.json()),g('figures.json')]);MK.init(a.recs,f,k);dlang=l;return data={g,n:{}}}
 const isH=t=>(t.match(/[\u0900-\u097f]/g)||[]).length>t.length*.3;
 async function refer(q,h){const d=await know(h),note=async l=>d.n[l]??=await d.g('static/'+l.slice(2)+'.json').catch(()=>null);
-  if(st.ref&&!h)return MK.fromAnswer(st.ref,st.link,st.ref.q);
-  const{A,C}=MK.nearest(q,st.t,st.o);for(const{r}of A){if(r.link[0]=='s'){const n=await note(r.link),c=(n?.qa||[]).find(x=>x.q==r.ti);if(c)return MK.fromAnswer(c,r.link,r.ti)}else{const c=find(r.link);if(c&&(c.parts||c.paras))return MK.fromAnswer(c,r.link,r.ti)}}
+  const{A,C}=MK.nearest(q,st.t,st.o,1);let a=st.ref&&!h&&q==st.ref.q?MK.fromAnswer(st.ref,st.link,st.ref.q):null;
+  if(!a)for(const{r}of A){if(r.link[0]=='s'){const n=await note(r.link),c=(n?.qa||[]).find(x=>x.q==r.ti);if(c){a=MK.fromAnswer(c,r.link,r.ti);break}}else{const c=find(r.link);if(c&&(c.parts||c.paras)){a=MK.fromAnswer(c,r.link,r.ti);break}}}
   const L=[];for(const{r,s}of C)if(r.link[0]=='s'){const n=await note(r.link),c=/^cx/.test(r.j)?n?.concepts?.[+r.j.slice(2)]:null,p=c?c.paras:(n?.concepts||[]).flatMap(c=>c.paras.slice(0,2));if(p?.length)L.push({paras:p,link:r.link,ti:r.ti,w:s})}else if(r.link[0]=='i'){const i=find(r.link);if(i)L.push({paras:[...(i.facts||[]),i.thesis,i.antithesis,i.synthesis,...(i.analysis||[]).flatMap(a=>a.points.map(p=>'**'+p.b+'** '+p.t))].filter(Boolean),link:r.link,ti:r.ti,w:s*.9})}
-  return L.length?MK.fromNotes(q,L):null}
+  const n=L.length?MK.fromNotes(q,L):null;return a?MK.widen(a,n):n}
 async function markOne(B,hand,say){
   const txt=B.map(p=>p.b.map(b=>b.t).join(' ')).join(' '),h=isH(txt),ref=solv()?null:await refer(st.q,h);let em=null;
   if(!h&&ref){try{await Promise.race([load1('mini',say),new Promise((_,n)=>setTimeout(()=>n(Error('slow')),90000))]);em=a=>run(0,{do:'embed',a})}catch(e){if(stopped)throw e;console.warn(e)}}
@@ -139,11 +139,12 @@ async function markOne(B,hand,say){
 const why=e=>{const m=String(e?.message||e);return m=='stop'?'Stopped.':'The reader could not start or a page could not be read. Check your connection, close other tabs and try again. A typed answer always works.'};
 const bar=(a,b)=>{$('ck-bar').hidden=!b;if(b)$('ck-bar').firstChild.style.width=100*a/b+'%'};
 // Every page once; finished pages are kept
-async function readAll(say){
+async function favs(){const o=new Set(),q=st.all?st.q:st.q;for(const w of (q.match(/[A-Za-z]{3,}/g)||[]))o.add(w.toLowerCase());try{const qs=st.all?paperQ(st.q).map(a=>a.q):[st.q];await know(false);for(const x of qs.slice(0,25)){const f=await refer(x,false);for(const p of f?.P||[])for(const w of (p.b+' '+p.t).match(/[A-Za-z]{4,}/g)||[])o.add(w.toLowerCase())}}catch(e){console.warn(e)}return[...o].slice(0,3000)}
+async function readAll(say){const fav=await favs();
   const Q=pages.map((p,i)=>i).filter(i=>!pages[i].r),n=pages.length,t0=Date.now();let lines=0,done=n-Q.length;if(!Q.length)return;
   await load1('fast',say);let deep=!$('ck-fast').checked;if(deep)try{await load1('careful',say)}catch(e){if(stopped)throw e;console.warn(e);deep=false}
   const tell=()=>{const s=(Date.now()-t0)/1000,k=done-(n-Q0),left=k>0?s/k*(n-done):0;say(`${T('Reading the pages.')} ${done} / ${n}. ${lines} ${T('lines')}. ${left>90?`${T('Minutes left:')} ${Math.ceil(left/60)}.`:''}`);bar(done+.02,n)},Q0=Q.length;tell();
-  const one=async i=>{if(i)await run(i,{do:'ready',what:'fast'}).then(()=>deep&&run(i,{do:'ready',what:'careful'}));for(let k;(k=Q.shift())!==undefined;){let l0=0;const r=await run(i,{do:'page',b:pages[k].b,deep},{line:a=>{lines+=a-l0;l0=a;tell()}});pages[k].r=r.map(x=>({y:x.y,t:x.t,c:x.c}));done++;tell()}};
+  const one=async i=>{if(i)await run(i,{do:'ready',what:'fast'}).then(()=>deep&&run(i,{do:'ready',what:'careful'}));for(let k;(k=Q.shift())!==undefined;){let l0=0;const r=await run(i,{do:'page',b:pages[k].b,deep,fav},{line:a=>{lines+=a-l0;l0=a;tell()}});pages[k].r=r.map(x=>({y:x.y,t:x.t,c:x.c}));done++;tell()}};
   await Promise.all(Array.from({length:Math.min(MAXW,Q.length)},(_,i)=>one(i)))}
 const BL=()=>pages.map((p,i)=>({p:i+1,b:p.r||[]})),typed=()=>[{p:1,b:st.text.trim().split(/\n+/).filter(x=>x.trim()).map((t,i)=>({y:i,t}))}];
 async function begin(f){if(busy)return;const m=$('ck-msg'),say=t=>m.textContent=t;busy=1;stopped=0;go();const lock=await navigator.wakeLock?.request('screen').catch(()=>null);try{await f(say);say('')}catch(e){console.warn(e);say(T(why(e))+(pages.some(p=>p.r)?' '+T('The work done so far is kept. Press the button to continue.'):''))}lock?.release?.();bar(0,0);busy=0;go()}
@@ -177,6 +178,7 @@ const note=(x,i,k)=>`<li id="ckr${k}${i}" class="k-${kd(x.kind)}"><b class="kn">
 const cl=(x,a,b)=>Math.max(a,Math.min(b,x));
 const spot=x=>x.y===undefined||!pages.length?{}:{pg:(x.page||1)-1,top:cl(+x.y||0,1.5,98)};
 const foot='<p class="usrc">The marks are worked out by a program from the notes and model answers of Mimansa. It compares ideas, facts and structure. It does not understand an answer as a person does, and it can misread handwriting. The UPSC does not publish its marking scheme, so this is a guide and not an official score. Show important answers to a teacher as well.</p>';
+const SURE=.7;
 const OUT=e=>e.seg.reduce((a,s)=>a+(s.skip?0:s.max),0);
 function show(){
   const{r,B}=res,e=score(r),out=OUT(e);
@@ -194,7 +196,7 @@ function report(r,B,k){
     sheet=`<div class="ckc"><div class="ckx" data-en>${t.split(/\n+/).map(p=>`<p>${p}</p>`).join('')}</div><ol class="ckn">${R.map(x=>note(x,x.i,k)).join('')}</ol></div>`}
   const D=r.directive||{},FO={yes:'Followed',partly:'Partly followed',no:'Not followed'},CO={full:'Covered',partial:'Partly covered',missing:'Missing'};
   return`${k?`<p>${say(r.overall)}</p>`:''}
-  ${B&&r.sure<.62?'<p class="warn">Parts of the handwriting were hard to read, so the marks may be too low. Correct the text below and mark again.</p>':''}
+  ${B&&r.sure<SURE?`<p class="warn" data-sure="${r.sure.toFixed(2)}">Much of this handwriting could not be read well, so the marks are not reliable yet and are probably too low. Correct the text under “What was read from your handwriting” and mark again.</p>`:B?`<i hidden data-sure="${r.sure.toFixed(2)}"></i>`:''}
   <h2>Marks by segment</h2><table class="ckg"><tbody>${seg.map(s=>`<tr><th scope="row">${s.n}</th><td>${s.skip?'–':`<b>${s.got}</b> / ${s.max}<i><u style="width:${s.got/s.max*100}%"></u></i>`}</td><td>${say(s.note)}</td></tr>`).join('')}</tbody></table>
   <h2>Demand of the question</h2><p><strong><span>${FO[D.followed]||'Direction word'}</span>:</strong> ${dir(st.q).map(d=>`<span>${d[1]}</span>`).join(', ')}</p><p>${say(D.note)}</p>${li(arr(r.parts),p=>`<li class="c-${CO[p.covered]?p.covered:'partial'}"><strong><span>${CO[p.covered]||CO.partial}</span>:</strong> <b>${say(p.ask)}</b> <span>${say(p.note)}</span></li>`)}${sol?'':`<p><strong>Length:</strong> <span>${say(r.words)} words, the guide is ${es?'1,000 to 1,200':L}</span></p>`}
   <h2>Remarks on your copy</h2>${sheet}

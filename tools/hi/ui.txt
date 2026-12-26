@@ -477,7 +477,7 @@ Paste the question paper first, one question on each line. The page needs it to 
 The marks are worked out by a program from the notes and model answers of Mimansa. It compares ideas, facts and structure. It does not understand an answer as a person does, and it can misread handwriting. The UPSC does not publish its marking scheme, so this is a guide and not an official score. Show important answers to a teacher as well. ¦ अंक एक प्रोग्राम Mimansa के नोट्स और आदर्श उत्तरों से निकालता है। वह विचारों, तथ्यों और संरचना की तुलना करता है। वह उत्तर को मनुष्य की तरह नहीं समझता और हस्तलेख गलत भी पढ़ सकता है। UPSC अपनी अंक-योजना प्रकाशित नहीं करता, इसलिए यह मार्गदर्शन है, आधिकारिक अंक नहीं। महत्त्वपूर्ण उत्तर किसी शिक्षक को भी दिखाएँ।
 ~^Only a part of the (\d+) marks could be given here\. The rest needs a teacher\.$ ¦ $1 अंकों में से केवल एक भाग यहाँ दिया जा सका। शेष के लिए शिक्षक चाहिए।
 Read more on Mimansa ¦ Mimansa पर और पढ़ें
-Parts of the handwriting were hard to read, so the marks may be too low. Correct the text below and mark again. ¦ हस्तलेख के कुछ भाग कठिनाई से पढ़े गए, इसलिए अंक कम हो सकते हैं। नीचे पाठ सुधारकर फिर जाँचें।
+Much of this handwriting could not be read well, so the marks are not reliable yet and are probably too low. Correct the text under “What was read from your handwriting” and mark again. ¦ इस हस्तलेख का बड़ा भाग ठीक से नहीं पढ़ा जा सका, इसलिए अंक अभी विश्वसनीय नहीं हैं और संभवतः कम हैं। “आपके हस्तलेख से क्या पढ़ा गया” के नीचे पाठ सुधारें और फिर जाँचें।
 How the model answer begins and ends ¦ आदर्श उत्तर कैसे शुरू और समाप्त होता है
 Compared with this model answer: ¦ इस आदर्श उत्तर से तुलना की गई:
 Compared with this chapter: ¦ इस अध्याय से तुलना की गई:
@@ -678,3 +678,5 @@ Meaning ¦ अर्थ
 Photos are read on the main website. A typed answer can be marked here. ¦ फ़ोटो मुख्य वेबसाइट पर पढ़ी जाती हैं। टाइप किया उत्तर यहाँ जाँचा जा सकता है।
 Open the main website ¦ मुख्य वेबसाइट खोलें
 A closing line ¦ अंतिम पंक्ति
+~^(\d+) other correct ideas were counted too\.$ ¦ $1 अन्य सही विचार भी गिने गए।
+Correct and relevant. ¦ सही और प्रासंगिक।

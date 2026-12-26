@@ -70,7 +70,7 @@ function view(){
 function ready(){go()}
 function go(){
   const e=$('ck-go');if(!e)return;const left=job&&job.A.some(a=>a.at&&!a.r);
-  e.innerHTML=`<div class="row"><button data-ck="${st.all?'whole':'full'}"${busy?' disabled':''}>${st.all?left||pages.some(p=>p.r)&&!job?'Continue the marking':'Mark the whole copy':'Mark my copy'}</button>${busy?'<button class="quiet" data-ck="stop">Stop</button>':''}${job&&!busy?'<button class="quiet" data-ck="drop">Remove this copy</button>':''}</div><p>Photos, text and marks stay on this device. The first time, the reader is downloaded (about 120 MB, better on Wi-Fi). After that it is kept on the device.</p>${st.all?'<p>A copy of 60 pages takes about 10 to 40 minutes, depending on the device. Keep this page open. You can stop and continue.</p>':''}`;
+  e.innerHTML=`<div class="row"><button data-ck="${st.all?'whole':'full'}"${busy?' disabled':''}>${st.all?left||pages.some(p=>p.r)&&!job?'Continue the marking':'Mark the whole copy':'Mark my copy'}</button>${busy?'<button class="quiet" data-ck="stop">Stop</button>':''}${job&&!busy?'<button class="quiet" data-ck="drop">Remove this copy</button>':''}</div>${AWAY?`<p class="warn"><span>Photos are read on the main website. A typed answer can be marked here.</span> <a href="${MAIN}" target="_blank" rel="noopener">Open the main website</a></p>`:''}<p>Photos, text and marks stay on this device. The first time, the reader is downloaded (about 120 MB, better on Wi-Fi). After that it is kept on the device.</p>${st.all?'<p>A copy of 60 pages takes about 10 to 40 minutes, depending on the device. Keep this page open. You can stop and continue.</p>':''}`;
 }
 function ask(){
   const M=st.t=='essay'?[125]:st.t=='case'?[20]:[10,15,20];if(!M.includes(st.m))st.m=M.length>1?15:M[0];const q=st.q.trim(),d=dir(q),L=lim(),w=words(st.text),P=parts(q),two=st.t!='essay'&&st.t!='case'&&P.length>1,al=!!st.all;document.querySelectorAll('#v-check .chips button').forEach(b=>b.setAttribute('aria-pressed',(b.dataset.ck=='all')==al));
@@ -112,6 +112,8 @@ const drop=()=>{try{localStorage.removeItem('aj-copy')}catch{}},store=()=>{if(jo
 async function paper(fs){const m=$('ck-qm');m.textContent='Reading the question paper.';try{if(!window.pdfjsLib){await script('lib/pdf.min.js');await script('lib/pdf.worker.min.js')}const d=await pdfjsLib.getDocument({data:await fs[0].arrayBuffer(),isEvalSupported:false}).promise;let o='';for(let i=1;i<=Math.min(12,d.numPages);i++){const c=await(await d.getPage(i)).getTextContent();let y=null;for(const t of c.items){if(y!==null&&Math.abs(t.transform[5]-y)>4)o+='\n';else if(o&&!/\s$/.test(o))o+=' ';o+=t.str;y=t.transform[5]}o+='\n'}
     const q=paperQ(o);if(q.length<2)throw 0;st.q=q.map(x=>`${x.no}. ${x.q} (${x.m})`).join('\n');m.textContent='The questions are in the box above. Please check them.';ask()}catch{m.textContent='No questions could be taken from this PDF. It may be a scan. Please paste or type them.'}$('ck-qf').value=''}
 
+// The copy of the site on Claude cannot carry the reader's large files, so photos are read on the main website
+const MAIN='https://arpit3371-hub.github.io/upsc-repository/#check',AWAY=/(^|\.)(claude\.(ai|com)|claudeusercontent\.com)$/.test(location.hostname);
 // ---- the readers in the background. One on a phone, up to three on a computer
 const phone=/Mobi|Android|iPhone|iPad/.test(navigator.userAgent),MAXW=phone?1:Math.max(1,Math.min(3,Math.floor((navigator.hardwareConcurrency||2)/2),(navigator.deviceMemory||8)>=8?3:(navigator.deviceMemory||8)>=4?2:1));
 let W=[],seq=0;const wait=new Map();

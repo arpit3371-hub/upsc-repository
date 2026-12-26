@@ -177,7 +177,7 @@ def bad(en, h):
     if any(b[k] and not a[k] and len(k) > 2 for k in b): return 'extra number'
     if not units(en, h): return 'unit'
     if NEG.search(en) and not NEGH.search(h): return 'negation'
-    if OTHER.search(h): return 'other language'
+    if OTHER.search(re.sub('गेल|केर', '', h) if re.search('Gail|Kerr|Gayle', en) else h): return 'other language'
     w = h.split(); n = len(en.split())
     if n > 13 and len(re.findall('[,;:]', en)) < 3 and not HFW.search(h): return 'other language'
     if n > 5 and (len(w) > 2.6 * n + 6 or len(w) < (.3 if n < 12 else .45) * n): return 'length'

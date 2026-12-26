@@ -10,7 +10,7 @@ The model is AI4Bharat's IndicTrans2 (MIT licence). See setup() for the files it
 """
 import json, glob, os, re, sys, time, hashlib, collections
 HERE = os.path.dirname(os.path.abspath(__file__)); B = os.path.join(HERE, '..', 'content') + '/'; M = os.path.join(HERE, 'hi') + '/'
-SKIP = {'id','u','updated','gs','value','unit','o','p','report','telegram','email','ref','days','type','topics','opt','checked','src','bank','issue','paper','answer','kind','author','licence','licenceUrl','page','date','months','month','link','k','marks','words','url','v_'}
+SKIP = {'tech','id','u','updated','gs','value','unit','o','p','report','telegram','email','ref','days','type','topics','opt','checked','src','bank','issue','paper','answer','kind','author','licence','licenceUrl','page','date','months','month','link','k','marks','words','url','v_'}
 ID = re.compile(r'^[a-z0-9]+(?:-[a-z0-9]+)*$')
 def keep(d, k):
     "True when the text under key k of the object d stays in English"

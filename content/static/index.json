@@ -3356,5 +3356,46 @@
    "Network analysis: PERT and CPM"
   ],
   "qa": 2
+ },
+ {
+  "id": "pa-fiscal-monetary-debt",
+  "opt": "public-administration",
+  "topic": "pa1l87",
+  "topics": [
+   "pa1l87",
+   "pa1l88"
+  ],
+  "gs": "Paper I",
+  "subject": "Financial Administration",
+  "title": "Monetary and fiscal policies, public borrowing and public debt",
+  "summary": "How the State steers the economy with taxes, spending and money, why it borrows, and when debt becomes a burden.",
+  "concepts": [
+   "Fiscal policy",
+   "Monetary policy",
+   "Public borrowing and public debt"
+  ],
+  "qa": 2
+ },
+ {
+  "id": "pa-budget-accounts-audit",
+  "opt": "public-administration",
+  "topic": "pa1l89",
+  "topics": [
+   "pa1l89",
+   "pa1l90",
+   "pa1l91",
+   "pa1l92"
+  ],
+  "gs": "Paper I",
+  "subject": "Financial Administration",
+  "title": "Budget, financial accountability, accounts and audit",
+  "summary": "What kinds of budgets exist, how a budget becomes law and is spent, and who checks what became of the money.",
+  "concepts": [
+   "Budgets: types and forms",
+   "The budgetary process",
+   "Financial accountability",
+   "Accounts and audit"
+  ],
+  "qa": 2
  }
 ]

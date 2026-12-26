@@ -35,7 +35,9 @@ const fmt=d=>day(d).toLocaleDateString(loc(),{day:'numeric',month:'long',year:'n
 const raw=p=>fetch('content/'+p,{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(p);return r.json()});
 // One-click Hindi. content/hi/ holds the same files in Hindi (made by tools/hindi.py); a missing file opens in English
 let lg='en',ut={},up=[];try{lg=/[?&]hi\b/.test(location.search)||localStorage.getItem('aj-lang')=='hi'?'hi':'en'}catch{}
-const get=p=>lg=='hi'?raw('hi/'+p).catch(()=>raw(p)):raw(p);
+// On the Claude copy the Hindi notes and syllabuses come in bundles (tools/pack_hi.py); a single file, where there is one, comes first
+const packs={},packed=p=>{const m=/^(static|syllabus)\/([\w-]+)\.json$/.exec(p);if(!m)return Promise.reject();let n=0;for(const c of m[2])n=(n*31+c.charCodeAt(0))%997;const k=m[1]+'-'+n%(m[1]=='static'?12:2);return(packs[k]??=raw('hi/pack/'+k+'.json')).then(d=>d[m[2]]??Promise.reject())};
+const get=p=>lg=='hi'?raw('hi/'+p).catch(()=>packed(p)).catch(()=>raw(p)):raw(p);
 const loc=()=>lg=='hi'?'hi-IN':'en-IN';
 const T=s=>{if(lg!='hi')return s;const k=s.replace(/\s+/g,' ').trim();if(!k)return s;let v=ut[k];
   if(v===undefined)for(const[r,t]of up){const m=r.exec(k);if(m){v=t.replace(/([$@])(\d)/g,(_,a,n)=>a=='@'?T(m[n]):m[n]);break}}

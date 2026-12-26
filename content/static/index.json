@@ -3439,5 +3439,29 @@
    "Local self-government"
   ],
   "qa": 2
+ },
+ {
+  "id": "pa-philosophical-constitutional-framework",
+  "opt": "public-administration",
+  "topic": "pa2l8",
+  "topics": [
+   "pa2l8",
+   "pa2l9",
+   "pa2l10",
+   "pa2l11",
+   "pa2l12"
+  ],
+  "gs": "Paper II",
+  "subject": "Philosophical and Constitutional Framework",
+  "title": "Philosophical and constitutional framework of government",
+  "summary": "The values on which Indian government rests, how the Constitution limits power, what political culture does to institutions, and how a permanent bureaucracy can serve democracy and development.",
+  "concepts": [
+   "Salient features and value premises",
+   "Constitutionalism",
+   "Political culture",
+   "Bureaucracy and democracy",
+   "Bureaucracy and development"
+  ],
+  "qa": 3
  }
 ]

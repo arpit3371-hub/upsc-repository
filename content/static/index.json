@@ -3274,5 +3274,48 @@
    "Administrative ethics"
   ],
   "qa": 2
+ },
+ {
+  "id": "pa-policy-making",
+  "opt": "public-administration",
+  "topic": "pa1l76",
+  "topics": [
+   "pa1l76",
+   "pa1l82"
+  ],
+  "gs": "Paper I",
+  "subject": "Public Policy",
+  "title": "Models of policy-making and theories of the State",
+  "summary": "How governments arrive at decisions, who shapes them, and what different theories of the State make of it.",
+  "concepts": [
+   "Rational, incremental and mixed models",
+   "Power, institutions and accident: other models of policy-making",
+   "State theories and public policy formulation"
+  ],
+  "qa": 2
+ },
+ {
+  "id": "pa-policy-process",
+  "opt": "public-administration",
+  "topic": "pa1l77",
+  "topics": [
+   "pa1l77",
+   "pa1l78",
+   "pa1l79",
+   "pa1l80",
+   "pa1l81"
+  ],
+  "gs": "Paper I",
+  "subject": "Public Policy",
+  "title": "The policy process: conceptualisation, planning, implementation, monitoring, evaluation and review",
+  "summary": "How a policy is thought out, planned, carried out, watched, judged and changed, and where each step usually goes wrong.",
+  "concepts": [
+   "Conceptualisation: how a problem becomes a policy",
+   "Planning and its limitations",
+   "Implementation and its limitations",
+   "Monitoring and its limitations",
+   "Evaluation, policy review and termination"
+  ],
+  "qa": 2
  }
 ]

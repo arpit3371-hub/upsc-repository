@@ -1,0 +1,227 @@
+{
+ "id": "pa-policy-making",
+ "opt": "public-administration",
+ "topic": "pa1l76",
+ "topics": [
+  "pa1l76",
+  "pa1l82"
+ ],
+ "gs": "Paper I",
+ "subject": "Public Policy",
+ "title": "Models of policy-making and theories of the State",
+ "summary": "How governments arrive at decisions, who shapes them, and what different theories of the State make of it.",
+ "intro": "A policy looks simple on the day of its announcement. Behind it lie studies, quarrels, accidents and interests. Scholars have built models to bring order into this scene. Each model lights up one corner and leaves another in the dark, and a good student knows both.",
+ "concepts": [
+  {
+   "h": "Rational, incremental and mixed models",
+   "q": "\"The rational model tells us how policy should be made, and incrementalism how it is made.\" Examine this statement with reference to the critique of both.",
+   "paras": [
+    "**What is a policy?** The American political scientist **Thomas Dye** gave the shortest definition. Public policy is whatever governments choose to do or not to do. The second half of the sentence is the more interesting one. A ministry that knows of a polluted river and remains silent has made a policy too. A **policy** is therefore wider than a law, a scheme or a budget. It is a course of action, kept up over time, by which public authority deals with a problem. The law is one of its instruments, and the budget often shows how seriously it is meant. **Models** of policy-making are simplified pictures of how such courses of action arise. Some describe, some explain and some advise. Much confusion in the subject comes from judging a model that advises as if it had wanted to describe.",
+    "**The rational-comprehensive model.** This is the model of the textbook and of the engineer. The policy-maker defines the problem, puts the goals in order, collects all possible ways to reach them, works out the costs and benefits of each, and chooses the one with the greatest net gain for society. The strength of the model is its honesty. It forces a government to say what it wants, and to show that something cheaper would not have done as well. **Cost-benefit analysis**, project appraisal and the demand for evidence all descend from it. When a State compares a new hospital with fifty health centres before it spends the money, it is moving in this direction, even if it never reaches the end of the road.",
+    "**The critique of rationality.** **Herbert Simon** delivered the decisive objection. Human beings have limited knowledge, limited time and limited power to calculate. Their rationality is **bounded**. They search until they find something good enough, and then they stop. For this he used the word **satisficing**. There are further difficulties. Societies seldom agree on their goals. One citizen wants the forest and another the mine, and no table converts the one into the other. Information is costly, and it often arrives after the decision. Past investments bind the hands of the government. And the officer who should calculate without prejudice has a career, a superior and perhaps a cousin in the constituency. The rational model is thus a measuring rod. Nobody has ever walked in its shoes for a whole day.",
+    "**Lindblom and muddling through.** In **1959 Charles Lindblom** published an essay with a title that has become a proverb, **The Science of Muddling Through**. He set two methods side by side. The first is the **root** method, which starts from fundamentals every time. The second is the **branch** method, which starts from the present situation and moves on by small steps. He called it **successive limited comparisons**. The administrator compares only a few alternatives, all of them close to existing policy. Ends and means are chosen together. A policy counts as good when different interests can agree on it, even if they agree for different reasons. Errors remain small, because the steps are small, and the next step can correct them. Later the approach was called **disjointed incrementalism**. The Indian budget offers a daily example. Last year's figure is the starting point, and the discussion is about the few per cent on top.",
+    "**What speaks for small steps.** Incrementalism has a respectable philosophy behind it. **Karl Popper** recommended **piecemeal social engineering**. One should fight the most urgent evils by limited reforms whose effects can be observed, and distrust great plans that demand the sacrifice of a generation. In a democracy with many interests agreement on small changes is easier, and defeat is less bitter. The method also uses knowledge that no study contains, namely the experience of those who have to live with a rule. It has humility. A government which knows that it may be wrong will keep the road back open.",
+    "**The critique of incrementalism.** The Israeli scholar **Yehezkel Dror** answered in **1964** with a question in his title. Is muddling through a science, or is it inertia? Small steps make sense, he argued, only where present policy is broadly satisfactory, where the problem changes slowly and where the means of dealing with it remain much the same. A developing country fulfils none of these conditions. The abolition of untouchability, the land reforms and the opening of the economy in 1991 were not matters of a few per cent. The model has a **conservative bias**, since it gives most weight to those who are already at the table. Whoever has no seat does not appear in the comparison. And small steps can lead in a circle, or slowly over the edge of a cliff.",
+    "**Dror's optimal model and mixed scanning.** Dror wanted more reason without illusions. His **optimal model**, worked out in the book of 1968, adds judgment, experience and creative ideas to calculation, and asks that the system of policy-making itself be examined and improved from time to time. **Amitai Etzioni** proposed a third way in **1967**, which he called **mixed scanning**. He compared it with two cameras. One takes a broad picture of the whole sky without detail, and the other looks closely at the places that deserve it. Fundamental decisions set the direction. Small decisions prepare them and carry them out. A State may thus decide once, after wide reflection, that it will move to renewable energy, and then proceed by yearly auctions, corrected tariffs and new lines. Critics reply that Etzioni did not say clearly where fundamental decisions end and small ones begin. The objection is correct. It applies to life as well.",
+    "**An example from Bihar.** In **2006** Bihar began to give money for a bicycle to every girl who entered class nine. It was no comprehensive plan for education. It was one idea about one obstacle, the way to school. **Karthik Muralidharan and Nishith Prakash** examined it. The enrolment of girls of the proper age rose by about **30 per cent**, and the gap between girls and boys became smaller by about **40 per cent**. The gain was greatest where the school was far away. More girls also sat for the final examination, but the number who passed it did not rise. The case is instructive for all three models. A small step had a large effect. A rational appraisal would have found the obstacle by measuring distance. And a scan of the whole sky would have shown that a bicycle takes a girl to school, and that teaching must begin there."
+   ],
+   "src": "Dye, Understanding Public Policy (course readings and library records); Simon, 1947; Lindblom, 1959, and Dror, 1964 (Public Administration Review); Etzioni, 1967 (Public Administration Review); Popper (Internet Encyclopedia of Philosophy); Bihar cycle programme: Muralidharan and Prakash (National Bureau of Economic Research)"
+  },
+  {
+   "h": "Power, institutions and accident: other models of policy-making",
+   "q": "Policy is often the result of pressure, bias and chance and not of choice. Discuss with reference to the group, elite, systems and multiple streams models.",
+   "paras": [
+    "**From choice to power.** The models of the last chapter ask how a decision-maker chooses. A second family of models asks a less polite question. Who is the decision-maker, and who pushed? These models come from political science. They look at institutions, groups, elites and moments of chance. They do not compete with one another in the way of rival recipes. They resemble different lamps in the same room.",
+    "**The institutional and the systems model.** The oldest view is **institutional**. Policy is what legitimate institutions decide, and the structure of these institutions leaves a mark on it. A federation makes other policies than a unitary State, and a Bill in India looks different after it has passed through a select committee. **David Easton** wanted to see the whole. In his **systems model** of **1957** the political system receives **inputs** from its environment, namely demands and support. It converts them into **outputs**, which are decisions and actions. The outputs change the environment, and **feedback** brings the result back as new demand. The picture is simple and useful, and teachers love it. Its weakness is the middle. The conversion remains a **black box**. Students are told what goes in and what comes out, but the political fight takes place inside.",
+    "**The group model.** For the **pluralists** policy is the balance that groups have reached at a given moment. Farmers, unions, chambers of commerce and associations of doctors pull in different directions, and government is the referee who writes down the score. **Robert Dahl** examined the American city of New Haven in **Who Governs? (1961)** and found that different groups prevailed on different questions. No single elite ruled everywhere. **Theodore Lowi** made the picture finer in **1964**. The type of policy shapes the politics around it. **Distributive** policies, such as subsidies and local works, create quiet cooperation, since everybody gets something. **Regulatory** policies set groups against each other. **Redistributive** policies, which take from one class for another, awaken whole parties. This helps to explain why a new railway station passes without debate and a land ceiling never quite arrives.",
+    "**The elite model.** The opposite view holds that the masses are largely passive, and that a small group with common values decides. In **The Power Elite (1956) C. Wright Mills** described the leaders of business, army and politics in the United States as one circle, who know one another from school and change posts. In this model policy flows downward. Changes are small, because the elite has no reason to alter what serves it well. The danger of the model is that it explains too much. An elite that wins is proof of its power, and an elite that gives way is proof of its cunning. It is most convincing when it can show by name who attended which meeting.",
+    "**What never reaches the table.** **Peter Bachrach and Morton Baratz** pointed in **1962** to a gap in both views. Power has a **second face**. It is also exercised when an issue is kept away from the agenda. They spoke of **non-decisions**. Dahl had counted the votes, but he had not asked which questions were never put to the vote. **Matthew Crenson** showed in **1971** by comparing two American cities how air pollution could remain a non-issue where a powerful steel company was the main employer. It did not have to say a word. **Steven Lukes** added a **third face** in 1974. The strongest power shapes wishes and beliefs, so that people do not even notice what they lack. A village in which no woman asks for title to land may look peaceful. The student of policy has to ask who taught her not to ask.",
+    "**Garbage cans and streams.** Some scholars gave up the idea that somebody is in control. **Cohen, March and Olsen** described in **1972** organisations in which problems, solutions, participants and occasions float about separately and meet by chance. They called this the **garbage can**. **John Kingdon** turned the idea in **1984** into the most useful modern model, that of **multiple streams**. In the **problem stream** a condition comes to be seen as a problem, through an accident, a report or a figure. In the **policy stream** specialists keep ideas ready, sometimes for years. In the **politics stream** the public mood, elections and pressure change. For a short time a **policy window** opens. **Policy entrepreneurs**, persons with patience and good connections, join the three streams. After the assault in Delhi in December 2012 the committee of Justice J.S. Verma reported within a month, and the criminal law was amended in 2013. Many of the proposals were old. The window was new.",
+    "**Long calm and sudden storms.** **Frank Baumgartner and Bryan Jones** borrowed an idea from biology in **1993**. Policy remains stable for long periods, because a small community of experts and interested parties controls it and defends a favourable picture of it. They named this a **policy monopoly**. When the picture changes and new institutions take up the question, the monopoly breaks and change comes in a rush. The model is called **punctuated equilibrium**, and nuclear power in the United States is their best example. The **advocacy coalition framework** of **Paul Sabatier and Hank Jenkins-Smith** looks at a decade or more. Coalitions of officials, scientists, journalists and associations are held together by common **beliefs**. They learn about details with ease and about fundamentals hardly ever. Whoever has followed the Indian quarrel about genetically modified crops will recognise the description.",
+    "**Public choice, networks and a balance.** **Public choice** transfers the assumptions of economics to politics. Voters, politicians and officials pursue their own advantage, and policy is the result of their exchange. It explains loans waived before elections. It explains poorly why some people go to prison for a cause. **Hugh Heclo** observed in **1978** that the old **iron triangle** of agency, committee and interest group had opened into loose **issue networks**, in which nobody is clearly in control. For the examination, and for practice, a mixture is best. The rational model says what should be asked. The incremental model says where one starts. The group, elite and non-decision models say who is heard. The streams model says when. A minister who knows only the first will write excellent files. One who knows only the last will be on time with the wrong solution."
+   ],
+   "src": "Easton, 1957 (World Politics); Mills, 1956; Dahl, 1961; Bachrach and Baratz, 1962; Lukes, 1974; Crenson, 1971; Lowi, 1964 (World Politics); Heclo, 1978; Cohen, March and Olsen, 1972; Kingdon, 1984; Baumgartner and Jones, 1993; Sabatier and Jenkins-Smith, 1993; Ostrom and public choice; library and journal records of all these"
+  },
+  {
+   "h": "State theories and public policy formulation",
+   "q": "How do different theories of the State explain the making of public policy? Discuss with examples from India.",
+   "paras": [
+    "**Why theory of the State matters.** Every study of policy contains an idea of the State, whether the author knows it or not. If one thinks of the State as a neutral umpire, a bad policy is an error, and better information will cure it. If one thinks of it as the instrument of a class, the same policy is no error at all. It has worked exactly as intended, only not for the public. The remedy depends on the diagnosis. **State theories** are therefore not philosophy for idle afternoons. They decide where one looks for the cause of failure.",
+    "**The liberal and pluralist State.** In the liberal tradition the State is created to protect rights and to do what individuals cannot do alone. The pluralists see it as an arena. Power is spread among many groups, and policy is a compromise that changes with their strength. Elections and free association keep the door open for newcomers. In India the view fits much of what happens around reservation, language and the prices of crops. New castes and regions have indeed organised themselves and won. The weakness is well known. Groups do not start from the same line. Landless labourers are many and have few lobbyists. Sugar mills are few and have many. In **neo-pluralism** Lindblom himself later admitted that business holds a **privileged position**, since every government needs investment.",
+    "**The Marxist State.** For **Marx and Engels** the executive of the modern State was a committee for managing the common affairs of the bourgeoisie. Two authors debated in the years after **1969** how this works. **Ralph Miliband** stressed persons. Ministers, judges and directors come from the same families and schools, and hold the same view of the world. This is called **instrumentalism**. **Nicos Poulantzas** answered that origins hardly matter. The State serves capitalism because of its position in the structure, and it can do so only if it keeps a **relative autonomy** from single capitalists. It must sometimes pass labour laws against the wishes of factory owners, in order to save the whole. Later the two came nearer to each other. **Bob Jessop** carried the thought on. The State is a **social relation**. Its institutions are **selective**, for they open the door more easily to some strategies and groups than to others. An online portal for complaints is open to everyone, provided that everyone has a phone, a password and an afternoon.",
+    "**Corporatism.** **Philippe Schmitter** asked in **1974** whether this was still the century of corporatism. He meant an arrangement in which a limited number of large, recognised associations receive a monopoly of representation, and in return keep their members under control. Wages and social policy are settled at a table with the State, employers and unions. In Sweden and Austria this brought stability. India has consultative bodies of this kind, such as the **Indian Labour Conference**, but the partners represent only a part of society. Most workers are not organised. A bargain between three chairs says little about the people who are standing outside the hall.",
+    "**Bringing the State back in.** Pluralists and Marxists had one thing in common. Both explained the State by society. In the 1980s a group of scholars protested. The volume **Bringing the State Back In (1985)**, with an essay by **Theda Skocpol**, treats the State as an actor. It has **autonomy** if it forms goals of its own, and **capacity** if it can carry them out. The two do not always come together. **Eric Nordlinger** had argued in **1981** that even a democratic State often follows its own preferences. **Peter Evans** compared computer industries in India, Brazil and Korea in **1995**. A State succeeds when it possesses a coherent bureaucracy and at the same time close ties to industry. He called it **embedded autonomy**. Autonomy alone makes a State deaf, and ties alone make it a prey. India stood somewhere between the two, with able people at the top and few channels to firms.",
+    "**The Indian State: soft, captured or flailing?** Four descriptions have become classics. **Gunnar Myrdal** spoke in **Asian Drama (1968)** of the **soft state**, in which laws are passed, not enforced and evaded with little shame. **Pranab Bardhan** saw in **1984** a coalition of three **dominant proprietary classes**, the industrial capitalists, the rich farmers and the professionals in the public sector. None is strong enough to rule alone, so each must be paid by subsidies, and money for investment runs short. **Atul Kohli** described the change of the 1980s and after as **pro-business** and not simply pro-market. The State did not withdraw. It took the side of established capital, with fast growth and growing inequality. **Lant Pritchett** called India in **2009** a **flailing state**. The head is brilliant, but nerves and limbs no longer obey it well. Each picture explains something the others miss. Myrdal explains the unpunished violation, Bardhan the subsidy, Kohli the special economic zone and Pritchett the empty health centre.",
+    "**A test: the farm laws.** In **June 2020** three ordinances changed the marketing of farm produce, contracts and the storage of food. Parliament passed them as laws in **September 2020**. The government saw freedom for the farmer. Many farmers of Punjab, Haryana and western Uttar Pradesh saw the end of assured purchase, and camped at the borders of Delhi. The Supreme Court stayed the laws on **12 January 2021** and named a committee. On **19 November 2021** the Prime Minister announced their repeal. A pluralist sees a defeat because one group had not been consulted. A Marxist sees corporate capital against rich and middle peasants. For Bardhan an old member of the coalition defended its share. For Skocpol the State had autonomy enough to pass the laws and not capacity enough to carry them through. For Kingdon the pandemic had opened a window that closed again. All of them would agree on one lesson. A policy that is announced to people, and not discussed with them, is discussed afterwards.",
+    "**What an official can take from this.** The gender perspective belongs to the list as well. Feminist authors have shown that a State which counts only paid work makes policy for one half of its citizens, and gives instructions to the other. Theories are not to be learned like the names of rivers. Before a draft goes to the cabinet, each suggests one question. Who organised and who could not? Whose interest is protected by the structure, even if nobody asked for it? Does the State have a goal of its own here, and does it have the people to reach it? Who has gained from the present failure? An officer who puts these questions on one page has understood more of state theory than many a commentary, and has probably made an enemy."
+   ],
+   "src": "Miliband, 1969, and Poulantzas (New Left Review debate, in later accounts); Skocpol, 1985; Nordlinger, 1981; Schmitter, 1974 (Review of Politics); Jessop, 2007 (Lancaster University); Evans, 1995; Myrdal, 1968; Bardhan, 1984; Kohli (studies on the politics of growth in India); Pritchett, 2009 (Harvard Kennedy School); Lok Sabha and Supreme Court reports on the farm laws, 2020 and 2021"
+  }
+ ],
+ "sections": [
+  {
+   "h": "Models of policy-making in one view",
+   "paras": [],
+   "table": {
+    "head": [
+     "Model",
+     "Main idea",
+     "Author",
+     "Main weakness"
+    ],
+    "rows": [
+     [
+      "Rational",
+      "best means to clear goals",
+      "classical economics, criticised by Simon",
+      "asks for impossible knowledge"
+     ],
+     [
+      "Incremental",
+      "small steps from the present",
+      "Lindblom, 1959",
+      "conservative bias"
+     ],
+     [
+      "Mixed scanning",
+      "broad view and close look",
+      "Etzioni, 1967",
+      "border between the two unclear"
+     ],
+     [
+      "Systems",
+      "inputs, outputs, feedback",
+      "Easton, 1957",
+      "black box"
+     ],
+     [
+      "Group",
+      "balance of pressures",
+      "Dahl, Lowi",
+      "unequal groups"
+     ],
+     [
+      "Elite",
+      "values of the few",
+      "Mills, 1956",
+      "hard to refute"
+     ],
+     [
+      "Multiple streams",
+      "problem, policy, politics meet",
+      "Kingdon, 1984",
+      "little on implementation"
+     ],
+     [
+      "Punctuated equilibrium",
+      "long calm, sudden change",
+      "Baumgartner and Jones, 1993",
+      "hard to predict"
+     ]
+    ]
+   }
+  }
+ ],
+ "traps": [
+  "Policy includes inaction. A decision to do nothing is a policy too.",
+  "Lindblom did not praise disorder. He described a method of limited comparison.",
+  "Etzioni's mixed scanning is a third approach and not a simple average of the other two.",
+  "Relative autonomy is a concept of Poulantzas, embedded autonomy one of Evans.",
+  "Myrdal's soft state concerns the enforcement of law, not the size of government."
+ ],
+ "q": {
+  "text": "\"Every model of policy-making is right about something and wrong about the rest.\" Discuss with reference to rational, incremental and power-based models, and state how theories of the State complete the picture.",
+  "marks": 20,
+  "frame": [
+   "Introduction: Dye's definition.",
+   "Rational model and bounded rationality.",
+   "Lindblom, Dror and Etzioni.",
+   "Groups, elites and non-decisions.",
+   "Kingdon and the window.",
+   "Theories of the State with Indian examples.",
+   "Conclusion: models as lamps."
+  ]
+ },
+ "sources": [
+  {
+   "t": "Harvard Kennedy School: Pritchett, Is India a Flailing State?",
+   "u": "https://www.hks.harvard.edu/publications/india-flailing-state-detours-four-lane-highway-modernization"
+  },
+  {
+   "t": "NBER: Cycling to School, on the bicycle programme in Bihar",
+   "u": "https://www.nber.org/papers/w19305"
+  },
+  {
+   "t": "Lancaster University: Jessop, Bringing the State Back In (Yet Again)",
+   "u": "https://www.lancaster.ac.uk/fass/resources/sociology-online-papers/papers/jessop-bringing-the-state-back-in.pdf"
+  },
+  {
+   "t": "Internet Encyclopedia of Philosophy: Popper, Political Philosophy",
+   "u": "https://iep.utm.edu/popp-pol/"
+  },
+  {
+   "t": "Wikipedia: Systems theory in political science",
+   "u": "https://en.wikipedia.org/wiki/Systems_theory_in_political_science"
+  }
+ ],
+ "updated": "2026-12-26",
+ "qa": [
+  {
+   "q": "\"Rationality in policy-making is an ideal, incrementalism a habit and power a fact.\" Discuss with reference to the major models of policy-making.",
+   "marks": 20,
+   "words": 400,
+   "paras": [
+    "Public policy, in the words of **Dye**, is whatever governments choose to do or not to do. How they choose, has been described in very different models. The statement assigns to three of them their place. The first says what should be, the second what is usual, and the third what lies beneath. This is a good starting point, though the three are more closely connected than it suggests.",
+    "The **rational-comprehensive** model asks for clear goals, all alternatives, a comparison of costs and benefits, and the best choice. **Herbert Simon** showed that knowledge, time and the power to calculate are limited. Decision-makers **satisfice**. Goals also conflict, as between a forest and a mine. Yet the ideal is not idle. It obliges a government to give reasons, and it lives on in project appraisal. The bicycle programme of Bihar, which raised girls' enrolment by about 30 per cent, rested on the simple and rational insight that distance was the obstacle.",
+    "**Lindblom** described the habit in **1959**. Policy proceeds by **successive limited comparisons**, starting from what exists. The yearly budget is an example. Small steps permit correction and agreement. **Dror** asked in **1964** whether this was science or inertia. The method suits stable societies with satisfactory policies. It would not have abolished untouchability. **Etzioni** therefore proposed **mixed scanning (1967)**, in which great decisions set the direction and small ones follow.",
+    "Neither model asks who sits at the table. For **Dahl** many groups share power. For **Mills** a small elite holds it. **Bachrach and Baratz** drew attention in **1962** to **non-decisions**, the questions that are never admitted, and **Lukes** to the power that forms wishes. In India landless labourers are many and seldom heard. Sugar mills are few and always present. Power is thus a fact, but it does not explain everything, since the weak sometimes win, as reservation shows.",
+    "**Kingdon (1984)** adds the moment. Problems, solutions and politics run in separate **streams** until a **window** opens. After December 2012 old proposals on sexual offences became law within months. **Baumgartner and Jones** explain why long calm is broken by sudden change.",
+    "The three parts of the statement are therefore not rivals. Power decides which problems are admitted, chance decides when, habit provides the starting point, and reason can still improve what is chosen. An administrator cannot abolish power or habit. But one who puts three options, their costs and the names of those not consulted on a single page, moves the fact a little in the direction of the ideal."
+   ],
+   "plus": [
+    {
+     "b": "Author",
+     "t": "Simon: bounded rationality and satisficing."
+    },
+    {
+     "b": "Author",
+     "t": "Lowi, 1964: distributive, regulatory and redistributive policies create different politics."
+    },
+    {
+     "b": "Example",
+     "t": "Farm laws: passed in September 2020, stayed in January 2021, repeal announced in November 2021."
+    },
+    {
+     "b": "Phrase",
+     "t": "Root method and branch method, for the two procedures compared by Lindblom."
+    }
+   ]
+  },
+  {
+   "q": "\"The theory of the State that one holds decides where one looks for the causes of policy failure.\" Explain with Indian examples.",
+   "marks": 15,
+   "words": 250,
+   "paras": [
+    "A study of a failed scheme may end with better training, with a change of government or with a revolution. The difference lies less in the facts than in the idea of the **State** behind them. The statement is therefore correct, and three groups of theories show it.",
+    "**Pluralists** see the State as an arena in which groups bargain. Failure means that somebody was not heard. The remedy is consultation. **Lindblom** later admitted that business holds a privileged position. **Marxists** look for the cause in class. For **Miliband** rulers come from the same families as owners. For **Poulantzas** the structure itself protects capital, though with **relative autonomy**. **Jessop** adds that institutions are **selective** and more open to some strategies than to others. The remedy would then lie in the balance of forces.",
+    "A third group brings the State back in. **Skocpol** asked in **1985** about its **autonomy** and **capacity**, and **Evans** in **1995** about **embedded autonomy**, the combination of a coherent service with close ties to industry. Here failure means lack of capacity, and the remedy is administrative reform.",
+    "Indian authors and observers have applied all of this. **Myrdal's soft state** explains laws that nobody enforces. **Bardhan's** coalition of industrialists, rich farmers and professionals explains subsidies that nobody can stop. **Kohli** calls the turn after 1980 pro-business. **Pritchett's flailing state** has a capable head and weak limbs. The farm laws of 2020 can be read in each language, as a failure of consultation, as a conflict of classes, or as a State with autonomy to pass and no capacity to carry through.",
+    "No theory should be used alone. A soft state may be soft towards some and hard towards others, which leads back to class. The practical value of theories is that each suggests a question that the others forget. An officer who asks only about capacity will train staff for ever, and may overlook that the scheme works very well for those who did not wish it to succeed."
+   ],
+   "plus": [
+    {
+     "b": "Concept",
+     "t": "Embedded autonomy (Evans, 1995): coherent bureaucracy and close ties to society."
+    },
+    {
+     "b": "Concept",
+     "t": "Corporatism (Schmitter, 1974): recognised associations bargain with the State."
+    },
+    {
+     "b": "Criticism",
+     "t": "Feminist authors: a State that counts only paid work makes policy for half of its citizens."
+    }
+   ]
+  }
+ ]
+}

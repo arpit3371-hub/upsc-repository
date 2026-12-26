@@ -3485,5 +3485,52 @@
    "Impact of liberalisation and privatisation"
   ],
   "qa": 3
+ },
+ {
+  "id": "pa-union-executive-parliament-judiciary",
+  "opt": "public-administration",
+  "topic": "pa2l17",
+  "topics": [
+   "pa2l17",
+   "pa2l18",
+   "pa2l19",
+   "pa2l20",
+   "pa2l21"
+  ],
+  "gs": "Paper II",
+  "subject": "Union Government and Administration",
+  "title": "Union government: executive, Parliament and judiciary",
+  "summary": "How the three organs of the Union are built, how their daily work is really done, what has changed in recent years, and how the parts of government deal with one another.",
+  "concepts": [
+   "The Union executive: structure, functions and work",
+   "Parliament: structure, functions and work",
+   "The judiciary: structure, functions and work",
+   "Recent trends and intra-governmental relations"
+  ],
+  "qa": 3
+ },
+ {
+  "id": "pa-union-secretariat-organisation",
+  "opt": "public-administration",
+  "topic": "pa2l22",
+  "topics": [
+   "pa2l22",
+   "pa2l23",
+   "pa2l24",
+   "pa2l25",
+   "pa2l26",
+   "pa2l27"
+  ],
+  "gs": "Paper II",
+  "subject": "Union Government and Administration",
+  "title": "Union administration: secretariats, ministries, boards and field offices",
+  "summary": "The Cabinet Secretariat and the Prime Minister's Office at the centre, the Central Secretariat and its ministries, and the boards, commissions, attached offices and field organisations through which the Union reaches the citizen.",
+  "concepts": [
+   "Cabinet Secretariat",
+   "Prime Minister's Office",
+   "Central Secretariat, ministries and departments",
+   "Boards, commissions, attached offices and field organisations"
+  ],
+  "qa": 3
  }
 ]

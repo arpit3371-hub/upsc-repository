@@ -266,6 +266,7 @@ def hin(s, T, FX):
                     y = ' '.join(x.split()[:-1]); i = h.find(y); 
                     if i >= 0:
                         e = h.find(' ', i + len(y) + 1); x = h[i:e if e > 0 else len(h)].rstrip('।.,:;)')
+                while i >= 0 and i + len(x) < len(h) and re.match('[\u0900-\u0903\u093a-\u094f\u0962\u0963]', h[i + len(x)]): x = h[i:i + len(x) + 1]
                 if i >= 0 and h[:i].count('**') % 2 == 0 and '**' not in x: h = h[:i] + '**' + x + '**' + h[i + len(x):]
         out += h + j
     return out.rstrip(' ')

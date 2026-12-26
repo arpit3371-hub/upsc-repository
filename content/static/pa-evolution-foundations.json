@@ -1,0 +1,215 @@
+{
+  "id": "pa-evolution-foundations",
+  "opt": "public-administration",
+  "topic": "pa2l1",
+  "topics": [
+    "pa2l1",
+    "pa2l2",
+    "pa2l3"
+  ],
+  "gs": "Paper II",
+  "subject": "Evolution of Indian Administration",
+  "title": "Kautilya, Mughal administration and the legacy of British rule",
+  "summary": "How the Arthashastra imagined a working administration, how the Mughals ran an empire on paper and horseback, and what British rule left behind in politics and administration.",
+  "intro": "Three great administrations lie beneath the Indian office of today. One survives in a book, one in words and land records, and one in buildings, codes and habits. None of them was democratic, and each has something to say to a democracy.",
+  "concepts": [
+    {
+      "h": "Kautilya's Arthashastra",
+      "q": "Kautilya's Arthashastra is a manual of administration rather than a theory of the State. Discuss its relevance to public administration today.",
+      "paras": [
+        "**A manual found again.** For centuries the **Arthashastra** was known only through quotations. In **1905** a manuscript reached the librarian **R. Shamasastry** at Mysore, who published the text in **1909** and an English translation in **1915**. It has **fifteen books, 150 chapters and 180 topics**. Tradition names **Kautilya**, the minister of Chandragupta Maurya, as its author. **Thomas Trautmann** concluded in **1971** from a count of common words that more than one hand was at work, and **Patrick Olivelle** places the main compilation in the first centuries of our era. For the student of administration this has a consequence. The book shows how a learned tradition thought that a kingdom ought to be run. It is not a report from the offices of Pataliputra.",
+        "**The office before the ideal.** Greek writers of the same age asked who should rule. The Arthashastra asks who keeps the register. Its second book is headed \"The Duties of Government Superintendents\", and nothing in the ancient world equals its detail. There are superintendents of the treasury, of stores, commerce, weights and measures, tolls, weaving, agriculture, liquor, ships, cows and much else. Each has a field, rules, records and penalties. Two officers stand above them. The **collector-general** (samahartri) attends to revenue from seven sources: forts, country parts, mines, gardens and buildings, forests, herds and roads of trade. The **chamberlain** (sannidhatri) keeps treasury and stores. Whoever collects does not keep, and whoever keeps does not collect. This division is the first principle of every modern treasury.",
+        "**The realm in tiers.** Territory is ordered by numbers. A **sthaniya** stands in the centre of **800 villages**, a dronamukha in the centre of 400, a kharvatika in the centre of 200 and a **sangrahana** amid a group of ten. In the city a **gopa** keeps the accounts of ten, twenty or forty households. He has to know not only the caste, name and occupation of the men and women in them, but also their income and expenditure. Above him the **sthanika** attends to a quarter of the capital, and at the head stands the **nagaraka**. It is hard not to think of the ward officer, the tahsil and the census. It is also hard not to think of the informer. The same register served for welfare, for taxation and for watching.",
+        "**Choosing and testing officials.** Kautilya demands that a minister be native, of good family, trained, eloquent, energetic and of firm loyalty. How this is to be found out he describes like a modern selection board. Birth and standing are ascertained from reliable persons, learning from professors of equal learning, eloquence from conversation, endurance in troubles, and purity of life by frequent association. Then come the secret temptations by religion, money, love and fear. Whoever withstands money may become collector or chamberlain. Whoever withstands the temptation of religion belongs in the courts. Those who fail everywhere are sent to mines, forests and workshops. The idea that a post should correspond to a proven quality is sound. The method would not pass any court today.",
+        "**Money and temptation.** On corruption he is without illusion and without despair. He knows **\"about forty ways of embezzlement\"**: receipts entered late or early, what was paid shown as unpaid, prices raised and lowered, months that do not agree with their days. And he gives the famous comparison: **\"Just as fish moving under water cannot possibly be found out either as drinking or not drinking water, so government servants employed in the government work cannot be found out (while) taking money.\"** The remedies are administrative and not moral. Accounts are due on fixed dates, informers are rewarded, gains are taken back, and officers are **transferred from one work to another** so that they can neither misappropriate nor hide it. Pay is part of the cure. The highest dignitaries receive **48,000 panas** a year, collector-general and chamberlain 24,000, a servant of the lowest class 60, and of the first group it is said that with this amount **\"they will scarcely yield themselves to temptation\"**. Those who increase the revenue instead of eating it, and are loyal, are made **permanent in service**.",
+        "**What the State owes.** The purpose of the machine is the strength of the king, and his strength lies in prosperous subjects. **\"In the happiness of his subjects lies his happiness; in their welfare his welfare.\"** New villages are to be settled, works for water built, seed lent and taxes remitted in distress. The king shall care for orphans, the aged and the afflicted. Is this a welfare State? It is care without a claim. The subject may hope for relief and cannot demand it. Between the two lies the whole distance from subject to citizen.",
+        "**How scholars read him.** **Max Weber** noticed the cold realism of the book and called Machiavelli's Prince harmless beside it. **R.P. Kangle**, who edited the text critically from 1960, stressed the completeness of its administrative scheme. **R.S. Sharma** saw in it a State that rested on the higher varnas. **Romila Thapar** connected it with a centralised Mauryan empire and later qualified this picture, since distances alone made uniform control improbable. From the side of administrative theory one can recognise much that **Weber** listed: division of work, hierarchy, written records, fixed salaries, control. What is absent is the impersonal order. The official serves a person, office depends on trust, penalties vary with caste, and no body independent of the king hears a complaint.",
+        "**For today.** Four thoughts have not aged. Revenue and custody should be separate. Integrity must be built into procedure and not left to character. Economy is the basis of administration, for all undertakings depend upon finance. And the head of government must be accessible, since a ruler who is hard to approach is misled by those around him. Two things should be left where they are: the spy as the ordinary instrument of supervision, and the belief that everything can be regulated from above. A good administrator can learn from Kautilya to count, and must learn elsewhere to share."
+      ],
+      "src": "Kautilya's Arthashastra, translated by R. Shamasastry, Book I chapters 8 to 10 and Book II chapters 1, 6 to 9 and 36; Olivelle, King, Governance, and Law in Ancient India, 2013; Trautmann, Kautilya and the Arthasastra, 1971"
+    },
+    {
+      "h": "Mughal administration",
+      "q": "\"The Mughal government was a paper government on a military base.\" Examine the main features of Mughal administration and its legacy.",
+      "paras": [
+        "**A foreign plan in an Indian house.** The Mughals did not begin from nothing. They brought ideas from Persia and Central Asia, found the arrangements of the Delhi sultans and of **Sher Shah**, and left the village much as it was. **Jadunath Sarkar**, whose lectures of **1920** founded the study of the subject, called the result **\"the Perso-Arabic system in Indian setting\"**. Its great designer was **Akbar**. Its best witness is the **Ain-i-Akbari** of **Abul Fazl**, a book in which the rules for the treasury stand beside those for the kitchen and the water-cooler. Whoever reads it meets a government that wanted to write everything down.",
+        "**The emperor and four ministers.** All power came from the emperor, who showed himself every morning at a window so that people could see him and present petitions. Earlier dynasties had known the all-powerful vazir. Akbar divided his power. The **diwan** managed revenue and finance. The **mir bakhshi** was in charge of military administration, of the rolls and the payment of ranks. The **mir saman** looked after factories and stores, and the **sadr** after religious grants and learning. **Ibn Hasan** showed in **1936** how these four of nearly equal rank formed a system of **checks and balances**, each needing the papers of the other. Offices were not hereditary, and rank and power were seldom combined in one hand. It was a separation of functions, made for the security of the ruler and not for the freedom of the ruled.",
+        "**The service: mansabdari.** Every higher servant, civil or military, held a **mansab**, that is a rank expressed in a number. The Ain counts **sixty-six** grades and remarks that this is the numerical value of the name of Allah. In practice fewer were used. Later the rank had two figures. **Zat** fixed personal standing and salary, and **sawar** the number of horsemen to be kept. Horses were **branded** and men described in rolls to prevent fraud. Payment was made in cash or, more often, by a **jagir**, the right to collect the revenue of a certain area. The jagir was transferred every few years and gave no right to the land. Appointment came from the emperor, promotion from his favour. There was no examination and no rule of seniority. Yet it was an imperial service in which Turks, Persians, Rajputs and Indian Muslims stood on one list, and this list held the empire together.",
+        "**Province, district, pargana.** When the ten years' settlement was made, Akbar divided the empire into **twelve provinces** or subahs. Fifteen were counted after the conquests in the Deccan. In the fortieth year of his era there were **105 sarkars** and **2,737 townships**. The province repeated the centre. The governor, called sipah salar and later **subahdar**, commanded troops and kept order. Beside him stood a provincial **diwan** for the revenue, who answered to the diwan at court. So neither could rebel without the other noticing. In the sarkar the **faujdar** kept the roads safe and supported the collector, who was called **amalguzar**. The Ain asks of him that he be **\"a friend of the agriculturist\"**, lend money to needy farmers and sit where everyone may reach him without a mediator. In the towns the **kotwal** patrolled at night, watched markets and kept a register of houses. **News-writers** reported from every province, and a second, secret writer reported on the first.",
+        "**The land and its measure.** The empire lived on land. Under Akbar the fields were measured and classified. **Polaj** was cultivated every year, **parauti** left fallow for a time, **chachar** for three or four years and **banjar** for five or more. For each crop the average of good, middling and bad land was taken, and **one third** of it was the share of the State, turned into money. The settlement of **1580** based the rates on the experience of **ten years**. Raja **Todar Mal** is linked with it for good reason. At the bottom worked the **qanungo**, who knew the records of the pargana, and the **patwari**, who kept those of the village. Both titles outlived the empire by centuries.",
+        "**A strength and its limit.** Sarkar found a fine word for this order, **kaghazi raj**, a paper government. He also said that by its nature it was **military** and therefore a centralised despotism. It fought, taxed and kept the roads open. Education, health and the police of the village were not its business. Emperors forbade illegal cesses, the **abwabs**, again and again, and the repetition proves how little the orders achieved. **Irfan Habib** argued in **1963** that the system carried its ruin in itself. A jagirdar who would be moved in three or four years had no reason to spare the peasant, and pressure ended in flight and revolt. **M. Athar Ali** saw in **1966** the strain on the nobility under Aurangzeb, as claims grew faster than the land to satisfy them. Later historians such as **Muzaffar Alam** have looked from the provinces and seen less a collapse than a shift of power to regional rulers.",
+        "**What remained.** The British took over more than they admitted. The district is a descendant of the sarkar, though not its copy. Tahsildar, qanungo, patwari, kotwal, diwani and faujdari are Mughal words in modern files. The survey and the record of rights continue Todar Mal's work with better instruments. A nobler inheritance is the idea of an all-India service, open to several communities and posted anywhere. A worse one is the custom that petition and favour count for more than rule. Even the transfer of officers, a remedy against local roots then, has remained, and its misuse too."
+      ],
+      "src": "Abul Fazl, Ain-i-Akbari, translated by Blochmann (vol. I) and Jarrett, revised by Sarkar (vol. II); Jadunath Sarkar, Mughal Administration, 1920; Ibn Hasan, The Central Structure of the Mughal Empire, 1936; Irfan Habib, The Agrarian System of Mughal India, 1963; M. Athar Ali, The Mughal Nobility under Aurangzeb, 1966"
+    },
+    {
+      "h": "Legacy of British rule in politics and administration",
+      "q": "\"Independent India inherited a State before it had made a nation of citizens.\" Critically examine the legacy of British rule in politics and administration.",
+      "paras": [
+        "**From counting-house to government.** The oldest titles of the civil service were Merchant, Factor and Writer. In **1765** the Company received the **diwani**, the revenue administration of Bengal, Bihar and Orissa, and in **1772** it took over the direct management. From then on a trading firm had to govern. The administration that arose had two parents. One was the Mughal system, whose districts, registers and officers were at hand. The other was the English idea that power needs a law, a budget and a signature. No plan stood behind it. Each scandal, famine or revolt added a rule, and most of the rules are still there.",
+        "**The constitutional thread.** A series of Acts turned the Company into a State. The **Regulating Act of 1773** created a Governor-General with a council, the Act of **1784** placed the Company under a board in London, and that of **1833** gave the whole of legislation to one government \"of India\". After the revolt the Crown took over in **1858**. Councils with a few nominated Indians came in **1861**, indirect election and the right to discuss the budget in **1892**. The reforms of **1909** enlarged the councils and at the same time introduced separate electorates for Muslims. The Act of **1919** divided provincial subjects into reserved and transferred ones, the **dyarchy**, and that of **1935** gave the provinces ministers responsible for almost the whole field. A large part of the Constitution of 1950 can be read as a revision of this last Act by people who had sat in its prisons.",
+        "**The political legacy.** What did this leave in politics? First **parliamentary government**, practised in the provinces from 1937. Then a **strong centre** with provinces beneath it, from which our federation with its residuary powers and its governor developed. Then elections, though until independence for a minority with property or education only. The Constituent Assembly made of this narrow door the **universal franchise**, and this was not a gift of the British. Finally an evil inheritance. Separate electorates taught politicians to count communities, and the partition of **1947** was in part the result of this arithmetic. The emergency powers and the ordinance, too, come from the workshop of a government that trusted its subjects little.",
+        "**The administrative legacy.** Here the list is longer. There is the **permanent civil service**, chosen by open competition since 1855 and neutral towards parties. There is the **secretariat** with its files, notes and rules of business, and the separation of those who make policy from those who carry it out. There is the **district** under one responsible officer. There are the great codes of the nineteenth century. The Penal Code of **1860** was replaced only on **1 July 2024** by the Bharatiya Nyaya Sanhita, while the Police Act of **1861** still shapes many State forces. There are audit, public works, the survey, the census and the archive. And there is the **rule of law** as an idea, that even an officer of the government can be sued. It was often broken, and it was still a weapon with which Indian lawyers fought the government.",
+        "**The purse and the paper.** One part of the legacy is seldom praised, because it is dull. The regular **budget** dates from **1860**, when **James Wilson** also introduced the income tax. **Lord Mayo** gave the provinces a purse of their own in **1870**. A **Public Accounts Committee** examined expenditure from **1921**. Since then money in India has had to pass through estimate, sanction, account and audit. The file did the same for decisions. Whoever proposes something writes it down, whoever objects writes his reason beside it, and years later one can read who was right. This slows down good officers and restrains bad ones. A State that is to last needs both kinds of memory.",
+        "**The spirit in the machine.** Institutions carry a mind with them. That of the colonial office was **control**. It aimed at revenue and order, and at development only when these were served by it. Officials stood above the people in bungalow and language, reported upwards and not downwards, and treated information as a secret. The Official Secrets Act of **1923** gave this habit its law, and the Right to Information Act of **2005** its answer. **Bernard Cohn** described how the British also ruled by **knowledge**. By counting, mapping and classifying castes and tribes, they made fluid groups into fixed ones. The census did not invent caste, but it gave it a column.",
+        "**Why it was kept.** Many expected a clean break in 1947. There was none, and the reasons deserve respect. The country was burning, millions were on the move, and more than five hundred princely States had to be brought in. **Sardar Patel** defended the services in the Constituent Assembly on **10 October 1949** against members who distrusted them, and urged that officers be allowed to give their opinion freely. So the ICS became the model for the **Indian Administrative Service**, and Article **312** gave the all-India services a constitutional home. **Ambedkar** warned on **4 November 1948** that a constitution can be perverted without changing its form, merely by changing the form of the administration. He therefore wanted administrative details in the text itself. Continuity was a decision, not an oversight.",
+        "**A balance.** Defenders point to unity, law and a service that held elections in a poor and vast country. Critics answer that the same service was built to say no. **David Potter** showed how the ICS reproduced itself after independence through training, norms and example. Both can be true. Machines made for one purpose can be used for another, if one changes more than the nameplate. The test is simple. When a poor woman enters an office, is she received as an applicant for a favour or as the holder of a right? Where the second is the case, the legacy has been overcome."
+      ],
+      "src": "Imperial Gazetteer of India, vol. IV, 1907; Report on Indian Constitutional Reforms, 1918; Report of the Indian Statutory Commission, vol. I, 1930; O'Malley, The Indian Civil Service 1601-1930, 1931; Cohn, Colonialism and Its Forms of Knowledge, 1996; Constituent Assembly Debates, 4 November 1948 and 10 October 1949"
+    }
+  ],
+  "sections": [
+    {
+      "h": "Three administrations compared",
+      "paras": [],
+      "table": {
+        "head": [
+          "Feature",
+          "Kautilya's scheme",
+          "Mughal empire",
+          "British India"
+        ],
+        "rows": [
+          [
+            "Source of authority",
+            "the king, bound by duty",
+            "the emperor",
+            "Crown and Parliament in London"
+          ],
+          [
+            "Main unit",
+            "groups of 10, 200, 400 and 800 villages",
+            "subah, sarkar, pargana",
+            "province, division, district, tahsil"
+          ],
+          [
+            "Revenue",
+            "usually one sixth of the grain",
+            "one third of the average produce under Akbar",
+            "cash demand by settlement"
+          ],
+          [
+            "Officials",
+            "chosen and secretly tested",
+            "mansabdars with zat and sawar",
+            "competitive examination from 1855"
+          ],
+          [
+            "Main check on officers",
+            "audit, spies, transfer",
+            "rival offices, news-writers",
+            "law, audit, reports to the secretariat"
+          ],
+          [
+            "Aim",
+            "prosperity as strength of the king",
+            "order and revenue",
+            "revenue, order, later limited development"
+          ]
+        ]
+      }
+    }
+  ],
+  "traps": [
+    "The Arthashastra was published in 1909 and translated into English in 1915. The manuscript came to light in 1905.",
+    "The mansab was a rank and not an office. The jagir gave a right to revenue, not to land.",
+    "The mir bakhshi was the head of military administration and not the commander-in-chief.",
+    "The number of twelve provinces under Akbar belongs to the ten years' settlement. Fifteen were counted after the conquests in the Deccan.",
+    "Separate electorates came in 1909, dyarchy in 1919, and provincial autonomy with the Act of 1935, working from 1937."
+  ],
+  "q": {
+    "text": "\"The Indian administrator of today works in a British building, with Mughal words, on problems that Kautilya would recognise.\" Discuss the evolution of Indian administration in the light of this statement.",
+    "marks": 20,
+    "frame": [
+      "Introduction: three layers.",
+      "Kautilya: departments, tiers, audit.",
+      "Mughals: ranks, provinces, measured land.",
+      "British: law, competition, district.",
+      "What none of them had: the citizen.",
+      "After 1950: continuity and change.",
+      "Conclusion: inheritance and purpose."
+    ]
+  },
+  "sources": [
+    {
+      "t": "Internet Archive: Kautilya's Arthashastra, translated by R. Shamasastry",
+      "u": "https://archive.org/details/kautilyasarthash00sham"
+    },
+    {
+      "t": "Internet Archive: Ain-i-Akbari, vol. II, translated by Jarrett and revised by Sarkar",
+      "u": "https://archive.org/details/ain-i-akbari-by-abul-fazil-vol-2-translated-by-jarrett"
+    },
+    {
+      "t": "Internet Archive: Jadunath Sarkar, Mughal Administration, 1920",
+      "u": "https://archive.org/details/in.ernet.dli.2015.150844"
+    },
+    {
+      "t": "Internet Archive: Ibn Hasan, The Central Structure of the Mughal Empire, 1936",
+      "u": "https://archive.org/details/in.ernet.dli.2015.283081"
+    },
+    {
+      "t": "Internet Archive: The Imperial Gazetteer of India, vol. IV, Administrative, 1907",
+      "u": "https://archive.org/details/in.ernet.dli.2015.207373"
+    },
+    {
+      "t": "Constitution of India blog: Sardar Patel's defence of the civil services, 10 October 1949",
+      "u": "https://www.constitutionofindia.net/blog/desk-brief-sardar-patels-spirited-defence-of-the-indian-civil-services/"
+    }
+  ],
+  "updated": "2026-12-26",
+  "qa": [
+    {
+      "q": "\"Kautilya's administration was rational in its methods and personal in its foundation.\" Examine.",
+      "marks": 15,
+      "words": 250,
+      "paras": [
+        "**Max Weber** made the difference between rational methods and rational authority the centre of his theory of bureaucracy. Measured by it, the Arthashastra shows a double face. Its procedures are surprisingly modern, and the ground on which they stand is not.",
+        "The methods are found above all in the second book. Work is divided among superintendents, each with a field, rules and records. The **collector-general** gathers revenue from seven sources and the **chamberlain** keeps it, so that nobody controls both. Territory is graded from ten to **800 villages**. Accounts have dates, about **forty ways of embezzlement** are listed, and honest officers are made permanent. **R.P. Kangle** rightly praised the administrative completeness of the scheme.",
+        "The foundation, however, is personal. Officials are chosen for loyalty to the king and are tried by secret temptations of religion, money, love and fear. Spies watch ministers. Penalties vary with caste, and there is no independent body to hear a complaint. **R.S. Sharma** saw here a State that rested on the higher varnas. The welfare of the people, beautifully described, remains prudence of the ruler and gives no right.",
+        "One must add a caution about history. **Trautmann** found several hands in the text, and **Olivelle** dates its main compilation to the first centuries of our era. It describes how a kingdom ought to be run, and not how the Mauryas ran theirs.",
+        "So the statement holds. Kautilya discovered that integrity needs procedure. That procedure in turn needs a law above the ruler was the discovery of another age. For the present both lessons belong together: separate collection from custody, audit in time, and answer to the citizen."
+      ],
+      "plus": [
+        {
+          "b": "Quote",
+          "t": "\"Just as fish moving under water cannot possibly be found out either as drinking or not drinking water, so government servants ... cannot be found out (while) taking money.\" (Arthashastra, II.9)"
+        },
+        {
+          "b": "Term",
+          "t": "Samahartri, collector-general; sannidhatri, chamberlain; gopa, keeper of household registers."
+        },
+        {
+          "b": "Link",
+          "t": "Separation of collection and custody corresponds to the modern separation of tax offices and treasuries."
+        }
+      ]
+    },
+    {
+      "q": "Compare the Mughal and the British systems of administration. How far was the British system a continuation of the Mughal one?",
+      "marks": 20,
+      "words": 400,
+      "paras": [
+        "When the Company received the **diwani** in **1765**, it entered the administration by a Mughal door and with a Mughal title. That it later built another house is equally true. The question is therefore not whether there was continuity, but at which level.",
+        "The resemblances lie in the structure. Both empires divided the country into provinces and districts, lived mainly on land revenue, and relied on one officer in the field who stood for the ruler. The **amalguzar** was told to be a friend of the agriculturist and to sit where everybody could reach him. The Imperial Gazetteer of **1907** says almost the same of the **Collector**, who embodies the \"Sarkar\" in the eyes of the people. Measurement, classification of soils and the records of qanungo and patwari passed from one to the other. So did the habit of writing. **Jadunath Sarkar** called Mughal rule a **kaghazi raj**, a paper government, and nobody who knows the secretariat will find the expression strange.",
+        "The differences lie in the principle. Mughal office was a gift of the emperor. A **mansab** gave rank, a **jagir** gave pay, and both could be withdrawn. **Ibn Hasan** showed that the four ministers checked each other, but the check served the ruler. British office rested on statute. Since **1855** it was gained by examination, paid in salary and protected by rules. Courts stood beside the executive, and accounts were laid before a parliament, though a distant one. The Mughal State left the village alone. The British State reached into it with title deeds, courts and police.",
+        "Continuity and change can be seen best in the land. Akbar's demand was a share of the average crop, one third, based on ten years. The **Permanent Settlement** of **1793** made of the zamindar, once a collector, a proprietor. The words were old, and the property was new. **Irfan Habib** has described the older system as oppressive in its own way, since the jagirdar who was soon transferred had no interest in the future. The new one added the money-lender and the court sale.",
+        "In personnel there was a break in the other direction. Under Akbar, Rajputs and Persians held the highest ranks side by side. Under **Cornwallis** Indians were excluded from every office of trust. A foreign dynasty had become Indian. A foreign company took care not to.",
+        "British administration thus continued the Mughal one in its **geography, revenue and vocabulary**, and departed from it in **law, recruitment and reach**. Independent India inherited both layers. Its own contribution is a third one, which neither had known, the voter before whom the officer has to justify himself."
+      ],
+      "plus": [
+        {
+          "b": "Data",
+          "t": "Akbar's empire in the fortieth year: 105 sarkars and 2,737 townships (Ain-i-Akbari)."
+        },
+        {
+          "b": "Scholar",
+          "t": "Sarkar: \"the Perso-Arabic system in Indian setting\"."
+        },
+        {
+          "b": "Example",
+          "t": "Tahsildar, qanungo, patwari, diwani, faujdari: Mughal terms in present use."
+        }
+      ]
+    }
+  ]
+}

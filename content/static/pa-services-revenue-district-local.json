@@ -1,0 +1,288 @@
+{
+  "id": "pa-services-revenue-district-local",
+  "opt": "public-administration",
+  "topic": "pa2l4",
+  "topics": [
+    "pa2l4",
+    "pa2l5",
+    "pa2l6",
+    "pa2l7"
+  ],
+  "gs": "Paper II",
+  "subject": "Evolution of Indian Administration",
+  "title": "Indianisation, revenue, district administration and local self-government",
+  "summary": "How Indians won their way into the public services, how land revenue was settled, how the Collector became the pivot of the district, and how local bodies grew from Ripon's resolution to the 73rd and 74th Amendments.",
+  "intro": "British rule reached the people through four doors: the service that governed, the tax on land, the officer of the district and, late and half open, the elected board. Behind each door independent India found something to keep and something to rebuild.",
+  "concepts": [
+    {
+      "h": "Indianisation of public services",
+      "q": "\"The Indianisation of the services was conceded in principle in 1833 and in practice a century later.\" Discuss.",
+      "paras": [
+        "**The exclusion.** Under **Warren Hastings** Indians still held responsible posts in revenue and justice. **Cornwallis**, who distrusted them, closed the door. When an Indian State was annexed, its ministers and officers were replaced by a few Britons, and a whole class lost its calling. **Lord William Bentinck** described the government of his own country in India as **\"the iron hand of power on the one side, monopoly and exclusion on the other\"**. In 1831 he created a higher grade of Indian judges, and in **1833** he opened the office of **Deputy Collector** to Indians. These were responsible posts and still subordinate ones. The pattern was set for a hundred years. Indians did most of the work, and others signed.",
+        "**Promises on paper.** The **Charter Act of 1833** laid down that no native of the territories should **\"by reason only of his religion, place of birth, descent, colour or any of them\"** be disabled from holding any office. The Directors explained that there was to be no governing caste in India. They did not dream, as **L.S.S. O'Malley** drily remarks, of appointing an Indian to the covenanted service. The Act of **1853** took the patronage from the Directors and introduced **open competition**. The first examination was held in **1855**, in London. Queen Victoria's proclamation of **1858** repeated the promise of free and impartial admission, \"so far as may be\". Those five words did a great deal of work.",
+        "**One among 916.** An Indian had to cross the sea, against the scruples of his caste and at great expense, and be examined in subjects taught at English schools. **Satyendranath Tagore** succeeded and joined the service in **1864**. Up to 1870 he was the only Indian among **916** members. In **1871** three Bengalis entered at once, Romesh Chunder Dutt, Behari Lal Gupta and Surendranath Banerjea, and Calcutta gave them a public reception. Banerjea was soon dismissed and became a leader of the national movement. When the maximum age was lowered from 21 to **19** in **1878**, educated India understood it as a blow aimed at itself. **Dadabhai Naoroji** demanded **simultaneous examinations** in India and England, and the first session of the **Congress** in **1885** made this one of its resolutions.",
+        "**Substitutes.** The government looked for ways of admitting Indians without admitting competition. An Act of **1870** allowed appointment without examination. The rules were ready only in **1879** and created the **Statutory Civil Service**, for young men of good family, nominated by the provinces. It was to take up to one fifth of the appointments. Some **sixty-nine** were nominated. The sons of great houses did not come, and the educated felt insulted. The **Aitchison Commission** of **1886-87** abolished it. It rejected simultaneous examinations too, and divided the services into three: the **Indian Civil Service** recruited in England, and the **Provincial** and **Subordinate** services recruited in India. The scheme worked from **1892**. It gave Indians many posts and kept the summit for others.",
+        "**War and reform.** The **Islington Commission** of 1912 signed its report in August **1915**, and it was published two years later, when its modest proposals satisfied nobody. On **20 August 1917** the Secretary of State announced the policy of **\"the increasing association of Indians in every branch of the administration\"**. The **Montagu-Chelmsford Report** proposed that **33 per cent** of the superior posts be recruited in India, rising by **one and a half per cent** a year. This was adopted in **1920**. From **1922** an examination was held in India as well. After almost forty years of resolutions the demand of 1885 had been granted.",
+        "**The Lee Commission.** Many British officers now asked to retire, and British candidates stayed away. The commission under **Lord Lee** reported in **1924**. For the Civil Service it wished twenty per cent of recruits to be promoted from the provincial services and the rest to be divided equally between Britons and Indians, so that the cadre would be **half and half in about fifteen years**. Its second proposal has lasted longer. Wherever democratic institutions exist, it wrote, an efficient service must be protected **\"from political or personal influences\"**. So the first **Public Service Commission** was established on **1 October 1926** under **Sir Ross Barker**. It is the ancestor of the Union Public Service Commission, which therefore celebrates its centenary in 2026.",
+        "**The figures.** On **1 January 1929** there were **894 Europeans** and **367 Indians** in Civil Service posts. At the end of **1939** Indians numbered **540 of 1,299**. In the police the proportion was lower. **Lloyd George** had called the British officers in **1922** **\"the steel frame of the whole structure\"**, without which it would collapse. In August 1947 most of them went home. The structure did not collapse, for the frame had in the meantime become Indian.",
+        "**What it meant.** The question is often asked whether Indianisation changed the service or only its complexion. A bitter saying of the time held that the Indian Civil Service was neither Indian, nor civil, nor a service. The Indian members had passed the same examination, wore the same clothes and kept the same distance. Yet they gave the new State men who knew how to hold a district. The lesson reaches beyond history. A service becomes representative not when faces change but when the language, the origin and the experience of its members come nearer to those of the people. Reservation, examinations in Indian languages and training in the district continue in this sense a work which began in 1833."
+      ],
+      "src": "O'Malley, The Indian Civil Service 1601-1930, 1931; Imperial Gazetteer of India, vol. IV, 1907; Report on Indian Constitutional Reforms, 1918; Report of the Royal Commission on the Superior Civil Services in India, 1924; Report of the Indian Statutory Commission, vol. I, 1930; Union Public Service Commission, history"
+    },
+    {
+      "h": "Revenue administration",
+      "q": "Examine the evolution of revenue administration under British rule. How has its role changed since independence?",
+      "paras": [
+        "**Why it stands first.** In a country of peasants the State knows its people through the land. Whoever measures the field knows the family, the crop, the debt and the quarrel. For this reason revenue was the mother of Indian administration, and the officer who collected it became the officer for everything. The Company understood this slowly. In **1769** it sent **Supervisors** into the districts. They were to convince the ryot, as their fine instructions say, that they would stand **\"between him and the hand of oppression\"**. They knew neither language nor custom, had no proper salary and were allowed to trade. The result may be imagined.",
+        "**The settlement for ever.** **Warren Hastings** farmed out the collection to the highest bidder. **Cornwallis** wanted security and landlords of the English kind. **Regulation I of 1793** declared the **zamindars** proprietors and fixed their payment **unalterably for ever**. It amounted to about **ten elevenths** of what they received from the cultivators, and one eleventh remained to them. Whoever did not pay in time lost his estate by sale. The Statutory Commission noted in **1930** that in 1793 not a single officer could state with accuracy what the cultivators really paid. The consequences were strange. Many estates changed hands. Zamindars leased, and their lessees leased again, until in some districts **fifty and more** intermediate interests stood between the first and the man at the plough. The State had given away its share in every future increase.",
+        "**Settlement with the cultivator.** In the south **Alexander Read** and **Thomas Munro** went another way. The **ryotwari** settlement was made field by field with the **ryot**, who held his land from the State and could keep, sell and bequeath it as long as he paid. It became general in Madras from **1820**, and Bombay followed with its own classification of soils. The demand was revised after twenty or thirty years. It needed an army of clerks, surveyors and village accountants. In this lies its importance for administration. Where the ryotwari system prevailed, the government had an office in every village. In Bengal it had none, and even in the twentieth century knew less about its people.",
+        "**Settlement with the village.** In the north-western provinces and later in Punjab the unit was the **mahal**, an estate or a village community. The proposal goes back to **Holt Mackenzie** in **1822**. The co-sharers were jointly responsible, and a headman, the **lambardar**, paid for them. After the middle of the century about **half of the net rental** was taken as the standard. It left the community standing in law while the individual title and the court dissolved it from within.",
+        "**The machinery.** From these settlements there arose a building with many storeys. At the top was the **Board of Revenue** or a Financial Commissioner, then the **Divisional Commissioner**, introduced in **1829**, then the **Collector**, the subdivisional officer, the **tahsildar**, the **qanungo** and the **patwari**, who in the south is called karnam and in the west talati. Two documents are its treasure. One is the **cadastral map** of all fields, the other the **record of rights**. Beside collection the system carried out many tasks: disputes, loans to farmers, management of estates of minors and relief in **famine**. The machine was built to take, and in bad years it was the only one that could give.",
+        "**How a settlement was made.** A settlement was the greatest event in the life of a district. For several years an officer went from village to village with maps, soil classifiers and lists of rents. The field was measured and numbered. The rights of every holder were written down and read out, so that objections could be raised. Then the net produce or the rents were calculated and the demand was fixed, in the United Provinces normally at **50 per cent** of the assets and never without permission much above it. The report that he wrote at the end described soils, castes, crops, debts and markets. These **settlement reports** remain among the best descriptions of rural India. Administration was here for once what it should always be, knowledge gained on foot.",
+        "**After independence.** The first reform was the **abolition of intermediaries** in the 1950s. The State again dealt directly with the cultivator, also in Bengal and Bihar, and revenue offices had to be created there which other States had possessed for a century. **Ceilings** and tenancy laws followed. They were only as good as the record, and the record was in the hands of those who did not want the reform. Meanwhile the tax itself shrank. Land revenue, once the largest income of the State, is today a minor item, and in some States has been given up altogether. The department lost its purpose and kept its power.",
+        "**From tax to title.** What remained is more important than the tax. Credit, compensation for acquisition, crop insurance, subsidies and inheritance all depend on the question whose name stands in the register. In India an entry in the record of rights is only **presumptive** proof. It is not a title guaranteed by the State. The **Digital India Land Records Modernisation Programme** is putting records and maps into computers, and **SVAMITVA**, begun in **2020**, uses drones to give owners in inhabited village areas a property card. The machine is new and the old problem remains. A wrong entry is not made right by being digital. Women, tenants and tribal cultivators are often missing in the register, on paper as on the screen. The revenue office of the future should not ask what the land owes to the State. It should guarantee what the State owes to those who live by it."
+      ],
+      "src": "Imperial Gazetteer of India, vol. IV, 1907, chapter on land revenue; Report of the Indian Statutory Commission, vol. I, 1930, paras 380 to 382; Bengal Permanent Settlement Regulation I of 1793; State and District Administration in India (Indian Institute of Public Administration)"
+    },
+    {
+      "h": "District administration",
+      "q": "\"The Collector was the eyes, ears and hands of the Raj and has to become the co-ordinator of a democracy.\" Discuss the evolution and the changing role of the district officer.",
+      "paras": [
+        "**An office finds its form.** The office of **Collector** dates from **1772**, when Warren Hastings gave the former supervisors a new name and the Company took revenue into its own hands. Two years later the Collectors were recalled, and in **1781** sent out again. From **1786** one man was Collector, Judge and Magistrate. The Directors wished to follow, as they said, the manners and usages of the people rather than abstract theories. **Cornwallis** separated the offices again in **1793** and gave the judge the police and the greater honour. In **1829** Commissioners of Division were appointed, and in **1831** the magistracy went to the Collectors. With this the modern pair was born, the **District and Sessions Judge** and the **District Magistrate and Collector**. The office was thus found by trial and error, and not invented.",
+        "**The little father of the district.** In **1907** British India had more than **250 districts**, with an average of about **4,430 square miles** and **931,000** inhabitants. The Imperial Gazetteer draws the portrait of the man at their head. In the eyes of the people he embodies the power of the State, the **\"Sarkar\"**. He assesses and collects revenue, supervises magistrates and has general control over the police, inspects the jail, chairs the district board, and organises relief in famine. For several months of the year he lives in **camp**. Village elders come and talk with him about crops, a new school, or a quarrel over a path. The picture is idealised, and it contains a truth. An officer who sleeps in a tent hears other things than one who reads reports.",
+        "**Strength and weakness.** Why was so much given to one person? The Montagu-Chelmsford Report answered in **1918** that the revenue organisation was so close-knit, so well established and so thoroughly understood by the people that it could easily perform an immense number of other duties. **Unity of command** saved money and gave the poor one address. The price was high. The same officer who directed the police sat in judgment or controlled those who did. The Congress demanded the separation of the two from its early years. And where one person answers for everything, nobody else learns to be responsible.",
+        "**Specialists arrive.** From the end of the nineteenth century irrigation, forests, health, education and agriculture obtained departments of their own. Each had its officer in the district and its chief in the capital. The Statutory Commission observed in **1930** that the Collector no longer commanded them, but had to be informed of almost everything they did. With this began the problem that has never left the district: many **vertical** lines and one **horizontal** place. A village needs a road, a well and a teacher at the same time. It receives them from three offices with three plans.",
+        "**The magistrate and the police.** One relationship in the district has remained delicate until today. By the rule of colonial times the **District Magistrate** was responsible for law and order, and the police stood under his general control and direction. The **Superintendent of Police** was his assistant for police purposes and at the same time the head of his own force, responsible for its discipline and daily work. The Statutory Commission added soberly that in effect the two worked together. Large cities have since received a **Commissioner of Police** with the powers of a magistrate. Supporters speak of quick decisions, opponents of a power without a civil check. Behind the technical dispute stands an old question: who watches those who carry the arms?",
+        "**After 1947.** Independence changed the aim from order to **development**. The **Community Development Programme** of **1952** made the Collector the captain of a team, with the block and its officer below. **Article 50** demanded the separation of the judiciary from the executive, and the Code of Criminal Procedure of **1973** gave trials to judicial magistrates. The executive magistrate kept the prevention of disorder, now under the Bharatiya Nagarik Suraksha Sanhita. Elections, census, disasters, supplies, land acquisition and every new scheme came to the same desk. Where the State has nobody else, it has the Collector. **G.V.K. Rao's** committee in **1985** therefore proposed a separate **District Development Commissioner**, so that the elected district council would have an officer of its own.",
+        "**The democratic question.** Since **1993** there have been elected bodies in the district, and **Article 243ZD** requires a **District Planning Committee**. Who then governs the district? The **Second Administrative Reforms Commission** devoted its **15th Report** of April **2009** to the question. It wished to retain the Collector and redefine the role, with a clear core of functions such as land, order and disasters, and with a representative **District Council** for town and country. As its chief officer the Collector would answer to the council for development, and to the State for regulation. In most States this has remained on paper. The idea is right all the same, for one cannot serve two masters, unless it is clear for which matter each of them is the master.",
+        "**The district now.** India has close to **eight hundred** districts, and their number grows, since people want the office nearer. The **Aspirational Districts Programme**, begun in January **2018** with **112** districts, tried a new method. Existing schemes are brought together, officers of centre and State work with the Collector, and districts compete by monthly figures. It shows what the office can do when it co-ordinates. It also shows a danger. What is measured is done, and what cannot be measured waits. Short tenures, visits of dignitaries, court cases and video conferences consume the day which once belonged to the camp. The reform most worth having costs little: a stable term, fewer tasks, power shared with elected bodies, and one day in the week in a village without an escort."
+      ],
+      "src": "O'Malley, The Indian Civil Service 1601-1930, 1931; Imperial Gazetteer of India, vol. IV, 1907; Report on Indian Constitutional Reforms, 1918; Report of the Indian Statutory Commission, vol. I, 1930, paras 316 to 320; Second Administrative Reforms Commission, 15th Report, 2009; Constitution of India, Articles 50, 243ZD"
+    },
+    {
+      "h": "Local self-government",
+      "q": "\"Local self-government in India was born as a school of politics and treated as a branch of the administration.\" Examine its evolution from 1882 to the 73rd and 74th Amendments.",
+      "paras": [
+        "**Old villages, new boards.** Was there local self-government before the British? **Charles Metcalfe** spoke of little republics, and Chola inscriptions describe village committees chosen by lot. The Statutory Commission of **1930** objected that these communities rested on hereditary privilege and caste, and claimed representative local government as **\"a British creation\"**. Both sides exaggerate. The village managed much by itself, and not everybody belonged to those who managed. What the nineteenth century introduced was another thing, a board created by law, with taxes, budget and elected members. Between the old habit and the new institution no bridge was built.",
+        "**Beginnings in the towns.** By order of the Directors of **1687** a corporation of European and Indian members was formed in **Madras**, chiefly so that the inhabitants would tax themselves. They had little wish to. Between **1842** and **1862** Acts permitted municipalities in other towns, and since nobody volunteered, governments created them. **Lord Mayo's** resolution of **1870** on provincial finance connected two motives which have remained inseparable since. One was to relieve the treasury by local taxes. The other was that local interest, supervision and care are needed if money for schools, health and roads is to be well spent.",
+        "**Ripon's resolution.** On **18 May 1882** the government of **Lord Ripon** issued a document which has been called the Magna Carta of local government. Its boldness lies in one admission. The measure was not put forward primarily with a view to improvement in administration. **\"It is chiefly desirable as an instrument of political and popular education.\"** Failures were expected and accepted. There should be a network of rural and urban boards, with **not more than one third** official members, elections where possible, elected chairmen, and control **from without and not from within**. To those who said that Indians were indifferent, it answered that a class of public-spirited men was growing up whom it was not only bad policy but sheer waste of power not to use.",
+        "**The school without lessons.** Acts of **1883-85** followed, and the spirit was lost on the way. In most districts the **Collector** remained chairman of the rural board. The Statutory Commission found that local self-government had stayed, as in the past, **one of the many functions of the District Officer**. The **Decentralisation Commission** of **1909** observed that one had not built from the bottom, and recommended village panchayats. In **1918** the Montagu-Chelmsford Report laid down as its first formula **\"complete popular control in local bodies\"** as far as possible. Under dyarchy the subject was **transferred** to Indian ministers. Franchise and powers widened, and the money did not. In 1927-28 the income of all rural boards together was tiny beside the local rates of rural England, as the Commission itself calculated. Still many leaders, among them **Vallabhbhai Patel** in Ahmedabad and **Jawaharlal Nehru** in Allahabad, learnt to govern in a municipality. In this sense Ripon was proved right.",
+        "**The city and its commissioner.** The towns developed a form of their own. The Bombay Act of **1888** gave the elected corporation the right to deliberate and to vote money, and the executive power to a **Municipal Commissioner** appointed by the government. This arrangement was meant to secure order and honesty in a great port. It spread to other cities and has survived every reform. To this day the citizen of most Indian cities elects a council that can speak, while an officer who can be transferred over night decides. In the city the colonial compromise has proved more durable than in the village.",
+        "**Independence hesitates.** **Gandhi** wanted the village republic as the foundation. **Ambedkar** saw in the village a den of ignorance and narrow-mindedness. The Constitution put the matter into **Article 40**, among the principles that no court enforces. In **1957** the team under **Balwantrai Mehta** gave the reason why community development had failed. Without a representative body with power and funds of its own, **\"we will never be able to evoke local interest and excite local initiative in the field of development\"**. It proposed three tiers with the **block** as the centre. Rajasthan began on **2 October 1959**. Within a decade most bodies had been weakened by postponed elections and empty purses.",
+        "**The constitutional turn.** The **73rd** and **74th Amendments** of 1992 came into force in **1993**. Regular elections, a State Election Commission, a State Finance Commission, reservation for Scheduled Castes and Tribes and of at least **one third** of the seats for women were made obligatory. In November **2025** the government counted **24.24 lakh** elected representatives in the panchayats, of whom **49.75 per cent** were women. No other reform has brought so many people into office. The transfer of functions, funds and functionaries was, however, left to the States. An index prepared for the Union ministry put devolution at **43.89 per cent** in 2021-22, less than half of the way.",
+        "**Money and freedom.** The **Sixteenth Finance Commission** has recommended **7.91 lakh crore rupees** for local bodies from 2026 to 2031, about 4.35 lakh crore for rural and 3.56 lakh crore for urban ones. Half of the basic grants are free of conditions and half tied to water and sanitation. The money comes only if the bodies have been elected, accounts are public and the State Finance Commission has been constituted. This is useful pressure. But the local bodies, whose early history **Hugh Tinker** wrote in **1954**, were planned from above and never quite trusted, and it is still so. A panchayat that can decide on nothing but the place of the drain learns politics no better than the boards of 1885. Ripon's sentence stands as a task: one allows people to make mistakes, or one does not educate them."
+      ],
+      "src": "Resolution on Local Self-Government, 18 May 1882, quoted in the Report of the Indian Statutory Commission, vol. I, 1930, paras 333 to 340; Imperial Gazetteer of India, vol. IV, 1907; Report on Indian Constitutional Reforms, 1918; Report of the Team for the Study of Community Projects and National Extension Service, vol. I, 1957; Constitution of India, Parts IX and IXA; Sixteenth Finance Commission, 2026, summary by PRS"
+    }
+  ],
+  "sections": [
+    {
+      "h": "Steps in the Indianisation of the services",
+      "paras": [],
+      "table": {
+        "head": [
+          "Year",
+          "Step",
+          "Effect"
+        ],
+        "rows": [
+          [
+            "1833",
+            "Charter Act: no exclusion by religion, birth or colour",
+            "principle without practice"
+          ],
+          [
+            "1855",
+            "first open examination, in London",
+            "patronage ends, distance remains"
+          ],
+          [
+            "1864",
+            "Satyendranath Tagore joins the service",
+            "first Indian member"
+          ],
+          [
+            "1879",
+            "Statutory Civil Service",
+            "nomination, soon abandoned"
+          ],
+          [
+            "1886-87",
+            "Aitchison Commission",
+            "imperial, provincial and subordinate services"
+          ],
+          [
+            "1920",
+            "33 per cent of superior posts to be recruited in India",
+            "rising by one and a half per cent a year"
+          ],
+          [
+            "1922",
+            "examination in India",
+            "demand of 1885 granted"
+          ],
+          [
+            "1924",
+            "Lee Commission",
+            "half and half in about fifteen years"
+          ],
+          [
+            "1926",
+            "first Public Service Commission",
+            "recruitment freed from influence"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Three land revenue settlements",
+      "paras": [],
+      "table": {
+        "head": [
+          "Feature",
+          "Permanent",
+          "Ryotwari",
+          "Mahalwari"
+        ],
+        "rows": [
+          [
+            "Made with",
+            "the zamindar",
+            "the single cultivator",
+            "the estate or village"
+          ],
+          [
+            "Main area",
+            "Bengal, Bihar, Orissa",
+            "Madras, Bombay",
+            "north-western provinces, Punjab"
+          ],
+          [
+            "Demand",
+            "fixed for ever",
+            "revised after 20 or 30 years",
+            "revised periodically"
+          ],
+          [
+            "Names",
+            "Cornwallis, 1793",
+            "Read and Munro",
+            "Holt Mackenzie, 1822"
+          ],
+          [
+            "Effect on administration",
+            "few records, weak presence",
+            "an office in every village",
+            "joint responsibility, headman"
+          ]
+        ]
+      }
+    }
+  ],
+  "traps": [
+    "The Aitchison Commission of 1886-87 is also called a Public Service Commission. The body established in 1926 is a different one.",
+    "The Lee Commission proposed parity of the cadre in about fifteen years, not at once.",
+    "Ripon's Resolution dates from 1882. Lord Mayo's of 1870 concerned provincial finance.",
+    "The Collector is older than the District Magistrate. The two offices were joined and separated several times before 1831.",
+    "The record of rights gives presumptive proof and not a guaranteed title."
+  ],
+  "q": {
+    "text": "\"The district is the point at which the State meets the citizen.\" Trace the evolution of the office of Collector and suggest how it can be reconciled with elected local government.",
+    "marks": 15,
+    "frame": [
+      "Introduction: an office found by trial and error.",
+      "1772 to 1831: revenue, justice, magistracy.",
+      "The Collector of 1907.",
+      "Departments and the loss of command.",
+      "1952, 1973, 1993: development, separation, elections.",
+      "Second Reforms Commission: district council.",
+      "Conclusion: stable term, clear division."
+    ]
+  },
+  "sources": [
+    {
+      "t": "Internet Archive: O'Malley, The Indian Civil Service 1601-1930",
+      "u": "https://archive.org/details/in.ernet.dli.2015.6936"
+    },
+    {
+      "t": "Internet Archive: Report on Indian Constitutional Reforms, 1918",
+      "u": "https://archive.org/details/reportonindianco00indi"
+    },
+    {
+      "t": "Internet Archive: Report of the Royal Commission on the Superior Civil Services in India, 1924",
+      "u": "https://archive.org/details/dli.csl.891"
+    },
+    {
+      "t": "Internet Archive: Report of the Indian Statutory Commission, vol. I, 1930",
+      "u": "https://archive.org/details/in.ernet.dli.2015.35558"
+    },
+    {
+      "t": "Internet Archive: The Imperial Gazetteer of India, vol. IV, 1907",
+      "u": "https://archive.org/details/in.ernet.dli.2015.207373"
+    },
+    {
+      "t": "Internet Archive: Report of the Team for the Study of Community Projects, 1957",
+      "u": "https://archive.org/details/in.ernet.dli.2015.45931"
+    },
+    {
+      "t": "PRS: Report of the Sixteenth Finance Commission, summary",
+      "u": "https://prsindia.org/policy/report-summaries/report-of-the-16th-finance-commission-for-2026-31"
+    }
+  ],
+  "updated": "2026-12-26",
+  "qa": [
+    {
+      "q": "Discuss the stages of the Indianisation of the public services. Did it change the character of the services?",
+      "marks": 20,
+      "words": 400,
+      "paras": [
+        "In **1833** Parliament declared that nobody should be excluded from office in India by reason of religion, birth or colour. In 1870 there was one Indian among **916** members of the Civil Service. Between the two dates lies the theme of the question, a principle that waited for power to enforce it.",
+        "In the first stage exclusion was complete. **Cornwallis** had removed Indians from every office of trust, and **Bentinck** admitted them again only as judges and deputy collectors. In the second stage, from **1855**, competition was open in law and closed in fact, since the examination was held in London. **Satyendranath Tagore** passed it in 1863. **Dadabhai Naoroji** and the **Congress** demanded simultaneous examinations. The government answered with substitutes: the **Statutory Civil Service** of **1879**, and after the **Aitchison Commission** a division into imperial, provincial and subordinate services.",
+        "The third stage began with the declaration of **August 1917**. The Montagu-Chelmsford Report proposed **33 per cent** recruitment in India with an annual increase, and from **1922** there was an examination in India. The **Lee Commission** of **1924** wanted half and half in about fifteen years, and its Public Service Commission began to work on **1 October 1926**. On 1 January **1929** there were 894 Europeans and 367 Indians. At the end of **1939** the Indians were 540 of 1,299.",
+        "Did the character change? **O'Malley**, himself a member, foresaw in **1931** that the service would soon be half British and half Indian. The membership changed faster than the manners. Recruits were trained in Oxford and Cambridge, moved in the same clubs and learnt the same reserve. **David Potter** has shown how the tradition was passed on after 1947 through training, example and the prestige of the district. National politicians mistrusted Indian members for this reason. **Patel** defended them in **1949** because he needed people who could hold the country together.",
+        "Yet something had changed. These officers owed their place to merit and to a political struggle. They worked from 1937 under Indian ministers, and in 1947 they gave the State continuity in its worst year. The deeper change came later, through reservation, Indian languages in the examination and the entry of women.",
+        "Indianisation changed the membership first, the loyalty next and the culture last. The third stage is not finished. A service is Indian in the full sense when the villager recognises himself in it."
+      ],
+      "plus": [
+        {
+          "b": "Data",
+          "t": "1 January 1929: 894 Europeans and 367 Indians in Civil Service posts (Statutory Commission)."
+        },
+        {
+          "b": "Quote",
+          "t": "Lord William Bentinck: \"the iron hand of power on the one side, monopoly and exclusion on the other\"."
+        },
+        {
+          "b": "Date",
+          "t": "1 October 1926: first Public Service Commission, chairman Sir Ross Barker."
+        }
+      ]
+    },
+    {
+      "q": "\"Ripon wanted a school of politics and his officers ran an office.\" Discuss the growth of local self-government in British India and its lessons.",
+      "marks": 15,
+      "words": 250,
+      "paras": [
+        "The Resolution of **18 May 1882** is one of the few documents of the Raj that put education before efficiency. Local boards were **\"chiefly desirable as an instrument of political and popular education\"**. **Lord Ripon** expected failures and accepted them. He asked for not more than one third official members, for elected chairmen and for control from outside.",
+        "What came was different. The Acts of 1883-85 left the **Collector** in the chair of most rural boards. The boards had few taxes and much supervision. The **Statutory Commission** judged in **1930** that local self-government had remained one of the many functions of the District Officer. The **Decentralisation Commission** had noted in 1909 that one had not built from the bottom. Only after **1919**, when the subject was transferred to Indian ministers, did elected men take over. They found wide duties and empty purses.",
+        "It was not without fruit. **Patel** in Ahmedabad and **Nehru** in Allahabad learnt in municipalities how a budget is made and a drain is paid for. The lasting weakness of these bodies, whose history **Hugh Tinker** wrote in **1954**, was nevertheless their birth from above.",
+        "Three lessons follow. Responsibility without money educates nobody. An official in the chair, however able, keeps the others pupils for ever. And self-government cannot be judged by its first mistakes. The **Balwantrai Mehta** team repeated in **1957** that without power and funds local initiative cannot be awakened. The **73rd and 74th Amendments** secured elections and left the transfer of functions to the States, so that devolution stood at **43.89 per cent** in 2021-22.",
+        "Ripon's school has now a building, a timetable and millions of pupils. What it still lacks is the permission to decide."
+      ],
+      "plus": [
+        {
+          "b": "Data",
+          "t": "24.24 lakh elected representatives in panchayats in November 2025, 49.75 per cent women."
+        },
+        {
+          "b": "Data",
+          "t": "Sixteenth Finance Commission: 7.91 lakh crore rupees for local bodies, 2026 to 2031."
+        },
+        {
+          "b": "Provision",
+          "t": "Article 40; Parts IX and IXA; Article 243ZD on the District Planning Committee."
+        }
+      ]
+    }
+  ]
+}

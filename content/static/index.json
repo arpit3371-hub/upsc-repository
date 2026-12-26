@@ -3397,5 +3397,47 @@
    "Accounts and audit"
   ],
   "qa": 2
+ },
+ {
+  "id": "pa-evolution-foundations",
+  "opt": "public-administration",
+  "topic": "pa2l1",
+  "topics": [
+   "pa2l1",
+   "pa2l2",
+   "pa2l3"
+  ],
+  "gs": "Paper II",
+  "subject": "Evolution of Indian Administration",
+  "title": "Kautilya, Mughal administration and the legacy of British rule",
+  "summary": "How the Arthashastra imagined a working administration, how the Mughals ran an empire on paper and horseback, and what British rule left behind in politics and administration.",
+  "concepts": [
+   "Kautilya's Arthashastra",
+   "Mughal administration",
+   "Legacy of British rule in politics and administration"
+  ],
+  "qa": 2
+ },
+ {
+  "id": "pa-services-revenue-district-local",
+  "opt": "public-administration",
+  "topic": "pa2l4",
+  "topics": [
+   "pa2l4",
+   "pa2l5",
+   "pa2l6",
+   "pa2l7"
+  ],
+  "gs": "Paper II",
+  "subject": "Evolution of Indian Administration",
+  "title": "Indianisation, revenue, district administration and local self-government",
+  "summary": "How Indians won their way into the public services, how land revenue was settled, how the Collector became the pivot of the district, and how local bodies grew from Ripon's resolution to the 73rd and 74th Amendments.",
+  "concepts": [
+   "Indianisation of public services",
+   "Revenue administration",
+   "District administration",
+   "Local self-government"
+  ],
+  "qa": 2
  }
 ]

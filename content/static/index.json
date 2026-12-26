@@ -3532,5 +3532,29 @@
    "Boards, commissions, attached offices and field organisations"
   ],
   "qa": 3
+ },
+ {
+  "id": "pa-plans-priorities",
+  "opt": "public-administration",
+  "topic": "pa2l28",
+  "topics": [
+   "pa2l28",
+   "pa2l29",
+   "pa2l30",
+   "pa2l31",
+   "pa2l32"
+  ],
+  "gs": "Paper II",
+  "subject": "Plans and Priorities",
+  "title": "Plans and priorities",
+  "summary": "How India organised planning, what the Planning Commission and the National Development Council were and did, what indicative planning means, how a plan was really made, and what the amendments of 1992 expect of village, town and district.",
+  "concepts": [
+   "Machinery of planning",
+   "Planning Commission and National Development Council",
+   "Indicative planning",
+   "Process of plan formulation at Union and State levels",
+   "Amendments of 1992 and decentralised planning"
+  ],
+  "qa": 3
  }
 ]

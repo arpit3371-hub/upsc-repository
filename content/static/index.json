@@ -3317,5 +3317,44 @@
    "Evaluation, policy review and termination"
   ],
   "qa": 2
+ },
+ {
+  "id": "pa-om-work-study",
+  "opt": "public-administration",
+  "topic": "pa1l83",
+  "topics": [
+   "pa1l83",
+   "pa1l84"
+  ],
+  "gs": "Paper I",
+  "subject": "Techniques of Administrative Improvement",
+  "title": "Organisation and methods, work study and work management",
+  "summary": "How offices examine themselves, how work is studied and measured, and how it is shared out and kept moving.",
+  "concepts": [
+   "Organisation and Methods (O and M)",
+   "Work study: method study and work measurement",
+   "Work management"
+  ],
+  "qa": 2
+ },
+ {
+  "id": "pa-egovernance-tools",
+  "opt": "public-administration",
+  "topic": "pa1l85",
+  "topics": [
+   "pa1l85",
+   "pa1l86"
+  ],
+  "gs": "Paper I",
+  "subject": "Techniques of Administrative Improvement",
+  "title": "E-governance, MIS and network analysis",
+  "summary": "What computers change in government and what they leave as it was, how managers are informed, and how projects are kept on time.",
+  "concepts": [
+   "E-governance and information technology: concept and theories",
+   "E-governance in India: experience, limits and reform",
+   "Management information systems",
+   "Network analysis: PERT and CPM"
+  ],
+  "qa": 2
  }
 ]

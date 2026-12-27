@@ -3598,5 +3598,27 @@
    "Directorates and heads of departments"
   ],
   "qa": 3
+ },
+ {
+  "id": "pa-district-administration",
+  "opt": "public-administration",
+  "topic": "pa2l40",
+  "topics": [
+   "pa2l40",
+   "pa2l41",
+   "pa2l42",
+   "pa2l43"
+  ],
+  "gs": "Paper II",
+  "subject": "District Administration since Independence",
+  "title": "District administration since Independence",
+  "summary": "The Collector after 1947, the lines that run from Delhi and the State capital into one district, the double task of order and development, and the place of elected bodies.",
+  "concepts": [
+   "The changing role of the Collector",
+   "Union, State and local bodies in one district",
+   "Development and order: the double task",
+   "District administration and democratic decentralisation"
+  ],
+  "qa": 3
  }
 ]

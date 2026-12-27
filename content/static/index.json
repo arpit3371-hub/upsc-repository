@@ -3578,5 +3578,25 @@
    "The Chief Minister and the Council of Ministers"
   ],
   "qa": 3
+ },
+ {
+  "id": "pa-chief-secretary-secretariat",
+  "opt": "public-administration",
+  "topic": "pa2l37",
+  "topics": [
+   "pa2l37",
+   "pa2l38",
+   "pa2l39"
+  ],
+  "gs": "Paper II",
+  "subject": "State Government and Administration",
+  "title": "State administration: Chief Secretary, State Secretariat and Directorates",
+  "summary": "The officer at the head of the State's civil service, the house where policy is written, and the offices that carry it out, with the proposals of both Reforms Commissions.",
+  "concepts": [
+   "The Chief Secretary",
+   "The State Secretariat",
+   "Directorates and heads of departments"
+  ],
+  "qa": 3
  }
 ]

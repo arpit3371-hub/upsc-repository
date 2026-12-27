@@ -94,7 +94,7 @@
   "gs": [
    "GS2"
   ],
-  "gist": "Election Commissioners were to be appointed on the advice of the Prime Minister, Leader of Opposition and Chief Justice until Parliament made a law.",
+  "gist": "Election Commissioners were to be appointed on the advice of the Prime Minister, Leader of Opposition and Chief Justice until Parliament made a law. The Act of 2023 put a Union minister in the place of the Chief Justice. A Constitution Bench of five judges will hear the challenge to it on 19 January 2027.",
   "use": "Independence of constitutional bodies, electoral reform.",
   "line": "The Court filled a constitutional silence that Parliament had left open since 1950.",
   "src": "2 March 2023",
@@ -102,7 +102,7 @@
    "t": "Supreme Court judgment",
    "u": "https://api.sci.gov.in/supremecourt/2015/1458/1458_2015_3_1501_42634_Judgement_02-Mar-2023.pdf"
   },
-  "checked": "2026-12-23",
+  "checked": "2026-12-27",
   "topics": [
    "b08",
    "b07"
@@ -1628,7 +1628,7 @@
    "t": "Government press note",
    "u": "https://www.niti.gov.in/sites/default/files/2020-05/press-note-poverty-2011-12-23-08-16.pdf"
   },
-  "checked": "2026-12-23",
+  "checked": "2026-12-27",
   "gs": [
    "GS1",
    "GS2",
@@ -1653,7 +1653,7 @@
    "t": "PIB",
    "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=1996271"
   },
-  "checked": "2026-12-23",
+  "checked": "2026-12-27",
   "gs": [
    "GS1",
    "GS2",
@@ -1725,7 +1725,7 @@
    "t": "Ministry of Housing and Urban Affairs",
    "u": "https://mohua.gov.in/cms/The-Constitution.php"
   },
-  "checked": "2026-12-23",
+  "checked": "2026-12-27",
   "gs": [
    "GS1",
    "GS2"
@@ -4378,6 +4378,94 @@
   "checked": "2026-12-25",
   "gs": [
    "GS2",
+   "GS3"
+  ]
+ },
+ {
+  "id": "cerc-asbestos",
+  "type": "case",
+  "title": "Consumer Education and Research Centre v. Union of India",
+  "meta": "Supreme Court, 3 judges, 27 January 1995",
+  "topics": [
+   "b13",
+   "b15",
+   "d08"
+  ],
+  "gist": "Workers in the asbestos industry asked for protection from lung disease. The Court held that the right to health and medical aid, in service and after it, is part of Article 21. Health records must be kept for 40 years from the start of work or 15 years after it ends, whichever is later.",
+  "use": "Health of workers, mine safety, corporate duty, Article 21 with Articles 39(e), 41, 43 and 48A.",
+  "line": "A wage is no payment for a damaged lung.",
+  "src": "(1995) 3 SCC 42",
+  "link": {
+   "t": "Global Health and Human Rights Database: summary",
+   "u": "https://www.globalhealthrights.org/consumer-education-research-centre-others-v-union-of-india-others/"
+  },
+  "checked": "2026-12-27",
+  "gs": [
+   "GS2",
+   "GS4"
+  ]
+ },
+ {
+  "id": "npp-2000",
+  "type": "report",
+  "title": "National Population Policy",
+  "meta": "Union government, February 2000",
+  "topics": [
+   "a08"
+  ],
+  "gist": "Set three goals: at once, better contraception and health services; by 2010, a total fertility rate at replacement level; by 2045, a stable population. It relied on informed choice and rejected coercion. The rate reached 2.0 only around 2019-21, about ten years later than planned.",
+  "use": "Population policy, women and health, ageing, delimitation debate.",
+  "line": "A population becomes stable by choice sooner than by force.",
+  "src": "Ministry of Health and Family Welfare, 2000",
+  "link": {
+   "t": "Text of the policy",
+   "u": "https://www.nhsrcindia.org/sites/default/files/2021-07/7%20National%20Population%20Policy%202000.pdf"
+  },
+  "checked": "2026-12-27",
+  "gs": [
+   "GS1"
+  ]
+ },
+ {
+  "id": "naoroji-drain",
+  "type": "thinker",
+  "title": "Dadabhai Naoroji and the drain of wealth",
+  "meta": "Poverty and Un-British Rule in India, 1901",
+  "topics": [
+   "a02",
+   "a03"
+  ],
+  "gist": "He began the argument before the East India Association in London in 1867 and gave it full form in his book of 1901. Part of the revenue of India went to Britain every year without any return in goods or money. The idea joined economic facts with the demand for self-government.",
+  "use": "Economic critique of colonial rule, early nationalism, methods of the Moderates.",
+  "line": "He fought an empire with its own account books.",
+  "src": "Dadabhai Naoroji, 1901",
+  "link": {
+   "t": "Cambridge University Press: conceptualising the drain theory",
+   "u": "https://www.cambridge.org/core/books/uncivil-liberalism/conceptualizing-the-drain-theory/BBB49A4B5C2D2BE72EA99F931DDB6827"
+  },
+  "checked": "2026-12-27",
+  "gs": [
+   "GS1"
+  ]
+ },
+ {
+  "id": "bandyopadhyay-land",
+  "type": "committee",
+  "title": "Bihar Land Reforms Commission (D. Bandyopadhyay)",
+  "meta": "Appointed 2006, report April 2008",
+  "topics": [
+   "c07"
+  ],
+  "gist": "Asked for one ceiling of 15 acres for a family, recovery of surplus land hidden in the names of others, trusts and temples, land for landless and homeless families, and a law that gives sharecroppers secure and heritable rights. The State government did not carry out its main proposals.",
+  "use": "Land reform, tenancy, politics of implementation. Compare with Operation Barga.",
+  "line": "A report on land is judged by the plots it moves.",
+  "src": "Government of Bihar, 2008",
+  "link": {
+   "t": "Mainstream Weekly on the report",
+   "u": "https://mainstreamweekly.net/article1547.html"
+  },
+  "checked": "2026-12-27",
+  "gs": [
    "GS3"
   ]
  }

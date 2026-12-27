@@ -1,6 +1,6 @@
 {
  "title": "Mimansa: Where Inquiry Meets UPSC",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "exam": [
   {
    "label": "Prelims 2027",
@@ -12,12 +12,33 @@
   }
  ],
  "days": [
+  "2026-12-27",
   "2026-12-26",
   "2026-12-25",
   "2026-12-24",
   "2026-12-23"
  ],
  "log": [
+  {
+   "date": "2026-12-27",
+   "text": "Five issues for 27 December: mine inspectors after Chinakuri, 50 crore out of poverty, the conference of Chief Secretaries, a record year for solar power, and Nepal.",
+   "ref": "i-mine-inspectors"
+  },
+  {
+   "date": "2026-12-27",
+   "text": "Public Administration, Paper II, Unit 6 begins: Union and States, Finance Commission, Governor and Chief Minister in 4 chapters, with 3 model answers.",
+   "ref": "s-pa-state-government-relations"
+  },
+  {
+   "date": "2026-12-27",
+   "text": "Four new value additions: the asbestos judgment, National Population Policy, Naoroji on the drain, and the Bandyopadhyay Commission on land.",
+   "ref": "b-cerc-asbestos"
+  },
+  {
+   "date": "2026-12-27",
+   "text": "Key figures renewed: extreme poverty, foreign exchange reserves and power capacity.",
+   "ref": "n-gdp"
+  },
   {
    "date": "2026-12-26",
    "text": "Public Administration, Paper I, Unit 12 (Financial Administration): 7 chapters from fiscal policy to accounts and audit, with 4 model answers. Paper I is complete.",
@@ -147,26 +168,6 @@
    "date": "2026-12-25",
    "text": "PSIR Paper II is complete with model answers: 19 topics, from comparative politics to India and West Asia.",
    "ref": "s-psir-india-powers"
-  },
-  {
-   "date": "2026-12-25",
-   "text": "New helper: choose Ask Mimansa on any page to search the whole website, get the link, or report a problem.",
-   "ref": ""
-  },
-  {
-   "date": "2026-12-25",
-   "text": "PSIR Paper I is complete with model answers: 11 new ones for Section B.",
-   "ref": ""
-  },
-  {
-   "date": "2026-12-25",
-   "text": "Key figures: 117 checked figures for every subject, each with date, use and source.",
-   "ref": ""
-  },
-  {
-   "date": "2026-12-25",
-   "text": "PSIR: 22 new model answers in paragraph form for Paper I, Section A. Every political theory and thinker topic now has one.",
-   "ref": ""
   }
  ],
  "months": [

@@ -2221,7 +2221,7 @@
     "GS2"
    ],
    "title": "Mine disaster at Asansol raises questions of safety",
-   "text": "An explosion on 13 December 2026 at Chinakuri No. 3 Colliery in West Bengal killed at least 50 workers by the count reported on 23 December, and some were still missing. The Calcutta High Court has asked when the promised compensation will be paid. Unions allege that gas warnings were ignored; the causes are not yet established.",
+   "text": "An explosion on 13 December 2026 at Chinakuri No. 3 Colliery in West Bengal killed 42 workers by the count of the company. One magazine counted 50. By 25 December 36 bodies had been recovered. Unions allege that gas warnings were ignored; the causes are not yet established.",
    "from": "Newspaper",
    "src": [
     {
@@ -2231,9 +2231,17 @@
     {
      "t": "Down To Earth, 23 December 2026",
      "u": "https://www.downtoearth.org.in/mining/chinakuri-coal-mine-explosion-death-toll-rises-to-50-as-rescue-operations-continue"
+    },
+    {
+     "t": "PIB: High-Level Committee",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351340"
+    },
+    {
+     "t": "Business Standard, 25 December 2026",
+     "u": "https://business-standard.com/amp/india-news/two-ecl-officials-suspended-over-chinakuri-blast-rescue-at-crucial-stage-126122500669_1.html"
     }
    ],
-   "background": "An explosion took place on 13 December 2026 at Chinakuri No. 3 Colliery near Asansol. The mine belongs to Eastern Coalfields Limited and was run by a private operator. The death toll reported by 23 December had risen to 50, and some workers were still missing. Methane is suspected, but the inquiry has not reported. Unions say that warnings about gas were ignored. This is an allegation and not yet a finding.",
+   "background": "An explosion took place on 13 December 2026 at Chinakuri No. 3 Colliery near Asansol. The mine belongs to Eastern Coalfields Limited and was run by a private operator. Eastern Coalfields Limited puts the death toll at 42, of whom 36 had been recovered by 25 December; one report of 23 December counted 50. Some workers were still missing. The ministry set up a High-Level Committee on 17 December, and on 26 December a House panel criticised vacancies in the safety directorate. Methane is suspected, but the inquiry has not reported. Unions say that warnings about gas were ignored. This is an allegation and not yet a finding.",
    "analysis": [
     {
      "h": "Significance",
@@ -3389,6 +3397,326 @@
    "pre": [
     "A Red Notice asks for the location and provisional arrest of a wanted person. A Silver Notice deals with assets.",
     "Interpol has its headquarters at Lyon in France."
+   ]
+  },
+  {
+   "id": "city-carbon-credits",
+   "date": "2026-12-25",
+   "subject": "Governance",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "title": "Can cities earn money from carbon they do not emit?",
+   "text": "The housing ministry trained officers of 15 cities on 24 December 2026 in the use of carbon credits. Money from verified cuts in emissions could support waste plants, sewage treatment and clean transport.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "PIB: carbon credits for urban local bodies",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355155"
+    },
+    {
+     "t": "NITI Aayog Frontier Tech: Indore carbon credits",
+     "u": "https://frontiertech.niti.gov.in/story/smart-sensors-smarter-cities-indore-pioneers-carbon-credit-financing/"
+    },
+    {
+     "t": "UNFCCC: Cable Cars Metro Medellín",
+     "u": "https://cdm.unfccc.int/Projects/DB/TUEV-SUED1260805836.78/view"
+    },
+    {
+     "t": "PIB: Cabinet approval of the Urban Challenge Fund",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2227986"
+    }
+   ],
+   "background": "Indian cities depend on grants, because their own taxes are weak. The Cabinet approved the Urban Challenge Fund of ₹1 lakh crore in February 2026. It pays a quarter of the cost of a project if at least half is raised from the market, so cities must find other money. On 24 December the ministry held a workshop on carbon credits with municipal commissioners and engineers of 15 cities. A carbon credit stands for one tonne of carbon dioxide or its equivalent that was not emitted or was removed. The ministry explained that projects financed by government schemes can also apply, that several measures may be joined in one bundle, and that contracts must say who owns the credits.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "New source of money",
+       "t": "Credits can add a small and regular income to projects that would otherwise need full subsidy."
+      },
+      {
+       "b": "Waste becomes useful",
+       "t": "Methane from rotting waste is a strong greenhouse gas. Treating it helps both health and climate."
+      },
+      {
+       "b": "Better data",
+       "t": "A city that wants credits must measure waste, sewage and energy exactly, which improves its management."
+      },
+      {
+       "b": "Discipline of results",
+       "t": "Money comes only after emissions have really fallen and been verified."
+      },
+      {
+       "b": "Climate action nearby",
+       "t": "Cities use much energy and suffer from heat and floods, so they have a direct reason to act."
+      },
+      {
+       "b": "Use of the Indian market",
+       "t": "The Carbon Credit Trading Scheme can give cities buyers at home."
+      },
+      {
+       "b": "Bundles for small towns",
+       "t": "Several small projects together can carry the cost of verification."
+      },
+      {
+       "b": "Clear ownership",
+       "t": "A rule on who owns the credit prevents quarrels between city and private operator."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Small income",
+       "t": "Prices of credits are low and change quickly. They cannot replace property tax or user charges."
+      },
+      {
+       "b": "Costly proof",
+       "t": "Baseline studies, meters and auditors cost money before the first rupee is earned."
+      },
+      {
+       "b": "Additionality",
+       "t": "A credit is honest only if the project would not have happened without it. This is hard to show when a grant already pays."
+      },
+      {
+       "b": "Weak staff",
+       "t": "Many cities have few engineers and no climate officer."
+      },
+      {
+       "b": "Risk of false claims",
+       "t": "Exaggerated reductions have damaged trust in voluntary markets abroad."
+      },
+      {
+       "b": "Broken plants",
+       "t": "Several waste and sewage plants run below capacity, and an idle plant earns no credits."
+      },
+      {
+       "b": "Rebound",
+       "t": "A company that buys credits may delay cuts of its own."
+      },
+      {
+       "b": "Waste workers forgotten",
+       "t": "Informal waste pickers already prevent emissions but rarely receive a share."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Begin with measurement",
+       "t": "Every large city should publish a yearly account of its emissions."
+      },
+      {
+       "b": "Common help desk",
+       "t": "The ministry or a State agency can pay for studies and recover the cost from later sales."
+      },
+      {
+       "b": "Taxes first",
+       "t": "Reform property tax and charges, and treat credits as an addition."
+      },
+      {
+       "b": "Honest baseline",
+       "t": "Independent auditors should check whether the project was truly additional."
+      },
+      {
+       "b": "Model contract",
+       "t": "Fix the share of city, operator and citizens before the work starts."
+      },
+      {
+       "b": "Include waste pickers",
+       "t": "Reserve a part of the income for cooperatives that sort the waste."
+      },
+      {
+       "b": "Keep plants running",
+       "t": "Link payment to operation for ten years and not to construction."
+      },
+      {
+       "b": "Show the public",
+       "t": "A dashboard with tonnes saved and rupees earned allows citizens to judge."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Indore",
+      "t": "The smart city company of Indore registered a biomethanation plant, a compost plant and a solar plant for carbon credits and sold them abroad. NITI Aayog reports earnings of ₹8.34 crore between 2021 and 2022. Other sources give different sums, so quote the figure with its source."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "Medellín, Colombia",
+      "t": "The cable cars that link poor hill districts with the metro were registered under the Clean Development Mechanism in April 2010, with an expected saving of 17,290 tonnes of carbon dioxide a year."
+     }
+    ]
+   },
+   "pre": [
+    "One carbon credit normally equals one tonne of carbon dioxide or its equivalent.",
+    "The Clean Development Mechanism was created by Article 12 of the Kyoto Protocol of 1997. Article 6 of the Paris Agreement now governs carbon markets.",
+    "Methane stays in the air for a much shorter time than carbon dioxide but warms far more strongly."
+   ],
+   "mq": {
+    "text": "Carbon finance can support Indian cities but cannot replace municipal finance reform. Discuss.",
+    "gs": "GS2",
+    "marks": 10
+   }
+  },
+  {
+   "id": "one-pensioner-portal",
+   "date": "2026-12-25",
+   "subject": "Governance",
+   "gs": [
+    "GS2"
+   ],
+   "title": "One portal for all central pensioners",
+   "text": "A scheme of ₹83 crore will join pension records, life certificates, bank payments and complaints on one platform between 2026-27 and 2030-31. It will work in 22 languages and accept voice. The civil part comes first; defence and railway systems are to join by March 2031.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "PIB: One Pensioner, One Portal, 25 December 2026",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355311"
+    }
+   ],
+   "pre": [
+    "25 December, the birthday of Atal Bihari Vajpayee, is observed as Good Governance Day since 2014.",
+    "CPGRAMS is the central online system for public complaints. Bhashini is the national mission for translation between Indian languages."
+   ]
+  },
+  {
+   "id": "gandhinagar-png",
+   "date": "2026-12-26",
+   "subject": "Economy",
+   "gs": [
+    "GS3"
+   ],
+   "title": "First tehsil with piped gas in every village",
+   "text": "With a connection in Ranasan on 26 December 2026 all 58 villages of Gandhinagar tehsil in Gujarat are joined to the network of piped natural gas. The government calls it the first such tehsil in India.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "PIB: piped gas in Gandhinagar tehsil",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355531"
+    }
+   ],
+   "pre": [
+    "Piped natural gas is mainly methane. LPG is mainly propane and butane.",
+    "The Petroleum and Natural Gas Regulatory Board, set up under an Act of 2006, authorises city gas networks."
+   ]
+  },
+  {
+   "id": "bal-puraskar-2026",
+   "date": "2026-12-26",
+   "subject": "Society",
+   "gs": [
+    "GS1"
+   ],
+   "title": "Twenty-two children receive the national award",
+   "text": "The President gave the Pradhan Mantri Rashtriya Bal Puraskar to 22 children from 16 States and Union Territories on Veer Bal Diwas. She asked parents and schools to bring children back from screens to sport.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "PIB: President's Secretariat, 26 December 2026",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355482"
+    }
+   ],
+   "pre": [
+    "Veer Bal Diwas on 26 December remembers the Sahibzadas Zorawar Singh and Fateh Singh, the younger sons of Guru Gobind Singh.",
+    "The award is given in six fields: bravery, art and culture, environment, science and technology, social service and sports."
+   ]
+  },
+  {
+   "id": "bis-child-plastics",
+   "date": "2026-12-25",
+   "subject": "Science and technology",
+   "gs": [
+    "GS3"
+   ],
+   "title": "A safety standard for children's cups and plates",
+   "text": "The Bureau of Indian Standards has issued IS 20326:2026 for plastic products used to feed children. It forbids bisphenol A and PVC and sets limits for lead, cadmium, mercury, chromium and arsenic. Feeding bottles have separate standards.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "PIB: Indian Standard IS 20326:2026",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355349"
+    }
+   ],
+   "pre": [
+    "The Bureau of Indian Standards is the national standards body under the BIS Act, 2016.",
+    "Bisphenol A is used in some hard plastics and can act like a hormone in the body."
+   ]
+  },
+  {
+   "id": "kashmir-snow-2026",
+   "date": "2026-12-26",
+   "subject": "Geography and disasters",
+   "gs": [
+    "GS1",
+    "GS3"
+   ],
+   "title": "Heavy snow and record December rain in Kashmir",
+   "text": "A strong winter storm brought about 111 mm of rain to Srinagar, a December record according to reports, and then the heaviest snowfall in the valley since 2021. Seven people died in weather-related accidents on 26 December, and flights and roads were interrupted.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "Kashmir Observer, 27 December 2026",
+     "u": "https://kashmirobserver.net/2026/12/27/kashmirs-heaviest-snowfall-since-2021-sonamarg-buried-under-10-feet/"
+    },
+    {
+     "t": "BusinessToday, 27 December 2026",
+     "u": "https://www.businesstoday.in/india/story/kashmir-records-heaviest-snowfall-since-2021-srinagar-airport-area-buried-under-a-foot-of-snow-575776-2026-12-27"
+    }
+   ],
+   "pre": [
+    "Western disturbances are low-pressure systems that travel from the Mediterranean region with the westerly winds and bring winter rain and snow to north-west India.",
+    "Winter snow feeds rivers and helps the apple and wheat crops."
+   ]
+  },
+  {
+   "id": "forex-dec18",
+   "date": "2026-12-25",
+   "subject": "Economy",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Foreign exchange reserves at $700.87 billion",
+   "text": "Reserves fell by $1.17 billion in the week to 18 December 2026, mainly because the value of gold went down. Foreign currency assets rose.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "The Tribune on RBI data",
+     "u": "https://www.tribuneindia.com/news/business/forex-reserves-decline-usd-1-17-billion-to-usd-700-87-billion-in-week-ended-december-18-rbi"
+    }
+   ],
+   "pre": [
+    "Reserves consist of foreign currency assets, gold, Special Drawing Rights and the reserve position in the IMF.",
+    "The RBI publishes the figure every Friday in its Weekly Statistical Supplement."
+   ]
+  },
+  {
+   "id": "cbn-drugs-destroyed",
+   "date": "2026-12-26",
+   "subject": "Security",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Over 87 tonnes of seized drugs destroyed in a year",
+   "text": "The Central Bureau of Narcotics destroyed 16.8 tonnes of seized drugs in Madhya Pradesh on 24 December. Its total for 2026 is above 87 tonnes. Quick destruction prevents theft and return to the market.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "PIB: Central Bureau of Narcotics",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355591"
+    }
+   ],
+   "pre": [
+    "The Narcotic Drugs and Psychotropic Substances Act dates from 1985.",
+    "The Central Bureau of Narcotics has its headquarters at Gwalior and supervises licensed opium cultivation."
    ]
   }
  ]

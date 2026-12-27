@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "groups": [
   {
    "id": "economy",
@@ -78,12 +78,12 @@
     },
     {
      "l": "Foreign exchange reserves",
-     "v": "$702.04 billion",
-     "d": "11 December 2026",
+     "v": "$700.87 billion",
+     "d": "18 December 2026",
      "n": "A cushion against oil and capital shocks. The record was $785.7 billion in September 2026.",
      "s": {
-      "t": "DD India on RBI weekly data",
-      "u": "https://ddindia.co.in/2026/12/indias-forex-reserves-rise-3-45-billion-to-702-billion-end-four-week-decline/"
+      "t": "The Tribune on RBI data",
+      "u": "https://www.tribuneindia.com/news/business/forex-reserves-decline-usd-1-17-billion-to-usd-700-87-billion-in-week-ended-december-18-rbi"
      }
     },
     {
@@ -266,8 +266,8 @@
      "d": "30 November 2026",
      "n": "About 56% of installed capacity. Share of electricity produced is much lower.",
      "s": {
-      "t": "BioEnergy Times on the ministry's reply",
-      "u": "https://bioenergytimes.com/indias-non-fossil-power-capacity-reaches-318-48-gw-bio-energy-at-11-75-gw-minister/"
+      "t": "PIB, MNRE year-end review 2026",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355165"
      }
     },
     {
@@ -276,8 +276,8 @@
      "d": "30 November 2026",
      "n": "The largest renewable source. Needs storage and grid lines.",
      "s": {
-      "t": "Nation Press on MNRE data",
-      "u": "https://www.nationpress.com/all/india-overtakes-brazil-now-3rd-in-renewables"
+      "t": "PIB, MNRE year-end review 2026",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355165"
      }
     },
     {
@@ -286,8 +286,18 @@
      "d": "30 November 2026",
      "n": "Offshore wind is still at the beginning.",
      "s": {
-      "t": "Nation Press on MNRE data",
-      "u": "https://www.nationpress.com/all/india-overtakes-brazil-now-3rd-in-renewables"
+      "t": "PIB, MNRE year-end review 2026",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355165"
+     }
+    },
+    {
+     "l": "Installed power capacity, all sources",
+     "v": "569.35 GW",
+     "d": "30 November 2026",
+     "n": "Thermal 250.87 GW, renewable with large hydro 309.70 GW, nuclear 8.78 GW.",
+     "s": {
+      "t": "PIB, MNRE year-end review 2026",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355165"
      }
     },
     {
@@ -757,12 +767,22 @@
     },
     {
      "l": "Extreme poverty",
-     "v": "5.3%",
-     "d": "2022-23, World Bank, $3 a day",
-     "n": "27.1% in 2011-12.",
+     "v": "2.6%",
+     "d": "2023, World Bank brief of October 2026, $3 a day",
+     "n": "27.1% in 2011. The brief of 2025 had given 5.3% for 2022-23, so mention the method.",
      "s": {
-      "t": "Akashvani",
-      "u": "https://www.newsonair.gov.in/indias-extreme-poverty-falls-to-5-3-in-2022-2023-says-world-bank"
+      "t": "PIB, 26 December 2026",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355527"
+     }
+    },
+    {
+     "l": "Below the line of $4.20 a day",
+     "v": "16.1%",
+     "d": "2023, World Bank brief of October 2026",
+     "n": "57.7% in 2011. About 49.6 crore people crossed this line.",
+     "s": {
+      "t": "PIB, 26 December 2026",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355527"
      }
     },
     {

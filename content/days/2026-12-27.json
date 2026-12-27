@@ -1,0 +1,1749 @@
+{
+ "date": "2026-12-27",
+ "issues": [
+  {
+   "id": "mine-inspectors",
+   "title": "Who watches the mines? A House panel finds too few inspectors after the deaths at Chinakuri",
+   "gs": [
+    "GS3",
+    "GS2"
+   ],
+   "subject": "Governance and industrial safety",
+   "date": "2026-12-26",
+   "summary": "Two weeks after the methane explosion at Chinakuri in West Bengal, a parliamentary committee has said that empty posts in the Directorate General of Mines Safety weaken both the number and the quality of inspections.",
+   "syllabus": "Infrastructure and energy; disaster management; statutory and regulatory bodies; welfare of workers",
+   "facts": [
+    "The explosion took place on the evening of 13 December 2026 at Chinakuri No. 3 Colliery of Eastern Coalfields Limited near Asansol.",
+    "The company put the number of dead at 42. By 25 December 36 bodies had been brought out, and other workers were still reported missing.",
+    "The Standing Committee on Labour, Textiles and Skill Development asked for all sanctioned posts in the Directorate General of Mines Safety to be filled within a fixed time.",
+    "A parliamentary report of March 2026 had counted 69 vacancies among 277 sanctioned Group A posts in the Directorate.",
+    "The Labour Ministry replied that 29 Group A officers were appointed in 2025 and that 48 vacancies had been reported to the UPSC.",
+    "A committee of a former Secretary and a professor of IIT (ISM) Dhanbad has been asked to find the cause within 15 days of 17 December.",
+    "On 23 December the National Human Rights Commission asked the ministry, the State, the company and the regulator for reports within a week.",
+    "Coal companies of the public sector spent ₹1,126.54 crore on safety in 2025-26 against ₹834.27 crore in 2021-22."
+   ],
+   "thesis": "A mine can be made safe only when somebody independent looks at it often. An inspector who can stop work before an explosion saves more lives than any rescue team after it. Empty posts are therefore not a matter of office management.",
+   "antithesis": "More inspectors alone will not help. The government points to rising spending on safety, to cameras and to control centres in 289 mines. The operator is in the mine every hour and the inspector for a few days in a year, so the first duty lies with the owner, the agent and the manager.",
+   "synthesis": "Both duties have to be real. The owner must answer for every shift, also when the work has been given to a contractor. The regulator must have the people, the instruments and the freedom to come without notice. Its findings should be open to workers and to the public.",
+   "cross": [
+    {
+     "lens": "Law",
+     "view": "The safety Code of 2020 now covers mines. The Director General of Mines Safety is the chief inspector for the whole country."
+    },
+    {
+     "lens": "Federalism",
+     "view": "Safety in mines is a Union subject, while police, hospitals and relief at the site are largely the work of the State."
+    },
+    {
+     "lens": "Society",
+     "view": "Most of those who died had been recruited by contractors. The poorest worker has the least power to say that the air is bad."
+    },
+    {
+     "lens": "Technology",
+     "view": "Sensors can send gas readings in seconds, but a person must have the duty and the courage to stop production."
+    }
+   ],
+   "bank": [
+    "cerc-asbestos",
+    "dm-act",
+    "sendai"
+   ],
+   "prelims": [
+    "Methane found in coal seams is called firedamp. It can explode when its share in the air is between about 5 and 15 per cent.",
+    "The Directorate General of Mines Safety has its headquarters at Dhanbad and works under the Ministry of Labour and Employment.",
+    "The Chasnala disaster of 27 December 1975, in which 375 miners died in a flooded mine, is the deadliest coal mine accident in India.",
+    "The Occupational Safety, Health and Working Conditions Code, 2020 brings factories, mines, docks and contract labour under one law."
+   ],
+   "q": {
+    "text": "\"A mine disaster is usually a failure of regulation before it is a failure of technology.\" Discuss with reference to recent events in India.",
+    "marks": 15,
+    "intro": "Begin with Chinakuri and the finding of the House panel.",
+    "body": [
+     "What the law asks of owner, agent and manager",
+     "Why inspection is weak: vacancies, notice, small penalties",
+     "How contracts divide responsibility",
+     "What technology can and cannot do",
+     "An independent and open regulator, with a right to refuse work"
+    ],
+    "close": "Close on the idea that safety is a condition of production and not its cost."
+   },
+   "sources": [
+    {
+     "t": "PIB: explosion at Chinakuri No. 3 Colliery",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349197"
+    },
+    {
+     "t": "PIB: High-Level Committee of inquiry",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351340"
+    },
+    {
+     "t": "PIB: notice of the National Human Rights Commission",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354225"
+    },
+    {
+     "t": "PIB: safety expenditure of coal companies",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353494"
+    },
+    {
+     "t": "The Tribune: House panel on mine safety staff",
+     "u": "https://www.tribuneindia.com/news/india/west-bengal-chinakuri-mine-blast-parliamentary-panel-flags-safety-lapses-dgms-staff-shortage/"
+    },
+    {
+     "t": "Business Standard: position on 25 December",
+     "u": "https://business-standard.com/amp/india-news/two-ecl-officials-suspended-over-chinakuri-blast-rescue-at-crucial-stage-126122500669_1.html"
+    }
+   ],
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Prevention before rescue",
+       "t": "The report moves attention from the days after the explosion to the years before it. A regular visit is the cheapest form of rescue."
+      },
+      {
+       "b": "Parliament at work",
+       "t": "A departmental committee has examined a small office that few citizens know. This is legislative oversight in its most useful form."
+      },
+      {
+       "b": "A number that can be checked",
+       "t": "When 69 of 277 senior posts are empty, one post in four has nobody in it. The next report can show whether the figure has fallen."
+      },
+      {
+       "b": "Coal will stay for years",
+       "t": "Coal still produces most of India's electricity. As long as it is dug, those who dig it need protection."
+      },
+      {
+       "b": "New owners and operators",
+       "t": "More mines are now run by private firms under contract. The public regulator becomes more important when the public company steps back."
+      },
+      {
+       "b": "Rights of workers",
+       "t": "In the asbestos case of 1995 the Supreme Court read the health of workers into Article 21. Safe air underground is part of that right."
+      },
+      {
+       "b": "Several inquiries at once",
+       "t": "The committee of the ministry, the regulator, the rights commission and the police look at the same event from four sides."
+      },
+      {
+       "b": "Lesson for other fields",
+       "t": "Boilers, bridges, clinics and cinema halls show the same pattern: a rule exists and nobody has the time to look."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Advice without force",
+       "t": "A House committee can recommend. The ministry may answer that recruitment is a continuous process and change little."
+      },
+      {
+       "b": "Slow recruitment",
+       "t": "Posts go through the UPSC and need mining engineers with experience. Companies often pay them better."
+      },
+      {
+       "b": "Divided duty",
+       "t": "Owner, operator, labour contractor and manager can each point to another when something goes wrong."
+      },
+      {
+       "b": "Notice before the visit",
+       "t": "When a mine knows the day of the inspection, the inspector sees the mine as it is shown and not as it is."
+      },
+      {
+       "b": "Weak penalties",
+       "t": "Cases against managers run for decades. In the Chasnala case two former officials were convicted only in 2012, after 37 years."
+      },
+      {
+       "b": "Fear of losing work",
+       "t": "A contract worker who reports gas may not be called for the next shift."
+      },
+      {
+       "b": "Data without action",
+       "t": "Cameras and sensors help only if an alarm stops the work. A control room can also watch a danger grow."
+      },
+      {
+       "b": "Cause not yet known",
+       "t": "The inquiry has not reported. The claim that ventilation had failed for about seven hours is still an allegation."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Fill the posts by a date",
+       "t": "Publish the number of vacancies every quarter and use deputation from public companies until regular officers arrive."
+      },
+      {
+       "b": "Visits without notice",
+       "t": "Choose mines by risk: depth, gas, age and earlier accidents. Deep and gassy mines should see an inspector most often."
+      },
+      {
+       "b": "Right to stop work",
+       "t": "Any worker who notices gas should be able to leave the place without loss of pay, and the law should protect the one who reports it."
+      },
+      {
+       "b": "Power that cuts itself off",
+       "t": "Link gas sensors and main fans to the electricity supply, so that work stops without waiting for an order."
+      },
+      {
+       "b": "One person answerable",
+       "t": "The owner should remain liable for safety even when an operator runs the mine. The contract should say so in plain words."
+      },
+      {
+       "b": "Open reports",
+       "t": "Put every inspection report and the reply of the mine on a public website within a month."
+      },
+      {
+       "b": "Finish inquiries",
+       "t": "Fix six months for the report of an inquiry and a year for the answer of the government in Parliament."
+      },
+      {
+       "b": "Learn from others",
+       "t": "India should examine ratification of the ILO convention on safety in mines and adopt its rules on the participation of workers."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "poverty-50-crore",
+   "title": "Fifty crore people out of poverty: what the figure says and what it leaves out",
+   "gs": [
+    "GS2",
+    "GS3",
+    "GS1"
+   ],
+   "subject": "Poverty and development",
+   "date": "2026-12-26",
+   "summary": "Ministries marked the World Bank estimate that nearly 50 crore Indians rose above the line of $4.20 a day between 2011 and 2023. The progress is real. How large it is depends on the line and on surveys that were not done in the same way.",
+   "syllabus": "Poverty and hunger; inclusive growth; welfare schemes; population and associated issues",
+   "facts": [
+    "According to the World Bank brief of October 2026, 57.7% of Indians lived below $4.20 a day in 2011 and 16.1% in 2023.",
+    "The number of people who crossed this line is put at about 49.6 crore.",
+    "Extreme poverty, measured at $3.00 a day, fell from 27.1% to 2.6%. This means about 30.7 crore people.",
+    "Rural poverty at the line of $4.20 fell from 64.9% in 2011-12 to 19.3% in 2023-24.",
+    "NITI Aayog estimates that nearly 25 crore people left multidimensional poverty between 2013-14 and 2022-23.",
+    "In June 2025 the same Bank had put extreme poverty in 2022-23 at 5.3%.",
+    "India has no newer official poverty line of its own than those of the Tendulkar and Rangarajan groups for 2011-12.",
+    "The Panchayati Raj ministry says that over 3.56 crore property cards have been made under SVAMITVA and that banks have lent about ₹1,769 crore against them."
+   ],
+   "thesis": "The direction is beyond doubt. Food security, houses, toilets, electricity, bank accounts and direct payments have reached hundreds of millions of families. Different measures, those of the Bank and those of NITI Aayog, point the same way.",
+   "antithesis": "The size is disputed. The consumption survey was changed after 2011, so the two ends are not fully comparable. A family just above $4.20 a day can fall back after one illness. Real wages and good jobs have grown more slowly than the headline suggests.",
+   "synthesis": "A country can be proud of a fall in poverty and still measure it with care. India should fix its own line, repeat the same survey regularly, and look at those who are vulnerable just above the line. The aim is no longer only escape from poverty but not returning to it.",
+   "cross": [
+    {
+     "lens": "Economy",
+     "view": "Growth created income, and transfers in kind, such as free grain, freed money for other needs."
+    },
+    {
+     "lens": "Statistics",
+     "view": "A change of questionnaire can move millions of people across a line on paper."
+    },
+    {
+     "lens": "Society",
+     "view": "Averages hide groups. Tribal families, widows, migrants and casual workers remain more exposed."
+    },
+    {
+     "lens": "Ethics",
+     "view": "To declare a problem solved too early can take away the help of those who still need it."
+    }
+   ],
+   "bank": [
+    "poverty-lines",
+    "mpi-india",
+    "svamitva"
+   ],
+   "prelims": [
+    "The international poverty lines of the World Bank since June 2025 are $3.00, $4.20 and $8.30 a day in purchasing power of 2021.",
+    "The Tendulkar method gave 21.9% poverty for 2011-12 and the Rangarajan method 29.5%.",
+    "The national Multidimensional Poverty Index has three equal dimensions: health, education and standard of living, with 12 indicators.",
+    "The Household Consumption Expenditure Survey is carried out by the National Sample Survey under MoSPI."
+   ],
+   "q": {
+    "text": "\"India has reduced poverty faster than it has reduced vulnerability.\" Critically examine.",
+    "marks": 15,
+    "intro": "Begin with the two figures of the World Bank brief.",
+    "body": [
+     "Evidence of decline: income and multidimensional measures",
+     "Causes: growth, food security, transfers, basic services",
+     "Problems of measurement and comparison",
+     "Vulnerability: health, jobs, climate",
+     "A national line, regular surveys, social insurance"
+    ],
+    "close": "Close on the thought that a rise from poverty is complete only when one bad year cannot undo it."
+   },
+   "sources": [
+    {
+     "t": "PIB: Ministry of Panchayati Raj, 26 December 2026",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355527"
+    },
+    {
+     "t": "PIB: Good Governance Day, 25 December 2026",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355311"
+    },
+    {
+     "t": "Scroll: criticism of the estimates",
+     "u": "https://scroll.in/article/1096810/india-has-made-progress-in-reducing-poverty-but-world-bank-estimates-are-flawed"
+    },
+    {
+     "t": "Policy Circle on the statistics",
+     "u": "https://www.policycircle.org/economy/world-bank-india-poverty-report/"
+    },
+    {
+     "t": "PIB: Multidimensional poverty since 2005-06",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1996271"
+    },
+    {
+     "t": "Business Standard on the Rangarajan report, 2014",
+     "u": "https://www.business-standard.com/amp/article/economy-policy/3-of-10-in-india-are-poor-rangarajan-panel-114070600562_1.html"
+    }
+   ],
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "One of the largest changes of our time",
+       "t": "Even with a wide margin of error, the number of people concerned is larger than the whole population of the European Union."
+      },
+      {
+       "b": "Rural India moved most",
+       "t": "The rural rate at $4.20 fell by more than forty-five points. The gap between village and town became smaller."
+      },
+      {
+       "b": "Two measures agree",
+       "t": "Income and multidimensional poverty use different data and both fall. Agreement of independent measures is stronger than one figure."
+      },
+      {
+       "b": "Basic services count",
+       "t": "Taps, toilets, gas and electricity save time and prevent illness, above all for women."
+      },
+      {
+       "b": "Direct payments",
+       "t": "Bank accounts, Aadhaar and mobile phones reduced leakage and allowed quick support during the pandemic."
+      },
+      {
+       "b": "Food as a floor",
+       "t": "The National Food Security Act of 2013 and free grain protect families when wages stop."
+      },
+      {
+       "b": "Weight for SDG 1",
+       "t": "The world cannot reach the first Sustainable Development Goal without India, so the trend here changes the global picture."
+      },
+      {
+       "b": "A new question",
+       "t": "Policy can move from relief to security: insurance, skills, savings and jobs with contracts."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Surveys not alike",
+       "t": "The survey of 2022-23 changed the list of goods, the number of visits and the way of asking. Comparison with 2011-12 needs corrections that experts dispute."
+      },
+      {
+       "b": "The estimate moves",
+       "t": "For extreme poverty the Bank gave 5.3% in 2025 and 2.6% in 2026 for neighbouring years. Such a jump shows sensitivity to method."
+      },
+      {
+       "b": "No national line",
+       "t": "The government has not adopted a poverty line after 2011-12. The debate therefore rests on a foreign yardstick."
+      },
+      {
+       "b": "A low bar",
+       "t": "A person at $3 a day is not comfortable. At $8.30 a day, the line for upper middle income countries, most Indians are still below."
+      },
+      {
+       "b": "The rich are missing",
+       "t": "Surveys do not catch the spending of the wealthiest, so inequality is probably larger than it appears."
+      },
+      {
+       "b": "Quality of work",
+       "t": "Many families crossed the line by working more members and longer hours, often in self-employment without pay slips."
+      },
+      {
+       "b": "Uneven map",
+       "t": "States such as Bihar and Jharkhand still have far higher poverty than Kerala or Tamil Nadu."
+      },
+      {
+       "b": "Projection in the MPI",
+       "t": "Both end points of the NITI Aayog estimate are projections and not direct survey results."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "A line of our own",
+       "t": "Appoint an expert group to set an Indian line for food, housing, health and transport, and revise it every ten years."
+      },
+      {
+       "b": "Same survey, fixed years",
+       "t": "Repeat the consumption survey every five years without changing its core and publish the unit data quickly."
+      },
+      {
+       "b": "Count the vulnerable",
+       "t": "Report the share of people within one and a half times of the line. They are the first to fall in a crisis."
+      },
+      {
+       "b": "Health without debt",
+       "t": "Extend Ayushman Bharat to outpatient care and medicines, which cause most private spending."
+      },
+      {
+       "b": "Work with rights",
+       "t": "Implement the social security Code for gig, platform and unorganised workers with a portable account."
+      },
+      {
+       "b": "Panchayat lists",
+       "t": "Let the Gram Sabha identify families left out and correct the lists every year. Kerala's programme against extreme poverty worked family by family."
+      },
+      {
+       "b": "Property that works",
+       "t": "Join SVAMITVA cards with settled boundaries, names of women and simple loans."
+      },
+      {
+       "b": "Climate cover",
+       "t": "Add crop, heat and flood insurance, since one lost season can cancel ten years of progress."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chief-secretaries-2026",
+   "title": "The Chief Secretaries meet the Prime Minister: cooperation by conference",
+   "gs": [
+    "GS2"
+   ],
+   "subject": "Federalism and governance",
+   "date": "2026-12-26",
+   "summary": "The sixth National Conference of Chief Secretaries was held in Delhi on 26 and 27 December 2026. Its themes were development plans of the States, mining and State finances, technology in governance, and roads, railways and pipelines.",
+   "syllabus": "Functions and responsibilities of the Union and the States; issues of the federal structure; role of civil services in a democracy",
+   "facts": [
+    "The conference began in 2022. The first was held at Dharamshala in June 2022 and the second in Delhi in January 2023.",
+    "Since then it has been held every December in Delhi, under the chairmanship of the Prime Minister.",
+    "The four themes of 2026 were Viksit Rajya for Viksit Bharat, mining and State finances, technology in governance, and faster linear infrastructure.",
+    "Special sessions dealt with free trade agreements, piped natural gas, the PM SETU scheme, diversion of fertiliser, fair competition among States, and the second phase of deregulation.",
+    "On 25 December the Chief Secretaries and senior officers of the eight North Eastern States met the central ministry for their region.",
+    "They asked that the North Eastern Council become a regional think tank and that States be heard earlier in planning.",
+    "The Inter-State Council under Article 263 last met in July 2016.",
+    "Decisions of the sixth conference had not been published in full when this page was written."
+   ],
+   "thesis": "Most promises of the Union are carried out by State officers. A regular meeting of the highest civil servants with the Prime Minister can remove small obstacles that would take months on paper. States also learn from one another.",
+   "antithesis": "Chief Secretaries serve elected governments. A direct channel from Delhi to them can bypass Chief Ministers and make political questions look technical. The agenda is prepared mainly by the Union, and no constitutional body records dissent.",
+   "synthesis": "The conference is useful for execution. It cannot replace a political forum. The two should work together: the Inter-State Council decides on principles, the Chief Ministers in NITI Aayog on priorities, and the Chief Secretaries on delivery.",
+   "cross": [
+    {
+     "lens": "Constitution",
+     "view": "Article 263 offers a council of governments. A conference of officials rests only on executive practice."
+    },
+    {
+     "lens": "Administration",
+     "view": "The Chief Secretary joins many departments in one person and can end quarrels between them."
+    },
+    {
+     "lens": "Economy",
+     "view": "Trade agreements are signed by the Union, but land, power, labour offices and local permits are in the hands of the States."
+    },
+    {
+     "lens": "Politics",
+     "view": "States ruled by other parties will judge the meeting by whether their own proposals are accepted."
+    }
+   ],
+   "bank": [
+    "sarkaria",
+    "punchhi",
+    "fc-16"
+   ],
+   "prelims": [
+    "An Inter-State Council was set up by an order of the President in 1990 under Article 263 of the Constitution.",
+    "The Governing Council of NITI Aayog includes the Chief Ministers of all States and Union Territories with legislatures.",
+    "The North Eastern Council is a statutory body under an Act of 1971. Sikkim joined it in 2002.",
+    "The Chief Secretary is the head of the State secretariat and the secretary to the State Cabinet."
+   ],
+   "q": {
+    "text": "Conferences of officials have grown while constitutional forums of federalism sleep. Discuss the consequences for Union-State relations.",
+    "marks": 15,
+    "intro": "Begin with the sixth conference and the silence of the Inter-State Council since 2016.",
+    "body": [
+     "What the conference achieves",
+     "Why officials are not a substitute for governments",
+     "Accountability of the Chief Secretary",
+     "Forums that exist: Article 263, GST Council, Zonal Councils, NITI Aayog",
+     "A calendar and public minutes"
+    ],
+    "close": "Close on the point that cooperation needs a table at which both sides may say no."
+   },
+   "sources": [
+    {
+     "t": "PIB: sixth National Conference of Chief Secretaries",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355187"
+    },
+    {
+     "t": "PIB: session with North Eastern States",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355405"
+    },
+    {
+     "t": "The Federal on the agenda",
+     "u": "https://thefederal.com/category/news/pm-modi-chair-chief-secretaries-conference-december-26-27-267423"
+    },
+    {
+     "t": "Inter-State Council Secretariat",
+     "u": "https://interstatecouncil.gov.in/"
+    },
+    {
+     "t": "ANI on the conference",
+     "u": "https://www.aninews.in/news/national/general-news/pm-modi-to-chair-sixth-national-conference-of-chief-secretaries-on-december-26-2720261225131726/"
+    }
+   ],
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Delivery is in the States",
+       "t": "Health, police, land, water and schools are State subjects. A national goal without the States is only a wish."
+      },
+      {
+       "b": "A fixed date",
+       "t": "A yearly meeting forces ministries and States to prepare figures and to answer for last year's promises."
+      },
+      {
+       "b": "Peer learning",
+       "t": "A State can see how another built a land bank or cut the number of licences and copy it without a study tour."
+      },
+      {
+       "b": "Mining and money",
+       "t": "Since the nine-judge ruling of July 2024 States may tax mineral land. How to use this power without driving away investors is a real question."
+      },
+      {
+       "b": "Use of trade agreements",
+       "t": "Exporters need testing laboratories, roads and quick certificates. These are built in districts and not at the negotiating table."
+      },
+      {
+       "b": "Fair competition",
+       "t": "A session on incentives admits a problem: States lose revenue by bidding against each other for the same factory."
+      },
+      {
+       "b": "Voice of the North East",
+       "t": "The separate session let small States ask for projects that suit hills, borders and tribal customs."
+      },
+      {
+       "b": "Common words",
+       "t": "Working together on fertiliser diversion or drugs creates trust among officers that helps in emergencies."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "No legal basis",
+       "t": "The conference stands on no Article or Act. It may be changed or dropped by a circular."
+      },
+      {
+       "b": "Officials in the place of ministers",
+       "t": "A Chief Secretary cannot commit an elected Cabinet. A promise made in Delhi may be refused at home."
+      },
+      {
+       "b": "Two masters",
+       "t": "Officers of the all-India services depend on both governments. Direct instructions can put them in a difficult position."
+      },
+      {
+       "b": "One-sided agenda",
+       "t": "Subjects are chosen after consultation, but the final list comes from the Union. Cesses, borrowing limits and delayed grants were not among the four themes."
+      },
+      {
+       "b": "Little is published",
+       "t": "Press notes list themes and rarely decisions, dates and disagreements. Citizens cannot follow up."
+      },
+      {
+       "b": "A sleeping council",
+       "t": "The Inter-State Council has not met since July 2016, although its own rules speak of three meetings a year."
+      },
+      {
+       "b": "Uniform models",
+       "t": "Best practice from a rich coastal State may fail in a poor hill State."
+      },
+      {
+       "b": "Local bodies absent",
+       "t": "Panchayats and cities carry out many of the schemes and have no seat at the table."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Revive the Council",
+       "t": "Call the Inter-State Council twice a year on fixed dates, with half of the agenda proposed by the States."
+      },
+      {
+       "b": "Chief Ministers first",
+       "t": "Let the political forum settle the goals and the officials settle the method."
+      },
+      {
+       "b": "Publish a table",
+       "t": "After each conference show every decision, the responsible office, the date and the progress."
+      },
+      {
+       "b": "Protect the Chief Secretary",
+       "t": "Give a fixed tenure of at least two years, as the Second Administrative Reforms Commission advised."
+      },
+      {
+       "b": "A code for incentives",
+       "t": "States should agree on an upper limit for tax holidays and free land, so that competition is about services."
+      },
+      {
+       "b": "Room for difference",
+       "t": "Offer a menu of models with money for adaptation, and not one design for all."
+      },
+      {
+       "b": "Bring in the third tier",
+       "t": "Invite some mayors and heads of district panchayats each year."
+      },
+      {
+       "b": "Data for all",
+       "t": "Create a common database that States may use without asking a ministry, as the North Eastern States proposed for their region."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "renewables-2026",
+   "title": "A record year for solar power, and a grid that must catch up",
+   "gs": [
+    "GS3"
+   ],
+   "subject": "Energy and environment",
+   "date": "2026-12-25",
+   "summary": "India added 51.69 GW of renewable capacity between January and November 2026, more than in any earlier year. Lines and storage are growing more slowly, so some clean power is switched off at noon.",
+   "syllabus": "Infrastructure: energy; conservation, environmental pollution; science and technology in everyday life",
+   "facts": [
+    "Capacity from sources other than fossil fuel reached 318.48 GW on 30 November 2026, which is 55.94% of the total of 569.35 GW.",
+    "Solar capacity stood at 180.54 GW, about 36% more than a year earlier. Wind stood at 59.77 GW.",
+    "India is third in the world in total renewable capacity and in solar power, and fourth in wind power.",
+    "About 75 lakh households had benefited from the rooftop scheme PM Surya Ghar by 23 December 2026. The aim is one crore by March 2027.",
+    "The Cabinet approved the third phase of the Green Energy Corridor on 30 September 2026, with an outlay of ₹1,86,405 crore, 51,126 circuit kilometres of lines and up to 50 GWh of batteries.",
+    "Of the second phase, only 1,913 of 7,863 circuit kilometres had been charged by the end of November 2026.",
+    "Ember found that lack of transmission caused about 300 GWh of lost renewable power in the first quarter of 2026.",
+    "An industry body puts commissioned battery storage at about 21 GWh in December 2026, up from less than 1 GWh a year earlier."
+   ],
+   "thesis": "The first half of the energy transition has succeeded. Panels are cheap, factories are growing, and the target of 50% clean capacity came five years early. Few large countries have built so fast.",
+   "antithesis": "Capacity is not electricity. A solar panel works only by day and gives about a fifth of its rated power over the year. Coal still carries the evening. Where lines are missing, developers are told to stop, and power that costs nothing to make is thrown away.",
+   "synthesis": "The next target should be counted in clean units delivered at the hour of need. This means lines before plants, batteries near solar parks, pumped storage in hills, prices that reward use at noon, and distribution companies that can pay.",
+   "cross": [
+    {
+     "lens": "Economics",
+     "view": "A plant paid for and switched off raises the cost of every unit that is delivered."
+    },
+    {
+     "lens": "Federalism",
+     "view": "Sun and wind stand in a few States, while the buyers are everywhere. Inter-State lines are the new canals."
+    },
+    {
+     "lens": "Ecology",
+     "view": "Solar parks and lines cross grassland where the Great Indian Bustard lives. The courts have asked for a balance."
+    },
+    {
+     "lens": "Security",
+     "view": "Cells, wafers and lithium come largely from abroad. Dependence on oil should not become dependence on minerals."
+    }
+   ],
+   "bank": [
+    "ranjitsinh",
+    "critical-minerals",
+    "cbam"
+   ],
+   "prelims": [
+    "Large hydropower has been counted as renewable energy in India since 2019.",
+    "PM-KUSUM supports solar plants on farm land, separate solar pumps, and solar power for pumps already joined to the grid.",
+    "A circuit kilometre measures the length of a line multiplied by the number of its circuits.",
+    "The International Solar Alliance has its headquarters at Gurugram."
+   ],
+   "q": {
+    "text": "India's energy transition is no longer limited by generation but by integration. Examine.",
+    "marks": 15,
+    "intro": "Begin with record capacity and lost power in the same year.",
+    "body": [
+     "Progress in 2026 in figures",
+     "Why capacity and generation differ",
+     "Gaps in lines, storage and finances of distribution companies",
+     "Land, wildlife and imports",
+     "Storage, corridors, pricing and planning"
+    ],
+    "close": "Close on units delivered in the evening as the true test."
+   },
+   "sources": [
+    {
+     "t": "PIB: year-end review of the Ministry of New and Renewable Energy",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355165"
+    },
+    {
+     "t": "Ember on gaps in transmission",
+     "u": "https://ember-energy.org/latest-insights/transmission-gaps-are-beginning-to-constrain-indias-rapid-renewables-integration/"
+    },
+    {
+     "t": "pv magazine India on battery storage",
+     "u": "http://www.pv-magazine-india.com/2026/12/24/india-commissioned-bess-capacity-2026/"
+    },
+    {
+     "t": "Business India on curtailment",
+     "u": "https://businessindia.co/magazine/cover-feature/when-the-grid-chokes-the-green-surge"
+    }
+   ],
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Climate promise kept early",
+       "t": "Half of capacity from clean sources was promised for 2030 and reached in 2025. This gives India a stronger voice in climate talks."
+      },
+      {
+       "b": "Cheaper imports bill",
+       "t": "Every unit from sun and wind saves some coal, and in transport some oil, and keeps foreign exchange at home."
+      },
+      {
+       "b": "Power for villages",
+       "t": "More than 30 lakh farm pumps now run on solar energy under PM-KUSUM, and farmers can irrigate by day."
+      },
+      {
+       "b": "Families as producers",
+       "t": "A roof with panels turns a consumer into a small producer and lowers the subsidy that States must pay."
+      },
+      {
+       "b": "Factories at home",
+       "t": "Module capacity on the approved list has reached about 231 GW a year and cell capacity about 49 GW."
+      },
+      {
+       "b": "Green hydrogen",
+       "t": "Indian firms signed 18 new purchase agreements in 2026, and long contracts give investors confidence."
+      },
+      {
+       "b": "Jobs and skills",
+       "t": "Installers, welders, drone operators and electricians are needed in every district."
+      },
+      {
+       "b": "Remote homes",
+       "t": "Off-grid systems gave light to 5,833 tribal households in 2026 that the grid could not reach at a fair cost."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Noon and evening",
+       "t": "Solar peaks at midday, demand after sunset. Without storage the gap is filled by coal and gas."
+      },
+      {
+       "b": "Lines come late",
+       "t": "Corridors need land, forest clearance and many State permits. The second phase was extended to February 2028."
+      },
+      {
+       "b": "Power switched off",
+       "t": "Rajasthan and Gujarat lose the most. Contracts often do not pay the producer for units that were not taken."
+      },
+      {
+       "b": "Contracts not signed",
+       "t": "Estimates speak of 40 GW or more of awarded projects without a buyer, because distribution companies wait for cheaper offers."
+      },
+      {
+       "b": "Weak distributors",
+       "t": "Companies in debt pay late and see rooftop solar as a loss of good customers."
+      },
+      {
+       "b": "Import dependence",
+       "t": "India makes many modules and few wafers and little polysilicon. Battery cells also come mostly from abroad."
+      },
+      {
+       "b": "Land and wildlife",
+       "t": "Large parks can take common grazing land and disturb birds of dry grassland."
+      },
+      {
+       "b": "Uneven progress",
+       "t": "Offshore wind and small hydropower remain small, and wind grew by only 5.26 GW."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Plan lines first",
+       "t": "Declare zones for sun and wind and build the line two years before the plants, as the corridor scheme intends."
+      },
+      {
+       "b": "Storage in every tender",
+       "t": "Ask for solar power with at least two to four hours of storage, so that evening supply is part of the contract."
+      },
+      {
+       "b": "Pumped storage",
+       "t": "Use old mines and existing reservoirs for pumped hydropower, which lasts for decades."
+      },
+      {
+       "b": "Price by the hour",
+       "t": "Lower tariffs at noon would move pumps, water heating, cold stores and charging of vehicles to the sunny hours."
+      },
+      {
+       "b": "Fair rule for lost power",
+       "t": "Pay a part of the price when the grid orders a stop, and publish the loss every week."
+      },
+      {
+       "b": "Repair distribution",
+       "t": "Settle dues, instal smart meters and link central help to lower losses."
+      },
+      {
+       "b": "Recycle and refine",
+       "t": "Build plants for wafers, polysilicon and battery recycling, and buy minerals together with friendly countries."
+      },
+      {
+       "b": "Share the benefit",
+       "t": "Give villages near parks a lease income that rises with time, and bury or mark lines in bird areas."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nepal-followup",
+   "title": "India and Nepal check the list: a month after the visit of Balendra Shah",
+   "gs": [
+    "GS2"
+   ],
+   "subject": "International relations",
+   "date": "2026-12-24",
+   "summary": "On 24 December 2026 the two Prime Ministers reviewed by telephone what has been done since the November visit. The projects are clear. The old questions of the border and of the treaty of 1950 still wait for a method.",
+   "syllabus": "India and its neighbourhood relations; bilateral agreements and their effect on Indian interests",
+   "facts": [
+    "Prime Minister Balendra Shah was in India on 22 and 23 November 2026, his first bilateral journey abroad in office.",
+    "India promised about ₹15,000 crore: ₹3,500 crore as grants and ₹11,500 crore as a line of credit in rupees, mainly for energy.",
+    "The foundation of the 669 MW Lower Arun hydropower project was laid, and eight agreements were signed.",
+    "The joint document says that the treaty of 1950 and other agreements may be reviewed by mutual consent.",
+    "Foreign Secretary Vikram Misri said that no mechanism had yet been fixed, and he placed the report of the Eminent Persons Group in the past.",
+    "On 24 December Narendra Modi and Balendra Shah spoke about progress in carrying out the decisions.",
+    "According to reports, India also offered help for the local elections expected in Nepal in April 2027 and for repair after the floods of August."
+   ],
+   "thesis": "Work that can be finished should come first. Power lines, railways, check posts and houses after the flood change daily life. When people see results, difficult talks become easier.",
+   "antithesis": "Silence does not remove a dispute. Kalapani, Lipulekh and Limpiyadhura, the treaty of 1950 and Gorkha recruitment touch the honour of Nepal. If they are only postponed, the next election there may be fought against India.",
+   "synthesis": "Projects and principles can move on two tracks. A public calendar should cover the projects. A quiet group with a fixed date should prepare the review of the treaty and the border. Neither track should be held back until the other is complete.",
+   "cross": [
+    {
+     "lens": "Geography",
+     "view": "The rivers of Nepal supply a large part of the dry season flow of the Ganga, so water and floods bind both countries."
+    },
+    {
+     "lens": "Economy",
+     "view": "India is the largest partner of Nepal in trade and gives it the way to the sea."
+    },
+    {
+     "lens": "Strategy",
+     "view": "China builds roads and offers loans. Nepal wants room between two large neighbours."
+    },
+    {
+     "lens": "Society",
+     "view": "An open border, marriages and work on both sides create a relation that no treaty could invent."
+    }
+   ],
+   "bank": [
+    "gujral",
+    "indus-treaty",
+    "diaspora"
+   ],
+   "prelims": [
+    "The Treaty of Peace and Friendship between India and Nepal was signed on 31 July 1950.",
+    "The Mahakali Treaty of 1996 provides for the Pancheshwar multipurpose project on the river called Sharda in India.",
+    "Lipulekh is a Himalayan pass near the meeting point of India, Nepal and China.",
+    "Five Indian States border Nepal: Uttarakhand, Uttar Pradesh, Bihar, West Bengal and Sikkim."
+   ],
+   "q": {
+    "text": "\"Delivery of projects can prepare a settlement of disputes with Nepal, but it cannot replace one.\" Comment.",
+    "marks": 10,
+    "intro": "Begin with the call of 24 December and the visit of November.",
+    "body": [
+     "What was agreed",
+     "Why quick delivery matters",
+     "Disputes left open and why they return",
+     "Views of observers in both countries",
+     "Two tracks with dates"
+    ],
+    "close": "Close on trust as something that needs both results and respect."
+   },
+   "sources": [
+    {
+     "t": "PIB: conversation with the Prime Minister of Nepal",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354665"
+    },
+    {
+     "t": "The Kathmandu Post: seven takeaways, 24 November 2026",
+     "u": "https://kathmandupost.com/national/2026/11/24/seven-takeaways-from-prime-minister-balendra-shah-s-india-visit"
+    },
+    {
+     "t": "The Wire: Kamal Dev Bhattarai on political limits",
+     "u": "https://m.thewire.in/article/south-asia/the-political-limits-of-balen-shahs-india-visit"
+    },
+    {
+     "t": "Peoples' Review: what Indian analysts say, 24 November 2026",
+     "u": "https://peoplesreview.com.np/2026/11/24/what-indian-media-analysts-say-about-balens-visit/"
+    },
+    {
+     "t": "OnlineKhabar on the review of the 1950 treaty",
+     "u": "https://english.onlinekhabar.com/nepal-india-review-1950-treaty.html"
+    },
+    {
+     "t": "The Kathmandu Post: the telephone conversation",
+     "u": "https://kathmandupost.com/national/2026/12/24/shah-modi-discuss-nepal-india-ties-in-telephone-conversation"
+    }
+   ],
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Follow-up at the top",
+       "t": "A call within a month tells both bureaucracies that the list will be checked. Many earlier promises died between ministries."
+      },
+      {
+       "b": "Fresh energy",
+       "t": "Former ambassador Ranjit Rae, quoted in Peoples' Review on 24 November 2026, said that the visit brought new diplomatic energy into the relationship."
+      },
+      {
+       "b": "Power as a bridge",
+       "t": "Lower Arun and new lines bind sellers in Nepal with buyers in India. Trade in electricity is the strongest common interest."
+      },
+      {
+       "b": "Help after the flood",
+       "t": "Grants for rebuilding are seen by ordinary families and create goodwill that a summit cannot."
+      },
+      {
+       "b": "Young leadership",
+       "t": "A Prime Minister without old party debts can judge the relation by results."
+      },
+      {
+       "b": "Links for pilgrims and traders",
+       "t": "The Ayodhya to Janakpur train, check posts and bridges serve people of the plains on both sides."
+      },
+      {
+       "b": "Respect for democracy",
+       "t": "Support for local elections, given at Nepal's wish, strengthens the third tier there."
+      },
+      {
+       "b": "Answer to competition",
+       "t": "India does not need to shout against China if its own projects are finished in time."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Disputes left aside",
+       "t": "Biken K. Dawadi wrote in The Kathmandu Post on 24 November 2026 that there was no new commitment on the boundary, the Eminent Persons report or Pancheshwar."
+      },
+      {
+       "b": "Political limits",
+       "t": "Kamal Dev Bhattarai argued in The Wire in November 2026 that both sides had put the disputed matters aside in favour of economic cooperation."
+      },
+      {
+       "b": "Review without a method",
+       "t": "The treaty may be reviewed by mutual consent, but nobody has said who will do it and by when."
+      },
+      {
+       "b": "Mostly a loan",
+       "t": "More than three quarters of the package is credit that Nepal must repay."
+      },
+      {
+       "b": "Memory of delay",
+       "t": "Pancheshwar was agreed in 1996 and has not been built. This memory weakens every new announcement."
+      },
+      {
+       "b": "Air routes",
+       "t": "Nepal wants more entry points for flights to its new airports. Only a part was agreed."
+      },
+      {
+       "b": "Gorkha service",
+       "t": "Nepal has not allowed recruitment since the Agnipath scheme of 2022, and a bond of two centuries grows weaker."
+      },
+      {
+       "b": "Domestic politics",
+       "t": "Parties in Kathmandu can call silence a surrender, and parties in India can answer in the same tone."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "A public tracker",
+       "t": "Publish every project with cost, date and responsible office, and review it every three months."
+      },
+      {
+       "b": "A treaty group",
+       "t": "Name three experts from each side and ask them for a draft on the 1950 treaty within a year."
+      },
+      {
+       "b": "Receive the report",
+       "t": "India can accept the report of the Eminent Persons Group without accepting its contents."
+      },
+      {
+       "b": "Maps and calm",
+       "t": "Finish the boundary pillars where both agree and discuss Kalapani and Susta with old surveys, away from cameras."
+      },
+      {
+       "b": "River warning",
+       "t": "Share rainfall and river data in real time before the next monsoon and repair embankments jointly."
+      },
+      {
+       "b": "Buy more power",
+       "t": "Permit long contracts and sales through India to Bangladesh as a normal practice."
+      },
+      {
+       "b": "Gorkha dialogue",
+       "t": "Offer terms on tenure and pension that Nepal can defend before its people."
+      },
+      {
+       "b": "Listen to the plains and the hills",
+       "t": "Give universities, border towns and women's groups their own meetings, so that the relation does not depend on two leaders."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "bank": [
+  {
+   "id": "cerc-asbestos",
+   "type": "case",
+   "title": "Consumer Education and Research Centre v. Union of India",
+   "meta": "Supreme Court, 3 judges, 27 January 1995",
+   "topics": [
+    "b13",
+    "b15",
+    "d08"
+   ],
+   "gist": "Workers in the asbestos industry asked for protection from lung disease. The Court held that the right to health and medical aid, in service and after it, is part of Article 21. Health records must be kept for 40 years from the start of work or 15 years after it ends, whichever is later.",
+   "use": "Health of workers, mine safety, corporate duty, Article 21 with Articles 39(e), 41, 43 and 48A.",
+   "line": "A wage is no payment for a damaged lung.",
+   "src": "(1995) 3 SCC 42",
+   "link": {
+    "t": "Global Health and Human Rights Database: summary",
+    "u": "https://www.globalhealthrights.org/consumer-education-research-centre-others-v-union-of-india-others/"
+   },
+   "checked": "2026-12-27",
+   "gs": [
+    "GS2",
+    "GS4"
+   ]
+  },
+  {
+   "id": "npp-2000",
+   "type": "report",
+   "title": "National Population Policy",
+   "meta": "Union government, February 2000",
+   "topics": [
+    "a08"
+   ],
+   "gist": "Set three goals: at once, better contraception and health services; by 2010, a total fertility rate at replacement level; by 2045, a stable population. It relied on informed choice and rejected coercion. The rate reached 2.0 only around 2019-21, about ten years later than planned.",
+   "use": "Population policy, women and health, ageing, delimitation debate.",
+   "line": "A population becomes stable by choice sooner than by force.",
+   "src": "Ministry of Health and Family Welfare, 2000",
+   "link": {
+    "t": "Text of the policy",
+    "u": "https://www.nhsrcindia.org/sites/default/files/2021-07/7%20National%20Population%20Policy%202000.pdf"
+   },
+   "checked": "2026-12-27",
+   "gs": [
+    "GS1"
+   ]
+  },
+  {
+   "id": "naoroji-drain",
+   "type": "thinker",
+   "title": "Dadabhai Naoroji and the drain of wealth",
+   "meta": "Poverty and Un-British Rule in India, 1901",
+   "topics": [
+    "a02",
+    "a03"
+   ],
+   "gist": "He began the argument before the East India Association in London in 1867 and gave it full form in his book of 1901. Part of the revenue of India went to Britain every year without any return in goods or money. The idea joined economic facts with the demand for self-government.",
+   "use": "Economic critique of colonial rule, early nationalism, methods of the Moderates.",
+   "line": "He fought an empire with its own account books.",
+   "src": "Dadabhai Naoroji, 1901",
+   "link": {
+    "t": "Cambridge University Press: conceptualising the drain theory",
+    "u": "https://www.cambridge.org/core/books/uncivil-liberalism/conceptualizing-the-drain-theory/BBB49A4B5C2D2BE72EA99F931DDB6827"
+   },
+   "checked": "2026-12-27",
+   "gs": [
+    "GS1"
+   ]
+  },
+  {
+   "id": "bandyopadhyay-land",
+   "type": "committee",
+   "title": "Bihar Land Reforms Commission (D. Bandyopadhyay)",
+   "meta": "Appointed 2006, report April 2008",
+   "topics": [
+    "c07"
+   ],
+   "gist": "Asked for one ceiling of 15 acres for a family, recovery of surplus land hidden in the names of others, trusts and temples, land for landless and homeless families, and a law that gives sharecroppers secure and heritable rights. The State government did not carry out its main proposals.",
+   "use": "Land reform, tenancy, politics of implementation. Compare with Operation Barga.",
+   "line": "A report on land is judged by the plots it moves.",
+   "src": "Government of Bihar, 2008",
+   "link": {
+    "t": "Mainstream Weekly on the report",
+    "u": "https://mainstreamweekly.net/article1547.html"
+   },
+   "checked": "2026-12-27",
+   "gs": [
+    "GS3"
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Firedamp, the gas that causes many explosions in coal mines, consists mainly of",
+   "options": [
+    "carbon monoxide",
+    "hydrogen sulphide",
+    "methane",
+    "nitrogen dioxide"
+   ],
+   "answer": 2,
+   "why": "Firedamp is mainly methane, which is stored in the coal seam and escapes during digging. It explodes when its share in the air lies roughly between 5 and 15 per cent, so ventilation and gas sensors decide over life.",
+   "ref": "i-mine-inspectors"
+  },
+  {
+   "q": "The poverty line that the World Bank uses for lower middle income countries since June 2025 is",
+   "options": [
+    "$4.20 a day",
+    "$1.90 a day",
+    "$2.15 a day",
+    "$8.30 a day"
+   ],
+   "answer": 0,
+   "why": "The three lines, in purchasing power of 2021, are $3.00 for extreme poverty, $4.20 for lower middle income and $8.30 for upper middle income countries. The older figures of $1.90 and $2.15 are no longer used.",
+   "ref": "i-poverty-50-crore"
+  },
+  {
+   "q": "The Treaty of Peace and Friendship between India and Nepal, whose review was agreed in November 2026, was signed in",
+   "options": [
+    "1947",
+    "1962",
+    "1996",
+    "1950"
+   ],
+   "answer": 3,
+   "why": "It was signed on 31 July 1950 in Kathmandu. The year 1996 belongs to the Mahakali Treaty, which provides for the Pancheshwar project. Both governments have agreed that the older treaty may be reviewed by mutual consent.",
+   "ref": "i-nepal-followup"
+  }
+ ],
+ "prelims": [
+  {
+   "id": "drain-theory",
+   "subject": "History",
+   "format": "Statements with code",
+   "q": "Which of the following statements about the theory of the drain of wealth is/are correct?",
+   "ask": "Select the answer using the code given below:",
+   "statements": [
+    "Dadabhai Naoroji explained it before the East India Association in London in the nineteenth century.",
+    "Its first supporters used it to demand immediate and complete independence.",
+    "Salaries, pensions and interest paid in Britain out of Indian revenue were counted as part of it."
+   ],
+   "options": [
+    "1 only",
+    "1 and 3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": 1,
+   "why": "Statements 1 and 3 are correct. Dadabhai Naoroji first placed the argument before the East India Association in London in 1867, and his book Poverty and Un-British Rule in India appeared in 1901. Statement 3 is right as well. The drain included pensions and salaries paid in England, interest on debt and the so-called home charges, for which India received no goods or money in return. Romesh Chunder Dutt treated the same subject in his Economic History of India. Statement 2 is wrong. The early nationalists did not ask for an immediate end of British rule on the basis of this theory. Naoroji called the system un-British, because he believed that British principles of justice, if honestly applied, would end it. The demand for complete independence was accepted by the Congress only at Lahore in 1929. For the examination remember the link: economic criticism came first, political conclusions followed. The theory gave the later movement for swadeshi a strong argument in figures.",
+   "sources": [
+    {
+     "t": "Cambridge: conceptualising the drain theory",
+     "u": "https://www.cambridge.org/core/books/uncivil-liberalism/conceptualizing-the-drain-theory/BBB49A4B5C2D2BE72EA99F931DDB6827"
+    },
+    {
+     "t": "Dadabhai Naoroji",
+     "u": "https://en.wikipedia.org/wiki/Dadabhai_Naoroji"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "id": "admin-relations-match",
+   "subject": "Polity",
+   "format": "Match the lists",
+   "q": "Match List I with List II and select the answer using the code given below the Lists:",
+   "lists": {
+    "ha": "List I (Article)",
+    "hb": "List II (Subject)",
+    "a": [
+     "Article 256",
+     "Article 258",
+     "Article 263",
+     "Article 280"
+    ],
+    "b": [
+     "Entrustment of Union functions to a State",
+     "Finance Commission",
+     "Duty of States to comply with laws of Parliament",
+     "Inter-State Council"
+    ]
+   },
+   "options": [
+    "A-3, B-1, C-4, D-2",
+    "A-1, B-3, C-2, D-4",
+    "A-3, B-4, C-1, D-2",
+    "A-2, B-1, C-4, D-3"
+   ],
+   "answer": 0,
+   "why": "The correct match is A-3, B-1, C-4, D-2. Article 256 obliges every State to use its executive power so that the laws made by Parliament are obeyed, and the Union may give directions for this purpose. Article 258 allows the President, with the consent of the State government, to entrust functions of the Union to that State or its officers. Article 263 provides for an Inter-State Council, which was set up by an order of the President in 1990 after the advice of the Sarkaria Commission. Article 280 requires a Finance Commission every fifth year or earlier. A related provision, Article 258A, was added in 1956 and allows a State to entrust its functions to the Union. If a State disobeys valid directions, Article 365 says that the President may hold that its government cannot be carried on according to the Constitution. The topic is current: the sixth conference of Chief Secretaries met in December 2026, while the Inter-State Council last met in July 2016.",
+   "sources": [
+    {
+     "t": "Inter-State Council Secretariat",
+     "u": "https://interstatecouncil.gov.in/"
+    },
+    {
+     "t": "Constitution of India, Legislative Department",
+     "u": "https://legislative.gov.in/constitution-of-india/"
+    }
+   ],
+   "issue": "chief-secretaries-2026"
+  },
+  {
+   "id": "re-not-correct",
+   "subject": "Economy",
+   "format": "Not correct",
+   "q": "With reference to renewable energy in India, which of the following statements is/are not correct?",
+   "ask": "Select the answer using the code given below:",
+   "statements": [
+    "Large hydropower projects are counted as renewable energy.",
+    "More than half of the electricity generated in India in a year now comes from non-fossil sources.",
+    "PM-KUSUM supports solar power for irrigation pumps that are already connected to the grid."
+   ],
+   "options": [
+    "1 and 2 only",
+    "3 only",
+    "2 only",
+    "1, 2 and 3"
+   ],
+   "answer": 2,
+   "why": "Only statement 2 is not correct. Installed capacity is the power that plants could give under full conditions, while generation is the energy that they really give over time. On 30 November 2026 sources other than fossil fuel had 55.94 per cent of capacity, namely 318.48 GW out of 569.35 GW. Their share of electricity produced was much smaller, because the sun does not shine at night and the wind varies. Coal still supplied most of the units. Statement 1 is correct: large hydropower has been counted as renewable energy since a decision of 2019, and the figure of 309.70 GW includes it. Statement 3 is correct too. PM-KUSUM has three components: solar plants on farm land, separate solar pumps, and solar power for pumps that are already joined to the grid. Do not confuse it with PM Surya Ghar, which supports panels on the roofs of homes. Always read carefully whether a statement speaks of capacity or of generation, a favourite trap.",
+   "sources": [
+    {
+     "t": "PIB: MNRE year-end review 2026",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355165"
+    }
+   ],
+   "issue": "renewables-2026"
+  },
+  {
+   "id": "poverty-measures",
+   "subject": "Economy",
+   "format": "Table",
+   "q": "Consider the following details about measures of poverty in India:",
+   "ask": "In how many of the above rows are the given details correctly matched?",
+   "table": {
+    "head": [
+     "Sl. No.",
+     "Measure",
+     "Prepared by",
+     "What it measures"
+    ],
+    "rows": [
+     [
+      "1.",
+      "Poverty ratio of 21.9% for 2011-12",
+      "Method of the Tendulkar group",
+      "Consumption"
+     ],
+     [
+      "2.",
+      "Poverty ratio of 29.5% for 2011-12",
+      "Rangarajan group",
+      "Consumption"
+     ],
+     [
+      "3.",
+      "National Multidimensional Poverty Index",
+      "Reserve Bank of India",
+      "Household spending"
+     ]
+    ]
+   },
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": 1,
+   "why": "Two rows are correct. The Tendulkar group reported in 2009 and measured consumption, and its method gave 21.9 per cent for 2011-12. The first row is therefore right. The Rangarajan group reported in 2014, also measured consumption, and arrived at 29.5 per cent for the same year, so the second row is right too. The third row is wrong. The national Multidimensional Poverty Index is prepared by NITI Aayog and not by the Reserve Bank. It does not measure spending. It looks at health, education and standard of living through twelve indicators, among them nutrition, years of schooling, cooking fuel, sanitation, housing and bank accounts. Its discussion paper of January 2024 estimated 11.28 per cent for 2022-23. The subject returned to the news in December 2026, when ministries marked the estimate of the World Bank that nearly fifty crore Indians had crossed its line of 4.20 dollars a day between 2011 and 2023. Remember who measures what, and by which method.",
+   "sources": [
+    {
+     "t": "NITI Aayog occasional paper on poverty",
+     "u": "https://niti.gov.in/sites/default/files/2018-12/OccasionalPaper_No2_Poverty.pdf"
+    },
+    {
+     "t": "PIB on multidimensional poverty",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1996271"
+    }
+   ],
+   "issue": "poverty-50-crore"
+  },
+  {
+   "id": "nepal-river-id",
+   "subject": "Geography",
+   "format": "Identify",
+   "q": "Identify the river from the following hints: It forms a long part of the western border between India and Nepal. In India its lower course is called the Sharda. The treaty of 1996 between the two countries is named after it, and the Pancheshwar project is planned on it.",
+   "options": [
+    "Gandak",
+    "Mahakali",
+    "Kosi",
+    "Mechi"
+   ],
+   "answer": 1,
+   "why": "The river is the Mahakali, known in India as the Kali in the hills and as the Sharda in the plains. It rises in the high Himalaya near Kalapani, follows the border between Uttarakhand and the far west of Nepal, and finally joins the Ghaghara, a tributary of the Ganga. The treaty of 1996 covers the Sarada and Tanakpur barrages and the planned Pancheshwar dam, which has not been built. The source of the river is also at the heart of the dispute about Kalapani and Limpiyadhura, because the Treaty of Sugauli of 1816 took the Kali as the boundary. The Mechi is wrong: it marks part of the eastern border of Nepal. The Kosi crosses into Bihar and is known for changing its course, and an agreement of 1954 deals with its barrage. The Gandak, called Narayani in Nepal, was the subject of an agreement of 1959. In December 2026 the Prime Ministers reviewed the results of the November visit, in which Pancheshwar saw no new step.",
+   "sources": [
+    {
+     "t": "Mahakali Treaty",
+     "u": "https://en.wikipedia.org/wiki/Mahakali_Treaty"
+    },
+    {
+     "t": "The Kathmandu Post, 24 November 2026",
+     "u": "https://kathmandupost.com/national/2026/11/24/seven-takeaways-from-prime-minister-balendra-shah-s-india-visit"
+    }
+   ],
+   "issue": "nepal-followup"
+  },
+  {
+   "id": "gas-alarm",
+   "subject": "Public administration",
+   "format": "Administrative situation",
+   "q": "X and Y are officers of a public company at a deep mine. At the start of a shift a worker reports that the main fan has stopped. X says, \"Let the shift go down. The contractor will lose money, and the fan may start again soon.\" Y says, \"Nobody goes down, those below come up, and we record the time and inform the regulator.\" Which one of the following statements is correct?",
+   "options": [
+    "X is right, because production targets are also a public duty.",
+    "Both are right, since the decision belongs to the contractor.",
+    "Y is right only if an accident has happened before in the same mine.",
+    "Y is right, because a danger to life must stop the work at once."
+   ],
+   "answer": 3,
+   "why": "Option (d) is correct. Ventilation removes methane and brings fresh air. When the main fan stops, gas can collect within a short time, and one spark is enough for an explosion. Y takes the three steps that a responsible officer owes: nobody enters, those inside leave, and the event is written down and reported. This follows the precautionary idea that serious harm must be prevented before full proof exists. X treats a possible loss of money as equal to a possible loss of lives. Option (b) fails because the owner of a mine cannot hand over its duty of safety to a contractor. Option (c) fails because prevention would then always come one accident too late. The example is close to the news. In December 2026 a complaint before the National Human Rights Commission alleged that work at Chinakuri had continued for about seven hours after a failure of ventilation. This is an allegation and not a finding, and the inquiry committee has still to report.",
+   "sources": [
+    {
+     "t": "PIB: notice of the National Human Rights Commission",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354225"
+    }
+   ],
+   "issue": "mine-inspectors"
+  }
+ ],
+ "mains": [
+  {
+   "id": "mine-safety-15",
+   "paper": "GS3",
+   "topic": "Industrial disasters and regulation",
+   "marks": 15,
+   "words": 250,
+   "q": "(a) Why do serious accidents continue in Indian coal mines? (b) What should be done to build a culture of safety?",
+   "case": null,
+   "parts": [
+    {
+     "h": "(a) Why accidents continue",
+     "points": [
+      {
+       "b": "Difficult geology",
+       "t": "Easy coal has been taken. Deep seams, as at Chinakuri, hold more methane and put more pressure on the rock."
+      },
+      {
+       "b": "Failure of ventilation",
+       "t": "Without a steady flow of air, gas reaches the explosive range of about 5 to 15 per cent."
+      },
+      {
+       "b": "Unknown old workings",
+       "t": "At Chasnala in 1975 water from an old working drowned 375 men, because the barrier was not safe."
+      },
+      {
+       "b": "Production first",
+       "t": "Contracts reward tonnes. A stopped shift appears as a loss, while a risk that was taken appears nowhere."
+      },
+      {
+       "b": "Outsourcing",
+       "t": "Owner, operator and labour contractor share the work and blur the duty."
+      },
+      {
+       "b": "Weak inspection",
+       "t": "In March 2026 a report counted 69 vacancies among 277 senior posts of the safety directorate."
+      },
+      {
+       "b": "Weak voice of workers",
+       "t": "A contract worker who reports danger may lose the next day's work."
+      },
+      {
+       "b": "Slow justice",
+       "t": "In the Chasnala case two officials were convicted 37 years after the disaster, which deters nobody."
+      },
+      {
+       "b": "Illegal mining",
+       "t": "Rat-hole pits in Meghalaya have no plan, fan or map and stand outside every safety rule."
+      }
+     ]
+    },
+    {
+     "h": "(b) Towards a culture of safety",
+     "points": [
+      {
+       "b": "Risk plan for each mine",
+       "t": "Update a written plan for gas, fire, water and roof every year and show it to the workers."
+      },
+      {
+       "b": "Automatic stop",
+       "t": "Link gas sensors and fans to the power supply so that machines stop without an order."
+      },
+      {
+       "b": "Strong regulator",
+       "t": "Fill all posts by a public date and choose mines for surprise visits by their risk."
+      },
+      {
+       "b": "Owner always liable",
+       "t": "The lease holder should answer for safety even when an operator digs the coal."
+      },
+      {
+       "b": "Right to refuse",
+       "t": "Protect the wage and job of every worker who leaves a dangerous place."
+      },
+      {
+       "b": "Safety representatives",
+       "t": "Elected workers should see all readings and sign the inspection report."
+      },
+      {
+       "b": "Rescue nearby",
+       "t": "Keep trained teams, breathing sets and pumps within one hour of every deep mine."
+      },
+      {
+       "b": "Health for life",
+       "t": "Follow the asbestos judgment of 1995: medical checks, long records and insurance, also after retirement."
+      },
+      {
+       "b": "Learning in public",
+       "t": "Publish inquiry reports and report every near miss, as civil aviation does."
+      }
+     ]
+    }
+   ],
+   "approach": [
+    "Divide causes into nature, organisation and regulation.",
+    "Answer each cause with a measure and use recent Indian facts."
+   ],
+   "intro": "On 13 December 2026 an explosion of methane at Chinakuri in West Bengal killed 42 miners by the count of the company. The date stands close to 27 December, the day of the Chasnala disaster of 1975. Two disasters half a century apart raise the same questions.",
+   "close": "A miner takes a risk for the electricity of others. The least that society owes is that the risk be known, measured and reduced. Safety is not a cost of coal but a condition for being allowed to dig it.",
+   "sources": [
+    {
+     "t": "PIB: High-Level Committee of inquiry",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351340"
+    },
+    {
+     "t": "PIB: safety expenditure",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353494"
+    },
+    {
+     "t": "Chasnala mining disaster",
+     "u": "https://en.wikipedia.org/wiki/Chasnala_mining_disaster"
+    },
+    {
+     "t": "Global Health and Human Rights Database: summary",
+     "u": "https://www.globalhealthrights.org/consumer-education-research-centre-others-v-union-of-india-others/"
+    }
+   ],
+   "issue": "mine-inspectors"
+  },
+  {
+   "id": "population-policy-10",
+   "paper": "GS1",
+   "topic": "Population and associated issues",
+   "marks": 10,
+   "words": 150,
+   "q": "(a) How far has India achieved the aims of the National Population Policy, 2000? (b) What new questions does a falling birth rate raise?",
+   "case": null,
+   "parts": [
+    {
+     "h": "(a) Aims and results",
+     "points": [
+      {
+       "b": "Aim by 2010",
+       "t": "The policy wanted a total fertility rate of 2.1, the level at which a population replaces itself."
+      },
+      {
+       "b": "Late success",
+       "t": "NFHS-5 found a rate of 2.0 for 2019-21, about ten years after the planned date."
+      },
+      {
+       "b": "Voluntary path",
+       "t": "The policy rejected force after the experience of the Emergency and trusted informed choice."
+      },
+      {
+       "b": "Health improved",
+       "t": "More births in hospitals and wider vaccination reduced the deaths of mothers and infants."
+      },
+      {
+       "b": "Unequal map",
+       "t": "Bihar and Uttar Pradesh had rates above 2.1 in NFHS-5, while the southern States were well below it."
+      },
+      {
+       "b": "Burden on women",
+       "t": "Sterilisation of women remains the main method, and men take part very little."
+      },
+      {
+       "b": "Aim by 2045",
+       "t": "A stable population is still to come, because a young age structure keeps numbers growing for decades."
+      }
+     ]
+    },
+    {
+     "h": "(b) New questions",
+     "points": [
+      {
+       "b": "Ageing",
+       "t": "The share of people above sixty is rising, and few of them have a pension."
+      },
+      {
+       "b": "Short dividend",
+       "t": "The years with many workers and few dependants will pass, so skills and jobs cannot wait."
+      },
+      {
+       "b": "Care work",
+       "t": "Smaller families leave daughters and wives with the care of the old. Public services are needed."
+      },
+      {
+       "b": "Seats in Parliament",
+       "t": "States that lowered births early fear a loss of weight when seats follow population."
+      },
+      {
+       "b": "Migration",
+       "t": "Workers move from young northern to ageing southern States and need housing, ration and votes there."
+      },
+      {
+       "b": "Schools and clinics",
+       "t": "Some areas have too many primary schools and too few services for the elderly."
+      },
+      {
+       "b": "Wrong answers",
+       "t": "Rewards for more children, as some leaders suggest, have had little success in Japan and Europe."
+      }
+     ]
+    }
+   ],
+   "approach": [
+    "Give the three goals of the policy with their dates.",
+    "Turn to ageing, care, federal balance and migration in the second part."
+   ],
+   "intro": "The National Population Policy of February 2000 set three goals: better services at once, replacement fertility by 2010 and a stable population by 2045.",
+   "close": "India has moved from the fear of too many children to the question of how to live well with fewer. Choice, health and equality of women brought the change, and they remain the best guide for the next stage.",
+   "sources": [
+    {
+     "t": "National Population Policy 2000",
+     "u": "https://www.nhsrcindia.org/sites/default/files/2021-07/7%20National%20Population%20Policy%202000.pdf"
+    },
+    {
+     "t": "PIB on NFHS-5",
+     "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=1774533"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "id": "duty-warning-10",
+   "paper": "GS4",
+   "topic": "Courage of conviction and accountability",
+   "marks": 10,
+   "words": 150,
+   "q": "\"The person who gives the warning is often treated as the problem.\" (a) Why do organisations silence warnings? (b) What should a public servant and an institution do about it?",
+   "case": null,
+   "parts": [
+    {
+     "h": "(a) Why warnings are silenced",
+     "points": [
+      {
+       "b": "Targets",
+       "t": "When only output is praised, a warning looks like an obstacle."
+      },
+      {
+       "b": "Loyalty misunderstood",
+       "t": "People confuse loyalty to a superior with loyalty to the purpose of the office."
+      },
+      {
+       "b": "Diffusion of responsibility",
+       "t": "Everybody hopes that somebody else has already reported the danger."
+      },
+      {
+       "b": "Obedience",
+       "t": "Milgram's experiments of the 1960s showed how readily people follow authority against their own conscience."
+      },
+      {
+       "b": "Cognitive dissonance",
+       "t": "Leaders who have praised a project find reasons to doubt the person and not the project."
+      },
+      {
+       "b": "Fear",
+       "t": "Transfer, a bad report or loss of contract work punish the honest voice."
+      },
+      {
+       "b": "Good luck",
+       "t": "A risk that was taken yesterday without harm seems safe today, until it is not."
+      }
+     ]
+    },
+    {
+     "h": "(b) What should be done",
+     "points": [
+      {
+       "b": "Record it",
+       "t": "The public servant should write down facts, time and danger, and avoid personal attack."
+      },
+      {
+       "b": "Use the right channel",
+       "t": "First the superior, then the regulator or vigilance office, and only as a last step the public."
+      },
+      {
+       "b": "Act within one's power",
+       "t": "Whoever can stop the danger must stop it and explain afterwards."
+      },
+      {
+       "b": "Prepare for the cost",
+       "t": "Kant's idea of duty means doing right also when it brings no reward."
+      },
+      {
+       "b": "Protect the voice",
+       "t": "Institutions need a confidential channel and a rule against revenge, in the spirit of the Whistle Blowers Protection Act, 2014, which has not been brought into force."
+      },
+      {
+       "b": "Reward the warning",
+       "t": "A leader should thank a person for a false alarm made in good faith."
+      },
+      {
+       "b": "Learn openly",
+       "t": "A review without blame, as in aviation, finds causes that a search for culprits hides."
+      }
+     ]
+    }
+   ],
+   "approach": [
+    "Explain the psychology with one or two studies.",
+    "Separate the duty of the person from the duty of the institution."
+   ],
+   "intro": "After many disasters it turns out that somebody had noticed the danger and had said so. The information existed. What was missing was a person in authority who wished to hear it.",
+   "close": "Integrity is not only the refusal of a bribe. It is also the sentence, spoken in time, that nobody wants to hear. An institution shows its character by what happens to the first person who speaks.",
+   "sources": [
+    {
+     "t": "Milgram experiment",
+     "u": "https://en.wikipedia.org/wiki/Milgram_experiment"
+    },
+    {
+     "t": "Whistle Blowers Protection Act, 2014",
+     "u": "https://en.wikipedia.org/wiki/Whistle_Blowers_Protection_Act,_2014"
+    }
+   ],
+   "issue": "mine-inspectors"
+  }
+ ],
+ "live": {
+  "case": {
+   "id": "live-cerc-asbestos",
+   "title": "Consumer Education and Research Centre v. Union of India",
+   "meta": "Supreme Court of India, Chief Justice A.M. Ahmadi, Justices M.M. Punchhi and K. Ramaswamy, 27 January 1995. (1995) 3 SCC 42.",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "issue": "mine-inspectors",
+   "why": "Forty-two miners died at Chinakuri in December 2026, and the National Human Rights Commission has asked whether their rights were violated. This judgment explains why safety at work belongs to the right to life.",
+   "background": "A petition in the public interest under Article 32 described workers in asbestos mines and factories who fell ill with lung disease many years after they had breathed the dust. Medical checks were rare, records were lost, and many had left the job before the illness appeared.",
+   "pointsTitle": "What the Court held",
+   "points": [
+    "The right to health and medical aid of a worker, in service and after retirement, is part of Article 21.",
+    "It is to be read with Articles 39(e), 41, 43 and 48A of the Directive Principles.",
+    "Industries must keep the health record of every worker for 40 years from the beginning of work or 15 years after it ends, whichever is later.",
+    "Workers outside the existing insurance laws must be given health insurance cover.",
+    "The rules of the International Labour Organisation on the safe use of asbestos were made binding on the industries.",
+    "A private employer, too, can be ordered to protect and to compensate the worker."
+   ],
+   "value": "Use it for occupational health, mine safety, silicosis, sewer deaths, corporate responsibility and the link between Fundamental Rights and Directive Principles.",
+   "limit": "The orders concerned one industry. Implementation needs inspectors and doctors, and informal workers often have no record at all.",
+   "line": "The right to life does not end at the gate of the factory.",
+   "sources": [
+    {
+     "t": "Supreme Court digital reports: the judgment",
+     "u": "https://digiscr.sci.gov.in/admin/judgement_file/judgement_pdf/1995/volume%201/Part%20I/1995_1_626_1702015092.pdf"
+    },
+    {
+     "t": "Indian Kanoon: text of the judgment",
+     "u": "https://indiankanoon.org/doc/1657323/"
+    },
+    {
+     "t": "Global Health and Human Rights Database: summary",
+     "u": "https://www.globalhealthrights.org/consumer-education-research-centre-others-v-union-of-india-others/"
+    },
+    {
+     "t": "Kalyaneshwari v. Union of India, 2011, on the same subject",
+     "u": "https://indiankanoon.org/doc/131981352/"
+    }
+   ],
+   "verified": "Date, bench, citation and holdings were compared in search extracts of the judgment and of a legal database. The period of 15 years after the end of work follows the text of the judgment, since some summaries repeat the 10 years asked for in the petition. The full file could not be opened from here.",
+   "date": "2026-12-27",
+   "kind": "case"
+  },
+  "committee": {
+   "id": "live-rangarajan",
+   "title": "Rangarajan Expert Group on the Measurement of Poverty",
+   "meta": "Appointed by the Planning Commission in June 2012, chaired by C. Rangarajan. Report submitted on 30 June 2014.",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "issue": "poverty-50-crore",
+   "why": "The World Bank says that nearly 50 crore Indians left poverty by its line between 2011 and 2023. India has not adopted a national line after 2011-12. The last expert group that proposed one is therefore worth reading again.",
+   "background": "The method of the Tendulkar group had been criticised as too low. A new group was asked to look at consumption, nutrition and other needs, and to compare the methods used abroad.",
+   "pointsTitle": "What the group proposed",
+   "points": [
+    "Separate baskets of consumption for rural and urban India, instead of the single urban basket of Tendulkar.",
+    "A line of ₹972 a month for each person in villages and ₹1,407 in towns at the prices of 2011-12.",
+    "Food needs based on energy, protein and fat: about 2,155 kilocalories a day in rural and 2,090 in urban areas.",
+    "Money also for clothing, rent, transport and education, and for other goods according to actual behaviour.",
+    "By this line 29.5% of Indians were poor in 2011-12, against 21.9% by the Tendulkar method.",
+    "Poverty had fallen from 38.2% in 2009-10, so the direction was the same under both methods."
+   ],
+   "value": "Useful for poverty lines, targeting of schemes, SDG 1, and the debate on the figures of the World Bank and the MPI.",
+   "limit": "The government never formally adopted the report. A line of consumption also says nothing about schools, water or illness, which the MPI tries to measure.",
+   "line": "A line on paper decides who is counted as poor, and so who is remembered.",
+   "sources": [
+    {
+     "t": "Executive summary of the report (Delhi University copy)",
+     "u": "https://www.bharaticollege.du.ac.in/uploads/students-corner/e-resources/economics/Measurement%20of%20Poverty%20line,%20Rangarajan%20Committee%20executive%20summary.pdf"
+    },
+    {
+     "t": "NITI Aayog occasional paper on poverty",
+     "u": "https://niti.gov.in/sites/default/files/2018-12/OccasionalPaper_No2_Poverty.pdf"
+    },
+    {
+     "t": "Lok Sabha answer on the report",
+     "u": "https://eparlib.nic.in/bitstream/123456789/670972/1/2470.pdf"
+    },
+    {
+     "t": "Business Standard, 6 July 2014",
+     "u": "https://www.business-standard.com/amp/article/economy-policy/3-of-10-in-india-are-poor-rangarajan-panel-114070600562_1.html"
+    }
+   ],
+   "verified": "The two lines, the calorie norms and the percentages were compared in the executive summary, a parliamentary answer and newspaper reports of July 2014. These were read in search extracts.",
+   "date": "2026-12-27",
+   "kind": "committee"
+  }
+ }
+}

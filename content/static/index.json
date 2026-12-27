@@ -332,7 +332,7 @@
    "Division of revenue and the Finance Commission",
    "GST and the present strains of fiscal federalism"
   ],
-  "qa": 1
+  "qa": 2
  },
  {
   "id": "polity-emergency",
@@ -470,7 +470,7 @@
   "subject": "Polity",
   "title": "The Governor",
   "summary": "Appointment, powers, discretion, Bills and reform of the Governor's office in a full chapter.",
-  "qa": 1,
+  "qa": 2,
   "concepts": [
    "The Governor: position, powers and discretion"
   ]
@@ -3554,6 +3554,28 @@
    "Indicative planning",
    "Process of plan formulation at Union and State levels",
    "Amendments of 1992 and decentralised planning"
+  ],
+  "qa": 3
+ },
+ {
+  "id": "pa-state-government-relations",
+  "opt": "public-administration",
+  "topic": "pa2l33",
+  "topics": [
+   "pa2l33",
+   "pa2l34",
+   "pa2l35",
+   "pa2l36"
+  ],
+  "gs": "Paper II",
+  "subject": "State Government and Administration",
+  "title": "State government: Union and States, Finance Commission, Governor and Chief Minister",
+  "summary": "How the Union and the States share law, administration and money, what the Finance Commission decides, and how Governor, Chief Minister and Council of Ministers really work.",
+  "concepts": [
+   "Union and States: law, administration and money",
+   "The Finance Commission and its role",
+   "The Governor in the administration of the State",
+   "The Chief Minister and the Council of Ministers"
   ],
   "qa": 3
  }

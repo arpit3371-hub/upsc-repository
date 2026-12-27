@@ -295,7 +295,7 @@
    "u": "https://gstcouncil.gov.in/"
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-27",
  "concepts": [
   {
    "h": "Division of revenue and the Finance Commission",
@@ -436,6 +436,95 @@
     {
      "b": "Comparison",
      "t": "Australia uses a permanent grants commission for equalisation among States."
+    }
+   ]
+  },
+  {
+   "q": "(a) What is new in the award of the Sixteenth Finance Commission? (b) Which problems of fiscal federalism does it leave open?",
+   "marks": 10,
+   "words": 150,
+   "intro": "The Sixteenth Finance Commission under Arvind Panagariya decides the flow of central taxes to the States from 2026 to 2031. It combines continuity in the total with change in the formula.",
+   "parts": [
+    {
+     "h": "(a) What is new",
+     "points": [
+      {
+       "b": "Same share",
+       "t": "The States keep 41 per cent of the divisible pool."
+      },
+      {
+       "b": "Reward for output",
+       "t": "Contribution to the gross domestic product enters the formula with ten per cent."
+      },
+      {
+       "b": "Income distance",
+       "t": "It remains the strongest criterion with 42.5 per cent, slightly less than before."
+      },
+      {
+       "b": "Population",
+       "t": "The Census of 2011 counts for 17.5 per cent, and demographic performance for ten."
+      },
+      {
+       "b": "End of deficit grants",
+       "t": "Grants for revenue deficits and for single sectors or States have stopped."
+      },
+      {
+       "b": "Local bodies",
+       "t": "Rural local bodies are to receive about 4.35 lakh crore rupees in five years."
+      },
+      {
+       "b": "Signal",
+       "t": "Richer States gain a little recognition, poorer ones keep most of their protection."
+      }
+     ]
+    },
+    {
+     "h": "(b) What stays open",
+     "points": [
+      {
+       "b": "Cesses and surcharges",
+       "t": "They remain outside the pool and lower the real share of the States."
+      },
+      {
+       "b": "Tied schemes",
+       "t": "Programmes under Article 282 still bind State budgets."
+      },
+      {
+       "b": "Borrowing",
+       "t": "The dispute of Kerala on Article 293 waits for a Constitution Bench."
+      },
+      {
+       "b": "Tax freedom",
+       "t": "After GST a State can set few rates of its own."
+      },
+      {
+       "b": "Two bodies, no link",
+       "t": "The GST Council and the Finance Commission do not consult each other by rule."
+      },
+      {
+       "b": "No memory",
+       "t": "The Commission is dissolved after each report and nobody follows the results."
+      },
+      {
+       "b": "State Finance Commissions",
+       "t": "Many States appoint them late and ignore their reports."
+      }
+     ]
+    }
+   ],
+   "close": "The award is a careful compromise. The larger questions lie outside its mandate: what is shared, who may borrow and how far the money reaches the village. **A fair formula divides well only what is put into the pool.**",
+   "plus": [
+    {
+     "b": "Data",
+     "t": "The share was 42 per cent under the Fourteenth and 41 per cent under the Fifteenth Commission."
+    },
+    {
+     "b": "Article",
+     "t": "Article 280 for the Union Commission, 243I and 243Y for the State Commissions."
+    },
+    {
+     "b": "Case",
+     "t": "Mohit Minerals (2022): advice of the GST Council has persuasive value."
     }
    ]
   }

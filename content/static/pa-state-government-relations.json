@@ -1,0 +1,294 @@
+{
+  "id": "pa-state-government-relations",
+  "opt": "public-administration",
+  "topic": "pa2l33",
+  "topics": [
+    "pa2l33",
+    "pa2l34",
+    "pa2l35",
+    "pa2l36"
+  ],
+  "gs": "Paper II",
+  "subject": "State Government and Administration",
+  "title": "State government: Union and States, Finance Commission, Governor and Chief Minister",
+  "summary": "How the Union and the States share law, administration and money, what the Finance Commission decides, and how Governor, Chief Minister and Council of Ministers really work.",
+  "intro": "Most of what a citizen calls government is done by a State. The teacher, the constable, the doctor of the district hospital and the engineer of the canal all belong to it. This chapter follows the ties that bind the State to the Union, and then the offices at its head.",
+  "concepts": [
+    {
+      "h": "Union and States: law, administration and money",
+      "q": "\"In India the Union decides much, but it carries out little.\" Examine the administrative and financial relations between the Union and the States in the light of this statement.",
+      "paras": [
+        "**One river, many canals.** The Constitution divides the power to make laws in three lists, but it does not create two complete administrations side by side as the United States have done. India has federal ministries and very few federal hands in the villages. A law of Parliament on food, forests or employment reaches the citizen through an officer of the State. **Paul Appleby**, who examined Indian administration in **1953**, was struck by this. He found the country formed in an **extremely federal** mould, because Delhi depended on others for carrying out almost everything it decided. For the student of administration this dependence is more important than the length of the Union List.",
+        "**Law.** Articles **245** and **246** and the **Seventh Schedule** distribute the subjects. Police, public health, agriculture, land and local government belong to the States. Education, forests, electricity and labour are shared, and on shared subjects the law of the Union prevails under Article **254**. Parliament can enter the State List in five situations: by a resolution of the Rajya Sabha, in a national emergency, at the request of two or more States, in order to carry out a treaty, and during President's rule. These doors are narrow. A wider one is money, since a scheme that pays well is accepted without any change of the lists.",
+        "**The duty to obey.** Article **256** requires every State to use its executive power so that the laws of Parliament are obeyed. Article **257** forbids it to hinder the Union. On both points the Union may give **directions**, and Article **365** threatens a State that ignores them with President's rule. On paper this is a chain of command. In practice such a direction has hardly ever been given. A government that has to command has already lost the cooperation it needs. A district officer obeys a law because the State wants it to be obeyed, and rarely because Delhi has written a letter.",
+        "**Work entrusted to others.** The Constitution therefore offers a gentler way. Under Article **258** the President may, with the consent of a State, entrust functions of the Union to that State or its officers. Under Article **258A**, added in **1956**, a State may entrust functions to the Union. Elections, the census and relief after disasters show how the same Collector works for both governments in one week. No one in the queue asks which list the subject belongs to.",
+        "**Officers in common.** Article **312** gives the two levels a common corps. The administrative, police and forest services are recruited and trained by the Union, work in the States, and can be dismissed only by the Union. **Patel** defended them with the warning that there would be no united India without an all-India service that is free to speak its mind. The arrangement brings into every State officers who know other parts of the country. It also places them between **two masters** when the governments quarrel. The proposal of **2022** to call officers to Delhi without the consent of the State was resisted for this reason.",
+        "**Agencies that cross the border.** Police is a State subject, but crime moves. The **National Investigation Agency**, set up in 2008, can take over a case without asking the State. The **Central Bureau of Investigation** needs consent, and several States have withdrawn their general consent. In **2024** the Supreme Court agreed to hear the suit of **West Bengal** on this question. Each side has a point. A State fears an instrument of the ruling party in Delhi. The Union fears that a crime with roots in the local government will never be investigated.",
+        "**Money.** The taxes that grow fastest are collected by the Union, while schools, hospitals and police are paid by the States. The Union raises somewhat more than three fifths of the revenue, and the States answer for about the same share of the spending. Four streams close the gap: the share in taxes under Article **270**, grants under Article **275**, grants for any public purpose under Article **282**, and loans. The third was meant as a small side door. Nearly all centrally sponsored schemes have come through it. A State usually has to add its own share, often forty per cent, to a programme it did not design.",
+        "**Common tax, common table.** Since **2017** goods and services are taxed by both levels under Article **246A**, and rates are recommended by the **GST Council**. The Union holds one third of the weight of the votes and the States together two thirds, and three fourths are needed. Nobody can decide alone. In **Mohit Minerals (2022)** the Supreme Court held that the recommendations have only persuasive value. The Council is therefore the best example of a federal body that works because its members must talk.",
+        "**Forums that sleep.** Article **263** provides for an **Inter-State Council**, which was set up in **1990** on the advice of the **Sarkaria Commission**. Its rules speak of three meetings a year. Up to **July 2016** it had met only **eleven** times. **Zonal Councils**, created by law in 1956, meet more often and settle practical matters such as borders, crime and power lines. In the meantime other meetings have grown. The sixth conference of **Chief Secretaries** took place in Delhi on 26 and 27 December **2026**. It is useful for execution, but officials cannot replace elected governments in a dispute about principles.",
+        "**Assessment.** **K.C. Wheare** called the system quasi-federal, **Granville Austin** cooperative, and **W.H. Morris-Jones** a matter of bargaining. The administrator can use all three words. The Union is strong in law, the States are strong in execution, and results come only when the two agree. The **Punchhi Commission** asked for broad agreement before laws are made on shared subjects. The farm laws of 2020, made without it, were withdrawn after a year. **Consultation is not a courtesy in a federation. It is the first step of implementation.**"
+      ],
+      "src": "Constitution of India, Articles 245 to 263, 268 to 293 and 312; Constituent Assembly Debates; Appleby, Public Administration in India: Report of a Survey, 1953; reports of the Sarkaria and Punchhi Commissions; judgments in S.R. Bommai, Mohit Minerals and West Bengal v. Union of India; Inter-State Council Secretariat"
+    },
+    {
+      "h": "The Finance Commission and its role",
+      "q": "\"The Finance Commission is the balancing wheel of Indian federalism.\" Discuss its role and its limits.",
+      "paras": [
+        "**Why a commission.** Somebody has to decide each time how much of the common revenue goes to the States and how it is divided among them. If the Union decided, the States would call it a favour. If the States decided, they would never agree. The Constitution therefore gives the task to a body that belongs to neither. Article **280** orders the President to appoint a **Finance Commission** every fifth year or earlier. It has a chairperson with experience in public affairs and four members, whose qualifications were laid down by an Act of **1951**. The first began its work in that year under **K.C. Neogy**.",
+        "**What it recommends.** Three questions are always put to it. What share of the divisible taxes shall go to the States, and how shall it be distributed among them? On which principles shall grants be given to States that need help? And, since the amendments of **1992**, how can a State find more money for its **panchayats and municipalities**? Other matters may be added in the interest of sound finance, such as disaster relief or debt. The report is laid before Parliament together with a memorandum that explains what the government will do.",
+        "**Advice with the weight of a decision.** In law the recommendations are advice. By an unbroken **convention** those on the sharing of taxes have been accepted. This is remarkable. A body of five persons that disappears after its report moves more money than any ministry. Its authority rests on three things: a constitutional base, distance from daily politics, and a formula that everybody can check with a pencil.",
+        "**The vertical share.** It has risen over the years. The Eleventh Commission gave the States **29.5 per cent** of all central taxes and the Thirteenth **32 per cent**. The Fourteenth under **Y.V. Reddy** jumped to **42 per cent**, because it wished to replace tied money by free money. The Fifteenth under **N.K. Singh** fixed **41 per cent** after Jammu and Kashmir had become a Union Territory. The **Sixteenth** under **Arvind Panagariya** has kept this figure for the years **2026 to 2031**.",
+        "**The horizontal share.** The formula has to serve two aims that pull in different directions. **Equity** asks for more help to the poor State. **Efficiency** asks for a reward to the State that manages well. In the formula of the Sixteenth Commission **income distance** has the greatest weight, **42.5 per cent**. Population according to the Census of 2011 has 17.5, and demographic performance, area and forest have ten each. New is the **contribution to the gross domestic product**, with ten per cent. Every one of these numbers is a judgment about what the members of a nation owe to one another.",
+        "**An example of the quarrel.** Bihar and Uttar Pradesh receive far more than they pay in, Maharashtra, Karnataka and Tamil Nadu far less. The second group says that good government and small families are being punished. The first group replies that it supplies workers and markets, and that a child there has the same right to a school. Both arguments are true. The Commission cannot remove the conflict. It can only give it a form in which it can be argued with figures and not with slogans.",
+        "**Effects on administration.** The way in which money arrives shapes the way in which officers work. A share in taxes is **untied**. The State may use it according to its own budget, and its legislature can ask what became of it. A grant for a scheme is **tied**. It brings guidelines, separate accounts and visits from Delhi. When the share rises, a State has more freedom and more responsibility. When the money comes through schemes, the department in the State becomes in part the office of a ministry in Delhi.",
+        "**What escapes it.** **Cesses and surcharges** are not shared with the States. At times they came close to a fifth of the gross tax revenue of the Union, so that the real share of the States fell well below the promised one. For decades the **Planning Commission**, a body without a constitutional base, distributed large sums beside the Finance Commission. Since its end in **2014** the ministries have taken over this part. The **GST Council** decides on the most important common tax without any formal link to the Commission. The wheel balances only the weight that is placed on it.",
+        "**The third tier.** The Sixteenth Commission recommended **₹4,35,236 crore** for rural local bodies in the years 2026 to 2031. The Constitution also provides, in Articles **243I** and **243Y**, for a **State Finance Commission** every five years. Most States appoint it late, receive its report later and act on it rarely. A State that complains in Delhi about late and tied money often treats its own villages in the same way.",
+        "**Reform and assessment.** The Commission has no memory. Each one begins with empty shelves, collects the same data again and is dissolved. A small **permanent secretariat** could keep the knowledge and follow the results, as **Y.V. Reddy** and **M. Govinda Rao** have proposed in similar terms. Cesses should have an end date. The Commission and the GST Council should exchange their views. The role of the Commission has been a quiet success: for seventy-five years a poor and quarrelsome federation has divided its purse without breaking. **Its limit is that it can divide only what the Union decides to put on the table.**"
+      ],
+      "src": "Constitution of India, Articles 243I, 243Y, 270, 275, 280 and 281; Finance Commission (Miscellaneous Provisions) Act, 1951; report of the Sixteenth Finance Commission; Press Information Bureau, December 2026; polity and economy notes on this website"
+    },
+    {
+      "h": "The Governor in the administration of the State",
+      "q": "\"The Governor should be a bridge between the Union and the State and is too often felt as a watchtower.\" Critically examine the office.",
+      "paras": [
+        "**Two roles in one coat.** The executive power of the State is vested in the **Governor** by Article **154**, and all its orders are issued in that name. In fact the Governor acts on the advice of ministers, like the President. At the same time the Governor is appointed by the President, holds office during the President's pleasure and is the link of the State with the Union. While both governments belong to one party the double role is hardly noticed. When they do not, the coat begins to tear.",
+        "**Why not elected.** The Constituent Assembly first planned an elected Governor and changed its mind in **1949**. An elected head would have a mandate of his own and become the rival of the Chief Minister. The election would be costly and personal. **Ambedkar** explained that the Governor would have no functions to discharge alone, only duties: to see that the ministry has the confidence of the House, and to advise and to warn. **H.N. Kunzru** feared that a nominated person might become the agent of the Centre. Later history has given both men some reason.",
+        "**Appointment and pleasure.** The President appoints the Governor under Article **155**, and Article **157** asks only for a citizen of thirty-five years. By custom the person comes from another State and the Chief Minister is consulted, though the second custom is often forgotten. The term of five years is subject to the pleasure of the President. New governments in Delhi have replaced Governors in groups, as in 1977, 1989, 2004 and 2014. In **B.P. Singhal (2010)** the Supreme Court held that a Governor cannot be removed merely because the Union has lost confidence in his views. Few have tested the protection.",
+        "**Powers of every day.** The Governor appoints the Chief Minister and, on advice, the other ministers, the Advocate General and the members of the State Public Service Commission. He or she summons the legislature, reads the address prepared by the government, assents to bills and issues ordinances under Article **213**. For the administration the most important rule is less known. Under Article **166** the Governor makes the **rules of business**, which distribute the work among ministers and lay down which cases must go to the Cabinet or to the Governor. The whole secretariat works by these rules.",
+        "**The narrow field of discretion.** Article **163** speaks of functions that the Governor performs in his **discretion**. Nothing similar is said of the President. The Court has kept the field small. In **Shamsher Singh (1974)** seven judges held that the Governor acts on advice except in a few cases that the Constitution itself indicates. In **Nabam Rebia (2016)** it held that he may not call or advance a session of the House on his own. Reports under Article **356**, the reservation of a bill, and certain tribal areas remain within the field. The choice of a Chief Minister in a hung House belongs to it by circumstance.",
+        "**Where it hurts: governments.** In **1984** the ministry of **N.T. Rama Rao** in Andhra Pradesh was dismissed and had to be restored within a month. In 2005 the Assembly of Bihar was dissolved before it had met. Since **S.R. Bommai (1994)** majorities have to be counted on the floor of the House and not in the drawing room of the Raj Bhavan. The **Sarkaria Commission** proposed an order of invitation: first an alliance made before the election, then the largest party with support, then an alliance made afterwards. If every Governor followed it, half of the night sittings of the Court would be unnecessary.",
+        "**Where it hurts: bills.** In several States bills have waited for years without a decision. In the case of **Punjab (2023)** the Court held that a Governor who withholds assent must return the bill to the House. In its opinion of **20 November 2025** five judges said that courts cannot fix time limits or treat a bill as approved. A long and unexplained silence can, however, be brought before a court, which may order the Governor to decide. For officials this delay is no academic question. A department cannot recruit, build or punish under a law that lies in a drawer.",
+        "**Chancellor and critic.** By State laws the Governor is chancellor of most State universities. This has led to quarrels about vice-chancellors in Kerala, Tamil Nadu and West Bengal. The **Punchhi Commission** advised in **2010** that Governors should not be given such offices, which the Constitution does not foresee. The older custom, that a Governor advises in private and is silent in public, has also grown weak. A letter to the Chief Minister can help. The same letter in the newspaper is a speech of opposition.",
+        "**In hard times.** The office is not only a cause of trouble. During **President's rule** the Governor runs the State with advisers and the Chief Secretary, and an experienced person can keep the administration out of party quarrels. In the areas of the **Fifth Schedule** the Governor may decide that a law shall not apply or shall apply with changes, and has to report on the tribal areas. The power is large and used little. In a State with weak protection of tribal land it could be the most useful part of the office.",
+        "**Reform and assessment.** The commissions agree to a surprising degree. **Sarkaria** wanted an eminent person from outside the State, not active in recent politics, chosen after consulting the Chief Minister. The commission of **2002** proposed a selection committee. **Punchhi** wanted a fixed term of five years and removal only through the legislature. None of this has been done. **An office that has to be neutral cannot be given as a reward for party service.** A bridge is judged by whether people on both banks trust it."
+      ],
+      "src": "Constitution of India, Articles 153 to 167, 200, 201, 213 and 356; Supreme Court in Shamsher Singh, 1974, B.P. Singhal, 2010, Nabam Rebia, 2016, State of Punjab, 2023, and the opinion of 20 November 2025; Sarkaria Commission, 1988; National Commission to Review the Working of the Constitution, 2002; Punchhi Commission, 2010"
+    },
+    {
+      "h": "The Chief Minister and the Council of Ministers",
+      "q": "\"The Chief Minister is the real head of the State administration, and the strength of the office is also its danger.\" Discuss.",
+      "paras": [
+        "**The text and the fact.** Article **163** provides for a **Council of Ministers** with the Chief Minister at its head to aid and advise the Governor. Article **164** adds appointment, collective responsibility to the Assembly and the oath. A person who is not a member of the legislature may be a minister for six months, and in **S.R. Chaudhuri (2001)** the Court held that this grace cannot be used again and again. Article **167** makes the Chief Minister the channel of information to the Governor. These few lines describe an office that decides on most things a citizen meets in the State.",
+        "**Sources of power.** The Chief Minister chooses the ministers, gives and takes departments, presides over the Cabinet and speaks for the State in Delhi. In most States the person also keeps the departments of **home, personnel** and often finance. Whoever holds personnel decides on postings, and whoever decides on postings is obeyed. The post is therefore stronger inside the State than that of the Prime Minister is inside the Union, where large ministries have leaders of their own weight.",
+        "**The office behind the office.** A **Chief Minister's Office** follows the most important projects, receives petitions and examines files before the Cabinet meets. It is staffed by trusted officers and sometimes by advisers from outside. It can end a quarrel between two departments in an afternoon. It can also become a second government that gives orders by telephone, for which nobody signs. The test is simple. If an instruction is not on the file, the officer who obeys it stands alone when an inquiry begins.",
+        "**The Cabinet.** The full Council rarely meets. Decisions are taken by the **Cabinet**, for which the **Chief Secretary** acts as secretary. The rules of business list what must come before it: bills, new taxes, large contracts, appointments to high posts and disputes between departments. A Cabinet that discusses freely protects the Chief Minister from mistakes. In parties led by one family or one star the meeting often lasts a few minutes. **Collective responsibility without collective discussion** asks ministers to answer for what they have not been asked.",
+        "**How many ministers?** The amendment of **2003** limits the Council to **15 per cent** of the Assembly, with a minimum of **twelve**. The **Second Administrative Reforms Commission** wrote in **2009** that the States still had too many ministers, because coalition politics needs posts. More ministers lead to more departments, since each wants a name on the door. The Commission found a State with a separate department of civil aviation that looked after a few small aircraft. It recommended a limit of **10 per cent** where the Assembly has more than 200 members, **12 per cent** between 80 and 200, and **15 per cent** below that. The first Commission had already proposed ten per cent, or eleven with a second chamber.",
+        "**Minister and secretary.** A minister sets the aim, defends it in the House and answers for it. The secretary advises without fear, writes down the reasons and then carries out the lawful decision. The relation fails in two ways. Some ministers want to decide on transfers, contracts and single licences, which the rules leave to officers. Some secretaries hide a difference of opinion until the project has failed. The Second Commission wanted departments to concentrate on **policy, budget, monitoring and coordination** and to leave execution to agencies with clear agreements.",
+        "**Constraints.** A Chief Minister has more masters than it seems. The **Governor** may delay a bill. The **Union** controls the borrowing limit, the cadre of senior officers and many schemes. A party leadership in Delhi can remove a Chief Minister who has the confidence of the Assembly. Coalition partners treat their departments as private property. After **1969** some States saw four Chief Ministers in one term, and no plan survives such a pace. In regional parties the danger is the opposite, that nobody can contradict the leader.",
+        "**What a good Chief Minister can do.** The States are the place where Indian policy is invented. School meals for a whole State were introduced in Tamil Nadu under **M.G. Ramachandran** in 1982. **Odisha** built a system of warning and evacuation after the cyclone of 1999, and long continuity of leadership helped it. **B.C. Roy** in West Bengal and **K. Kamaraj** in Madras are remembered for towns, schools and industries and not for speeches. In each case the leader had a clear aim, chose able officers, left them in their posts for years and asked for results.",
+        "**Law and character.** A minister loses the seat on conviction with a sentence of two years or more, not on being charged. In **Manoj Narula (2014)** the Court did not add a new disqualification, but it said that the Constitution trusts the Prime Minister and the Chief Ministers not to choose persons charged with grave crimes. A bill of **August 2025** would remove a minister who has been in custody for thirty days. It was still before a joint committee at the end of **2026**. Critics fear that an arrest, which is a decision of the police, could bring down a government.",
+        "**Assessment.** The Chief Minister is the point at which politics becomes administration. Concentration of power gives speed and a face that can be praised or voted out. It also makes the State depend on the health, the mood and the friends of one person. The remedy is not a weaker leader but stronger surroundings: a Cabinet that meets, ministers who are few and responsible, a Chief Secretary with a fixed term, and a legislature that sits for more than a few weeks a year. **A strong Chief Minister builds offices that work when the Chief Minister is away.**"
+      ],
+      "src": "Constitution of India, Articles 163, 164, 166 and 167; 91st Amendment, 2003; Second Administrative Reforms Commission, 15th Report, State and District Administration, 2009; first Administrative Reforms Commission as quoted there; Supreme Court in S.R. Chaudhuri, 2001, and Manoj Narula, 2014"
+    }
+  ],
+  "sections": [
+    {
+      "h": "How money moves from the Union to the States",
+      "paras": [],
+      "table": {
+        "head": [
+          "Channel",
+          "Article",
+          "Who decides",
+          "Character"
+        ],
+        "rows": [
+          [
+            "Share in central taxes",
+            "270 and 280",
+            "Finance Commission, accepted by convention",
+            "untied"
+          ],
+          [
+            "Grants in need of assistance",
+            "275",
+            "Finance Commission",
+            "mostly for stated purposes"
+          ],
+          [
+            "Schemes and other grants",
+            "282",
+            "ministries of the Union",
+            "tied, with a share of the State"
+          ],
+          [
+            "Loans",
+            "293",
+            "consent of the Union as long as debt to it remains",
+            "conditions possible"
+          ],
+          [
+            "Goods and services tax",
+            "246A and 279A",
+            "GST Council, three fourths of the weighted votes",
+            "common tax, own share"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Reform of the State executive: who proposed what",
+      "paras": [],
+      "table": {
+        "head": [
+          "Subject",
+          "Commission",
+          "Proposal"
+        ],
+        "rows": [
+          [
+            "Governor",
+            "Sarkaria, 1988",
+            "eminent outsider, Chief Minister consulted"
+          ],
+          [
+            "Governor",
+            "Punchhi, 2010",
+            "five fixed years, removal through the legislature"
+          ],
+          [
+            "Council of Ministers",
+            "first Reforms Commission",
+            "10 per cent of the Assembly, 11 with two chambers"
+          ],
+          [
+            "Council of Ministers",
+            "Second Reforms Commission, 2009",
+            "10, 12 or 15 per cent according to the size of the Assembly"
+          ],
+          [
+            "Inter-State Council",
+            "Sarkaria, 1988",
+            "permanent council, set up in 1990"
+          ]
+        ]
+      }
+    }
+  ],
+  "traps": [
+    "Article 258 entrusts functions of the Union to a State. Article 258A, added in 1956, works in the other direction.",
+    "The recommendations of the Finance Commission are advisory in law. Acceptance rests on convention.",
+    "Cesses and surcharges are not part of the divisible pool.",
+    "The limit of 15 per cent for ministers dates from the 91st Amendment of 2003. The States also have a minimum of twelve.",
+    "The Governor makes the rules of business of the State under Article 166. Article 77 is the parallel rule for the Union.",
+    "The Inter-State Council rests on Article 263. Zonal Councils rest on an Act of 1956."
+  ],
+  "q": {
+    "text": "\"Indian federalism is centralised in design and decentralised in execution.\" Discuss with reference to administrative relations and to the office of the Governor.",
+    "marks": 15,
+    "frame": [
+      "Introduction: Appleby's surprise in 1953.",
+      "Design: directions, common services, Governor, taxes.",
+      "Execution: the State officer and the scheme.",
+      "Conflict: agencies, bills, cesses.",
+      "Forums: GST Council, Inter-State Council, conferences.",
+      "Reform: Sarkaria, Punchhi, fixed calendar.",
+      "Conclusion: consultation as the first step of execution."
+    ]
+  },
+  "sources": [
+    {
+      "t": "Second Administrative Reforms Commission, 15th Report, State and District Administration, 2009",
+      "u": "https://delhihighcourt.nic.in/files/reports/second_administrative_reforms_commission_fifteenth_report_state_and_district_administration.pdf"
+    },
+    {
+      "t": "Constitution of India, Legislative Department",
+      "u": "https://legislative.gov.in/constitution-of-india/"
+    },
+    {
+      "t": "Inter-State Council Secretariat: reports of the Sarkaria and Punchhi Commissions",
+      "u": "https://interstatecouncil.gov.in/"
+    },
+    {
+      "t": "Press Information Bureau: sixth National Conference of Chief Secretaries, December 2026",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355187"
+    },
+    {
+      "t": "Press Information Bureau: Sixteenth Finance Commission and rural local bodies, December 2026",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355527"
+    }
+  ],
+  "updated": "2026-12-27",
+  "qa": [
+    {
+      "q": "\"The Union depends on the States for execution, and the States depend on the Union for money.\" Analyse this double dependence and suggest how it can be made fruitful.",
+      "marks": 20,
+      "words": 400,
+      "paras": [
+        "In a federation each partner usually has laws, officers and money of its own. India chose another way. The Union has wide powers of law and the taxes that grow fastest. The States have the teachers, the police and the clinics. The question describes this **double dependence**, and it can lead to cooperation or to mutual blackmail.",
+        "The first half was seen early. **Paul Appleby** wrote in **1953** that India was formed in an **extremely federal** mould, because the Centre had to rely on others for its programmes. Articles **256** and **257** allow directions, yet hardly any has been given. An order cannot replace the will of the State that has to carry it out. The **farm laws** of 2020 were lawful in the view of the Union and could not be applied against the resistance of farmers and States.",
+        "The second half follows from the distribution of taxes. The Union raises somewhat more than three fifths of the revenue. The **Finance Commission** corrects this under Article **280**, and the Sixteenth has kept the share of the States at **41 per cent**. But **cesses** stay outside the pool, and grants under Article **282** bind the States to schemes made in Delhi. **K.C. Wheare** would find here a proof of his quasi-federal reading.",
+        "Between the two dependences stands a third element, the **all-India services**. **Patel** saw in them the bond of unity. In calm times they translate between the levels. In conflict they stand between two masters, as the dispute of **2022** on central deputation showed.",
+        "Is the result weakness? **W.H. Morris-Jones** spoke of **bargaining federalism**, in which each side needs the other. The **GST Council** shows the good form of it. The Union has one third of the votes, the States two thirds, and three fourths are required. Critics reply that the poor State bargains with an empty hand, and that a Governor who holds back bills gives one side an additional card.",
+        "The dependence becomes fruitful under five conditions. The **Inter-State Council**, silent since July 2016, should meet on fixed dates. Shared subjects need consultation before law, as the **Punchhi Commission** advised. Cesses need an end date. Schemes should be fewer and offer choices. And the States have to give their own local bodies the certainty they demand from Delhi.",
+        "**Granville Austin** called Indian federalism cooperative. The word is a task and not a description. Mutual dependence is a good foundation for it, because neither partner can succeed alone. It has only to be recognised at a table and not discovered in a court."
+      ],
+      "plus": [
+        {
+          "b": "Quote",
+          "t": "Appleby, 1953: India formed in an \"extremely federal\" mould."
+        },
+        {
+          "b": "Case",
+          "t": "Mohit Minerals (2022): recommendations of the GST Council have persuasive value."
+        },
+        {
+          "b": "Update",
+          "t": "Sixth conference of Chief Secretaries, 26 and 27 December 2026."
+        },
+        {
+          "b": "Data",
+          "t": "Income distance has 42.5 per cent of the weight in the formula of the Sixteenth Finance Commission."
+        }
+      ]
+    },
+    {
+      "q": "\"The Governor's discretion is an exception that has tried to become a rule.\" Comment with judgments.",
+      "marks": 15,
+      "words": 250,
+      "paras": [
+        "Article **163** allows the Governor to act in his **discretion** where the Constitution requires it. The makers thought of a few cases, such as a report under Article 356 or the reservation of a bill. **Ambedkar** said that the Governor had duties and no functions of his own. The statement in the question is a fair summary of much that followed.",
+        "The attempt to widen the exception can be seen in three fields. Governments were dismissed without a test of the majority, as that of **N.T. Rama Rao** in **1984**. Sessions of the House were moved. Bills were kept without a decision. In each field the reason given was duty towards the Constitution, and in each the ruling party in Delhi gained.",
+        "The Supreme Court has answered by returning to the exception. **Shamsher Singh (1974)** bound the Governor to advice in all ordinary matters. **Bommai (1994)** sent majorities to the floor of the House. **Nabam Rebia (2016)** denied a power to call the House on his own. **State of Punjab (2023)** required that a bill be returned when assent is withheld.",
+        "The opinion of **20 November 2025** draws a line for the Court as well. Judges may not fix time limits or treat a bill as approved. They may only end a long silence that has no explanation. Some regard this as respect for the office, others as an invitation to delay.",
+        "Law alone will not solve the matter. The **Sarkaria** and **Punchhi** Commissions looked at the person: an outsider without recent party work, chosen after consulting the Chief Minister, safe in office for five years. A Governor who owes nothing to a party has little reason to stretch an exception."
+      ],
+      "plus": [
+        {
+          "b": "Case",
+          "t": "B.P. Singhal (2010): no removal only for a difference of views with the Union."
+        },
+        {
+          "b": "Committee",
+          "t": "Venkatachaliah Commission, 2002: a committee should select Governors."
+        },
+        {
+          "b": "Comparison",
+          "t": "Canada and Australia keep such an office without daily conflict."
+        }
+      ]
+    },
+    {
+      "q": "Why did the Second Administrative Reforms Commission want smaller Councils of Ministers in the States?",
+      "marks": 10,
+      "words": 150,
+      "paras": [
+        "In its report of **2009** the Second Administrative Reforms Commission found that the number of ministers in the States followed the needs of **coalitions** and not those of work. The limit of **15 per cent** set in **2003** still allowed very large councils in big States.",
+        "Its argument was administrative. Each additional minister wants a department, so related subjects are split. Responsibility is spread, coordination becomes slow, and the staff grows. The Commission mentioned a State with a department of civil aviation for a few small aircraft. Besides, many tasks should pass to panchayats and cities under the amendments of 1992.",
+        "It therefore proposed **10 per cent** for Assemblies above 200 members, **12 per cent** between 80 and 200, and **15 per cent** below. Critics answer that a small Cabinet may leave out regions and communities. This is true, but **representation is the task of the legislature**. A Cabinet is there to decide."
+      ],
+      "plus": [
+        {
+          "b": "Comparison",
+          "t": "The first Reforms Commission had proposed 10 per cent, or 11 with two chambers."
+        },
+        {
+          "b": "Link",
+          "t": "Fewer departments also mean fewer secretaries and shorter files."
+        }
+      ]
+    }
+  ]
+}

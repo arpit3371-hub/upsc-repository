@@ -59,7 +59,7 @@
     "A person is poor when essential choices are closed. The most visible of these is food. **Seebohm Rowntree**, who studied the English town of York around 1900, drew a line based on the cost of a minimum diet and other needs. **Dadabhai Naoroji** had made a similar attempt for India even earlier. In Poverty and Un-British Rule in India he compared income with the cost of a bare living, and connected poverty with the drain of wealth under foreign rule. Measurement was political from the first day.",
     "**Absolute poverty** means life below a fixed minimum. **Relative poverty** means falling far behind the ordinary standard of one's own society. A family with food but no way to send a child on a school trip may be poor in the second sense. As a country grows, the second becomes more important. **Peter Townsend** argued that poverty excludes people from the customs of their community. A phone was once a luxury. Today a worker without one may not be called to work.",
     "Indian **official lines** changed with time. For many years experts began with calories, about 2,400 a day in rural and 2,100 in urban areas. The group led by **Suresh Tendulkar** in 2009 moved to a wider basket and estimated that 21.9 per cent of the population was poor in 2011-12. The group led by **C. Rangarajan** in 2014 used a higher line and found 29.5 per cent for the same year. Neither the people nor their meals had changed between the two reports. Only the line had moved.",
-    "The **World Bank** compares countries through a daily amount adjusted for prices. In June 2025 it raised its line for extreme poverty to three dollars in 2021 prices. On this line 5.3 per cent of Indians were extremely poor in 2022-23, against 27.1 per cent in 2011-12. The decline is large. Scholars debate its size, because the consumption survey changed its method between the two years. The line is also very low. Someone just above it is no longer counted as extremely poor and is certainly not safe.",
+    "The **World Bank** compares countries through a daily amount adjusted for prices. In June 2025 it raised its line for extreme poverty to three dollars in 2021 prices. On this line 5.3 per cent of Indians were extremely poor in 2022-23, against 27.1 per cent in 2011-12. A new brief of October 2026 gives 2.6 per cent for 2023, and 16.1 per cent below the higher line of 4.20 dollars. The decline is large. Scholars debate its size, because the consumption survey changed its method between the two years. The line is also very low. Someone just above it is no longer counted as extremely poor and is certainly not safe.",
     "**Multidimensional poverty** looks beyond income. The method of **Sabina Alkire and James Foster** counts deprivations that a household suffers together. India's national index uses twelve indicators in health, education and living standards. NITI Aayog estimated that the share of such poor fell from 29.17 per cent in 2013-14 to 11.28 per cent in 2022-23, and that 24.82 crore people escaped. The figures for these two years were projected from earlier surveys. They should be quoted together with that fact.",
     "Which measure is **best**? Each answers a different question. A consumption line shows command over goods. The multidimensional index shows whether a toilet, a school or a cooking gas connection has arrived. It may improve while wages stand still. Income may rise while the river turns black. A good administrator reads several measures side by side and asks people themselves. Participatory studies in villages often name something no survey contains, such as having to borrow a proper shirt for a wedding.",
     "Poverty also **moves**. Research by **Anirudh Krishna** in several States found that some families climb out while others fall in, often because of illness, debt or a costly social ceremony. A policy that helps people to climb must therefore also prevent the fall. Health insurance, crop insurance, a pension and a ration shop work like a railing at the edge of the stairs. They are little noticed by those who never slipped."
@@ -172,7 +172,7 @@
    "u": "https://www.globalhungerindex.org/india.html"
   }
  ],
- "updated": "2026-12-25",
+ "updated": "2026-12-27",
  "qa": [
   {
    "q": "(a) Why do malnutrition and hunger remain in India despite large food stocks? (b) Evaluate the measures and suggest improvements.",
@@ -318,7 +318,7 @@
       },
       {
        "b": "World line",
-       "t": "The World Bank put extreme poverty at 5.3% in the same year."
+       "t": "The World Bank put extreme poverty at 5.3% in the same year, and at 2.6% for 2023 in its brief of October 2026."
       }
      ]
     },

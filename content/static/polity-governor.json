@@ -266,7 +266,7 @@
    "u": "https://interstatecouncil.gov.in/"
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-27",
  "concepts": [
   {
    "h": "The Governor: position, powers and discretion",
@@ -393,6 +393,95 @@
     {
      "b": "Comparison",
      "t": "Canada and Australia keep similar offices in their units with far less dispute."
+    }
+   ]
+  },
+  {
+   "q": "(a) Why does assent to State bills cause conflict between Governors and elected governments? (b) How can the conflict be reduced after the opinion of November 2025?",
+   "marks": 10,
+   "words": 150,
+   "intro": "Under Article 200 a Governor may assent to a bill, return it, withhold assent, or reserve it for the President. Bills that waited for years in several States have turned this step into a dispute about democracy.",
+   "parts": [
+    {
+     "h": "(a) Causes of conflict",
+     "points": [
+      {
+       "b": "Two loyalties",
+       "t": "The Governor heads the State but is appointed by the President and can be replaced at any time."
+      },
+      {
+       "b": "No fixed time",
+       "t": "Article 200 says \"as soon as possible\" and gives no number of days."
+      },
+      {
+       "b": "Silence as a veto",
+       "t": "In Punjab (2023) the Supreme Court said that a bill from which assent is withheld must go back to the House."
+      },
+      {
+       "b": "Universities",
+       "t": "Several disputed bills wished to remove the Governor as chancellor, so the Governor judges a personal interest."
+      },
+      {
+       "b": "Reservation",
+       "t": "A bill sent to the President leaves the State and may wait in Delhi without a date."
+      },
+      {
+       "b": "Different parties",
+       "t": "Most disputes arose where opponents ruled in Delhi and in the State."
+      },
+      {
+       "b": "Cost for citizens",
+       "t": "While a bill waits, posts stay empty and new rules cannot be applied."
+      }
+     ]
+    },
+    {
+     "h": "(b) Ways to reduce it",
+     "points": [
+      {
+       "b": "Respect the opinion",
+       "t": "On 20 November 2025 five judges refused fixed limits and deemed assent, but allowed review of long and unexplained delay."
+      },
+      {
+       "b": "Give reasons",
+       "t": "A return with short written comments lets the House answer."
+      },
+      {
+       "b": "Agreed calendar",
+       "t": "A convention of six months, as the Punchhi Commission proposed, needs no change of the Constitution."
+      },
+      {
+       "b": "Better selection",
+       "t": "Consult the Chief Minister and choose persons outside active politics, as Sarkaria advised."
+      },
+      {
+       "b": "Secure term",
+       "t": "A Governor who cannot be removed at will is freer to be neutral."
+      },
+      {
+       "b": "End extra offices",
+       "t": "State laws can appoint another chancellor for universities."
+      },
+      {
+       "b": "Talk early",
+       "t": "Legal doubts should be raised with the law department before the bill is passed."
+      }
+     ]
+    }
+   ],
+   "close": "The power of assent was meant for a second look at a bill and not for its burial. **A reasoned return is a dialogue; a silent drawer is not.**",
+   "plus": [
+    {
+     "b": "Case",
+     "t": "Shamsher Singh (1974): the Governor normally acts on the advice of ministers."
+    },
+    {
+     "b": "Comparison",
+     "t": "In Britain the royal assent has not been refused to a bill of Parliament since 1708."
+    },
+    {
+     "b": "Committee",
+     "t": "Punchhi Commission, 2010: a limit of six months for decisions on bills."
     }
    ]
   }

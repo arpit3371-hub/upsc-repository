@@ -868,7 +868,7 @@
    "Inclusive growth: meaning, need and measures",
    "Financial inclusion and social security"
   ],
-  "qa": 1
+  "qa": 2
  },
  {
   "id": "government-budgeting",
@@ -1029,7 +1029,7 @@
    "Law and institutions of disaster management",
    "The disaster management cycle and community preparedness"
   ],
-  "qa": 1
+  "qa": 2
  },
  {
   "id": "internal-security-threats",
@@ -3618,6 +3618,28 @@
    "Union, State and local bodies in one district",
    "Development and order: the double task",
    "District administration and democratic decentralisation"
+  ],
+  "qa": 3
+ },
+ {
+  "id": "pa-civil-services",
+  "opt": "public-administration",
+  "topic": "pa2l44",
+  "topics": [
+   "pa2l44",
+   "pa2l45",
+   "pa2l46",
+   "pa2l47"
+  ],
+  "gs": "Paper II",
+  "subject": "Civil Services",
+  "title": "Civil services: constitutional position, capacity, good governance and discipline",
+  "summary": "Articles 309 to 323 and what courts made of them, the services and the way into them, training from Mussoorie to iGOT, thirty years of good governance initiatives, and the law of discipline.",
+  "concepts": [
+   "The constitutional position of the civil services",
+   "Structure, recruitment, training and capacity building",
+   "Good governance initiatives",
+   "Code of conduct and discipline"
   ],
   "qa": 3
  }

@@ -603,11 +603,11 @@
     "GS1"
    ],
    "subject": "Disaster management and labour safety",
-   "summary": "An explosion in an illegal rat-hole mine in the East Jaintia Hills on 24 December 2026 killed at least ten workers. The method was banned there in 2014. The case shows how poverty, demand for coal and weak enforcement keep a forbidden trade alive.",
+   "summary": "An explosion in an illegal rat-hole mine in the East Jaintia Hills on 24 December 2026 killed at least twelve workers. The method was banned there in 2014. The case shows how poverty, demand for coal and weak enforcement keep a forbidden trade alive.",
    "syllabus": "Disaster and disaster management; distribution of key natural resources; environmental pollution; role of statutory bodies",
    "facts": [
-    "By 28 December reports counted at least ten dead, workers from Assam among them. At least one was still missing, and a methane explosion was suspected.",
-    "A blast in the same district on 5 February 2026 had killed 30 people.",
+    "By 28 December reports counted at least twelve dead, most of them workers from Assam. The rescue team found at least six mines joined under the ground. A survivor said that a blast in one mine had set fire to others.",
+    "A blast in the same district on 5 February 2026 had killed more than thirty people.",
     "In January 2025 nine miners died in a flooded mine in Dima Hasao, Assam. The last bodies were found after 44 days.",
     "In a rat-hole mine workers crawl through tunnels often less than a metre high and cut coal by hand.",
     "The National Green Tribunal banned the method in Meghalaya in April 2014.",
@@ -2018,7 +2018,7 @@
     "1 and 3 only"
    ],
    "answer": 2,
-   "why": "Only statement 3 is not correct. In rat-hole mining narrow tunnels are cut into thin coal seams, either from the slope of a hill or from the bottom of a pit. Workers crawl through them and dig by hand, so statement 1 is right. Statement 2 is right too. The National Green Tribunal stopped the practice in April 2014 after complaints about deaths and polluted rivers. Statement 3 turns the law upside down. In State of Meghalaya v. All Dimasa Students Union (2019) the Supreme Court held that the Mines and Minerals (Development and Regulation) Act, 1957 and the mining laws apply also to private and community land in the tribal areas of the State. A lease and safety permits are therefore needed. The Sixth Schedule does not free anybody from them. The coal of the region is of Tertiary age and rich in sulphur, which explains the acid water of many streams. An explosion in the East Jaintia Hills on 24 December 2026 killed at least ten workers.",
+   "why": "Only statement 3 is not correct. In rat-hole mining narrow tunnels are cut into thin coal seams, either from the slope of a hill or from the bottom of a pit. Workers crawl through them and dig by hand, so statement 1 is right. Statement 2 is right too. The National Green Tribunal stopped the practice in April 2014 after complaints about deaths and polluted rivers. Statement 3 turns the law upside down. In State of Meghalaya v. All Dimasa Students Union (2019) the Supreme Court held that the Mines and Minerals (Development and Regulation) Act, 1957 and the mining laws apply also to private and community land in the tribal areas of the State. A lease and safety permits are therefore needed. The Sixth Schedule does not free anybody from them. The coal of the region is of Tertiary age and rich in sulphur, which explains the acid water of many streams. An explosion in the East Jaintia Hills on 24 December 2026 killed at least twelve workers.",
    "sources": [
     {
      "t": "Indian Kanoon: State of Meghalaya v. All Dimasa Students Union",
@@ -2193,6 +2193,62 @@
     }
    ],
    "issue": "ai-detectors"
+  },
+  {
+   "id": "congress-1885",
+   "subject": "History",
+   "format": "Statements with code",
+   "q": "Consider the following statements about the first session of the Indian National Congress:",
+   "ask": "Select the answer using the code given below:",
+   "statements": [
+    "It was shifted from Poona to Bombay because of an outbreak of cholera.",
+    "Womesh Chunder Bonnerjee presided over it.",
+    "It adopted a resolution for complete independence."
+   ],
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": 1,
+   "why": "Statements 1 and 2 are correct. The first session was planned for Poona, but cholera had broken out there, and it was moved to Bombay. It opened on 28 December 1885 in the Gokuldas Tejpal Sanskrit College. Womesh Chunder Bonnerjee, a lawyer from Calcutta, was elected president. Seventy-two delegates attended. Allan Octavian Hume, a retired civil servant, had done much of the work of organisation. Statement 3 is wrong. The early Congress did not ask for independence. Its resolutions of 1885 demanded an inquiry into the administration of India, larger legislative councils with elected members, and a civil service examination held in India as well as in England. The demand for complete independence was adopted only at the Lahore session of December 1929 under Jawaharlal Nehru. Remember three other presidents who are often asked: Badruddin Tyabji in 1887, George Yule in 1888, who was the first Englishman in the chair, and Annie Besant in 1917, the first woman.",
+   "sources": [
+    {
+     "t": "Encyclopaedia entry on the Congress",
+     "u": "https://en.wikipedia.org/wiki/Indian_National_Congress"
+    },
+    {
+     "t": "W.C. Bonnerjee",
+     "u": "https://en.wikipedia.org/wiki/Womesh_Chunder_Bonnerjee"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "id": "western-disturbance",
+   "subject": "Geography",
+   "format": "Best description",
+   "q": "Which one of the following best describes a western disturbance?",
+   "options": [
+    "A dry local wind that blows over the northern plains in May and June",
+    "A tropical cyclone that forms over the Arabian Sea after the monsoon",
+    "A low-pressure system of the middle latitudes that travels east with the westerly winds and brings winter rain and snow to north-western India",
+    "A branch of the monsoon that meets the Himalaya in July"
+   ],
+   "answer": 2,
+   "why": "Option (c) is correct. Western disturbances are weather systems of the temperate zone. They form over the Mediterranean region and take up moisture there and from the Caspian and other seas. The subtropical westerly jet stream carries them across Iran, Afghanistan and Pakistan. In winter they bring snow to Jammu and Kashmir, Himachal Pradesh and Uttarakhand and light rain to the plains, which is precious for wheat. Option (a) describes the loo, a hot and dry wind. Option (b) describes a storm that draws its energy from warm sea water, while a western disturbance lives on the contrast of warm and cold air. Option (d) belongs to the summer monsoon. Strong disturbances can also do harm. In the last days of December 2026 heavy snow closed roads and the airport in Kashmir, and avalanches killed people in Gurez and other valleys. When such a system meets the monsoon, very heavy rain is possible, as in Uttarakhand in June 2013.",
+   "sources": [
+    {
+     "t": "Western disturbance",
+     "u": "https://en.wikipedia.org/wiki/Western_disturbance"
+    },
+    {
+     "t": "The Hindu, 28 December 2026",
+     "u": ""
+    }
+   ],
+   "issue": ""
   }
  ],
  "mains": [
@@ -2293,7 +2349,7 @@
     "In the second part join interest and principle."
    ],
    "intro": "In December 2026 India and the United States announced the substantial conclusion of an interim trade agreement. The relief for exporters is real. So is the question of what happens to common rules when tariffs are first raised and then sold back.",
-   "close": "A rule is the armour of those who are not the strongest. **India gains most when its goods enter foreign markets by right and not by favour.**",
+   "close": "A rule is the armour of those who are not the strongest. India gains most when its goods enter foreign markets by right and not by favour.",
    "sources": [
     {
      "t": "Cornell Law School: Learning Resources v. Trump",
@@ -2403,7 +2459,7 @@
     "Use the data from Raichur, and name their limits."
    ],
    "intro": "Canals water about 23% of the net irrigated area of India. They were often planned for light, dry crops, yet paddy and cane dominate many of them.",
-   "close": "For eighty years the State has asked how to bring water to the village. **The next question is who may open and close it.**",
+   "close": "For eighty years the State has asked how to bring water to the village. The next question is who may open and close it.",
    "sources": [
     {
      "t": "Ministry of Agriculture: land use statistics 2022-23",
@@ -2517,7 +2573,7 @@
     "Move from inclusion in a list to real benefit."
    ],
    "intro": "On 22 December 2026 the Madras High Court struck down backward class entries for several Christian communities of Tamil Nadu, because no data supported them. The judgment turns attention from the list to its reasons.",
-   "close": "Reservation is a bridge, and a bridge needs measurements. **Its success is shown by the last family that has crossed and not by the length of the list.**",
+   "close": "Reservation is a bridge, and a bridge needs measurements. Its success is shown by the last family that has crossed and not by the length of the list.",
    "sources": [
     {
      "t": "LiveLaw on the judgment",
@@ -2611,7 +2667,7 @@
     "Balance efficiency with rights."
    ],
    "intro": "India opened its first barrier-free toll plaza at Choryasi in Gujarat on 1 May 2026. By the end of November nine were working.",
-   "close": "The barrier can go when trust takes its place. **A road that collects fairly and corrects its errors quickly will need few penalties.**",
+   "close": "The barrier can go when trust takes its place. A road that collects fairly and corrects its errors quickly will need few penalties.",
    "sources": [
     {
      "t": "PIB: results of seven plazas",
@@ -2705,7 +2761,7 @@
     "Show a procedure that is fair to the student and to the degree."
    ],
    "intro": "Two goods meet here: the honesty of a degree and the fairness owed to a person. Kant would remind us that the student is an end and not a means to protect a reputation.",
-   "close": "If the student has cheated, the panel will find it by questions. If not, a life has been saved from a number. **A just institution lets machines ask and lets people decide.**",
+   "close": "If the student has cheated, the panel will find it by questions. If not, a life has been saved from a number. A just institution lets machines ask and lets people decide.",
    "sources": [
     {
      "t": "Pangram, overview and studies",
@@ -2717,6 +2773,100 @@
     }
    ],
    "issue": "ai-detectors"
+  },
+  {
+   "id": "avalanche-10",
+   "paper": "GS1",
+   "topic": "Geophysical phenomena",
+   "marks": 10,
+   "words": 150,
+   "q": "(a) Why are avalanches frequent in the western Himalaya? (b) How can loss of life be reduced?",
+   "case": null,
+   "parts": [
+    {
+     "h": "(a) Causes",
+     "points": [
+      {
+       "b": "Heavy snowfall",
+       "t": "Western disturbances can bring more than a metre of snow within two or three days."
+      },
+      {
+       "b": "Steep slopes",
+       "t": "Most slabs break on slopes of about 30 to 45 degrees, which are common in Gurez, Lahaul and Ladakh."
+      },
+      {
+       "b": "Weak layers",
+       "t": "Fresh snow lies on an old frozen crust and slides on it."
+      },
+      {
+       "b": "Sudden warming",
+       "t": "Sun or rain after a storm loosens the bond between the layers."
+      },
+      {
+       "b": "Wind",
+       "t": "It carries snow to the sheltered side and builds heavy cornices."
+      },
+      {
+       "b": "Loss of trees",
+       "t": "Forest holds snow in place. Where it has been cut, the path is open."
+      },
+      {
+       "b": "Human trigger",
+       "t": "Road clearing, vehicles and skiers can start a slide."
+      }
+     ]
+    },
+    {
+     "h": "(b) Reducing the loss",
+     "points": [
+      {
+       "b": "Daily warning",
+       "t": "The Defence Geoinformatics Research Establishment issues bulletins by district. They must reach each village in its language."
+      },
+      {
+       "b": "Maps of danger",
+       "t": "No house, camp or school should stand in a known path."
+      },
+      {
+       "b": "Close in time",
+       "t": "Roads and tourist sites must shut before the storm and not after the first slide."
+      },
+      {
+       "b": "Structures",
+       "t": "Snow galleries, fences and diversion walls protect roads such as the Zoji La route."
+      },
+      {
+       "b": "Tunnels",
+       "t": "The Atal Tunnel of 2020 avoids the dangerous Rohtang Pass."
+      },
+      {
+       "b": "Trained locals",
+       "t": "A buried person rarely survives beyond half an hour, so neighbours with probes and shovels save more lives than distant teams."
+      },
+      {
+       "b": "Planting",
+       "t": "Trees on the upper slopes are slow but lasting protection."
+      }
+     ]
+    }
+   ],
+   "approach": [
+    "Explain the physical causes in a sequence.",
+    "Name Indian institutions and examples."
+   ],
+   "intro": "An avalanche is a mass of snow that breaks loose and rushes down a slope. In late December 2026 several people died in such slides in Gurez and other parts of Jammu and Kashmir.",
+   "close": "Snow cannot be forbidden to fall. People can be kept out of its path, if the warning arrives before the storm and is believed.",
+   "sources": [
+    {
+     "t": "National Disaster Management Authority: avalanches",
+     "u": "https://ndma.gov.in/Natural-Hazards/Avalanches"
+    },
+    {
+     "t": "The Hindu, 28 December 2026",
+     "u": ""
+    }
+   ],
+   "issue": ""
   }
  ],
  "live": {

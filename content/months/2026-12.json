@@ -3776,8 +3776,8 @@
    "gs": [
     "GS3"
    ],
-   "title": "Ten workers die in an illegal mine in Meghalaya",
-   "text": "An explosion in a rat-hole coal mine in the East Jaintia Hills killed at least ten workers. A blast in the same district had killed 30 in February. The method has been banned since 2014.",
+   "title": "At least twelve workers die in an illegal mine in Meghalaya",
+   "text": "An explosion in a rat-hole coal mine in the East Jaintia Hills killed at least twelve workers. A rescue team found six or more mines joined under the ground. A blast in the same belt had killed more than thirty in February. The method has been banned since 2014.",
    "from": "Official or news source",
    "src": [
     {
@@ -3813,6 +3813,459 @@
    ],
    "pre": [
     "Fines under the Digital Services Act can reach 6% of yearly world turnover."
+   ]
+  },
+  {
+   "id": "rti-activist-delhi",
+   "date": "2026-12-27",
+   "subject": "Governance",
+   "gs": [
+    "GS2",
+    "GS4"
+   ],
+   "title": "A man who asked questions is shot in Delhi",
+   "text": "A user of the Right to Information Act was shot dead in Dwarka on 27 December 2026. The police are examining whether his requests about unauthorised buildings had anything to do with it. The law that should protect those who report wrongdoing was passed in 2014 and is still not in force.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Hindu, 28 December 2026",
+     "u": ""
+    },
+    {
+     "t": "Daily Pioneer on the killing",
+     "u": "https://dailypioneer.com/india/delhi-rti-activist-shambu-jha-shot-dead-dwarka"
+    },
+    {
+     "t": "The Week on protection for users of the Act",
+     "u": "https://www.theweek.in/theweek/cover/2025/10/04/rti-act-at-20-why-india-needs-better-whistleblower-protection-for-activists.html"
+    }
+   ],
+   "background": "Three men on a motorcycle shot a 48-year-old resident of Dwarka on the morning of 27 December. He had filed requests and complaints about building violations and had gone to court over them in 2018. Shortly before, the municipal corporation had pulled down a building with 18 flats in the area. The police have named no motive, and they say that the victim had cases of his own. The Commonwealth Human Rights Initiative counts at least 107 persons killed since 2005 after they had used the Act. The Whistle Blowers Protection Act was passed in 2014, but the government has not brought it into force.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Price of information",
+       "t": "A right is worth little if its use can cost a life."
+      },
+      {
+       "b": "Public benefit",
+       "t": "Requests by single citizens have uncovered false muster rolls, illegal buildings and missing ration."
+      },
+      {
+       "b": "Local risk",
+       "t": "Most danger arises over land, buildings, mining and village contracts, where money and neighbours are close."
+      },
+      {
+       "b": "Chilling effect",
+       "t": "One murder silences many who were about to ask."
+      },
+      {
+       "b": "Test of the police",
+       "t": "Quick arrest and conviction would show that the State stands beside the questioner."
+      },
+      {
+       "b": "Gap in the law",
+       "t": "India has an Act for whistle-blowers that does not operate."
+      },
+      {
+       "b": "Link with corruption",
+       "t": "Where inspectors do not act, citizens do their work without pay or guard."
+      },
+      {
+       "b": "International duty",
+       "t": "The UN Convention against Corruption, which India ratified in 2011, asks States to consider protecting those who report."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Motive not proved",
+       "t": "The investigation is at the beginning, and a link with the requests is so far only suspected."
+      },
+      {
+       "b": "No official count",
+       "t": "The State does not keep a register of attacks on users of the Act."
+      },
+      {
+       "b": "Known address",
+       "t": "An applicant must give a postal address, and officials sometimes pass the name on."
+      },
+      {
+       "b": "Narrow Act",
+       "t": "The law of 2014 covers disclosures to certain authorities and accepts no anonymous complaints."
+      },
+      {
+       "b": "Slow commissions",
+       "t": "Delay forces people to repeat a request and to remain visible for years."
+      },
+      {
+       "b": "Misuse",
+       "t": "A few people threaten builders with requests in order to extract money. This harms the honest."
+      },
+      {
+       "b": "Weak witness protection",
+       "t": "The scheme approved by the Supreme Court in 2018 is seldom used."
+      },
+      {
+       "b": "Burden on the poor",
+       "t": "A villager has no lawyer, no camera and no safe place."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Bring the Act into force",
+       "t": "Notify the law of 2014 with rules and an authority in each State."
+      },
+      {
+       "b": "Hide the name",
+       "t": "Offices should publish the answer and remove the name of the applicant."
+      },
+      {
+       "b": "Publish first",
+       "t": "If building permits and contracts stand on the internet, nobody has to ask for them."
+      },
+      {
+       "b": "Early warning",
+       "t": "A threat reported by an applicant should lead to a police risk check within a day."
+      },
+      {
+       "b": "Fast trial",
+       "t": "Attacks on users of the Act need a time limit for investigation."
+      },
+      {
+       "b": "Answer to all",
+       "t": "When an applicant is killed, the information commission can order that the information be made public."
+      },
+      {
+       "b": "Punish extortion",
+       "t": "False use for blackmail should be prosecuted, so that suspicion does not fall on all."
+      },
+      {
+       "b": "Support groups",
+       "t": "Legal aid bodies and associations can file requests on behalf of people at risk."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Satyendra Dubey, 2003",
+      "t": "The engineer wrote to the Prime Minister's Office about corruption in a highway project. His name did not remain secret, and he was murdered in Gaya."
+     },
+     {
+      "b": "Mazdoor Kisan Shakti Sangathan",
+      "t": "In Rajasthan people read public accounts aloud in village meetings. A crowd protects better than a single name."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "European Union, 2019",
+      "t": "A directive obliges member States to give safe channels to persons who report breaches of law, and forbids reprisals."
+     },
+     {
+      "b": "Malta, 2017",
+      "t": "The journalist Daphne Caruana Galizia, who had written about corruption, was killed by a car bomb. A public inquiry in 2021 held the State responsible for a climate of impunity."
+     }
+    ]
+   },
+   "pre": [
+    "The Right to Information Act came fully into force on 12 October 2005.",
+    "Information that concerns the life or liberty of a person must be given within 48 hours.",
+    "The Central Information Commission is a statutory body and not a constitutional one."
+   ],
+   "mq": {
+    "text": "The right to information is only as strong as the safety of the person who uses it. Discuss, with measures to protect those who seek or disclose information.",
+    "gs": "GS2",
+    "marks": 15
+   }
+  },
+  {
+   "id": "nicobar-tribal-land",
+   "date": "2026-12-27",
+   "subject": "Environment and society",
+   "gs": [
+    "GS2",
+    "GS3",
+    "GS1"
+   ],
+   "title": "Great Nicobar: whose consent counts?",
+   "text": "The Tribal Council of Great Nicobar has complained that it is being pressed to give up its claim to an ancestral village where a port is planned. On 22 December the government told Parliament that the port may cost ₹1,06,851 crore, more than twice the earlier figure.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Hindu, 28 December 2026",
+     "u": ""
+    },
+    {
+     "t": "Business Standard on the cost of the port",
+     "u": "https://www.business-standard.com/economy/news/great-nicobar-port-project-cost-more-than-doubles-to-1-06-trillion-govt-126122201496_1.html"
+    },
+    {
+     "t": "Great Nicobar Island Development Project, overview",
+     "u": "https://en.wikipedia.org/wiki/Great_Nicobar_Island_Development_Project"
+    },
+    {
+     "t": "Government paper on the island project, May 2026",
+     "u": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/may/doc202654862601.pdf"
+    }
+   ],
+   "background": "The government plans a container port at Galathea Bay, an airport, a power plant and a township on Great Nicobar, the southernmost island of India. The project received environmental clearance in November 2022, and the National Green Tribunal found no ground to interfere, since it held the safeguards to be adequate. The government says that no tribal people will be displaced and that the Shompen, a small and particularly vulnerable group, will be protected. Many Nicobarese lost their villages in the tsunami of 2004 and have asked to return ever since. In a complaint to the Lieutenant Governor the Tribal Council says that return to villages on the west coast is now being linked with giving up one in the south. The authorities had not answered this publicly when the page was written. Opposition members demand that the report of the high-powered committee be published.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Position at sea",
+       "t": "The island lies close to the route through the Strait of Malacca, which carries a large part of world trade."
+      },
+      {
+       "b": "Less dependence",
+       "t": "Much Indian cargo changes ships in Colombo, Singapore or Klang. A port of its own could keep this business in the country."
+      },
+      {
+       "b": "Security",
+       "t": "An airport and a harbour strengthen the watch over the eastern Indian Ocean."
+      },
+      {
+       "b": "Rights of a people",
+       "t": "The Shompen have lived with hardly any contact. Any contact brings disease and loss."
+      },
+      {
+       "b": "Law on consent",
+       "t": "The Forest Rights Act, 2006 recognises community rights and gives the Gram Sabha a voice."
+      },
+      {
+       "b": "Rare nature",
+       "t": "Galathea Bay is a nesting place of the leatherback, the largest turtle in the world."
+      },
+      {
+       "b": "Test for clearances",
+       "t": "The case shows whether reports with large consequences are open to the public."
+      },
+      {
+       "b": "Memory of 2004",
+       "t": "People who were moved after the tsunami as an emergency are still waiting for their land."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Doubled cost",
+       "t": "A project whose price doubles before it starts needs a new calculation of benefit."
+      },
+      {
+       "b": "Pressed consent",
+       "t": "A yes given in exchange for something already owed is not free."
+      },
+      {
+       "b": "Closed report",
+       "t": "Without the report of the committee nobody can judge the promised protection."
+      },
+      {
+       "b": "Seismic risk",
+       "t": "The island lies in the highest earthquake zone, and the coast sank in 2004."
+      },
+      {
+       "b": "Forest loss",
+       "t": "A large area of old rainforest would be cut. Planting in a distant dry State does not replace it."
+      },
+      {
+       "b": "Few people, small voice",
+       "t": "A few hundred voters weigh little against a national project."
+      },
+      {
+       "b": "Strong rivals",
+       "t": "Colombo and Singapore have deep harbours, trained staff and loyal customers."
+      },
+      {
+       "b": "Newcomers",
+       "t": "A township would bring many times more people than live on the island now."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Publish the papers",
+       "t": "The committee's report, the new cost and the plan of the land should be open."
+      },
+      {
+       "b": "Ask freely",
+       "t": "Hold meetings of the Tribal Council and Gram Sabha without officials at the head and without conditions."
+      },
+      {
+       "b": "Return first",
+       "t": "Settle the claims to the villages lost in 2004 before any land is taken."
+      },
+      {
+       "b": "No-contact zone",
+       "t": "Keep the area of the Shompen closed, with health protection under experts."
+      },
+      {
+       "b": "Independent review",
+       "t": "Let economists and ecologists compare the new cost with smaller plans."
+      },
+      {
+       "b": "Build in steps",
+       "t": "Begin with what defence needs, and decide on the township later."
+      },
+      {
+       "b": "Protect the beach",
+       "t": "Close Galathea Bay to work in the nesting season and follow the turtles by satellite."
+      },
+      {
+       "b": "Report to Parliament",
+       "t": "A yearly statement on rights, forest and spending would keep the matter visible."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Niyamgiri, 2013",
+      "t": "In Orissa Mining Corporation v. Ministry of Environment the Supreme Court left the question of religious rights to the Gram Sabhas. All twelve that were asked refused the mine."
+     },
+     {
+      "b": "North Sentinel Island",
+      "t": "The administration watches from a distance and leaves the Sentinelese in peace. The policy shows that the State can renounce contact."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "Australia, 2020",
+      "t": "Rio Tinto blasted rock shelters at Juukan Gorge that had been used for about 46,000 years. The act was legal at the time. After public anger the head of the company left."
+     },
+     {
+      "b": "Canada, 2004",
+      "t": "In Haida Nation v. British Columbia the Supreme Court held that the Crown must consult indigenous peoples even before their title has been proved."
+     }
+    ]
+   },
+   "pre": [
+    "Indira Point on Great Nicobar is the southernmost point of India.",
+    "The Shompen and the Sentinelese are particularly vulnerable tribal groups. The Nicobarese are a Scheduled Tribe but not such a group.",
+    "The Ten Degree Channel separates the Andaman from the Nicobar Islands."
+   ],
+   "mq": {
+    "text": "Strategic infrastructure on tribal land needs security of the nation and security of its smallest communities. Discuss with reference to Great Nicobar.",
+    "gs": "GS3",
+    "marks": 15
+   }
+  },
+  {
+   "id": "lilliputia-fossil",
+   "date": "2026-12-27",
+   "subject": "Science",
+   "gs": [
+    "GS1",
+    "GS3"
+   ],
+   "title": "A hoofed animal of 300 grams once lived in Jammu",
+   "text": "Teeth from Kalakot in Rajouri district belong to a new genus and species, Lilliputia gujjarorum. The animal lived about 47 million years ago and weighed between about 270 and 560 grams. It is related to deer, cattle and hippos.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Hindu, 28 December 2026",
+     "u": ""
+    },
+    {
+     "t": "Proceedings of the Royal Society B",
+     "u": "https://royalsocietypublishing.org/rspb/article/293/2084/20262269/484471/A-new-tiny-dichobunoid-artiodactyl-from-the-Eocene"
+    },
+    {
+     "t": "Phys.org on the study",
+     "u": "https://phys.org/news/2026-12-fossils-reveal-tiny-hoofed-mammal.html"
+    }
+   ],
+   "pre": [
+    "Even-toed hoofed mammals are called artiodactyls. Whales descend from relatives of this group.",
+    "The Subathu Formation in the outer Himalaya preserves sediments of the closing Tethys Sea.",
+    "The find lies in the Eocene epoch, which followed the Palaeocene."
+   ]
+  },
+  {
+   "id": "barekuri-gibbons",
+   "date": "2026-12-19",
+   "subject": "Environment",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Villagers in Assam know each gibbon by name",
+   "text": "A study of 2021 to 2025 describes how people in Barekuri in Tinsukia district live with 21 western hoolock gibbons in their gardens. They recognise single animals by call and family. The authors advise that feeding be ended step by step.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Hindu, 28 December 2026",
+     "u": ""
+    },
+    {
+     "t": "Northeast Now on the study",
+     "u": "https://nenow.in/environment/villagers-in-assams-barekuri-identify-individual-hoolock-gibbons-by-calls-and-family-histories.html"
+    }
+   ],
+   "pre": [
+    "Gibbons are the only apes found in India.",
+    "The Hollongapar Gibbon Sanctuary lies in Jorhat district of Assam.",
+    "The western hoolock gibbon lives in north-eastern India, Bangladesh and Myanmar."
+   ]
+  },
+  {
+   "id": "rafale-114-talks",
+   "date": "2026-12-27",
+   "subject": "Security",
+   "gs": [
+    "GS3",
+    "GS2"
+   ],
+   "title": "Talks on 114 Rafale aircraft continue in January",
+   "text": "A French team is to return in January 2027 to negotiate price and terms. The Defence Acquisition Council gave its first approval on 12 February 2026. Eighteen aircraft would come ready from France, and most of the others would be built in India. The Cabinet Committee on Security must still agree.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Hindu, 28 December 2026",
+     "u": ""
+    },
+    {
+     "t": "The Tribune on the approval of February 2026",
+     "u": "https://www.tribuneindia.com/news/india/dac-nod-for-114-rafale-jets-sets-stage-for-russia-like-france-tie-up/"
+    }
+   ],
+   "pre": [
+    "Acceptance of Necessity by the Defence Acquisition Council is the first formal step of a large purchase.",
+    "The Defence Minister heads the Council, and the Prime Minister heads the Cabinet Committee on Security."
+   ]
+  },
+  {
+   "id": "tribal-debate-193",
+   "date": "2026-12-28",
+   "subject": "Polity",
+   "gs": [
+    "GS2"
+   ],
+   "title": "Lok Sabha lists a debate on tribal rights under Rule 193",
+   "text": "The House was to discuss the dignity and development of tribal communities on 28 December, after protests over land and the powers of Gram Sabhas in Chhattisgarh. Under Rule 193 members speak without a motion and without a vote.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Hindu, 28 December 2026",
+     "u": ""
+    }
+   ],
+   "pre": [
+    "A discussion under Rule 193 of the Lok Sabha ends without voting. A motion under Rule 184 ends with a vote.",
+    "The Panchayats (Extension to Scheduled Areas) Act dates from 1996."
    ]
   }
  ]

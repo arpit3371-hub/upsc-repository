@@ -117,7 +117,7 @@
    "GS2",
    "GS4"
   ],
-  "gist": "The Electoral Bond Scheme was struck down unanimously for violating the voter's right to information under Article 19(1)(a).",
+  "gist": "The Electoral Bond Scheme was struck down unanimously, in two agreeing opinions, for violating the voter's right to information under Article 19(1)(a). Unlimited and undisclosed donations by companies also fell.",
   "use": "Political finance, transparency, right to information.",
   "line": "A voter's choice is free only when it is informed.",
   "src": "15 February 2024",
@@ -125,7 +125,7 @@
    "t": "Supreme Court judgment",
    "u": "https://api.sci.gov.in/supremecourt/2017/27935/27935_2017_1_1501_50573_Judgement_15-Feb-2024.pdf"
   },
-  "checked": "2026-12-23",
+  "checked": "2026-12-28",
   "topics": [
    "b07",
    "b16",
@@ -777,7 +777,7 @@
    "t": "NITI Aayog",
    "u": "https://niti.gov.in/aspirational-districts-programme"
   },
-  "checked": "2026-12-23",
+  "checked": "2026-12-28",
   "topics": [
    "b10",
    "c02",

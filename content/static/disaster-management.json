@@ -116,7 +116,7 @@
    "u": "https://en.wikipedia.org/wiki/Disaster_Management_Act,_2005"
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-28",
  "concepts": [
   {
    "h": "Law and institutions of disaster management",
@@ -262,6 +262,95 @@
     {
      "b": "Data",
      "t": "The Sixteenth Finance Commission recommended about 1.56 lakh crore rupees for 2026 to 2031."
+    }
+   ]
+  },
+  {
+   "q": "(a) What makes man-made disasters in mines, factories and crowds different from natural ones? (b) How should prevention be organised?",
+   "marks": 10,
+   "words": 150,
+   "intro": "The Disaster Management Act, 2005 covers man-made as well as natural disasters. Practice thinks mainly of floods and cyclones. The mine explosions of December 2026 at Chinakuri and in Meghalaya show the gap.",
+   "parts": [
+    {
+     "h": "(a) What is different",
+     "points": [
+      {
+       "b": "Known source",
+       "t": "The danger has an owner, who earns from the activity."
+      },
+      {
+       "b": "Preventable",
+       "t": "An inspection can stop it, while no inspection stops an earthquake."
+      },
+      {
+       "b": "No season",
+       "t": "Firms and organisers cannot wait for a warning from the weather office."
+      },
+      {
+       "b": "Legal duty",
+       "t": "In M.C. Mehta (1987) the Supreme Court made hazardous industry absolutely liable for harm."
+      },
+      {
+       "b": "Poor victims",
+       "t": "Contract workers and pilgrims carry most of the risk."
+      },
+      {
+       "b": "Hidden facts",
+       "t": "The operator may conceal errors, as the first hours after the Bhopal gas leak of 1984 showed."
+      },
+      {
+       "b": "Divided offices",
+       "t": "Labour, police, fire service and local body each see only a part."
+      }
+     ]
+    },
+    {
+     "h": "(b) Organising prevention",
+     "points": [
+      {
+       "b": "Safety report",
+       "t": "Every hazardous site should publish its risks and an emergency plan."
+      },
+      {
+       "b": "Filled posts",
+       "t": "Regulators such as the Directorate General of Mines Safety need inspectors."
+      },
+      {
+       "b": "Right to stop",
+       "t": "A worker who sees danger must be able to halt work without loss of pay."
+      },
+      {
+       "b": "Joint drills",
+       "t": "Firm, district and neighbours should practise twice a year."
+      },
+      {
+       "b": "Crowd limits",
+       "t": "Permission for events should state exits, doctors and the highest number of persons."
+      },
+      {
+       "b": "Near misses",
+       "t": "Reports of small failures without blame prevent the large one."
+      },
+      {
+       "b": "Follow-up",
+       "t": "A public list should show which advice of each inquiry has been carried out."
+      }
+     ]
+    }
+   ],
+   "close": "A flood tests the strength of a State. A mine disaster tests its attention, because somebody could have known.",
+   "plus": [
+    {
+     "b": "Law",
+     "t": "The Public Liability Insurance Act, 1991 provides quick relief to victims of accidents with hazardous substances."
+    },
+    {
+     "b": "Global frame",
+     "t": "The Sendai Framework 2015 to 2030 expressly includes man-made hazards."
+    },
+    {
+     "b": "Case",
+     "t": "Chinakuri, December 2026: the company counted 42 dead after a methane explosion."
     }
    ]
   }

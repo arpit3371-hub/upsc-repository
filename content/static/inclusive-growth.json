@@ -120,7 +120,7 @@
    "src": "Reference entries on Jan Dhan Yojana, UPI, self-help groups and microfinance; reports on the Social Security Code"
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-28",
  "qa": [
   {
    "q": "(a) Why has growth in India not been sufficiently inclusive? (b) Discuss the role of financial inclusion and social security in inclusive growth.",
@@ -228,6 +228,95 @@
     {
      "b": "Comparison",
      "t": "Thailand gave health cover to all in 2002 with a modest national income."
+    }
+   ]
+  },
+  {
+   "q": "(a) Why does high growth coexist with high unemployment of the young in India? (b) What policies can make growth richer in jobs?",
+   "marks": 10,
+   "words": 150,
+   "intro": "The economy grew by 7.7% in 2025-26 according to provisional estimates. In August 2026 unemployment among persons of 15 to 29 years stood at 15.1%, about three times the rate for all ages.",
+   "parts": [
+    {
+     "h": "(a) Reasons for the paradox",
+     "points": [
+      {
+       "b": "Capital instead of labour",
+       "t": "Growth comes from sectors that use machines and software more than hands."
+      },
+      {
+       "b": "Small factories stay small",
+       "t": "Firms fear rules and costs that begin with size."
+      },
+      {
+       "b": "Education without skill",
+       "t": "Degrees grow faster than the abilities that employers seek."
+      },
+      {
+       "b": "Waiting for government",
+       "t": "Many prepare for years for a few public posts."
+      },
+      {
+       "b": "Farm as refuge",
+       "t": "Agriculture still employs more than two fifths of workers and hides lack of work."
+      },
+      {
+       "b": "Women's barrier",
+       "t": "Distance, safety and care at home keep educated women out of jobs."
+      },
+      {
+       "b": "Regional gap",
+       "t": "Jobs arise in the south and west, while the young live in the north and east."
+      }
+     ]
+    },
+    {
+     "h": "(b) Policies for jobs",
+     "points": [
+      {
+       "b": "Labour-intensive exports",
+       "t": "Textiles, food processing, toys and leather should get cheap logistics and fair access to markets."
+      },
+      {
+       "b": "Reward for hiring",
+       "t": "Support should depend on new jobs and not only on investment."
+      },
+      {
+       "b": "Apprenticeship",
+       "t": "Practical learning in firms should be part of every course."
+      },
+      {
+       "b": "Care economy",
+       "t": "Creches and care for the old create work and free women for work."
+      },
+      {
+       "b": "Smaller towns",
+       "t": "Industry parks and rental housing near small towns shorten the journey."
+      },
+      {
+       "b": "Predictable recruitment",
+       "t": "A yearly calendar with safe examinations saves lost years."
+      },
+      {
+       "b": "Local services",
+       "t": "Repair, tourism and health can employ many with modest capital."
+      }
+     ]
+    }
+   ],
+   "close": "Growth is a means. Its quality is seen at eight in the morning, in the number of young people who know where they are going.",
+   "plus": [
+    {
+     "b": "Survey",
+     "t": "The Periodic Labour Force Survey has been published monthly since 2025."
+    },
+    {
+     "b": "Comparison",
+     "t": "Vietnam and Bangladesh created many factory jobs through garment exports."
+    },
+    {
+     "b": "Scheme",
+     "t": "The National Apprenticeship Promotion Scheme shares the stipend with employers."
     }
    ]
   }

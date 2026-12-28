@@ -1,0 +1,329 @@
+{
+  "id": "pa-civil-services",
+  "opt": "public-administration",
+  "topic": "pa2l44",
+  "topics": [
+    "pa2l44",
+    "pa2l45",
+    "pa2l46",
+    "pa2l47"
+  ],
+  "gs": "Paper II",
+  "subject": "Civil Services",
+  "title": "Civil services: constitutional position, capacity, good governance and discipline",
+  "summary": "Articles 309 to 323 and what courts made of them, the services and the way into them, training from Mussoorie to iGOT, thirty years of good governance initiatives, and the law of discipline.",
+  "intro": "Paper I treated recruitment, training and conduct as general problems of administration. This chapter looks at the Indian services themselves: the place that the Constitution gives them, the road by which people enter, and what the State does when they serve well or badly.",
+  "concepts": [
+    {
+      "h": "The constitutional position of the civil services",
+      "q": "\"The Constitution gives the civil servant a shield, not a throne.\" Discuss the constitutional position of the civil services in India.",
+      "paras": [
+        "**A chapter of its own.** Many constitutions mention ministers and judges and forget the officials. The Indian one gives them **Part XIV**. The makers knew why. The country was to change its rulers by vote every five years, and somebody had to keep the accounts, the courts supplied and the trains guarded in between. In October **1949** members attacked the officers of the old service. **Sardar Patel** answered that there would be no united India without a good all-India service which had the independence to speak out its mind.",
+        "**Rules without a law.** **Article 309** allows Parliament and the State legislatures to regulate recruitment and conditions of service by law. Until they do so, the President and the Governors may make rules. The exception has become the habit. For the All India Services there is an Act of **1951**, which mostly permits rules. For the great mass of central employees no general law exists after three quarters of a century. The working life of millions rests on **executive rules**, which can be altered by a notification.",
+        "**The pleasure of the President.** Under **Article 310** members of the civil services of the Union hold office during the pleasure of the President, those of the States during that of the Governor. The doctrine comes from England, where servants served the Crown. It could not be taken over unchanged by a republic. The Constitution itself limits it. Judges, the Comptroller and Auditor General and members of a Public Service Commission do not depend on this pleasure, and for civil servants the next Article ties the hand that holds the pen.",
+        "**The shield.** **Article 311** gives two safeguards. Nobody may be dismissed or removed by an authority **subordinate** to the one that appointed him. And nobody may be dismissed, removed or reduced in rank without an **inquiry** in which he learns the charges and can answer them. In **Parshotam Lal Dhingra** the Supreme Court held that temporary employees are protected too, if the order is in truth a **punishment**. Members of the defence services stand outside the Article. The **42nd Amendment** of 1976 took away the second hearing on the penalty.",
+        "**Three gaps in the shield.** No inquiry is needed after a **criminal conviction**, where an inquiry is **not reasonably practicable**, or where the **security of the State** forbids it. In **Tulsiram Patel (1985)** a Constitution Bench upheld these exceptions and pointed to the remedies of appeal and judicial review. They are not dead letters. In **Jammu and Kashmir** about eighty employees had been dismissed on grounds of security by the middle of 2025. The State must be able to act against a real danger. A power without hearing also tempts those who confuse danger with opposition.",
+        "**One service for two governments.** **Article 312** is a peculiar feature of Indian federalism. If the **Council of States** resolves by two thirds of the members present and voting that it is necessary in the national interest, Parliament may create an **All India Service**. The administrative and the police service were taken over in this form, and the Indian Forest Service followed in **1966**. The officer is recruited by the Union, works in a State and may be disciplined finally only by the Union. He is a bridge, and bridges are walked over from both sides.",
+        "**The guardians of the gate.** Articles **315 to 323** provide for Public Service Commissions. They conduct examinations and must be consulted on recruitment, promotion and discipline. Their members are protected almost like judges. Their advice is not binding. In **Manbodhan Lal Srivastava (1957)** the Supreme Court held that even a failure to consult does not make an order void. The weight of the Commission therefore rests on reputation, and on **Article 323**: the government must explain to Parliament why it has rejected advice.",
+        "**A court for servants.** The amendment of 1976 also inserted **Article 323A**, and since **1985** the Central Administrative Tribunal has decided disputes on service. In **L. Chandra Kumar (1997)** the Supreme Court restored the power of the High Courts to review its decisions. Few countries have so much litigation between the State and its own staff. It is a sign that rights are taken seriously, and also that the first decision is too often careless.",
+        "**Rights and restraints together.** A civil servant remains a citizen and does not leave the fundamental rights at the door. Equality under **Articles 14 and 16** governs every appointment, promotion and seniority list, and most disputes in the tribunals are fought with it. At the same time the State may restrict the conduct of its servants more than that of others, since they act in its name. The Constitution thus creates a peculiar person, a citizen with a second contract, whose terms are written by one side and examined by a judge.",
+        "**Shield or obstacle?** The **Second Administrative Reforms Commission** proposed to repeal Articles 310 and 311 and to put a **Civil Services Law** in their place, with values, fixed tenures, reviews after 14 and 20 years and an independent authority. Its critics answered that an honest officer needs protection in the Constitution, where a simple majority cannot reach it. Both had a point. The Article does not protect the lazy. Slow procedure does.",
+        "**Assessment.** The makers wanted officers who could contradict a minister in the file and obey him in the field. For this they gave security, and trusted that it would be used for courage. The Constitution has kept its side of the bargain. **What is missing is not another Article but the general law of 309, which has waited since 1950, and the protection of tenure, which no Article mentions.**"
+      ],
+      "src": "Constitution of India, Part XIV and Articles 310, 311, 312, 320 and 323A; Supreme Court in Parshotam Lal Dhingra, 1957, Manbodhan Lal Srivastava, 1957, Tulsiram Patel, 1985, and L. Chandra Kumar, 1997; Constituent Assembly Debates, October 1949; Second Administrative Reforms Commission, 15th Report, 2009, paragraph 2.4.1"
+    },
+    {
+      "h": "Structure, recruitment, training and capacity building",
+      "q": "\"India selects its officers with great care and then leaves their growth to chance.\" Examine recruitment, training and capacity building in the Indian civil services.",
+      "paras": [
+        "**Three storeys.** The building has three storeys. At the top stand the **All India Services**, the administrative, the police and the forest service, shared by the Union and the States. Then come the **Central Services**, such as those for foreign affairs, revenue, accounts, railways and post, divided into Groups A, B and C by rank. The third storey, by far the largest, belongs to the **States**, with their own civil, police and technical services. A citizen may live a whole life without meeting anybody from the first storey. The clerk, the constable and the nurse are the State.",
+        "**An old examination.** The idea of a **competitive examination** came to India early. After the Charter Act of 1853 and the report of the committee under **Macaulay**, the first open test for the Indian Civil Service was held in London in **1855**, before Britain used the method at home on a large scale. It was open in law and distant in geography. **Satyendranath Tagore** passed in **1863** as the first Indian. The demand to hold the examination in India as well became one of the first political demands of the educated class.",
+        "**A hundred years of a commission.** After the **Lee Commission** of 1924 the first **Public Service Commission** began work on **1 October 1926** under **Sir Ross Barker**. It became the Federal and in 1950 the **Union Public Service Commission**, and completed its century in October **2026**. In a country where many institutions are doubted, millions still believe that nobody can telephone this one. State commissions enjoy this trust more rarely. The Second Reforms Commission spoke of an **extensive loss of reputation** in many States through favouritism and delay.",
+        "**The present test.** The three steps of preliminary test, main examination and interview go back to the committee under **D.S. Kothari** and began in **1979**. An essay was added in **1993** after the **Satish Chandra** committee. An aptitude paper came in **2011**, provoked protest from candidates who had studied in Indian languages, and only needs to be passed since 2015. Each reform moved the balance between knowledge, reasoning and background a little. For the **2026** examination there were **933** places. The number of applicants was several hundred times larger. A test of this kind chooses well and wastes much.",
+        "**The empty chairs.** The best selection does not help if posts stay empty. On 1 January **2025** the administrative service had **6,877** sanctioned posts and **5,577** officers. Taking the three All India Services together, almost one post in five was vacant. An officer who runs two departments learns to sign quickly. The gap also weakens the Union, for States with too few officers hesitate to send them to Delhi.",
+        "**A side door.** Since **2018** some posts at the middle and senior levels have been offered to specialists from outside. By early 2026 there had been **63** appointments. The Second Reforms Commission had wanted certain senior posts opened to all sources, but under an **independent authority**. The advertisement of August 2024 for 45 posts was withdrawn because it contained no reservation. The question is not whether experts are useful. It is whether sixty persons can change a house of lakhs if nobody has prepared a room for them.",
+        "**Learning at the beginning.** Entrants of several services meet in a common **foundation course**, chiefly at the **Lal Bahadur Shastri National Academy** in Mussoorie, and those of the administrative service then spend a year in a district. The hills and the village are both intended to teach modesty. Phases of training in the middle of the career were added later. The Second Reforms Commission wanted more: training before **every promotion**, an evaluation after every course, and courses for the lowest staff, since they meet the citizen every day.",
+        "**Mission Karmayogi.** The programme of **2 September 2020** tries to change the principle. The officer should be developed for the **role** and not only according to rules and seniority. A **Capacity Building Commission** was set up in April **2021**, a company runs the platform **iGOT**, and the Cabinet Secretary's unit watches over results. By 27 March **2026** more than **1.53 crore** users had been enrolled and more than **8.3 crore** courses completed. No State had ever offered so much learning to so many of its servants.",
+        "**State academies.** The larger part of the public service is trained in the States. There the picture is modest. The Second Reforms Commission found induction courses in a few services only, institutes without a plan, and small budgets. Unwanted officers were posted there as a kind of storage. A constable or a village official may serve thirty years on the lessons of the first three months. The Commission asked for regional and district centres under a strong **State institute**. Whoever wants better government should begin with the trainers.",
+        "**What the numbers do not say.** Eight crore certificates are not eight crore improvements. A course of twenty minutes can be finished while tea is being served. The old weakness lies elsewhere. The posting of an officer hardly depends on what he has learned. A doctor of agriculture may be sent to the department of sport. As long as **training and placement** do not speak to each other, learning remains a private virtue. The Reforms Commission proposed to assign a **domain** to each officer after thirteen years. This simple step is still outstanding.",
+        "**Assessment.** The entrance to the Indian services is strict, fair and admired. Behind it the corridor is badly lit. **Selection finds talent, training gives it direction, and only posting lets it work.** The test of the next years is whether the platform with its crores of users will reach the file on which transfers are decided."
+      ],
+      "src": "Rajya Sabha reply of 12 February 2026 on cadre strength and lateral entry; Union Public Service Commission, history; Second Administrative Reforms Commission, 15th Report, 2009, paragraph 2.4.6; Press Information Bureau, 2 September 2020 and 2 April 2026 on Mission Karmayogi; Capacity Building Commission"
+    },
+    {
+      "h": "Good governance initiatives",
+      "q": "\"Good governance in India has moved from promise to right, and must now move from portal to person.\" Discuss the main initiatives since 1997.",
+      "paras": [
+        "**A phrase with a history.** The **World Bank** described governance in **1992** as the manner in which power is exercised in the management of a country's economic and social resources for development. The word **good** came with conditions for loans, and many in the South distrusted it. India took over the phrase and gave it a domestic meaning. In every constituency people were asking the same thing without the vocabulary: why does an honest application need three visits?",
+        "**The conference of 1997.** On **24 May 1997** the Chief Ministers met in Delhi and adopted an **Action Plan for Effective and Responsive Government**. It had three parts: accountable administration, transparency with a right to information, and measures against corruption. From it came the **citizens' charters**, with which railways, post, telecom and ration offices promised standards of service. The promise was new and voluntary. Many charters were written by the office itself, hung behind a door and binding on nobody.",
+        "**Information becomes a right.** The breakthrough came from below. In the villages of Rajasthan the **Mazdoor Kisan Shakti Sangathan** had read out muster rolls in public hearings and found the names of the dead among the paid. The **Right to Information Act** of **2005** turned this practice into law. An answer is due within **thirty days**, and the official who refuses without reason pays himself. No other reform has changed the behaviour of the file so much. It has also cost lives, since a question about a building or a contract can be dangerous.",
+        "**Service becomes a right.** **Madhya Pradesh** went further in **2010** with a law that guarantees certain services within a fixed time and fines the official who is late. **Bihar** and many others followed. A Union bill on charters and grievances lapsed in **2014**. Here lies a useful distinction. A charter tells the citizen what he may hope for. A guarantee tells him what he may **demand**, and from whom. The laws work best where the application receives a number and the delay becomes visible without a complaint.",
+        "**The electronic State.** The **National e-Governance Plan** of **2006** brought service centres into villages. Later came the digital identity, direct transfers and the wallet for documents. **PRAGATI**, begun in March **2015**, lets the Prime Minister review delayed projects with secretaries and Chief Secretaries on a screen. Middlemen lost much of their trade. A new dependence grew. When the fingerprint of an old labourer is not recognised, there is no one at the counter with the authority to believe his face.",
+        "**Complaints on a portal.** The central portal **CPGRAMS** shows what steady attention can achieve. According to the government the average time for settling a complaint in central ministries fell from **157 days** in 2014 to **13 days** in 2026. The limit is 21 days. The figure deserves respect and a question. **Disposed of** means that the file is closed, and not that the citizen is satisfied. Calls to complainants and the study of causes are therefore the better half of the reform.",
+        "**Measuring the States.** On 25 December **2019** the government published a **Good Governance Index**, which compares States in ten sectors, from agriculture to justice. Such tables stir ambition. They also reward what can be counted. A State may rise in the ranking because it has reported better, and the weak State learns that it is weak, which it knew.",
+        "**Competition of examples.** Much was not ordered from above. Kerala gave plan money to its villages, Andhra Pradesh and Telangana made **social audit** of rural employment regular, and many districts invented single counters. The Union gives awards for such work and collects the cases. An innovation often leaves with the officer who invented it. Only a rule, a budget and a trained successor turn an idea into an institution.",
+        "**The common pattern.** Looking back one sees four stages: **promise** in the charter, **right** in the law, **speed** in the portal and **comparison** in the index. Each answered a weakness of the one before. The Second Reforms Commission added a method for the office itself, **Sevottam**, which joins charter, grievance and capacity to deliver. The initiatives are strongest where they support each other and weakest where each department opens its own window.",
+        "**Two States of the same citizen.** The success is uneven. A trader in a large town renews a licence on a telephone in ten minutes. A widow in a hill district walks to an office for a pension that has been stopped by a mistake in the spelling of her name. The same law and the same portal exist for both. The difference lies in **language, distance and confidence**. Initiatives that start from the desk of the capital reach the confident first. Those that begin with a camp in the village, a helper at the service centre or a public hearing reach the other half, and cost more patience than money.",
+        "**What remains outside.** Good governance is easily reduced to convenience. A passport in a week is excellent. But governance also asks who was consulted before the forest was cleared, whether a commission has members, and whether a critic may speak. The scholars who warned against the term feared precisely this, a government **efficient** in service and deaf in argument. Participation and the **rule of law** stand in every definition and seldom in the ranking.",
+        "**Assessment.** In thirty years the citizen has moved from petitioner to applicant with a number, and sometimes to holder of a right. That is real progress. The next step is less spectacular. **Fill the information commissions, give the guarantee of service the force of law everywhere, and keep one human being at the counter who may decide.**"
+      ],
+      "src": "World Bank, Governance and Development, 1992; Conference of Chief Ministers, 24 May 1997; Right to Information Act, 2005; Press Information Bureau, 11 February, September and December 2026 on public grievances; Department of Administrative Reforms and Public Grievances on the Good Governance Index"
+    },
+    {
+      "h": "Code of conduct and discipline",
+      "q": "\"Discipline in Indian administration is severe in the rule book and mild in the calendar.\" Critically examine the system of conduct and discipline.",
+      "paras": [
+        "**Two halves of one idea.** Conduct says how a civil servant should behave, and discipline what happens when this is forgotten. The rules on **conduct** of 1964 and 1968 were described in Paper I already. They list absolute integrity, devotion to duty and nothing unbecoming, and since **2014** also neutrality, courtesy and responsiveness to the weak. Here the question is the second half. A rule that is never enforced teaches the opposite of what it says.",
+        "**The ladder of penalties.** The **Classification, Control and Appeal Rules** of **1965** know two groups. **Minor** penalties are censure, delay of promotion, recovery of a loss from pay and the withholding of increments. **Major** penalties are reduction to a lower grade, compulsory retirement, **removal** and **dismissal**. The last two sound alike. A removed person may be employed by the government again, and a dismissed person ordinarily not. A transfer is no penalty in law. In life it is the most common.",
+        "**The road of an inquiry.** For a major penalty the road is long. A **charge sheet** states the misconduct, the documents and the witnesses. The employee replies. An inquiry officer hears both sides, and a colleague may assist the accused. The report goes to the disciplinary authority, often to the **Vigilance Commission** and to the Public Service Commission for advice. In **Karunakar (1993)** the Supreme Court held that the employee must receive a copy of the **report** before the decision. Fairness was improved, and one more stage was added.",
+        "**Suspension.** An officer may be **suspended** while a serious charge is examined. It is not a punishment, and nobody believes this. The person receives a part of the pay, and the neighbours receive a topic. In **Ajay Kumar Choudhary (2015)** the Supreme Court said that suspension should not last beyond **three months** if no charge sheet has been served in that time. The judgment recognised what lawyers call process as punishment. Long suspension ruins the innocent and pays the guilty for staying at home.",
+        "**The guardians.** The **Central Vigilance Commission** was created in **1964** on the advice of the **Santhanam Committee** and received a law in **2003**. It advises on cases of corruption and supervises vigilance officers in the departments. It has no police of its own and cannot punish. Criminal cases go to other agencies, and prosecution needs the **sanction** of the government. This protects officers against revenge. It can also protect them against justice, when the sanction is neither given nor refused.",
+        "**Why it takes so long.** Several causes work together. Inquiry officers do this work beside their own. Files wander for advice. Witnesses are transferred. Each party finds advantage in delay: the accused hopes for retirement, and the department for silence. In the end the punishment often falls on the **small** employee whose case is simple, while the large case is too complicated to be finished. A discipline that catches the late clerk and misses the rich engineer has lost its authority.",
+        "**Retirement in the public interest.** Beside the penal road runs a quiet one. The **Fundamental Rules** allow the government to retire an employee after a certain age or length of service, with notice and pension, if this serves the public interest. It carries no stigma and needs no inquiry. Used on honest records it removes dead wood. Used as a threat it replaces the open charge by a whisper. Courts have therefore asked whether the decision rests on the **whole record**.",
+        "**Property and gifts.** The rules demand yearly returns of property, reports on larger transactions and restraint with gifts. In practice returns are filed and rarely compared with the way of life of the person who files them. The **Prevention of Corruption Act** punishes possession of wealth that cannot be explained, but a criminal case comes at the end of the road. A simple comparison by a small unit in each ministry could notice at the beginning what the police discover after retirement. Prevention of this kind is cheap and unpopular.",
+        "**The other injustice.** Discipline also fails when it is too quick. An officer who refuses an unlawful order may suddenly face three old complaints. In **T.S.R. Subramanian (2013)** the Supreme Court asked that oral instructions be recorded. A written order is the cheapest protection known to administration. Where it is missing the rules on conduct can be turned against the very quality that they praise.",
+        "**Proposals.** The **Second Reforms Commission** wanted a simpler law. The heavy penalties should be imposed by an authority at least **three levels** above the employee, others by one two levels above, and never without a hearing. Heads of organisations should shape the procedure under general guidelines. To this one can add full-time inquiry officers, a limit of time for every stage, video evidence, and a public yearly table of cases begun and finished in each ministry.",
+        "**Assessment.** A good system of discipline has three qualities. It is **predictable**, so that all know the rule. It is **quick**, so that the lesson is connected with the deed. And it is **equal**, so that rank does not count. India's rules have the first, seldom the second and too rarely the third. **The honest majority of civil servants suffers most from this, since it shares the reputation of those who were never judged.**"
+      ],
+      "src": "Central Civil Services (Conduct) Rules, 1964 and (Classification, Control and Appeal) Rules, 1965, Rules 11 and 14; All India Services (Conduct) Rules, 1968, as amended in 2014; Supreme Court in Managing Director, ECIL v. B. Karunakar, 1993, and Ajay Kumar Choudhary, 2015; Central Vigilance Commission Act, 2003; Second Administrative Reforms Commission, 15th Report, 2009"
+    }
+  ],
+  "sections": [
+    {
+      "h": "The constitutional frame",
+      "paras": [],
+      "table": {
+        "head": [
+          "Article",
+          "Content",
+          "Point to remember"
+        ],
+        "rows": [
+          [
+            "309",
+            "recruitment and conditions of service",
+            "rules serve in place of a general law"
+          ],
+          [
+            "310",
+            "office during pleasure",
+            "judges, the Auditor General and Commission members are outside"
+          ],
+          [
+            "311",
+            "safeguards against dismissal",
+            "three exceptions, no protection for the defence services"
+          ],
+          [
+            "312",
+            "All India Services",
+            "resolution of the Council of States by two thirds"
+          ],
+          [
+            "315 to 323",
+            "Public Service Commissions",
+            "advice not binding, refusal to be explained to Parliament"
+          ],
+          [
+            "323A",
+            "administrative tribunals",
+            "review by High Courts since 1997"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Four stages of good governance initiatives",
+      "paras": [],
+      "table": {
+        "head": [
+          "Stage",
+          "Example",
+          "Weakness that led to the next"
+        ],
+        "rows": [
+          [
+            "Promise",
+            "citizens' charters, 1997",
+            "no consequence for failure"
+          ],
+          [
+            "Right",
+            "information 2005, services from 2010",
+            "slow and unknown to the poor"
+          ],
+          [
+            "Speed",
+            "portals, direct transfers, CPGRAMS",
+            "the person without access"
+          ],
+          [
+            "Comparison",
+            "Good Governance Index, 2019",
+            "counts what is easy to count"
+          ]
+        ]
+      }
+    }
+  ],
+  "traps": [
+    "Article 311 protects holders of civil posts and not members of the armed forces.",
+    "The Indian Forest Service was created in 1966 after the Constitution, under Article 312.",
+    "Advice of the Union Public Service Commission does not bind the government.",
+    "Removal does not normally bar a person from future government employment. Dismissal ordinarily does.",
+    "The Capacity Building Commission of 2021 is not a constitutional body.",
+    "Suspension is not listed among the penalties of the Rules of 1965."
+  ],
+  "q": {
+    "text": "\"Independent India kept the steel and changed the frame.\" Discuss the constitutional position, capacity and discipline of the civil services with reference to good governance.",
+    "marks": 20,
+    "frame": [
+      "Introduction: Patel's defence of 1949.",
+      "Constitution: Articles 309 to 323, shield and exceptions.",
+      "Capacity: selection, vacancies, Karmayogi, posting.",
+      "Governance: charter, right, portal, index.",
+      "Discipline: rules, delay, unequal use.",
+      "Way forward: a civil services law with tenure.",
+      "Conclusion: security in exchange for courage."
+    ]
+  },
+  "sources": [
+    {
+      "t": "Constitution of India, Legislative Department",
+      "u": "https://legislative.gov.in/constitution-of-india/"
+    },
+    {
+      "t": "Supreme Court: Union of India v. Tulsiram Patel",
+      "u": "https://main.sci.gov.in/judgment/judis/9242.pdf"
+    },
+    {
+      "t": "Second Administrative Reforms Commission, 15th Report, on the Civil Services Law and training",
+      "u": "https://delhihighcourt.nic.in/files/reports/second_administrative_reforms_commission_fifteenth_report_state_and_district_administration.pdf"
+    },
+    {
+      "t": "DD News: the Union Public Service Commission at 100",
+      "u": "https://ddnews.gov.in/en/union-public-service-commission-at-100-a-century-of-meritocracy-and-inclusion/"
+    },
+    {
+      "t": "North Block South Block: cadre strength, reply in the Rajya Sabha",
+      "u": "https://www.northblocksouthblock.com/govt-tables-comprehensive-cadre-wise-bureaucratic-data-in-rs/"
+    },
+    {
+      "t": "PIB: Mission Karmayogi, 2 September 2020",
+      "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=1650635"
+    },
+    {
+      "t": "PIB: capacity building, 2 April 2026",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2248436"
+    },
+    {
+      "t": "Capacity Building Commission",
+      "u": "https://cbc.gov.in/about-cbc"
+    },
+    {
+      "t": "PIB: public grievances, 11 February 2026",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2226247"
+    },
+    {
+      "t": "PIB: annual report on public grievances, December 2026",
+      "u": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2355311"
+    },
+    {
+      "t": "Indian Kanoon: Rule 11 of the Rules of 1965",
+      "u": "https://indiankanoon.org/doc/24946813/"
+    },
+    {
+      "t": "Indian Kanoon: Rule 14 of the Rules of 1965",
+      "u": "https://indiankanoon.org/doc/112539316/"
+    },
+    {
+      "t": "AIR News: dismissals in Jammu and Kashmir, June 2025",
+      "u": "https://www.newsonair.gov.in/jk-lg-manoj-sinha-dismisses-3-govt-employees-for-terror-links-under-article-311"
+    },
+    {
+      "t": "The Print: a century of the Commission",
+      "u": "https://theprint.in/ground-reports/a-century-of-upsc-a-colonial-tool-rewired-by-protests-committees-even-scandal/2741496"
+    }
+  ],
+  "updated": "2026-12-28",
+  "qa": [
+    {
+      "q": "\"Article 311 protects the corrupt and frightens nobody.\" Critically examine the statement and suggest reforms.",
+      "marks": 20,
+      "words": 400,
+      "paras": [
+        "The statement expresses a common anger. **Article 311** forbids the dismissal of a civil servant by a subordinate authority and without an inquiry. Disciplinary cases often last for years, and the public concludes that the Constitution shelters wrongdoers. The conclusion is only partly right.",
+        "The Article was written for the opposite person. **Sardar Patel** wanted officers with the independence to speak out their minds. Without a hearing every honest report on a contractor could cost a career. In **Parshotam Lal Dhingra** the Supreme Court extended the protection to temporary staff, because power is most easily abused against the weak.",
+        "Nor is the shield without gaps. **Tulsiram Patel (1985)** upheld dismissal without inquiry after a conviction, where an inquiry is not practicable, and for the security of the State. Dismissals in **Jammu and Kashmir** show that the last clause is used. Compulsory retirement in the public interest needs no inquiry at all.",
+        "The real obstacle is **procedure**. The Article asks for a charge and a hearing, which could be finished in months. The Rules of 1965 and practice add advice, consultation and repetition. Inquiry officers work beside their other duties. Sanction to prosecute waits. A guilty officer hides behind the calendar and not behind the Constitution.",
+        "The **Second Administrative Reforms Commission** drew another conclusion. It wished to repeal Articles 310 and 311 and to place the safeguards in a **Civil Services Law**. A law could be modernised more easily. It could also be weakened by a simple majority, and at the present state of political pressure this risk is considerable.",
+        "A better course keeps the Article and reforms what surrounds it: full-time inquiry officers, limits of time for each stage, digital records, one consultation instead of three, and a public table of pending cases. **Fixed tenure** and written orders should protect the honest at the same time.",
+        "The statement is therefore unjust to the Article and just to the system. **A hearing is not a favour to the guilty. It becomes one only when it never ends.**"
+      ],
+      "plus": [
+        {
+          "b": "Case",
+          "t": "Ajay Kumar Choudhary (2015): no suspension beyond three months without a charge sheet."
+        },
+        {
+          "b": "Report",
+          "t": "Second Reforms Commission: reviews after 14 and 20 years of service."
+        },
+        {
+          "b": "Comparison",
+          "t": "The defence services stand under Article 310 without the protection of Article 311."
+        },
+        {
+          "b": "Data",
+          "t": "About eighty employees dismissed under Article 311(2)(c) in Jammu and Kashmir by mid-2025."
+        }
+      ]
+    },
+    {
+      "q": "Does Mission Karmayogi mark a real break in the training of Indian civil servants?",
+      "marks": 15,
+      "words": 250,
+      "paras": [
+        "Training in India was long an affair of the beginning. The recruit went to an academy, and afterwards experience was supposed to do the rest. **Mission Karmayogi**, approved on **2 September 2020**, promises to replace this by learning throughout the career, and to move from **rules to roles**.",
+        "Much is new. The offer reaches clerks and constables as well as secretaries. A **Capacity Building Commission** prepares plans with every ministry, and the platform **iGOT** had more than **1.53 crore** users in March 2026. Competences are described for the post, so that a gap can be seen. The Second Reforms Commission had asked for training at all levels for the same reason.",
+        "Yet the break is not complete. A completed course is counted, while a changed habit is not. Short digital lessons suit rules and software better than judgement, tact or courage. Above all, **placement** still follows seniority and political wishes. A competence that has no influence on the posting is a decoration.",
+        "The mission would become a turning point by three steps. Citizens and colleagues should test the result, and not only the platform. Domains should be assigned in the middle of the career, as the Commission proposed after **thirteen years**. And practical work under a mentor must stand beside the screen.",
+        "It is thus a real change of **scale** and a possible change of **principle**. **The break will be complete on the day on which an officer is chosen for a post because of what he has learned.**"
+      ],
+      "plus": [
+        {
+          "b": "Data",
+          "t": "More than 8.3 crore course completions and over 4,600 courses by 27 March 2026."
+        },
+        {
+          "b": "Institution",
+          "t": "Karmayogi Bharat, the company that runs the platform, was set up in 2022."
+        },
+        {
+          "b": "Report",
+          "t": "National Training Policy, 1996: the older frame that the Reforms Commission wished to see monitored."
+        }
+      ]
+    },
+    {
+      "q": "The advice of the Union Public Service Commission is not binding. Why is the institution nevertheless powerful?",
+      "marks": 10,
+      "words": 150,
+      "paras": [
+        "**Article 320** requires consultation on recruitment, promotion and discipline. In **Manbodhan Lal Srivastava (1957)** the Supreme Court held that advice does not bind and that even a failure to consult does not make an order void.",
+        "The power has other sources. The Commission conducts the examinations itself, and without its list there are no candidates to appoint. Its members can be removed only through the procedure of **Article 317**, and after office their further employment is restricted. Under **Article 323** the government must explain to Parliament why it did not accept advice, and few ministries like to do so.",
+        "The strongest source is **trust**, earned since **1926**. State commissions have the same text and often less standing, as the Second Reforms Commission observed. The comparison teaches that a constitutional guarantee is a frame. **Reputation is painted into it by those who hold office.**"
+      ],
+      "plus": [
+        {
+          "b": "Date",
+          "t": "First Public Service Commission: 1 October 1926, chairman Sir Ross Barker."
+        },
+        {
+          "b": "Limit",
+          "t": "Lateral entry and recruitment by other agencies reduce the field of the Commission."
+        }
+      ]
+    }
+  ]
+}

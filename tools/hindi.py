@@ -33,7 +33,7 @@ def files():
     G = lambda p: sorted(glob.glob(B + p), reverse=True)
     st = [f for f in G('static/*.json') if not f.endswith('index.json')]
     opt = [f for f in st if os.path.basename(f).startswith(('psir-', 'soc-', 'pa-'))]
-    top = [f for f in G('*.json') if os.path.basename(f) not in ('search.json', 'help.json', 'repository.json')]
+    top = [f for f in G('*.json') if os.path.basename(f) not in ('search.json', 'help.json', 'repository.json', 'papers.json')]
     return top + [B + 'static/index.json'] + G('syllabus/*.json') + G('days/*.json') + G('months/*.json') + [f for f in st if f not in opt] + sorted(opt)
 ABB = r'(?:\b(?:Dr|Mr|Mrs|Ms|St|No|Nos|Art|Arts|Sec|vs|v|cf|etc|viz|Prof|Smt|Shri|Lt|Gen|Col|Govt|Ltd|Co|Rs|p|pp|ed|vol|approx|Jr|Sr|Mt|Fr|B\.C|A\.D|i\.e|e\.g)|\b[A-Z](?:\.[A-Z])*)\.$'
 def sents(p):

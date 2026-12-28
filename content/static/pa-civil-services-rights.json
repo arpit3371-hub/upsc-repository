@@ -1,0 +1,398 @@
+{
+  "id": "pa-civil-services-rights",
+  "opt": "public-administration",
+  "topic": "pa2l48",
+  "topics": [
+    "pa2l48",
+    "pa2l49",
+    "pa2l50",
+    "pa2l51",
+    "pa2l52"
+  ],
+  "gs": "Paper II",
+  "subject": "Civil Services",
+  "title": "Civil services: associations, political rights, grievances, neutrality and activism",
+  "summary": "Who may speak for the staff and who must listen, how far a public servant may be a political citizen, where an employee takes a complaint, what neutrality has meant from 1854 to today, and when an officer may act on his own conviction.",
+  "intro": "The first half of this unit described what the State gives its servants and what it demands from them. The second half asks what remains to them as citizens. They may combine, vote, complain, advise and sometimes resist. In each case the same question returns: how much freedom can an administration bear that must serve every government and every citizen alike?",
+  "concepts": [
+    {
+      "h": "Staff associations",
+      "q": "\"The Indian State recognises the associations of its staff more easily on paper than at the table.\" Discuss with reference to recognition rules and joint consultation.",
+      "paras": [
+        "**Why servants combine.** A single clerk has no weight against a ministry. He cannot bargain about his pay, because it is fixed by a commission for millions. He cannot threaten to leave, because another waits for his chair. Combination gives him a voice, and it gives the State something too: one partner instead of a thousand petitions. **Associations** carry information upwards that no official report contains, for example that a new form cannot be filled in or that a night shift is dangerous. They also civilise anger. Where nobody may speak for the staff, the staff speaks through delay.",
+        "**A right with a history.** **Article 19** guarantees the freedom to form associations or unions, and a public servant does not lose it on the day of appointment. The rules of the 1950s thought otherwise. One of them forbade employees to join an association that the government had not recognised. In **O.K. Ghosh (1962)** the Supreme Court struck this rule down. The State may refuse to negotiate with a body, but it may not use recognition as a lock on the right itself. In the same year **Kameshwar Prasad** protected the peaceful and orderly demonstration, and refused to find a fundamental right to **strike**. These two lines have held ever since.",
+        "**The uniform is different.** **Article 33** allows Parliament to limit fundamental rights of the armed forces and of forces charged with public order. For the police it did so by the Act of **1966**. Members may not join a trade union or a political association without permission. In **1986** the Supreme Court upheld this order in a case brought by an association of the Delhi police, whose recognition had been withdrawn. The reason is plain, since a force that bargains with its weapons in hand is no longer a servant. The price is plain as well. Constables have few channels for complaints about hours, leave and housing, and their discontent surfaces late.",
+        "**Recognition by numbers.** For civilian employees the rules of **1993** decide who may speak. An association must consist of government servants and pursue their common service interests. It must not serve a caste, a religion or a party. It needs a membership of at least **35 per cent** of the category. A second body may be recognised with less, if it commands at least **15 per cent**. Membership is counted through deductions from salary, the **check-off** system, which replaces claims by figures. This is a sound principle. It favours large and old bodies over new ones, and it leaves small scientific or technical groups without a voice.",
+        "**The table.** Recognised associations sit in the **Joint Consultative Machinery** of **1966**. The Second Pay Commission had suggested it in **1959**, and the great strike of 1960 had shown the need. There is a **National Council** under the Cabinet Secretary, departmental councils and office councils. Three matters may go to a **Board of Arbitration**: pay and allowances, weekly hours of work, and leave. The award binds both sides, subject to the authority of Parliament. Promotions, transfers and individual cases remain outside. For its time the scheme was generous, and it has kept central employment largely peaceful for sixty years.",
+        "**Empty chairs.** Its practice is less impressive. The National Council met for the 49th time on **11 May 2026**. The meeting before had taken place on 26 June **2021**. Five years are a long pause for a body that should meet regularly. The staff side reported that **13** applications for recognition were pending in various ministries and that many departmental councils had therefore ceased to work. The chairman asked the ministries to examine the cases. So the chain breaks at its first link. Without recognition there is no council, without a council there is no consultation, and questions that could have been settled in an office wait for a pay commission.",
+        "**Associations of the higher services.** The bodies of the All India Services are of another kind. They are **voluntary** clubs of officers who sit on the side of the employer when others bargain. They defend their members, as in the suspension of a young officer in Uttar Pradesh in 2013. They also protect their posts against other services, and the rivalry between the services has often delayed reform. Yet one of them once turned against its own members. In December **1996** officers in Uttar Pradesh voted by secret ballot on the most corrupt among them. The names were not officially announced at the time, but the idea that a service can judge itself has not been forgotten.",
+        "**Those outside.** The largest group has no seat at all. Offices are cleaned, guarded and increasingly run by **contract and outsourced** workers, who are employed by an agency and commanded by the State. The rules of 1993 speak of government servants and so pass over them. In 2026 the staff side put their facilities on the agenda. That is a beginning, and a delicate one, because permanent staff and contract staff do not always have the same interest.",
+        "**What critics say.** Some hold that associations protect the lazy, oppose machines and politicise offices. There is truth in it. Leaders with seats for life, ties to parties and protests against attendance systems have done harm. Others answer that a weak association is more irresponsible than a strong one, because it has nothing to lose. **J.H. Whitley**, whose councils of **1917** were the model, believed that responsibility comes with a share in decisions. Experience supports him more than his critics. Where councils meet, strikes are rare.",
+        "**Assessment.** India has solved the legal question and neglected the practical one. The right exists, the rules are fair in principle, and the machinery stands. What is missing is the habit of using it. **A council that meets every four months costs a room and an afternoon. A council that meets every five years costs the belief that it is worth asking.**"
+      ],
+      "src": "Constitution of India, Articles 19 and 33; Supreme Court in Kameshwar Prasad, 1962, O.K. Ghosh, decided 30 October 1962, and Delhi Police Non-Gazetted Karmachari Sangh, 1986; Central Civil Services (Recognition of Service Associations) Rules, 1993; Minutes of the 49th meeting of the National Council, 11 May 2026"
+    },
+    {
+      "h": "Political rights",
+      "q": "\"A civil servant is asked to be a full citizen in the polling booth and half a citizen outside it.\" Critically examine the political rights of public servants in India.",
+      "paras": [
+        "**The dilemma.** Democracy lives from participation, and administration from trust. A tax officer who campaigns for a party may still assess everybody fairly, but the shopkeeper from the other party will not believe it. **Appearance** counts here as much as conduct. If on the other hand millions of educated people are silenced for forty years, public debate loses those who know most about how the State works. Every country must draw a line between these two losses, and no two draw it at the same place.",
+        "**What is allowed.** A public servant in India may **vote**. He need not tell anybody for whom, and it is wiser not to. He may hold opinions, read what he likes, and join religious, cultural and professional bodies. He may attend to his duties at elections, and most polling stations are run by teachers and clerks. The secret ballot is the one political act that the State leaves to him entirely.",
+        "**What is forbidden.** **Rule 5** of the conduct rules of **1964** is broad. A government servant may not be a member of a political party or be otherwise associated with it, or with any organisation that takes part in politics. He may not assist a political movement or canvass in an election. He must try to prevent members of his family from subversive activity, and report if he cannot. The rules for the All India Services say nearly the same. **Rule 9** adds a ban on public criticism of the government. To contest an election he must first **leave the service**, since the Constitution bars holders of an office of profit from the legislatures.",
+        "**The law of elections.** Parliament added sharper tools. Under **Section 134A** of the Act of **1951** a government servant who acts as election agent, polling agent or counting agent of a candidate can be sent to prison for up to three months. Officials who conduct an election and act for a candidate commit an offence under **Section 129**. For the candidate it is a **corrupt practice** under Section 123(7) to obtain the help of government servants for his election. The last rule has the longest teeth, because it can cost the seat.",
+        "**Being there is not taking part.** How far does the ban reach? In **Lipika Paul (2020)** a clerk in Tripura faced charges shortly before her retirement, because she had been seen at a rally of a party in December 2017. The High Court distinguished **presence** from **participation**. A person may go to a meeting to listen, even to a party that he dislikes. Government servants are not devoid of free speech, the Court held, and only the limits set by a valid rule bind them. The judgment concerns a rule of a State, but the thought is general: a ban on politics is not a ban on curiosity.",
+        "**When is an organisation political?** The rule speaks of organisations that take part in politics, and the government decides in case of doubt. The Rashtriya Swayamsevak Sangh was named in circulars of 1966, 1970 and 1980 as a body whose activities were closed to central employees. On **9 July 2024** the Department of Personnel removed the name from them, while a petition was pending in the High Court of Madhya Pradesh. Supporters saw the end of an injustice towards a cultural body. Opponents feared for neutrality. For the student of administration the point is another one. A list that is made and unmade by circular shifts with governments. A general test, applied to all organisations alike, would be more stable.",
+        "**Criticism in the age of the screen.** The rules come from a time of letters to the editor. Today a remark reaches a million people before lunch. In April **2026** Kerala suspended a senior officer who was accused of criticising the government in public debates and in social media. In September press reports said that the Centre was considering a code for the conduct of its staff on social media. Such a code should separate three things that are often mixed: secrets, which must be kept, insults, which are nobody's right, and **reasoned opinion** on matters outside one's own desk, which harms no one.",
+        "**Two other models.** Britain sorts its civil servants into **three groups**. The politically free, mostly in industrial and similar grades, may take part in all activities. The intermediate group needs permission. Only the restricted group near policy is kept out of national politics. The United States began strictly with the **Hatch Act** of **1939**. The reform of **1993** allowed most federal employees political activity in their free time, while officials in sensitive agencies remain further restricted. Both systems ask what a person does, and not only by whom he is paid. India treats the gardener like the Home Secretary.",
+        "**The door between office and politics.** The opposite problem is the officer who leaves on Friday and becomes a candidate on Monday. The Election Commission proposed a **cooling-off** period in **2012**. In **Vivek Krishna (2022)** the Supreme Court declined to order one and left the matter to the legislature. A waiting time restricts the right to stand for election, which is a weighty objection. But without it the last years of service may become a long application to a party, and every past decision looks different in retrospect.",
+        "**Assessment.** The restrictions are justified at the top, where policy is made, and at the counter, where a citizen depends on one official. For the great number between them they are wider than necessary. **A graded system by function, a clear test for organisations and a short waiting time before candidature would give more freedom to the many and more neutrality to the few on whom it depends.**"
+      ],
+      "src": "Central Civil Services (Conduct) Rules, 1964, Rules 5 and 9; Representation of the People Act, 1951, Sections 123(7), 129 and 134A; High Court of Tripura in Lipika Paul, 9 January 2020; Supreme Court in Vivek Krishna, 18 April 2022; Department of Personnel, memorandum of 9 July 2024"
+    },
+    {
+      "h": "Grievance redressal mechanism",
+      "q": "\"The Indian public servant has many places to complain and few where he is heard in time.\" Examine the machinery for the redressal of grievances of civil servants.",
+      "paras": [
+        "**The complaint of the servant.** Paper I explained what a grievance is and why it should be heard near the place where it arises. Here the question is the Indian machinery for people in the public service. It should not be confused with the machinery for citizens. The central portal **CPGRAMS** expressly does not take up complaints of government employees about their own **service matters**. The State thus built a fast road for the public and left its own staff on the old one.",
+        "**What they complain about.** Four groups recur. The first concerns the **career**: seniority, promotion that comes too late, adverse remarks. The second concerns **money**: pay fixation, allowances, arrears, pension. The third concerns **place**: transfer, quarters, separation of couples. The fourth concerns **dignity**: discrimination, harassment, humiliation before colleagues. The first two can be settled by rules. The last two depend on people, and that is why they so often remain unsettled.",
+        "**The first step.** The ordinary way is the **representation** to the immediate superior, who should decide or pass it on. Instructions of the Department of Personnel warn employees not to skip levels, not to send copies to outsiders and not to bring **political influence** to bear, which is itself misconduct. This order makes sense. It has one weakness. In the matter of a transfer or an adverse remark the immediate superior is often the author of the grievance, and the paper travels to the person against whom it is written.",
+        "**Appeal and review.** Against penalties the rules of **1965** provide an **appeal** to a higher authority and beyond it a revision. The higher authority examines whether the procedure was followed and whether the penalty is excessive. Collective matters go to the councils of the **Joint Consultative Machinery**, which excludes individual cases. For harassment of women at the workplace the law of **2013** requires an **internal committee** with an outside member, and in government its report has the weight of a disciplinary inquiry. This is the best designed of all channels, since it does not depend on the superior.",
+        "**A court of their own.** Before 1985 service disputes choked the High Courts. **Article 323A** of 1976 opened the way to tribunals, and the **Central Administrative Tribunal** began on **1 November 1985**. It has a Principal Bench in Delhi and **18** outlying benches. Judicial members sit with administrative members, so that law and experience decide together. An application costs **fifty rupees**. The strict procedure of the civil courts does not apply. The Tribunal serves the central services, the All India Services and the staff of some **230** public undertakings and other bodies.",
+        "**Two gates.** The Act of 1985 has two conditions that every employee should know. Under **Section 20** the Tribunal does not ordinarily admit an application until the remedies under the service rules have been **exhausted**. Under **Section 21** the application must ordinarily come within **one year** of the final order. If no answer is given to an appeal or a representation, the employee need not wait for ever: after six months he may go to the Tribunal, again within a year. Many good cases are lost through a second and third representation, which feels like patience and does not stop the clock.",
+        "**The balance.** Until July 2025 about **9.73 lakh** cases had been filed and **9.04 lakh** decided, a rate of roughly **93 per cent**. On 31 January 2026 there were **69,581** pending. The figures speak for the Tribunal and against the administration. That so many disputes reach a judge shows that departments decide carelessly and then defend the decision out of habit. The government is the largest litigant in the country, and a good part of this litigation it conducts against itself.",
+        "**Speed or safety?** The Act wanted to leave only the Supreme Court above the Tribunal. In **L. Chandra Kumar (1997)** the Court found this unconstitutional and opened the way to the **High Courts** again. Legally the judgment is hard to dispute. Practically it added a stage. Odisha drew the conclusion that its State tribunal no longer saved time. It was abolished in **2019**, and in March **2023** the Supreme Court upheld the step. Several States never had such a tribunal. A clerk in one State and his neighbour in another therefore seek justice by very different roads.",
+        "**A model from an unexpected side.** Pensioners show what is possible. In **Pension Adalats** all offices concerned sit in one room, the department, the accounts office and the bank. On **13 May 2026** the 16th Adalat took up **985** cases, and **728** were settled on the spot. Nothing in the law had changed. Only the file had stopped travelling, because everybody whose signature it needed was present. The Department of Posts opened a separate portal in 2026 for complaints of employees from the reserved categories. A comparable gate for all serving staff does not exist.",
+        "**Assessment.** A good mechanism is near, quick, impartial and safe for the person who uses it. The Indian one is impartial at the end and slow at the beginning. It should be turned around. **An internal officer outside the line of command, a time limit of thirty days with a reasoned answer, and an Adalat for serving employees would settle most cases before anybody needs a lawyer. The best tribunal is the one that has little to do.**"
+      ],
+      "src": "Administrative Tribunals Act, 1985, Sections 20 and 21; PIB on the Central Administrative Tribunal, 19 September 2025; Lok Sabha reply on pending cases, 31 January 2026; Supreme Court in L. Chandra Kumar, 1997, and Orissa Administrative Tribunal Bar Association, 21 March 2023; PIB on the 16th Pension Adalat, May 2026"
+    },
+    {
+      "h": "Civil service neutrality",
+      "q": "\"Neutrality is not the absence of values but loyalty to the right ones.\" Discuss the changing meaning of civil service neutrality in India.",
+      "paras": [
+        "**A bargain of the nineteenth century.** In Britain posts once went to nephews and clients. The report of **Stafford Northcote and Charles Trevelyan** in **1854** asked for recruitment by open examination and promotion by merit. From this grew a silent bargain. The officials give up public politics and the credit for success. In return they receive **permanence**, whatever party wins. The minister gets honest advice and carries the responsibility. **Neutrality, permanence and anonymity** hang together like three legs of a stool. Whoever saws at one of them should not be surprised when the stool tips.",
+        "**The theory.** **Max Weber** demanded that the official work without anger and without favour, and leave the political struggle to the politician. **Herbert Kaufman** found in **1956** that American administration had pursued three values in turn: representativeness, **neutral competence** and executive leadership. By neutral competence he meant the ability to do the work of government expertly and according to explicit, objective standards rather than party loyalties. Each value corrects the others. A service that is only neutral may become indifferent. A service that only follows the leader becomes a tool.",
+        "**Four images.** **Aberbach, Putnam and Rockman** compared Western countries in **1981** and described four images. In the first, politicians decide and officials carry out. In the second, politicians bring interests and officials bring facts. In the third, both shape policy, politicians with passion and officials with prudence. In the fourth the roles almost blend. They saw a movement away from the first image. The finding is important, for it shows that neutrality cannot mean **having no influence**. An official who drafts a law influences it. Neutrality concerns the way in which this influence is used.",
+        "**The Indian inheritance.** The Indian Civil Service was neutral between Indian parties and not neutral between India and the Empire. After 1947 the same officers served those whom they had jailed. That this succeeded was due to **Sardar Patel**, who asked for frank advice, and to a generation of ministers who could bear it. The stool stood firmly as long as one party governed, and no one had to test how it would behave under a change of government.",
+        "**The call for commitment.** Around **1969** the mood changed. The banks were nationalised, the ruling party had split, and voices around the Prime Minister, among them **P.N. Haksar**, asked for a **committed bureaucracy**. In a poor country, they argued, an official who is neutral between rich and poor helps the rich. The argument contains a truth. Commitment to the goals of the Constitution is a duty. But in practice it soon meant commitment to a party and then to persons. The Emergency brought the test. The **Shah Commission** found in 1978 that officials had felt they had to show loyalty to those in power to advance their careers.",
+        "**How neutrality is lost today.** Few ministers ask openly for loyalty. They use the **transfer**. In **E.P. Royappa (1974)**, the case of a chief secretary who had been moved, the Supreme Court declared that equality is the enemy of arbitrariness, but it did not find bad faith proved. That remains the difficulty. A transfer needs no reason and leaves no trace. Besides it there are extensions of service, posts after retirement and the entry into party politics. They work as a **reward** and are therefore more dangerous than punishment, for nobody complains about them. Officers then sort themselves into camps, and every election brings an exchange of whole floors.",
+        "**What neutrality is not.** It is not **silence**. An officer who sees that a scheme will fail and writes nothing is not neutral but negligent. It is not **indifference** between right and wrong, since the Constitution takes sides against untouchability, discrimination and arbitrary power. And it is not **slowness** as a quiet veto against a government that one dislikes. In **2014** the conduct rules of the All India Services named political neutrality beside responsiveness to the weaker sections. The two belong together. Neutral between parties, partial to the Constitution: that is the short formula.",
+        "**New pressures.** Several developments blur the line. Governments expect officials to **communicate** successes, and explaining a scheme easily becomes praising a leader. Consultants and entrants from the market bring other loyalties. Social media tempts officers to become public figures, and anonymity, the third leg, grows thin. Coalition and frequent change of government taught some to serve all sides and others to serve none. None of this makes neutrality obsolete. It makes it less a matter of habit and more a matter of rules.",
+        "**How it can be protected.** Exhortation has little effect against a system of incentives. In **T.S.R. Subramanian (2013)** the Supreme Court asked for **Civil Services Boards**, a minimum tenure and the recording of oral instructions. The Second Reforms Commission wanted an independent authority. To this should be added open criteria for posts after retirement, a waiting time before a party ticket, and communication of schemes in the name of the State and not of a person. Ministers need protection too. A government that takes office must be able to rely on officials whom it did not choose.",
+        "**Assessment.** Neutrality has survived in India as an ideal and suffered as a practice. The alternative, a service that changes with every government, exists elsewhere for the top posts and has honest advantages. In a country with about thirty governments and elections every year it would mean permanent moving. **The citizen has the greatest interest in neutrality. He may have voted for the loser, and he still needs a ration card.**"
+      ],
+      "src": "Northcote-Trevelyan Report, 1854; Herbert Kaufman, \"Emerging Conflicts in the Doctrines of Public Administration\", 1956; Joel Aberbach, Robert Putnam and Bert Rockman, Bureaucrats and Politicians in Western Democracies, 1981; Shah Commission of Inquiry, 1978; All India Services (Conduct) Rules as amended in 2014; Supreme Court in E.P. Royappa, 1974, and T.S.R. Subramanian, 2013"
+    },
+    {
+      "h": "Civil service activism",
+      "q": "\"Civil service activism fills the space that others have left empty, but it may not become a second government.\" Critically examine.",
+      "paras": [
+        "**What the term means.** The syllabus speaks of activism as it speaks of judicial activism. In both cases an institution leaves its accustomed restraint and uses its powers to the edge. **Civil service activism** means that officials take the **initiative** for ends which the Constitution or the law contains but which routine neglects. The active officer does not invent new goals. He takes existing ones seriously. That is what separates him from the politician on one side and from the rebel on the other.",
+        "**Where the idea comes from.** The older theory had no room for it. Whoever only carries out cannot be active. The young scholars of **Minnowbrook** in **1968** demanded an administration that cares about equity and does not hide behind neutrality. **Rosemary O'Leary** later studied the sharper form. She calls it **guerrilla government**: career officials work against the wishes, spoken or implied, of their superiors. She neither praises nor condemns them. Some save lives and forests. Others confuse their own view with the public interest. An organisation, she concludes, should learn to **manage dissent**, since it cannot abolish it.",
+        "**Activism for the weak.** **S.R. Sankaran** of the Andhra Pradesh cadre took the Act of **1976** against bonded labour at its word. He told labourers in the villages that they were free. Landlords complained, and the Chief Minister, displeased, asked him to go on leave. He later returned to high office and is remembered as the people's officer. The case is instructive. Every step was covered by a law of Parliament. The scandal was only that somebody **applied** it.",
+        "**Activism for the rules.** **T.N. Seshan** came from the administrative service and was Chief Election Commissioner from **1990 to 1996**. He used powers that had long stood in the Constitution and in the model code, postponed polls, pressed for identity cards and made candidates count their expenses. Critics spoke of arrogance, and even admirers saw how thin the line was between duty and self-importance. As the holder of a constitutional office he was protected better than any collector. This is the lesson: activism needs **tenure**. Courage without it is an accident.",
+        "**Activism for integrity.** A third kind turns inwards. In December **1996** officers of the Uttar Pradesh cadre held their ballot on corruption. One of the initiators, **Vijay Shankar Pandey**, later joined a petition in the Supreme Court on black money and was charged with violating the conduct rules. An inquiry cleared him, and the State ordered another. In **2014** the Supreme Court set the proceedings aside. The Constitution, it said in substance, does not make employees of the State an **inferior class** of citizens to whom the courts are closed. An officer may go to court in the public interest.",
+        "**The price.** **Durga Shakti Nagpal**, a young officer who had acted against illegal sand mining near Delhi, was suspended in July **2013**. The government named another reason, the demolition of a wall at a mosque. After public outrage the suspension was revoked in September. She was fortunate that newspapers were near. Most cases happen far from a camera, and they end with an order of transfer that does not state any reason. The system seldom punishes activism openly. It makes it tiring.",
+        "**After retirement.** Retired officers have no transfer to fear. In **T.S.R. Subramanian (2013)** eighty-three of them obtained directions on tenure and written orders. The **Constitutional Conduct Group** has written open letters to governments and commissions for years and declares that it belongs to no party. Other retired officers have called these letters biased and answered with letters of their own. The debate is healthy. It leaves a question that younger officers ask politely: why was this not said while in office?",
+        "**The case against.** The objections are serious. Officials are **not elected**, and an active official cannot be voted out. One man's initiative is another man's obstinacy. If every collector follows his conscience, the citizen no longer knows what applies in the next district. Activism may also be a career by other means, with a camera at every raid. And it can weaken institutions, since the hero who solves everything personally leaves an office that solves nothing without him. The energy of a person should end in a **rule** that works after the transfer.",
+        "**A test.** Four questions help to separate the good from the doubtful kind. Does the act rest on a **law** or on a constitutional duty? Is it done **openly**, with reasons on the file? Were the superiors **informed**, and their lawful orders obeyed? Does the act serve others and not the **fame** of the officer? Whoever can answer all four with yes is not an activist in the dangerous sense. He does his duty with more energy than usual. Where the third answer is no, the honest way is the written protest, the court or the resignation, and not silent sabotage.",
+        "**Assessment.** Activism is a symptom. In a healthy administration the application of a law would need no hero. So long as laws for the weak remain unapplied, the hero is needed. The State should therefore neither celebrate nor hunt him but make him **unnecessary**, by secure tenure, a safe channel for dissent and protection for those who disclose wrongdoing. **An administration has matured when its best officers are no longer in the newspapers, because what they did has become ordinary.**"
+      ],
+      "src": "Rosemary O'Leary, The Ethics of Dissent: Managing Guerrilla Government, third edition, 2019, and John Gaus Lecture, 2016; Supreme Court in T.S.R. Subramanian, 2013, and Vijay Shankar Pandey, 22 September 2014; Business Standard on Durga Shakti Nagpal, September 2013; accounts of the work of S.R. Sankaran and T.N. Seshan"
+    }
+  ],
+  "sections": [
+    {
+      "h": "Restrictions on political activity in three countries",
+      "paras": [],
+      "table": {
+        "head": [
+          "Country",
+          "Principle",
+          "Who is restricted most"
+        ],
+        "rows": [
+          [
+            "India",
+            "one broad rule for nearly all employees",
+            "everybody, from clerk to secretary"
+          ],
+          [
+            "United Kingdom",
+            "three groups by function",
+            "the restricted group near policy"
+          ],
+          [
+            "United States",
+            "Hatch Act, 1939, eased in 1993",
+            "officials of sensitive agencies"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "The road of a service grievance",
+      "paras": [],
+      "table": {
+        "head": [
+          "Step",
+          "Basis",
+          "Point to remember"
+        ],
+        "rows": [
+          [
+            "Representation",
+            "instructions of the Department of Personnel",
+            "through the proper channel, no outside influence"
+          ],
+          [
+            "Appeal and revision",
+            "rules of 1965",
+            "only against orders named there"
+          ],
+          [
+            "Joint councils",
+            "scheme of 1966",
+            "collective matters, no individual cases"
+          ],
+          [
+            "Tribunal",
+            "Act of 1985",
+            "remedies first, then within one year"
+          ],
+          [
+            "High Court",
+            "L. Chandra Kumar, 1997",
+            "review of the Tribunal by a bench of two judges"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Restraint and activism compared",
+      "paras": [],
+      "table": {
+        "head": [
+          "Question",
+          "Routine official",
+          "Active official",
+          "Rebel"
+        ],
+        "rows": [
+          [
+            "Source of the goal",
+            "instruction",
+            "law and Constitution",
+            "own conviction"
+          ],
+          [
+            "Way of acting",
+            "waits",
+            "acts and records",
+            "acts in secret"
+          ],
+          [
+            "Relation to superiors",
+            "obeys",
+            "informs and advises",
+            "evades"
+          ],
+          [
+            "Danger",
+            "indifference",
+            "overreach",
+            "arbitrariness"
+          ]
+        ]
+      }
+    }
+  ],
+  "traps": [
+    "The right to form an association is a fundamental right. Recognition of an association is not.",
+    "The Joint Consultative Machinery arbitrates pay and allowances, weekly hours and leave, not promotions.",
+    "CPGRAMS does not take up complaints of government employees about their service matters.",
+    "The Hatch Act dates from 1939. The reform of 1993 relaxed it for most employees.",
+    "L. Chandra Kumar did not abolish the tribunals. It placed them under review by the High Courts.",
+    "T.N. Seshan acted as Chief Election Commissioner, a constitutional office, and not as a serving member of the administrative service."
+  ],
+  "q": {
+    "text": "\"The more a State trusts its servants as citizens, the better they serve it.\" Discuss with reference to associations, political rights and grievance redressal of the civil services in India.",
+    "marks": 20,
+    "frame": [
+      "Introduction: the citizen with a second contract.",
+      "Associations: right, recognition, council.",
+      "Political rights: the vote, Rule 5, comparison.",
+      "Grievances: representation, Tribunal, Adalat.",
+      "Other side: neutrality needs limits.",
+      "Way forward: grading by function, regular councils, time limits.",
+      "Conclusion: trust as a method of control."
+    ]
+  },
+  "sources": [
+    {
+      "t": "Constitution of India, Legislative Department",
+      "u": "https://legislative.gov.in/constitution-of-india/"
+    },
+    {
+      "t": "Supreme Court: O.K. Ghosh and another, 1962",
+      "u": "https://api.sci.gov.in/jonew/judis/2345.pdf"
+    },
+    {
+      "t": "Department of Personnel: recognition of service associations",
+      "u": "https://dopt.gov.in/sites/default/files/Recognition%20of%20CS%20Service.pdf"
+    },
+    {
+      "t": "Rules of 1993 on the recognition of service associations",
+      "u": "https://www.icmr.gov.in/icmrobject/uploads/Circular/1777354574_ccsrules_1993.pdf"
+    },
+    {
+      "t": "Department of Personnel: scheme of joint consultation and arbitration",
+      "u": "https://documents.doptcirculars.nic.in/D2/D02est/jcm2w_oTable.htm"
+    },
+    {
+      "t": "Minutes of the 49th meeting of the National Council, 2026",
+      "u": "https://www.staffnews.in/2026/06/minutes-of-the-49th-meeting-of-the-national-council-jcm.html"
+    },
+    {
+      "t": "Police Forces (Restriction of Rights) Act, 1966",
+      "u": "https://www.indiacode.nic.in/handle/123456789/1704"
+    },
+    {
+      "t": "Central Civil Services (Conduct) Rules, 1964",
+      "u": "https://www.istm.gov.in/home/css_conduct_rules"
+    },
+    {
+      "t": "Representation of the People Act, 1951",
+      "u": "https://www.indiacode.nic.in/bitstream/123456789/2096/1/Rp1951.pdf"
+    },
+    {
+      "t": "The Wire: the Tripura judgment on presence at a rally",
+      "u": "https://thewire.in/law/tripura-high-court-government-employee"
+    },
+    {
+      "t": "Business Standard: the circulars of 1966 to 1980 and their change in 2024",
+      "u": "https://www.business-standard.com/politics/explained-what-was-the-rss-ban-on-govt-servants-lifted-after-58-years-124072200374_1.html"
+    },
+    {
+      "t": "Congressional Research Service: the Hatch Act",
+      "u": "https://www.congress.gov/crs_external_products/IF/PDF/IF11512/IF11512.1.pdf"
+    },
+    {
+      "t": "Civil Service Management Code, United Kingdom",
+      "u": "https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/418696/CSMC-_April_2015.pdf"
+    },
+    {
+      "t": "PIB: Central Administrative Tribunal, 19 September 2025",
+      "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=2168512"
+    },
+    {
+      "t": "PIB: Pension Adalat, 2026",
+      "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=2266772"
+    },
+    {
+      "t": "The Print: abolition of the Odisha tribunal upheld",
+      "u": "https://theprint.in/india/constitution-does-not-preclude-centre-from-abolishing-state-administrative-tribunals-sc/1462003"
+    },
+    {
+      "t": "Herbert Kaufman, American Political Science Review, 1956",
+      "u": "https://ideas.repec.org/a/cup/apsrev/v50y1956i04p1057-1073_06.html"
+    },
+    {
+      "t": "Rosemary O'Leary, John Gaus Lecture",
+      "u": "https://www.cambridge.org/core/product/311CAD3C384300766644074A5CDC1401/core-reader"
+    },
+    {
+      "t": "S.R. Sankaran, life and work",
+      "u": "https://en.wikipedia.org/wiki/S._R._Sankaran"
+    },
+    {
+      "t": "Outlook: the ballot of officers in Uttar Pradesh",
+      "u": "https://www.outlookindia.com/national/cleansing-the-cadre-news-202776"
+    },
+    {
+      "t": "Tilak Marg: Vijay Shankar Pandey before the Supreme Court",
+      "u": "https://tilakmarg.com/news/up-ias-officer-vijay-shankar-pandey-in-supreme-court-over-harassment-for-exposing-corruption/"
+    }
+  ],
+  "updated": "2026-12-28",
+  "qa": [
+    {
+      "q": "\"Neutrality and commitment are not opposites in the Indian civil service.\" Critically examine.",
+      "marks": 20,
+      "words": 400,
+      "paras": [
+        "The two words became opponents around **1969**, when voices near the Prime Minister asked for a **committed bureaucracy**. Neutrality was suspected of helping the rich, commitment of serving a party. To decide whether they exclude each other one must ask: neutral between whom, and committed to what?",
+        "**Neutrality** has a clear origin. After the report of **Northcote and Trevelyan (1854)** officials gave up party politics and received permanence. **Herbert Kaufman** spoke of **neutral competence**, expert work according to objective standards and not party loyalties. This neutrality exists between parties, persons and groups of citizens. It says nothing against values. **Max Weber** himself saw in the impersonal order a protection of the weak against favour.",
+        "**Commitment** is likewise a duty, if its object is the Constitution. That text is not neutral. It abolishes untouchability, demands equality and directs the State towards welfare. An officer without commitment to these goals would be a danger even if he belonged to no party. When **S.R. Sankaran** enforced the law against bonded labour, he was committed and yet neutral, for he served no party.",
+        "The conflict arises when the object of commitment changes. During the Emergency loyalty to a programme became loyalty to persons. The **Shah Commission (1978)** described officials who felt that they had to show it for the sake of their careers. What had begun as concern for the poor ended with forced sterilisation. The path is short, because whoever defines the goal soon also defines the enemy.",
+        "Critics object that the distinction is easy on paper. In practice governments claim that their programme is the will of the Constitution. **Aberbach, Putnam and Rockman** showed besides that officials help to make policy, so that nobody can be a mere instrument. The answer lies in procedure. An officer advises frankly, records his view and then carries out every lawful decision, whoever takes it. Since **2014** the conduct rules name political neutrality beside responsiveness to the weaker sections.",
+        "Rules need support by institutions. **Civil Services Boards**, fixed tenure and written orders, as asked for in **T.S.R. Subramanian (2013)**, make it possible to be committed without becoming dependent. Open criteria for posts after retirement would remove the most silent temptation.",
+        "The statement is therefore right, with one condition. **The civil servant may be committed to the text of the Constitution and neutral towards its readers. As soon as one reader claims to own the text, neutrality becomes the higher form of commitment.**"
+      ],
+      "plus": [
+        {
+          "b": "Scholar",
+          "t": "Dennis Thompson: an official who carries out an order remains morally responsible."
+        },
+        {
+          "b": "Case",
+          "t": "E.P. Royappa (1974): equality is opposed to arbitrariness, also in transfers."
+        },
+        {
+          "b": "Rule",
+          "t": "All India Services (Conduct) Rules, amended in August 2014."
+        },
+        {
+          "b": "Comparison",
+          "t": "United States: the top posts change with the President, the career service stays."
+        }
+      ]
+    },
+    {
+      "q": "Are the restrictions on the political rights of government servants in India wider than necessary?",
+      "marks": 15,
+      "words": 250,
+      "paras": [
+        "**Rule 5** of the conduct rules of **1964** forbids government servants to join a party, to support a political movement or to canvass. The Act of **1951** punishes work as a candidate's agent. Only the vote remains free. The purpose is not in doubt. A citizen who depends on an official must be able to believe in his fairness.",
+        "Yet a purpose does not justify every width. The rule treats the driver of a ministry like its secretary. **Britain** distinguishes three groups by function, and only those near policy are kept out of national politics. In the **United States** the reform of **1993** opened political activity in free time to most employees. Neither administration has lost its neutrality through this.",
+        "The courts have begun to draw limits. In **Lipika Paul (2020)** the High Court of Tripura separated presence at a rally from participation. On the other side the State has gaps where strictness would be useful. An officer may resign and stand for a party at once, since in **Vivek Krishna (2022)** the Supreme Court left a waiting time to the legislature. The rules thus bind the clerk tightly and the departing secretary hardly at all.",
+        "There is an Indian argument for caution. Where administration distributes rations, licences and police protection, a small official has great power over his neighbours. A free hand for all would be risky in a village. Gradation should therefore look at **contact and discretion**, and not only at rank.",
+        "The restrictions are necessary in their core and too wide at the edges. **Neutrality is needed where a decision is made. Elsewhere it is enough that the citizen in the servant stays off duty.**"
+      ],
+      "plus": [
+        {
+          "b": "Law",
+          "t": "Section 134A of the Act of 1951: up to three months for acting as a candidate's agent."
+        },
+        {
+          "b": "Event",
+          "t": "9 July 2024: a named organisation removed from three old circulars."
+        },
+        {
+          "b": "Reform",
+          "t": "Election Commission, 2012: a cooling-off period before candidature."
+        }
+      ]
+    },
+    {
+      "q": "Distinguish civil service activism from guerrilla government.",
+      "marks": 10,
+      "words": 150,
+      "paras": [
+        "**Civil service activism** means that officials use existing powers with unusual energy for goals of the law or the Constitution. **S.R. Sankaran** enforced the Act of 1976 against bonded labour. **T.N. Seshan** applied the rules of elections. The act is open, recorded and legal, even when superiors dislike it.",
+        "**Guerrilla government** is a term of **Rosemary O'Leary**. It describes career officials who work **against the wishes** of their superiors, spoken or implied, often in secret. They delay, leak or build alliances outside. The motive may be noble or selfish.",
+        "The difference lies in openness and authority, not in courage. The first can be examined by a court, as in **Vijay Shankar Pandey (2014)**. The second escapes control. In practice one turns into the other where dissent has no safe channel. **An organisation that listens to its active officers will have fewer guerrillas.**"
+      ],
+      "plus": [
+        {
+          "b": "Work",
+          "t": "O'Leary, The Ethics of Dissent: Managing Guerrilla Government."
+        },
+        {
+          "b": "Remedy",
+          "t": "Written dissent on the file, protection of disclosure, fixed tenure."
+        }
+      ]
+    }
+  ]
+}

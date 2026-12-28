@@ -3642,5 +3642,29 @@
    "Code of conduct and discipline"
   ],
   "qa": 3
+ },
+ {
+  "id": "pa-civil-services-rights",
+  "opt": "public-administration",
+  "topic": "pa2l48",
+  "topics": [
+   "pa2l48",
+   "pa2l49",
+   "pa2l50",
+   "pa2l51",
+   "pa2l52"
+  ],
+  "gs": "Paper II",
+  "subject": "Civil Services",
+  "title": "Civil services: associations, political rights, grievances, neutrality and activism",
+  "summary": "Who may speak for the staff and who must listen, how far a public servant may be a political citizen, where an employee takes a complaint, what neutrality has meant from 1854 to today, and when an officer may act on his own conviction.",
+  "concepts": [
+   "Staff associations",
+   "Political rights",
+   "Grievance redressal mechanism",
+   "Civil service neutrality",
+   "Civil service activism"
+  ],
+  "qa": 3
  }
 ]

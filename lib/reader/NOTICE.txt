@@ -3,3 +3,5 @@ enc.onnx, dec.onnx, pieces.json: TrOCR small, handwritten (Microsoft, MIT licenc
 mini.onnx, words.json: all-MiniLM-L6-v2 (sentence-transformers, Apache License 2.0), converted by the Xenova project.
 ort*: ONNX Runtime Web (Microsoft, MIT licence). ../pdf*.js: PDF.js (Mozilla, Apache License 2.0).
 ../pen-en.woff2, ../pen-hi.woff2: Kalam, the hand in which the remarks are written (Indian Type Foundry, SIL Open Font License 1.1).
+mid.onnx: PP-OCRv6 medium recognition (PaddlePaddle, Apache License 2.0), reduced to the letters needed here.
+big.js uses Transformers.js (Hugging Face, Apache License 2.0) from its public address. It loads GLM-OCR (Z.ai, MIT licence, ONNX form by onnx-community) from Hugging Face for the best reading.

@@ -58,6 +58,9 @@ tech = sorted(w for w in al if w not in G and not re.search('(ly|ing|ed)$', w) a
 # turning points that students date often
 yrs.update({'Cabinet Mission': 1946, 'Cripps Mission': 1942, 'August Offer': 1940, 'Gandhi-Irwin Pact': 1931, 'Communal Award': 1932,
             'Morley-Minto Reforms': 1909, 'Champaran Satyagraha': 1917, 'Dandi March': 1930, 'Karachi Resolution': 1931, 'Wavell Plan': 1945, 'Quit India Movement': 1942})
+for l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'names.txt')): # scholars of the optionals without notes yet
+    if '|' in l:
+        k, v = l.strip().split('|'); names[k].update({x.strip(): 5 for x in v.split(',')})
 out = dict(bank=bank, tech=' '.join(tech), names={k: [n for n, c in v.most_common(400)] for k, v in names.items()}, years=yrs, words=' '.join(words))
 json.dump(out, open(B + 'facts.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 print(len(bank), 'entries', {k: len(v) for k, v in out['names'].items()}, len(yrs), 'years', len(words), 'words', os.path.getsize(B + 'facts.json') // 1024, 'KB')

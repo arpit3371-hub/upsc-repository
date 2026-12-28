@@ -4468,5 +4468,100 @@
   "gs": [
    "GS3"
   ]
+ },
+ {
+  "id": "learning-resources",
+  "type": "case",
+  "title": "Learning Resources, Inc. v. Trump",
+  "meta": "Supreme Court of the United States, 20 February 2026",
+  "topics": [
+   "b04",
+   "b20",
+   "c08"
+  ],
+  "gist": "By 6:3 the Court held that the International Emergency Economic Powers Act of 1977 does not allow the President to impose tariffs. The power to lay taxes and duties belongs to Congress. The government then used other trade laws, so the dispute about tariffs goes on.",
+  "use": "Separation of powers, comparison of constitutions, world trade, delegated legislation.",
+  "line": "An emergency widens the duty of the executive and not its purse.",
+  "src": "No. 24-1287, decided with Trump v. V.O.S. Selections",
+  "link": {
+   "t": "Cornell Law School: text of the judgment",
+   "u": "https://www.law.cornell.edu/supremecourt/text/24-1287"
+  },
+  "checked": "2026-12-28",
+  "gs": [
+   "GS2",
+   "GS3"
+  ]
+ },
+ {
+  "id": "rohini-obc",
+  "type": "committee",
+  "title": "Rohini Commission on sub-categories of OBCs",
+  "meta": "Appointed October 2017, report July 2023",
+  "topics": [
+   "b12",
+   "b08",
+   "a12"
+  ],
+  "gist": "Its study of about 1.3 lakh central jobs and seats found that 97% had gone to about a quarter of OBC communities, while 983 communities had received none. The report was handed to the President in 2023 and has not been published.",
+  "use": "Reservation, sub-categories, caste census, substantive equality.",
+  "line": "A list can be equal on paper and unequal in every row.",
+  "src": "Commission under Article 340, chaired by Justice G. Rohini",
+  "link": {
+   "t": "Business Standard: the Commission explained",
+   "u": "https://www.business-standard.com/india-news/rohini-commission-decoded-understanding-sub-categorisation-of-obcs-123102600760_1.html"
+  },
+  "checked": "2026-12-28",
+  "gs": [
+   "GS2",
+   "GS1"
+  ]
+ },
+ {
+  "id": "raichur-pipes",
+  "type": "study",
+  "title": "Piped canal water in Raichur",
+  "meta": "Narayanapura Right Bank Canal, Karnataka, since 2024-25",
+  "topics": [
+   "c04",
+   "b11",
+   "c01"
+  ],
+  "gist": "More than 100 farmers received underground pipes and valves and paid almost 40% of the cost. On the first 117 acres paddy fell from 90% to 52% of the area in kharif 2026. The figures come from the organisers.",
+  "use": "Irrigation, crop diversification, participation of farmers, water use efficiency.",
+  "line": "Give a farmer the valve, and the farmer will choose the crop.",
+  "src": "WELL Labs and Karnataka Water Resources Department",
+  "link": {
+   "t": "WELL Labs on canal areas",
+   "u": "https://welllabs.org/solution-to-challenges-in-canal-irrigated-regions/"
+  },
+  "checked": "2026-12-28",
+  "gs": [
+   "GS3"
+  ]
+ },
+ {
+  "id": "eu-dsa-tiktok",
+  "type": "foreign",
+  "title": "Fine for addictive design",
+  "meta": "European Union, 17 December 2026",
+  "topics": [
+   "b10",
+   "c18",
+   "d08"
+  ],
+  "gist": "The European Commission fined TikTok €1.91 billion under the Digital Services Act. It found that endless scrolling, autoplay and personal feeds put health at risk and that limits on screen time did not work. The company wants to go to court.",
+  "use": "Regulation of platforms, child safety, corporate ethics.",
+  "line": "The law has begun to look at the machine and not only at the message.",
+  "src": "European Commission, IP/26/2854",
+  "link": {
+   "t": "European Commission: press release",
+   "u": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854"
+  },
+  "checked": "2026-12-28",
+  "gs": [
+   "GS2",
+   "GS4"
+  ]
  }
 ]

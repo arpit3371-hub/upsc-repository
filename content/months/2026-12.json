@@ -3718,6 +3718,102 @@
     "The Narcotic Drugs and Psychotropic Substances Act dates from 1985.",
     "The Central Bureau of Narcotics has its headquarters at Gwalior and supervises licensed opium cultivation."
    ]
+  },
+  {
+   "id": "tianwen-4-call",
+   "date": "2026-12-28",
+   "subject": "Science",
+   "gs": [
+    "GS3"
+   ],
+   "title": "China asks foreign scientists to join its flight to Callisto",
+   "text": "The Tianwen-4 mission is to place an orbiter near Jupiter and a lander on the moon Callisto. The call for instruments of November 2026 gives no launch date. Press reports speak of about 2030.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "Universe Today",
+     "u": "https://www.universetoday.com/articles/china-signals-its-intention-to-land-on-jupiters-moon-callisto"
+    },
+    {
+     "t": "The Hindu, 28 December 2026",
+     "u": ""
+    }
+   ],
+   "pre": [
+    "Callisto is the outermost of the four large moons of Jupiter.",
+    "Huygens landed on Titan, a moon of Saturn, on 14 January 2005."
+   ]
+  },
+  {
+   "id": "mlff-penalty",
+   "date": "2026-12-23",
+   "subject": "Infrastructure",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Five times the fee for hiding a number plate",
+   "text": "Drivers who conceal their plates or avoid a FASTag at barrier-free toll points are to pay five times the fee in addition to the fee. Seven such plazas raised net toll income by 19.84%.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "News On AIR",
+     "u": "https://newsonair.gov.in/government-announces-fivefold-penalty-for-toll-fee-evasion-under-mlff/"
+    },
+    {
+     "t": "PIB: results of seven plazas",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2340415"
+    }
+   ],
+   "pre": [
+    "The first barrier-free toll plaza opened at Choryasi in Gujarat on 1 May 2026.",
+    "FASTag works by radio-frequency identification."
+   ]
+  },
+  {
+   "id": "jaintia-blast-dec",
+   "date": "2026-12-24",
+   "subject": "Disaster management",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Ten workers die in an illegal mine in Meghalaya",
+   "text": "An explosion in a rat-hole coal mine in the East Jaintia Hills killed at least ten workers. A blast in the same district had killed 30 in February. The method has been banned since 2014.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "The Quint",
+     "u": "https://www.thequint.com/news/breaking-news/meghalaya-mine-blast-eight-dead-workers-trapped"
+    },
+    {
+     "t": "The Hindu, 28 December 2026",
+     "u": ""
+    }
+   ],
+   "pre": [
+    "Khliehriat is the headquarters of the East Jaintia Hills district.",
+    "State of Meghalaya v. All Dimasa Students Union was decided in 2019."
+   ]
+  },
+  {
+   "id": "tiktok-dsa-fine",
+   "date": "2026-12-17",
+   "subject": "International relations",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "title": "Europe fines TikTok for a design that is hard to leave",
+   "text": "The European Commission set a fine of €1.91 billion under the Digital Services Act and demanded changes such as an end to endless scrolling. The company has announced an appeal.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "European Commission",
+     "u": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854"
+    }
+   ],
+   "pre": [
+    "Fines under the Digital Services Act can reach 6% of yearly world turnover."
+   ]
   }
  ]
 }

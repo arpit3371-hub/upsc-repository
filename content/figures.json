@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "groups": [
   {
    "id": "economy",
@@ -252,6 +252,16 @@
       "t": "Rural Voice on the 11th Agriculture Census",
       "u": "https://eng.ruralvoice.in/national/total-cultivated-area-increases-2.64-percent-to-161.99-million-hectares-average-holding-declines-to-0.96-hectares.html"
      }
+    },
+    {
+     "l": "Share of canals in net irrigated area",
+     "v": "about 23%",
+     "d": "2022-23",
+     "n": "Tube wells supply nearly half. Use it for command area development.",
+     "s": {
+      "t": "Ministry of Agriculture, land use statistics",
+      "u": "https://desagri.gov.in/wp-content/uploads/2024/09/Final-file-of-LUS-2022-23-for-uploading.pdf"
+     }
     }
    ]
   },
@@ -348,6 +358,16 @@
      "s": {
       "t": "The Hindu, 26 December 2026",
       "u": ""
+     }
+    },
+    {
+     "l": "Extra net income at barrier-free toll plazas",
+     "v": "19.84%",
+     "d": "seven plazas, up to 1 November 2026",
+     "n": "₹538.95 crore against ₹449.72 crore before. Use it for technology in infrastructure.",
+     "s": {
+      "t": "PIB, 23 November 2026",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2340415"
      }
     }
    ]

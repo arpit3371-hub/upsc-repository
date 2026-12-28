@@ -1,6 +1,6 @@
 {
  "title": "Mimansa: Where Inquiry Meets UPSC",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "exam": [
   {
    "label": "Prelims 2027",
@@ -12,6 +12,7 @@
   }
  ],
  "days": [
+  "2026-12-28",
   "2026-12-27",
   "2026-12-26",
   "2026-12-25",
@@ -19,6 +20,16 @@
   "2026-12-23"
  ],
  "log": [
+  {
+   "date": "2026-12-28",
+   "text": "Nine topics for 28 December: Callisto, youth and democracy, the India-US trade deal, mine safety, canal farmers, safer design for children, backward class quotas, barrier-free tolls and detectors of AI writing.",
+   "ref": "i-genz-democracy"
+  },
+  {
+   "date": "2026-12-28",
+   "text": "Four new value additions: Learning Resources v. Trump, the Rohini Commission, piped canal water in Raichur and the European fine for addictive design.",
+   "ref": "b-learning-resources"
+  },
   {
    "date": "2026-12-27",
    "text": "Public Administration, Paper II, Unit 7: District administration since Independence in 4 chapters, with 3 model answers.",
@@ -158,16 +169,6 @@
    "date": "2026-12-25",
    "text": "Sociology Paper II: tribal communities and social classes, seven chapters with model answers.",
    "ref": "s-soc-tribal-communities"
-  },
-  {
-   "date": "2026-12-25",
-   "text": "Sociology Paper II: village and land, and the caste system, six chapters with model answers. Farm size updated to the new Agriculture Census.",
-   "ref": "s-soc-caste-system"
-  },
-  {
-   "date": "2026-12-25",
-   "text": "Sociology Paper II begins: how Ghurye, Srinivas and Desai studied India, and the impact of colonial rule, with model answers.",
-   "ref": "s-soc-indian-perspectives"
   }
  ],
  "months": [

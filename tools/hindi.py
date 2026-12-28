@@ -16,6 +16,7 @@ def keep(d, k):
     "True when the text under key k of the object d stays in English"
     if k == 'answer' and isinstance(d[k], (dict, list)): return False   # a model answer, not the number of an option
     if k == 'p' and 'o' not in d: return False                          # a period in a chart
+    if k == 'value' and isinstance(d[k], str) and len(d[k].split()) > 6: return False   # how to use a case; a figure stays
     if k in SKIP: return True
     if k == 't' and 'u' in d: return True                 # names of sources
     if k == 'l' and 'o' in d: return True                 # language of a quotation
@@ -249,6 +250,7 @@ def allmem():
 MISS = collections.Counter()
 def hin(s, T, FX):
     "the Hindi of one field, with its bold words"
+    if s.strip() in ('Sl. No.', 'S. No.'): return 'क्रम सं.'
     out = ''
     for t, j, kind in pieces(s):
         if t is None: out = out.rstrip(' ') + '\n'; continue

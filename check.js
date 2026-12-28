@@ -125,13 +125,13 @@ let data=null,dlang='';
 // The site's knowledge in the language of the answer
 async function know(h){const l=h?'hi':'en';if(data&&dlang==l)return data;const g=p=>fetch('content/'+(h?'hi/':'')+p).then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>fetch('content/'+p).then(r=>r.json()));const[a,f,k]=await Promise.all([g('search.json'),fetch('content/facts.json').then(r=>r.json()),g('figures.json')]);MK.init(a.recs,f,k);dlang=l;return data={g,n:{}}}
 const isH=t=>(t.match(/[\u0900-\u097f]/g)||[]).length>t.length*.3;
-async function refer(q,h){const d=await know(h),note=async l=>d.n[l]??=await d.g('static/'+l.slice(2)+'.json').catch(()=>null);
-  const{A,C}=MK.nearest(q,st.t,st.o,1);let a=st.ref&&!h&&q==st.ref.q?MK.fromAnswer(st.ref,st.link,st.ref.q):null;
+async function refer(q,h,txt){const d=await know(h),note=async l=>d.n[l]??=await d.g('static/'+l.slice(2)+'.json').catch(()=>null);
+  const{A,C}=MK.nearest(q,st.t,st.o,1);if(!A.length&&!C.length&&txt&&words(txt)>40)C.push(...MK.around(q,txt,st.t,st.o));let a=st.ref&&!h&&q==st.ref.q?MK.fromAnswer(st.ref,st.link,st.ref.q):null;
   if(!a)for(const{r}of A){if(r.link[0]=='s'){const n=await note(r.link),c=(n?.qa||[]).find(x=>x.q==r.ti);if(c){a=MK.fromAnswer(c,r.link,r.ti);break}}else{const c=find(r.link);if(c&&(c.parts||c.paras)){a=MK.fromAnswer(c,r.link,r.ti);break}}}
   const L=[];for(const{r,s}of C)if(r.link[0]=='s'){const n=await note(r.link),c=/^cx/.test(r.j)?n?.concepts?.[+r.j.slice(2)]:null,p=c?c.paras:(n?.concepts||[]).flatMap(c=>c.paras.slice(0,2));if(p?.length)L.push({paras:p,link:r.link,ti:r.ti,w:s})}else if(r.link[0]=='i'){const i=find(r.link);if(i)L.push({paras:[...(i.facts||[]),i.thesis,i.antithesis,i.synthesis,...(i.analysis||[]).flatMap(a=>a.points.map(p=>'**'+p.b+'** '+p.t))].filter(Boolean),link:r.link,ti:r.ti,w:s*.9})}
   const n=L.length?MK.fromNotes(q,L):null;return a?MK.widen(a,n):n}
 async function markOne(B,hand,say){
-  const txt=B.map(p=>p.b.map(b=>b.t).join(' ')).join(' '),h=isH(txt),ref=solv()?null:await refer(st.q,h);let em=null;
+  const txt=B.map(p=>p.b.map(b=>b.t).join(' ')).join(' '),h=isH(txt),ref=solv()?null:await refer(st.q,h,txt);let em=null;
   if(!h&&ref){try{await Promise.race([load1('mini',say),new Promise((_,n)=>setTimeout(()=>n(Error('slow')),90000))]);em=a=>run(0,{do:'embed',a})}catch(e){if(stopped)throw e;console.warn(e)}}
   const r=await MK.mark({q:st.q,m:st.m,t:st.t,o:st.o,solve:solv(),B,hand,ref,embed:em,dirs:dir(st.q).map(d=>d[1]),parts:st.t=='essay'||solv()?[]:parts(st.q),shares:shares(),lim:lim()});
   const L=B.flatMap(p=>p.b).filter(b=>b.c!==undefined);r.sure=L.length?L.reduce((a,b)=>a+b.c,0)/L.length:1;return r}
@@ -158,25 +158,25 @@ const mval=t=>{const w=WDS.exec(t),m=MKS.exec(t.replace(WDS,' '));let v=0;if(m){
 const share_=t=>{const w=(t.match(/[A-Za-z]{3,}/g)||[]);return w.length?w.filter(x=>MK.has(x)||MK.has(x.replace(/(s|ed|ing|ly)$/i,''))).length/w.length:0};
 // Finds every question on the pages. A question is known by its number or its Q, its direction word, its marks and its place on the page
 function asked(B){
-  const U=[];for(const p of B){const L=p.b.map((b,i)=>({p:p.p,i,y:b.y,t:b.t,f:(b.f||b.t).replace(/\b[1lI][oO](?=\W*m)/g,'10').replace(/\b[lI]5(?=\W*m)/g,'15').replace(/([\[({]?\s*1?(?:5|10|12|15|20|25|50))\s*m[ao][nrvm][a-z]{1,2}\W{0,3}$/i,'$1 marks)'),c:b.c??1,h:b.h,flat:p.flat}));
+  const U=[];for(const p of B){const L=p.b.map((b,i)=>({p:p.p,i,y:b.y,t:b.t,f:(b.f||b.t).replace(/(^|[\s([{])[1lIi][oO0](?=\W*m)/gi,'$110').replace(/(^|[\s([{])[lIi][5sS](?=\W*m)/gi,'$115').replace(/([\[({]|^\W*|\s)(1?(?:5|10|12|15|20|25|50))\s*m[a-z]{2,6}\W{0,3}$/i,'$1$2 marks)').replace(/[([](?:[1lIiC][oO0])\s*m[aeo][a-z]{0,4}\W{0,2}$/i,'(10 marks)').replace(/([\[({]?\s*1?(?:5|10|12|15|20|25|50))\s*m[ao][nrvm][a-z]{1,2}\W{0,3}$/i,'$1 marks)'),c:b.c??1,h:b.h,flat:p.flat}));
     // printed text that stands in the PDF is surer than any reading
     for(const x of p.x||[])if(words(x.t)>2&&(isH(x.t)||share_(x.t)>=.8)){const n=L.filter(l=>Math.abs(l.y-x.y)<1.6).sort((a,b)=>Math.abs(a.y-x.y)-Math.abs(b.y-x.y))[0];if(n){n.t=n.f=x.t;n.c=1}else L.push({p:p.p,i:-1,y:x.y,t:x.t,f:x.t,c:1,flat:p.flat})}
     L.sort((a,b)=>a.y-b.y);let k=0;for(const l of L){l.head=HEAD.test(l.t)&&words(l.t)<9&&!ASK.test(l.t);l.n=l.head||words(l.t)<3?k:k++;U.push(l)}}
   const Q=[];let last=-1;
-  const lone=/^\W*1?(10|12|15|20|25|50|125)\W*$/,ansr=/^\W*(ans(wer)?|उत्तर|introduction|intro)\b/i,qno=/^\W*(q(ue|uestion)?(?![a-z])|\(?\d{1,3}\s*[.)\]:]\s*\S)/i;
+  const lone=/^\W*1?(10|12|15|20|25|50|125)\W*$/,ansr={test:t=>/^\W*(ans(wer)?|उत्तर|introduction|intro)\b/i.test(t)||/^\W*(Ans?|Am|Any|Ars|Ane)\W{0,3}\s*[A-Z][a-z]/.test(t)||/^\W*A\s+[A-Z][a-z]{3,}/.test(t)},qno=/^\W*(q(ue|uestion)?(?![a-z])|\(?\d{1,3}\s*[.)\]:]\s*\S)/i;
   for(let k=0;k<U.length;k++){const u=U[k];if(k<=last||u.head)continue;const s=u.t.replace(/^[^\p{L}\p{N}("“'‘]+/u,'');
     let m=/^(?:q(?:ue|ues|uestion)?(?![a-z])|प्रश्न)\s*(?:no\.?)?\s*[.:\-–]*\s*\(?(\d{1,3})?\s*[.):\-–]*\s*(?:\(?([a-e])\s*[).:])?[.):\-–\s]*/i.exec(s),v=m?3:0;
     if(!m&&(m=/^\(?(\d{1,3})\s*[.)\]:\-–]+\s*(?:\(?([a-e])\s*[).])?\s*/.exec(s)))v=1.5;else if(!m&&(m=/^\(([a-e])\)\s*/i.exec(s))){v=1.5;m=[m[0],'',m[1]]}
     if(!m&&u.n<2&&(m=/^[ao09g@&]\s*[-–:.]\s+/i.exec(s)))v=1.5;
     const top=u.n<3,front=top&&u.p==B[0]?.p;if(!v&&!top)continue;
     // the end of the question: its marks, or the end of the sentence that asks
-    let e=-1,acc='',hard=0;const bare=t=>t.replace(MKS,' '),text=x=>{const t=x.f!=x.t&&(mval(x.f)&&!mval(x.t)&&share_(bare(x.f))>.7||share_(bare(x.f))>=share_(bare(x.t))&&words(x.f)>=words(bare(x.t))-1)?x.f:x.t;return x.c<.86?MK.mend(t):t};for(let j=k;j<Math.min(U.length,k+9);j++){const x=U[j];if(x.p>u.p+1||x.p>u.p&&U[j-1]&&(U[j+3]?.p==u.p))break;if(j>k){if(x.head&&!lone.test(x.t))continue;if(ansr.test(x.t)||qno.test(x.t)&&!lone.test(x.t))break}
-      acc+=(acc?' ':'')+(j==k?text({...x,t:s,f:x.f.replace(/^[^\p{L}\p{N}("“'‘]+/u,'')}).slice(m?m[0].length:0):text(x));const nx=U.slice(j+1,j+4).find(y=>!y.head||lone.test(y.t)),nt=nx?.t||'',part_=/\((b|c|d|ii|iii)\)/i.test(nt.slice(0,40))||/^\W*(b|c|d)\)/i.test(nt);
+    let e=-1,acc='',hard=0;const bare=t=>t.replace(MKS,' '),text=x=>{const t=x.f!=x.t&&(mval(x.f)&&!mval(x.t)&&share_(bare(x.f))>.7||share_(bare(x.f))>=share_(bare(x.t))&&words(x.f)>=words(bare(x.t))-1)?x.f:x.t;return x.c<.86?MK.mend(t):t};for(let j=k;j<Math.min(U.length,k+9);j++){const x=U[j];if(x.p>u.p+1||x.p>u.p&&U[j-1]&&(U[j+3]?.p==u.p))break;if(j>k){if(x.head&&!lone.test(x.t))continue;if(ansr.test(x.t)){if(ASK.test(acc)&&words(acc)>3){hard=1;e=j-1}break}if(qno.test(x.t)&&!lone.test(x.t))break}
+      acc+=(acc?' ':'')+(j==k?text({...x,t:s,f:x.f.replace(/^[^\p{L}\p{N}("“'‘]+/u,'')}).slice(m?m[0].length:0):text(x));const nx=U.slice(j+1,j+4).find(y=>!y.head||lone.test(y.t)),nt=nx?(mval(nx.f)&&!mval(nx.t)?nx.f:nx.t):'',till=U.slice(j+1,j+6).find(y=>ansr.test(y.t)||qno.test(y.t)&&!lone.test(y.t)),more=till&&ansr.test(till.t)&&till.p==x.p&&till!=nx,part_=/\((b|c|d|ii|iii)\)/i.test(nt.slice(0,40))||/^\W*(b|c|d)\)/i.test(nt);
       if(open_(x.t)||open_(x.f)||open_(acc.slice(-60))||e>=0&&lone.test(x.t)){hard=1;e=j;if(nx&&(lone.test(nt)||/^\W*(marks?|words?)\W*$/i.test(nt)))continue;break}
       const on=/^[a-zऀ-ॿ]/.test(nt.trim())||part_||/\([b-e]\)\W*$/i.test(x.t)||!!nx&&open_(nt)&&words(nt)<14;
       if(ASK.test(acc)||/\?/.test(acc)){const stop=/[.?।!:]["”’')]*\s*$/.test(x.t);
-        if(stop){e=j;if(part_||nx&&(open_(nt)||lone.test(nt))&&!qno.test(nt)||x.c>.95&&nx?.c>.95&&ASK.test(nt)&&!qno.test(nt))continue;break}
-        if(!on&&!/[.?](\s|$)/.test(nt.slice(0,70))&&!/\b(of|the|and|in|to|a|an|with|for|on|by|or|as|its|between|from|that|is|how|what|why|when)\W*$/i.test(x.t)&&!/\([b-e]\)\W*$/i.test(x.t)&&words(acc)>4){e=j;break}}
+        if(stop){e=j;if(more||part_||nx&&(open_(nt)||lone.test(nt))&&!qno.test(nt)||x.c>.95&&nx?.c>.95&&ASK.test(nt)&&!qno.test(nt))continue;break}
+        if(!on&&!more&&!/[.?](\s|$)/.test(nt.slice(0,70))&&!/\b(of|the|and|in|to|a|an|with|for|on|by|or|as|its|between|from|that|is|how|what|why|when)\W*$/i.test(x.t)&&!/\([b-e]\)\W*$/i.test(x.t)&&words(acc)>4){e=j;break}}
       if(e>=0&&!on&&!open_(nt))break}
     if(e<0){if(ASK.test(acc)&&v>=3&&words(acc)>4)e=k;else continue}
     const d=ASK.test(acc),q=/\?/.test(acc),lead=/\?["”’)]*\s*$/.test(acc.trim())||acc.split(/(?<=[.?!।]["”’]?)\s+|\([a-e]\)\s*/).some(x=>{const i=x.search(ASK);return i>=0&&(i<14||/(कीजिए|कीजिये|करें|बताइए|लिखिए|समझाइए|दीजिए)/.test(x))}),A0=Q.at(-1),next=m?.[1]&&A0&&+m[1]>(parseInt(A0.no)||0)&&+m[1]<(parseInt(A0.no)||0)+4&&k-A0.e>7&&lead;
@@ -186,7 +186,7 @@ function asked(B){
     const mk=mval(U[e].t)||mval(U[e].f)||mval(acc)||(lone.exec(U[e].t)||[])[1]||0;
     let t=acc.replace(/([a-z])([A-Z])/g,'$1 $2').replace(/\s+([,.;:?!)])/g,'$1').replace(/#/g,'').replace(/\(?\s*(?:answer|write)?\s*(?:in|about)?\s*(?:about)?\s*\d{2,4}\s*words?\s*\)?/ig,' ').replace(/[\[({]?\s*\b1?\d{1,3}\s*[-–]?\s*(?:m[aeo][a-z]{0,2}ks?|mks?|अंक)(?![a-z])\s*[\])}]?/ig,' ').replace(/\s+/g,' ').trim();
     if(hard)t=t.replace(/[\s([{:\-]*(\b1?(10|12|15|20|25|50|125)\b)?[\s)\]:]*$/,'').replace(/[\s([{:\-]+$/,'').trim();
-    t=t[0].toUpperCase()+t.slice(1);Q.push({k,e,no:m?.[1]?m[1]+sub:sub?'('+sub+')':'',q:/[?।!.]["”’')]*$/.test(t)?t:t+'.',m:+mk||0});last=e}
+    t=t.replace(/(["”’'])[\s.]*\([^)]{0,40}\)?\s*$/,'$1');t=t[0].toUpperCase()+t.slice(1);Q.push({k,e,no:m?.[1]?m[1]+sub:sub?'('+sub+')':'',q:/[?।!.]["”’')]*$/.test(t)?t:t+'.',m:+mk||0});last=e}
   // one question printed again on the next page is one question
   const A=[];for(const q of Q){const w=new Set(MK.qtok(q.q)),b=A.find(a=>a.no==q.no&&MK.qtok(a.q).filter(x=>w.has(x)).length>=Math.max(2,w.size*.6));if(b)(b.more??=[]).push([q.k,q.e]);else A.push(q)}
   let no=0;for(const a of A){if(!a.no)a.no=String(no+1);else if(a.no[0]=='('&&no)a.no=no+a.no;no=parseInt(a.no)||no}

@@ -55,6 +55,9 @@ for f in glob.glob('content/static/*.json'):
 G = set(gen) | {w for w in json.load(open('lib/reader/words.json', encoding='utf-8'))[1000:7500] if w and w.isascii() and re.search('(ing|ly|ed|er|est)$', w)}
 END = re.compile(r'(ism|isms|archy|cracy|ology|isation|ivity|hegemony|ibility|alism|ative|ical|ality|ation)$')
 tech = sorted(w for w in al if w not in G and not re.search('(ly|ing|ed)$', w) and ((bt[w] >= 2 and bt[w] / al[w] >= .05) or (END.search(w) and al[w] >= 4 and bt[w] >= 1) or re.search('(ism|cracy|archy)$', w) and al[w] >= 3))
+# turning points that students date often
+yrs.update({'Cabinet Mission': 1946, 'Cripps Mission': 1942, 'August Offer': 1940, 'Gandhi-Irwin Pact': 1931, 'Communal Award': 1932,
+            'Morley-Minto Reforms': 1909, 'Champaran Satyagraha': 1917, 'Dandi March': 1930, 'Karachi Resolution': 1931, 'Wavell Plan': 1945, 'Quit India Movement': 1942})
 out = dict(bank=bank, tech=' '.join(tech), names={k: [n for n, c in v.most_common(400)] for k, v in names.items()}, years=yrs, words=' '.join(words))
 json.dump(out, open(B + 'facts.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 print(len(bank), 'entries', {k: len(v) for k, v in out['names'].items()}, len(yrs), 'years', len(words), 'words', os.path.getsize(B + 'facts.json') // 1024, 'KB')

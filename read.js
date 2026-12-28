@@ -12,7 +12,7 @@ async function file(k,on){
     if(n!=o.length)throw Error('size');await c?.put(own,new Response(o)).catch(()=>{});return o}catch(e){if(u==own)throw e}throw Error('load')}
 const opt={executionProviders:['wasm'],graphOptimizationLevel:'all'};
 let R=null,M=null,Q=null;const J=u=>fetch(u).then(r=>r.json());
-const quick=on=>Q??=(async()=>{const[f,r,c,l]=await Promise.all([file('find',on),file('fast',on),J('lib/reader/letters.json'),J('lib/reader/lexicon.json')]);lexicon(l,c);return{f:await ort.InferenceSession.create(f,opt),r:await ort.InferenceSession.create(r,opt),c}})().catch(e=>{Q=null;throw e});
+const quick=on=>Q??=(async()=>{const[f,r,c,l,g]=await Promise.all([file('find',on),file('fast',on),J('lib/reader/letters.json'),J('lib/reader/lexicon.json'),J('lib/reader/pairs.json').catch(()=>null)]);lexicon(l,c);pairs(g);return{f:await ort.InferenceSession.create(f,opt),r:await ort.InferenceSession.create(r,opt),c}})().catch(e=>{Q=null;throw e});
 const reader=on=>R??=(async()=>{const[a,b,p,w]=await Promise.all([file('enc',on),file('dec',on),J('lib/reader/pieces.json'),J('lib/reader/words.json')]);return{e:await ort.InferenceSession.create(a,opt),d:await ort.InferenceSession.create(b,opt),p}})().catch(e=>{R=null;throw e});
 const mini=on=>M??=(async()=>{const[a,w]=await Promise.all([file('mini',on),J('lib/reader/words.json')]);return{s:await ort.InferenceSession.create(a,opt),v:new Map(w.map((x,i)=>[x,i]))}})().catch(e=>{M=null;throw e});
 
@@ -26,7 +26,12 @@ async function find(b){
     if(c<14||sp/c<.42)continue;const mx=sx/c,my=sy/c;let a=0,e=0,z=0,x0=1e9,x1=-1,y0=1e9,y1=-1;for(let i=0;i<c;i++){const u=X[i]-mx,v=Y[i]-my;a+=u*u;e+=v*v;z+=u*v;x0=Math.min(x0,X[i]);x1=Math.max(x1,X[i]+1);y0=Math.min(y0,Y[i]);y1=Math.max(y1,Y[i]+1)}
     let g=0;if(x1-x0>1.6*(y1-y0))g=Math.tan(Math.max(-.5,Math.min(.5,.5*Math.atan2(2*z,a-e))));let v0=1e9,v1=-1e9;for(let i=0;i<c;i++){const v=Y[i]-my-(X[i]-mx)*g;v0=Math.min(v0,v);v1=Math.max(v1,v)}
     const w=x1-x0,h=Math.min(v1-v0+1,c/w*1.25+1),r=h*w/(2*(h+w));B.push({x0:(x0-r)*kx,x1:(x1+r)*kx,y:my*ky,mx:mx*kx,t:g*ky/kx,h:(h+2*r)*ky})}
-  return rows(B)}
+  const m=rule(b);return rows(m?B.filter(a=>(a.x0+a.x1)/2<m(a.y)):B)}
+// The printed line at the right of an answer booklet. What stands beyond it is the notice of the margin and not the answer
+function rule(b){const W=500,H=Math.round(b.height*W/b.width),c=new OffscreenCanvas(W,H),x=c.getContext('2d',{willReadFrequently:true});x.imageSmoothingQuality='high';x.drawImage(b,0,0,W,H);const d=x.getImageData(0,0,W,H).data,G=new Float32Array(W*H),D=new Uint8Array(W*H);for(let i=0;i<W*H;i++)G[i]=(d[i*4]+d[i*4+1]+d[i*4+2])/3;
+  for(let y=0;y<H;y++)for(let i=4;i<W-4;i++){const k=y*W+i;D[k]=Math.min(G[k-4],G[k+4])-Math.min(G[k],G[k-1],G[k+1])>22?1:0}
+  let best=0,bt=0,bx=0;const y0=Math.round(H*.16),y1=Math.round(H*.86);for(let t=-.05;t<=.0501;t+=.004)for(let u=Math.round(W*.72);u<W*.95;u++){let n=0;for(let y=y0;y<y1;y+=2){const i=Math.round(u+t*(y-H/2));if(i>3&&i<W-4&&D[y*W+i])n++}if(n>best){best=n;bt=t;bx=u}}
+  if(best<(y1-y0)/2*.72)return null;const k=b.width/W;return y=>(bx+bt*(y/k-H/2))*k-2*k}
 const med=a=>{const b=[...a].sort((x,y)=>x-y);return b.length?b[b.length>>1]:0};
 function rows(B){if(!B.length)return[];const m=med(B.map(b=>b.h)),T=med(B.filter(b=>b.x1-b.x0>3*b.h).map(b=>b.t)),at=(b,x)=>b.y+(x-b.mx)*(b.x1-b.x0>4*b.h?b.t:T),R=[];
   for(const b of B.filter(b=>b.h>m*.35).sort((a,c)=>a.y-a.mx*T-c.y+c.mx*T)){let best=null,bs=.42;for(const r of R.slice(-6))for(const a of r){const gap=Math.max(b.x0-a.x1,a.x0-b.x1);if(gap<-.5*Math.min(b.x1-b.x0,a.x1-a.x0)||gap>9*m)continue;const xm=b.x0>a.x0?(b.x0+a.x1)/2:(a.x0+b.x1)/2,ov=1-Math.abs(at(a,xm)-at(b,xm))/((a.h+b.h)/2)-Math.max(0,gap/m-2)*.03;if(ov>bs){bs=ov;best=r}}best?best.push(b):R.push([b])}
@@ -44,23 +49,28 @@ let Z=null;
 function lexicon(d,c){const w=d.w.split(' '),ix=new Map(c.map((x,i)=>[x,i+1])),by=new Map();w.forEach((x,i)=>{if(!by.has(x.length))by.set(x.length,{i:[],m:[]});const b=by.get(x.length);b.i.push(i);for(const y of x)b.m.push(ix.get(y))});
   Z={w,p:Float32Array.from(d.p),b:new Float32Array(w.length),at:new Map(w.map((x,i)=>[x,i])),by:[...by].map(([L,b])=>({L,i:Int32Array.from(b.i),m:Uint8Array.from(b.m)})),up:[...'abcdefghijklmnopqrstuvwxyz'].map(x=>[ix.get(x.toUpperCase()),ix.get(x)]),sp:ix.get(' '),pun:c.map((x,i)=>/[\p{L}\p{N} -]/u.test(x)?0:i+1).filter(Boolean)}}
 function favour(a){if(!Z)return;Z.b.fill(0);for(const x of a||[]){const i=Z.at.get(x);if(i!==undefined)Z.b[i]=1.2}}
-const LAM=.35,DROP=1.6,OOV=-9;
+// Which word usually follows which: counted on the pages of Mimansa
+let PR=null;function pairs(d){if(!d)return;PR=new Map();for(const l of d.b.split('\n')){const[a,n,s]=l.split(':'),m=new Map();let p=0;for(const x of s.split(' ')){const[k,c]=x.split('.');p+=+k;m.set(p,+(c||2))}PR.set(+a,{n:+n,m})}PR.N=d.n}
+const LAM=.35,DROP=2.5,OOV=-9,BI=1,MIX=.35,TOP=5;
+// Single letters that a hurried hand leaves of a short word
+const ONE={g:['of'],y:['of','by'],d:['of'],s:['is'],t:['to']};
+const after=(a,b)=>{if(!PR||a<0||b<0)return 0;const p=PR.get(a),u=(PR.get(b)?.n||1)/PR.N;return BI*Math.min(4.5,Math.log(MIX+(1-MIX)*(p?(p.m.get(b)||0)/(p.n+12):0)/u))};
 function spell(q,T,V,c){
   const top=new Uint8Array(T),val=new Float32Array(T);for(let i=0;i<T;i++){let m=0,v=-1;for(let j=0;j<V;j++)if(q[i*V+j]>v){v=q[i*V+j];m=j}top[i]=m;val[i]=v}
   const plain=(a,b,skip)=>{let l=0,S='';for(let i=a;i<b;i++){const m=skip&&top[i]==Z.sp?0:top[i];if(m&&m!=l)S+=c[m-1];l=m}return S.trim()},any=(a,b)=>{for(let i=a;i<b;i++)if(top[i])return 1;return 0};
-  const B=[];let s=0,i=0;for(;i<T;i++)if(top[i]==Z.sp||q[i*V+Z.sp]>.12){let e=i;while(e+1<T&&(top[e+1]==Z.sp||q[(e+1)*V+Z.sp]>.12))e++;if(i>s&&any(s,i))B.push([s,i]);s=e+1;i=e}
+  const B=[];let s=0,i=0;for(;i<T;i++)if(top[i]==Z.sp||q[i*V+Z.sp]>.03){let e=i;while(e+1<T&&(top[e+1]==Z.sp||q[(e+1)*V+Z.sp]>.03))e++;if(i>s&&any(s,i))B.push([s,i]);s=e+1;i=e}
   if(s<T&&any(s,T))B.push([s,T]);if(!B.length)return{t:'',c:0};
   // letters without regard to capitals, signs counted as gaps
   const f=new Float32Array(T*V);for(let t=0;t<T;t++){const o=t*V;for(let j=0;j<V;j++)f[o+j]=q[o+j];for(const[u,l]of Z.up)f[o+l]+=f[o+u];let g=q[o]+q[o+Z.sp];for(const j of Z.pun)g+=q[o+j];f[o]=g;for(let j=0;j<V;j++)f[o+j]=Math.log(Math.max(1e-5,f[o+j]))}
   const part=(x,y)=>{const a=B[x][0],b=B[y][1],n=b-a,g=plain(a,b,y>x),core=g.replace(/[^A-Za-z]/g,'');let raw=0;for(let t=a;t<b;t++)raw+=Math.log(Math.max(1e-5,val[t]));const j=y>x;
-    if(core.length<2||/\d/.test(g))return[raw+(!core||/\d/.test(g)?OOV*LAM:/^[ai]$/i.test(core)?-3.5*LAM:-2.2)-(j?3:0),g,Math.exp(raw/Math.max(1,n))];
-    let bz=-1e9,bi=-1,bsc=0;for(const{L,i:I,m:M}of Z.by){if(L>n||L>core.length+5||L<core.length*.5-1)continue;const S=2*L+1,A=new Float32Array(S);for(let k=0;k<I.length;k++){const w=I[k],pr=Z.p[w]*LAM+Z.b[w];const o=k*L;A.fill(-1e9);A[0]=f[a*V];A[1]=f[a*V+M[o]];
+    if(core.length<2||/\d/.test(g)){const o=[[raw+(!core||/\d/.test(g)?OOV*LAM:/^[ai]$/i.test(core)?-3.5*LAM:-2.2)-(j?3:0),g,Math.exp(raw/Math.max(1,n)),/^[ai]$/i.test(core)?Z.at.get(core.toLowerCase()):-1]];if(core.length==1&&!/\d/.test(g)&&!j)for(const x of ONE[core.toLowerCase()]||[]){const w=Z.at.get(x);if(w!==undefined)o.push([raw-1.9+Z.p[w]*LAM,g.replace(core,x),.6,w])}return o}
+    const best=[];let worst=-1e9;for(const{L,i:I,m:M}of Z.by){if(L>n||L>core.length+5||L<core.length*.5-1)continue;const S=2*L+1,A=new Float32Array(S);for(let k=0;k<I.length;k++){const w=I[k],pr=Z.p[w]*LAM+Z.b[w];const o=k*L;A.fill(-1e9);A[0]=f[a*V];A[1]=f[a*V+M[o]];
         for(let t=1;t<n;t++){const F=(a+t)*V,z0=f[F],lo=Math.max(0,S-2*(n-t)-1),hi=Math.min(S-1,2*t+1);for(let u=hi;u>=lo;u--){let v=A[u];if(u&&A[u-1]>v)v=A[u-1];if(u&1){if(u>2&&M[o+(u>>1)]!=M[o+(u>>1)-1]&&A[u-2]>v)v=A[u-2];A[u]=v+f[F+M[o+(u>>1)]]}else A[u]=v+z0}}
-        const v=Math.max(A[S-1],A[S-2]);if(v+pr>bz){bz=v+pr;bi=w;bsc=v}}}
-    const own=raw+OOV*LAM-DROP*Math.max(3,core.length)*.55-(j?2:0);if(bi<0||own>bz)return[own,g,.25];let gl=0;for(let t=a;t<b;t++){let m=-99;for(let k=0;k<V;k++)if(f[t*V+k]>m)m=f[t*V+k];gl+=m}
-    const w=Z.w[bi],lead=/^[^A-Za-z]*/.exec(g)[0],tail=/[^A-Za-z]*$/.exec(g)[0];return[bz,lead+(core[0]<='Z'?w[0].toUpperCase()+w.slice(1):w)+tail,Math.exp(-Math.max(0,gl-bsc)/Math.max(3,w.length))]};
-  const N=B.length,D=[[0,null]];for(let e=1;e<=N;e++){D[e]=[-1e18,null];for(let st=Math.max(0,e-4);st<e;st++){if(st<e-1&&B[e-1][1]-B[st][0]>42)continue;const r=part(st,e-1);let g=0;if(st){let m=1e-3;for(let t=B[st-1][1];t<=B[st][0]&&t<T;t++)m=Math.max(m,q[t*V+Z.sp]);g=Math.log(m)*.5}const v=D[st][0]+r[0]+g;if(v>D[e][0])D[e]=[v,[st,r[1],r[2]]]}}
-  const o=[];let k=0,n=0;for(let e=N;e;e=D[e][1][0]){o.unshift(D[e][1][1]);k+=D[e][1][2]*D[e][1][1].length;n+=D[e][1][1].length}return{t:o.join(' '),c:n?k/n:0}}
+        const v=Math.max(A[S-1],A[S-2]);if(v+pr>worst){best.push([v+pr,w,v]);best.sort((x,y)=>y[0]-x[0]);if(best.length>TOP)best.pop();worst=best.length<TOP?-1e9:best.at(-1)[0]}}}
+    const own=raw+OOV*LAM-DROP*Math.max(3,core.length)*.55-(j?2:0);const out=[[own,g,.25,-1]];if(!best.length)return out;let gl=0;for(let t=a;t<b;t++){let m=-99;for(let k=0;k<V;k++)if(f[t*V+k]>m)m=f[t*V+k];gl+=m}
+    const lead=/^[^A-Za-z]*/.exec(g)[0],tail=/[^A-Za-z]*$/.exec(g)[0];for(const[z,i,v]of best){const w=Z.w[i];if(z>best[0][0]-6)out.push([z,lead+(core[0]<='Z'?w[0].toUpperCase()+w.slice(1):w)+tail,Math.exp(-Math.max(0,gl-v)/Math.max(3,w.length)),i])}return out};
+  const N=B.length,D=[[{v:0,w:-1}]];for(let e=1;e<=N;e++){const E=[];for(let st=Math.max(0,e-4);st<e;st++){if(st<e-1&&B[e-1][1]-B[st][0]>42)continue;let g=0;if(st){let m=1e-3;for(let t=B[st-1][1];t<=B[st][0]&&t<T;t++)m=Math.max(m,q[t*V+Z.sp]);g=Math.log(m)*.5}for(const r of part(st,e-1)){let b=null,bv=-1e18;for(const p of D[st]){const v=p.v+after(p.w,r[3]);if(v>bv){bv=v;b=p}}if(b)E.push({v:bv+r[0]+g,w:r[3],r,b})}}E.sort((x,y)=>y.v-x.v);D[e]=E.slice(0,14)}
+  const o=[];let k=0,n=0;for(let h=D[N][0];h?.r;h=h.b){o.unshift(h.r[1]);k+=h.r[2]*h.r[1].length;n+=h.r[1].length}return{t:o.join(' '),c:n?k/n:0}}
 // Photos are grey and unevenly lit; the reader was taught on white paper. The paper becomes white, pale printed rules fade, ink stays
 function white(x,W,H){const D=x.getImageData(0,0,W,H),d=D.data,S=40,cw=Math.ceil(W/S)+1,ch=Math.ceil(H/S)+1,B=new Float32Array(cw*ch),G=i=>.4*d[i]+.4*d[i+1]+.2*d[i+2];
   for(let r=0;r<ch;r++)for(let c=0;c<cw;c++){const h=new Uint16Array(256);let n=0;for(let y=Math.max(0,(r-1)*S);y<Math.min(H,(r+1)*S);y+=2)for(let i=Math.max(0,(c-1)*S);i<Math.min(W,(c+1)*S);i+=2){h[G((y*W+i)*4)|0]++;n++}let k=n*.3,v=255;for(;v>0&&k>0;v--)k-=h[v];B[r*cw+c]=Math.max(60,v)}
@@ -85,9 +95,9 @@ function join(t,ct,p,cp){if(!p)return t;if(!t)return p;const A=t.split(/\s+/),B=
   const o=[];for(const[x,y]of R.reverse()){if(low(x)==low(y)){o.push(/[A-Z]/.test(y)?y:x||y);continue}if(!x){if(sc(y)>.6&&cp>.7)o.push(y);continue}if(!y){if(low(x)&&ct>.75&&sc(x)>.8)o.push(x);continue}o.push(sc(x)*.8+ct*.5>=sc(y)*.8+cp*.5+.12?x:y)}
   return o.join(' ')}
 async function page(B,deep,tell,fav){await quick();favour(fav);const b=await createImageBitmap(B,{imageOrientation:'from-image'}),L=await find(b),o=[];if(!LX){const[a,f]=await Promise.all([J('lib/reader/words.json'),J('content/facts.json')]);LX=new Set([...a.filter(w=>/^[a-z]{2,}$/.test(w)),...f.words.toLowerCase().split(' '),'a','i'])}
-  for(const r of L){const P=[];for(const a of r.reduce((o,q)=>{const l=o.at(-1);l&&q.x0-l.at(-1).x1<q.h*.8?l.push(q):o.push([q]);return o},[]))P.push(await fast(b,a));const p={t:P.map(x=>x.t).filter(Boolean).join(' '),c:P.length?P.reduce((a,x)=>a+x.c*x.t.length,0)/Math.max(1,P.reduce((a,x)=>a+x.t.length,0)):0};let t=p.t,c=p.c;
+  for(const r of L){const P=[];for(const a of r.reduce((o,q)=>{const l=o.at(-1);l&&q.x0-l.at(-1).x1<q.h*.8?l.push(q):o.push([q]);return o},[]))P.push(await fast(b,a));const p={t:P.map(x=>x.t).filter(Boolean).join(' '),c:P.length?P.reduce((a,x)=>a+x.c*x.t.length,0)/Math.max(1,P.reduce((a,x)=>a+x.t.length,0)):0};p.t=p.t.replace(/(?<=[a-z]{2,} )[gy](?= [a-z])/g,'of');let t=p.t,c=p.c;
     if(deep&&t.length>1&&!(c>.95&&sc(t)>.9)){const q=await careful(b,r);t=join(q.t,q.c,p.t,p.c);}
-    const s=strip(b,r,8).y;if(t)o.push({y:s,t,c,f:p.t});tell(o.length,L.length)}
+    const s=strip(b,r,8).y;if(t&&!/^\W*[A-Z0-9]{1,3}(\W+[A-Z0-9]{1,6}){2,}\W*$/.test(t)||t&&s<88&&s>6)o.push({y:s,t,c,f:p.t});tell(o.length,L.length)}
   b.close();const head=Math.max(-1,...o.filter(x=>x.y<22&&/\bU\W{0,3}P\W{0,3}S\W{0,3}C\b|question no|write any ?thing|in this part/i.test(x.t)).map(x=>x.y));return o.map(x=>x.y<=head+.4?{...x,h:1}:x)}
 // Sentences as numbers (English)
 function pieces(v,s){const o=[101];for(const w of s.toLowerCase().normalize('NFD').replace(/\p{Mn}/gu,'').match(/[\p{L}\p{N}]+|[^\s\p{L}\p{N}]/gu)||[]){let a=0,t=[],ok=1;while(a<w.length){let z=w.length,h=null;for(;z>a;z--){const q=(a?'##':'')+w.slice(a,z);if(v.has(q)){h=v.get(q);break}}if(h===null){ok=0;break}t.push(h);a=z}o.push(...(ok?t:[100]));if(o.length>90)break}o.push(102);return o}

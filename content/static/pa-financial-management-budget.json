@@ -1,0 +1,306 @@
+{
+  "id": "pa-financial-management-budget",
+  "opt": "public-administration",
+  "topic": "pa2l53",
+  "topics": [
+    "pa2l53",
+    "pa2l54",
+    "pa2l55"
+  ],
+  "gs": "Paper II",
+  "subject": "Financial Management",
+  "title": "Financial management: the budget as a political instrument, parliamentary control and the finance ministry",
+  "summary": "Why a budget is politics written in figures, how Parliament grants money that it hardly has time to discuss, and how the finance ministry steers taxes, spending and debt while sharing the control of money with the Reserve Bank.",
+  "intro": "Paper I treats the budget as a technique. This unit asks who uses it in India, against whom and under whose eyes. The Constitution gives the answer in one short chain: the government proposes, the Lok Sabha grants, the ministry pays, the auditor examines. Every link is strong on paper. The interesting question is where the strength goes in practice.",
+  "concepts": [
+    {
+      "h": "Budget as a political instrument",
+      "q": "\"The budget is not a list of what the State needs but a record of who was heard.\" Discuss with reference to the budget of the Union.",
+      "paras": [
+        "**Why figures are political.** A budget looks like the most sober document of a government. It has columns, totals and footnotes. Yet every line answers a question on which citizens disagree: whether a rupee should go to a missile, a midday meal or a motorway. **V.O. Key** asked in **1940** on what basis money should be given to one activity instead of another. He found no theory that could tell him, because the choice rests in the end on values. Where values decide, politics decides. The accountant only writes down the result.",
+        "**Wildavsky's view.** **Aaron Wildavsky** made this the centre of a famous book in **1964**. Nobody, he argued, examines the whole budget afresh each year. No mind could do it, and no cabinet would survive it. The participants start from the **base**, that is, what an agency received last year, and quarrel about its **fair share** of the increase. This is **incrementalism**. It keeps peace, since old bargains are not reopened. It also keeps mistakes alive, for a scheme that has once entered the base is rarely asked why it is there.",
+        "**Roles in the play.** Budgeting has fixed roles. The ministries are **spenders**. They ask for more than they need, because they expect a cut. The finance ministry is the **guardian**. It cuts more than it must, because it expects padding. Each side knows the game of the other, and the final figure comes out near the place where both expected it. The performance is repeated every autumn. It has a real function: it forces every ministry to defend its wishes before somebody who is paid to doubt them.",
+        "**Poor countries.** With **Naomi Caiden**, Wildavsky studied poorer countries in **1974**. There the budget is often made again and again during the year, since money is short and the future uncertain. They called this **repetitive budgeting**. India has a mild form of it. Parliament receives **supplementary demands** in several batches. The first batch of **December 2026** came to about 1.57 lakh crore rupees, of which about 1.10 lakh crore was fresh cash. Fertiliser and food subsidies, defence and renewable energy were among the main items.",
+        "**Little room to move.** The struggle is fierce because the free part is small. In the budget for **2026-27** the Union plans to spend about **53.47 lakh crore** rupees. Interest alone takes 26 per cent of this, and about 40 per cent of the revenue receipts. Together with salaries and pensions the committed expenditure uses roughly 65 per cent of the revenue receipts. A finance minister who appears to distribute the wealth of the nation in fact distributes what earlier ministers have left. The quarrel over the last tenth is loud because the first nine tenths are settled.",
+        "**An instrument of rule.** Within these limits the budget is still the sharpest tool of a government. It turns a manifesto into money. It rewards groups through subsidies, exemptions and new projects, and it disciplines ministries by delay. It gives a signal to investors, and shows in one speech what the government wants to be known for. In the last years this has been **capital expenditure**, which is to reach **12.2 lakh crore** rupees. The choice has an economic reason, since roads and railways raise later growth. It has a political one as well: a bridge can be opened with a ribbon, while a well paid nurse cannot.",
+        "**The calendar of votes.** Elections leave their mark on the budget. Before a general election the government presents an **interim budget** and asks for a **vote on account**. Convention demands restraint, since the next government should decide for itself. The temptation is great. The income support for farmers was announced in the interim budget of **February 2019**, some weeks before the poll. Whoever calls this improper must admit that voters are entitled to know what a party intends. Whoever calls it normal should ask why such ideas ripen so regularly in the fifth year.",
+        "**Federal politics.** The budget also divides power between governments. The **Sixteenth Finance Commission** kept the share of the States in the divisible taxes at **41 per cent**. Cesses and surcharges, however, are not shared. In 2024-25 they brought about 5.29 lakh crore rupees, nearly 14 per cent of the gross tax revenue. A State therefore reads the budget with a pencil in hand. It looks not only at how much is collected, but under which name. Centrally sponsored schemes work in the same direction, for they offer money together with a condition and often with a title.",
+        "**Attempts to tame politics.** Reformers have tried again and again to put reason in the place of bargaining. The **performance budget** came in **1968** after the first Administrative Reforms Commission. The guidelines on **zero-base budgeting** were issued in **1986** and applied from the budget for 1987-88. The **outcome budget** followed in **2005**. The merger of the **Railway Budget** in **2017** removed a separate stage for announcing trains, and the date of presentation moved to the first of February. Each reform improved the information. None abolished the bargaining, and performance budgets soon became a routine that few people read when money was divided.",
+        "**Assessment.** It would be wrong to lament this. A budget without politics would be a budget without citizens, decided by those who claim to know best. The fault lies elsewhere: in bargains that nobody can see. Tax concessions, borrowing by public bodies outside the budget and transfers to funds that are not made are politics as well, but politics in the dark. **The remedy is therefore not a budget free of politics. It is a budget in which every favour has a name, a figure and a date.**"
+      ],
+      "src": "Aaron Wildavsky, The Politics of the Budgetary Process, 1964; V.O. Key, \"The Lack of a Budgetary Theory\", 1940; Naomi Caiden and Aaron Wildavsky, Planning and Budgeting in Poor Countries, 1974; PRS, Union Budget 2026-27 Analysis; press release of the Comptroller and Auditor General on Report No. 6 of 2026"
+    },
+    {
+      "h": "Parliamentary control of public expenditure",
+      "q": "\"Parliament controls public expenditure in law, watches it in committee and misses it in the House.\" Critically examine.",
+      "paras": [
+        "**The oldest right.** Parliaments were not invented to make laws. They were invented to refuse money. The Constitution preserves this origin in a few sentences. No tax may be raised without the authority of law, says **Article 265**. No money may leave the **Consolidated Fund** except under law, says **Article 266**. Everything else, the speech, the briefcase and the applause, is decoration around these two rules. A government that loses the vote on its budget has lost the confidence of the House and must go.",
+        "**Control before spending.** The way is laid down step by step. **Article 112** requires an annual financial statement, which separates **charged** expenditure from the rest. Charged items, such as interest and the salaries of judges, may be discussed but not voted. All other estimates come before the Lok Sabha as **demands for grants** under **Article 113**. The House may agree, reduce or refuse, but not increase. The **Appropriation Act** under **Article 114** then opens the treasury, and the **Finance Act** gives effect to the taxes. The Rajya Sabha can discuss everything and delay a money bill by fourteen days, no longer.",
+        "**Tools of the member.** A member who objects may move a **cut motion**. The **policy cut** reduces a demand to one rupee and rejects the policy itself. The **economy cut** proposes a definite saving. The **token cut** takes off one hundred rupees in order to air a grievance. Such motions are hardly ever carried, since a majority that supported one would bring down its own government. Their value lies in the debate that they allow. For this the House must have time, and time is the resource that Parliament administers worst.",
+        "**The guillotine.** On the last appointed day the Speaker puts all outstanding demands to the vote together. This is the **guillotine**. In **March 2026** the Lok Sabha approved demands of about 53 lakh crore rupees after debating only two ministries in detail, **Railways** and **Agriculture**. In 2025 about **90 per cent** of the expenditure passed without discussion. In 2018 and 2023 it was all of it. The word is well chosen. The instrument is quick, clean and spares the victim any argument.",
+        "**The committees before the vote.** The work has therefore moved into smaller rooms. Since **1993** committees related to the departments examine the demands while the House is in recess. There are **24** of them today, with members of both Houses. In these rooms members ask questions of secretaries, speak less for the camera and often sign one report across party lines. The reports are advice, and the government explains later what it accepted. The weakness lies in the sequence. The House often votes before it has read what its own committee found.",
+        "**Three financial committees.** Three older bodies look at the money as such. The **Estimates Committee** of thirty members, all from the Lok Sabha, dates from **1950** and suggests economies. The **Committee on Public Undertakings** of 1964 watches public companies. The **Public Accounts Committee**, first formed in **1921**, has fifteen members from the Lok Sabha and seven from the Rajya Sabha. It examines the accounts with the help of the **Comptroller and Auditor General**. By a convention followed since **1967** its chair comes from the opposition. This is one of the wiser habits of Indian politics: the cashier is examined by somebody who would like to have his job.",
+        "**Control after spending.** What the committee can see is only the past. If a ministry spends more than was granted, **Article 115** requires a vote on the **excess**. The Thirty-Ninth Report of the Committee, of **April 2026**, dealt with the excesses of the year 2022-23. Three years had passed, and the money was long gone. The opposite fault is more frequent. In **2024-25** Parliament authorised about 147.55 lakh crore rupees, including the repayment of loans, and about **4.91 lakh crore** of it remained unspent. A saving sounds like a virtue. Often it only means that somebody asked for money without knowing how to use it.",
+        "**Ways around the House.** Some expenditure avoids the full view of members. The **Contingency Fund** under Article 267, raised to thirty thousand crore rupees in 2021, allows spending first and approval afterwards. Supplementary demands arrive with little notice. Money moved within a grant needs only the consent of the finance ministry. Loans taken by public bodies for purposes of the government do not appear in the vote at all, although the taxpayer stands behind them. None of this is unlawful. Together it means that a member who has read every page of the budget may still not know what the State has promised.",
+        "**Why control is weak.** The first reason is constitutional. The government is made of the majority, and the majority does not enjoy embarrassing itself. The second is time. The Budget Session of 2026 had **31 sittings**. The third is knowledge. A finance ministry has thousands of trained people, and a member has an assistant and a library. The United States created its **Congressional Budget Office** in **1974**, and Canada and others have followed with offices of their own. India has none.",
+        "**Ways to repair it.** The remedies are well known and cheap. Each ministry should be debated at least once in the life of a Lok Sabha, by a fixed rotation. The reports of the committees should be read before the vote. A small **parliamentary budget office** should explain the figures to all parties alike. Reports of the auditor should be laid within a fixed time. The government should answer the Public Accounts Committee in the House when it rejects a finding. **Control of expenditure does not mean that Parliament spends better than ministers. It means that ministers know they will be asked.**"
+      ],
+      "src": "Constitution of India, Articles 109, 112 to 117, 265 to 267; PRS on the Budget Sessions of 2025 and 2026; Public Accounts Committee, Thirty-Ninth Report, April 2026; press release of the Comptroller and Auditor General on Report No. 6 of 2026"
+    },
+    {
+      "h": "Role of the finance ministry in the monetary and fiscal area",
+      "q": "\"The finance ministry of India decides fiscal policy and shapes monetary policy, but should do the second only in public.\" Examine.",
+      "paras": [
+        "**First among equals.** Every ministry spends, and only one has to find the money. This makes the finance ministry different from all others. Its consent is needed for new posts, new schemes and new promises, and its files therefore contain the hopes of the whole government. **John Mathai**, one of the first finance ministers, resigned in **1950** because he saw in the new Planning Commission a rival to this power. The Commission has disappeared since. The ministry has remained, which suggests that he understood the matter well.",
+        "**The house and its rooms.** The work is divided among six departments. **Economic Affairs** prepares the budget, manages loans and deals with international institutions. **Expenditure** examines schemes, applies the reports of pay commissions and guides the accounts through the **Controller General of Accounts**. **Revenue** administers taxes through two central boards, one for direct and one for indirect taxes. **Financial Services** looks after public banks, insurance and pensions. **Investment and Public Asset Management** handles the shares of the State in companies. **Public Enterprises** joined the ministry in **2021**.",
+        "**Raising money.** On the side of revenue the ministry proposes taxes and lets Parliament decide. The **Income-tax Act, 2025**, in force since **April 2026**, replaced a law of 1961 that few had read to the end. In indirect taxes the ministry has given up its sole power. The **GST Council** under **Article 279A** decides with a weight of one third for the Union and two thirds for the States, and three quarters are needed. The finance minister presides over it and cannot command it. This is unusual for a person who commands nearly everywhere else.",
+        "**Spending money.** Control works through several gates. A new scheme is appraised by a committee before it goes to the cabinet. The **financial adviser** in each ministry serves two masters, the secretary of his ministry and the Department of Expenditure. During the year cash is released according to monthly and quarterly plans, so that March does not swallow half the budget. Money for the schemes of the States is now increasingly paid **just in time**, when the bill arrives, and no longer sent in advance to rest in bank accounts. Good control is invisible. Citizens notice only the bad kind, when a scholarship waits for a signature.",
+        "**Rules for the deficit.** The **Fiscal Responsibility and Budget Management Act** of **2003** binds the ministry itself. It has to lay before Parliament its targets and explain why they were missed. The target of three per cent of the national product for the fiscal deficit has been moved many times. For **2026-27** the deficit is set at **4.3 per cent**. The guiding figure is now the debt, which is to fall from 55.6 per cent of the national product to about **50 per cent** by **March 2031**. A rule that can be changed by the person it binds is a promise. Promises too have a use, if somebody remembers them.",
+        "**The monetary side.** Money and credit belong to the **Reserve Bank**, but the ministry stands close behind it. The government appoints the governor. Under **Section 45ZA** of the Act it sets the inflation target in consultation with the bank. On **25 March 2026** it renewed the target of **4 per cent**, with two points on either side, up to March 2031. It names three of the six members of the **Monetary Policy Committee**. After that it has to keep silent, for the committee decides on the rate of interest by vote. The goal comes from the elected, the means from the experts.",
+        "**From automatic money to independence.** The distance was not always so great. For decades the bank had to finance deficits by buying **ad hoc treasury bills**. The budget could be balanced with a printing press. An agreement of 1994 ended this in **1997**, and since then the government receives only limited advances for short gaps. The **Fiscal Responsibility Act** went further and barred the bank from buying new government loans directly, apart from exceptional situations. **Thomas Sargent and Neil Wallace** had explained the reason in **1981**: if the treasury borrows without limit, the central bank must sooner or later give way, however brave its governor.",
+        "**Points of friction.** Three matters cause quarrels. The first is the rate of interest, since a ministry likes cheap money and a central bank likes stable money. The second is the **surplus** of the bank. For 2025-26 it transferred a record of about **2.87 lakh crore** rupees. The payment is lawful and follows a formula, yet a budget that counts on it acquires an interest in the profits of its own supervisor. The third is **Section 7**, which allows the government to give directions to the bank in the public interest after consulting the governor. The clause is known mainly because everyone avoids using it.",
+        "**Coordination.** Separation does not mean silence. Taxes, loans and interest act on the same economy. The bank manages the public debt for the government. The **Financial Stability and Development Council**, set up in **2010** and chaired by the finance minister, brings the regulators to one table. The result since 2016 is mixed and respectable. Out of **38 quarters** inflation went above six per cent in eleven and below two per cent in two. A pandemic and a war lie in this period, for which neither the ministry nor the bank is responsible.",
+        "**Criticism and reform.** The **Second Administrative Reforms Commission** asked in **2009** for realistic estimates, for more freedom of ministries within firm ceilings and for a view over several years. Much of this is still to be done. The ministry controls inputs better than results, and it is judge in its own cause when it certifies its own targets. An independent **fiscal council**, as the review committee of 2017 proposed, could examine the assumptions in public. **The finance ministry should remain strong, because somebody has to say no. It should also have to say why.**"
+      ],
+      "src": "Reserve Bank of India Act, 1934, Sections 7 and 45ZA; Fiscal Responsibility and Budget Management Act, 2003; Reserve Bank of India, press release on the surplus for 2025-26 and Bulletin on the review of the monetary framework, 2026; Second Administrative Reforms Commission, Fourteenth Report, 2009; PRS, Union Budget 2026-27 Analysis"
+    }
+  ],
+  "sections": [
+    {
+      "h": "The financial committees of Parliament",
+      "paras": [],
+      "table": {
+        "head": [
+          "Committee",
+          "Members",
+          "Looks at",
+          "Limit"
+        ],
+        "rows": [
+          [
+            "Public Accounts Committee, 1921",
+            "15 from the Lok Sabha and 7 from the Rajya Sabha",
+            "Accounts and audit reports after the spending",
+            "Advice only, and always late"
+          ],
+          [
+            "Estimates Committee, 1950",
+            "30 from the Lok Sabha",
+            "Economy and form of the estimates",
+            "Cannot question policy approved by Parliament"
+          ],
+          [
+            "Committee on Public Undertakings, 1964",
+            "15 from the Lok Sabha and 7 from the Rajya Sabha",
+            "Reports and accounts of public companies",
+            "No view on daily management"
+          ],
+          [
+            "Departmental committees, 1993",
+            "21 from the Lok Sabha and 10 from the Rajya Sabha",
+            "Demands for grants before the vote",
+            "The House rarely waits for them"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Who does what in fiscal and monetary policy",
+      "paras": [],
+      "table": {
+        "head": [
+          "Matter",
+          "Finance ministry",
+          "Reserve Bank"
+        ],
+        "rows": [
+          [
+            "Inflation target",
+            "Notifies it every five years after consultation",
+            "Advises and has to reach it"
+          ],
+          [
+            "Rate of interest",
+            "Names three of six members of the committee",
+            "Three members, casting vote of the governor"
+          ],
+          [
+            "Public debt",
+            "Decides how much to borrow",
+            "Conducts the borrowing"
+          ],
+          [
+            "Deficit",
+            "Sets and explains the target",
+            "May not buy new loans directly, apart from exceptions"
+          ],
+          [
+            "Surplus of the bank",
+            "Receives it as revenue",
+            "Calculates it by a published framework"
+          ]
+        ]
+      }
+    }
+  ],
+  "traps": [
+    "The Constitution speaks of an annual financial statement in Article 112. The word budget does not occur there.",
+    "Charged expenditure may be discussed in Parliament. It may not be voted upon.",
+    "The guillotine is applied to the outstanding demands for grants, not to the whole Finance Bill.",
+    "The government sets the inflation target. The Monetary Policy Committee sets the rate of interest.",
+    "The Estimates Committee has no members from the Rajya Sabha.",
+    "Savings in the accounts are unspent grants. They do not prove economy."
+  ],
+  "q": {
+    "text": "\"Financial control in India is strongest where the money is planned and weakest where its results should be judged.\" Discuss with reference to the budget, Parliament and the finance ministry.",
+    "marks": 20,
+    "frame": [
+      "Introduction: the chain from proposal to answer.",
+      "Budget: base, fair share, committed expenditure.",
+      "Parliament: Articles 112 to 117, guillotine, committees.",
+      "Finance ministry: gates of expenditure, deficit rules, just in time release.",
+      "Weak end: savings, excesses after years, outcome budgets unread.",
+      "Way forward: budget office, rotation of ministries, fiscal council.",
+      "Conclusion: from permission to spend towards the duty to explain."
+    ]
+  },
+  "sources": [
+    {
+      "t": "Constitution of India, Legislative Department",
+      "u": "https://legislative.gov.in/constitution-of-india/"
+    },
+    {
+      "t": "PRS: Union Budget 2026-27 Analysis",
+      "u": "https://prsindia.org/files/budget/budget_parliament/2026/Union_Budget_Analysis-2026-27.pdf"
+    },
+    {
+      "t": "PRS: Parliament functioning in the Budget Session 2026",
+      "u": "https://prsindia.org/files/parliament/session_track/2026/vital_stats/Vital_Stats_BS_2026.pdf"
+    },
+    {
+      "t": "PRS: Parliament functioning in the Budget Session 2025",
+      "u": "https://prsindia.org/parliamenttrack/vital-stats/parliament-functioning-in-budget-session-2025"
+    },
+    {
+      "t": "Lok Sabha: Public Accounts Committee, Thirty-Ninth Report, 2026",
+      "u": "https://eparlib.sansad.in/bitstream/123456789/3019800/1/18_Public_Accounts_39.pdf"
+    },
+    {
+      "t": "Comptroller and Auditor General: press release on Report No. 6 of 2026",
+      "u": "https://cag.gov.in/uploads/PressRelease/PR-Press-Release-on-Report-no-6-of-2026-in-english-069ce58face4518-40869759.pdf"
+    },
+    {
+      "t": "Deccan Herald: Lok Sabha approves the demands for grants, 2026",
+      "u": "https://www.deccanherald.com/india/lok-sabha-approves-demands-for-grants-for-various-ministries-3936485"
+    },
+    {
+      "t": "All India Radio: supplementary demands, December 2026",
+      "u": "https://newsonair.gov.in/lok-sabha-passes-first-batch-of-supplementary-demands-for-grants-for-2026-27/"
+    },
+    {
+      "t": "PRS: summary of the Sixteenth Finance Commission",
+      "u": "https://prsindia.org/files/policy/policy_committee_reports/16th_FC_Report_Summary.pdf"
+    },
+    {
+      "t": "Reserve Bank of India: surplus transfer for 2025-26",
+      "u": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=62789"
+    },
+    {
+      "t": "Reserve Bank of India: review of the inflation targeting framework, 2026",
+      "u": "https://rbi.org.in/scripts/BS_ViewBulletin.aspx?Id=24174"
+    },
+    {
+      "t": "National Institute of Public Finance and Policy: performance and outcome budgets",
+      "u": "https://nipfp.org.in/media/documents/WP_2013_123.pdf"
+    },
+    {
+      "t": "Rajya Sabha reply on zero-base budgeting, 1992",
+      "u": "https://rsdebate.nic.in/bitstream/123456789/215590/1/PQ_164_04081992_S384_p27_p33.pdf"
+    },
+    {
+      "t": "Cambridge: Key, The Lack of a Budgetary Theory",
+      "u": "https://resolve.cambridge.org/core/journals/american-political-science-review/article/abs/lack-of-a-budgetary-theory/1F85359A51547F524B127D582FE876B8"
+    }
+  ],
+  "updated": "2026-12-28",
+  "qa": [
+    {
+      "q": "\"Budgeting in India is incremental in method and political in purpose.\" Critically examine.",
+      "marks": 20,
+      "words": 400,
+      "paras": [
+        "**Aaron Wildavsky** described in **1964** how governments make budgets. They take last year as the **base** and bargain about a **fair share** of the increase. The Indian case confirms him in part. It also shows where method and purpose separate.",
+        "The method is largely incremental. Ministries prepare their estimates from the actual figures of the past year and the revised ones of the current year. In **2026-27** interest takes 26 per cent of the expenditure, and interest, salaries and pensions together use about 65 per cent of the revenue receipts. What is bound cannot be decided anew. Attempts to begin from nothing have failed. **Zero-base budgeting**, recommended in the guidelines of **1986**, asked for a justification of every rupee and received a justification of nearly every rupee.",
+        "The purpose is political in the good sense. **V.O. Key** had shown in **1940** that no formula compares a school with a tank. A choice between values belongs to the elected. The present weight on **capital expenditure**, 12.2 lakh crore rupees, expresses a view of growth. The income support for farmers of **2019** expressed a view of justice, though its date also expressed a view of the calendar.",
+        "Yet the statement is too simple in two respects. First, Indian budgets have known real breaks. The **Railway Budget** ended in **2017**, the division between plan and non-plan expenditure disappeared in the same year, and the goods and services tax gave a part of the power over taxes to a council. Nobody can call this a small step from the base. Secondly, politics is limited by rules. The Act of **2003** demands targets for the deficit, and the **Finance Commission** fixes the share of the States.",
+        "The true weakness is a third one, the lack of visibility. Cesses outside the divisible pool brought nearly 14 per cent of the gross tax revenue in 2024-25. In the same year the auditor found that about 9,222 crore rupees had not been moved to the funds for which they were collected. About 90 per cent of the expenditure in the budget of **2025** passed without discussion in the Lok Sabha. Here decisions are neither incremental nor openly political. They are simply not noticed.",
+        "Reform should therefore not try to drive politics out. It should place **outcome statements** before the committees in time, review one tenth of all schemes each year from the ground up, and give members a **budget office** of their own.",
+        "**Budgeting is thus incremental because knowledge is limited, and political because values differ. Both are natural. What a democracy cannot accept is a bargain that leaves no trace.**"
+      ],
+      "plus": [
+        {
+          "b": "Scholar",
+          "t": "Naomi Caiden and Aaron Wildavsky, 1974: poor countries remake their budgets during the year."
+        },
+        {
+          "b": "Data",
+          "t": "First supplementary batch of December 2026: about 1.57 lakh crore rupees gross."
+        },
+        {
+          "b": "Reform",
+          "t": "Outcome budget since 2005, after the performance budget of 1968."
+        },
+        {
+          "b": "Report",
+          "t": "Second Administrative Reforms Commission, Fourteenth Report, 2009."
+        }
+      ]
+    },
+    {
+      "q": "How effective are parliamentary committees in controlling public expenditure in India?",
+      "marks": 15,
+      "words": 250,
+      "paras": [
+        "Committees do the work for which the House has no time. In **March 2026** the Lok Sabha debated two ministries and passed the remaining demands together. Real examination takes place elsewhere.",
+        "The **departmental committees** of **1993** see the demands before the vote. The **Public Accounts Committee**, formed in **1921**, sees the accounts afterwards, guided by the **Comptroller and Auditor General**. The **Estimates Committee** looks for economies. Their strength is the quiet room. Members of all parties question secretaries, and since **1967** an opposition member has presided over the Public Accounts Committee. An officer who has to explain a loss there will write the next file more carefully. This effect stands in no statistics.",
+        "The limits are equally clear. The reports are **advice**. They come late: the excess expenditure of 2022-23 was dealt with in **April 2026**. Members change every year, before they have learned the matter. The committees have few experts of their own, and the House seldom debates what they find. A finding without a debate is a letter without a stamp.",
+        "Four changes would help: a term of at least two years, a **parliamentary budget office**, a fixed period for the reply of the government, and one day in each session for the reports of the financial committees.",
+        "**The committees are thus effective as a warning and weak as a sanction. They make waste uncomfortable, and only the House can make it costly.**"
+      ],
+      "plus": [
+        {
+          "b": "Data",
+          "t": "Savings of about 4.91 lakh crore rupees in 2024-25."
+        },
+        {
+          "b": "Comparison",
+          "t": "Congressional Budget Office of the United States, 1974."
+        },
+        {
+          "b": "Article",
+          "t": "Article 115: excess grants need a vote of the Lok Sabha."
+        }
+      ]
+    },
+    {
+      "q": "Explain the role of the finance ministry in the monetary framework of India since 2016.",
+      "marks": 10,
+      "words": 150,
+      "paras": [
+        "Since **2016** the law divides the task. The **government**, that is, the finance ministry, notifies the inflation target every five years under **Section 45ZA** after consulting the Reserve Bank. In **March 2026** it kept **4 per cent** with a margin of two points up to **March 2031**. It also names three of the six members of the **Monetary Policy Committee**.",
+        "The committee then decides on the rate of interest by majority, and the ministry has no vote. If the target is missed for three quarters in succession, the bank explains the reasons to the government in writing.",
+        "The ministry influences the result in other ways. Its borrowing, its taxes on fuel and its food policy all move prices. **A central bank can fight inflation alone, but it can win only if the treasury does not feed it.**"
+      ],
+      "plus": [
+        {
+          "b": "Data",
+          "t": "Out of 38 quarters, eleven above six per cent and two below two per cent."
+        },
+        {
+          "b": "Law",
+          "t": "Section 7 of the Act of 1934: directions after consulting the governor."
+        }
+      ]
+    }
+  ]
+}

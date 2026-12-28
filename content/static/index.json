@@ -3666,5 +3666,45 @@
    "Civil service activism"
   ],
   "qa": 3
+ },
+ {
+  "id": "pa-financial-management-budget",
+  "opt": "public-administration",
+  "topic": "pa2l53",
+  "topics": [
+   "pa2l53",
+   "pa2l54",
+   "pa2l55"
+  ],
+  "gs": "Paper II",
+  "subject": "Financial Management",
+  "title": "Financial management: the budget as a political instrument, parliamentary control and the finance ministry",
+  "summary": "Why a budget is politics written in figures, how Parliament grants money that it hardly has time to discuss, and how the finance ministry steers taxes, spending and debt while sharing the control of money with the Reserve Bank.",
+  "concepts": [
+   "Budget as a political instrument",
+   "Parliamentary control of public expenditure",
+   "Role of the finance ministry in the monetary and fiscal area"
+  ],
+  "qa": 3
+ },
+ {
+  "id": "pa-accounts-audit-cga-cag",
+  "opt": "public-administration",
+  "topic": "pa2l56",
+  "topics": [
+   "pa2l56",
+   "pa2l57",
+   "pa2l58"
+  ],
+  "gs": "Paper II",
+  "subject": "Financial Management",
+  "title": "Financial management: accounting techniques, audit, the Controller General of Accounts and the Comptroller and Auditor General",
+  "summary": "How the State keeps its books and what they hide, what an auditor may ask, and why the officer who writes the accounts and the officer who examines them were separated in 1976 and still depend on each other.",
+  "concepts": [
+   "Accounting techniques",
+   "Audit",
+   "Role of the Controller General of Accounts and the Comptroller and Auditor General"
+  ],
+  "qa": 3
  }
 ]

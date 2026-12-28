@@ -1,0 +1,352 @@
+{
+  "id": "pa-accounts-audit-cga-cag",
+  "opt": "public-administration",
+  "topic": "pa2l56",
+  "topics": [
+    "pa2l56",
+    "pa2l57",
+    "pa2l58"
+  ],
+  "gs": "Paper II",
+  "subject": "Financial Management",
+  "title": "Financial management: accounting techniques, audit, the Controller General of Accounts and the Comptroller and Auditor General",
+  "summary": "How the State keeps its books and what they hide, what an auditor may ask, and why the officer who writes the accounts and the officer who examines them were separated in 1976 and still depend on each other.",
+  "intro": "Accounts and audit have a reputation for dullness, which has protected many a scandal. An account tells what happened to the money. An audit asks whether the account is true, whether the spending was lawful and whether it was sensible. In India the first task belongs to an officer of the finance ministry and the second to an authority of the Constitution. The unit follows the rupee through both hands.",
+  "concepts": [
+    {
+      "h": "Accounting techniques",
+      "q": "\"Indian government accounts tell us exactly what was paid and very little about what it cost.\" Discuss with reference to the methods of public accounting.",
+      "paras": [
+        "**What accounts are for.** Accounting is the memory of the State. It records what was received, spent, lent and owed, so that a later person can judge an earlier one. **Article 150** lays down that the accounts of the Union and of the States are kept in the form which the President prescribes on the advice of the **Comptroller and Auditor General**. A common form allows Kerala to be compared with Bihar. Without it every government would tell its story in a dialect of its own, and naturally as its hero.",
+        "**Three parts and six levels.** The accounts have three parts: the **Consolidated Fund**, the **Contingency Fund** and the **Public Account**. Expenditure is then classified in six levels. The **major head** names the function, for example education. **Sub-major** and **minor heads** name the programme, the **sub-head** the scheme, the **detailed head** its part, and the **object head** the thing bought. One payment thus answers several questions at once: who spent, for what purpose and on what. A wrong code makes the answer false, though the payment itself was honest.",
+        "**Order in the codes.** Codes age like everything else. In **June 2026** the Department of Expenditure issued a revised list of object heads, which is to apply from **2027-28** and to be shared by the Union and the States. This sounds like work for specialists. It matters to everyone who wants to know how much the country as a whole spends on salaries or on repairs. For 2024-25 the auditor reported wrong classification of about **12,754 crore** rupees. When a grant is booked as an asset, the State looks richer and more careful than it is.",
+        "**Cash accounting.** The Union and the States follow the **cash basis**. A receipt is recorded when money comes in, and a payment when it goes out. The method is simple, cheap and hard to argue with. It suits a parliament that grants money for one year and wants to know whether the limit was kept. Its weakness is its short sight. A bill that is delayed until April improves the figures of March. A pension promised today appears when it is paid, perhaps in thirty years. A bridge disappears from the books on the day it is finished.",
+        "**Accrual accounting.** The **accrual basis** records income when it is earned and cost when it arises. It produces a **balance sheet** with property and debts, and it spreads the cost of a building over the years of its use. Behind it stands the **double entry**, which **Luca Pacioli** described in Venice in **1494** and which merchants have trusted ever since. Commercial public undertakings and companies in India keep such accounts. Municipal bodies have been asked to do so since a national manual of **2004**. The Union itself has remained with cash.",
+        "**The long road to accrual.** The **Twelfth Finance Commission** recommended the change, and the government accepted it in principle. The **Government Accounting Standards Advisory Board**, set up in **2002** under the Comptroller and Auditor General, works on two tracks. It prepares standards for the cash system, for example on **guarantees**, on **grants-in-aid** and on **loans and advances**. It also prepares standards on the accrual basis, which so far serve for trials. Twenty years are a long trial. The obstacles are real: nobody has a complete list of the property of the State, and its value is often a matter of taste. What is the market price of a railway tunnel?",
+        "**Cost and management accounting.** Two further techniques look inwards. **Cost accounting** finds out what one unit costs, a kilometre of road or a day in a hospital bed. **Management accounting** arranges figures for the person who has to decide, and not for the one who has to be satisfied. Both exist in ordnance factories, railways and public companies, and hardly in ordinary offices. A department usually knows its budget to the last rupee. If one asks what it costs to issue a passport or to settle a pension, a silence follows which is itself a kind of answer.",
+        "**The electronic ledger.** The largest change of recent years is technical. The **Public Financial Management System**, developed by the office of the **Controller General of Accounts**, joins sanction, payment and account in one stream. Under the arrangement called **SNA-SPARSH** money for centrally sponsored schemes is released **just in time** from the Union and the State together. Formerly it was sent early and slept in thousands of bank accounts. The computer sees a payment on the same day. It does not see whether the well that was paid for contains water.",
+        "**What the books still hide.** Two examples from the accounts of **2024-25** show the limits. On 31 March 2025 the State was waiting for **33,973 utilisation certificates** for grants of about **54,282 crore** rupees. The money had left the treasury, and nobody had confirmed what became of it. Again, about **9,222 crore** rupees collected for special purposes had not been transferred to four reserve funds. Neither figure proves theft. Both prove that a payment is recorded with care and its purpose with patience.",
+        "**Assessment.** A complete change to accrual overnight would produce beautiful tables of doubtful content. A gradual way is better: first a register of property, then a statement of debts and guarantees, then a trial in a few ministries whose accounts Parliament really reads. **Technique alone creates no honesty. But it can take away the excuse that nobody could have known.**"
+      ],
+      "src": "Constitution of India, Articles 150 and 266; Government Accounting Rules, 1990; Government Accounting Standards Advisory Board; Department of Expenditure, order on object heads, 9 June 2026; press release of the Comptroller and Auditor General on Report No. 6 of 2026"
+    },
+    {
+      "h": "Audit",
+      "q": "\"Audit must ask not only whether a rupee was spent by the rule, but whether it was worth spending.\" Discuss with reference to the kinds of audit in India.",
+      "paras": [
+        "**Meaning.** Audit is an examination of accounts and actions by somebody who did not take part in them. The word comes from the Latin for hearing, since accounts were once read aloud to a lord who could not read. The core has remained. One person acts, another listens, and a third is told what the second heard. In a democracy the third person is Parliament. The **Lima Declaration** of **1977**, the charter of audit offices around the world, states that audit is no end in itself. It is a part of regulation that should reveal errors early enough to correct them.",
+        "**Internal and external.** **Internal audit** serves the management. It belongs to the ministry, reports to the secretary and can look at a matter while it is still warm. **External audit** serves the legislature and comes from an independent office. The two need each other. A good internal audit leaves the external one little to find. In India the internal wings are small, their posts unloved and their reports seldom published. The external auditor therefore often discovers after three years what a colleague next door could have seen after three weeks.",
+        "**Audit against the rules.** The oldest layer is the **audit of regularity**, now called **compliance audit**. It asks whether there was a provision of funds, a sanction by the proper authority and an observance of the rules. **Financial audit** asks whether the accounts give a true picture. This work is dry and indispensable. A State in which nobody checks sanctions soon needs no auditor, for there is nothing left to audit. Its danger is pettiness. An office that is praised for small objections will produce many of them.",
+        "**Audit of propriety.** The next layer asks about wisdom. The financial rules expect every officer to spend public money with the care that **a person of ordinary prudence** shows with his own. An expenditure may be covered by every rule and still be foolish, for example a splendid entrance to an office without a roof. **Propriety audit** may say so. It leaves the ground of law and enters that of judgement, and there an auditor needs tact, for hindsight is the cheapest form of intelligence.",
+        "**Performance audit.** The youngest and most political layer examines **economy, efficiency and effectiveness**. It asks whether a programme was cheap in its means, good in its use and successful in its aim. A petitioner argued that the Constitution gives no such power to the Comptroller and Auditor General. The Supreme Court did not agree. It held in **Arvind Gupta (2013)** that such an examination belongs to the functions of the office. The decision came at a time when governments would have preferred a bookkeeper who merely adds up columns.",
+        "**How far audit may follow the money.** Public money today flows through private hands. In April **2014** the Supreme Court held that the accounts of private telecom companies may be audited as far as they concern the **share of revenue** owed to the State. The spectrum belongs to the people, and the auditor may see whether they receive their part. The principle reaches further than telephones, for many roads, ports and airports rest on such sharing. It has limits too. The auditor examines the share of the State, and not how a company is run.",
+        "**The dispute over loss.** The report of **2010** on the allocation of telecom spectrum named a **presumptive loss** of up to 1.76 lakh crore rupees. It shook a government. In **February 2012** the Supreme Court cancelled 122 licences. In **December 2017** a trial court acquitted the accused. Admirers see in the report the finest hour of audit, critics a figure that assumed what it should have proved. The lesson is modest. An auditor may estimate what a policy cost. He should show the assumptions as clearly as the total, because newspapers print only the total.",
+        "**Appleby's attack.** The quarrel is older than telephones. The American scholar **Paul Appleby**, invited to advise on Indian administration, criticised in his second report of **1956** the great influence of audit. In his view it frightened officers away from decisions, and he saw in it an inheritance of colonial rule. Members of the **Rajya Sabha** answered him sharply in September of that year. He did not understand, they said, the place of audit in a parliamentary State. Both sides had seen something real. Fear of audit does delay decisions. Absence of audit, however, delays nothing except discovery.",
+        "**Social audit.** A newer form gives the floor to those concerned. In a **social audit** a village compares the muster roll with its own memory. The dead who have dug a canal are quickly found. The method grew out of the public hearings of the **Mazdoor Kisan Shakti Sangathan** in Rajasthan in the 1990s, entered the rural employment Act of **2005** and received a law of its own in **Meghalaya** in **2017**. It knows no accounting standard and needs none. Its weakness is power, for the neighbour who testifies must go on living beside the contractor.",
+        "**Assessment.** In 2025-26 the Comptroller and Auditor General approved **249 reports**, and audit led to recoveries of about **4,251 crore** rupees. The greater use cannot be counted. It lies in the payments that were never made because somebody would ask. Audit should become faster, choose fewer and larger subjects, and praise what works. **A good auditor resembles a good doctor. He finds the illness early, names it plainly and does not confuse the patient with the culprit.**"
+      ],
+      "src": "Lima Declaration of the International Organisation of Supreme Audit Institutions, 1977; General Financial Rules, 2017; Supreme Court in Arvind Gupta, 2013, and Association of Unified Telecom Service Providers, 17 April 2014; debates of the Rajya Sabha on the Appleby report, September 1956; press release of the Comptroller and Auditor General, 28 November 2026"
+    },
+    {
+      "h": "Role of the Controller General of Accounts and the Comptroller and Auditor General",
+      "q": "\"The accounts of the Union are written by the government and certified by the Constitution.\" Examine the roles of the Controller General of Accounts and of the Comptroller and Auditor General in this light.",
+      "paras": [
+        "**One office becomes two.** Until **1976** the same organisation kept the accounts of the Union and audited them. It was as if a pupil corrected his own examination, though a very conscientious pupil. In that year the accounts of the Union were separated from audit and **departmentalised**. Each ministry became responsible for its own books, with its secretary as **chief accounting authority**. The new office of the **Controller General of Accounts** was to hold them together. An **Indian Civil Accounts Service** was formed for this work.",
+        "**The Controller General of Accounts.** This officer heads the accounts of the Union within the **Department of Expenditure** and is the principal adviser of the government on accounting. The tasks are practical. The office lays down principles and forms of accounts, runs the payment and accounting offices of the civil ministries and reconciles the cash balance with the **Reserve Bank**. It develops the **Public Financial Management System** and supports internal audit in the ministries. The visible product is the **monthly account**. On the last working day of most months the country learns how the budget is doing. By the end of **October 2026** the fiscal deficit had reached 56.3 per cent of the figure for the year.",
+        "**The yearly accounts.** From these books come two documents. The **Finance Accounts** show all receipts and payments, with debts and balances. The **Appropriation Accounts** compare what Parliament granted with what was spent. The Controller General prepares them for the civil side, while the railways, defence and posts contribute their own. They then go to the Comptroller and Auditor General for examination and to Parliament. Here the two offices meet. One has to finish, the other has to find.",
+        "**The Comptroller and Auditor General.** **Article 148** creates an authority outside the government. The President appoints the holder, who can be removed only like a judge of the **Supreme Court**. The Act of **1971** gives a term of six years or up to the age of sixty-five. The salary cannot be changed to his disadvantage, the expenses are charged on the Consolidated Fund, and he may hold no further office under the government. **Dr Ambedkar** said on **30 May 1949** that this was probably the most important officer in the Constitution. He added that the duties were more important than even those of the judiciary.",
+        "**The duties.** The Comptroller and Auditor General audits the receipts and expenditure of the Union and the States, and also public companies and bodies which receive large grants. He advises the President on the form of accounts and certifies the **net proceeds** of taxes under **Article 279**, on which the shares of the States depend. For most States he still **compiles the accounts** as well. There the separation of 1976 has not taken place, though since 1984 different offices do the two kinds of work. His reports go to the President or the Governor under **Article 151** and from there to the legislature.",
+        "**A comptroller without control.** The title promises more than the office holds. In Britain the officer of the same name authorises the release of money from the exchequer before it is spent. In India no such consent is needed. The ministry draws and the auditor learns of it later. He is an **auditor** with an old title. The founders took over the name from London and left the power there. Some regret this. Others point out that whoever approves a payment can hardly judge it afterwards with a free mind.",
+        "**Points of weakness.** The first is the **appointment**. The Constitution names no committee and no qualification, so that in effect the government chooses its own examiner. The Supreme Court issued notice in **March 2025** on a petition which asks for a committee of the Prime Minister, the Leader of the Opposition and the Chief Justice. No final judgment was known when this note was written. The second is **time**. Article 151 sets no date for laying a report, and a government can let an unpleasant one rest until the session or an election is over.",
+        "**Fewer reports.** The third weakness is quantity. An analysis by The Hindu counted **53** reports on the Union laid before Parliament in **2015** and only **18** in **2023**. The staff of the audit department fell from about 48,000 in 2013-14 to about 41,700 in 2021-22. The office points to a growing total, 249 for the Union and the States in 2025-26. Number is not everything, since one thorough report is worth more than ten thin ones. A legislature that receives fewer reports nevertheless has fewer occasions to ask.",
+        "**Comparison.** Other countries bind the choice of the auditor to parliament. In **Britain** the Prime Minister proposes the name with the consent of the chair of the Public Accounts Committee, and the House of Commons votes on it. The term is ten years. In the **United States** a commission of Congress suggests names for the **Comptroller General**, who serves for fifteen years. The idea is the same in both. The auditor is the servant of those who grant the money, and not of those who spend it.",
+        "**Assessment and reform.** The two offices are not rivals. A weak Controller General produces accounts that no auditor can repair, and a weak auditor produces accounts that no Controller General will improve. Useful steps would be a selection by a broad committee, a period of some weeks for laying reports, common data between both offices and a separation of accounts from audit in the States. **The one makes the State able to remember, the other makes it unable to forget. A republic needs both.**"
+      ],
+      "src": "Constitution of India, Articles 148 to 151; Comptroller and Auditor General (Duties, Powers and Conditions of Service) Act, 1971, and the amendment of 1976; mandate of the Controller General of Accounts; Constituent Assembly debate, 30 May 1949; reports on the petitions of 2025 on the appointment; The Hindu analysis of audit reports, 2024"
+    }
+  ],
+  "sections": [
+    {
+      "h": "Cash and accrual accounting",
+      "paras": [],
+      "table": {
+        "head": [
+          "Point",
+          "Cash basis",
+          "Accrual basis"
+        ],
+        "rows": [
+          [
+            "Moment of recording",
+            "When money moves",
+            "When income is earned or cost arises"
+          ],
+          [
+            "Result",
+            "Receipts, payments and balance of the year",
+            "Income, cost and a balance sheet"
+          ],
+          [
+            "Strength",
+            "Simple, cheap, suited to annual grants",
+            "Shows property, debts and wear"
+          ],
+          [
+            "Weakness",
+            "Hides unpaid bills and later pensions",
+            "Needs valuation and trained staff"
+          ],
+          [
+            "Use in India",
+            "Union and States",
+            "Public companies and many cities"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Kinds of audit",
+      "paras": [],
+      "table": {
+        "head": [
+          "Kind",
+          "Question",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Financial audit",
+            "Are the accounts true?",
+            "Certificate on the Appropriation Accounts"
+          ],
+          [
+            "Compliance audit",
+            "Were law and rules observed?",
+            "Purchase without a tender"
+          ],
+          [
+            "Propriety audit",
+            "Was the spending prudent?",
+            "Machines bought and never unpacked"
+          ],
+          [
+            "Performance audit",
+            "Were economy, efficiency and effect achieved?",
+            "Report on a national mission"
+          ],
+          [
+            "Social audit",
+            "Does the record agree with the memory of citizens?",
+            "Muster rolls read out in the village assembly"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "The two offices compared",
+      "paras": [],
+      "table": {
+        "head": [
+          "Point",
+          "Controller General of Accounts",
+          "Comptroller and Auditor General"
+        ],
+        "rows": [
+          [
+            "Basis",
+            "Rules of business of the government",
+            "Articles 148 to 151 of the Constitution"
+          ],
+          [
+            "Place",
+            "Department of Expenditure",
+            "Independent authority"
+          ],
+          [
+            "Main work",
+            "Payment, accounts, monthly figures",
+            "Audit of the Union and the States"
+          ],
+          [
+            "Accounts of the States",
+            "No part in compiling them",
+            "Compiles them for most States"
+          ],
+          [
+            "Report goes to",
+            "The government",
+            "The President or the Governor, then the legislature"
+          ]
+        ]
+      }
+    }
+  ],
+  "traps": [
+    "The Controller General of Accounts is an office of the finance ministry. It is not a constitutional post.",
+    "Article 150 speaks of the form of accounts. Reports of audit belong to Article 151.",
+    "The separation of accounts from audit in 1976 concerned the Union. In most States the accounts are still compiled under the Comptroller and Auditor General.",
+    "The Comptroller and Auditor General does not approve the withdrawal of money in India.",
+    "The age limit of sixty-five comes from the Act of 1971 and not from the Constitution.",
+    "A utilisation certificate that is missing is not proof of misuse. It means that the use is not confirmed."
+  ],
+  "q": {
+    "text": "\"The separation of accounts from audit was necessary, but it remains half finished.\" Discuss with reference to the offices of the Controller General of Accounts and the Comptroller and Auditor General.",
+    "marks": 20,
+    "frame": [
+      "Introduction: the pupil who corrected his own examination.",
+      "Reform of 1976: departmental accounts, new service.",
+      "Controller General: monthly account, payment system, internal audit.",
+      "Comptroller and Auditor General: Articles 148 to 151, kinds of audit.",
+      "Unfinished: accounts of the States, weak internal audit, late reports.",
+      "Way forward: separation in the States, common data, time limit, selection by a committee.",
+      "Conclusion: writer and examiner of one book."
+    ]
+  },
+  "sources": [
+    {
+      "t": "Constitution of India, Legislative Department",
+      "u": "https://legislative.gov.in/constitution-of-india/"
+    },
+    {
+      "t": "Comptroller and Auditor General: press release on Report No. 6 of 2026",
+      "u": "https://cag.gov.in/uploads/PressRelease/PR-Press-Release-on-Report-no-6-of-2026-in-english-069ce58face4518-40869759.pdf"
+    },
+    {
+      "t": "Business Standard: findings on the accounts of 2024-25",
+      "u": "https://www.business-standard.com/economy/news/cag-flags-rs-12754-crore-misclassification-rs-54282-crore-pending-ucs-fy25-126040201116_1.html"
+    },
+    {
+      "t": "Comptroller and Auditor General: journal on the accounting standards board",
+      "u": "https://cag.gov.in/uploads/journal/journal_journal_journal_August_2018/gasab-narrative.html"
+    },
+    {
+      "t": "Department of Expenditure: order on object heads, 9 June 2026",
+      "u": "https://www.staffnews.in/wp-content/uploads/2026/06/Rule8Orderdated090626.pdf"
+    },
+    {
+      "t": "Government Accounting Rules, 1990",
+      "u": "https://saiindia.gov.in/uploads/media/PC-08-Govt-Acct-Rules-1990-20210331123048.pdf"
+    },
+    {
+      "t": "Controller General of Accounts: mandate",
+      "u": "https://cga.gov.in/Page/Our-Mandate.aspx"
+    },
+    {
+      "t": "Controller General of Accounts: just in time release of scheme funds",
+      "u": "https://cga.nic.in//writereaddata/file/ITD245dt13032026.pdf"
+    },
+    {
+      "t": "Rajya Sabha: debate on the Appleby report, 12 September 1956",
+      "u": "https://rsdebate.nic.in/bitstream/123456789/576405/1/PD_14_12091956_33_p4285_p4368_6.pdf"
+    },
+    {
+      "t": "Comptroller and Auditor General: important judgments",
+      "u": "https://www.cag.gov.in/uploads/media/Important-Judgements-20200729003112.pdf"
+    },
+    {
+      "t": "Comptroller and Auditor General: judgment on telecom audit, 2014",
+      "u": "https://cag.gov.in/uploads/cag_pdf/Telecom_Judgement_Supreme_Court.pdf"
+    },
+    {
+      "t": "Lok Sabha: Constituent Assembly debate, 30 May 1949",
+      "u": "https://eparlib.sansad.in/bitstream/123456789/763296/1/cad_30-05-1949.pdf"
+    },
+    {
+      "t": "Bar and Bench: petition on the appointment of the auditor, 2025",
+      "u": "https://www.barandbench.com/news/supreme-court-seeks-response-centre-plea-independent-process-cag-appointment"
+    },
+    {
+      "t": "Scroll: audit reports on the Union in 2023",
+      "u": "https://scroll.in/latest/1060938/scroll_in"
+    },
+    {
+      "t": "Comptroller and Auditor General: press releases, November 2026",
+      "u": "https://cag.gov.in/en/press-release"
+    },
+    {
+      "t": "Fiscal deficit up to October 2026",
+      "u": "https://www.etvbharat.com/en/business/indias-fiscal-deficit-touches-56-dot-3-percent-of-full-year-target-in-october-2026-cga-data-enn26113005249"
+    }
+  ],
+  "updated": "2026-12-28",
+  "qa": [
+    {
+      "q": "\"The Comptroller and Auditor General is the guardian of the public purse who arrives after the purse has been opened.\" Critically examine.",
+      "marks": 20,
+      "words": 400,
+      "paras": [
+        "**Dr Ambedkar** called the Comptroller and Auditor General in **1949** probably the most important officer in the Constitution. The statement in the question reminds us of a limit. The holder sees the money only when it has gone. It must be asked whether this makes the guardian useless.",
+        "The description is correct in law. The title speaks of a comptroller, but in India **no consent** of the office is needed before money is drawn. In Britain the officer of the same name authorises issues from the exchequer. **Article 151** lets the reports go to the President and from there to Parliament, and it names no date. The Public Accounts Committee reported on the excesses of 2022-23 in **April 2026**. A guardian who writes to the family three years after the theft does not calm it.",
+        "Yet to arrive late is not to arrive in vain. The knowledge that somebody will ask changes conduct before the act. **Performance audit**, upheld in **Arvind Gupta (2013)**, looks at whole programmes and not only at vouchers. The judgment on **telecom companies (2014)** allows the auditor to follow the share of the State into private books. In 2025-26 the office approved **249 reports**, and about 4,251 crore rupees were recovered. A control before spending would also have a price. It would make the auditor a partner in every decision and slow the administration, which **Paul Appleby** already feared in **1956**.",
+        "The more serious doubts lie elsewhere. The government alone chooses the holder, and a petition for a **committee** is before the Supreme Court. Reports on the Union laid before Parliament fell from 53 in **2015** to 18 in **2023** according to The Hindu. The staff has shrunk. The debate on presumptive loss after **2010** showed besides that a bold estimate can damage the trust on which the office lives. A guardian must be strong and exact at once.",
+        "The defence begins earlier than audit. The **Controller General of Accounts** sees payments on the same day through the electronic system. If the auditor may read these data directly, he can warn during the year. **Internal audit** in the ministries should be led by trained officers and report to an audit committee.",
+        "Reform should therefore include selection by a broad committee, a fixed time for laying reports, access to data in real time and a debate on the most important reports each year.",
+        "**The guardian arrives late because the Constitution wanted an examiner and not a cashier. That was wise. It was not intended that Parliament, too, should arrive late and leave early.**"
+      ],
+      "plus": [
+        {
+          "b": "Article",
+          "t": "Article 148: removal only like a judge of the Supreme Court."
+        },
+        {
+          "b": "Comparison",
+          "t": "Britain: the name needs the consent of the chair of the Public Accounts Committee."
+        },
+        {
+          "b": "Case",
+          "t": "Association of Unified Telecom Service Providers, 17 April 2014."
+        },
+        {
+          "b": "Data",
+          "t": "33,973 utilisation certificates outstanding on 31 March 2025."
+        }
+      ]
+    },
+    {
+      "q": "Should the Government of India move from cash to accrual accounting? Discuss.",
+      "marks": 15,
+      "words": 250,
+      "paras": [
+        "The Union records money when it moves. This **cash basis** shows whether Parliament's limits were kept. It does not show what the State owns, owes and wears out.",
+        "The case for change is strong. Under cash a delayed bill makes a deficit smaller, and a promised pension is invisible. The **accrual basis** records cost when it arises and offers a **balance sheet**. Decisions between repairing and building anew become clearer. Public companies already work in this way, and cities have been asked to since **2004**. The **Twelfth Finance Commission** recommended it, and the **Government Accounting Standards Advisory Board** of **2002** has prepared standards.",
+        "The objections deserve respect. A State is not a firm. The value of a fort or a forest cannot be read in a market, and every estimate opens a door to manipulation. Trained staff is scarce. Above all, better accounts help only those who read them. Parliament passed most of the expenditure of recent budgets without debate, and would hardly study a balance sheet.",
+        "A middle way is sensible. Keep the annual grant on a **cash** basis, since it is a clear limit. Add statements of property, debts, guarantees and unpaid bills, first in a few ministries and then in all. The common object heads from **2027-28** offer a good occasion.",
+        "**India should move, but step by step. The aim is not to resemble a company. It is to stop leaving debts to children without informing them.**"
+      ],
+      "plus": [
+        {
+          "b": "Data",
+          "t": "Wrong classification of about 12,754 crore rupees in 2024-25."
+        },
+        {
+          "b": "History",
+          "t": "Luca Pacioli described the double entry in 1494."
+        },
+        {
+          "b": "Technique",
+          "t": "Public Financial Management System: payment and account in one stream."
+        }
+      ]
+    },
+    {
+      "q": "Distinguish the functions of the Controller General of Accounts and the Comptroller and Auditor General.",
+      "marks": 10,
+      "words": 150,
+      "paras": [
+        "The **Controller General of Accounts** belongs to the government. The office, created in the reform of **1976**, works in the **Department of Expenditure**. It lays down accounting procedure, runs the payment offices of the civil ministries, publishes the **monthly account** and prepares the yearly accounts of the Union.",
+        "The **Comptroller and Auditor General** belongs to the Constitution. Under **Articles 148 to 151** an independent authority audits the Union and the States, advises on the form of accounts and reports to the President or the Governor. For most States the same authority also compiles the accounts.",
+        "The first writes, the second examines. The first can be instructed by a minister, the second cannot. **They share one object, a true account, and must not share one master.**"
+      ],
+      "plus": [
+        {
+          "b": "Law",
+          "t": "Comptroller and Auditor General Act, 1971, amended in 1976."
+        },
+        {
+          "b": "Limit",
+          "t": "In most States accounts and audit still belong to one authority."
+        }
+      ]
+    }
+  ]
+}

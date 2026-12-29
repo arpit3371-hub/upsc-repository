@@ -3706,5 +3706,27 @@
    "Role of the Controller General of Accounts and the Comptroller and Auditor General"
   ],
   "qa": 3
+ },
+ {
+  "id": "pa-administrative-reforms",
+  "opt": "public-administration",
+  "topic": "pa2l59",
+  "topics": [
+   "pa2l59",
+   "pa2l60",
+   "pa2l61",
+   "pa2l62"
+  ],
+  "gs": "Paper II",
+  "subject": "Administrative Reforms since Independence",
+  "title": "Administrative reforms since Independence",
+  "summary": "What India has wanted to change in its administration since 1947, which committees and commissions told it how, what became of the reforms in money and personnel, and why good reports so often end on good shelves.",
+  "concepts": [
+   "Major concerns",
+   "Important committees and commissions",
+   "Reforms in financial management and human resource development",
+   "Problems of implementation"
+  ],
+  "qa": 3
  }
 ]

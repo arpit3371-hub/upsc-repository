@@ -237,7 +237,7 @@
       "t": "UNEP law library",
       "u": "https://leap.unep.org/en/countries/in/national-case-law/tn-godavarman-thirumulkpad-vs-union-india-ors"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-29",
     "topics": [
       "c14",
       "a14"
@@ -259,7 +259,7 @@
       "t": "Supreme Court Digital Reports",
       "u": "https://digiscr.sci.gov.in/view_judgment?id=OTIw"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-29",
     "topics": [
       "a12",
       "b01"
@@ -4960,6 +4960,28 @@
     "link": {
       "t": "PIB",
       "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356667&reg=48&lang=1"
+    },
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "quantum-mission",
+    "type": "study",
+    "title": "National Quantum Mission",
+    "meta": "Approved in April 2023, ₹6,003.65 crore up to 2030-31",
+    "topics": [
+      "c11",
+      "c12"
+    ],
+    "gs": [
+      "GS3"
+    ],
+    "gist": "By April 2026 a quantum communication network of 1,000 km had been shown to work, half of the eight-year target of 2,000 km. It uses Indian technology from a startup which the mission supports.",
+    "use": "New technology, secure communication, startups and public research money.",
+    "line": "In a quantum link the eavesdropper leaves a trace.",
+    "src": "PIB, April 2026",
+    "link": {
+      "t": "PIB",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2250162&reg=48&lang=1"
     },
     "checked": "2026-12-29"
   }

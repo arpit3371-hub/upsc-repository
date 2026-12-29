@@ -282,7 +282,7 @@
       "t": "London School of Economics",
       "u": "https://blogs.lse.ac.uk/vaw/landmark-cases/vishaka-v-state-of-rajasthan"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "topics": [
       "a07",
       "b06"
@@ -305,7 +305,7 @@
       "t": "Asian Development Bank law library",
       "u": "https://lpr.adb.org/resource/olga-tellis-vs-bombay-municipal-corporation-1985-3-scc-545-india"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "topics": [
       "a10",
       "b12"
@@ -4984,5 +4984,30 @@
       "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2250162&reg=48&lang=1"
     },
     "checked": "2026-12-29"
+  },
+  {
+    "id": "vibrant-villages",
+    "type": "study",
+    "title": "Vibrant Villages Programme",
+    "meta": "Northern border since 2023, other land borders since 2026",
+    "topics": [
+      "c19",
+      "a08",
+      "b18"
+    ],
+    "gs": [
+      "GS3",
+      "GS1",
+      "GS2"
+    ],
+    "gist": "The first phase began at Kibithoo in Arunachal Pradesh in April 2023 and gave priority to 662 villages on the northern border. The second phase, launched in Assam in February 2026, covers 1,954 villages in 15 States and 2 Union Territories, with ₹6,839 crore up to 2028-29.",
+    "use": "Border security, migration from border areas, development of remote regions.",
+    "line": "A border village that keeps its people is also a border post.",
+    "src": "PIB factsheet, September 2026",
+    "link": {
+      "t": "PIB",
+      "u": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/sep/doc_9806_20260906_10533201.pdf"
+    },
+    "checked": "2026-12-30"
   }
 ]

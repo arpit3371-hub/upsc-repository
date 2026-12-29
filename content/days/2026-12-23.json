@@ -2145,14 +2145,14 @@
     },
     {
       "id": "anti-doping",
-      "title": "The Rajya Sabha passes a Bill to punish doping suppliers",
+      "title": "Parliament passes a Bill to punish doping suppliers",
       "gs": [
         "GS4",
         "GS2"
       ],
       "subject": "Ethics",
       "date": "2026-12-23",
-      "summary": "The National Anti-Doping (Amendment) Bill, 2026, passed by the Rajya Sabha on 23 December, makes supplying or giving banned substances to athletes a crime. It does not make an athlete a criminal for failing a test. It still has to complete its passage through Parliament.",
+      "summary": "The National Anti-Doping (Amendment) Bill, 2026 makes supplying or giving banned substances to athletes a crime. The Rajya Sabha passed it on 23 December and the Lok Sabha on 29 December. It does not make an athlete a criminal for taking a substance. The sports sanctions remain for that.",
       "syllabus": "Ethics in public and private life; integrity; government policies",
       "facts": [
         "Trafficking, selling or giving a banned substance to an athlete can bring up to 5 years in jail, a fine of ₹2 lakh, or both (PRS).",
@@ -2215,6 +2215,10 @@
         {
           "t": "The Hindu, 24 December 2026",
           "u": ""
+        },
+        {
+          "t": "PIB, 29 December 2026",
+          "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356667&reg=48&lang=1"
         }
       ],
       "image": {
@@ -2337,7 +2341,8 @@
             }
           ]
         }
-      ]
+      ],
+      "updated": "2026-12-29"
     }
   ],
   "bank": [],

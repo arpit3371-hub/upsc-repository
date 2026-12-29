@@ -182,12 +182,12 @@
     "id": "ranjitsinh",
     "type": "case",
     "title": "M.K. Ranjitsinh v. Union of India",
-    "meta": "Supreme Court, 3 judges, 2024",
+    "meta": "Supreme Court, 3 judges, 2024; further order in December 2025",
     "gs": [
       "GS3",
       "GS2"
     ],
-    "gist": "Recognised a right against the adverse effects of climate change under Articles 14 and 21, in a case on the Great Indian Bustard and power lines.",
+    "gist": "Recognised a right against the adverse effects of climate change under Articles 14 and 21, in a case on the Great Indian Bustard and power lines. In December 2025 the Court accepted an expert plan: revised priority areas for the bird in Rajasthan and Gujarat, and dangerous power lines to be moved or buried.",
     "use": "Climate rights, conservation against renewable energy.",
     "line": "Climate protection is now part of the right to life.",
     "src": "21 March 2024",
@@ -195,7 +195,7 @@
       "t": "Oxford Human Rights Hub",
       "u": "https://ohrh.law.ox.ac.uk/constitutionalising-climate-action-indias-supreme-court-decision-on-the-protection-against-climate-change/"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-29",
     "topics": [
       "c14"
     ]
@@ -216,7 +216,7 @@
       "t": "Asian Development Bank law library",
       "u": "https://lpr.adb.org/resource/vellore-citizen-welfare-forum-vs-union-india-air-1996-sc-2715"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-29",
     "topics": [
       "c14"
     ]
@@ -4936,6 +4936,30 @@
     "link": {
       "t": "UNESCO on henna and India",
       "u": "https://www.unesco.org/en/articles/henna-now-indias-17th-element-unescos-representative-list-intangible-cultural-heritage-humanity"
+    },
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "anti-doping-2026",
+    "type": "law",
+    "title": "National Anti-Doping (Amendment) Bill, 2026",
+    "meta": "Passed by Parliament on 29 December 2026",
+    "topics": [
+      "d02",
+      "b10",
+      "d06"
+    ],
+    "gs": [
+      "GS4",
+      "GS2"
+    ],
+    "gist": "Coaches, suppliers and others who help athletes to dope can be jailed for up to 5 years, and up to 10 years where the athlete is below 18 or a crime group is involved. Athletes who take a substance themselves face sports sanctions and not criminal charges.",
+    "use": "Integrity, responsibility of those with influence, sports policy, meeting international standards.",
+    "line": "Fault should follow power: first the supplier, then the young athlete who trusted.",
+    "src": "PIB, 29 December 2026; PRS",
+    "link": {
+      "t": "PIB",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356667&reg=48&lang=1"
     },
     "checked": "2026-12-29"
   }

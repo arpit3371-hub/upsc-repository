@@ -2392,7 +2392,7 @@
       "t": "MercoPress",
       "u": "https://en.mercopress.com/2025/07/28/brazil-out-of-fao-s-hunger-map"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-29",
     "gs": [
       "GS2",
       "GS3"
@@ -2593,7 +2593,7 @@
       "c14",
       "c08"
     ],
-    "gist": "A charge on the carbon in imports such as steel and aluminium. India calls it discriminatory, and the India-EU trade deal gives no exemption from it.",
+    "gist": "A charge on the carbon in imports such as steel and aluminium. The certificates for 2026 go on sale in February 2027. India calls the charge discriminatory. The trade agreement signed in Brussels on 16 December 2026 gives no exemption from it.",
     "use": "Trade and climate, effect of rich countries' policies.",
     "line": "A carbon border can protect the climate and also the domestic market.",
     "src": "Regulation (EU) 2023/956",
@@ -2601,7 +2601,7 @@
       "t": "Outlook on the India-EU trade deal",
       "u": "https://www.outlookindia.com/international/india-eu-fta-steel-quota-cbam-jobs-europe-generic-drugs"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-29",
     "gs": [
       "GS2",
       "GS3"
@@ -4913,6 +4913,29 @@
     "link": {
       "t": "ANI on the New Delhi Declaration",
       "u": "https://aninews.in/news/world/asia/brics-summit-unanimously-adopts-new-delhi-declaration-stresses-need-to-engage-in-conflict-prevention20260912162937/"
+    },
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "henna-unesco",
+    "type": "study",
+    "title": "Henna on the UNESCO list",
+    "meta": "Representative List, Xiamen, 3 December 2026",
+    "topics": [
+      "a01",
+      "b21"
+    ],
+    "gs": [
+      "GS1",
+      "GS2"
+    ],
+    "gist": "The listing of henna, made in 2024 for sixteen States, was extended to India. It is India's 17th element on the Representative List of intangible heritage. The list protects living practices and not buildings.",
+    "use": "Living traditions, shared culture across borders, cultural diplomacy, difference between tangible and intangible heritage.",
+    "line": "A pattern that fades in two weeks has outlasted many monuments.",
+    "src": "UNESCO, December 2026; The Statesman",
+    "link": {
+      "t": "UNESCO on henna and India",
+      "u": "https://www.unesco.org/en/articles/henna-now-indias-17th-element-unescos-representative-list-intangible-cultural-heritage-humanity"
     },
     "checked": "2026-12-29"
   }

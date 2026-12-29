@@ -4062,5 +4062,26 @@
    "Marriage payments: bride wealth and dowry"
   ],
   "qa": 3
+ },
+ {
+  "id": "anth-family",
+  "opt": "anthropology",
+  "topic": "an1l27",
+  "topics": [
+   "an1l27"
+  ],
+  "gs": "Paper I",
+  "subject": "Family",
+  "title": "Family: definition, household, functions, types and change",
+  "summary": "Whether the family is found everywhere, why a family and a household are two different things, what the family does and for whom, by which measures its types are distinguished, and what the city, the factory and the women's movement have made of it. With Indian evidence throughout.",
+  "concepts": [
+   "Definition and universality",
+   "Family, household and domestic group",
+   "Functions of the family",
+   "Types of family",
+   "Impact of urbanisation and industrialisation",
+   "Feminist movements and the family"
+  ],
+  "qa": 3
  }
 ]

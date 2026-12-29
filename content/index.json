@@ -23,6 +23,11 @@
  "log": [
   {
    "date": "2026-12-29",
+   "text": "Anthropology Paper I, topic 2.4: the family in six chapters, from definition and household to functions, types, and the impact of the city, the factory and the feminist movements.",
+   "ref": "s-anth-family"
+  },
+  {
+   "date": "2026-12-29",
    "text": "Anthropology Paper I, topic 2.3: marriage in seven chapters, from definition and the incest taboo to types, functions, regulations and payments, with the present situation in India.",
    "ref": "s-anth-marriage"
   },
@@ -165,11 +170,6 @@
    "date": "2026-12-27",
    "text": "Four new value additions: the asbestos judgment, National Population Policy, Naoroji on the drain, and the Bandyopadhyay Commission on land.",
    "ref": "b-cerc-asbestos"
-  },
-  {
-   "date": "2026-12-27",
-   "text": "Key figures renewed: extreme poverty, foreign exchange reserves and power capacity.",
-   "ref": "n-gdp"
   }
  ],
  "months": [

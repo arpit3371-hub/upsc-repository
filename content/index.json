@@ -23,6 +23,11 @@
  "log": [
   {
    "date": "2026-12-29",
+   "text": "Anthropology Paper I, topic 1.7: the biological basis of life in seven chapters, from the cell and DNA to mutation, chromosomes and cell division.",
+   "ref": "s-anth-basis-of-life"
+  },
+  {
+   "date": "2026-12-29",
    "text": "Anthropology Paper I, topic 1.6: the fossil ancestors of man in seven chapters, from the Australopithecines to Cro-Magnon, with finds up to October 2026.",
    "ref": "s-anth-fossil-hominids"
   },
@@ -165,11 +170,6 @@
    "date": "2026-12-26",
    "text": "Six more issues for 25 December, from protests by foreigners to cash schemes for women, with 3 Prelims questions and 2 Mains answers.",
    "ref": "i-oci-protest"
-  },
-  {
-   "date": "2026-12-25",
-   "text": "Public Administration, Paper I, Unit 9 (Personnel Administration): 11 chapters from human resource development to administrative ethics, with 6 model answers.",
-   "ref": "s-pa-personnel-recruitment"
   }
  ],
  "months": [

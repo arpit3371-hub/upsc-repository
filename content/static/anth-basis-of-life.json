@@ -1,0 +1,431 @@
+{
+  "id": "anth-basis-of-life",
+  "opt": "anthropology",
+  "topic": "an1l16",
+  "topics": [
+    "an1l16"
+  ],
+  "gs": "Paper I",
+  "subject": "Biological basis of life",
+  "title": "The biological basis of life: cell, DNA, gene, mutation, chromosomes and cell division",
+  "summary": "The machinery on which human biology rests, explained from the beginning and always with an eye on anthropology. How a cell is built, how DNA stores and copies its text, how a protein is made, what a gene is, why errors are useful, and how chromosomes are counted and divided.",
+  "intro": "An anthropologist need not become a biochemist. But whoever wants to speak about descent, race, migration or the sickle cell must know what is inherited and how. This chapter explains the workshop in the interior of every human being. It is a workshop without a master, which has been open for more than three billion years, and in which every one of us has been put together from two halves.",
+  "concepts": [
+    {
+      "h": "The cell",
+      "q": "Describe the structure of the human cell and its organelles. Why is the cell of interest to the anthropologist?",
+      "paras": [
+        "**A room without a window.** In **1665** the Englishman **Robert Hooke** looked at a slice of cork through his microscope and saw little boxes. He called them **cells**, after the rooms of monks. They were empty, for the cork was dead. Living cells were seen a little later by the Dutch draper **Antonie van Leeuwenhoek**, in pond water and in the scrapings of his own teeth. It took almost two hundred years until it was understood what had been seen. The unit of life had been discovered in a bottle stopper.",
+        "**The cell theory.** In **1838 and 1839** the botanist **Matthias Schleiden** and the zoologist **Theodor Schwann** stated that all plants and animals consist of cells. In 1855 the physician **Rudolf Virchow** added the decisive sentence that every cell comes from a cell. With this the theory was complete. The cell is the smallest unit that lives, it is the building block of every organism, and it arises only by division from another. If one follows the chain backward, it has never been broken. Each of our cells has an ancestry of more than three billion years.",
+        "**Two kinds of cells.** Bacteria are **prokaryotes**. Their genetic material lies in the cell without a wall of its own. Plants, animals and human beings are **eukaryotes**. They have a true **nucleus** and many compartments. According to the UGC textbook prokaryotes appear in the fossil record about 3.4 billion years ago, eukaryotes about 1.5 billion, and organisms of many cells only some 600 million years ago. For the greatest part of its history life was thus invisible. Man, who takes himself for the main character, comes on the stage in the last second.",
+        "**The membrane.** Every cell is surrounded by the **plasma membrane**, a double film of fatty molecules with proteins set into it. It is not a wall but a border with controls. It decides what enters and what leaves. On its outside sit molecules by which cells recognise each other. The substances of the **ABO blood groups** are such marks on the surface of red cells. Whether a transfusion saves or kills depends on them. Anthropologists have used their frequencies for a century to compare populations, long before anybody could read a gene.",
+        "**The nucleus.** In the middle lies the nucleus with a double envelope. It contains almost all the **DNA**, wound up with proteins as **chromatin**, and one or more nucleoli, in which parts of the ribosomes are prepared. The nucleus is less a government than a library. It does not act. It keeps the books, and copies are fetched as required. Mature **red blood cells** of human beings have thrown out their nucleus in order to make room for haemoglobin. They live for about four months and cannot repair themselves. A messenger without memory is quick and short-lived.",
+        "**The power station.** In the cytoplasm lie many **mitochondria**. They burn sugar and fat with oxygen and supply the fuel **ATP**. They have a small DNA of their own, a ring of about 16,500 base pairs. The American biologist **Lynn Margulis** explained this by descent from free bacteria that were once swallowed and not digested. For anthropology their importance is great. Mitochondrial DNA is inherited only from the **mother** and does not mix. It allows a pure female line to be followed back for tens of thousands of years.",
+        "**Factories and roads.** The **ribosomes** are tiny machines that make proteins. Many sit on the **endoplasmic reticulum**, a system of folded membranes that serves as workshop and road. The **Golgi** apparatus finishes, packs and addresses the products. **Lysosomes** contain digestive enzymes and break down waste. If one of the enzymes is missing by heredity, rubbish piles up, as in **Tay-Sachs** disease, which was especially frequent among Ashkenazi Jews. The history of a marriage circle can thus be read in the dustbin of a cell.",
+        "**Skeleton and centre.** Fine tubes and threads form the **cytoskeleton**, which gives shape and transports loads. The **centrosome** with its two centrioles organises the spindle at division. The tail of the sperm and the cilia in the windpipe are built from the same tubes. Plant cells have in addition a firm wall, a large vacuole and the green chloroplasts. Animals have done without all this. They gained movement and lost the ability to live on light. Since then somebody has had to cook.",
+        "**Body cells and germ cells.** The human body consists of some thirty trillion cells of about two hundred types. A nerve cell can be a metre long, and a red cell measures seven thousandths of a millimetre. All **somatic** cells contain two sets of chromosomes. The **gametes**, egg and sperm, contain only one. This distinction is fundamental. What happens to the DNA of the skin dies with the skin. What happens to that of a germ cell may be read by great-grandchildren. **Weismann** had drawn this line before anybody knew the substance.",
+        "**One text, many readings.** Nearly all cells of a body contain the same genetic text. A liver cell and a nerve cell differ because they read **different pages**. This is called differentiation. Signals from neighbours and from the environment switch genes on and off. **Stem cells** have not yet decided, or can supply decided cells anew. From them come hopes for medicine and difficult questions for ethics, because the most versatile of them are taken from embryos. Here too biology ends in a room in which the anthropologist is needed.",
+        "**Assessment.** The cell is no simple bag but a society with division of labour, transport, waste disposal and border control. **For the anthropologist it is a double archive. Its nucleus tells of both parents, and its mitochondria of the mother's mother's mother. Whoever knows how to read it can hear a conversation at which no witness was present.**"
+      ],
+      "src": "UGC e-textbook, Physical and Biological Anthropology, chapter on introduction to human genetics; Rudolf Virchow, 1855; standard histories of cell biology"
+    },
+    {
+      "h": "DNA: structure and replication",
+      "q": "Describe the structure of DNA and explain its replication. Why is its structure said to explain its function?",
+      "paras": [
+        "**An overlooked substance.** In **1869** the Swiss **Friedrich Miescher** isolated a new substance from the pus on used bandages and called it nuclein. For decades it was thought too simple to carry heredity. It has only four different building blocks, and proteins have twenty. In **1944** **Oswald Avery** and his colleagues showed that pure DNA can transform harmless bacteria into dangerous ones. In 1952 **Alfred Hershey** and **Martha Chase** confirmed the matter with viruses. The clever-looking proteins had been the workmen. The dull acid was the author.",
+        "**The building blocks.** DNA is a chain of **nucleotides**. Each consists of a sugar, deoxyribose, a phosphate and one of four **bases**. Adenine and guanine are the larger **purines**, and cytosine and thymine the smaller **pyrimidines**. Sugar and phosphate form the backbone, the same everywhere, like the lines on writing paper. The bases are the writing. With four letters every text can be written, provided it is long enough. The human one has more than three billion letters in a single set of chromosomes.",
+        "**The clues.** **Erwin Chargaff** found around 1950 that in every DNA the amount of adenine equals that of thymine and the amount of guanine that of cytosine. **Rosalind Franklin** made X-ray pictures in London, among them the famous Photograph 51, which pointed to a **helix** with the backbone outside. The picture was shown to a colleague from Cambridge without her knowledge. She died in 1958, four years before the Nobel Prize for the discovery was given to three men. The history of the double helix has thus itself two strands.",
+        "**The double helix.** On **25 April 1953** **James Watson** and **Francis Crick** published in Nature a paper of about one page. DNA, they said, consists of **two strands** that wind round each other and run in **opposite directions**. The bases lie inside and are paired by hydrogen bonds, A with T by two and G with C by three. A large base always meets a small one, so that the ladder has the same width everywhere. One turn contains about ten pairs. The model was built from wire and tin. It was at once beautiful and correct, which is rare.",
+        "**Why the pairing matters.** Because A calls for T and G for C, each strand determines the other. They are **complementary**, like a key and its impression in wax. The authors remarked dryly that the specific pairing immediately suggests a possible copying mechanism for the genetic material. In this sentence lies the reason for the excitement. A question of heredity, over which philosophers had brooded for two thousand years, had been answered by the shape of a molecule.",
+        "**Replication.** Before a cell divides, it must double its DNA. The enzyme **helicase** opens the double strand like a zip. Each old strand serves as a **template**. The enzyme **DNA polymerase** adds the fitting nucleotides. In the end there are two double helices, each with one old and one new strand. This manner is called **semiconservative**. **Matthew Meselson** and **Franklin Stahl** proved it in **1958** with bacteria that had been fed first heavy and then light nitrogen. The experiment has been called the most beautiful in biology.",
+        "**A small difficulty.** The polymerase can build only in one direction, from the so-called 5' end to the 3' end. But the two strands run in opposite directions. One, the **leading** strand, can be copied without a break. The other, the **lagging** strand, is made in short pieces, the **Okazaki fragments**, which **ligase** then joins. Besides, the machine cannot begin by itself and needs a small starter of RNA. Evolution did not design an elegant factory. It has made a faulty one work very quickly.",
+        "**Accuracy.** Human DNA is copied at many thousands of places at once and is finished in some hours. The polymerase **proofreads** its work and removes wrong letters, and other enzymes check once more. In the end about one error remains in a billion letters or fewer. No copyist in a monastery ever came near this. If the repair fails, diseases follow. In **xeroderma pigmentosum** the damage done by sunlight is not mended, and children develop cancer of the skin. They must live in the shade.",
+        "**Ends and ageing.** At the ends of the chromosomes copying is incomplete. Protective caps, the **telomeres**, become a little shorter at each division. When they are used up, the cell stops dividing. This is one of the clocks of **ageing**. In germ cells the enzyme **telomerase** restores the length, and in most cancers as well. The body is thus mortal by a safety device. Immortality is possible for a cell. For the rest of the body it is usually fatal.",
+        "**The complete text.** The Human Genome Project presented its result in 2003, with gaps of about eight per cent. In **2022** an international consortium published for the first time a **complete** sequence with **3.055 billion** base pairs. The Y chromosome followed in 2023. Less than two per cent of the text contains instructions for proteins. India's **Genome India** project has read the genomes of about ten thousand people from many communities. Between any two human beings about 99.9 per cent of the letters are the same. The remainder keeps a whole discipline busy.",
+        "**Assessment.** Structure explains function here as almost nowhere else in science. Two complementary strands mean that a text can be stored, copied and repaired. **DNA has no purpose and no opinion. It is only extraordinarily well suited to being copied. All that lives is the result of this modest talent.**"
+      ],
+      "src": "National Library of Medicine, Francis Crick Papers, on the discovery of the double helix; UGC e-textbook on human genetics; Matthew Meselson and Franklin Stahl, 1958; T2T Consortium, Science, 2022"
+    },
+    {
+      "h": "Protein synthesis",
+      "q": "Explain the steps of protein synthesis. What does the example of haemoglobin teach us?",
+      "paras": [
+        "**Why proteins?** DNA is a recipe, and nobody has been satisfied by a cookery book. The work in the body is done by **proteins**. They form muscle and hair, carry oxygen, digest food, fight germs and transmit signals. Each is a chain of **amino acids**, of which there are twenty kinds. The chain folds into a definite shape, and the shape decides what it can do. One wrong link may leave the form unchanged, or it may ruin it. The question is therefore how the order of letters becomes an order of amino acids.",
+        "**The central dogma.** **Francis Crick** formulated the direction of the flow. DNA makes **RNA**, and RNA makes protein. He called it, somewhat unhappily, the **central dogma**. Later exceptions were found. Some viruses, among them that of AIDS, write RNA back into DNA. But information does not flow from protein back into the text. The strong arm of the smith does not write itself into his germ cells. This is the molecular form of the old objection to **Lamarck**.",
+        "**Three kinds of RNA.** RNA resembles DNA but is usually single-stranded, has the sugar ribose, and uses **uracil** in place of thymine. **Messenger** RNA carries the copy of the recipe. **Transfer** RNA brings the amino acids. **Ribosomal** RNA forms the main part of the ribosome and does the actual joining. Because RNA can both store information and act as a tool, many believe that life began with it. DNA and protein would then be later specialists who divided the business between them.",
+        "**First step: transcription.** In the nucleus the enzyme **RNA polymerase** attaches to a starting place called the **promoter**, opens the double strand and copies one strand into messenger RNA. In human beings the first copy must be edited. Parts without instructions, the **introns**, are cut out, and the remaining **exons** are joined. This is called **splicing**. The same gene can be joined in different ways and so yield several proteins. A film is cut in a similar manner, and here too the best scenes are sometimes lost.",
+        "**The code.** Three letters each form a word, a **codon**, and stand for one amino acid. With four letters there are **sixty-four** words. Sixty-one of them mean amino acids, and three mean **stop**. AUG means the amino acid methionine and at the same time the beginning. In **1961** **Marshall Nirenberg** and **Heinrich Matthaei** deciphered the first word, UUU for phenylalanine. **Har Gobind Khorana**, born in a village of Punjab, made artificial RNA of known sequence and solved a large part of the rest. He shared the Nobel Prize in **1968**.",
+        "**Properties of the code.** The code is **redundant**, for most amino acids have several words. This cushions errors, as a change in the third letter often remains without effect. It is **unambiguous**, because each word has only one meaning. And it is almost **universal**. A bacterium reads a human gene and makes human insulin from it, which has supplied diabetics since 1982. No better proof can be wished for that all living beings are related. Nobody would invent the same arbitrary dictionary twice.",
+        "**Second step: translation.** The messenger leaves the nucleus and meets a **ribosome**. This reads one codon after another. For each a **transfer RNA** arrives with the fitting **anticodon** at one end and an amino acid at the other. The amino acids are linked by peptide bonds, the ribosome moves on, and the empty carrier leaves. At a stop codon the finished chain is released. A ribosome links several amino acids in a second. Many ribosomes work on one messenger at the same time, like cooks reading from the same sheet.",
+        "**After the chain.** The chain folds, often with the help of other proteins. It may be cut or combined with sugars and metals. **Haemoglobin** consists of four chains with an iron atom in each. In the unborn child there is another form, which binds oxygen more strongly and so takes it from the mother's blood. After birth one gene is switched off and another on. In some people the switch remains open, and this protects them if they have inherited sickle cell disease. The timetable of a gene can be as important as its text.",
+        "**A single letter.** In **sickle cell** disease the sixth word of the gene for the beta chain is changed. Where A should stand, the letter T is found. Instead of glutamic acid **valine** is put in, one of 146 links. Without oxygen the molecules stick together, and the red cell becomes a sickle. It blocks fine vessels, causes terrible pain and breaks early. **Linus Pauling** spoke of a molecular disease in **1949**, and **Vernon Ingram** found the wrong link a few years later. Never before had a suffering been followed from the bed to the letter.",
+        "**From letter to society.** The story does not end in the vessel. The gene is frequent where malaria was frequent, and in India among many **tribal** communities. In 2023 the first treatment with the gene scissors **CRISPR** was approved abroad, at a price of crores. In November **2025** India presented its own therapy, **BIRSA 101**, named after Birsa Munda, which had been tested on only a few patients and needs further trials. Until then early diagnosis, simple medicines and advice before marriage help more people. A letter can be corrected. Access has to be organised.",
+        "**Assessment.** Protein synthesis is translation in the strict sense, from a language of four letters into one of twenty. **Between gene and body stand many steps, and at each something can be regulated, disturbed or healed. Whoever says that something lies in the genes has therefore named only the first station of a long journey, on which food, climate and care get on as well.**"
+      ],
+      "src": "UGC e-textbook on human genetics; Marshall Nirenberg and Heinrich Matthaei, 1961; Vernon Ingram, 1956 and 1957; Linus Pauling and others, 1949"
+    },
+    {
+      "h": "The gene",
+      "q": "\"The gene has been discovered once and redefined several times.\" Discuss the changing concept of the gene.",
+      "paras": [
+        "**Mendel's factors.** In the garden of the monastery at **Brünn** **Gregor Mendel** crossed peas and counted. If he crossed tall with short plants, all offspring were tall. In the next generation short ones reappeared, about one in four. He concluded that there are **factors** which exist in pairs, separate in the formation of germ cells and do not mix. He published this in 1866. Nobody answered. The word **gene** was coined only in **1909** by the Dane **Wilhelm Johannsen**, for something of which he expressly said that he did not know what it was.",
+        "**A place on a chromosome.** **Thomas Hunt Morgan** found from 1910 in the fruit fly that genes lie on **chromosomes** in a row, like beads. Genes on the same chromosome tend to be inherited together. The place is called **locus**, and the variants of a gene are **alleles**. Whoever has two like alleles is **homozygous**, and with two unlike ones heterozygous. The totality of the alleles is the **genotype**, and what becomes visible is the **phenotype**. Between the two lies life. Identical twins have the same genotype, and their mother still knows which is which.",
+        "**One gene, one enzyme.** The English doctor **Archibald Garrod** suspected in 1902 that in certain rare families a chemical step was missing. One of the signs was urine that turned black. He spoke of **inborn errors of metabolism** and noticed that the parents were often **cousins**. In **1941** **George Beadle** and **Edward Tatum** showed with bread mould that a gene controls an enzyme. Later it was said more exactly, one gene, one chain of amino acids. A bead had become an instruction.",
+        "**A piece of text.** After 1953 a gene could be defined as a section of **DNA** that contains the instruction for a protein or a working RNA. It has a beginning, an end and switches in front of it. Then came disorder. Genes are interrupted by introns. Some overlap. **Barbara McClintock** had discovered in maize that pieces of DNA can **jump** from place to place. She was believed only after thirty years and received the Nobel Prize in 1983. The bead had not only holes. It could also change the necklace.",
+        "**How many?** Before the genome was read, experts laid bets on the number of human genes. Many said a hundred thousand. There are only about **twenty thousand** for proteins, hardly more than in a small worm. The disappointment was wholesome. Complexity does not depend on the number of words but on what is made with them. By splicing, regulation and combination a manageable vocabulary yields a rich literature. Rice has more genes than the farmer. It has not yet reaped him.",
+        "**The dark part.** More than ninety-eight per cent of the text does not contain instructions for proteins. It was called **junk**. It contains switches, genes for regulating RNA, old viruses, and many repetitions without known use. The number of short **repetitions** differs from person to person. On this rests the **DNA fingerprint**, which **Alec Jeffreys** developed in **1984**. It solves crimes, settles disputes about fatherhood and has given names to unknown dead. What says nothing about the body says a great deal about the identity. Even rubbish can be personal.",
+        "**One gene, one trait?** Some traits follow a single gene, such as the ABO blood group, albinism or the ability to taste a certain bitter substance. Most features which interest people depend on **many genes** and on the environment. Height is influenced by thousands of variants, each with a tiny effect, and still a well-fed generation grows by centimetres. This is called **polygenic** inheritance. One gene may also influence several traits. The gene for intelligence, for crime or for loyalty, of which newspapers write, has not been found. It is a figure of speech with a laboratory coat.",
+        "**Regulation and environment.** Whether a gene is active depends on switches, on chemical marks on the DNA and its proteins and on hormones. This field is called **epigenetics**. In the Dutch **hunger winter** of 1944 to 1945 children were starved in the womb. Decades later they had more diabetes and heart disease than their brothers and sisters. The text was the same, and the reading had changed. For India, with its many low birth weights and its growing diabetes, this is no distant example. Poverty also writes, in pencil, in the margin.",
+        "**Genes and populations.** For the anthropologist the gene is above all something that can be **counted**. How often does allele B of the blood groups occur? It is more frequent in South and Central Asia than in western Europe, and among the original peoples of America it is almost absent. Such differences are gradual and tell of migration, mixture, drift and selection. They provide no basis for a ranking. A frequency describes a group, and says nothing certain about the person who is standing in front of you.",
+        "**Ownership.** Can a gene belong to somebody? For years a company held patents on two genes whose changes increase the risk of breast cancer. The Supreme Court of the United States decided in **2013** that a **natural** gene cannot be patented. Indigenous peoples have asked what happens to their blood samples, and some have forbidden their use. The gene has thus passed from biology into law. A piece of text that everybody carries and nobody has written is a difficult object of property.",
+        "**Assessment.** The concept has moved from factor to place, from place to instruction, and from instruction to a network of switches. No definition fits all cases. **The gene is no order and no fate. It is a possibility with an address. What becomes of it is decided in the company of other genes and at a table on which there is sometimes too little.**"
+      ],
+      "src": "Gregor Mendel, 1866; UGC e-textbook on human genetics, with Bateson's introduction of the word genetics; George Beadle and Edward Tatum, 1941; Archibald Garrod, 1902; genome studies since 2003"
+    },
+    {
+      "h": "Mutation",
+      "q": "\"Mutation is the source of all disease and of all progress.\" Critically examine with examples.",
+      "paras": [
+        "**What it is.** A **mutation** is a lasting change in the genetic text that has not been repaired. It may concern one letter, a section, a chromosome or a whole set. The word was made popular by **Hugo de Vries**. It is important where it occurs. A **somatic** mutation affects the cells descended from one body cell, and may lead to cancer. A **germinal** mutation can pass to the child and is then present in every cell. Only this kind is of importance for evolution. The first dies with us. The second leaves the house.",
+        "**Changes of a letter.** In a **point mutation** one base is replaced by another. If purine takes the place of purine or pyrimidine that of pyrimidine, one speaks of **transition**, and in the other case of **transversion**. The effect varies. A **silent** mutation does not alter the amino acid. A **missense** mutation puts in another, as in sickle cell disease. A **nonsense** mutation creates a stop signal too early, and the protein remains a stump. Some forms of **thalassaemia** arise in this way. The same slip of the pen can be harmless or deadly.",
+        "**Shifted reading.** If a letter is lost or added, all following words are read wrongly. This is a **frameshift** mutation. THE FAT CAT ATE becomes, without the first letter, HEF ATC ATA TE. If three letters or a multiple are missing, the rest remains readable. In the most frequent form of **cystic fibrosis** exactly three letters are missing. In other cases a short word is **repeated** too often. In Huntington's disease CAG stands forty times or more in succession. Above a certain number the person falls ill in middle life, when the children have mostly been born.",
+        "**Causes.** Most mutations are **spontaneous**. They arise from errors in copying and from chemical decay, which happens thousands of times a day in every cell and is mostly repaired. Others are **induced**. **Hermann Muller** showed in **1927** that X-rays cause mutations. **Charlotte Auerbach** discovered the effect of mustard gas during the Second World War. To the causes belong ultraviolet light, tobacco smoke, the mould poison aflatoxin and some industrial chemicals. The list reads like a report on working conditions, and in part it is one.",
+        "**How often?** In **2012** **Augustine Kong** and his colleagues compared the genomes of parents and children in Iceland. The rate was about **1.2 in a hundred million** letters per generation. Each child thus carries some sixty or seventy new changes which neither parent had. Most come from the **father**, since sperm cells are produced by continued division throughout life. With each year of his age about two are added. Society asks the bride for her age. Genetics has a question for the bridegroom too.",
+        "**Without intention.** Mutations are **random** with regard to need. This does not mean that all places mutate equally often. It means that a mutation does not occur because it would be useful. **Salvador Luria** and **Max Delbrück** proved it with bacteria in 1943. Resistant bacteria are not taught by the antibiotic. They were there already, and the antibiotic removes their competitors. A patient who breaks off a treatment does not harden the germs. He makes a selection among them.",
+        "**Harm.** Many changes have no effect, some do harm, and few are useful. A text that has been revised for three billion years is seldom improved by a random letter. Harmful **dominant** changes soon disappear, because their bearers have fewer children. **Achondroplasia**, a form of short stature, mostly arises anew each time. Harmful **recessive** changes can hide for generations. Every one of us carries some of them. They become visible above all when relatives marry. The hidden burden of a population is called **genetic load**, an idea of Muller and Haldane.",
+        "**Use.** The best-known useful changes concern **food** and disease. A single altered letter in front of the lactase gene allows adults in Europe and in northern India to drink milk. In parts of Africa other letters do the same service, a fine example of convergence. People without a certain surface protein on their cells are protected against most forms of HIV. The absence of the **Duffy** factor protects many Africans against one form of malaria. No one had ordered these changes. They came by chance and were kept by success.",
+        "**Good or bad?** Often the question has no answer without the **environment**. One copy of the sickle cell gene protects against severe malaria, and two copies cause disease. In a malarial forest the gene is a shield, and in a city without mosquitoes only a burden. **G6PD** deficiency is similar. It protects against malaria and makes certain medicines and broad beans dangerous. Before treatment in tribal areas one should therefore test. A mutation is good or bad in the way in which an umbrella is good or bad.",
+        "**Mutation as a clock.** Because neutral changes accumulate fairly evenly, one can estimate from the number of differences when two lines **separated**. On this rest the date of our separation from the chimpanzee and that of the expansion from Africa. The clock does not go exactly, and it has to be set by fossils. Rare changes serve as **markers** by which the paths of migration are traced. An error in the text of a single ancestor thus becomes the coat of arms of her descendants.",
+        "**Assessment.** The sentence in the question is nearly correct. Without mutation there would be no hereditary disease, and there would also be nobody to suffer from it. Progress however comes only when selection and chance have worked on the raw material. **Life is a manuscript that is copied almost without errors. Had the copyists been worse, it would have become unreadable. Had they been perfect, it would still be on the first page.**"
+      ],
+      "src": "UGC e-textbook, Human Population Genetics, chapter on mutation and genetic load; Augustine Kong and others, Nature, 2012; Hermann Muller, 1927; Charlotte Auerbach, 1940s"
+    },
+    {
+      "h": "Chromosomes",
+      "q": "Describe the structure, number and types of human chromosomes. What is their significance for anthropology?",
+      "paras": [
+        "**Coloured bodies.** When a cell prepares to divide, threads become visible in the nucleus which take up dyes eagerly. In 1888 **Wilhelm Waldeyer** gave them the name **chromosomes**, coloured bodies. In 1902 and 1903 **Theodor Boveri** and **Walter Sutton** independently noticed that they behave as Mendel's factors should. They come in pairs, separate and are combined anew. Thus the **chromosome theory** of inheritance arose. Mendel's abstract letters had received a body which one could see in the microscope, at least on good days.",
+        "**Packing.** The DNA of a single human cell is about **two metres** long, and the nucleus measures some six thousandths of a millimetre. The thread is wound round balls of proteins, the **histones**. DNA and histones form a **nucleosome**, like a thread round a reel. The chain of reels is coiled and looped again and again. Loosely packed parts, called **euchromatin**, can be read, and dense ones, the **heterochromatin**, are mostly silent. Packing is thus also a decision about what is to be used. Every household knows the principle.",
+        "**Shape.** A chromosome ready for division consists of two identical **chromatids** which are held together at the **centromere**. By its position the types are distinguished. In the **metacentric** the two arms are equally long, and in the **submetacentric** somewhat unequal. In the **acrocentric** the centromere lies near one end. The short arm is called p and the long one q. At the ends sit the **telomeres** as protective caps. Chromosomes with the centromere at the very end, the telocentric, do not occur normally in human beings.",
+        "**Forty-six.** For more than thirty years every textbook said that man has **forty-eight** chromosomes. **Theophilus Painter** had counted so in the 1920s in poor preparations, and all others saw what they had read. In December 1955 **Joe Hin Tjio** and **Albert Levan** in Lund counted with a better method, and there were **forty-six**. They published it in **1956**. The case is useful for every student. A number is not true because it is printed, and the eye is an obedient organ.",
+        "**Autosomes and sex chromosomes.** The forty-six form **twenty-three pairs**. Twenty-two are **autosomes**, alike in both sexes. The last pair decides sex, **XX** in women and **XY** in men. The gene **SRY** on the Y chromosome starts the development of testes. The child's sex thus depends on the sperm of the **father**. In a country in which women have been driven from their homes because they gave birth to daughters, this is not a detail of biology. It is a sentence that belongs on the wall of every village office.",
+        "**The karyotype.** If one arranges the chromosomes by size and shape, one obtains a **karyotype**. At first seven groups from A to G were distinguished. Since the 1970s dyes such as Giemsa have produced light and dark **bands**, by which each chromosome can be recognised like a book by its spine. Coloured probes today show single sections. From a few cells of the blood or of the fluid around the unborn child disorders can be diagnosed. The same technique has been misused for the selection of sex and is therefore subject to the law in India.",
+        "**The X and the Y chromosome.** The X chromosome is large and carries some eight hundred genes. The Y is small and has lost most of its genes in the course of evolution. Because men have only one X, recessive defects show themselves in them. **Haemophilia** and red-green colour blindness are therefore found mostly in men. In women one of the two X chromosomes is **switched off** early in each cell, as **Mary Lyon** recognised in **1961**. A woman is thus a mosaic of two kinds of cells. Nature had introduced equality by a compulsory rest.",
+        "**Errors in number.** If one chromosome too many or too few is present, development is disturbed. Three copies of number 21 cause **Down syndrome**. An additional X in a man causes **Klinefelter** syndrome (XXY), and a missing X in a woman **Turner** syndrome (XO). Most other deviations end in early miscarriage. Pieces may also be lost, doubled, turned or moved to another chromosome. Topic 9.4 deals with this in detail. Here it suffices to note that the **amount** of genetic text counts and not only its content.",
+        "**The fusion.** Great apes have forty-eight chromosomes and we have forty-six. In our line two middle-sized ones have **joined** end to end. Our chromosome **2** still shows the traces, telomeres in the middle, where they do not belong, and the remains of a second centromere. The banding of the two ape chromosomes fits the human one almost exactly. A more convincing document of common descent can hardly be imagined. It is as if two volumes had been bound together, and the old covers were still inside.",
+        "**Two family histories.** The **Y** chromosome passes from father to son almost without change and tells the male line. **Mitochondrial** DNA tells the female one. In many regions the two do not agree. In parts of South America the mothers' lines are mostly indigenous and the fathers' lines mostly European. A conquest can be read here more honestly than in the chronicles. In India too the study of both lines has contributed to the discussion of migration, caste and marriage rules. One should read the results with care and the headlines with more.",
+        "**Assessment.** Chromosomes are the volumes in which the text is bound, so that it can be distributed without loss. For the cell they are a means of transport. **For the anthropologist they are a relationship made visible. Their number links us to the apes, their halves to two parents, and one of their smallest members, the Y, reminds men of how little is sometimes needed to be regarded as important.**"
+      ],
+      "src": "Joe Hin Tjio and Albert Levan, Hereditas, 1956, and Nature Education on the history of the chromosome number; UGC e-textbooks; T2T Consortium, 2022 and 2023"
+    },
+    {
+      "h": "Cell division",
+      "q": "Compare mitosis and meiosis. What is the significance of meiosis for human variation?",
+      "paras": [
+        "**Why cells divide.** We begin as one cell and consist in the end of trillions. Growth is division. Even afterwards it does not stop. The lining of the gut is renewed within days, the skin within weeks, and the bone marrow produces millions of blood cells every second. Nerve cells on the other hand hardly divide after birth. There are two kinds of division. **Mitosis** makes two equal cells for the body. **Meiosis** makes germ cells with half the set. The one preserves, and the other mixes.",
+        "**The cell cycle.** The life of a cell runs in a circle. In the **G1** phase it grows, in the **S** phase it doubles its DNA, and in the **G2** phase it checks and prepares. These three are together called **interphase** and take up most of the time. Then follows the **M** phase, the division itself, which lasts about an hour. At **checkpoints** proteins examine whether everything is in order. One of them, **p53**, stops damaged cells or drives them to suicide. In about half of all human cancers this guard has been put out of action.",
+        "**Mitosis step by step.** **Walther Flemming** described the process in 1882 and named it after the Greek word for thread. In the **prophase** the chromosomes condense, and the envelope of the nucleus dissolves. In the **metaphase** they line up in the middle, held by the threads of the spindle. In the **anaphase** the chromatids separate and move to the poles. In the **telophase** two nuclei form. Then the cell body is pinched in two, which is called **cytokinesis**. Each daughter has forty-six chromosomes and the same text as the mother.",
+        "**When control fails.** **Cancer** is division without regard for the neighbours. As a rule several mutations must come together in one cell, some that press the accelerator and some that destroy the brake. This explains why cancer increases with **age**, and why substances that cause mutations are dangerous. It is an evolution within the body, with variation and selection, whose winner kills its own world. Only a few cancers are inherited in the narrow sense. Tobacco, infections, food and working conditions matter more. Here medicine meets anthropology again.",
+        "**The idea of meiosis.** If egg and sperm had the full set, the number of chromosomes would double in every generation. Meiosis prevents this. The DNA is doubled **once** and divided **twice**. From one cell with forty-six chromosomes come four with **twenty-three** each. At fertilisation the full number is restored. In this way it remains constant through the ages. **Weismann** had demanded such a reduction on theoretical grounds before it was seen. It is one of the finest predictions of biology.",
+        "**The first division.** In the long prophase the **homologous** chromosomes, one from the father and one from the mother, lie side by side in pairs. They cross at certain points, the **chiasmata**, and exchange pieces. This is **crossing over**. Then the pairs line up in the middle, and it is a matter of chance which partner points to which pole. In the anaphase whole chromosomes separate and not chromatids. The number is halved. The first division is therefore called the **reduction division**.",
+        "**The second division.** The second division resembles a mitosis. The chromatids separate without a new doubling. In the man four sperm cells arise from one mother cell. In the woman there is only one large **egg**, and the others remain as small polar bodies which die. The egg needs the whole store of food for the first days. The inequality of the sexes thus begins with a different distribution of provisions. The sperm brings half of the text. The egg brings half of the text, the kitchen, the power stations and the house.",
+        "**Sources of variety.** Three processes make every child new. **Independent assortment** allows more than eight million combinations of chromosomes in each parent, and in a couple some seventy trillion. **Crossing over** increases this beyond measure. And **fertilisation** joins two such lots by chance. No two siblings, except identical twins, have ever been alike. For evolution this is the daily supply of variation, on which selection can work without waiting for new mutations. Each family is a small experiment with an unknown result.",
+        "**Different timetables.** In the **man** meiosis begins at puberty and continues into old age. In the **woman** all egg cells begin it before her own birth and then stop in the prophase. They wait ten, twenty or forty years until one of them ripens in each month. A child therefore comes from an egg that was formed in its mother when she herself lay in the grandmother's womb. This is a biological fact, and it sounds like a proverb. In hunger and in pregnancy three generations sit at one table.",
+        "**Failure to separate.** If a pair of chromosomes does not part, one speaks of **nondisjunction**. The germ cell then has one too many or too few. With number 21 the result is **Down syndrome**. The risk rises clearly with the **age of the mother**, especially after thirty-five. Probably the protein rings which hold the chromosomes together wear out during the long wait. Prenatal tests can discover the disorder. What should follow from the result is not a biological question. Societies answer it very differently, and the persons concerned are seldom asked.",
+        "**Assessment.** Mitosis keeps the individual going, and meiosis keeps the species going. The first aims at sameness and the second at difference. **Without mitosis nobody would grow up, and without meiosis everybody would be the same. Life needs both, a reliable copyist and a gambler, and it was wise enough not to let them work in the same room.**"
+      ],
+      "src": "UGC e-textbook on human genetics; Walther Flemming, 1882; reviews on maternal age and nondisjunction in Nature Reviews Genetics and related journals"
+    }
+  ],
+  "sections": [
+    {
+      "h": "DNA and RNA compared",
+      "paras": [],
+      "table": {
+        "head": [
+          "Feature",
+          "DNA",
+          "RNA"
+        ],
+        "rows": [
+          [
+            "Strands",
+            "Two, complementary",
+            "Usually one"
+          ],
+          [
+            "Sugar",
+            "Deoxyribose",
+            "Ribose"
+          ],
+          [
+            "Bases",
+            "A, T, G, C",
+            "A, U, G, C"
+          ],
+          [
+            "Place",
+            "Nucleus, mitochondria",
+            "Nucleus and cytoplasm"
+          ],
+          [
+            "Task",
+            "Lasting store",
+            "Messenger, carrier, tool"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Mitosis and meiosis compared",
+      "paras": [],
+      "table": {
+        "head": [
+          "Point",
+          "Mitosis",
+          "Meiosis"
+        ],
+        "rows": [
+          [
+            "Where",
+            "Body cells",
+            "Cells that form germ cells"
+          ],
+          [
+            "Divisions",
+            "One",
+            "Two"
+          ],
+          [
+            "Daughter cells",
+            "Two, alike",
+            "Four, all different"
+          ],
+          [
+            "Chromosomes in man",
+            "46",
+            "23"
+          ],
+          [
+            "Pairing and crossing over",
+            "Normally none",
+            "In the first prophase"
+          ],
+          [
+            "Purpose",
+            "Growth and repair",
+            "Constant number and variation"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Types of mutation",
+      "paras": [],
+      "table": {
+        "head": [
+          "Type",
+          "What happens",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Silent",
+            "Letter changed, amino acid the same",
+            "No effect as a rule"
+          ],
+          [
+            "Missense",
+            "Another amino acid",
+            "Sickle cell disease"
+          ],
+          [
+            "Nonsense",
+            "Early stop",
+            "Some thalassaemias"
+          ],
+          [
+            "Frameshift",
+            "Letters lost or added, reading shifted",
+            "Some thalassaemias"
+          ],
+          [
+            "Repeat expansion",
+            "Short word repeated too often",
+            "Huntington's disease"
+          ],
+          [
+            "Change in number",
+            "Whole chromosome too many or too few",
+            "Down and Turner syndromes"
+          ]
+        ]
+      }
+    }
+  ],
+  "traps": [
+    "A chromosome is not a gene. It is a very long DNA molecule with proteins and carries hundreds of genes.",
+    "Human beings have about twenty thousand genes for proteins and not a hundred thousand.",
+    "Mutations do not arise because they are needed. Selection decides afterwards.",
+    "Mitochondrial DNA comes from the mother alone, in sons as well as in daughters. Sons do not pass it on.",
+    "Sex is determined by the sperm of the father.",
+    "In the first meiotic division homologous chromosomes separate. In the second the chromatids separate."
+  ],
+  "q": {
+    "text": "Explain the structure and replication of DNA and its importance for anthropological research.",
+    "marks": 15,
+    "frame": [
+      "Introduction: from pus to double helix.",
+      "Structure: nucleotides, pairing, opposite strands.",
+      "Replication: helicase, polymerase, semiconservative, Meselson and Stahl.",
+      "Accuracy: proofreading and repair.",
+      "Anthropology: mitochondrial and Y lines, ancient DNA, sickle cell, identification.",
+      "Ethics: consent and ownership.",
+      "Conclusion: structure explains function."
+    ]
+  },
+  "sources": [
+    {
+      "t": "UGC e-textbook: Introduction to human genetics",
+      "u": "https://ebooks.inflibnet.ac.in/antp01/chapter/introduction-to-human-genetics/"
+    },
+    {
+      "t": "UGC e-textbook: Mutation and genetic load",
+      "u": "https://ebooks.inflibnet.ac.in/antp08/chapter/mutation-and-genetic-load/"
+    },
+    {
+      "t": "National Library of Medicine: The discovery of the double helix",
+      "u": "https://profiles.nlm.nih.gov/spotlight/sc/feature/doublehelix"
+    },
+    {
+      "t": "The complete sequence of a human genome, Science, 2022",
+      "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9186530/"
+    },
+    {
+      "t": "The complete sequence of a human Y chromosome, Nature, 2023",
+      "u": "https://pubmed.ncbi.nlm.nih.gov/37612512/"
+    },
+    {
+      "t": "Kong and others: Rate of new mutations and father's age, Nature, 2012",
+      "u": "https://pubmed.ncbi.nlm.nih.gov/22914163/"
+    },
+    {
+      "t": "Ingram: chemical difference between normal and sickle cell haemoglobin",
+      "u": "https://pubmed.ncbi.nlm.nih.gov/13369537/"
+    },
+    {
+      "t": "Nature Education: The chromosome number in humans, a brief history",
+      "u": "https://www.nature.com/scitable/content/The-chromosome-number-in-humans-a-brief-15575"
+    },
+    {
+      "t": "National Human Genome Research Institute: 46 human chromosomes",
+      "u": "https://www.genome.gov/25520285/online-education-kit-1955-a-46-human-chromosomes"
+    },
+    {
+      "t": "Complete sequencing of ape genomes, Nature, 2025",
+      "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12058530/"
+    },
+    {
+      "t": "Gallego Romero and others: lactase persistence in India, 2012",
+      "u": "https://academic.oup.com/mbe/article-pdf/29/1/249/13648434/msr190.pdf"
+    },
+    {
+      "t": "Risk factors for nondisjunction of trisomy 21",
+      "u": "https://pubmed.ncbi.nlm.nih.gov/16192705/"
+    },
+    {
+      "t": "PIB: indigenous gene therapy for sickle cell disease, November 2025",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2191740"
+    },
+    {
+      "t": "Gene editing for sickle cell disease: first approvals",
+      "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10913280/"
+    },
+    {
+      "t": "Genome India, Government of India",
+      "u": "https://www.indiascienceandtechnology.gov.in/listingpage/genome-india-project-publishes-genomic-data-10000-indians-research-advancement"
+    }
+  ],
+  "updated": "2026-12-29",
+  "qa": [
+    {
+      "q": "Discuss the significance of mutation and recombination as sources of human variation. Illustrate with examples from India.",
+      "marks": 20,
+      "words": 400,
+      "paras": [
+        "All human beings carry nearly the same genetic text, and no two of them are alike. The difference has two sources. One writes new letters, and the other shuffles the existing ones.",
+        "**Mutation** is the only origin of what is truly new. It consists in a change of a base, the loss or gain of letters, or a change in chromosomes. **Augustine Kong (2012)** calculated about 1.2 new changes in a hundred million letters per generation, some sixty or seventy per child, most of them from the father. They occur without regard to need. Most are neutral, some do harm and a few prove useful. In themselves they would alter a population only very slowly.",
+        "**Recombination** works in every generation. In meiosis the chromosomes of the grandparents exchange pieces by crossing over and are distributed at random. This alone gives more than eight million possibilities for each parent. Selection therefore need not wait for new letters. It finds new combinations in every village.",
+        "Indian examples show how the two sources work together with history. The **sickle cell** gene, a single wrong letter, is frequent in tribal communities from Gujarat to Odisha, because one copy gave protection against malaria. The variant that allows adults to digest **milk** becomes rarer from the north-west to the south and east, following the history of cattle keeping. **Endogamy** has a different effect. Where marriage has remained within a narrow circle for many generations, recessive changes of a few founders have become frequent, and with them certain hereditary diseases. The **Genome India** project has therefore collected samples from many communities.",
+        "From this follow two warnings. The differences concern frequencies and not kinds of people. And marriage rules, which are culture, decide which combinations come into being at all.",
+        "**Mutation proposes, recombination arranges and society chooses the partners. Human variation is written in the cell, but the seating plan was drawn up elsewhere.**"
+      ],
+      "plus": [
+        {
+          "b": "Scientist",
+          "t": "Har Gobind Khorana: genetic code, Nobel Prize 1968."
+        },
+        {
+          "b": "Programme",
+          "t": "National Sickle Cell Anaemia Elimination Mission, since 2023."
+        },
+        {
+          "b": "Term",
+          "t": "Founder effect: rare variants become common in small, closed groups."
+        },
+        {
+          "b": "New",
+          "t": "BIRSA 101, 2025: Indian gene therapy in trial."
+        }
+      ]
+    },
+    {
+      "q": "Distinguish between mitosis and meiosis and bring out the evolutionary significance of the latter.",
+      "marks": 15,
+      "words": 250,
+      "paras": [
+        "Both are ways of dividing a cell, and they pursue opposite aims. **Mitosis** preserves the text, and **meiosis** halves and mixes it.",
+        "In mitosis the doubled chromosomes line up singly and the chromatids separate. Two cells arise with forty-six chromosomes each, alike among themselves and like the mother cell. Mitosis serves growth and repair. In meiosis one doubling is followed by two divisions. In the first the **homologous** chromosomes pair, exchange pieces and separate, and in the second the chromatids. Four cells arise with twenty-three chromosomes, none of which is like another.",
+        "The evolutionary importance is threefold. Meiosis keeps the **number** of chromosomes constant from generation to generation. It creates **variation** by crossing over and random distribution, so that a population can answer to new germs and climates. And it separates harmful from useful variants, which in an organism without sex would remain chained together. The price is considerable. Only half of the parents bear young, a partner must be found, and errors of distribution lead to conditions such as **Down syndrome**.",
+        "That almost all complex organisms nevertheless pay this price shows how much variety is worth in a changing world.",
+        "**Mitosis explains why we remain the same from day to day. Meiosis explains why our children are not we ourselves, and this is perhaps the kindest invention of evolution.**"
+      ],
+      "plus": [
+        {
+          "b": "Number",
+          "t": "More than eight million chromosome combinations per parent."
+        },
+        {
+          "b": "Scholar",
+          "t": "August Weismann: predicted the halving on theoretical grounds."
+        },
+        {
+          "b": "Contrast",
+          "t": "Sperm throughout life, eggs begun before birth."
+        }
+      ]
+    },
+    {
+      "q": "Write a short note on the chromosomal evidence for the common ancestry of man and apes.",
+      "marks": 10,
+      "words": 150,
+      "paras": [
+        "Human beings have forty-six chromosomes, as **Tjio** and **Levan** established in **1956**, and the great apes have forty-eight. At first sight this separates them. A closer look joins them.",
+        "Human chromosome **2** corresponds in its banding to two separate chromosomes of the chimpanzee. In its middle lie sequences typical of **telomeres**, which normally stand at the ends, and next to them the remains of a second centromere. Two chromosomes have therefore fused in the human line. The other chromosomes agree largely in their bands and differ mainly by a few inverted sections.",
+        "The sequences point in the same direction. In comparable stretches man and chimpanzee differ in a little more than one per cent of the letters, although the complete genomes published in **2025** show larger differences in parts that are hard to compare.",
+        "**Chromosome 2 is a scar and a certificate of birth at the same time. It does not say why we became human. But it says from which house we come.**"
+      ],
+      "plus": [
+        {
+          "b": "Technique",
+          "t": "Giemsa banding: light and dark stripes identify each chromosome."
+        },
+        {
+          "b": "Parallel",
+          "t": "Mitochondrial DNA and the Y chromosome trace single lines."
+        }
+      ]
+    }
+  ]
+}

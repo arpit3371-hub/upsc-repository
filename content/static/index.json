@@ -3930,5 +3930,27 @@
    "Phylogenetic status: one tree, many branches"
   ],
   "qa": 3
+ },
+ {
+  "id": "anth-basis-of-life",
+  "opt": "anthropology",
+  "topic": "an1l16",
+  "topics": [
+   "an1l16"
+  ],
+  "gs": "Paper I",
+  "subject": "Biological basis of life",
+  "title": "The biological basis of life: cell, DNA, gene, mutation, chromosomes and cell division",
+  "summary": "The machinery on which human biology rests, explained from the beginning and always with an eye on anthropology. How a cell is built, how DNA stores and copies its text, how a protein is made, what a gene is, why errors are useful, and how chromosomes are counted and divided.",
+  "concepts": [
+   "The cell",
+   "DNA: structure and replication",
+   "Protein synthesis",
+   "The gene",
+   "Mutation",
+   "Chromosomes",
+   "Cell division"
+  ],
+  "qa": 3
  }
 ]

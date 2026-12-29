@@ -23,6 +23,11 @@
  "log": [
   {
    "date": "2026-12-29",
+   "text": "Anthropology Paper I, topic 2.2: the nature of society in six chapters, from society and institutions to groups, stratification and change in India.",
+   "ref": "s-anth-society-stratification"
+  },
+  {
+   "date": "2026-12-29",
    "text": "Anthropology Paper I, topic 2.1: the nature of culture in six chapters, from the concept of culture to civilization, ethnocentrism and cultural relativism.",
    "ref": "s-anth-culture-civilization"
   },
@@ -165,11 +170,6 @@
    "date": "2026-12-26",
    "text": "Public Administration, Paper I, Unit 12 (Financial Administration): 7 chapters from fiscal policy to accounts and audit, with 4 model answers. Paper I is complete.",
    "ref": "s-pa-fiscal-monetary-debt"
-  },
-  {
-   "date": "2026-12-26",
-   "text": "Public Administration, Paper I, Unit 11 (Techniques of Administrative Improvement): 7 chapters from O and M to PERT and CPM, with 4 model answers.",
-   "ref": "s-pa-om-work-study"
   }
  ],
  "months": [

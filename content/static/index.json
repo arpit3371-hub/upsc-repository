@@ -4019,5 +4019,26 @@
    "Cultural relativism"
   ],
   "qa": 3
+ },
+ {
+  "id": "anth-society-stratification",
+  "opt": "anthropology",
+  "topic": "an1l25",
+  "topics": [
+   "an1l25"
+  ],
+  "gs": "Paper I",
+  "subject": "Society and stratification",
+  "title": "The nature of society: institutions, groups and social stratification",
+  "summary": "What a society is and how it differs from a culture, how institutions order life without giving orders, what makes a group out of several people, and why in almost all societies some stand higher than others. With the classical thinkers and with India throughout.",
+  "concepts": [
+   "The concept of society",
+   "Society and culture",
+   "Social institutions",
+   "Social groups",
+   "Social stratification: concept and forms",
+   "Theories of stratification and change in India"
+  ],
+  "qa": 3
  }
 ]

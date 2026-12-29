@@ -4040,5 +4040,27 @@
    "Theories of stratification and change in India"
   ],
   "qa": 3
+ },
+ {
+  "id": "anth-marriage",
+  "opt": "anthropology",
+  "topic": "an1l26",
+  "topics": [
+   "an1l26"
+  ],
+  "gs": "Paper I",
+  "subject": "Marriage",
+  "title": "Marriage: definition, rules, types, functions and payments",
+  "summary": "Why anthropology found it so difficult to say what marriage is, whom one must marry and whom one must not, how many spouses are permitted, what marriage achieves for those concerned and for their kin, and who pays whom. With the classical cases and the present situation in India.",
+  "concepts": [
+   "Definition and universality",
+   "Laws of marriage: endogamy, exogamy, hypergamy and hypogamy",
+   "The incest taboo",
+   "Types of marriage",
+   "Functions of marriage and its change",
+   "Marriage regulations: preferential, prescriptive and proscriptive",
+   "Marriage payments: bride wealth and dowry"
+  ],
+  "qa": 3
  }
 ]

@@ -2,6 +2,21 @@
   "updated": "2026-12-29",
   "committees": [
     {
+      "id": "katakey",
+      "name": "Justice B.P. Katakey Committee",
+      "gs": [
+        "GS3",
+        "GS2"
+      ],
+      "chair": "Justice B.P. Katakey (retired)",
+      "task": "Watches for the Meghalaya High Court over illegal coal mining, the closing of old pits and the repair of the land.",
+      "now": "After an explosion killed workers in an illegal mine in the East Jaintia Hills on 24 December 2026, the committee rejected the claim that such mining has ended. It ordered a full search of two pits and asked for the owners to be traced. The High Court is to hear the matter on 2 February 2027.",
+      "src": {
+        "t": "The Shillong Times, 29 December 2026",
+        "u": "https://theshillongtimes.com/2026/12/29/illegal-mining-persists-katakey-panel-asserts/"
+      }
+    },
+    {
       "id": "jpc-129",
       "name": "Joint Committee on simultaneous elections",
       "gs": [
@@ -30,6 +45,20 @@
       }
     },
     {
+      "id": "jpc-vbsa",
+      "name": "Joint Committee on the Viksit Bharat Shiksha Adhishthan Bill",
+      "gs": [
+        "GS2"
+      ],
+      "chair": "D. Purandeswari",
+      "task": "Examines the Bill of December 2025 for a single regulator of higher education.",
+      "now": "The Lok Sabha has given it more time once again. The report is due by the last day of the Budget Session of 2027.",
+      "src": {
+        "t": "The Morning Voice, 29 December 2026",
+        "u": "https://tmv.in/article/lok-sabha-extends-deadlines-for-joint-committees-on-higher-education-and-election-reform-bills"
+      }
+    },
+    {
       "id": "personnel-170",
       "name": "Standing Committee on Personnel, Public Grievances, Law and Justice",
       "gs": [
@@ -41,6 +70,20 @@
       "src": {
         "t": "Business Standard, 26 December 2026",
         "u": "https://www.business-standard.com/india-news/election-commission-yet-to-respond-to-6-parliamentary-panel-recommendations-126122600494_1.html"
+      }
+    },
+    {
+      "id": "finance-vda",
+      "name": "Standing Committee on Finance: virtual digital assets",
+      "gs": [
+        "GS3"
+      ],
+      "chair": "Bhartruhari Mahtab",
+      "task": "Studied crypto assets, their taxation and the way ahead for regulation.",
+      "now": "It adopted its report on 16 December 2026. Its chair called legal recognition at this time a wrong step and asked for stronger rules first. We found no confirmation yet that the report has been presented to Parliament.",
+      "src": {
+        "t": "ANI, 16 December 2026",
+        "u": "https://www.aninews.in/news/business/finance-panel-adopts-vda-report-legalisation-at-present-wrong-step-says-committee-chief-bhartruhari-mahtab20261216143959/"
       }
     },
     {

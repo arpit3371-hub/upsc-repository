@@ -432,7 +432,7 @@
     "gs": [
       "GS3"
     ],
-    "gist": "Support price at least 50% above weighted average cost, faster land reform, and agriculture on the Concurrent List.",
+    "gist": "Support price at least 50% above weighted average cost, faster land reform, and agriculture on the Concurrent List. The policy of 2007 left the price rule out. Since 2018-19 the government has fixed prices at one and a half times the cost, by its own measure of cost.",
     "use": "MSP, farm distress, federal debate on agriculture.",
     "line": "The Commission measured farm progress by farmers' income and not by output alone.",
     "src": "Five reports, 2004 to 2006",
@@ -440,7 +440,7 @@
       "t": "PIB on the Commission",
       "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=1658115"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-29",
     "topics": [
       "c05",
       "c04"
@@ -505,7 +505,7 @@
       "t": "PRS summary",
       "u": "https://prsindia.org/files/policy/policy_committee_reports/1451885505_Report%20Summary%20-%20Kelkar%20Committee%20PPP.pdf"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-29",
     "topics": [
       "c10",
       "c09"
@@ -587,15 +587,15 @@
       "GS3",
       "GS1"
     ],
-    "gist": "Gadgil proposed graded sensitive zones over about 64% of the Ghats, to be discussed in every gram sabha. Kasturirangan reduced the protected area to about 37%.",
+    "gist": "Gadgil proposed graded sensitive zones over about 64% of the Ghats, to be discussed in every gram sabha. Kasturirangan reduced the protected area to about 37%. A seventh draft of 27 July 2026 proposes 56,825 sq km. The Karnataka Assembly rejected it in September 2026, and a final notification is still awaited.",
     "use": "Conservation against development, local consent.",
     "line": "The debate is about who decides as much as how much is protected.",
     "src": "WGEEP report 2011; HLWG report 2013",
     "link": {
-      "t": "Environment Ministry, HLWG report",
-      "u": "https://moef.gov.in/uploads/2021/08/1-HLWG-Report-Part-1_0.pdf"
+      "t": "The Wire on the new draft notification, 2026",
+      "u": "https://m.thewire.in/article/environment/union-govt-reissues-notification-proposing-56800-sq-km-as-eco-sensitive-areas-in-western-ghats"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-29",
     "topics": [
       "c14",
       "a13"
@@ -4846,5 +4846,51 @@
       "GS2",
       "GS3"
     ]
+  },
+  {
+    "type": "committee",
+    "checked": "2026-12-29",
+    "id": "jpc-vbsa",
+    "title": "Joint Committee on the Viksit Bharat Shiksha Adhishthan Bill",
+    "meta": "Parliament, 31 members. Chair: D. Purandeswari",
+    "topics": [
+      "b14",
+      "b09",
+      "b05"
+    ],
+    "gs": [
+      "GS2"
+    ],
+    "gist": "The Bill was introduced on 15 December 2025 and would replace the present regulators of higher education by one body. It went to a joint committee of both Houses. The time for the report has been extended to the end of the Budget Session of 2027.",
+    "use": "Regulation of universities, autonomy, federal questions in education, work of joint committees.",
+    "line": "One regulator is simpler than three. Whether it is also freer must be written into the law.",
+    "src": "Tribune, The Morning Voice and News on AIR, 2025 and 2026",
+    "link": {
+      "t": "The Morning Voice, 29 December 2026",
+      "u": "https://tmv.in/article/lok-sabha-extends-deadlines-for-joint-committees-on-higher-education-and-election-reform-bills"
+    }
+  },
+  {
+    "type": "committee",
+    "checked": "2026-12-29",
+    "id": "finance-vda",
+    "title": "Standing Committee on Finance on virtual digital assets",
+    "meta": "Parliament, report adopted on 16 December 2026. Chair: Bhartruhari Mahtab",
+    "topics": [
+      "c18",
+      "c01",
+      "c03"
+    ],
+    "gs": [
+      "GS3"
+    ],
+    "gist": "The committee does not favour legal recognition of crypto assets at present. Press reports say that it wants stronger oversight, rules for foreign platforms and a review of the tax of 30% and of the 1% deducted at source.",
+    "use": "Money laundering, financial stability, taxation of new assets, regulation of technology.",
+    "line": "To tax a thing is not yet to trust it.",
+    "src": "ANI, 16 December 2026, and Daily Pioneer; the report itself was not yet available",
+    "link": {
+      "t": "ANI, 16 December 2026",
+      "u": "https://www.aninews.in/news/business/finance-panel-adopts-vda-report-legalisation-at-present-wrong-step-says-committee-chief-bhartruhari-mahtab20261216143959/"
+    }
   }
 ]

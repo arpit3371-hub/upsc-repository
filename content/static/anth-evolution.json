@@ -1,0 +1,436 @@
+{
+  "id": "anth-evolution",
+  "opt": "anthropology",
+  "topic": "an1l7",
+  "topics": [
+    "an1l7",
+    "an1l8",
+    "an1l9"
+  ],
+  "gs": "Paper I",
+  "subject": "Human evolution",
+  "title": "Human evolution: factors, theories and the language of evolutionary biology",
+  "summary": "How an ape that stood up became a being that writes its own history. The biological and cultural factors in human evolution, the theories from Lamarck to the modern synthesis, and the rules and concepts which the syllabus names, from Dollo and Cope to mosaic evolution.",
+  "intro": "No idea has changed the picture of the human being as much as evolution. It says that we were not placed in nature but came out of it. The first two chapters ask what made us, body and culture. The next four tell how the explanation itself evolved, for theories too have ancestors, dead branches and survivors. The last chapter puts the technical terms in order, with an example for each.",
+  "concepts": [
+    {
+      "h": "Biological factors in human evolution",
+      "q": "\"We became human from the feet upward.\" Discuss the biological factors in human evolution in the light of this remark.",
+      "paras": [
+        "**What has to be explained.** The nearest living relatives of human beings are the **chimpanzee** and the bonobo. The UGC textbook places the separation of the two lines at five to six million years ago, and other estimates go somewhat further back. Since then one line has remained in the forest and the other has reached the moon. The process by which an ape-like ancestor became human is called **hominization**. It consists of changes in posture, hands, teeth, brain and the course of life. They did not come together, and none of them was planned.",
+        "**The four forces.** Biological evolution works through a few processes. **Mutation** produces new variants. **Natural selection** increases those that help their bearers to leave more offspring. **Genetic drift** lets chance decide, above all in small groups. **Gene flow** carries variants from one population to another through migration and marriage. Our ancestors lived in small bands that often moved, separated and met again. For most of our history all four forces were therefore at work, and it is not always possible to say which of them did what.",
+        "**Walking upright.** **Bipedalism** is the oldest of the great changes. Fossils from at least six million years ago show first signs of it, and for a long time early humans combined walking with climbing. The footprints of **Laetoli** in Tanzania, more than three and a half million years old, show a heel, an arch and a big toe in line with the others. The skull sits above the spine, the back forms an S, the pelvis becomes short and bowl-shaped, and the thighs slant inward to the knees. The whole skeleton was rebuilt from below.",
+        "**Why stand up?** Many answers have been given. **Darwin** thought of the **free hands**. **Owen Lovejoy** argued in 1981 that males could carry food to their partners and young. Others point to the cost of energy, since walking on two legs over long distances is cheap, or to the heat of the sun, or to the view over high grass. The earliest walkers lived in places with trees as well as open ground, so the simple picture of the ape driven into the savannah has been given up. Probably several advantages worked together.",
+        "**The hand.** When the hand no longer had to carry the body, it could specialise. The **thumb** became longer in relation to the fingers and could be placed firmly against them. The ape has a power grip, good for hanging and holding. The human being has in addition a **precision grip**, good for a needle, a pen and a flint. The hand of Australopithecus afarensis stood between the two. Darwin wrote in 1871 that the free use of arms and hands was partly the cause and partly the result of the erect position. This is still a good sentence.",
+        "**Teeth and face.** Apes have large pointed **canines**, with which males threaten each other. In the human line they shrank early. Something in the relation between males must have changed, or other weapons were at hand. Later, with better food and tools, the back teeth and jaws also became smaller and the face moved under the forehead. One side branch, the robust Paranthropus, went the opposite way and developed huge molars for hard food. It died out. In evolution specialisation is often comfortable, until the menu changes.",
+        "**The brain.** In the course of human evolution the size of the brain has roughly **tripled**. For the first millions of years it hardly grew at all. The increase began with the genus Homo and was fastest between **800,000 and 200,000 years** ago, at a time of violent changes of climate. A large brain is expensive. It is about two per cent of the weight of the body and uses some twenty per cent of its energy at rest. An organ of this kind survives only if it pays for itself, through better food, better cooperation or better plans.",
+        "**The difficult birth.** A narrow pelvis is good for walking, and a large head is good for thinking. The two meet at birth. The human child is therefore born helpless, with much of the growth of its brain still to come. This has far-reaching consequences. A mother with such a child needs **help**, from the father, the grandmother and the group. Childhood becomes long, and in a long childhood one can learn. A weakness of the body thus became the school of the species.",
+        "**Life course and sexuality.** Human beings grow slowly, mature late and live long. Women live for decades after their last child, which is rare among mammals. According to the **grandmother hypothesis** older women increased the survival of their grandchildren by collecting food. Human females show no visible sign of the fertile days, and pairs stay together beyond them. Such traits leave few traces in fossils. Conclusions about them are drawn from living peoples and apes, and they should be offered with more caution than they usually are.",
+        "**Skin, sweat and recent changes.** Our ancestors lost most of their fur and gained a great number of **sweat glands**, so that they could walk and hunt in the heat of the day. Dark skin protected them under the African sun, and lighter skin developed where the sun was weak. Biological evolution has not stopped. The ability of adults to digest **milk** spread among herders within the last ten thousand years. Tibetans live well at heights at which visitors fall ill, thanks to a gene variant that probably came from an extinct relative, the **Denisovans**.",
+        "**Assessment.** The order of events is the most important result. First came the feet, then the hand and the teeth, and only much later the big brain. Older scholars had expected the opposite, because they were proud of their heads. **We did not stand up because we were clever. We became clever, very slowly, because somebody had stood up and no longer knew what to do with his hands.**"
+      ],
+      "src": "UGC e-textbook, Physical and Biological Anthropology, chapters on hominization and hominid evolution; Smithsonian Institution, Human Origins Program, on walking upright and on brains; Charles Darwin, The Descent of Man, 1871"
+    },
+    {
+      "h": "Cultural factors in human evolution",
+      "q": "\"Culture is not only the result of human evolution but one of its causes.\" Examine with suitable evidence.",
+      "paras": [
+        "**A second inheritance.** Every animal receives genes from its parents. Human beings receive in addition a language, a cuisine, a set of tools and a list of things that are not done. This **second inheritance** works much faster than the first. A useful gene needs thousands of years to spread. A useful trick needs a neighbour who is watching. Culture is therefore an adaptation like fur or claws, with the difference that one can take it off, exchange it and improve it. The question is how it has acted back on the body.",
+        "**The feedback idea.** Older textbooks said that the brain grew first and culture followed. **Sherwood Washburn** turned this round in an article of **1960**. Tools, he argued, appeared among small-brained creatures and changed the conditions of life. Those who handled them better survived more often. Selection thus favoured skilful hands and larger brains, and these in turn made better tools. The UGC textbook draws the same conclusion. The elaborate brain may be a consequence of culture as much as its cause.",
+        "**Tools.** The oldest known stone tools come from **Lomekwi** in Kenya and are about **3.3 million years** old, older than any known member of our genus. By 2.6 million years ago simple flakes of the Oldowan type were used to cut meat from bones. Later came the **handaxe**, shaped on both sides, which remained in use for more than a million years. A tool does more than its task. It replaces the canine tooth, opens the marrow bone and demands that somebody knows today what he will need tomorrow.",
+        "**Meat and the hunt.** Flakes gave access to **meat** and marrow, a concentrated food that could feed a hungry brain. At first much of it was probably taken from the kills of other animals. Hunting large game came later and required planning, trust and division. The picture of man the hunter dominated the 1960s. It was corrected by researchers who asked what the women had been doing. Among most foragers of warm countries **gathered** plants provide the larger and safer part of the diet. The first container may have been as important as the first spear.",
+        "**Fire.** The oldest certain hearths are about **790,000 years** old, and some researchers think that cooking goes back more than one and a half million years. **Cooking** makes food softer, safer and richer in usable energy. **Richard Wrangham** sees in it the reason why teeth and gut became smaller. Fire also gave warmth in cold countries, kept animals away and lengthened the day. In the hours of darkness no work can be done. One sits together and tells something. It is not a bad place for the birth of tradition.",
+        "**Cooperation and care.** Human beings help others who are not their relatives, at least more often than any ape does. Food was carried to a **home base** and shared. Skeletons of Neanderthals show people who lived for years with severe injuries and who cannot have survived alone. A group that cares for its weak members does not follow a law of the jungle, and yet it was successful. The care keeps the experienced alive. An old person with bad knees may be the only one who remembers where water was found in the last great drought.",
+        "**Language.** When **language** began is unknown, because words do not fossilise. Indirect evidence comes from the shape of the throat, from casts of the braincase, from genes and from complex tools that can hardly be taught without explanation. With language experience can be passed on without being repeated. One need not eat the poisonous berry. It also makes agreements, gossip and lies possible. Groups could become larger, since one could know somebody's **reputation** without having met him.",
+        "**Symbols.** Pigments, beads and engraved objects show that things began to **stand for** something else. Our species used ochre in Africa long before it painted caves in Europe. At **Sunghir** in Russia two children were buried with more than ten thousand beads of ivory. Such a grave says that a person is more than a body, and that rank could already be given to a child. With the symbol human beings enter a world that exists only because they agree about it, a world of clans, gods, borders and money.",
+        "**Culture writes in the genes.** The best evidence for the thesis comes from recent times. Where people kept cattle, the variants that allow adults to digest **milk** became frequent. Where forests were cleared for fields, malaria spread, and with it the **sickle cell** gene, whose protection against the disease **Anthony Allison** demonstrated in **1954**. In both cases culture changed the environment, and the environment changed the genes. This is called **gene-culture coevolution**. The herdsman bred his cows, and without knowing it the cows bred him.",
+        "**Culture as a shield.** Culture can also weaken selection. Clothing, houses and medicine keep people alive who would have died without them. Some have concluded that human evolution has ended. It has not. Selection acts through epidemics, food and the number of children, and the conditions change faster than ever. What has changed is the main road. The adaptation of human beings to the Arctic or to space does not wait for a mutation. It puts on a coat.",
+        "**Assessment.** Biological and cultural evolution are not two stages, one of which began when the other was finished. For at least three million years they have been driving each other. **The human body is itself a work of culture. We have small teeth because somebody cooked, a large brain because somebody talked, and a long childhood because somebody stayed at home and took care of the child.**"
+      ],
+      "src": "Smithsonian Institution, Human Origins Program, on tools, food, hearths and symbols; UGC e-textbook on hominization; Sonia Harmand and others, Nature, 2015; Sherwood Washburn, Tools and Human Evolution, Scientific American, 1960"
+    },
+    {
+      "h": "Pre-Darwinian theories of evolution",
+      "q": "\"Darwin did not invent evolution. He found it lying in pieces.\" Discuss the development of evolutionary ideas before Darwin.",
+      "paras": [
+        "**The old picture.** For most of European history the living world was regarded as finished. God had created each kind in its present form, and the kinds formed a ladder from the worm to the angel. This **fixity of species** agreed with daily experience, for nobody has seen a cat give birth to a dog. It also agreed with a society in which everyone had been born to a place. In **1654** John Lightfoot of Cambridge even calculated the hour of creation, nine in the morning. Within such a time there was no room for slow changes.",
+        "**Early guesses.** Ideas of change are old. The Greek **Anaximander** thought that human beings had come from fish-like creatures. **Aristotle** arranged the animals on a scale of perfection, but for him the scale did not move. Indian thought knows a cosmos of immense ages and the passage of the soul through many forms of life. This is a different idea, since it concerns the soul and not the descent of species. It should be admired for what it is, and not be presented as an early version of Darwin.",
+        "**Linnaeus.** The Swedish naturalist **Carl Linnaeus** ordered plants and animals in the eighteenth century by species, genus and larger groups. He believed in fixed species, and his order nevertheless prepared the way for their fall. A system in which kinds stand in families invites the question whether the families are real. He placed the human being among the animals, beside the apes, and gave us the name **Homo sapiens**. He did it for reasons of anatomy. He is said to have seen no difference that would have justified more distance.",
+        "**Buffon and Erasmus Darwin.** The French **Buffon** suggested that species could change after spreading from a centre, and that the earth was much older than the Bible seemed to say. **Erasmus Darwin**, the grandfather, wrote in his Zoonomia of the 1790s that all warm-blooded animals might have come from one living thread. He was a doctor and poet and wrote part of his science in verse. What was missing in both was a convincing **mechanism**. They said that it happened and could hardly say how.",
+        "**Lamarck.** The first complete theory came from **Jean-Baptiste Lamarck** in his Philosophie zoologique of **1809**. Life, he held, tends towards greater complexity, and organisms respond to their surroundings by new needs and habits. Two laws followed. Organs grow by **use** and shrink by disuse. And what has been acquired in this way is passed on to the offspring. The giraffe that stretches for the leaves has a longer neck, and so have its children. The example became famous, and it has made the author smaller than he was.",
+        "**A fair judgement on Lamarck.** The **inheritance of acquired characters** has been refuted as a general mechanism. The son of a blacksmith is not born with strong arms. Yet Lamarck saw correctly that species change, that they adapt and that this takes long periods. Darwin himself accepted effects of use and disuse as an additional cause. In one field the giraffe is right. **Culture** is handed on in the manner of Lamarck. What one generation has learned the next receives without having to discover it again.",
+        "**Cuvier.** The most powerful opponent of such ideas was **Georges Cuvier**. He founded the comparative study of fossils and proved that whole species, such as the mammoth, had died out. With this he destroyed the picture of an unchanged creation. He explained the breaks between the layers by great upheavals, and his followers spoke of **catastrophes** after which the earth was peopled anew. He rejected evolution. He had supplied its best evidence, which happens in science more often than one would think.",
+        "**Lyell and time.** The Scottish geologist James Hutton and later **Charles Lyell** taught that the earth had been shaped by the same slow forces that can be observed today, rain, rivers, volcanoes and the rise of the land. This view is called **uniformitarianism**. Lyell's Principles of Geology appeared from **1830**, and the young Darwin read them on his voyage. They gave him what a theory of small steps needs above all, **time**. If a valley can be made by a stream, an eye can perhaps be made by generations.",
+        "**Malthus.** The last piece came from a clergyman who wrote on the poor. **Thomas Malthus** argued in **1798** that population grows faster than food, so that hunger, disease and misery hold it down. Darwin read him in 1838, and Wallace too remembered him at the decisive moment. If more are born than can live, somebody must be **chosen**. A gloomy sentence about human society became the key to the living world. It was later carried back into society, where it did much damage.",
+        "**What was ready by 1858.** All pieces were now on the table: a natural system, a long past, extinct forms, the idea of change and the pressure of numbers. Breeders showed every day how far pigeons and dogs could be changed by selection. In **1844** an anonymous book, the Vestiges of Robert Chambers, had made evolution a subject of drawing rooms and of ridicule. The time was ripe. This does not reduce Darwin's merit. Many people had seen the pieces, and only two had seen that they fitted together.",
+        "**Assessment.** The history before Darwin warns against a simple tale of darkness and light. Believers in fixed species provided the order and the fossils, and believers in change provided bold sentences without proof. **Lamarck asked the right question and gave the wrong answer. In science this is a great achievement. Most people give correct answers to questions that nobody needed to ask.**"
+      ],
+      "src": "Stanford Encyclopedia of Philosophy, Evolutionary Thought Before Darwin; National Library of Medicine, exhibition on evolution before Darwin; UGC e-textbook, Human Population Genetics, chapter on theories of evolution; Charles Darwin, On the Origin of Species, 1859"
+    },
+    {
+      "h": "The Darwinian theory",
+      "q": "\"Natural selection is a simple idea with consequences that nobody has yet finished drawing.\" Explain Darwin's theory and evaluate it critically.",
+      "paras": [
+        "**The voyage.** From 1831 to 1836 **Charles Darwin** sailed round the world on the Beagle as a young man with good manners and no profession. In South America he found fossils of giant animals which resembled the small ones still living there. On the **Galápagos** Islands he saw birds that differed from island to island and yet reminded him of the mainland. If every species had been created for its place, why did the creator follow the geography? Darwin began a secret notebook. He compared the confession of his doubt about fixed species with that of a murder.",
+        "**Twenty years of hesitation.** He had the idea of selection in **1838** and wrote it down in the 1840s. Then he studied barnacles for eight years and collected evidence. He knew what he would be told. In June **1858** he received an essay from **Alfred Russel Wallace**, who was collecting insects in the Malay islands and had found the same principle. Friends arranged a joint reading at the **Linnean Society** on **1 July 1858**. Neither author was present. Wallace remained all his life a generous second, which is rarer than a new species.",
+        "**The argument.** On the Origin of Species of **1859** rests on a chain of simple observations. Organisms produce more offspring than can survive. Therefore there is a **struggle for existence**, against others of the same kind, against other species and against the conditions of life. The individuals **vary**, and many variations are inherited. Those with a favourable variation have a better chance to survive and to have offspring. This preservation of favourable variations and the rejection of injurious ones he called **natural selection**. Over long periods it makes new species out of varieties.",
+        "**Descent with modification.** The second great idea is **common descent**. All living beings, or at least the great groups of them, go back to common ancestors, and the history of life is a branching **tree** and not a ladder. No living species is the ancestor of another living one. Human beings do not come from the chimpanzee. The two are cousins. The tree explained at one stroke why the wing of the bat, the flipper of the whale and the human hand contain the same bones, although an engineer would have built them quite differently.",
+        "**The human being.** In the Origin Darwin gave our species a single sentence, that light would be thrown on the origin of man. In **1871** he published **The Descent of Man**. It is somewhat more probable, he wrote, that our early progenitors lived on the **African** continent than elsewhere. At this time there was not one African fossil to support him. The difference in mind between man and the higher animals, great as it is, he called one of degree and not of kind. The book ends with the remark that man still bears in his body the indelible stamp of his lowly origin.",
+        "**Sexual selection.** The tail of the peacock troubled Darwin, for it helps in nothing except to be eaten. He answered with a second principle, **sexual selection**. Some features increase not survival but success with the other sex, through fights between males or through the **choice** of the females. He used it to explain differences between the sexes and also between human populations. His contemporaries accepted the fighting males readily. That the taste of females should direct evolution seemed to them improper, and it took a century until the idea was taken up seriously.",
+        "**Evidence today.** Darwin believed that selection was too slow to be seen. He was too modest. **Peter and Rosemary Grant** measured finches on a small island of the Galápagos for **thirty years**. In a drought only large hard seeds remained, birds with stronger beaks survived, and the next generation had larger beaks. After heavy rains the direction changed. Bacteria become resistant to antibiotics within years, and insects to poison. A patient who stops the medicine too early carries out an experiment in natural selection.",
+        "**Objections of the time.** Physicists held the earth to be too young. Radioactivity was unknown, and later corrected them. Critics asked for the missing links, and **Archaeopteryx**, half reptile and half bird, was found only two years after the book. The most serious objection concerned **inheritance**. If parents mix like two paints, each new variation must soon be thinned away. Darwin had no good answer. The answer lay in a journal in Brünn, where the monk **Gregor Mendel** had published his peas in 1866. Hardly anybody had noticed.",
+        "**Misuse.** The phrase survival of the fittest comes from the philosopher **Herbert Spencer**, and Darwin adopted it later. Fit means suited to the conditions, and not strong or noble. **Social Darwinism** made out of it a justification for poverty, empire and racial policy. This was bad biology and worse morals. From what happens in nature nothing follows about what ought to happen in a State. Darwin himself, who was no saint of equality, stressed the moral sense and sympathy as advantages of human groups.",
+        "**Limits.** The theory of 1859 had gaps. It did not know where variation comes from nor how it is inherited. It insisted on small steps, and it paid little attention to chance. Later research has closed the first gap, softened the second point and added the third. None of it has removed the centre. It is rare that a book on science remains readable after more than a hundred and fifty years. It is rarer still that it remains, in its main point, **right**.",
+        "**Assessment.** Darwin replaced purpose by process. The eye has not been made in order to see. Those who saw a little better had more children. **It is the greatness of this idea that it explains order without someone who gives orders. It is its burden that it gives us no special place, except the one we make for ourselves by understanding it.**"
+      ],
+      "src": "Charles Darwin, On the Origin of Species, 1859, and The Descent of Man, 1871, full texts; Linnean Society of London on the papers of 1858; Peter and Rosemary Grant, Science, 2002"
+    },
+    {
+      "h": "Post-Darwinian theories",
+      "q": "\"After Darwin evolution was accepted, and natural selection was not.\" Discuss the post-Darwinian theories up to the synthesis and beyond.",
+      "paras": [
+        "**A victory with a question mark.** Within twenty years most naturalists were convinced that species had evolved. Many doubted that selection was the cause. The decades around **1900** are therefore called the eclipse of Darwinism. The name is a little misleading. Evolution was never in the dark. The dispute was about the engine, and four candidates stood in the workshop: the inheritance of acquired characters, an inner drive, sudden jumps and selection itself. For a student the period is useful, because each rejected answer teaches something.",
+        "**Neo-Lamarckism.** Palaeontologists such as **Edward Cope** in America and others in France returned to **Lamarck**. Use and effort seemed to them a more dignified cause than the death of the unfit. Experiments followed. Some became famous and then notorious, like the case of the midwife toad of **Paul Kammerer** in the 1920s. In the Soviet Union **Trofim Lysenko** raised such ideas to State doctrine and ruined genetics and many geneticists. Nature does not take part in party congresses. The harvests showed it.",
+        "**Weismann.** The German **August Weismann** struck at the root. He distinguished the **germ plasm**, the substance of heredity in the germ cells, from the body. Influence runs from the germ to the body and not in the other direction. In order to test the popular belief he cut off the **tails** of mice through many generations. The young were born with tails. Critics rightly say that mutilation is not the same as use and disuse, so that the experiment does not strike Lamarck exactly. The distinction itself has stood. Its followers were called **neo-Darwinists**.",
+        "**Orthogenesis.** Others believed in an inner tendency that drives a line of descent in one **direction**, even to its ruin. The giant antlers of the Irish elk were the favourite example. **Orthogenesis** seemed to fit series of fossils in which a feature grew steadily. But the straight series arose mostly because the collectors had left out the side branches. When they were added, the line became a bush. Evolution has trends. It has no timetable.",
+        "**The mutation theory.** The Dutch botanist **Hugo de Vries** observed in the evening primrose new forms that appeared suddenly and bred true. In his **mutation theory** of 1901 he argued that species arise by jumps and not by the slow addition of small differences. Selection would then be only a sieve that removes the failures. Later it was found that most of his mutants came from peculiarities of the chromosomes in this plant. The word **mutation** has remained, with another and wider meaning. An error can enrich the language.",
+        "**Mendel returns.** In **1900** the laws of **Mendel** were rediscovered. Hereditary factors do not mix like paint. They are passed on whole and can reappear after generations. This removed the objection that had tormented Darwin. Strangely it first led to a quarrel. The Mendelians studied clear differences such as red and white and believed in jumps. The **biometricians** measured height and weight, saw gradual transitions and believed in Darwin. Each side held half of the truth and defended it against the other half.",
+        "**Neutral theory.** The next great debates came after the synthesis. In **1968** the Japanese geneticist **Motoo Kimura** calculated that proteins change far too often for each change to have been selected. Most changes at the level of molecules, he concluded, are neither useful nor harmful, and spread by **drift**. This is the **neutral theory**. It does not deny that eyes and wings are the work of selection. It says that much of the text in our cells is altered without anybody noticing. The regular pace of such changes became the basis of the **molecular clock**.",
+        "**Punctuated equilibrium.** In **1972** the palaeontologists **Niles Eldredge** and **Stephen Jay Gould** took the gaps in the fossil record seriously. Many species remain almost unchanged for millions of years and are then replaced rather suddenly. They called this **punctuated equilibrium**. Sudden means for a geologist some ten thousand years, so Darwin's small steps are not refuted. The debate concerned the rhythm. Is evolution a slope or a staircase? The fossils show both, and the answer differs from group to group.",
+        "**Not everything is an adaptation.** Gould also criticised the habit of inventing a use for every feature. With **Elisabeth Vrba** he introduced in **1982** the word **exaptation** for a feature that arose for one reason and was later used for another. Feathers may have served for warmth before they served for flight. The human brain was certainly not selected for chess or for writing. For anthropology this is a healthy warning. A clever story about the Stone Age is not yet an explanation of the office.",
+        "**Genes, groups and development.** From the 1960s **William Hamilton** explained help among relatives by **kin selection**, since relatives share genes. **Richard Dawkins** made the view from the gene popular in 1976. Others defend selection between groups. The study of **development** showed that small changes in genes that switch other genes on and off can have great effects on the body. Epigenetics has found marks on the genes that sometimes survive a generation. This is interesting. It is no return of the giraffe.",
+        "**Assessment.** The post-Darwinian theories look like a list of defeats. It is better to read them as a list of questions which the theory had to answer: what is inherited, where does the new come from, what does chance do, and in which rhythm does it go? **A theory does not become strong by being protected from doubt. Darwin's has survived in the way in which he would have expected it, by variation, competition and the loss of its weaker parts.**"
+      ],
+      "src": "August Weismann, Hugo de Vries and Gregor Mendel, as treated in standard histories of biology; Motoo Kimura, The Neutral Theory of Molecular Evolution, 1983; Niles Eldredge and Stephen Jay Gould, 1972; Stephen Jay Gould and Elisabeth Vrba, 1982; UGC e-textbooks"
+    },
+    {
+      "h": "The synthetic theory of evolution",
+      "q": "\"The modern synthesis made peace between the naturalist with the net and the geneticist with the milk bottle.\" Discuss the synthetic theory and its present position.",
+      "paras": [
+        "**What was joined.** Around 1920 biology resembled a divided family. Geneticists bred flies in milk bottles and thought in jumps. Naturalists collected butterflies and thought in gradual transitions. Palaeontologists spoke of inner drives. The **synthetic theory**, also called the modern synthesis, brought them under one roof between about 1918 and 1950. It joined Darwin's **selection** with Mendel's **heredity** and with the mathematics of **populations**. The name comes from the book of **Julian Huxley**, Evolution: The Modern Synthesis, of **1942**.",
+        "**The mathematicians.** The way was opened by calculation. **Ronald Fisher** showed in 1918 that the gradual differences of the biometricians arise if many Mendelian factors work together. **J.B.S. Haldane**, who later became an Indian citizen and died in Bhubaneswar, calculated how fast a favourable gene spreads. **Sewall Wright** showed the importance of chance in small populations. A small advantage, too small for any observer, can change a whole species in the course of centuries. With this Darwin's patience was proved with a pencil.",
+        "**The builders.** **Theodosius Dobzhansky** carried the mathematics into nature. His Genetics and the Origin of Species of **1937** is regarded as the first comprehensive outline. **Ernst Mayr** explained in **1942** how species arise. **George Gaylord Simpson** showed that the fossils agree with the theory, and **Ledyard Stebbins** added the plants in **1950**. Dobzhansky later put the result into a title that every student should know: nothing in biology makes sense except in the light of evolution. He was, incidentally, a religious man.",
+        "**Evolution defined anew.** In the synthesis evolution is a change in the **frequency of genes** in a population from one generation to the next. The individual does not evolve. It lives, has children or has none, and dies. What evolves is the **population**, a group whose members marry among themselves and share a common stock of genes, the **gene pool**. The definition sounds dry. It turned a story about ancestors into something that can be measured among living people, for instance in the blood groups of two neighbouring villages.",
+        "**Sources of variation.** New variants come from **mutation**, a change in the genetic text, which occurs without regard to need. **Recombination** then mixes the existing variants anew in every child, as cards are mixed before each game. Mutation is rare, mostly neutral or harmful, and still indispensable, for without it the game would one day be over. The syllabus of a school may be corrected on purpose. The text of life is changed only by misprints, a few of which turn out to be improvements.",
+        "**Forces of change.** **Selection** gives direction. It can shift the average, keep it stable or favour both ends. **Drift** is change by chance. It is strongest in small populations, for example when a few founders settle an island or when a catastrophe leaves only a few survivors. **Gene flow** makes populations similar, while isolation makes them different. For anthropologists drift is of special interest. Small tribal groups which marry among themselves may show rare genes in high numbers, and this need not have any deeper meaning.",
+        "**How species arise.** **Mayr** defined the species as a group of populations that can interbreed and are separated in reproduction from others. In most cases a new one begins with **geographical** separation. A river, a mountain or a desert divides a population. Both halves change in their own way. If they meet again after a long time and no longer have fertile offspring together, there are two species. The boundary is not always sharp. Modern humans and **Neanderthals** had been apart for hundreds of thousands of years, and still had children with each other.",
+        "**Meaning for anthropology.** The synthesis freed physical anthropology from the **type**. If populations are pools of changing genes, a race is no fixed thing with an ideal representative. In 1950 geneticists and anthropologists met for a great symposium at Cold Spring Harbor. **Washburn** soon demanded a new physical anthropology. Mayr even proposed to put many of the fossils with resounding names into a single genus Homo. The museum became emptier and the picture clearer. Since then new finds have filled it again.",
+        "**Criticism.** The synthesis has been called too **gradual**, by those who see long rest and quick change in the fossils. It has been called too fond of selection, by those who stress neutral changes. It hardly spoke of **development**, of how an egg becomes a body. And it had no place for organisms that build their own environment, as beavers and human beings do. Some therefore demand an **extended synthesis** with epigenetics, niche construction and cultural inheritance. Others answer that the old house has enough rooms for the new guests.",
+        "**Present position.** The reading of whole genomes has confirmed the core and complicated the picture. The tree of life has branches that grow together again, since genes also pass between species. Our own genome carries traces of Neanderthals and Denisovans. Nevertheless, mutation, recombination, selection, drift, gene flow and isolation remain the words with which every new finding is described. A theory shows its strength when its critics need its **vocabulary** in order to contradict it.",
+        "**Assessment.** The synthetic theory was less a discovery than a treaty. Several sciences agreed to speak of the same thing in the same terms. **Its lasting gain is the change from the individual to the population, from the ideal type to real variety. Whoever has understood this will never again look for the pure representative of anything, neither of a species nor of a people.**"
+      ],
+      "src": "Theodosius Dobzhansky, Genetics and the Origin of Species, 1937, and his essay of 1973; Julian Huxley, Evolution: The Modern Synthesis, 1942; University of Missouri Libraries, The Modern Evolutionary Synthesis; UGC e-textbooks on population genetics and drift"
+    },
+    {
+      "h": "Rules and concepts of evolutionary biology",
+      "q": "Explain with examples: Dollo's rule, Cope's rule, Gause's rule, parallelism, convergence, adaptive radiation and mosaic evolution. What is their use in the study of human evolution?",
+      "paras": [
+        "**Rules, not laws.** The syllabus lists a number of terms with the names of their discoverers. They are called rules because they describe what usually happens and allow exceptions. Physics has laws that bind the stone. Biology has habits that oblige the animal only as long as circumstances remain the same. Such rules are useful in two ways. They save us from surprise at what is common, and they draw attention to what is rare. In an answer each should be given in one sentence, with one example and **one exception**.",
+        "**Dollo's rule.** The syllabus prints Doll, and what is meant is the Belgian palaeontologist **Louis Dollo**, who stated the rule in **1893**. Evolution is **irreversible**. A complex organ that has been lost does not return in the same form. Whales went back to the sea and did not get back gills. They breathe air and have flippers with the bones of a land animal. The reason is probability. To repeat hundreds of steps in the opposite order is nearly impossible. Exceptions concern single features, and stick insects that seem to have regained wings are the most discussed case.",
+        "**Cope's rule.** In many lines of descent body **size** increases with time. The rule carries the name of **Edward Drinker Cope**, although historians have shown that he did not formulate it in this way. Horses are the classical example, from an animal of the size of a dog to that of today. **John Alroy** examined more than fifteen hundred fossil mammals of North America in **1998** and found the trend, stronger in large animals and almost absent in small ones. Size protects and saves heat. It also needs much food, and in a crisis the big ones usually die first.",
+        "**Gause's rule.** Two species with the same needs cannot live together permanently in the same place. One will displace the other. The Russian biologist **Georgy Gause** demonstrated it in the 1930s with two kinds of **Paramecium** in a glass, and **Garrett Hardin** discussed it in **1960** as the principle of **competitive exclusion**. Species that do live together differ in their **niche**, that is, in food, time or place. In East Africa Paranthropus with its huge molars and early Homo with its tools lived side by side for a long time. The rule suggests that they did not eat from the same plate.",
+        "**Parallelism.** **Parallel evolution** is the independent appearance of similar features in **related** groups, starting from a similar ancestral condition. Related animals have similar genes and similar possibilities, and under similar pressure they take similar roads. The monkeys of the Old and the New World are the usual example. They separated long ago and became alike in way of life, large brains and social groups. In the human line larger brains seem to have developed separately in **Neanderthals** and in the ancestors of modern humans.",
+        "**Convergence.** **Convergent evolution** is similarity between groups that are only **distantly** related, because they have solved the same problem. The shark is a fish, the dolphin a mammal and the ichthyosaur was a reptile, and all three have the same shape, since water allows no other for a fast swimmer. The wings of bats, birds and insects are another case. Such organs are **analogous**, similar in function and different in origin. Homologous organs, like the hand and the flipper, have the same origin and may look quite different.",
+        "**Why the difference matters.** Whoever builds a family tree must know whether a similarity was **inherited** or acquired separately. Convergence deceives. For decades **Ramapithecus** from the Siwalik hills was regarded as an early ancestor of man, because of its jaws and thick enamel. Better finds showed that it belongs to the relatives of the orang-utan. The enamel had come from the food and not from the family. In practice the border between parallel and convergent is not sharp, since in the end all animals are related. Both are gathered under the word **homoplasy**.",
+        "**Adaptive radiation.** When a group enters a new region or acquires a new ability, it may split in a short time into many forms with different ways of life. **Henry Fairfield Osborn** described this in **1902** as **adaptive radiation**. The finches of the Galápagos come from one kind of immigrant and have beaks for seeds, insects and cactus. The mammals spread in this way after the end of the great dinosaurs. The **Australopithecines** too were a radiation, several kinds of upright walkers at the same time. Our own loneliness as the only human species is recent and unusual.",
+        "**Mosaic evolution.** Different parts of the body evolve at **different speeds**. **Gavin de Beer** made the idea well known in **1954** with Archaeopteryx, which had feathers like a bird and teeth and a tail like a reptile. For human evolution there is no more important term. Lucy and her relatives walked upright with a brain hardly larger than that of an ape. The forged **Piltdown** skull, with a modern braincase and the jaw of an ape, was believed for forty years, because it showed the wrong mosaic that everybody had expected.",
+        "**How to use the terms.** The terms explain each other. Adaptive radiation leads one group into many niches, and Gause's rule explains why they part. If two groups meet the same task, there is parallelism or convergence, according to the degree of kinship. Within one body the parts go at their own pace, which is mosaic evolution. Size may follow Cope, and nothing goes back, says Dollo. An answer that **connects** the terms in this way shows more understanding than seven definitions in seven boxes.",
+        "**Assessment.** The rules are a grammar of the past. They do not tell us what will happen, and they help us to read what has happened. **Human evolution shows all of them at once, a radiation of upright apes, a mosaic of old and new parts and a road without return. It also shows the limit of rules, for none of them would have predicted the reader.**"
+      ],
+      "src": "John Alroy, Cope's Rule and the Dynamics of Body Mass Evolution, Science, 1998; Garrett Hardin, The Competitive Exclusion Principle, Science, 1960; reviews of Dollo's law; H.F. Osborn, The Law of Adaptive Radiation, 1902; UGC e-textbook on theories of evolution"
+    }
+  ],
+  "sections": [
+    {
+      "h": "Theories of evolution compared",
+      "paras": [],
+      "table": {
+        "head": [
+          "Theory",
+          "Main name",
+          "Source of change",
+          "Verdict today"
+        ],
+        "rows": [
+          [
+            "Use and disuse",
+            "Lamarck, 1809",
+            "Acquired characters inherited",
+            "Rejected for genes, fits culture"
+          ],
+          [
+            "Natural selection",
+            "Darwin and Wallace, 1858",
+            "Variation and differential success",
+            "Core of modern theory"
+          ],
+          [
+            "Germ plasm",
+            "Weismann",
+            "Only germ cells pass on heredity",
+            "Accepted in principle"
+          ],
+          [
+            "Mutation theory",
+            "De Vries, 1901",
+            "Sudden jumps",
+            "Rejected as a whole, mutation kept"
+          ],
+          [
+            "Synthetic theory",
+            "Dobzhansky, Huxley, Mayr",
+            "Selection, mutation, drift, gene flow",
+            "Standard, still extended"
+          ],
+          [
+            "Neutral theory",
+            "Kimura, 1968",
+            "Drift of neutral mutations",
+            "Important at the molecular level"
+          ],
+          [
+            "Punctuated equilibrium",
+            "Eldredge and Gould, 1972",
+            "Long rest, quick change",
+            "Accepted for many groups"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "The rules in one line each",
+      "paras": [],
+      "table": {
+        "head": [
+          "Term",
+          "Meaning",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Dollo's rule",
+            "Lost complex organs do not return",
+            "Whales have no gills"
+          ],
+          [
+            "Cope's rule",
+            "Body size tends to increase",
+            "Horses"
+          ],
+          [
+            "Gause's rule",
+            "Same niche, one winner",
+            "Two kinds of Paramecium"
+          ],
+          [
+            "Parallelism",
+            "Similarity in related groups",
+            "Old and New World monkeys"
+          ],
+          [
+            "Convergence",
+            "Similarity in distant groups",
+            "Shark and dolphin"
+          ],
+          [
+            "Adaptive radiation",
+            "One stock, many ways of life",
+            "Finches of the Galápagos"
+          ],
+          [
+            "Mosaic evolution",
+            "Parts evolve at different speeds",
+            "Upright walk before large brain"
+          ]
+        ]
+      }
+    }
+  ],
+  "traps": [
+    "The rule in the syllabus is Dollo's rule, after Louis Dollo. The printed form Doll is a misprint.",
+    "Human beings do not descend from chimpanzees. Both descend from a common ancestor.",
+    "Fitness means success in leaving offspring under given conditions. It does not mean strength.",
+    "Darwin accepted use and disuse as an additional cause. The strict exclusion came with Weismann.",
+    "Parallelism concerns related groups and convergence distant ones. Homologous organs share origin, analogous organs share function.",
+    "Punctuated equilibrium is a view about the pace of evolution. It is no return to creation or to de Vries."
+  ],
+  "q": {
+    "text": "Discuss the synthetic theory of evolution and show how it changed the study of human populations.",
+    "marks": 20,
+    "frame": [
+      "Introduction: divided biology around 1920.",
+      "Components: selection, Mendelian heredity, population mathematics.",
+      "Builders: Fisher, Haldane, Wright, Dobzhansky, Mayr, Simpson, Stebbins.",
+      "Forces: mutation, recombination, selection, drift, gene flow, isolation.",
+      "Anthropology: from racial type to population, Washburn 1951, examples of sickle cell and milk.",
+      "Criticism: neutral theory, punctuated equilibrium, extended synthesis.",
+      "Conclusion: a treaty between sciences that is still in force."
+    ]
+  },
+  "sources": [
+    {
+      "t": "UGC e-textbook: Hominization process",
+      "u": "https://ebooks.inflibnet.ac.in/antp01/chapter/hominization-process/"
+    },
+    {
+      "t": "UGC e-textbook: Introduction to hominid evolution",
+      "u": "https://ebooks.inflibnet.ac.in/antp01/chapter/introduction-to-hominid-evolution/"
+    },
+    {
+      "t": "UGC e-textbook: Theories of evolution",
+      "u": "https://ebooks.inflibnet.ac.in/antp08/chapter/theories-of-evolution/"
+    },
+    {
+      "t": "UGC e-textbook: Genetic drift and its consequences",
+      "u": "https://ebooks.inflibnet.ac.in/antp08/chapter/genetic-drift-and-its-consequences/"
+    },
+    {
+      "t": "Smithsonian Institution: Walking upright",
+      "u": "https://humanorigins.si.edu/human-characteristics/walking-upright"
+    },
+    {
+      "t": "Smithsonian Institution: Bigger brains",
+      "u": "https://humanorigins.si.edu/human-characteristics/brains"
+    },
+    {
+      "t": "Smithsonian Institution: Tools and food",
+      "u": "https://humanorigins.si.edu/human-characteristics/tools-food"
+    },
+    {
+      "t": "Smithsonian Institution: Hearths and shelters",
+      "u": "https://humanorigins.si.edu/evidence/behavior/hearths-shelters"
+    },
+    {
+      "t": "Smithsonian Institution: Language and symbols",
+      "u": "https://humanorigins.si.edu/human-characteristics/language-symbols"
+    },
+    {
+      "t": "Charles Darwin, On the Origin of Species, full text",
+      "u": "https://www.gutenberg.org/ebooks/1228"
+    },
+    {
+      "t": "Charles Darwin, The Descent of Man, full text",
+      "u": "https://www.gutenberg.org/ebooks/2300"
+    },
+    {
+      "t": "Stanford Encyclopedia of Philosophy: Evolutionary Thought Before Darwin",
+      "u": "https://plato.stanford.edu/entries/evolution-before-darwin/"
+    },
+    {
+      "t": "Linnean Society: the reading of 1 July 1858",
+      "u": "https://www.linnean.org/news/2018/07/01/1st-july-2018-160th-anniversary-of-the-presentation-of-on-the-tendency-of-species-to-form-varieties"
+    },
+    {
+      "t": "University of Missouri Libraries: The Modern Evolutionary Synthesis",
+      "u": "https://library.missouri.edu/specialcollections/exhibits/show/darwin/genes"
+    },
+    {
+      "t": "Lomekwi: stone tools of 3.3 million years, Nature, 2015",
+      "u": "https://doi.org/10.1038/nature14464"
+    },
+    {
+      "t": "Grant and Grant: thirty years of Darwin's finches, Science, 2002",
+      "u": "https://doi.org/10.1126/science.1070315"
+    },
+    {
+      "t": "Allison: sickle cell trait and malaria, 1954",
+      "u": "https://doi.org/10.1136/bmj.1.4857.290"
+    },
+    {
+      "t": "Alroy: Cope's rule in fossil mammals, Science, 1998",
+      "u": "https://pdodds.w3.uvm.edu/files/papers/others/1998/alroy1998a.pdf"
+    },
+    {
+      "t": "Hardin: The Competitive Exclusion Principle, Science, 1960",
+      "u": "https://faculty.washington.edu/stevehar/hardin1960science.pdf"
+    },
+    {
+      "t": "Review of Dollo's law and its exceptions",
+      "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12210513/"
+    },
+    {
+      "t": "Osborn: The Law of Adaptive Radiation, 1902",
+      "u": "https://doi.org/10.1086/278137"
+    }
+  ],
+  "updated": "2026-12-29",
+  "qa": [
+    {
+      "q": "\"Human evolution is a biocultural process.\" Discuss with examples from different stages of evolution.",
+      "marks": 20,
+      "words": 400,
+      "paras": [
+        "Human beings inherit twice, through genes and through learning. The peculiarity of human evolution is that the two inheritances have changed each other.",
+        "At the beginning stands a purely biological step. **Bipedalism** appeared at least six million years ago, long before any known tool. It freed the hands. Darwin saw in **1871** that this was partly the cause and partly the result of the upright position. With free hands culture could begin. The tools of **Lomekwi**, about 3.3 million years old, are older than the genus Homo. **Sherwood Washburn** concluded in **1960** that tools did not follow the large brain but helped to produce it. Those who used them well had more to eat, and meat and marrow supplied the energy which a growing brain demands.",
+        "In the stage of **Homo erectus** the feedback became stronger. The handaxe required planning. **Fire**, certain for about 790,000 years and perhaps much older, softened food. **Richard Wrangham** connects the smaller teeth and gut with cooking. The large head made birth difficult, the child was born helpless, and the group had to care for it. A long childhood is a biological fact with a cultural content.",
+        "With **language** and symbols the second inheritance took the lead. Clothing, houses and boats allowed our species to live in all climates without changing into several species. Yet the genes did not retire. The clearing of forests for fields spread malaria, and the **sickle cell** gene became frequent where it offered protection, as **Allison** showed in **1954**. Herding made the ability of adults to digest milk an advantage. In both examples a cultural act created the pressure of selection.",
+        "Two cautions are necessary. Not every cultural trait has a biological use, and **Gould** warned against stories invented afterwards. And the word biocultural must not become a polite formula that hides ignorance. In each case the path from custom to gene has to be shown.",
+        "**With this caution the thesis stands. Other animals adapt to their environment. Human beings build theirs, move in, and are then slowly rebuilt by it.**"
+      ],
+      "plus": [
+        {
+          "b": "Site",
+          "t": "Laetoli, Tanzania: footprints of upright walkers, more than 3.5 million years old."
+        },
+        {
+          "b": "Site",
+          "t": "Lomekwi, Kenya, 2015: stone tools of 3.3 million years."
+        },
+        {
+          "b": "Term",
+          "t": "Gene-culture coevolution: custom changes selection, selection changes genes."
+        },
+        {
+          "b": "Case",
+          "t": "Sunghir, Russia: two children buried with more than ten thousand beads."
+        }
+      ]
+    },
+    {
+      "q": "Compare the views of Lamarck and Darwin on evolution. Is Lamarck of any relevance today?",
+      "marks": 15,
+      "words": 250,
+      "paras": [
+        "Lamarck and Darwin agreed on the most important point, that species change. They differed about the cause, and the difference is instructive.",
+        "For **Lamarck (1809)** the change begins with the individual. New conditions create new needs, organs grow by use and shrink by disuse, and what has been acquired is inherited. The variation is thus directed towards the need. For **Darwin (1859)** variation comes first and has no aim. More are born than can survive, and those with favourable differences leave more offspring. The individual does not change in order to fit. The population changes because the **unfit leave fewer children**. Lamarck's giraffe stretches. Darwin's giraffes have necks of different length, and some of them starve.",
+        "**Weismann** separated the germ cells from the body and thus deprived Lamarck of the mechanism. **Mendelian** genetics and molecular biology confirmed the separation in principle. Darwin himself had not been so strict, for he allowed effects of use and disuse.",
+        "Relevance remains in two respects. **Epigenetic** marks can sometimes pass to the next generation, but they are few and mostly unstable, and do not restore the theory. More important is **culture**. Knowledge, tools and language are acquired by individuals and handed on directly. Cultural evolution is therefore fast, and it is Lamarckian in form.",
+        "**Lamarck was wrong about the giraffe and right about the school. Human beings live by both ways, the slow one of Darwin in the body and the quick one of Lamarck in the classroom.**"
+      ],
+      "plus": [
+        {
+          "b": "Text",
+          "t": "Lamarck, Philosophie zoologique, 1809."
+        },
+        {
+          "b": "Scholar",
+          "t": "August Weismann: continuity of the germ plasm."
+        },
+        {
+          "b": "Point",
+          "t": "Directed variation in Lamarck, undirected variation in Darwin."
+        }
+      ]
+    },
+    {
+      "q": "Write a short note on mosaic evolution with reference to human ancestors.",
+      "marks": 10,
+      "words": 150,
+      "paras": [
+        "Mosaic evolution means that the parts of a body evolve at different speeds, so that old and new features stand side by side. **Gavin de Beer** illustrated it in **1954** with Archaeopteryx, which joined feathers with teeth and a long tail.",
+        "In the human line the lower part of the body led. **Australopithecus afarensis** had a short, broad pelvis and slanting thighs and walked upright, while its brain was about one third the size of ours and its curved fingers still suited branches. The canine teeth had already become smaller. The great growth of the brain followed much later, in the genus Homo, and was fastest between 800,000 and 200,000 years ago.",
+        "The concept has a practical use. It forbids us to reconstruct a whole ancestor from a single bone. The **Piltdown** forgery succeeded because scholars expected the brain to have come first. **A fossil is no half-finished human being. It was a complete creature of its own time, made of parts with different ages.**"
+      ],
+      "plus": [
+        {
+          "b": "Example",
+          "t": "Lucy: feet and pelvis of a walker, brain of ape size."
+        },
+        {
+          "b": "Lesson",
+          "t": "Piltdown: the wrong mosaic was believed because it flattered the head."
+        }
+      ]
+    }
+  ]
+}

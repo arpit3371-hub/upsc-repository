@@ -248,19 +248,36 @@ def allmem():
             if v not in T.setdefault(k, []): T[k].append(v)
     return T
 MISS = collections.Counter()
+def whole(t, h):
+    "a piece of several sentences: those that are bold from first to last word in English are bold in Hindi as well"
+    e = [x for x in re.split(r'(?<=[.?!])(?:\*\*)?\s+(?=(?:\*\*)?["“]?[A-Z])', t) if x]; v = [x for x in re.split(r'(?<=[।?!])\s+', h) if x]
+    if len(e) < 2 or len(e) != len(v) or '**' in h: return h
+    on = False; out = []
+    for m, y in zip(re.finditer(r'(?:(?!(?<=[.?!])(?:\*\*)?\s+(?:\*\*)?["“]?[A-Z]).)+(?:\*\*)?\s*', t, re.S), v):
+        x = m.group(0).strip(); inner = x[2:] if x.startswith('**') and not on else x
+        full = (on or x.startswith('**')) and '**' not in re.sub(r'\*\*$', '', inner)
+        if x.count('**') % 2: on = not on
+        out.append('**' + y + '**' if full else y)
+    return ' '.join(out) if len(out) == len(v) else h
 def hin(s, T, FX):
     "the Hindi of one field, with its bold words"
     if s.strip() in ('Sl. No.', 'S. No.'): return 'क्रम सं.'
-    out = ''
+    out = ''; op = False
     for t, j, kind in pieces(s):
-        if t is None: out = out.rstrip(' ') + '\n'; continue
+        if t is None: out = out.rstrip(' ') + '\n'; op = False; continue
+        if kind != 'head':                          # bold over several sentences: each sentence gets its own marks
+            if op: t = '**' + t
+            op = t.count('**') % 2 == 1
+            if op: t += '**'
         c = clean(t); h = choose(c, T, FX) if re.search('[A-Za-z]{2}', c) else c
         if h is None: MISS['kept'] += 1; out += t + j; continue
         MISS['done'] += 1
         if kind == 'head': h = '**' + h + '**'
         elif t.startswith('**') and t.endswith('**') and t.count('**') == 2: h = '**' + h + '**'
         else:
+            h = whole(t, h)
             for b in bolds(t):
+                if h.count('**') and b[-1] in '.?!' and len(b.split()) > 5: continue
                 x = choose(b, T, FX)
                 if not x: continue
                 x = x.rstrip('।.,:; '); i = h.find(x)

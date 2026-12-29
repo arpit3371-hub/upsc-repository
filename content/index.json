@@ -23,6 +23,11 @@
  "log": [
   {
    "date": "2026-12-29",
+   "text": "Anthropology Paper I, topic 1.4: human evolution in seven chapters, from the factors that made us to the theories and the rules of evolutionary biology.",
+   "ref": "s-anth-evolution"
+  },
+  {
+   "date": "2026-12-29",
    "text": "Anthropology begins: Paper I, topics 1.1 to 1.3 in seven chapters, from the meaning of the subject to its four branches, with three model answers.",
    "ref": "s-anth-foundations"
   },
@@ -165,11 +170,6 @@
    "date": "2026-12-25",
    "text": "Public Administration, Paper I, Unit 7 (Comparative Public Administration): 5 chapters from administrative traditions to the models of Riggs and his own revision, with 3 model answers.",
    "ref": "s-pa-comparative-administration"
-  },
-  {
-   "date": "2026-12-25",
-   "text": "Public Administration, Paper I, Unit 6 (Administrative Law): 4 chapters from the meaning of the subject to the tribunals law of 2026, with 3 model answers.",
-   "ref": "s-pa-administrative-law"
   }
  ],
  "months": [

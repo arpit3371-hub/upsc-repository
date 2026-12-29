@@ -3857,5 +3857,29 @@
    "Linguistic anthropology"
   ],
   "qa": 3
+ },
+ {
+  "id": "anth-evolution",
+  "opt": "anthropology",
+  "topic": "an1l7",
+  "topics": [
+   "an1l7",
+   "an1l8",
+   "an1l9"
+  ],
+  "gs": "Paper I",
+  "subject": "Human evolution",
+  "title": "Human evolution: factors, theories and the language of evolutionary biology",
+  "summary": "How an ape that stood up became a being that writes its own history. The biological and cultural factors in human evolution, the theories from Lamarck to the modern synthesis, and the rules and concepts which the syllabus names, from Dollo and Cope to mosaic evolution.",
+  "concepts": [
+   "Biological factors in human evolution",
+   "Cultural factors in human evolution",
+   "Pre-Darwinian theories of evolution",
+   "The Darwinian theory",
+   "Post-Darwinian theories",
+   "The synthetic theory of evolution",
+   "Rules and concepts of evolutionary biology"
+  ],
+  "qa": 3
  }
 ]

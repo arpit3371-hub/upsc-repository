@@ -3830,5 +3830,32 @@
    "Disaster management"
   ],
   "qa": 3
+ },
+ {
+  "id": "anth-foundations",
+  "opt": "anthropology",
+  "topic": "an1l1",
+  "topics": [
+   "an1l1",
+   "an1l2",
+   "an1l3",
+   "an1l4",
+   "an1l5",
+   "an1l6"
+  ],
+  "gs": "Paper I",
+  "subject": "Introduction to anthropology",
+  "title": "Anthropology: meaning, development, neighbours and the four branches",
+  "summary": "What makes anthropology different from every other study of human beings, how it grew from travellers' tales and colonial offices into a field science, what it gives to its neighbours and takes from them, and what its four branches do.",
+  "concepts": [
+   "Meaning and scope of anthropology",
+   "Development of anthropology",
+   "Relationship with other disciplines",
+   "Social and cultural anthropology",
+   "Biological anthropology",
+   "Archaeological anthropology",
+   "Linguistic anthropology"
+  ],
+  "qa": 3
  }
 ]

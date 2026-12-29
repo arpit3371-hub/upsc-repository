@@ -1,0 +1,401 @@
+{
+  "id": "anth-foundations",
+  "opt": "anthropology",
+  "topic": "an1l1",
+  "topics": [
+    "an1l1",
+    "an1l2",
+    "an1l3",
+    "an1l4",
+    "an1l5",
+    "an1l6"
+  ],
+  "gs": "Paper I",
+  "subject": "Introduction to anthropology",
+  "title": "Anthropology: meaning, development, neighbours and the four branches",
+  "summary": "What makes anthropology different from every other study of human beings, how it grew from travellers' tales and colonial offices into a field science, what it gives to its neighbours and takes from them, and what its four branches do.",
+  "intro": "Every subject in the university studies human beings from one side. The doctor sees a body, the economist a buyer, the historian an actor in time. Anthropology asks an older and larger question. What does it mean to be human, everywhere and always? This first chapter of the paper lays the ground on which everything else stands, from the first upright steps in Africa to a wedding in Bastar.",
+  "concepts": [
+    {
+      "h": "Meaning and scope of anthropology",
+      "q": "\"Anthropology is the most scientific of the humanities and the most humanistic of the sciences.\" Discuss with reference to its meaning and scope.",
+      "paras": [
+        "**The word and the question.** The name comes from two Greek words, **anthropos**, human being, and **logos**, study or reason. Translated, it is simply the study of humankind. The translation explains little, since a surgeon and a poet also study human beings. What is special is the width of the question. Anthropology wants to know how our species arose, why its members look and live so differently, and what they nevertheless share. It asks this of all peoples and of all times, of hunters in a forest as well as of brokers in a glass tower.",
+        "**Definitions.** **Melville Herskovits** described anthropology as the study of man and his works. The definition is short and good, because it puts body and culture side by side. The French physician **Paul Broca** had earlier spoken of the study of humanity as a whole, in its parts and in its relation to the rest of nature. **Eric Wolf** wrote in **1964** that the subject is the most scientific of the humanities and the most humanistic of the sciences. Each definition stresses the same double nature. The human being is an animal, and an animal that tells stories about itself.",
+        "**The holistic view.** The first mark of the subject is **holism**. Parts of life are not studied as if they lay in separate drawers. Take a village that receives a tube well. Women gain two hours a day. The place where they talked to each other disappears. The caste rule about who may touch which water becomes a quarrel over a tap. Children fall ill less often, and the ground water sinks. An engineer sees a pump. An anthropologist sees a village that has changed in five places at once, and tries to describe all five.",
+        "**The comparative view.** The second mark is **comparison**. What one society regards as nature often proves to be its habit. If marriage, property or adolescence take other forms elsewhere, they cannot simply follow from human nature. Comparison therefore works like an experiment for a science that cannot put societies into a test tube. It protects against two errors. One is to believe that everybody is like us. The other is to believe that somebody is entirely different from us. Both have done much harm in history, and the second has usually carried a gun.",
+        "**The view from inside.** The third mark is **fieldwork**. The anthropologist goes there, stays for a year or longer, learns the language and shares the food. The aim is to understand how things look to the people themselves, and then to explain this to others. Such knowledge is slow and personal. It is also honest in one special way. A questionnaire can be answered politely and falsely in ten minutes. It is much harder to deceive a guest who is still there in the rainy season.",
+        "**The concept of culture.** The bridge between the branches is **culture**. **Edward Tylor** opened his Primitive Culture of **1871** with a definition that is still quoted. Culture, he wrote, is that complex whole which includes knowledge, belief, art, morals, law, custom and any other capabilities and habits acquired by man as a member of society. The decisive word is **acquired**. Whatever we learn from others and not from our genes belongs to culture. With this one word Tylor took the differences between peoples out of the blood and placed them in upbringing.",
+        "**Scope in time and space.** In time the subject reaches from the separation of our line from that of the apes, several million years ago, to this morning. In space it excludes nobody. In its **early days** it concentrated on small societies without writing, partly from scientific interest and partly because these peoples had been conquered and could not refuse. This limit has fallen. Anthropologists today work in hospitals, stock exchanges, laboratories, refugee camps and online games. The method has remained, and the address has changed.",
+        "**Two halves that belong together.** The scope is often divided into a **biological** and a **cultural** half. They meet in almost every real question. Why can some adults drink milk without trouble and others not? The answer needs a gene, and it also needs the history of people who kept cattle. Why are girls in one district shorter than their brothers? Growth is biology. Who eats first is culture. A subject that owns only one half would give half an answer, and in public policy half answers are expensive.",
+        "**Science or humanity?** Some want laws, others want understanding. **Radcliffe-Brown** hoped for a natural science of society. **Evans-Pritchard** replied in his Marett Lecture of **1950** that social anthropology stands closer to history and has to interpret societies as moral systems. The quarrel is not over, and the subject lives rather well with it. A blood group is counted. A ritual has to be understood. The mistake would be to count the ritual only, or to interpret the blood group.",
+        "**Relevance today.** A country with hundreds of tribes and languages needs this knowledge in its daily administration. It is needed when a dam moves a community, when a vaccine is refused, when bones found in a field have to receive a name. It has also a use that no ministry can measure. It teaches **distance** from oneself. Whoever has seen that there are many sensible ways to bury the dead, to raise children and to share food will not easily believe that only one way of living is human.",
+        "**Assessment.** Critics call the scope too wide. A subject which studies everything, they say, studies nothing properly. The danger exists, and specialisation has indeed torn the branches apart in many universities. Yet the width is the point. **There are many sciences that know a great deal about parts of the human being. Anthropology is the attempt to keep in mind that these parts belong to the same creature.**"
+      ],
+      "src": "E.B. Tylor, Primitive Culture, 1871, chapter 1; UGC e-textbook, Physical and Biological Anthropology, chapter 1, with the definitions of Herskovits and Broca; Eric Wolf, Anthropology, 1964"
+    },
+    {
+      "h": "Development of anthropology",
+      "q": "\"Anthropology was born as a child of colonialism and grew up as one of its critics.\" Examine the development of the subject in the light of this statement.",
+      "paras": [
+        "**Before the science.** Curiosity about strangers is as old as travel. **Herodotus** described the customs of Egyptians and Scythians. **Al-Biruni** learned Sanskrit in the eleventh century, in order to describe the beliefs of the Hindus in their own terms, and he tried to do so without contempt. This would still be a good rule for a field manual. In the Renaissance the word anthropology appeared in the works of German scholars such as **Magnus Hundt** and Otto Casmann. It then referred mainly to the body and soul of man in general and not to the variety of peoples.",
+        "**The age of discovery.** From the fifteenth century ships brought reports, objects and enslaved people to Europe. The reports raised an uncomfortable question. If there were so many ways of living, what was the natural one? Philosophers of the **Enlightenment** used distant peoples as a mirror. Some saw in them a lost innocence, others an early stage of their own progress. Few had met any of them. Material was plentiful, method was missing, and the museum cupboards filled faster than the understanding.",
+        "**The great decade.** The subject took shape around **1859**. In this year Darwin published On the Origin of Species, British scholars accepted that the stone tools collected by **Boucher de Perthes** in the gravels of the Somme were of great age, and **Paul Broca** founded the first anthropological society in Paris. Man suddenly had a very long past, and it could be investigated. Similar societies followed in London and elsewhere. The new science was at first above all a science of skulls. It measured with great care and concluded with much less.",
+        "**The evolutionists.** In the second half of the century scholars applied the idea of development to culture. **Edward Tylor** and **James Frazer** in Britain and **Lewis Henry Morgan** in the United States arranged customs in stages, from savagery to civilisation. They worked mostly from letters and books and were later mocked as **armchair** anthropologists. Their merit is easily forgotten. They assumed that the mind of all human beings is the same. Their weakness was that the top of the ladder looked remarkably like a drawing room in London.",
+        "**Into the field.** In **1898** a group from Cambridge under **Alfred Haddon** travelled to the Torres Strait, with **W.H.R. Rivers** among its members. They tested senses, recorded songs and collected genealogies. Scholars now went to see for themselves. The decisive step was made by **Bronislaw Malinowski**, who spent long periods on the Trobriand Islands during the First World War. His Argonauts of the Western Pacific of **1922** set the standard: live among the people, speak their language, record the ordinary day as well as the feast.",
+        "**The American school.** In the United States **Franz Boas**, who had come from Germany, became professor at **Columbia** in **1899**. He attacked the ladder of stages and the belief in higher and lower races. Each culture, he taught, has its own **history** and must be understood from it. Boas demanded the study of body, language, remains and customs together, because the native peoples of America were being destroyed before his eyes. From this came the approach of the **four fields**. His students, among them Ruth Benedict and Margaret Mead, carried the subject to a large public.",
+        "**The British and the French school.** In Britain anthropology became the study of **social structure** and function. It asked how institutions keep a society going, and it paid less attention to how they had arisen. In France the line went from **Durkheim** and Marcel Mauss to **Claude Lévi-Strauss**, who looked for structures of the mind behind myths and rules of marriage. National schools had different words for the same work, cultural anthropology in America, social anthropology in Britain and ethnology on the continent. The differences were real, and they were also useful for appointments.",
+        "**Knowledge and empire.** Colonial governments needed information about those they ruled. Many early ethnographers were **officials**, and some anthropologists received money from colonial offices. The knowledge served taxation, recruitment and indirect rule, and sometimes it protected people against worse. After the countries became independent, a severe self-examination began. The volume edited by **Talal Asad** in **1973**, Anthropology and the Colonial Encounter, asked how far the conditions of power had shaped what the discipline was able to see. It is to the credit of the subject that it put the question to itself.",
+        "**India.** The **Asiatic Society**, founded in Calcutta in **1784**, offered the first home for such studies. Then followed the reports and handbooks of officials like **Herbert Risley**. **Sarat Chandra Roy**, a lawyer in Ranchi, wrote on the Mundas in 1912, defended tribal people in court and founded the journal **Man in India** in 1921. The University of **Calcutta** began postgraduate teaching in 1920 and formed a separate department in the following year. The **Anthropological Survey of India** came into being in December **1945**, with **B.S. Guha** as its first director. L.P. Vidyarthi divided the history into a formative, a constructive and an analytical phase.",
+        "**Recent turns.** From the 1970s feminist scholars showed that half of humanity had often been described by the other half. In **1986** the volume **Writing Culture**, edited by James Clifford and George Marcus, examined the ethnography as a text with an author and not as a window. Native anthropologists began to study their own societies. Meanwhile genetics has given the biological branch new instruments. Bones that once told only their age now tell who was related to whom.",
+        "**Assessment.** The statement in the question is largely true. The subject grew in the shadow of empire, and it also produced the strongest arguments against the belief in superior races and cultures. Both facts belong into the same paragraph. **A science that studies how people see others had to learn, late and painfully, to ask how it was looking itself. This lesson, and not the calliper, is its most valuable instrument.**"
+      ],
+      "src": "E.B. Tylor, Primitive Culture, 1871; Columbia University, Department of Anthropology, on its history; University of Calcutta, Department of Anthropology, on its establishment; UGC e-textbook, Archaeological Anthropology, chapter 1; B. Malinowski, Argonauts of the Western Pacific, 1922"
+    },
+    {
+      "h": "Relationship with other disciplines",
+      "q": "\"Anthropology borrows from all sciences and pays back in a coin of its own.\" Discuss its relationship with the social, life, medical and earth sciences and the humanities.",
+      "paras": [
+        "**A subject with open borders.** Few subjects have so many neighbours. The reason lies in the object. Human beings do not divide themselves into faculties. An anthropologist who studies a fishing village needs something of economics, of botany, of religion and of law, and usually also a doctor. The traffic runs in both directions. Anthropology takes over methods and facts, and it gives back **context**, comparison and the unwelcome reminder that what is called universal was often observed in one city only.",
+        "**Sociology.** This is the closest relative. **Hoebel** held that in their broadest sense the two are one and the same. **Evans-Pritchard** called social anthropology a branch of sociological studies, the one devoted chiefly to primitive societies. Traditionally sociology studied its own industrial society with surveys and statistics, and anthropology studied small societies of others through long residence. **Durkheim** influenced both. In India the border was never strict. **M.N. Srinivas** studied a village like an anthropologist and founded departments of sociology. The difference today is one of style and not of territory.",
+        "**Economics.** Economics begins with the individual who chooses between scarce means. **Malinowski** found on the Trobriand Islands men who undertook dangerous voyages to exchange shells of no practical use. The **kula** makes sense only if one includes honour, alliance and magic. **Marshall Sahlins** showed how in many societies kinship and not the market organises production. Anthropology does not refute economics. It shows the size of the room in which its laws apply. Economists for their part have taught anthropologists to count who really profits from a gift.",
+        "**Political science and history.** Political science long took the State for granted. Anthropologists described peoples who keep order **without** a State, by lineage, feud and mediation. This was news for constitutional lawyers. With **history** the relation was cool as long as functionalists looked only at the present. Evans-Pritchard pleaded in **1950** for a return, and since then both have profited. Historians learned to read rituals and rumours, and anthropologists learned to use archives. For peoples without written records **oral tradition** became a source that both must handle with care.",
+        "**Psychology.** Psychology asks how the mind works, anthropology asks what a culture gives the mind to work with. **Boas** argued in The Mind of Primitive Man of **1911** that there is no fundamental difference in the way in which so-called primitive and civilised people think. His students asked how childhood shapes personality in different cultures. The exchange has become topical again. Many experiments in psychology were carried out with students of Western universities, and it is doubtful whether they speak for mankind. Anthropologists had been saying so for a century, politely.",
+        "**Life sciences.** Biological anthropology lives from **zoology**, anatomy and **genetics**. Darwin's theory gives it the frame, primatology a comparison with our relatives, and genetics a way to follow migration through blood and bone. It returns something valuable. Biology tends to think of the environment as climate and food. In the human case the environment is largely made by human beings. The gene that lets adults digest **milk** became common where people kept cattle. Here culture has changed biology, and no laboratory animal could have taught this.",
+        "**Medical sciences.** Medicine knows the disease, and anthropology knows the **patient's world**. During the **Ebola** epidemic in West Africa many people were infected at funerals, where the dead were washed and touched. Orders to hand over the bodies produced fear and hidden burials. Anthropologists helped health agencies to understand what the rites meant, and the teams moved towards safe and **dignified** burials in which families could take part. A virus does not care about culture. The people who have to stop it do.",
+        "**Earth sciences.** Without **geology** there would be no human past, only a heap of old bones. The layers of the earth give the order, physics and chemistry give the dates, and pollen tells what grew when somebody made a fire. Palaeontology supplies the animals that lived at the same time. In return the study of early humans gives earth scientists a sensitive witness. Where people settled, moved away or changed their food, the climate has often signed the document. The question of how societies survived earlier **droughts** has ceased to be academic.",
+        "**Humanities.** With philosophy, literature, art and religious studies the subject shares the search for **meaning**. **Clifford Geertz** compared a culture with a text that the anthropologist reads over the shoulder of those to whom it belongs. Folklore, music and drama are sources as well as objects of study. The humanities in turn have learned that great art is not found only in great cities. A song of the Gonds or a mask from the Congo now stands beside the works of courts, although the label on the wall still needs improvement.",
+        "**Applied fields.** At the borders new fields have grown, such as medical, ecological, economic, legal and nutritional anthropology. Designers of seats, helmets and cockpits use measurements of the body, and courts use the bone expert. Such fields prove the usefulness of the subject. They also carry a risk. The specialist may become a servant who supplies cultural information, so that a decision already taken meets with less resistance. The contribution of anthropology is greatest if it is asked **before** the plan and not after the protest.",
+        "**Assessment.** Is anything left that belongs to anthropology alone? The objects are shared and so are many methods. What remains is a combination, the whole human being, compared across all societies and studied at close quarters. **Its neighbours know more about each part. It is the task of anthropology to ask the question for which none of them is responsible.**"
+      ],
+      "src": "UGC e-textbooks, Social Cultural Anthropology, chapter 2, and Physical and Biological Anthropology, chapter 2; E.E. Evans-Pritchard, Social Anthropology: Past and Present, Marett Lecture, 1950; studies of the Ebola epidemic in West Africa, 2014 to 2016"
+    },
+    {
+      "h": "Social and cultural anthropology",
+      "q": "\"Social-cultural anthropology began as the study of others and has become the study of everybody.\" Discuss its scope and relevance.",
+      "paras": [
+        "**What it studies.** This branch studies how people live together and what they make of it. **Society** means the network of relations, who marries whom, who obeys whom, who owes whom a meal. **Culture** means the learned ideas and habits with which people fill these relations. A colony of ants has a society and no culture. The branch asks for patterns in both, in marriage and family, work and exchange, power and law, ritual and belief. Its questions sound simple. Its answers usually show that the simple thing was the most artificial of all.",
+        "**Two names, one field.** British scholars spoke of **social** anthropology and looked first at structure. **Radcliffe-Brown** saw institutions as parts of a living body. American scholars spoke of **cultural** anthropology and looked first at ideas, values and learning. The two emphases correct each other. Structure without culture becomes a wiring plan of a house in which nobody lives. Culture without structure becomes a collection of beautiful customs, in which one does not see who gives the orders. The combined name social-cultural anthropology is clumsy and correct.",
+        "**Ethnography.** Its basis is **ethnography**, the description of one way of life from long experience on the spot. **Malinowski** demanded three things: the framework of institutions, the small events of daily life, and what people themselves say. The final goal, he wrote in **1922**, is to grasp the native's point of view. The word native has aged badly. The goal has not. A good ethnography allows the reader to see why people act reasonably who at first seemed merely strange.",
+        "**Ethnology.** The second step is **ethnology**, the comparison of many descriptions. Do all societies know a rule against marriage with near relatives? Is there a link between ploughing and the position of women? Such questions need material from everywhere. Comparison is dangerous if customs are torn from their context like flowers for an album. It is indispensable if one wants to know more than the anecdote. Ethnography without comparison is a story, and comparison without ethnography is guesswork.",
+        "**Fields of work.** The classical subjects are **kinship**, economic life, political order and religion, and the later chapters of this paper take them up one by one. Around them have grown special fields. **Urban** anthropology looks at slums and housing societies. **Medical** anthropology asks why a patient leaves the hospital for the healer and comes back to the hospital afterwards. Legal, visual, ecological and digital anthropology use the same tools for new places. Even an office with its rituals of meetings is a village, and it has its witches as well.",
+        "**Ethnocentrism and relativism.** The branch fights a habit that all peoples share, namely to take their own customs as the measure of things. This is **ethnocentrism**. Against it stands **cultural relativism**, which wants to understand each custom from its own context. Relativism is a method and not an excuse. To explain why a practice exists does not mean to approve of it. A doctor who understands a disease is not on its side. When a custom injures those who cannot object, understanding is the beginning of the discussion.",
+        "**An example from India.** Officials wondered for years why a tribal family sold its **mahua** flowers cheaply in the season and bought them back dearly later. They called it ignorance. A stay in the village shows debt, the lack of dry storage, a trader who also lends money for weddings and a school fee that falls due in the same month. The family calculates very well. It calculates in a world whose walls the visitor had not seen. A better price alone will not help without credit and a storeroom.",
+        "**Relevance for policy.** Development projects fail remarkably often because of something that everybody in the village could have told. Houses are built where nobody can keep a goat. Toilets become storerooms. Meetings for women are held at the hour of cooking. Social-cultural anthropology gives planners the **questions**: who decides, who works, who loses, and what is it called here? In India it has contributed to the understanding of caste, tribe, village and migration. It has also reminded planners that people are not obstacles to their own development.",
+        "**Limits and ethics.** The method has its price. One person sees one village in one year, and the result may depend on who happened to open the door. **Reflexivity** therefore requires the author to say who was looking. There are also duties. Informants must know what the research is for, names must be protected, and secrets are not decoration for a footnote. The first rule is not to **harm**. Those who are studied increasingly ask for a copy of the book, and sometimes they write a better one.",
+        "**The field changes.** The isolated tribe was always partly an invention of the observer. Today nearly everybody has a cousin in the city and a telephone in the pocket. Researchers follow **migrants**, goods and rumours across several places instead of staying in one. What is lost is the depth of a single village. What is gained is the insight that a village was never single. The market, the State and the gods of the neighbours had already been there when the anthropologist arrived with a tent.",
+        "**Assessment.** The branch began with the distant and the small. It has found that distance is a way of looking and not a matter of kilometres. **Its lasting contribution is a double movement. It makes the strange familiar and so protects it from contempt. It makes the familiar strange and so protects us from ourselves.**"
+      ],
+      "src": "B. Malinowski, Argonauts of the Western Pacific, 1922; A.R. Radcliffe-Brown and Clifford Geertz, as treated in the UGC e-textbooks; UGC e-textbook, Social Cultural Anthropology, chapter 2"
+    },
+    {
+      "h": "Biological anthropology",
+      "q": "\"Biological anthropology has moved from measuring races to understanding variation.\" Critically discuss its scope and relevance.",
+      "paras": [
+        "**The human animal.** Biological or **physical** anthropology studies the human being as a product of evolution. It asks where our species comes from, how its populations differ, and how bodies grow, adapt, fall ill and age. Medicine and anatomy, too, study the body. They look for the normal or the sick individual. Biological anthropology looks at **groups** and at change over time. It wants to know not only how a knee works but why it hurts so many of us. The answer begins with an ape who stood up.",
+        "**Main fields.** **Palaeoanthropology** studies the fossils of our ancestors. **Primatology** observes monkeys and apes, our nearest relatives. **Human genetics** follows heredity and the movement of populations. The study of **growth** follows the body from conception to old age. Human ecology asks how people live at great heights, in deserts and in the cold. **Forensic** anthropology reads bones for the courts. The fields use different instruments, from the calliper to the sequencer. They share a theory, evolution, and an object that cannot be bred in cages.",
+        "**A heavy inheritance.** The early science was occupied with **race**. Scholars measured skulls and noses, sorted people into types and placed the types on a scale, on which they themselves always arrived at the top. In India **Herbert Risley** used the nasal index to order castes. Such work gave the prejudice of the time a table of figures. In Europe it led to laws of racial purity and in the end to murder. No other branch has so good a reason to remember its own history.",
+        "**The turn of 1951.** After the Second World War **Sherwood Washburn** called for a new physical anthropology. The old one, he argued, had been a technique of measurement and classification. The new one should be a study of **process**. It should ask how selection, adaptation and population genetics explain what is measured. Types were replaced by **populations**, whose features overlap and change. This was more than a new method. A type is a cage, while a population is a crowd in motion.",
+        "**What variation looks like.** In **1972** the geneticist **Richard Lewontin** calculated that about **85 per cent** of human genetic diversity is found within local populations and only some six per cent between the so-called races. Two neighbours may differ more than the averages of two continents. The professional association of American physical anthropologists declared in **2019** that race does not provide an accurate picture of human biological variation. It also said that **racism** is real and harms bodies. Races do not exist in nature as separate boxes. The consequences of believing in them do exist.",
+        "**A living debate.** Lewontin's figure is accepted, and its interpretation is discussed. Critics pointed out in 2003 that many genes taken together can often indicate from where a person's ancestors came. This is true, and it does not bring the old races back. **Ancestry** is a matter of degrees and mixtures. A map of skin colour shows shades without a border. The scientific task is to describe variation without closing the eyes to it, and without selling it as a ranking.",
+        "**Bio-cultural approach.** The strongest work today joins body and society. The **sickle cell** gene is frequent where malaria was frequent, and malaria spread where forests were cleared for fields. In India the gene is common among several tribal groups, and a national mission to deal with the disease has been running since **2023**. Short stature may tell of genes, and much more often it tells of hunger, dirty water and early marriage. A society writes its order into the bones of its children.",
+        "**Reading the bones.** In **1984** the American anthropologist **Clyde Snow** went to Argentina at the request of the new democratic government. Under military rule thousands of people had disappeared. With a group of students he opened graves and showed from the skeletons who the dead were and how they had been shot. The students became the **Argentine Forensic Anthropology Team**, which later helped in many other countries. Families received a grave. A science that had once served to rank the living now gave the murdered their names back.",
+        "**Relevance in daily life.** Measurements of the body, once collected to sort people, are used to **fit** things to them, such as school benches, helmets, tractors and uniforms. Growth charts help to discover undernutrition early. Genetic counselling supports families. Knowledge of adaptation helps soldiers and labourers at high altitudes. In sports the branch studies body build and performance. In each case an average from another country can mislead. A helmet designed for others protects somebody else.",
+        "**Ethical limits.** Blood and bones are not raw material. Communities have learned that samples given for one purpose were used for another, and that ancestors lay in museum drawers with a number. **Consent**, the return of remains and a share in the benefits are now part of the science. Genetic results about origin touch identity and politics. A careful researcher says what the data cannot show. One skeleton is a witness and not a parliament.",
+        "**Assessment.** The branch has made the longest journey of the four. It began by looking for differences that would separate people and found mainly those that connect them. **Its most important result can be said in one sentence. All living human beings are one young species that came from Africa, varied a little on the way, and has been exaggerating these variations ever since.**"
+      ],
+      "src": "UGC e-textbook, Physical and Biological Anthropology, chapters 1 and 2; Sherwood Washburn, The New Physical Anthropology, 1951; Richard Lewontin, The Apportionment of Human Diversity, 1972; American association of physical anthropologists, Statement on Race and Racism, 2019; United States National Library of Medicine on Clyde Snow"
+    },
+    {
+      "h": "Archaeological anthropology",
+      "q": "\"The archaeologist digs up not things but people.\" Discuss the scope and relevance of archaeological anthropology.",
+      "paras": [
+        "**Reading without writing.** For more than ninety-nine per cent of their history human beings left no written word. They left tools, bones, ashes, pots, graves and rubbish. **Archaeological** anthropology reconstructs from such remains how people lived. It thus gives a history to those who have none in the archives. Written sources speak mostly of kings and tax. A rubbish heap is more democratic. It tells what was eaten, by how many, in which season and with which diseases.",
+        "**An anthropology of the past.** The UGC textbook makes a simple comparison. Cultural anthropology studies the ways of living peoples, and prehistoric archaeology studies those of the dead. The aim is the same, and only the evidence differs. The archaeologist cannot ask. He finds a stone and has to infer the hand, the skill, the teacher and the hunger. For this reason **context** is everything. An axe in a shop is an object of beauty. The same axe in its layer, beside a split bone, is a sentence.",
+        "**How it began.** Around the beginning of the nineteenth century the Danish curator **Christian Thomsen** ordered his museum by material into ages of **Stone, Bronze and Iron**. In France the customs officer **Boucher de Perthes** collected flint tools from the gravels of the Somme and was laughed at for years. In **1859** British experts examined the site and agreed with him. Mankind was older than the calendar of the church had allowed. In India **Robert Bruce Foote** found a stone tool at Pallavaram near Madras in **1863**, and the prehistory of the country began.",
+        "**Basic concepts.** Three words help to order the finds. An **assemblage** is a group of objects found together in one layer. An **industry** consists of similar assemblages in a region. A **tradition** is a way of making things that continues over a long time. From such patterns archaeologists infer groups that learned from one another. The inference must be modest. Pots are not people. A new form of jar may mean an invasion, and it may also mean that a daughter-in-law came from the next valley. Even so, the humblest sherd is worth a question. A careful archaeologist keeps both answers open until the next trench.",
+        "**Methods.** Excavation goes layer by layer, because the deeper is as a rule the older. **Dating** by radiocarbon and other procedures gives years. Pollen shows vegetation, animal bones show hunting or herding, and residues in pots show meals. Survey from the air and by satellite finds what the farmer walks over. Each excavation also **destroys** what it studies, and it can be done only once. Hence the severe duty to record. An excavation without publication is a burglary with permission.",
+        "**The new archaeology.** In **1962** **Lewis Binford** published an article with the title Archaeology as Anthropology. He was tired of lists and dates. Archaeology should **explain** why cultures change, test its hypotheses and look at the whole system of technology, society and environment. Later critics, called **post-processual**, objected that people also act from belief and that finds have to be interpreted. Both sides improved the trade. One taught it to prove, the other to doubt the proof.",
+        "**Learning from the living.** **Ethnoarchaeology** observes present communities in order to understand the past. How does a potter throw away broken pots? What remains of a camp of hunters after ten years? Such observation protects against fantasy. It has a trap as well. Living foragers are not fossils. They have their own long history and know the bazaar. The comparison gives possibilities and not proofs. In India, where old crafts continue beside new factories, the method has a rich field, to which Paper II returns.",
+        "**Bones and genes.** The branches meet over the grave. From teeth and bones one learns age, sex, work, illness and diet. In **2019** a team led by **Vasant Shinde** published the genome of one woman from the Harappan cemetery at **Rakhigarhi**. Of sixty-one samples only one had given enough material. It showed no trace of ancestry from the herders of the steppe. The authors themselves warned that a single person cannot represent a civilisation. In public debate the warning was read less often than the result.",
+        "**Relevance.** Archaeology protects heritage, attracts visitors and gives work. It has scientific uses of another kind. It shows how societies dealt with **droughts**, salt in the fields and new diseases over centuries, a range that no modern statistic covers. It also corrects pride. Every region has received plants, tools and people from elsewhere. Where the past is used as a title deed, the archaeologist has an unpleasant duty, to say what was found and not what was hoped for.",
+        "**Threats and ethics.** Sites disappear under roads, reservoirs and fields, and through **looting** for the art market. An object without its place of origin has lost most of its information. Local people are the best guards if they have a share in the site and are more than its night watchmen. Human remains deserve respect. For scholars they may be a sample. For somebody they are a grandmother.",
+        "**Assessment.** Archaeological anthropology extends the study of human beings by some three million years. It works with the poorest evidence and asks the greatest questions, the beginning of tools, art, farming, cities and inequality. **It gives a voice to the countless people whom history forgot because they could not write, or because nobody thought them worth a line. In their silence they are the majority of mankind.**"
+      ],
+      "src": "UGC e-textbook, Archaeological Anthropology, chapters 1 and 2; Lewis Binford, Archaeology as Anthropology, 1962; Vasant Shinde and others, An Ancient Harappan Genome, Cell, 2019"
+    },
+    {
+      "h": "Linguistic anthropology",
+      "q": "\"Language is not a label that is stuck on culture. It is one of the hands that make it.\" Discuss the scope and relevance of linguistic anthropology.",
+      "paras": [
+        "**The talking animal.** Other animals signal. Human beings can speak about yesterday, about what never happened and about what ought to happen. Without **language** there would be no law, no myth and no plan for a hunt next week. **Linguistic** anthropology studies this capacity in its social life. The linguist is interested above all in the system, its sounds and its grammar. The anthropologist asks who says what to whom, in which form, and what is thereby done. A sentence may be perfectly grammatical and still cost somebody the job.",
+        "**Origins in America.** The branch grew out of an emergency. The languages of the native peoples of North America were dying, and **Franz Boas** and his students wrote them down. Boas showed that they were in no way simpler than European ones. A grammar may be rich where Latin is poor. This destroyed the convenient belief that so-called primitive people speak primitively. There are simple tools and simple houses. A **simple language** has never been found.",
+        "**Language and thought.** **Edward Sapir** and his student **Benjamin Lee Whorf** went further. Languages divide the world in different ways, and speakers get used to these divisions. This idea is called linguistic **relativity**. In its strong form, that language determines thought, it has few followers. We can translate, and we can think a thing for which we lack the word. In a weaker form it has gained support. Language is less a prison than a path across a field. One may leave it, but most people do not.",
+        "**Fields of study.** **Historical** linguistics compares languages, reconstructs families and gives hints about migration. **Descriptive** work records sounds, grammar and vocabulary. The study of vocabulary for plants, kin or colours opens a view into the order that people give to the world. **Sociolinguistics** follows the differences of class, caste, region and gender in speech. Newer work deals with the **ideology** of language, that is, with what people believe about languages. A dialect, it has been said, is a language without an army.",
+        "**Language in use.** **Dell Hymes** shifted attention from the correct sentence to the **speech event**. A child does not only learn grammar. It learns when to speak, when to be silent and how one addresses an uncle. Hymes called this **communicative competence**. He offered fieldworkers the word SPEAKING as an aid to memory for the elements to be observed, such as setting, participants, ends and key. With this the wedding song, the insult and the sermon became as respectable as the verb.",
+        "**Three paradigms.** **Alessandro Duranti** described in **2003** three stages of the branch. The first documented languages and their grammar. The second studied the use of language in performance and social situations. The third uses language in order to understand larger questions, such as identity, power and inequality. The older ones have not died. They live in the same house and disagree at breakfast. For an examination answer the sequence is a useful thread: from language as **grammar** through language as **action** to language as a **resource** in society.",
+        "**The linguistic wealth of India.** The survey directed by **George Grierson** from **1898** listed 179 languages and 544 dialects, and he himself pointed out how uncertain the border between the two is. The Census of **2011** reported **121 languages** with ten thousand speakers or more. The number depends on the question. Speakers of many related forms are counted under one large name. Four great families meet in the country, Indo-Aryan, Dravidian, Austroasiatic and Tibeto-Burman, together with the languages of the Andaman Islands.",
+        "**When a language dies.** In January **2010** **Boa Senior** died in the Andaman Islands. She was the last speaker of **Bo**. For years she had nobody with whom she could speak it. UNESCO counted nearly two hundred Indian languages as endangered, more than in any other country. A government scheme works on languages with fewer than ten thousand speakers and chose **117** of them for its first phase. Recording is necessary, and it saves a language as a photograph saves a person. A language lives if grandmothers dare to speak it to children.",
+        "**Relevance for education and health.** Children learn best to read in the language they already speak. A tribal child who meets a foreign language on the first day of school is not slow. It is abroad. Linguistic anthropologists help with primers, with the training of teachers and with respect for **home languages**. In clinics they show how misunderstandings arise even with a common language. When a patient says that the body is hot, this may refer to food, to anger or to fever. The thermometer covers only the third.",
+        "**Power in words.** Who has to speak the language of the court in order to be heard? Whose accent is laughed at in the interview? Words can also degrade. The British classified whole communities as **criminal tribes** in 1871, and the word outlived the law. To change words does not feed anybody. But whoever is called by a respectful name stands differently at the counter. Linguistic anthropology studies such small differences, in which a large part of social inequality is produced every day.",
+        "**Assessment.** Since linguistics became a separate subject, the fourth field has often been the smallest department. It would be a mistake to drop it. Every interview, every myth and every census question passes through language. **Whoever studies human beings and ignores their language resembles a guest who admires a house from outside and never notices that the people inside are calling.**"
+      ],
+      "src": "Alessandro Duranti, Language as Culture in U.S. Anthropology: Three Paradigms, Current Anthropology, 2003; Dell Hymes on communicative competence; Press Information Bureau, reply on endangered languages, 2025; UNESCO Atlas of the World's Languages in Danger; Linguistic Survey of India"
+    }
+  ],
+  "sections": [
+    {
+      "h": "The four branches in one view",
+      "paras": [],
+      "table": {
+        "head": [
+          "Branch",
+          "Main question",
+          "Material",
+          "Modern use"
+        ],
+        "rows": [
+          [
+            "Social-cultural",
+            "How do people live together, and what does it mean to them?",
+            "Fieldwork, interviews, genealogies",
+            "Planning, health, migration, rights"
+          ],
+          [
+            "Biological",
+            "How did we become human, and why do we vary?",
+            "Fossils, genes, measurements, primates",
+            "Forensic work, growth, nutrition, design"
+          ],
+          [
+            "Archaeological",
+            "How did people live before writing and beyond it?",
+            "Tools, graves, pots, pollen",
+            "Heritage, long view on climate and food"
+          ],
+          [
+            "Linguistic",
+            "How does language shape and carry social life?",
+            "Speech, texts, grammar, silence",
+            "Schooling, endangered languages, law"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Milestones to remember",
+      "paras": [],
+      "table": {
+        "head": [
+          "Year",
+          "Event"
+        ],
+        "rows": [
+          [
+            "1784",
+            "Asiatic Society founded in Calcutta"
+          ],
+          [
+            "1859",
+            "Origin of Species, age of the Somme tools accepted, society of anthropology in Paris"
+          ],
+          [
+            "1871",
+            "Tylor, Primitive Culture, with the classical definition of culture"
+          ],
+          [
+            "1898",
+            "Cambridge expedition to the Torres Strait"
+          ],
+          [
+            "1899",
+            "Boas becomes professor at Columbia"
+          ],
+          [
+            "1921",
+            "Man in India founded, separate department in Calcutta"
+          ],
+          [
+            "1922",
+            "Malinowski, Argonauts of the Western Pacific"
+          ],
+          [
+            "1945",
+            "Anthropological Survey of India"
+          ],
+          [
+            "1951",
+            "Washburn, The New Physical Anthropology"
+          ],
+          [
+            "1962",
+            "Binford, Archaeology as Anthropology"
+          ]
+        ]
+      }
+    }
+  ],
+  "traps": [
+    "Holism means studying the parts of life in their connection. It does not mean studying everything at once.",
+    "Ethnography describes one way of life. Ethnology compares many.",
+    "Cultural relativism is a method of understanding. It is not the same as moral approval.",
+    "Tylor defined culture and civilisation together in 1871. The key word is acquired, which excludes biological inheritance.",
+    "Boas is linked with the four fields and with the criticism of evolutionary stages. He was not a functionalist.",
+    "Lewontin did not say that people do not differ. He showed that most of the genetic difference lies within populations."
+  ],
+  "q": {
+    "text": "Discuss the scope of anthropology and show how its four branches together explain one contemporary problem of your choice.",
+    "marks": 15,
+    "frame": [
+      "Introduction: meaning, holism and comparison.",
+      "Four branches: question and evidence of each.",
+      "Example: malnutrition of children in a tribal district.",
+      "Biological: growth, anaemia, sickle cell.",
+      "Social-cultural: food rules, debt, work of women.",
+      "Archaeological and linguistic: older food plants, words for illness.",
+      "Conclusion: one problem, one human being, four ways of looking."
+    ]
+  },
+  "sources": [
+    {
+      "t": "UGC e-textbook: Physical and Biological Anthropology, meaning and scope",
+      "u": "https://ebooks.inflibnet.ac.in/antp01/chapter/meaning-and-scope-of-biological-anthropology/"
+    },
+    {
+      "t": "UGC e-textbook: Biological Anthropology and other sciences",
+      "u": "https://ebooks.inflibnet.ac.in/antp01/chapter/relationship-of-biological-anthropology-with-other-branches/"
+    },
+    {
+      "t": "UGC e-textbook: Social Cultural Anthropology, relations with other disciplines",
+      "u": "https://ebooks.inflibnet.ac.in/antp02/chapter/relations-with-other-branches-of-anthropology-and-relations-with-other-disciplines/"
+    },
+    {
+      "t": "UGC e-textbook: Archaeological Anthropology, definition, aim and genesis",
+      "u": "https://ebooks.inflibnet.ac.in/antp03/chapter/definition-aim-genesis-of-archaeology/"
+    },
+    {
+      "t": "UGC e-textbook: Archaeology and other branches of anthropology",
+      "u": "https://ebooks.inflibnet.ac.in/antp03/chapter/relationship-to-other-branches-of-anthropology/"
+    },
+    {
+      "t": "E.B. Tylor, Primitive Culture, volume 1, full text",
+      "u": "https://www.gutenberg.org/ebooks/70458"
+    },
+    {
+      "t": "Columbia University: history of the Department of Anthropology",
+      "u": "https://anthropology.columbia.edu/content/history"
+    },
+    {
+      "t": "University of Calcutta: Department of Anthropology",
+      "u": "https://research.caluniv.ac.in/unit/department/anthropology"
+    },
+    {
+      "t": "Alessandro Duranti: Language as Culture in U.S. Anthropology, 2003",
+      "u": "https://www.journals.uchicago.edu/doi/10.1086/368118"
+    },
+    {
+      "t": "Fifty years of Lewontin's Apportionment of Human Diversity",
+      "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9014183/"
+    },
+    {
+      "t": "Statement on Race and Racism, biological anthropologists",
+      "u": "https://bioanth.org/about/aaba-statement-on-race-racism/"
+    },
+    {
+      "t": "National Library of Medicine: Clyde Snow and the disappeared of Argentina",
+      "u": "https://www.nlm.nih.gov/exhibition/visibleproofs/galleries/cases/disappeared.html"
+    },
+    {
+      "t": "An Ancient Harappan Genome, Cell, 2019",
+      "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6800651"
+    },
+    {
+      "t": "PIB: endangered languages of India",
+      "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=2196909"
+    },
+    {
+      "t": "Biographical memoir of Sherwood Washburn",
+      "u": "https://nap.nationalacademies.org/read/10992/chapter/19"
+    }
+  ],
+  "updated": "2026-12-29",
+  "qa": [
+    {
+      "q": "\"Anthropology is a holistic and comparative science of humankind.\" Elucidate, and discuss how specialisation has affected this claim.",
+      "marks": 20,
+      "words": 400,
+      "paras": [
+        "Every science of human beings has to cut its object in order to study it. Anthropology is remarkable for its promise to put the pieces together again.",
+        "The promise rests on two principles. **Holism** means that biology, economy, kinship and belief are studied in their connection. **Malinowski** showed in **1922** that the kula exchange of the Trobriand Islanders could not be understood as trade alone, since it was at the same time politics, magic and honour. **Comparison** means that no society may be taken as the measure of all. **Edward Tylor** made it possible in **1871**, when he defined culture as something acquired by man as a member of society. If customs are learned, they can be compared without ranking blood.",
+        "From this grew the four branches. **Franz Boas** united the study of body, remains, language and custom, and used all of them against the doctrine of higher and lower races. The unity still proves its value. The spread of the **sickle cell** gene can be explained only if one connects genetics with malaria, and malaria with the clearing of forests for agriculture. Undernutrition is measured by the biological anthropologist, and its causes lie in debt, in the workload of women and in who eats first.",
+        "Specialisation has put this unity under strain. A geneticist and an interpreter of ritual read different journals and hardly share a vocabulary. In the wake of **Clifford Geertz** many cultural anthropologists see themselves as interpreters of meaning, while biological anthropologists work with laboratories. In Britain the social branch had already gone its own way. Critics conclude that the four fields are a historical accident of American universities.",
+        "The criticism is partly right. No single person can master all four. But the unity was never a demand on the individual. It is a demand on the **question**. In the study of ancient genomes, archaeologists, geneticists and linguists have to work together, and wrong conclusions arise exactly where one of them is missing. The study of race offers the clearest case. **Lewontin (1972)** showed that genetic variation lies mostly within populations, and cultural anthropologists explain why the belief in races survives nevertheless.",
+        "**Anthropology is therefore holistic less in its organisation than in its conscience. Its specialists may work in different buildings, as long as the subject continues to ask how their results belong to one and the same human being.**"
+      ],
+      "plus": [
+        {
+          "b": "Definition",
+          "t": "Herskovits: the study of man and his works."
+        },
+        {
+          "b": "Formula",
+          "t": "Eric Wolf, 1964: most scientific of the humanities, most humanistic of the sciences."
+        },
+        {
+          "b": "Indian example",
+          "t": "Anthropological Survey of India, 1945: biological and cultural research under one roof."
+        },
+        {
+          "b": "Example",
+          "t": "Rakhigarhi, 2019: archaeology and genetics read one Harappan woman together."
+        }
+      ]
+    },
+    {
+      "q": "How does social anthropology differ from sociology? Is the distinction still useful in India?",
+      "marks": 15,
+      "words": 250,
+      "paras": [
+        "The two subjects are often described as neighbours. It would be more exact to speak of siblings who divided an inheritance and have been visiting each other ever since.",
+        "**Hoebel** regarded them in their broadest sense as one and the same, and **Evans-Pritchard** called social anthropology a branch of sociological studies devoted chiefly to primitive societies. The classical differences concern field, method and view. Sociology examined the industrial society of the researcher, with surveys, statistics and special problems. Social anthropology examined small societies of others, through long **participant observation** and as wholes. **Durkheim** belongs to the ancestors of both.",
+        "In India this division never fitted well. Tribe, caste village and city were neighbours, and the researcher was hardly ever a complete stranger. **M.N. Srinivas** used the methods of fieldwork for a village in Mysore and taught in departments of sociology. **S.C. Dube** and **André Béteille** moved with equal ease between both. The old distinction also had a colonial taste, because it gave Europe a sociology and the colonised an anthropology.",
+        "Nevertheless something useful remains. Anthropology keeps alive the patience of long residence, comparison across all societies and the link with biology and prehistory. Sociology is stronger in large numbers, class and institutions. A study of migration needs both the survey of ten thousand households and the year in one lane.",
+        "**The border is no longer a wall between two kinds of people. It is a difference between two habits of looking, and Indian society is large enough to need both.**"
+      ],
+      "plus": [
+        {
+          "b": "Quote",
+          "t": "Evans-Pritchard: a branch of sociological studies."
+        },
+        {
+          "b": "Indian scholar",
+          "t": "M.N. Srinivas: fieldwork in the village, teaching in sociology."
+        },
+        {
+          "b": "Point",
+          "t": "The old division gave sociology to the colonisers and anthropology to the colonised."
+        }
+      ]
+    },
+    {
+      "q": "Write a note on the relevance of linguistic anthropology in India.",
+      "marks": 10,
+      "words": 150,
+      "paras": [
+        "Linguistic anthropology studies language as part of social life. In a country in which the Census of **2011** reported 121 languages with ten thousand speakers or more, this is no luxury.",
+        "First, it records what is disappearing. With **Boa Senior** the Bo language of the Andaman Islands died in **2010**. A government scheme has taken up 117 endangered languages in its first phase. Second, it helps **education**, because children learn to read most easily in the language of the home. Third, it uncovers inequality. **Dell Hymes** spoke of communicative competence, the knowledge of how to speak properly in a situation. Whoever lacks the competence demanded in court or office is treated as ignorant.",
+        "The branch has few departments and few posts in India, and its work is often left to linguists or missionaries. **A State that counts its languages should also listen to them, for with each one a way of ordering the world falls silent.**"
+      ],
+      "plus": [
+        {
+          "b": "Survey",
+          "t": "George Grierson: 179 languages and 544 dialects."
+        },
+        {
+          "b": "Theory",
+          "t": "Duranti, 2003: language as grammar, as action, as social resource."
+        }
+      ]
+    }
+  ]
+}

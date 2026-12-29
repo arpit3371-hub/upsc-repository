@@ -678,15 +678,15 @@
     "gs": [
       "GS3"
     ],
-    "gist": "Milk producers own a three-tier cooperative that collects, processes and sells, which gives them a large share of the consumer's price.",
+    "gist": "Milk producers own a three-tier cooperative that collects, processes and sells, which gives them a large share of the consumer's price. About 36 lakh farmers belong to it. In 2025-26 the federation sold goods worth ₹73,450 crore, and the brand as a whole passed ₹1 lakh crore.",
     "use": "Farm income, cooperatives, food processing.",
     "line": "Amul raised income by giving farmers ownership of the value chain.",
     "src": "GCMMF; NDDB",
     "link": {
-      "t": "Amul, history and structure",
-      "u": "https://en.wikipedia.org/wiki/Amul"
+      "t": "Storyboard18 on the results of 2025-26",
+      "u": "https://www.storyboard18.com/brand-marketing/amul-becomes-first-fmcg-company-in-india-to-cross-rs-1-lakh-crore-turnover-94309.htm"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-29",
     "topics": [
       "c06",
       "c05",
@@ -2775,7 +2775,7 @@
       "c14",
       "b11"
     ],
-    "gist": "The State reports about 17.7 lakh farmers. It shared the Gulbenkian Prize in 2024. Evidence on yield and actual use is mixed, so quote the scale with care.",
+    "gist": "The State reports about 17.7 lakh farmers. It shared the Gulbenkian Prize in 2024 and won the Food Planet Prize in 2026. Evidence on yield and actual use is mixed, so quote the scale with care.",
     "use": "Sustainable farming, women's groups, evidence-based policy.",
     "line": "A good idea at scale still needs an honest audit.",
     "src": "Programme data, 2026",
@@ -2783,7 +2783,7 @@
       "t": "PMC, evaluation protocol",
       "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9980745/"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-29",
     "gs": [
       "GS2",
       "GS3"
@@ -4892,5 +4892,28 @@
       "t": "ANI, 16 December 2026",
       "u": "https://www.aninews.in/news/business/finance-panel-adopts-vda-report-legalisation-at-present-wrong-step-says-committee-chief-bhartruhari-mahtab20261216143959/"
     }
+  },
+  {
+    "id": "brics-delhi-2026",
+    "type": "study",
+    "title": "BRICS summit in New Delhi",
+    "meta": "18th summit, 12 and 13 September 2026, chaired by India",
+    "topics": [
+      "b19",
+      "b21",
+      "b18"
+    ],
+    "gs": [
+      "GS2"
+    ],
+    "gist": "The leaders adopted the New Delhi Declaration by consensus. It asks for fairer global institutions, a larger role for India and Brazil at the United Nations and cooperation on health and artificial intelligence. China takes the chair in 2027.",
+    "use": "Multilateral reform, Global South, strategic autonomy, limits of large groupings.",
+    "line": "A larger table brings more voices, and it needs a more patient host.",
+    "src": "ANI, 12 September 2026; Government of China, 13 September 2026; Outlook",
+    "link": {
+      "t": "ANI on the New Delhi Declaration",
+      "u": "https://aninews.in/news/world/asia/brics-summit-unanimously-adopts-new-delhi-declaration-stresses-need-to-engage-in-conflict-prevention20260912162937/"
+    },
+    "checked": "2026-12-29"
   }
 ]

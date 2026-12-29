@@ -1712,7 +1712,7 @@
     "id": "amendment-74",
     "type": "law",
     "title": "74th Constitutional Amendment",
-    "meta": "1992, Part IXA and the Twelfth Schedule",
+    "meta": "1992, in force since 1 June 1993. Part IXA and the Twelfth Schedule",
     "topics": [
       "a10",
       "b02"
@@ -1725,7 +1725,7 @@
       "t": "Ministry of Housing and Urban Affairs",
       "u": "https://mohua.gov.in/cms/The-Constitution.php"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-29",
     "gs": [
       "GS1",
       "GS2"
@@ -3525,10 +3525,10 @@
     "line": "A vote gives equality for a day; fraternity must give it for the rest.",
     "src": "Constituent Assembly speech, 25 November 1949",
     "link": {
-      "t": "Bar and Bench, text of the speech",
-      "u": "https://www.barandbench.com/columns/dr-ambedkar-1949-constituent-assembly-speech"
+      "t": "Supreme Court of India, page on Dr Ambedkar with the speech",
+      "u": "https://api.sci.gov.in/AMB/Speech.php"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-29",
     "gs": [
       "GS1",
       "GS2",
@@ -4822,5 +4822,29 @@
       "t": "Business Standard, 26 December 2026",
       "u": "https://www.business-standard.com/india-news/election-commission-yet-to-respond-to-6-parliamentary-panel-recommendations-126122600494_1.html"
     }
+  },
+  {
+    "id": "fop-labels",
+    "type": "case",
+    "title": "3S and Our Health Society v. Union of India",
+    "meta": "Supreme Court of India, 26 November 2026, 2026 INSC 1275",
+    "topics": [
+      "c06",
+      "b13",
+      "b09"
+    ],
+    "gist": "The Court directed the food safety authority to use clear warnings on the front of packaged food. They must cover total sugar, saturated fat and salt, and a product that is high in several of them carries a separate sign for each. The Court links the labels to health and informed choice.",
+    "use": "Food processing, right to health under Article 21, regulation of industry, lifestyle diseases, consumer protection.",
+    "line": "A buyer who cannot read the small print still has a right to the warning.",
+    "src": "LiveLaw Biz, Tribune and NewsDrum on the judgment; the full text was not read",
+    "link": {
+      "t": "Tribune on the directions to the food authority",
+      "u": "https://www.tribuneindia.com/news/business/supreme-court-directs-fssai-to-implement-front-of-pack-nutrition-labels-on-packaged-foods"
+    },
+    "checked": "2026-12-29",
+    "gs": [
+      "GS2",
+      "GS3"
+    ]
   }
 ]

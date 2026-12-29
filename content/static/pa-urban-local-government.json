@@ -1,0 +1,355 @@
+{
+  "id": "pa-urban-local-government",
+  "opt": "public-administration",
+  "topic": "pa2l67",
+  "topics": [
+    "pa2l67",
+    "pa2l68",
+    "pa2l69",
+    "pa2l70",
+    "pa2l71"
+  ],
+  "gs": "Paper II",
+  "subject": "Urban Local Government",
+  "title": "Urban local government: municipal governance, the 74th Amendment and the management of cities",
+  "summary": "How Indian cities are governed and paid for, what the Seventy-fourth Amendment promised and what came of it, how the world enters the street and the street answers, and why a city of ten million still has no clear master.",
+  "intro": "The Indian city is the richest and the weakest part of the State. It earns a large share of the national income and controls a tiny share of public money. Its citizens know the prime minister and the chief minister by name, and few can name the mayor. This unit asks how such a condition arose, how the Constitution tried to change it, and which ideas about cities and the world may help to manage them better.",
+  "concepts": [
+    {
+      "h": "Municipal governance: main features, structures, finance and problem areas",
+      "q": "\"The Indian municipality has many duties, little money and no head.\" Examine the structure and finance of municipal governance.",
+      "paras": [
+        "**A government founded for taxes.** The first municipal corporation in India was set up at **Madras in 1688**, because the Company hoped that people would pay more willingly to a body of their own. The motive has survived three centuries. In **1882** the resolution of **Lord Ripon** added a nobler one. Local bodies should be a school of political education, with elected members in the majority and a chairman who is not an official. Both ideas live side by side until today. Higher governments like the municipality as a collector and praise it as a school. They have been less willing to treat it as a government.",
+        "**Three forms.** The Constitution knows a **Nagar Panchayat** for places on the way from village to town, a **Municipal Council** for smaller urban areas and a **Municipal Corporation** for larger ones. The State decides by law and notification which place belongs where. Beside them stand older forms such as **cantonment boards** under the defence ministry and townships of companies. The frame for the Census of 2027 counts **5,128 statutory towns**. It also counts **4,580 census towns**, which look and work like towns and are governed as villages. Millions of Indians therefore live in a city that has not yet been told that it is one.",
+        "**Council and committees.** The **council** is elected by wards. It makes by-laws, passes the budget and is supposed to control the administration. In the corporations a **standing committee** holds the purse, and members often find it more interesting than the plenary. Special committees deal with health, works or education. In towns with three lakh people or more there should be **wards committees** close to the street. The design is sensible. Its weakness lies in the link between those who are elected and those who sign the orders.",
+        "**The commissioner.** In most corporations the executive power belongs to a **municipal commissioner**, an officer sent by the State government. The pattern goes back to the law for **Bombay of 1888**, which separated the council that deliberates from the officer who acts. It has advantages. The commissioner is trained, can resist the wishes of a ward and ends a dispute with a signature. But he looks upwards for his career and not downwards to the voter. He may be moved after a few months. The city is thus managed by a guest.",
+        "**The mayor.** The mayor wears the chain and opens the meeting. In many States the term is one year or two and a half, and the office passes from group to group. Two other models exist. Under the **mayor-in-council** of **Kolkata**, which rests on an Act of **1980**, the mayor leads a small cabinet drawn from the council. In States such as **Madhya Pradesh** voters elect the mayor directly. The **Second Administrative Reforms Commission** asked in **2007** for an elected mayor with real executive authority. The dispute is not about ceremony. It is about whether a citizen can find the person who is responsible.",
+        "**What the city earns.** The Reserve Bank studied **232 corporations** in **November 2024**. Their revenue is about **0.6 per cent** of the national product, while the States collect more than fourteen and the Union more than nine. The **property tax** supplies about **16 per cent** of all receipts and over 60 per cent of own taxes. It is a good tax, since a house cannot run away. It is also a visible tax, and council members fear it. Values are old, many buildings are missing from the register, and exemptions are generous. Fees, building charges and rents make up a further part.",
+        "**What the city receives.** Octroi and the entertainment tax are gone or absorbed in the goods and services tax. Cities therefore live to a large degree from **transfers**. The **Sixteenth Finance Commission** has recommended about **3.56 lakh crore** rupees for urban bodies from 2026 to 2031, far more than its predecessor. Basic grants, performance grants and money for waste water stand side by side. They flow only if elections are held, accounts are published and State Finance Commissions work. A new premium rewards cities that take in the villages at their edge.",
+        "**What the city needs.** The **World Bank** estimated in **2022** that Indian cities need about **840 billion dollars** over fifteen years. At that time the Union and the States paid more than three quarters of urban investment and the cities themselves about **15 per cent**. Bonds are a way out for the few with good accounts. By March 2026 **22 corporations** had raised about 4,540 crore rupees. **Pune** began the new series in **2017**, and **Indore** sold a green bond to small investors in **2023**. The market lends to those who can already count. The others need an accountant before they need a bond.",
+        "**Problem areas.** The first is **splintering**. Water, land, buses and housing belong to boards, authorities and companies that answer to the State. The second is **staff**. Engineers, planners and health officers are missing, while sweepers work on contract. The third is **exclusion**. A slum without title receives water from a tanker and politics from a middleman. The fourth is **corruption** around land and building permits. The fifth is **nature**, for drains were built over and lakes were sold, and the rain has not forgotten the old map. In the case of **Ratlam (1980)** the Supreme Court told a municipality that lack of money is no excuse for open drains. The sentence is still needed.",
+        "**Assessment.** The defects support one another. A council without power attracts few able people. A city without able people receives no power. A mayor who cannot act cannot be blamed, and a tax without visible service will not be paid. The circle can be cut at several points, but the best is **responsibility**. **Where one elected person answers for the city for five years, citizens begin to ask, and where citizens ask, money and staff are easier to find.**"
+      ],
+      "src": "Constitution of India, Articles 243P to 243ZG; Reserve Bank of India, Report on Municipal Finances, November 2024; Second Administrative Reforms Commission, Sixth Report, October 2007; Supreme Court in Municipal Council, Ratlam, 1980; World Bank, Financing India's Urban Infrastructure Needs, November 2022; PRS on the Sixteenth Finance Commission"
+    },
+    {
+      "h": "The 74th Constitutional Amendment",
+      "q": "\"The Seventy-fourth Amendment gave the city a place in the Constitution and left it without a key to its own house.\" Critically examine.",
+      "paras": [
+        "**Why it was needed.** Before 1992 a State could dissolve a municipality with one order and govern it through an administrator for years. The great corporations knew this fate as well as small towns. The **National Commission on Urbanisation** under the architect **Charles Correa** had warned in **1988** that cities were the engines of the economy and were rotting. A first attempt, the **Sixty-fifth Amendment Bill** of **1989**, failed together with its rural twin. Three years later the text passed. It has been in force since **1 June 1993**.",
+        "**What it orders.** Part IXA makes municipalities **permanent**. All seats are filled by direct election from wards. The term is **five years**, and after a dissolution there must be a new election within six months. Seats are reserved for **Scheduled Castes and Scheduled Tribes** by population and at least one third for **women**. The **State Election Commission** conducts the vote. The **State Finance Commission** looks at the money of towns as well as of villages. These provisions have changed who sits in the council. About the rest the text is more polite.",
+        "**What it permits.** **Article 243W** says that a State may endow municipalities with the powers that make them institutions of self-government. The **Twelfth Schedule** lists **eighteen functions**, from town planning and water to parks, slums and slaughterhouses. The word may was the price of agreement, as in the case of the villages. For cities it was even more expensive. A panchayat competes with departments that spend money. A city sits on **land**, and land is money. No State government gives away such a treasure by a footnote.",
+        "**The bodies that hardly exist.** Three institutions were to give the city depth and width. **Wards committees** should bring it near to the citizen. **District Planning Committees** should join town and country. **Metropolitan Planning Committees** should plan for regions with more than ten lakh people, with two thirds of the members elected by local representatives. The survey group **Janaagraha** calls the metropolitan committees non-existent or without function in most places. Development authorities prepare the plan as before. The Constitution speaks of democratic planning, and the map is drawn elsewhere.",
+        "**What the auditors found.** The **Comptroller and Auditor General** put together audits from **18 States** in **2024**, covering **393** urban bodies. Of the functions in the Schedule only **four** on average had been transferred with full autonomy. In the others the municipality shares the work, or merely carries out what a State agency has decided. The auditors also noted empty posts and weak finance commissions. An audit is a dry kind of literature. This one describes a constitutional promise as a list of missing keys.",
+        "**Elections that wait.** The term of five years was the firmest promise, and even this has bent. **Mumbai** was without an elected council from **March 2022** until the election of **January 2026**. In **Bengaluru** the last council ended in **September 2020**. The city has since been divided into **five corporations** under an Act of **2024**, with a common authority above them that is led by the chief minister. In **December 2026** the Supreme Court was still pressing the State election commission for a firm date. Redrawing wards, counting backward classes and revising rolls are lawful reasons. They have become a method.",
+        "**Scholars on the Amendment.** **K.C. Sivaramakrishnan**, who as a senior official had helped to shape the reform, judged it soberly in **2013**. It had not foreseen large and complex urban regions, he wrote, and these had remained creatures of the State governments, without flexibility and without political legitimacy. **Isher Judge Ahluwalia** came to a similar result. The Constitution recognises the third tier, but the framework has not empowered it. Both do not ask for less constitution. They ask for its use.",
+        "**Successes that should not be forgotten.** Women and Dalits sit in councils that once belonged to merchants and lawyers. Accounts and rankings have become public. Some cities show what is possible. **Indore** made waste collection reliable by joining political will, staff and citizens. It led the national cleanliness survey for eight years in a row, before others passed it in **2026**. In **Kerala** towns receive functions, staff and a fixed part of the plan funds. The same Constitution applies there as elsewhere. The obstacle is therefore not in Delhi alone and not in the text alone.",
+        "**Assessment.** Three amendments of practice would do more than a new amendment of the text. States should transfer a **core list** of functions, together with the people who perform them. Agencies for water, transport and land should answer to the elected city or at least sit at its table. The election date should be protected like the date of an assembly election. **The Amendment has built the third storey of the republic. What is missing is the staircase, and the State governments are standing at the bottom of it.**"
+      ],
+      "src": "Constitution of India, Part IXA and Twelfth Schedule; Comptroller and Auditor General, compendium of performance audits on the Seventy-fourth Amendment, 2024; K.C. Sivaramakrishnan, Economic and Political Weekly, 30 March 2013; I.J. Ahluwalia, Urban Governance in India, Journal of Urban Affairs, 2019; Janaagraha, A Roadmap for India's City-Systems Reforms, 2024; reports on the Bengaluru elections, December 2026"
+    },
+    {
+      "h": "The global-local debate",
+      "q": "\"Globalisation does not abolish the local. It obliges the local to define itself.\" Discuss with reference to Indian cities.",
+      "paras": [
+        "**The question.** Money, goods, films and viruses cross borders in hours. Government stays where it is. Does the **local** still matter in such a world? One side answers that global firms, banks and rules decide, and that mayors may choose the colour of the benches. The other side replies that every global process has to land somewhere, on a street with water, power and neighbours. The debate is more than theory. It decides whether we see the city as a victim of the world, as its workshop or as an actor in it.",
+        "**The city of command.** **Saskia Sassen** explained in **1991** why distance did not kill the centre. The more widely production is spread, the more control is concentrated in a few **global cities** with banks, lawyers and consultants. Such cities also need cleaners, guards and drivers, and the distance between the two groups grows. India knows the picture. Behind the glass towers of **Gurugram** and **Bengaluru** lie the villages and colonies of those who serve them. The global city and the informal city are not two epochs. They are two shifts of the same day.",
+        "**A word with two ends.** **Roland Robertson** used the term **glocalisation** in the 1990s against the fear that the world is becoming the same everywhere. The global exists only in local forms. Firms adapt a product to local taste, and people use a foreign form for their own purposes. The potato burger without beef is a small example. A greater one is the English language, which India has made one of its own. For administration the lesson is practical. A programme copied from abroad works after it has been translated, and not merely into another language.",
+        "**An open sense of place.** The geographer **Doreen Massey** walked down a high street in London and found the whole world in it. A place, she argued in **1991**, is not a fortress with an old and pure identity. It is a meeting point of relations, and its character comes from the particular mixture. This helps against two mistakes. One is the planner who sees only empty land. The other is the patriot of the district who sees in every migrant a loss. **Dharavi** and **Chandni Chowk** are local because so many roads lead to them.",
+        "**How the world enters the town hall.** It comes first as **capital**. Investors compare cities, and States offer land and tax relief. It comes as **standards**, for loans of development banks bring rules on tenders, accounts and resettlement. It comes as **ranking**, which turns cleanliness into a race. And it comes as **risk**. Heat, floods, epidemics and cyberattacks do not begin at the border of the municipality, yet it has to answer first. In all four forms the local body carries consequences of decisions in which it had no voice.",
+        "**How the town hall answers.** Cities also act beyond their borders. They exchange experience in networks on climate and heritage, sign partnerships and speak at conferences. **Ahmedabad** made a **heat action plan** after the deadly summer of **2010**, which other cities at home and abroad have studied. This is the local as a teacher of the global. In India the room is narrow, since foreign relations belong to the Union and money to the State. But knowledge needs no visa.",
+        "**The Indian policy of the present.** The Budget of **2026-27** speaks of **City Economic Regions** and plans **5,000 crore** rupees for each region over five years. The thought is sound, for labour markets do not end at a ward. The **World Bank** warned in **July 2025** that by 2050 Indian cities will need more than **2.4 trillion dollars** for housing, transport and services that can withstand the climate. Both plans look at the city from above, as a machine for growth. The question of who speaks for the region has been left for later. Without an elected voice a region is an address for investors and not a community of citizens.",
+        "**Critics on both sides.** Those who distrust globalisation point to evicted hawkers, to water sold to those who can pay and to airports built before drains. Those who welcome it point to jobs, to women who earn and to pressure for clean accounts. Each is right about a different street. A further criticism concerns the praise of the local itself. The local can be narrow, unjust and governed by caste or by a builder. To call something local is not yet to call it good.",
+        "**Assessment.** The global and the local are not two levels of a building, one above the other. They are two sides of the same events. What matters is **power to negotiate**. A city with its own revenue, a known head and open records can say yes, no or not in this way. **Globalisation offers every city the same contract. Only a city that governs itself can read the small print.**"
+      ],
+      "src": "Roland Robertson, Glocalization, 1995; Saskia Sassen, The Global City, 1991; Doreen Massey, A Global Sense of Place, 1991; Economic Survey and Budget 2026-27 on City Economic Regions; World Bank, Towards Resilient and Prosperous Cities in India, July 2025"
+    },
+    {
+      "h": "New localism",
+      "q": "\"New localism asks what the place can do before it asks what the centre will give.\" Critically examine its relevance for India.",
+      "paras": [
+        "**The old localism.** Localism is as old as the parish and the panchayat. In its older form it defended the **rights** of a local council against the capital. Its hero was the councillor and its enemy the inspector. It was sincere, and it often protected poor services as well as local freedom. Towards the end of the last century this position was weak. Central governments had taken over taxes and set targets, and citizens looked at the quality of the school and not at the seal on the door.",
+        "**The British debate.** In **2002** **Dan Corry and Gerry Stoker** published a paper with the title New Localism for a network of reformers in local government. Problems in health, crime or education were too complex, they said, to be steered by detailed orders from London. The centre should fix the broad aims and **minimum standards** and give space, money and trust to those near the problem. This differs from the older kind in two ways. It accepts the **centre** as a partner that drives change. And it means more than the council, for schools, hospitals and residents belong to it.",
+        "**Three kinds of localism.** **Evans, Marsh and Stoker** brought order into the debate in **2013**. **Managerial** localism lends functions to the locality on condition that agreed aims are reached. **Representative** localism gives powers to the elected council. **Community** localism gives rights and support directly to citizens. The distinction is a useful instrument. When a government announces localism, one can ask which of the three is meant. Usually it is the first, presented with the vocabulary of the third.",
+        "**The American version.** **Bruce Katz and Jeremy Nowak** used the same title in **2018** in another sense. While Washington was blocked by quarrels, cities solved problems. They did it through **networks** of public offices, firms, universities and foundations. The authors describe **Pittsburgh** with its research and new industries, **Indianapolis** with its civic leadership and **Copenhagen**, which used publicly owned land to pay for its metro and its harbour. Power, they say, goes to those who solve problems. It flows downward from the nation, outward from government to society, and across borders between cities.",
+        "**What is new.** The core is a change of question. The old question was who has the **competence**. The new one is who has the **capacity**, that is, land, knowledge, money and trust, and how these can be joined. The town hall becomes less a provider and more a convener. This fits an age in which a lake is polluted by many and can be saved only by many. It also has a tempting side for governments that wish to save money. A duty can be handed down without the means, and the handing down can be called trust.",
+        "**Signs in India.** Several developments can be read in this light. Resident groups in **Bengaluru** have monitored lakes and met every month in ward committees. In **Pune** citizens have for years proposed small works for the city budget. The women of **Kudumbashree** in Kerala run canteens and collect waste together with the local bodies. In **Indore** firms, sweepers, schools and officials formed an alliance around one aim. None of these examples waited for an amendment. Each needed a municipal office that opened the door.",
+        "**The Smart Cities lesson.** The **Smart Cities Mission** from **2015** to **March 2025** seemed to follow the new idea. One hundred cities competed, citizens were asked and a **company** in each city was to act quickly. By March 2026 **7,790 of 8,064** projects had been completed. Many are useful. But the companies stood outside the councils, with State officers on their boards, and most money went to small areas. It was managerial localism in a pure form. Speed was gained, and the elected city learned little.",
+        "**Doubts.** The first doubt concerns **inequality**. Pittsburgh has universities and foundations, and a poor town has neither. If places are to help themselves, the strong will run away from the weak, unless the centre equalises. The second concerns **legitimacy**. A network of able persons can decide much and answers to nobody at the ballot box. The third concerns **scale**, since rivers, trains and epidemics need more than a neighbourhood. The fourth is Indian. Here the missing element is less the network than the elected government that should sit in its centre.",
+        "**Assessment.** For India new localism is a good second step. The first is still to give the municipality its own functions, staff and revenue. The framework of **NITI Aayog** of **April 2026** for cities with more than ten lakh people goes in this direction, for it prefers a directly elected mayor with a term of five years and a mayor-in-council. Networks can then add what no office possesses. **New localism works where a strong local government invites society to share its power. Where local government has none, it can share only its problems.**"
+      ],
+      "src": "Dan Corry and Gerry Stoker, New Localism, New Local Government Network, 2002; Mark Evans, David Marsh and Gerry Stoker, Understanding Localism, Policy Studies, 2013; Bruce Katz and Jeremy Nowak, The New Localism, 2018; NITI Aayog framework for million-plus cities, April 2026"
+    },
+    {
+      "h": "Development dynamics, politics and administration: the management of cities",
+      "q": "\"City management in India fails less from lack of plans than from lack of a manager whom the voters can dismiss.\" Discuss.",
+      "paras": [
+        "**How cities grow.** Indian cities do not grow mainly by plan. They grow along roads, around factories and over the border into the next village, where rules are weaker and land is cheaper. The World Bank expects about **600 million** people, some forty per cent of the nation, in cities by **2036**. The edge grows fastest and is governed least, because it belongs neither to the panchayat that has lost control nor to the corporation that has not yet arrived. When the city finally takes it in, it inherits lanes without drains and houses without papers.",
+        "**The politics of land.** Whoever decides on the use of land creates wealth with a signature. A field becomes a building plot and its value rises many times. This explains much that seems irrational. Master plans come late, exceptions come early, and unlawful colonies are regularised before elections. Builders, brokers, officials and politicians meet in this market. The poor are present too. They trade votes for water, light and protection against eviction. **Vote bank politics** in the slum is not ignorance. It is the only planning instrument that the resident has.",
+        "**Who governs?** In a large city the member of the State assembly, the member of Parliament, the corporator, the minister in charge and the commissioner all claim the same road and none the same pothole. The State government is the real master. A chief minister has reason to fear a strong mayor, who would command a budget and a stage. In **Mumbai**, whose corporation is richer than some States, the election of **January 2026** was fought like a State election. This shows how much is at stake in a city hall, and why its keys are not handed over gladly.",
+        "**Bengaluru as an experiment.** The Act of **2024** divided a city of more than one crore people into **five corporations** and placed the **Greater Bengaluru Authority** above them. Supporters say that a smaller corporation is nearer to the citizen and that the authority can coordinate water, transport and planning. Critics answer that a body chaired by the chief minister places the city under the State more firmly than before. The group **Janaagraha** asked for a mayor-in-council with a full term, empowered ward committees and financial autonomy. Until elections are held, the experiment has a structure and no voters.",
+        "**Services as a chain.** A citizen does not see departments. She sees **water, waste, buses and air**. Every service is a chain, and it breaks at the weakest link. Waste is a good example. The **Solid Waste Management Rules** in force since **1 April 2026** demand separation at source into **four streams**: wet, dry, sanitary and special care waste. The household must sort, the worker must collect separately, the plant must be ready and somebody must buy the compost. A rule can order the first step. Only management can hold the four together.",
+        "**The people who do the work.** A city depends on engineers and data, and still more on sweepers, drivers and nurses. Many of them work on contract, without gloves, leave or a career. In **Delhi** about thirty per cent of the regular posts for sanitation workers were reported vacant in **July 2026**. Good management begins here. A **municipal cadre** with training and promotion, safe machines for sewers and wages paid on time change more than a control room with many screens. The screen shows the overflowing bin. It does not empty it.",
+        "**Instruments of a modern city.** Some are financial: a **property tax** based on area and a digital map, a share in the rise of land values, user charges with protection for the poor, and bonds for those with sound accounts. The Budget of **2026-27** offers **100 crore** rupees to a city that issues a single bond above 1,000 crore. Others are administrative: one plan for land and transport, one number for complaints, open data on each ward. Others are ecological: lakes as sponges, trees as cooling, heat plans for those who work outside. None is unknown. Their order and their continuity are missing, for a commissioner stays for months and a drain takes years.",
+        "**Citizens as partners.** Ward committees, social audits and participatory budgets can correct the view from the office. They need rules, for the loudest group is often the best housed. A meeting on a weekday morning hears pensioners and not maids. Courts are used when councils fail, and judges have ordered cities to remove waste and to hold elections. This has helped in emergencies. But a city cannot be managed by writ petition. The judge leaves after the hearing, and the garbage stays.",
+        "**A path of reform.** The parts are known since the report of the **Second Administrative Reforms Commission** and have been repeated by others. The mayor should have a full term and the executive power, with the commissioner as the chief officer under him. Agencies should be brought under the city. A region needs a metropolitan body in which the **elected** have the majority. State grants should follow a formula. Elections should be held on the day they are due. And the villages at the edge should be prepared for urban life before the concrete arrives.",
+        "**Assessment.** The dynamics of development, the interests of politics and the routine of administration meet in the city more closely than anywhere else. This makes it difficult to govern and worth the effort. Better plans, companies and screens can help. They cannot replace the simple relation of democracy, in which somebody has power for a time and must then ask for it again. **A city is well managed when its people know whom to thank and whom to dismiss.**"
+      ],
+      "src": "Greater Bengaluru Governance Act, 2024; Solid Waste Management Rules, 2026; World Bank, Financing India's Urban Infrastructure Needs, November 2022; Ministry of Housing and Urban Affairs on the Smart Cities Mission; Second Administrative Reforms Commission, Sixth Report, October 2007; reports on the Mumbai election of January 2026"
+    }
+  ],
+  "sections": [
+    {
+      "h": "Forms of municipal leadership",
+      "paras": [],
+      "table": {
+        "head": [
+          "Model",
+          "Who holds executive power",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Commissioner system",
+            "Officer sent by the State government",
+            "Most corporations, after the Bombay law of 1888"
+          ],
+          [
+            "Mayor-in-council",
+            "Mayor with a small cabinet from the council",
+            "Kolkata, under an Act of 1980"
+          ],
+          [
+            "Directly elected mayor",
+            "Mayor chosen by the voters, powers differ by State",
+            "Madhya Pradesh"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "The Seventy-fourth Amendment: promise and practice",
+      "paras": [],
+      "table": {
+        "head": [
+          "Promise",
+          "Practice"
+        ],
+        "rows": [
+          [
+            "Election every five years",
+            "Mumbai without council from 2022 to 2026, Bengaluru since 2020"
+          ],
+          [
+            "Eighteen functions in the Twelfth Schedule",
+            "On average four transferred with full autonomy"
+          ],
+          [
+            "Metropolitan Planning Committee",
+            "Missing or without function in most regions"
+          ],
+          [
+            "State Finance Commission",
+            "Late reports, weak follow-up"
+          ],
+          [
+            "Wards committees",
+            "Formed in a minority of cities"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Two uses of the term new localism",
+      "paras": [],
+      "table": {
+        "head": [
+          "Aspect",
+          "Corry and Stoker, 2002",
+          "Katz and Nowak, 2018"
+        ],
+        "rows": [
+          [
+            "Country",
+            "United Kingdom",
+            "United States"
+          ],
+          [
+            "Problem",
+            "Too many targets from the centre",
+            "A centre blocked by party conflict"
+          ],
+          [
+            "Answer",
+            "National aims, local freedom",
+            "Networks of public, private and civic leaders"
+          ],
+          [
+            "Risk",
+            "Duties without means",
+            "Strong cities run ahead of weak ones"
+          ]
+        ]
+      }
+    }
+  ],
+  "traps": [
+    "The Seventy-third Amendment came into force on 24 April 1993, the Seventy-fourth on 1 June 1993.",
+    "The Eleventh Schedule lists 29 subjects for panchayats, the Twelfth lists 18 functions for municipalities.",
+    "A census town meets the criteria of the Census but may still be governed by a panchayat. A statutory town has a municipal body.",
+    "Wards committees are meant for municipalities with three lakh people or more, Metropolitan Planning Committees for areas with ten lakh or more.",
+    "The Metropolitan Planning Committee is a constitutional body. A development authority is a creation of State law.",
+    "The Smart Cities Mission worked through companies and not through the municipal councils."
+  ],
+  "q": {
+    "text": "\"Indian cities are over-administered and under-governed.\" Discuss with reference to structure, finance and the Seventy-fourth Amendment.",
+    "marks": 20,
+    "frame": [
+      "Introduction: wealth of the city, poverty of the city government.",
+      "Structure: council, commissioner, mayor, agencies of the State.",
+      "Finance: 0.6 per cent of the national product, property tax, transfers, bonds.",
+      "Amendment: permanence and presence, but optional functions and delayed elections.",
+      "Wider debate: global pressure and new localism.",
+      "Way forward: responsible mayor, core functions, one metropolitan body.",
+      "Conclusion: government begins where responsibility has a name."
+    ]
+  },
+  "sources": [
+    {
+      "t": "Constitution of India, Legislative Department",
+      "u": "https://legislative.gov.in/constitution-of-india/"
+    },
+    {
+      "t": "Reserve Bank of India: Report on Municipal Finances, November 2024",
+      "u": "https://www.cityfinance.in/assets/images/homepage/spotlight/rbi-report-on-municipal-finances.pdf"
+    },
+    {
+      "t": "PRS: summary of the Sixteenth Finance Commission",
+      "u": "https://prsindia.org/files/policy/policy_committee_reports/16th_FC_Report_Summary.pdf"
+    },
+    {
+      "t": "Sivaramakrishnan: Revisiting the 74th Constitutional Amendment, 2013",
+      "u": "https://cprindia.org/wp-content/uploads/2022/01/Revisiting_the_74th_Constitutional_Amendment_for_Better_Metropolitan_Governance.pdf"
+    },
+    {
+      "t": "Ahluwalia: Urban governance in India",
+      "u": "https://www.researchgate.net/publication/319071460_Urban_governance_in_India"
+    },
+    {
+      "t": "National Institute of Urban Affairs: Impact of the 74th Amendment",
+      "u": "https://niua.in/sites/default/files/2025-07/2024_2_%20Impact%20of%20the%2074th.pdf"
+    },
+    {
+      "t": "Janaagraha: A Roadmap for India's City-Systems Reforms",
+      "u": "https://www.janaagraha.org/wp-content/uploads/2024/12/A-Roadmap-for-Indias-City-Systems-Reforms.pdf"
+    },
+    {
+      "t": "Deccan Herald: elections to the five corporations of Bengaluru",
+      "u": "https://www.deccanherald.com/india/bengaluru-civic-polls-sec-tells-sc-elections-to-five-corporations-can-be-completed-only-by-march-16-4258059"
+    },
+    {
+      "t": "Observer Research Foundation: directly elected mayors",
+      "u": "https://www.orfonline.org/research/strengthening-municipal-leadership-in-india-the-potential-of-directly-elected-mayors-with-executive-powers"
+    },
+    {
+      "t": "Supreme Court in Municipal Council, Ratlam, 1980",
+      "u": "https://www.escr-net.org/caselaw/2019/municipal-council-ratlam-v-shri-vardhichand-others-1980-air-1622-1981-scr-1-97/"
+    },
+    {
+      "t": "PIB: Solid Waste Management Rules, 2026",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246814"
+    },
+    {
+      "t": "Evans, Marsh and Stoker: Understanding Localism, 2013",
+      "u": "https://grld.cdu.edu.au/wp-content/uploads/2014/12/Evans-Marsh-Stoker-2013-Understanding-Localism.pdf"
+    },
+    {
+      "t": "Katz and Nowak: The New Localism, 2018",
+      "u": "https://muse.jhu.edu/book/56725"
+    },
+    {
+      "t": "Massey: A Global Sense of Place",
+      "u": "https://csun.edu/~rdavids/301fall08/301readings/massey_Global_Sense_of_Place.pdf"
+    }
+  ],
+  "updated": "2026-12-29",
+  "qa": [
+    {
+      "q": "Critically evaluate the working of the Seventy-fourth Amendment as a charter of urban self-government.",
+      "marks": 20,
+      "words": 400,
+      "paras": [
+        "The Seventy-fourth Amendment, in force since **1 June 1993**, ended the time in which a State could rule its cities through administrators for as long as it liked. As a charter of existence it has succeeded. As a charter of self-government it has remained a sketch.",
+        "Its compulsory part created elected councils with a term of **five years**, seats for **Scheduled Castes, Scheduled Tribes and women**, a **State Election Commission** and a **State Finance Commission**. Councils have become more open to groups that once cleaned the building and never sat in it. Regular grants of the Union Finance Commissions rest on this basis.",
+        "The optional part is another matter. **Article 243W** leaves the transfer of the eighteen functions to the States. The **Comptroller and Auditor General** found in **2024**, after audits in 18 States, that only **four** functions on average had been transferred with full autonomy. **K.C. Sivaramakrishnan (2013)** observed that the Amendment had not grasped the dynamics of large urban regions, which remained creatures of the State governments. **Isher Judge Ahluwalia** likewise held that the recognition of the third tier had not led to its empowerment. The Metropolitan Planning Committee, which should have answered the problem of scale, is missing in most regions.",
+        "Even the firm promises have bent. **Mumbai** had no elected council from **March 2022** to **January 2026**, and **Bengaluru** has had none since **September 2020**. Money completes the picture, for the revenue of the corporations studied by the **Reserve Bank** amounts to about **0.6 per cent** of the national product.",
+        "It would be unfair to blame the text alone. **Kerala** has given its towns functions, staff and funds under the same Constitution. The reason for the failure elsewhere is political. A city means land, budgets and publicity, and State leaders do not like to share them. Reform should therefore name a **core list** of functions by law, give the mayor a full term with executive power, place agencies for water and transport under the city and protect the date of the election.",
+        "**The Amendment proved that a constitution can order elections. It has also shown that power moves only when those who hold it are made to feel the cost of keeping it.**"
+      ],
+      "plus": [
+        {
+          "b": "Case",
+          "t": "Municipal Council, Ratlam (1980): lack of funds is no excuse for a neglected duty."
+        },
+        {
+          "b": "Data",
+          "t": "Sixteenth Finance Commission: about 3.56 lakh crore rupees for urban bodies, 2026 to 2031."
+        },
+        {
+          "b": "Commission",
+          "t": "National Commission on Urbanisation under Charles Correa, 1988."
+        },
+        {
+          "b": "Example",
+          "t": "Greater Bengaluru Governance Act, 2024: five corporations under one authority."
+        }
+      ]
+    },
+    {
+      "q": "Explain the concept of new localism and assess its usefulness for urban governance in India.",
+      "marks": 15,
+      "words": 250,
+      "paras": [
+        "New localism is the view that public problems are best solved near the place where they arise, within aims set by a wider community. **Dan Corry and Gerry Stoker (2002)** developed it in Britain against rule by detailed targets. It differs from older localism, since it accepts a role for the centre and looks beyond the council to other services and to citizens.",
+        "**Evans, Marsh and Stoker (2013)** distinguish managerial, representative and community localism. **Bruce Katz and Jeremy Nowak (2018)** gave the term an American meaning. Networks of public offices, firms, universities and foundations solve what a divided nation cannot, as in **Pittsburgh** or, through the use of public land, in **Copenhagen**.",
+        "India offers encouraging signs. **Indore** joined sweepers, schools and firms around clean streets, and **Kudumbashree** links women's groups with local bodies. The **Smart Cities Mission** shows the limit. Its companies completed most projects, yet they stood outside the elected councils.",
+        "The concept has weaknesses. Rich cities have more partners than poor ones, and a network cannot be voted out. In India there is a special difficulty. The municipality, which should invite the others, itself lacks functions, staff and money.",
+        "**New localism is useful for India as a second storey. The ground floor is an elected city government that has something to share.**"
+      ],
+      "plus": [
+        {
+          "b": "Framework",
+          "t": "NITI Aayog, April 2026: directly elected mayor with a term of five years for cities above ten lakh people."
+        },
+        {
+          "b": "Data",
+          "t": "Smart Cities Mission: 7,790 of 8,064 projects completed by March 2026."
+        },
+        {
+          "b": "Scholar",
+          "t": "Doreen Massey, 1991: a place is a meeting point and not a fortress."
+        }
+      ]
+    },
+    {
+      "q": "\"The global is present only in local forms.\" Comment with reference to Indian cities.",
+      "marks": 10,
+      "words": 150,
+      "paras": [
+        "The remark contains the core of **glocalisation**, the term which **Roland Robertson** used against the belief that the world is becoming uniform. Global forces need places in which they can work, and they change with the place.",
+        "Indian cities confirm it. **Saskia Sassen (1991)** showed that worldwide production concentrates control in a few cities, which also draw in low-paid service workers. The towers of **Gurugram** and the settlements of those who clean them belong together. Capital, rankings and climate risk arrive from outside, but they meet local land markets, castes and drains. **Ahmedabad** shows the opposite direction. Its heat action plan after **2010** became a model for others.",
+        "The local is not innocent, since it can be narrow and unjust. What counts is the power to negotiate. **A city with its own revenue and a responsible head can shape the global. A city without them can only host it.**"
+      ],
+      "plus": [
+        {
+          "b": "Policy",
+          "t": "City Economic Regions in the Budget of 2026-27."
+        },
+        {
+          "b": "Data",
+          "t": "World Bank, 2025: more than 2.4 trillion dollars needed by 2050."
+        }
+      ]
+    }
+  ]
+}

@@ -345,7 +345,7 @@
    "National emergency under Article 352",
    "President's rule and financial emergency: Articles 355 to 360"
   ],
-  "qa": 1
+  "qa": 2
  },
  {
   "id": "polity-special-provisions",
@@ -521,7 +521,7 @@
   "subject": "Polity",
   "title": "Appointment, transfer and accountability of judges",
   "summary": "Appointment, transfer, removal and accountability of judges, in full chapters.",
-  "qa": 1,
+  "qa": 2,
   "concepts": [
    "Appointment of judges: from executive choice to collegium",
    "Transfer, removal and accountability of judges"
@@ -3748,6 +3748,30 @@
    "Rural development programmes: foci and strategies",
    "Decentralisation and Panchayati Raj",
    "The 73rd Constitutional Amendment"
+  ],
+  "qa": 3
+ },
+ {
+  "id": "pa-urban-local-government",
+  "opt": "public-administration",
+  "topic": "pa2l67",
+  "topics": [
+   "pa2l67",
+   "pa2l68",
+   "pa2l69",
+   "pa2l70",
+   "pa2l71"
+  ],
+  "gs": "Paper II",
+  "subject": "Urban Local Government",
+  "title": "Urban local government: municipal governance, the 74th Amendment and the management of cities",
+  "summary": "How Indian cities are governed and paid for, what the Seventy-fourth Amendment promised and what came of it, how the world enters the street and the street answers, and why a city of ten million still has no clear master.",
+  "concepts": [
+   "Municipal governance: main features, structures, finance and problem areas",
+   "The 74th Constitutional Amendment",
+   "The global-local debate",
+   "New localism",
+   "Development dynamics, politics and administration: the management of cities"
   ],
   "qa": 3
  }

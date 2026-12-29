@@ -3774,5 +3774,33 @@
    "Development dynamics, politics and administration: the management of cities"
   ],
   "qa": 3
+ },
+ {
+  "id": "pa-law-order",
+  "opt": "public-administration",
+  "topic": "pa2l72",
+  "topics": [
+   "pa2l72",
+   "pa2l73",
+   "pa2l74",
+   "pa2l75",
+   "pa2l76",
+   "pa2l77",
+   "pa2l78"
+  ],
+  "gs": "Paper II",
+  "subject": "Law and Order Administration",
+  "title": "Law and order administration: police, investigation, internal security and police reform",
+  "summary": "How a police made for an empire serves a republic, what the National Police Commission found, who investigates and who keeps the peace, how crime entered politics, why citizens hesitate at the door of the police station, and which reforms have waited since 1977.",
+  "concepts": [
+   "The British legacy",
+   "The National Police Commission",
+   "Investigative agencies",
+   "Central and State agencies in law and order, insurgency and terrorism",
+   "Criminalisation of politics and administration",
+   "Police and public relations",
+   "Reforms in the police"
+  ],
+  "qa": 3
  }
 ]

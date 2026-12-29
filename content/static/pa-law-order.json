@@ -1,0 +1,442 @@
+{
+  "id": "pa-law-order",
+  "opt": "public-administration",
+  "topic": "pa2l72",
+  "topics": [
+    "pa2l72",
+    "pa2l73",
+    "pa2l74",
+    "pa2l75",
+    "pa2l76",
+    "pa2l77",
+    "pa2l78"
+  ],
+  "gs": "Paper II",
+  "subject": "Law and Order Administration",
+  "title": "Law and order administration: police, investigation, internal security and police reform",
+  "summary": "How a police made for an empire serves a republic, what the National Police Commission found, who investigates and who keeps the peace, how crime entered politics, why citizens hesitate at the door of the police station, and which reforms have waited since 1977.",
+  "intro": "Every other service of the State can be late. Safety cannot. The constable is the first face of government that a frightened person looks for, and often the last that a poor person wants to meet. This unit asks where this contradiction comes from. It follows the police from the law of 1861 to the directions of the Supreme Court, and it looks at the other agencies which share the burden of order in a large and unequal democracy.",
+  "concepts": [
+    {
+      "h": "The British legacy",
+      "q": "\"The British left India a police that was made to be obeyed and not to be trusted.\" Examine the colonial legacy in law and order administration.",
+      "paras": [
+        "**Before the British.** Older India had no police in our sense. The village was responsible for itself. The **headman** had to find the thief, and if he failed he was expected to make good the loss as far as his means allowed. The landholder had to seize those who broke the peace in his area. The Mughal order followed the same lines in the countryside. It was cheap and close to the people. It was also unequal, and the Second Administrative Reforms Commission notes that extortion and oppression flourished at every level of the officials in charge of peace.",
+        "**From landlord to magistrate.** The Company first relieved the **zamindars** of their police duty and gave it to the magistrates of the districts. The change was meant as a reform. In fact it cut the tie between order and the village without putting a sufficient service in its place. The new officers were few, poorly paid and far away. When **Sind** was annexed in the 1840s, **Charles Napier** tried another way. He created a separate and disciplined force on the model of the **Irish constabulary**, a police made for a country that had to be held down. Other provinces later copied the pattern.",
+        "**The law of 1861.** After the revolt of 1857 the government wished for a cheap and reliable instrument. The **Police Commission of 1860** advised the abolition of the military police as a separate body and the creation of one civil constabulary. An **Inspector General** was to manage the force of each province and a **District Superintendent** that of each district. Its draft was based on a law for Madras and became the **Police Act of 1861**. In many States its structure still stands, and even newer laws have often kept its spirit.",
+        "**Two masters.** The Act placed the police of the district under the general control and direction of the **District Magistrate**. **Section 3** gave the superintendence of the whole force to the provincial government. Thus two lines of command were created, and both led upwards. No line led to the public. The Act speaks of duties, ranks and punishment. It does not speak of rights of the citizen, of complaints or of a service. This was not forgotten by accident. A foreign government does not ask its subjects whether they are satisfied.",
+        "**A force and its enemies.** The historian **David Arnold** has studied the police of Madras between 1859 and 1947. In his view the police stood at the centre of colonial rule, and its methods reflected the character of the whole system. It watched the communities which officials considered **criminal** by birth, broke strikes and guarded property. Later it was used against the national movement. The nationalists condemned its brutality, and at the same time they prepared to take it over. This second half of the sentence explains much that came after 1947.",
+        "**What the British themselves found.** In 1902 a new **Indian Police Commission** examined the service. Its description of the police station is among the harshest pages of official prose. The plaintiff pays to have his complaint registered and pays again for quick action. The investigating officer becomes a burden to the entire village. People are called day after day, humiliated and threatened until they pay to be left alone. The Commission defined the task of the **constable** as mechanical work without discretion. The diagnosis was moral, and the structure that had produced the evil was mostly kept.",
+        "**What was useful.** Fairness requires a second list. The British left a uniform **hierarchy**, written records, the first information report, a system of beats, training schools and the idea that an offence concerns the State and not only the victim. The separation from the army was a principle worth keeping. An all-India service for the higher posts gave the force a common standard. Independent India continued it as the **Indian Police Service**, which appears by name in Article 312 of the Constitution. A new republic in the middle of partition, with riots and refugees, had no time to invent another instrument.",
+        "**What was not changed.** The Constitution placed **police** and **public order** in the State List. Law and order thus became a matter of elected governments. The Act, however, remained. The National Police Commission later described the result in one sentence of great simplicity. The arrangement between the police and the foreign power was allowed to continue, and only the foreign power was replaced by the **party in office**. The new masters had been elected. The habit of obeying whoever sits above was older than the election.",
+        "**The legacy in daily life.** One can still recognise it. About **87 per cent** of the personnel are constables, as the Commission of 2007 counted, and most of them can hope for a single promotion. They receive orders and seldom reasons. The language of the station is that of command. Officers have long used constables as **orderlies** in their homes. Success is measured by quiet streets and low figures, so that a crime which is not registered counts as a crime that did not happen. A person treated without dignity at work will rarely hand out dignity at the counter.",
+        "**Assessment.** It would be too simple to blame the British for everything. Seventy-five years are enough to change a law, and Britain itself built a very different police at home, unarmed and close to the parish. India inherited the model for a colony and not the model for citizens. The true legacy is therefore a **question**. To whom does the police belong? **The empire answered that it belongs to the government. The republic has to answer that it belongs to the law, and it has not yet written this answer into every police station.**"
+      ],
+      "src": "Second Administrative Reforms Commission, Fifth Report, Public Order, June 2007, chapters 3 and 5; Police Act, 1861; report of the Indian Police Commission of 1902, as quoted there; David Arnold, Police Power and Colonial Rule: Madras 1859 to 1947, 1986"
+    },
+    {
+      "h": "The National Police Commission",
+      "q": "\"The National Police Commission wrote the best book on the Indian police, and governments placed it on the highest shelf.\" Discuss its main findings and their fate.",
+      "paras": [
+        "**Why it was appointed.** During the Emergency of 1975 to 1977 the police had arrested opponents, censors and critics of the government on orders that few officers questioned. The new government of 1977 wished to know how this had been possible. It appointed a **National Police Commission**, the first at the national level since 1902. **Dharma Vira**, a former civil servant and Governor, was its chairman. Between 1979 and 1981 it submitted **eight reports**. State commissions in Uttar Pradesh, West Bengal, Bihar and Tamil Nadu had prepared the ground in the 1960s, and their findings sound like a rehearsal.",
+        "**The constable first.** The first report did not begin with the chiefs. It began with the **constabulary**, with pay, housing, the orderly system, careers and complaints. This order was a statement. A police is as good as the person who stands at the gate at night. In Tamil Nadu a commission had found constables who worked for more than fourteen hours on an average day. Such a person does not need a lecture on politeness. He needs sleep, a room for the family and a chance to rise. The **orderly system**, which turns a policeman into a servant, was criticised then and has not died yet.",
+        "**The sickness at the top.** The second report contains the heart of the work. The Commission described how normal contact between politicians and officers had degenerated into **intercession, intervention and interference** for purposes that had nothing to do with the public interest. The instrument was simple. Transfer and suspension could reach an officer within a day. The police came nearer to the party in power and went farther away from the ordinary citizen. One need not imagine a conspiracy. It is enough that an honest officer has a family and a suitcase.",
+        "**A buffer between power and force.** Against this it proposed a **State Security Commission** in every State. It was to lay down broad policy, evaluate the performance of the police, hear officers who had been given improper orders and review the working of the force. The power of the government over the police should be limited to seeing that it acts according to law. The chief of police should have a **fixed tenure**, so that he could say no on a Monday and still be in office on Tuesday. Nobody proposed a police without control. The proposal was control in daylight instead of control by telephone.",
+        "**The citizen under arrest.** The Commission also looked at the use of power against ordinary people. It found that about **60 per cent of all arrests** were unnecessary or not justified. The Supreme Court quoted this figure in **Joginder Kumar (1994)**, when it held that the power to arrest is one thing and the reason for using it another. The person arrested has the right that a friend or relative be told. A finding from a report thus became a rule of law, though it took thirteen years and the detention of a young lawyer.",
+        "**Investigation and trial.** The fourth report dealt with investigation, prosecution and courts. In its view the staff for investigation was constantly taken away for bandobast, because the police station had too few people for all its tasks. More personnel should end this. Later bodies went further. The **Law Commission** in 1996 and the **Padmanabhaiah Committee** in 2000 asked for a clear **separation** of investigation from law and order. A detective who spends the morning at a rally and the afternoon with a minister will not find the murderer in the evening.",
+        "**Weaker sections, women and riots.** The third report spoke of crimes against the **weaker sections**, of village police and of corruption. The fifth treated recruitment, training, **women police** and relations with the public, the sixth police leadership, students, communal riots and cities. The Commission saw that the police is judged above all in moments when society is divided. If a community believes that the force belongs to the others, a small quarrel becomes a riot. Fair recruitment and quick action against rumours are cheaper than curfew.",
+        "**A new law.** The eighth report dealt with **accountability** and offered the draft of a new Police Act, which should replace the law of 1861. It would have written the tasks of the police as a service, the security commission and the protection of tenure into one text. Few drafts have been praised so often. Since police is a State subject, the Union could only recommend, and the States could only be asked to give up a convenient instrument by their own decision.",
+        "**What became of it.** By the time the last report arrived, the government that had ordered the inquiry was gone. The successors showed little interest. In **1996** two retired chiefs of police, among them **Prakash Singh**, went to the Supreme Court. Committees under **Ribeiro**, **Padmanabhaiah** and **Soli Sorabjee** worked over the same questions between 1998 and 2006. In **September 2006** the Court finally turned central proposals into binding directions. The Commission had spoken to governments for twenty-five years. It was heard when it began to speak through judges.",
+        "**Assessment.** One may criticise that the Commission trusted institutions too much and saw power too little. A security commission whose members are chosen by the government can become another room in the same house. But its method remains a model. It listened to constables, counted arrests and named the disease without insulting the patient. **Its reports are old, and this is not their fault. A prescription does not become wrong because the patient has carried it in the pocket for more than forty years.**"
+      ],
+      "src": "Second Administrative Reforms Commission, Fifth Report, Public Order, June 2007, with extracts from the reports of the National Police Commission, 1977 to 1981; Supreme Court in Joginder Kumar, 1994, and Prakash Singh, 2006"
+    },
+    {
+      "h": "Investigative agencies",
+      "q": "\"India has many investigators and too little investigation.\" Critically examine the role of State and central investigating agencies.",
+      "paras": [
+        "**The place where it happens.** Nearly every crime in India is investigated by a **police station** of a State. The officer in charge registers the report, visits the scene, questions witnesses and sends the papers to the court. For difficult cases the States have a **crime branch** or a Criminal Investigation Department, and special units for economic offences, drugs or cybercrime. The national agencies which fill the headlines handle a tiny part. Whoever wishes to know the state of criminal justice should therefore look first at the table of the sub-inspector, on which sixty files are waiting.",
+        "**The weakness of the base.** The defects are known from every report. Investigation and **law and order** are done by the same people. Officers are transferred in the middle of a case. Forensic laboratories are few and slow. Confession has remained a temptation where science is missing. Prosecutors see the file late. The **Bharatiya Nagarik Suraksha Sanhita**, in force since July 2024, tries to change this. A report can be given at any station or electronically, and in offences punishable with seven years or more a **forensic expert** has to visit the scene. A law can order the visit. It cannot by itself supply the expert.",
+        "**The Central Bureau of Investigation.** It grew from the **Special Police Establishment** of 1941, which looked into bribery in war purchases, and received its present name in 1963. Its powers still rest on the **Delhi Special Police Establishment Act** of 1946. It deals with corruption in the central government, large economic offences and special crimes, often on the order of a court. For citizens it has become a symbol. When a village distrusts the local police it demands the CBI. The demand is a compliment to one agency and a verdict on another.",
+        "**Consent.** Under **Section 6** of the Act the Bureau may work in a State only with its consent. For decades a general consent was given as a matter of course. In recent years a number of States, most of them governed by parties in opposition in Delhi, have **withdrawn** it. They speak of misuse for political ends. The Union answers that corruption must not find shelter behind a boundary. Both arguments have some truth. The Supreme Court and the High Courts can order an investigation without consent. The better cure would be a **law of its own** for the Bureau, for which a committee of Parliament asked in 2023.",
+        "**The caged parrot.** In **Vineet Narain (1997)** the Supreme Court fixed a minimum term of two years for the director and gave the **Central Vigilance Commission** a supervisory role. Since 2013 a committee of the Prime Minister, the Leader of the Opposition and the Chief Justice or a nominee chooses the director. In **Alok Verma (2019)** the Court held that a director cannot be stripped of his powers without this committee. In 2013 a bench of the Court had compared the Bureau with a **caged parrot** that speaks with the voice of its master. The cage has been widened since. It has not been removed.",
+        "**The National Investigation Agency.** The attack on **Mumbai** in November 2008 showed that terrorism crosses every boundary on which police work depends. Within weeks Parliament passed the **National Investigation Agency Act**. The agency can take over listed offences without the consent of the State. An amendment of **2019** extended its reach to human trafficking, cyberterrorism, counterfeit currency and offences abroad. In November 2026 it reported convictions in **27 of 29** cases decided in the year. The figure is the agency's own. It is impressive, and it also reflects that such an agency can choose its cases.",
+        "**Money, drugs and companies.** The **Enforcement Directorate** follows the proceeds of crime under the law on money laundering. The **Narcotics Control Bureau** coordinates the fight against drugs, the **Directorate of Revenue Intelligence** that against smuggling, and the **Serious Fraud Investigation Office** examines companies. Specialists are needed, since a balance sheet can hide more than a cellar. The powers of the Directorate have grown with its importance. Critics point to long detention before trial and to the large number of politicians of the opposition among those searched. An agency that is feared by one side only will be believed by one side only.",
+        "**A federal question.** Should some crimes belong to the Union from the start? The **Padmanabhaiah Committee** saw a case for a few **federal offences** with international links or a relation to national security. It warned at the same time against too much. If every important case goes to a central agency, the State police keeps the unimportant ones and loses its reputation and its best people. This warning has come true in part. Transfer to Delhi has become the standard answer to a scandal, and each transfer weakens the place where the next hundred crimes will be reported.",
+        "**What independence needs.** The Second Administrative Reforms Commission proposed in 2007 a separate **Crime Investigation Agency** in each State under a **Board of Investigation**, with autonomy in its cases. Four elements belong together. Selection by a balanced committee, a secure term, freedom from instructions in single cases, and a prosecutor who is not the servant of the police. To these must be added **accountability**. Parliament should receive yearly figures on cases opened, closed, lost and won. Independence without a report is only another form of darkness.",
+        "**Assessment.** The remedy has often been to found an agency. It is quicker than to train ten thousand sub-inspectors, and it can be announced on the same evening. Some of these agencies do excellent work. But justice is not delivered by exceptions. **A victim in a small town will never meet the national agency. For this person the quality of the whole system is decided by one officer, one notebook and the question whether both are free to follow the facts.**"
+      ],
+      "src": "Delhi Special Police Establishment Act, 1946; National Investigation Agency Act, 2008; Supreme Court in Vineet Narain, 1997, and Alok Verma, 2019; Bharatiya Nagarik Suraksha Sanhita, 2023, sections 173 and 176; Second Administrative Reforms Commission, Fifth Report, 2007; reports on the work of the National Investigation Agency, November 2026"
+    },
+    {
+      "h": "Central and State agencies in law and order, insurgency and terrorism",
+      "q": "\"Central forces can hold the ground. Only the State can win it.\" Discuss the role of central and State agencies in countering insurgency and terrorism.",
+      "paras": [
+        "**Who is responsible?** The Constitution gives **public order** and **police** to the States. The Union has two footholds. The **Forty-second Amendment** added to the Union List the deployment of armed forces of the Union in aid of the civil power in a State. And **Article 355** makes it the duty of the Union to protect every State against external aggression and internal disturbance. The rule in practice is simple. The State asks, the Union sends, and the forces work together with the local police. Where the two governments are of different colours, the simple rule becomes a long correspondence.",
+        "**The first line.** Disorder begins in a street and is met first by the **civil police** of the State. The **State Armed Police** stands behind it as a reserve. The executive magistrate can forbid assemblies, the Superintendent leads on the ground, and the Collector coordinates hospitals, schools and leaders of the communities. Most conflicts end at this level without a line in the newspaper. They end well when somebody knows the shopkeeper on both sides of the road. A battalion that arrives by train at midnight knows a map.",
+        "**The central forces.** The **Central Armed Police Forces** and the Assam Rifles had a sanctioned strength of about **10.73 lakh** in July 2026, and more than sixty thousand posts were vacant. The **Central Reserve Police Force** is the largest and the general reserve for riots, elections and insurgency. The **Border Security Force**, the **Indo-Tibetan Border Police**, the **Sashastra Seema Bal** and the **Assam Rifles** guard frontiers. The **Central Industrial Security Force** protects airports and plants. The **National Security Guard** is kept for hostages and bombs. The word paramilitary is commonly used for all of them, though the ministry prefers the name police.",
+        "**Their own problems.** Frequent calls from the States leave little time for training or family. Leadership is a sore point. In **May 2025** the Supreme Court asked for fewer deputations of officers of the Indian Police Service to the higher posts of these forces. An **Act of 2026** then fixed a large share of such posts for them. The government sees a bridge to the States. Many officers who have served in the jungle since their youth see a closed door. A force that is sent everywhere should at least know that it can reach its own top.",
+        "**Left-wing extremism.** For four decades the Maoist movement held forests in the centre of the country. It has collapsed. On **30 March 2026** the Home Minister told the Lok Sabha that India had become free of Naxalism, and later in the year the ministry reported no affected district. About **38 districts** remain under special care. The success came from several sources. Local units such as the **Greyhounds** of Andhra Pradesh knew terrain and language. Central forces built camps deep in the forest. Roads, telephones, banks and a policy of surrender did the rest.",
+        "**The limits of force.** The same history contains warnings. In **Nandini Sundar (2011)** the Supreme Court ended the arming of untrained tribal youths as special police officers in Chhattisgarh. An expert group of the Planning Commission had shown in **2008** how lost land, displacement and contempt had fed the revolt. When the last commander has surrendered, the forest guard, the mine and the missing teacher are still there. The security agencies have opened a space. The **civil administration** has to enter it before others do, and it should come with land titles and not only with contractors.",
+        "**The North-East.** Here insurgency grew from identity, distance and fear of being outnumbered. The **Mizo Accord** of 1986 turned rebels into ministers and remains the best example. The **Armed Forces (Special Powers) Act** of 1958 gives soldiers wide powers in disturbed areas. It has been withdrawn from most of the region, but in **September 2026** it was extended by six months for most of Manipur and parts of Nagaland and Arunachal Pradesh. A committee under Justice **Jeevan Reddy** had advised its repeal in 2005. In **2016** the Supreme Court held, on alleged false encounters in Manipur, that excessive force is not permitted even there.",
+        "**Terrorism.** It attacks no territory but the confidence of people. The answer consists of **intelligence**, protection, reaction and trial. The **Multi Agency Centre** under the Intelligence Bureau joins the reports of central and State agencies, and **NATGRID** connects databases. States have special squads. In **February 2026** the Home Ministry published **PRAHAAR**, the first national counter-terrorism policy. It names the local police as first responder and speaks of prevention, coordination, human rights and the rule of law. The attack at **Pahalgam** in April 2025 showed again that a single failure weighs more than a hundred successes that nobody hears of.",
+        "**Law and its price.** The **Unlawful Activities (Prevention) Act** allows long detention and makes bail difficult. The earlier laws of 1985 and 2002 disappeared because of misuse. A hard law is defended with the hardness of the danger. It must be measured by a different figure as well, by how many of the accused were found guilty, and after how many years the others went home. An innocent person released after ten years is a defeat that no statistic of arrests can balance. It is also a gift to the recruiter on the other side.",
+        "**Assessment.** The pattern is the same in the forest, in the hills and in the city. **Coordination** fails more often than courage. The Union has numbers, technology and money. The State has knowledge, language and permanence. A sound division gives the lead to the local police, support to the central forces and the last word to the civil government. **Insurgency ends when the villager finds it safer and more useful to speak to the State than to the gun. No force can order this moment. Good administration can prepare it.**"
+      ],
+      "src": "Constitution of India, Seventh Schedule and Article 355; reply of the Ministry of Home Affairs in the Rajya Sabha, July 2026; Central Armed Police Forces (General Administration) Act, 2026; National Counter-Terrorism Policy and Strategy, 23 February 2026; Supreme Court in Nandini Sundar, 2011, and on the killings in Manipur, 2016; notifications on disturbed areas, September 2026"
+    },
+    {
+      "h": "Criminalisation of politics and administration",
+      "q": "\"The criminal once worked for the politician, then with him, and at last in his place.\" Discuss the criminalisation of politics and administration.",
+      "paras": [
+        "**Two meanings.** The phrase covers two things that belong together. **Criminalisation of politics** means that persons accused of crimes finance parties, win seats and become ministers. **Criminalisation of administration** means that officials cooperate with them, by not seeing, not registering or not signing, and are paid with money or with a good posting. The one needs the other. A candidate with a pistol can frighten a village for a day. To rule it for years he needs the police station, the tender and the land record.",
+        "**How it grew.** In the first decades strong men gathered votes for parties at election time. In return they were protected. From the 1970s many of them drew a logical conclusion. Why carry another person into the assembly, when one can go there oneself? Expensive elections helped, since parties looked for candidates who brought their own **money**. The licence for liquor, sand or transport supplied the money, and the office supplied the licence. The circle was closed. Courts that needed fifteen years for a judgment supplied the time.",
+        "**The Vohra report.** After the bomb blasts of Bombay in March 1993 the government asked Home Secretary **N.N. Vohra** to examine the links. His report of **October 1993** is short and frank. It speaks of a **nexus** between criminal gangs, police, bureaucracy and politicians in various parts of the country. The network of the mafia, it says, was virtually running a **parallel government**. The Committee asked for a central point where all agencies would bring their information. Only a small part of the material was made public. A report on secrecy thus became a secret itself.",
+        "**The figures of today.** In the Lok Sabha elected in 2024 **251 of 543 members** had declared criminal cases, about 46 per cent, and **170** had declared serious ones. The amicus of the Supreme Court gave the same total in August 2026 and added 75 members of the Rajya Sabha. More than four thousand cases against present and former legislators are pending, and the number has hardly fallen since 2018. Two cautions are needed. A case is not a conviction, and some cases arise from protests or from the malice of opponents. But not all of them do.",
+        "**Why do people vote for them?** The political scientist **Milan Vaishnav** gave an uncomfortable answer in **2017**. Voters are not always deceived. Where the State is weak and society is divided, a feared candidate can appear as a **protector** who gets things done for his own group. Parties choose such candidates because they bring money and win. The Association for Democratic Reforms found that in 2024 candidates with cases won in 15.3 per cent of the attempts and the others in 4.4. Crime is thus not a foreign body in the market for votes. It meets a demand that the State has left open.",
+        "**The effect on administration.** The officer notices first who cannot be arrested. Then he learns which file should be lost. Transfers reward the **pliable** and isolate the upright. Investigation becomes a weapon, sharp against rivals and blunt against friends. Withdrawal of cases against party members is explained as public interest. The greatest loss is invisible. Young officials who came with ideals learn to be careful, and careful people rarely stop a powerful one. The citizen draws the conclusion that the shortest way to an office leads through a strong man, and strengthens him further.",
+        "**The law.** Section 8 of the **Representation of the People Act** bars persons sentenced for certain offences during the sentence and for six years after release. In **Lily Thomas (2013)** the Supreme Court ended the privilege by which sitting members could keep the seat while they appealed. In **Public Interest Foundation (2018)** it refused to bar those who are only charged, since this is a task for Parliament, but ordered publication of their cases. In **Rambabu Singh Thakur (2020)** it required parties to explain within a short time why they had chosen such a candidate and not a clean one. The usual explanation is popularity.",
+        "**Speed and equality.** Special courts for legislators have existed since 2018, and in **2023** the Supreme Court asked the High Courts to supervise the cases. In 2025 they decided **1,454** cases, while 1,234 new ones came in. The amicus has proposed that these courts hear nothing else until the list is finished and that trials end within a year after the charge. A quick trial is the fairest remedy. It frees the person falsely accused as well as the voter. The proposal of a **lifelong ban** after conviction is still before the Court, and the Union has called it too harsh.",
+        "**What administration can do.** Several steps need no amendment. The **State Security Commission** and a secure tenure protect officers who act. **Witnesses** need real protection, since most big cases collapse in the corridor and not in the courtroom. Tenders, land records and mining permits on public platforms dry up the income. Civil services boards can make transfers visible. The financing of elections must become transparent, because whoever pays in the dark will be repaid in the dark. And a party could, simply, decide not to nominate a person with a serious charge framed by a court.",
+        "**Assessment.** Criminals enter politics through a gap between what the State promises and what it delivers. Bans can guard the door. They do not fill the gap. The work of an honest police station and a quick court does more against the strong man than a moral appeal at election time. **When an ordinary person can get a ration card, a hearing and protection without knowing anybody, the protector loses his profession.**"
+      ],
+      "src": "Vohra Committee report, October 1993; amicus report to the Supreme Court on cases against legislators, August 2026; Association for Democratic Reforms, analysis of the Lok Sabha of 2024; Milan Vaishnav, When Crime Pays, 2017; Supreme Court in Lily Thomas, 2013, Public Interest Foundation, 2018, and Rambabu Singh Thakur, 2020"
+    },
+    {
+      "h": "Police and public relations",
+      "q": "\"The police cannot protect a public that is afraid of it.\" Discuss police-public relations in India and the ways to improve them.",
+      "paras": [
+        "**A daily paradox.** People demand more police on the road and hope not to meet one. Surveys by **Lokniti and Common Cause** show both feelings side by side. In the study of **2018** many citizens spoke well of the police, and about two in five admitted to being afraid of it. Fear was higher among **poorer and lower-placed groups** than among the upper castes. This matters more than any image campaign. The police works mainly with information. Those who are most often victims are those who are least ready to speak.",
+        "**Where the distance begins.** It begins at the counter. A complaint is not written down, or it is reduced, or the visitor is asked who sent him. The reason is not always ill will. **Crime statistics** punish the honest station, since registered crime looks like failure. The Uttar Pradesh Police Commission had noticed this already in **1960**. The visitor sees a building with sandbags, a desk without a chair on his side and a person who has been on duty since the previous day. Each looks at the other as an additional problem.",
+        "**Force and its shadow.** The gravest injury is **custodial violence**. The survey of **2025** questioned 8,276 police personnel. About a quarter agreed strongly, and nearly half agreed somewhat, that the police should be allowed to use force without fear of punishment. According to the same report no officer had been convicted for the 1,107 deaths in police custody recorded between 2011 and 2022. In **D.K. Basu** the Supreme Court laid down rules for arrest, and in **Paramvir Singh Saini (2020)** it ordered cameras in every station. The India Justice Report still found stations without a single one.",
+        "**The other side of the counter.** A fair account must also look from inside. The country had about **155 police personnel** for one lakh people in the figures used by the India Justice Report, against 197 sanctioned. Shifts are long, holidays are cancelled and festivals are spent on the pavement. The constable is shouted at by officers, politicians and crowds. He is expected to be a lawyer, a psychologist and a wall. The Commission of 2007 wrote that such conditions tend to brutalise. Respect cannot be demanded from people who never receive it.",
+        "**Community policing.** The idea is old and simple. The Commission describes a **policeman as a citizen in uniform** and the citizen as a policeman without uniform. **David Bayley** named four elements: prevention together with the community, patrols that allow ordinary conversation, services that have nothing to do with crime, and channels through which people can say what they think of the police. It is a philosophy and not a scheme. The warning of the Commission deserves to be hung on the wall. Community policing must not become an exercise in public relations.",
+        "**Experiments.** India has many. **Friends of Police** began in Tamil Nadu and **Maithri** in Andhra Pradesh. In **Bhiwandi**, a town with a history of riots, **mohalla committees** brought Hindus and Muslims to the same table with the police. In Kerala the **Janamaithri** project sends beat officers to houses for a talk and not for a search. The **Student Police Cadet** programme began there in **August 2010** and reached a thousand schools. Studies commissioned in Kerala found better contact, and also too few officers, little presence of women police and weak interest from above.",
+        "**Why good projects die.** Most of them depend on **one officer**. When he is transferred the committee meets once more and then no longer. Committees attract those who wish to be seen with the police, contractors, party workers and informers, while the woman with a complaint stays at home. Members have no budget and no right to an answer. And the same station that drinks tea with the committee in the morning may beat a suspect at night. Trust is indivisible. One such night destroys a year of tea.",
+        "**Women and the station.** Women made up about **12 per cent** of the police at the beginning of 2023, and far fewer among officers. Many stations have a **women's help desk**, but almost three in ten had none according to the India Justice Report. The desk helps if the woman behind it can register a case and is not only there to calm. Recruiting from all communities has the same logic. People speak more easily to a face that resembles their own. Representation is not a favour to the recruit. It is equipment for the service.",
+        "**Technology as a door.** A complaint can be filed online, a report can be given at any station, and a single number brings help. Social media allow a police to correct a **rumour** in minutes. This widens the door for those who have a telephone and some education. It can also become a new wall, when the answer is a number and nobody calls back. Cameras protect the prisoner and the honest officer alike, provided that they work and that the pictures are kept. A camera which fails on the one important night is a witness of another kind.",
+        "**Assessment.** Good relations are the result of good policing and cannot replace it. The order of steps is therefore important. First register every complaint, then stop violence in custody, then come on time, and then invite people for a talk. **The best public relations officer of the police is a victim who was listened to. The second best is a suspect who was treated according to law and goes home with nothing to tell.**"
+      ],
+      "src": "Second Administrative Reforms Commission, Fifth Report, 2007, on community policing; David H. Bayley, as quoted there; Status of Policing in India Reports, 2018 and 2025, Common Cause and Lokniti; India Justice Report, 2025; Supreme Court in Paramvir Singh Saini, 2020; Kerala Police, studies of the Janamaithri project"
+    },
+    {
+      "h": "Reforms in the police",
+      "q": "\"Police reform in India does not suffer from a lack of ideas. It suffers from the fact that those who must act would lose by it.\" Critically examine.",
+      "paras": [
+        "**The seven directions.** On **22 September 2006** the Supreme Court decided the petition of **Prakash Singh** and others. It gave seven directions which should apply until governments made proper laws. They were a **State Security Commission**, a transparent choice of the police chief from a panel, at least two years of tenure for officers in operational posts, separation of **investigation** from law and order, a **Police Establishment Board** for transfers, **Police Complaints Authorities** in States and districts, and a National Security Commission for the central forces. Nothing in this list was new. New was that it came from a court.",
+        "**Obedience and avoidance.** The States answered in three ways. Some issued orders that followed the text. Several passed **new Police Acts**, which mention every institution and leave the decisive votes with the government. Others explained their special situation. Complaints authorities exist on paper in most places and work in few. Security commissions meet rarely, and their advice is not binding. The judgment has been before the Court again and again for twenty years. It resembles a tenant who has won the case and still waits for the key.",
+        "**The latest chapter.** The choice of the **Director General** has become the test. Governments liked to appoint an **acting** chief, who can be sent away at any time and knows it. In **February 2026** the Supreme Court again ordered the States to end this practice. On **1 December 2026** it decided a case from Odisha. A State may choose from the panel prepared by the Union Public Service Commission, it held, but it may not shape the field from which the panel is drawn. An integrity certificate may be refused only for strong reasons. The Court is also having State laws examined for their agreement with the judgment of 2006.",
+        "**Reform of the structure.** The Second Administrative Reforms Commission offered the most complete design in **2007**. A **Crime Investigation Agency** should handle serious crime under an autonomous board. The **law and order** police should remain under the elected government, with a Performance and Accountability Commission as a guard against misuse. **Local police** functions such as traffic and minor offences could go step by step to the cities. The thought behind it is valuable. Different tasks need a different distance from politics. The detective needs much, the officer who plans for a festival needs less.",
+        "**Reform of the person.** The same Commission wished to replace the constable by graduates recruited as **assistant sub-inspectors**, except in the armed branch, and to abolish the **orderly** system at once. Vacancies must be filled every year and not before elections. Training should be more than drill. It has to teach law, first aid, languages, the handling of a crowd without a rifle and the conversation with a child who has been hurt. An eight-hour shift would be the most humane reform and perhaps the most effective. Tired people make bad decisions, and some of them carry a gun.",
+        "**Reform of the method.** The new criminal procedure demands **forensic** evidence, video recording of searches and time limits. This can free the police from the confession and the stick. It needs laboratories, vehicles, storage and thousands of experts. Computers connect stations throughout the country. Drones, cameras and face recognition are bought more quickly than rules for them are written. A police that sees everything must itself be seen. The use of such means requires a **legal basis**, a purpose and a record of who looked at what.",
+        "**Accountability.** Independence alone is not the aim. A force that answers to nobody would be worse than one that answers to a minister. The report of Northern Ireland's **Patten Commission**, which the Second Commission quotes, says that the police is accountable to the law and also to the community, in structure and in style. India needs **complaints authorities** with their own investigators and members who are not retired policemen only, inquiries into every death in custody, and a yearly report which the assembly really debates. Freedom from the telephone and the duty to explain belong in the same law.",
+        "**The federal key.** Police belongs to the States, and here lies the difficulty. The Union can offer **money, models and training**. It has done so with programmes of modernisation and could tie part of the funds to working institutions. It should also set an example in **Delhi** and other Union Territories, where it can act itself. Comparison helps. When States are ranked by filled posts, women officers and time of response, a chief minister may discover an interest. Shame is a modest instrument of federalism, but a cheap one.",
+        "**Who wants reform?** Politicians of the government lose control, and those of the opposition hope to have it soon. Some officers enjoy the closeness to power. The public protests after a scandal and forgets. So the coalition for reform consists of judges, retired officers, a few organisations and the victims. It grows when the subject is translated. **Tenure** and **commission** move nobody. A daughter whose complaint was refused moves everybody. The link between the two has to be shown again and again, for the refusal at the counter begins with the telephone call to the station.",
+        "**Assessment.** The republic has changed its schools, its markets and its villages by law. It has left the police closer to 1861 than any other service. The plans are ready, the judgment has been spoken, and a few States show that single parts work. What remains is a decision to give up a power that is useful to every government and harmful to the State. **A police free to obey the law is the only one that can teach others to do so. Reform will have succeeded on the day when a citizen without connections enters a station and is asked to take a seat.**"
+      ],
+      "src": "Supreme Court in Prakash Singh, 22 September 2006 and 1 December 2026; Common Cause Journal, January to March 2026; Second Administrative Reforms Commission, Fifth Report, 2007; India Justice Report, 2025; Bharatiya Nagarik Suraksha Sanhita, 2023"
+    }
+  ],
+  "sections": [
+    {
+      "h": "Milestones of the police in India",
+      "paras": [],
+      "table": {
+        "head": [
+          "Year",
+          "Event",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "1861",
+            "Police Act",
+            "One civil force under provincial government and District Magistrate"
+          ],
+          [
+            "1902",
+            "Indian Police Commission",
+            "Open description of corruption at the station"
+          ],
+          [
+            "1977 to 1981",
+            "National Police Commission",
+            "Eight reports, State Security Commission, draft Act"
+          ],
+          [
+            "2006",
+            "Judgment in Prakash Singh",
+            "Seven binding directions"
+          ],
+          [
+            "2007",
+            "Second Administrative Reforms Commission, Fifth Report",
+            "Separate agency for investigation, end of the orderly system"
+          ],
+          [
+            "2024",
+            "New criminal procedure in force",
+            "Forensic visits, electronic reports, time limits"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Agencies and their legal basis",
+      "paras": [],
+      "table": {
+        "head": [
+          "Agency",
+          "Main task",
+          "Basis"
+        ],
+        "rows": [
+          [
+            "State police",
+            "Order and nearly all investigation",
+            "State List, State laws or the Act of 1861"
+          ],
+          [
+            "Central Bureau of Investigation",
+            "Corruption, serious and referred cases",
+            "Act of 1946, consent of the State"
+          ],
+          [
+            "National Investigation Agency",
+            "Terrorism and listed offences",
+            "Act of 2008, no consent needed"
+          ],
+          [
+            "Enforcement Directorate",
+            "Money laundering, foreign exchange",
+            "Prevention of Money Laundering Act, 2002"
+          ],
+          [
+            "Intelligence Bureau",
+            "Internal intelligence",
+            "Executive order, no statute"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "The seven directions of 2006",
+      "paras": [],
+      "table": {
+        "head": [
+          "Direction",
+          "Purpose",
+          "Usual weakness"
+        ],
+        "rows": [
+          [
+            "State Security Commission",
+            "Buffer between politics and police",
+            "Advice without force, government majority"
+          ],
+          [
+            "Selection of the police chief",
+            "Merit and a secure term",
+            "Acting chiefs"
+          ],
+          [
+            "Tenure of two years in the field",
+            "Courage to decide",
+            "Transfers for administrative reasons"
+          ],
+          [
+            "Separation of investigation",
+            "Professional detection",
+            "Done in a few cities only"
+          ],
+          [
+            "Police Establishment Board",
+            "Fair transfers",
+            "Board repeats the wish of the government"
+          ],
+          [
+            "Complaints authorities",
+            "Remedy for citizens",
+            "No investigators of their own"
+          ],
+          [
+            "National Security Commission",
+            "Standards for the central forces",
+            "Little practical effect"
+          ]
+        ]
+      }
+    }
+  ],
+  "traps": [
+    "Police and public order are in the State List. The Central Bureau of Investigation needs the consent of the State, the National Investigation Agency does not.",
+    "The National Police Commission worked from 1977 to 1981 and submitted eight reports. The Indian Police Commission of 1902 is another body.",
+    "The National Police Commission explained the neglect of investigation mainly by lack of staff. The clear demand for separation came from the Law Commission in 1996 and later committees.",
+    "Lily Thomas (2013) concerns convicted members. Public Interest Foundation (2018) concerns candidates who are only charged.",
+    "The Central Bureau of Investigation rests on the Act of 1946. It has no law of its own.",
+    "The deployment of forces of the Union in aid of the civil power entered the Union List by the Forty-second Amendment."
+  ],
+  "q": {
+    "text": "\"The Indian police has changed its masters more often than its methods.\" Discuss with reference to the colonial legacy, the National Police Commission and later reforms.",
+    "marks": 20,
+    "frame": [
+      "Introduction: from the law of 1861 to the republic.",
+      "Legacy: control from above, no line to the public.",
+      "Diagnosis: eight reports, interference, arrests, tenure.",
+      "Related problems: agencies, criminalisation, distrust.",
+      "Reform: Prakash Singh, avoidance by States, decision of December 2026.",
+      "Way forward: separate investigation, accountable independence, better work for constables.",
+      "Conclusion: a police that belongs to the law."
+    ]
+  },
+  "sources": [
+    {
+      "t": "Second Administrative Reforms Commission, Fifth Report: Public Order, 2007",
+      "u": "https://delhihighcourt.nic.in/files/reports/public_order5.pdf"
+    },
+    {
+      "t": "Constitution of India, Legislative Department",
+      "u": "https://legislative.gov.in/constitution-of-india/"
+    },
+    {
+      "t": "SCC Online: Supreme Court on the selection of police chiefs, December 2026",
+      "u": "https://www.scconline.com/blog/post/2026/12/02/supreme-court-dgp-appointments-process-prakash-singh-upsc-guidelines-odisha/"
+    },
+    {
+      "t": "Common Cause Journal: 20 years of the Prakash Singh verdict",
+      "u": "https://commoncause.in/pdf/CC-Journal-Vol-XLV-No.1-Jan-Mar-2026.pdf"
+    },
+    {
+      "t": "Vohra Committee report, 1993",
+      "u": "https://www.adrindia.org/sites/default/files/VOHRA%20COMMITTEE%20REPORT_0.pdf"
+    },
+    {
+      "t": "India Today NE: cases against legislators, report to the Supreme Court, August 2026",
+      "u": "https://www.indiatodayne.in/national/story/251-lok-sabha-mps-75-rajya-sabha-members-face-criminal-cases-supreme-court-report-1439129-2026-08-17"
+    },
+    {
+      "t": "Association for Democratic Reforms: Lok Sabha of 2024",
+      "u": "https://adrindia.org/content/lok-sabha-elections-2024-46-ofnewlyelectedmpsfacecriminalcase-report"
+    },
+    {
+      "t": "Carnegie Endowment: Milan Vaishnav on crime and politics",
+      "u": "https://carnegieendowment.org/posts/2017/05/indias-democratic-marketplace-for-criminality"
+    },
+    {
+      "t": "Status of Policing in India Report 2025, summary",
+      "u": "https://www.commoncause.in/wotadmin/upload/Executive_Summary_SPIR_2025.pdf"
+    },
+    {
+      "t": "Tata Trusts: India Justice Report 2025",
+      "u": "https://www.tatatrusts.org/india-justice-report-2025"
+    },
+    {
+      "t": "ANI: strength of the central forces, July 2026",
+      "u": "https://aninews.in/news/national/general-news/over-61700-vacancies-in-capfs-assam-rifles-against-sanctioned-strength-of-1073-lakh-mha-tells-rajya-sabha20260729164701/"
+    },
+    {
+      "t": "Ministry of Home Affairs: PRAHAAR, 23 February 2026",
+      "u": "https://www.mha.gov.in/sites/default/files/PRAHAAREnglish_23022026.pdf"
+    },
+    {
+      "t": "The Statesman: extension of the Armed Forces (Special Powers) Act",
+      "u": "https://www.thestatesman.com/india/mha-extends-afspa-in-disturbed-areas-of-manipur-nagaland-arunachal-pradesh-by-six-months-1503643155.html"
+    },
+    {
+      "t": "The News Mill: National Investigation Agency in 2026",
+      "u": "https://thenewsmill.com/2026/11/nia-achieves-93-conviction-rate-with-123-convicted-in-27-terror-cases-in-2026/"
+    },
+    {
+      "t": "PIB: women in the police",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2042133"
+    },
+    {
+      "t": "Kerala Police: study of the Janamaithri project",
+      "u": "https://keralapolice.gov.in/storage/pages/custom/table/table-K8BrTU0LVfJt7sR9VVIRmORI3.pdf"
+    },
+    {
+      "t": "Journal of Asian Studies: review of David Arnold, Police Power and Colonial Rule",
+      "u": "https://www.cambridge.org/core/journals/journal-of-asian-studies/article/police-power-and-colonial-rule-madras-18591947-by-david-arnold-delhi-oxford-university-press-1986-xii-277-pp-2250/2C1E53662E2E83AB25F800033F5C2ED5"
+    }
+  ],
+  "updated": "2026-12-29",
+  "qa": [
+    {
+      "q": "Critically examine why police reforms in India have remained incomplete in spite of commissions and judicial directions.",
+      "marks": 20,
+      "words": 400,
+      "paras": [
+        "The need for reform has been certified more often than that of any other service. The **National Police Commission (1977 to 1981)** described the disease, committees repeated the diagnosis, and in **Prakash Singh (2006)** the Supreme Court prescribed the medicine. The patient has signed the prescription and not taken it.",
+        "The first reason lies in **history**. The Police Act of 1861 gave superintendence to the government and created no duty towards the public. After 1947, as the Commission observed, the foreign power was replaced by the party in office and the arrangement continued. **David Arnold (1986)** has shown how central the police had been to colonial rule. Such an instrument is easier to inherit than to redesign.",
+        "The second reason is **interest**. Control over transfers and investigations is among the most useful powers of a government. The opposition criticises it and expects to use it. The nexus described by the **Vohra Committee (1993)** adds a darker motive. In this light the behaviour of the States is rational. They created Security Commissions with advisory powers, boards that confirm decisions and complaints authorities without investigators. In **December 2026** the Court still had to explain that a State may not shape the field from which its police chief is chosen.",
+        "The third reason is **federal**. Police is a State subject. The Union can recommend and pay, and it has not always set an example in its own territories. The fourth is the narrowness of the debate. It speaks of chiefs and commissions and too little of the **constable**, who forms about 87 per cent of the force and works with long hours and one promotion. The Second Administrative Reforms Commission therefore joined structural change, a separate **Crime Investigation Agency**, with better recruitment and the end of the orderly system.",
+        "One should not overlook progress. Investigation has been separated in some cities, tenure is now argued in court, and the new criminal procedure demands forensic evidence. Critics of judicial reform have a point, too. A court can create a board and cannot create the will to respect it. Independence without **accountability** would moreover replace one danger by another.",
+        "A way forward would combine a model law, central funds tied to working institutions, public rankings of States and strong complaints authorities. **Reform has remained incomplete because it was demanded in the language of institutions. It will move when citizens recognise in the missing tenure of an officer the reason why their own complaint was not written down.**"
+      ],
+      "plus": [
+        {
+          "b": "Case",
+          "t": "Joginder Kumar (1994): the power to arrest does not by itself justify an arrest."
+        },
+        {
+          "b": "Data",
+          "t": "About 155 police personnel per lakh of population against 197 sanctioned, India Justice Report 2025."
+        },
+        {
+          "b": "Report",
+          "t": "Law Commission, 154th Report (1996): separate investigation from law and order."
+        },
+        {
+          "b": "Comparison",
+          "t": "Patten Commission, Northern Ireland: accountability to the law and to the community."
+        }
+      ]
+    },
+    {
+      "q": "Examine the respective roles of central and State agencies in countering insurgency and terrorism.",
+      "marks": 15,
+      "words": 250,
+      "paras": [
+        "Public order and police belong to the **State List**, while **Article 355** obliges the Union to protect States against internal disturbance. Countering insurgency and terrorism is therefore shared work, and its quality depends on the seam between the two.",
+        "The **State police** is the first responder. It knows language, terrain and people, and it remains when the battalion has left. The **Greyhounds** of Andhra Pradesh showed what a trained local force can do. The Union contributes numbers through the **Central Reserve Police Force** and other forces, intelligence through the **Multi Agency Centre**, and investigation through the **National Investigation Agency**, created after the attack on Mumbai in 2008.",
+        "The decline of left-wing extremism confirms the value of cooperation. In **March 2026** the government declared the country free of it. Yet **Nandini Sundar (2011)** recalls the danger of short cuts, and the expert group of 2008 pointed to land and dignity as deeper causes. In the North-East agreements such as the **Mizo Accord (1986)** achieved more than special powers.",
+        "Weak points remain: vacancies, late sharing of information, dependence of States on central forces and slow trials. The policy **PRAHAAR (2026)** rightly names local police, coordination and the rule of law together.",
+        "**Central agencies can give a State time. What the State does with this time, in its police stations, courts and forest offices, decides whether peace is a pause or a condition.**"
+      ],
+      "plus": [
+        {
+          "b": "Law",
+          "t": "Forty-second Amendment: entry on deployment of Union forces in aid of the civil power."
+        },
+        {
+          "b": "Data",
+          "t": "Sanctioned strength of the central forces and Assam Rifles: about 10.73 lakh, July 2026."
+        },
+        {
+          "b": "Committee",
+          "t": "Justice Jeevan Reddy, 2005: repeal of the Armed Forces (Special Powers) Act."
+        }
+      ]
+    },
+    {
+      "q": "\"Community policing is a philosophy and not a public relations exercise.\" Comment.",
+      "marks": 10,
+      "words": 150,
+      "paras": [
+        "The remark comes from the thought of the **Second Administrative Reforms Commission (2007)**, which saw the citizen as the first line of defence and as a partner with a say in local policing.",
+        "**David Bayley** named four elements: prevention with the community, patrols for ordinary contact, services beyond crime and feedback from the grassroots. India has tried them in **mohalla committees** at Bhiwandi, in Friends of Police in Tamil Nadu and in the **Janamaithri** project of Kerala. They can prevent riots and bring information. Where they depend on one officer, attract only the well connected or exist beside violence in custody, they become decoration.",
+        "The condition is therefore conduct. Complaints must be registered, arrests explained and beats staffed. **Partnership begins when the police accepts not only information from the citizen but also criticism.**"
+      ],
+      "plus": [
+        {
+          "b": "Example",
+          "t": "Student Police Cadet programme, Kerala, since August 2010."
+        },
+        {
+          "b": "Survey",
+          "t": "Status of Policing in India Report, 2018: about two in five citizens fear the police."
+        }
+      ]
+    }
+  ]
+}

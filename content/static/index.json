@@ -3998,5 +3998,26 @@
    "The Iron Age"
   ],
   "qa": 3
+ },
+ {
+  "id": "anth-culture-civilization",
+  "opt": "anthropology",
+  "topic": "an1l24",
+  "topics": [
+   "an1l24"
+  ],
+  "gs": "Paper I",
+  "subject": "Culture and society",
+  "title": "The nature of culture: culture, civilization, ethnocentrism and relativism",
+  "summary": "What anthropologists mean by culture and by civilization, by which marks both are recognised, how culture is learned and how it changes, why every people takes itself for the centre of the world, and how far one may go in understanding without giving up judgment.",
+  "concepts": [
+   "The concept of culture",
+   "Characteristics of culture",
+   "Elements, levels and processes of culture",
+   "Civilization",
+   "Ethnocentrism",
+   "Cultural relativism"
+  ],
+  "qa": 3
  }
 ]

@@ -3802,5 +3802,33 @@
    "Reforms in the police"
   ],
   "qa": 3
+ },
+ {
+  "id": "pa-significant-issues",
+  "opt": "public-administration",
+  "topic": "pa2l79",
+  "topics": [
+   "pa2l79",
+   "pa2l80",
+   "pa2l81",
+   "pa2l82",
+   "pa2l83",
+   "pa2l84",
+   "pa2l85"
+  ],
+  "gs": "Paper II",
+  "subject": "Significant Issues",
+  "title": "Significant issues in Indian administration: values, regulators, human rights, coalitions, citizens, corruption and disasters",
+  "summary": "Seven questions on which the quality of Indian administration is decided today: which values guide it, who regulates the regulators, how strong the human rights commission is, what coalitions do to it, how it meets the citizen, why corruption survives, and what it has learned from disasters.",
+  "concepts": [
+   "Values in public service",
+   "Regulatory commissions",
+   "National Human Rights Commission",
+   "Problems of administration in coalition regimes",
+   "Citizen and administration interface",
+   "Corruption and administration",
+   "Disaster management"
+  ],
+  "qa": 3
  }
 ]

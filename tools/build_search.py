@@ -34,7 +34,7 @@ for _p in glob.glob(B + '**/*.json', recursive=True):
     if _p.endswith('search.json'): continue
     for _h in re.findall(r'https?://([^/"\s]+)(/[^"\s]*)?', open(_p, encoding='utf-8').read()):
         h, path = _h[0].lower(), _h[1].lower()
-        if h.endswith('upsc.gov.in') or h == 'github.com': continue
+        if h.endswith('upsc.gov.in') or h in ('github.com', 'www.ias.ac.in'): continue  # www.ias.ac.in is the Indian Academy of Sciences
         if re.search(r'ias\b|^ias|\.ias|upsc|currentaffairs|civils|coaching|exam|prep', h) or re.search(r'/(upsc|current-affairs|daily-current-affairs)[/-]', path): _bad.append((os.path.relpath(_p, B), h + path))
 if _bad: raise SystemExit('Exam-preparation links found, replace them with official, academic or news sources:\n' + '\n'.join(map(' '.join, _bad)))
 R = []  # type, title, group, link, jump, gist, text

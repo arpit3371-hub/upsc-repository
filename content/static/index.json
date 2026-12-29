@@ -3952,5 +3952,51 @@
    "Cell division"
   ],
   "qa": 3
+ },
+ {
+  "id": "anth-dating-methods",
+  "opt": "anthropology",
+  "topic": "an1l17",
+  "topics": [
+   "an1l17"
+  ],
+  "gs": "Paper I",
+  "subject": "Prehistory and dating",
+  "title": "Prehistoric archaeology: principles and methods of dating",
+  "summary": "How a past without writing is made to speak. The aims and rules of prehistoric archaeology, the methods that tell what is older, and the methods that tell how old it is, with their range, their material and their errors.",
+  "concepts": [
+   "Principles of prehistoric archaeology",
+   "Relative dating",
+   "Absolute dating by radioactivity",
+   "Light, magnetism, trees and the use of dates"
+  ],
+  "qa": 3
+ },
+ {
+  "id": "anth-prehistoric-cultures",
+  "opt": "anthropology",
+  "topic": "an1l18",
+  "topics": [
+   "an1l18",
+   "an1l19",
+   "an1l20",
+   "an1l21",
+   "an1l22",
+   "an1l23"
+  ],
+  "gs": "Paper I",
+  "subject": "Prehistoric cultures",
+  "title": "Prehistoric cultures: from the Palaeolithic to the Iron Age",
+  "summary": "The long road from the first struck stone to the iron ploughshare, in outline for the world and in more detail for India. Each age with its tools, its economy, its dwellings, its sites and its open questions.",
+  "concepts": [
+   "The Lower and Middle Palaeolithic",
+   "The Upper Palaeolithic",
+   "The Mesolithic",
+   "The Neolithic",
+   "The Chalcolithic",
+   "The Copper-Bronze Age",
+   "The Iron Age"
+  ],
+  "qa": 3
  }
 ]

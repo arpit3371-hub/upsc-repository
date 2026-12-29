@@ -1,0 +1,334 @@
+{
+  "id": "anth-dating-methods",
+  "opt": "anthropology",
+  "topic": "an1l17",
+  "topics": [
+    "an1l17"
+  ],
+  "gs": "Paper I",
+  "subject": "Prehistory and dating",
+  "title": "Prehistoric archaeology: principles and methods of dating",
+  "summary": "How a past without writing is made to speak. The aims and rules of prehistoric archaeology, the methods that tell what is older, and the methods that tell how old it is, with their range, their material and their errors.",
+  "intro": "More than ninety-nine per cent of human history passed without a written word. No king had himself praised in it, and no clerk kept the accounts. What remains are stones, bones, ash and holes in the ground. Prehistoric archaeology is the art of questioning these silent witnesses. Its first question is always the same, namely when. Only after that may one ask why.",
+  "concepts": [
+    {
+      "h": "Principles of prehistoric archaeology",
+      "q": "What are the aims and principles of prehistoric archaeology? How is it related to anthropology?",
+      "paras": [
+        "**A past without witnesses.** **Prehistory** is the time before written records. It begins with the first stone tools, more than three million years ago, and ends at very different dates. In Egypt and Mesopotamia writing appears around 3000 BC, and in many parts of the world only with the colonial official. In India the script of the Indus cities exists but cannot be read. Scholars speak here of **protohistory**, a time with writing that does not help us. It is like a letter that has arrived safely in a foreign hand.",
+        "**The three ages.** For a long time all old things lay in museums in one heap. In the early nineteenth century the Dane **Christian Thomsen** arranged the collection in Copenhagen by the material of the cutting tools, in ages of **stone, bronze and iron**. His successor **Jens Worsaae** tested the order by digging, and it was right. In **1865** **John Lubbock** divided the Stone Age into an old one, the **Palaeolithic**, and a new one, the **Neolithic**. The whole vocabulary of our subject was thus born from the wish to tidy a cupboard.",
+        "**The Indian beginning.** On 30 May **1863** the geologist **Robert Bruce Foote** picked up a hand axe at **Pallavaram** near Madras. He had read of similar pieces from France and understood what he was holding. He collected for decades and is regarded as the father of Indian prehistory. Later came **H. D. Sankalia**, who trained generations of researchers in Pune, and **V. N. Misra**, **G. R. Sharma** and others. The first Indian tool was thus found by a man who was looking for something else. This has remained the usual way.",
+        "**What is evidence?** Archaeology distinguishes **artefacts**, which man has made or altered, **features** such as hearths, pits and post holes, which cannot be carried away, and **ecofacts**, natural remains such as seeds, bones and pollen. The place where they are found together is a **site**. Most of what people used was wood, hide, fibre and leaf, and it has perished. Stone survives. The Stone Age is so called because it is what the rest of the world has left of it. Two shaped logs from Kalambo Falls in Zambia, about **476,000** years old, remind us of how much is missing.",
+        "**Context.** The most important principle is that a find is worth little without its **context**. Where did it lie, in which layer, and next to what? An axe in a glass case is a pretty stone. The same axe beside the bones of an elephant is a dinner. Whoever pulls an object out of the ground without a record destroys the only copy of a book after tearing out a picture. This is why looting is so harmful, even if the piece itself survives and is sold at a good price.",
+        "**Survey and excavation.** Work begins with **exploration** on foot, with maps, aerial and satellite pictures and measuring instruments. Then one digs. **Vertical** excavation goes down in a narrow trench and shows the sequence of the ages. **Horizontal** excavation uncovers a large surface and shows how people lived at one time. **Mortimer Wheeler** taught the method of squares with standing walls between them. Every excavation is also a destruction. Therefore everything must be measured, drawn, photographed and sieved, and a part of the site should be left to those who will know more.",
+        "**From the thing to the human being.** The finds do not speak by themselves. **Typology** arranges them by form. Study of wear under the microscope tells whether a blade cut meat or reed. **Experimental** archaeologists make tools themselves and cut up animals with them. **Ethnoarchaeology** observes living communities, how potters fire their vessels or what hunters leave behind in the camp. In India, where old techniques live beside new ones, this is especially fruitful. But a present-day community is no fossil. It offers comparisons and not proof.",
+        "**Environment.** Man lived in a landscape, and it has to be reconstructed. Pollen, snail shells, animal bones and sediments tell of forest, grassland and drought. The **Pleistocene**, the epoch of the ice ages, began about 2.6 million years ago and ended about **11,700** years ago. Since then we live in the warm **Holocene**. Rivers left terraces of gravel, and in the Indian deserts dunes and lakes alternated. Climate does not explain everything. But whoever writes a history without the weather has never had to look for water.",
+        "**The New Archaeology.** In the 1960s **Lewis Binford** demanded that archaeology should stop merely describing cultures. It should be a science that explains processes and tests hypotheses, as anthropology does. This was called **processual** archaeology. From the 1980s **Ian Hodder** objected that people act according to meanings, which cannot be measured like rainfall. **Post-processual** archaeology asks about symbols, gender and power. The two schools quarrelled loudly. In the trench today most take from both, since the mud has no school.",
+        "**Relation to anthropology.** Archaeology has been called the past tense of cultural anthropology. The one can ask people and the other only their refuse. In return archaeology sees something that no field worker experiences, change over thousands of years. Together with physical anthropology it studies fossils and ancient **DNA**. It also has duties. Graves belong to somebody, and descendants want to be asked. The past is used in politics, and everybody would like to have been there first. The spade must then disappoint, and this is part of its work.",
+        "**Assessment.** The principles can be put briefly. Record before you remove, value context above beauty, compare with care, and separate what has been found from what has been concluded. **Prehistory is the history of those who had no historian. It is the most democratic part of history, for it consists almost entirely of ordinary people and of what they threw away.**"
+      ],
+      "src": "UGC e-textbook, Archaeological Anthropology, chapters on definition and aims, environmental archaeology and ethnoarchaeology; John Lubbock, Pre-Historic Times, 1865"
+    },
+    {
+      "h": "Relative dating",
+      "q": "What is relative dating? Discuss its principal methods with their merits and limits.",
+      "paras": [
+        "**Older or younger.** **Relative dating** places things in an order without giving years. It says that this is older than that, as one knows in a family who is the elder brother without having seen a certificate. For a hundred years prehistory had nothing else. Even today every absolute date is first tested against the relative order. If the laboratory declares the lower layer to be younger than the upper one, it is seldom the earth that has made the mistake.",
+        "**Stratigraphy.** The foundation comes from geology. The Dane **Nicolaus Steno** stated in the seventeenth century that layers are deposited one upon another and that in undisturbed ground the lower one is the **older**. This is the **law of superposition**. Layers are laid down more or less horizontally and continue to the sides. Around 1800 the English canal engineer **William Smith** noticed in addition that each layer contains its own **fossils**. By them one can recognise the same layer in distant places. The earth is a diary written from bottom to top.",
+        "**Disturbances.** The diary has been scribbled on. Burrowing animals, roots, floods, ploughs and wells move things up and down. People dig pits, and their rubbish then lies deeper than it should. Heavy axes sink in wet ground. Rivers mix gravels of different ages, a serious problem with the river terraces of India, on which the older sequence of the Stone Age was built. The excavator must therefore trace every **pit** back to the surface from which it was dug. The rule is simple. The ground is not.",
+        "**Typology.** Tools change their form in the course of time. If one arranges the types in order, one obtains a relative clock. A hand axe suggests the Lower Palaeolithic, a flake struck from a prepared core the Middle, a slender blade the Upper, and a tiny geometric point the Mesolithic. In **Egypt** **Flinders Petrie** arranged graves by the gradual change of their pots, a method called **seriation**. Fashions come, flourish and disappear. In this respect pots and trousers follow the same law.",
+        "**Limits of typology.** Form does not depend on time alone. It depends also on the raw material, the purpose and the skill of the hand. Simple flakes were made in every age, and some communities of India made stone tools until recently. The same form can have been invented twice. An old belief said that the simple is always the older. It is convenient and often false. A blunt kitchen knife does not prove that the household lives in the Bronze Age.",
+        "**Fluorine.** Bones in the ground take up **fluorine** from the ground water, slowly and for ever, and at the same time lose nitrogen. Bones that have lain together from the start should therefore contain similar amounts. **Kenneth Oakley** tested the famous **Piltdown** man in **1949**, and the bones proved to be far too young. Better tests in **1953** showed that skull and jaw did not even belong together. The jaw came from an orang-utan, had been filed and coloured, and for forty years had occupied a seat of honour in human evolution. A pinch of chemistry did what respect had prevented.",
+        "**Why fluorine gives no years.** The amount of fluorine depends on the local water. In one district a bone takes up in a thousand years what elsewhere needs ten thousand. The method can therefore compare only bones from the **same place**. Parts of India have very much fluorine in the water, which harms the living as well. The question that it answers is narrow, namely whether two bones belong together. It answers it well. A narrow question with a true answer is not the worst thing in science.",
+        "**Pollen.** Plants produce **pollen** in enormous amounts, and its coat hardly decays in bogs and lakes. Under the microscope the species can be recognised. If one counts the grains layer by layer, one sees how forest gave way to grass, or how suddenly cereals appear. This is **palynology**. Since climate changed over large areas at the same time, sites can be compared. Salt lakes of **Rajasthan**, such as Sambhar and Didwana, have in this way told of wetter and drier times. Wind carries pollen far, and this must be taken into account.",
+        "**Fauna and other clocks.** Extinct animals are also markers. Where the bones of certain elephants or of the hippopotamus occur beside tools, the layer belongs to the Pleistocene. A freshly broken surface of volcanic glass takes up water, and the thickness of the crust grows with time. This is **obsidian hydration**. In bones the **amino acids** slowly change their orientation. Both processes depend strongly on temperature. They stand between the two families of methods. With good calibration they give years, and without it only an order.",
+        "**Merits.** Relative methods are cheap, need little apparatus and can be used in the trench on the same day. They never become useless, for they alone show the **connection** between things. A radiocarbon date tells the age of a piece of charcoal. Only the layer tells whether the charcoal has anything to do with the axe. Moreover the methods control each other. If stratigraphy, typology, fauna and pollen agree, the order can be trusted. A date without a layer is a birthday without a person.",
+        "**Assessment.** Relative dating is not the poor relation of the laboratory. It provides the frame into which the numbers are hung. Its weakness is that it knows neither the length of the ages nor the distance between them. **It is a queue without a clock. One knows exactly who came first, but not whether the next one has been waiting for ten minutes or for ten thousand years.**"
+      ],
+      "src": "UGC e-textbook, Archaeological Anthropology, chapter on relative dating methods; William Smith and the principles of stratigraphy; Kenneth Oakley on fluorine"
+    },
+    {
+      "h": "Absolute dating by radioactivity",
+      "q": "Explain the principle, range and limitations of radiocarbon and potassium-argon dating.",
+      "paras": [
+        "**A clock in matter.** **Absolute** or chronometric dating gives an age in years, always with a margin of error. The most important methods use **radioactivity**. Unstable atoms decay at a rate that neither heat nor pressure nor prayer can change. The time in which half of them have vanished is called the **half-life**. If one knows how much there was at the beginning and measures how much is left, one can calculate the age. It is like a candle of known length, provided that nobody has blown on it.",
+        "**Radiocarbon.** Cosmic rays constantly produce a radioactive form of carbon, **C-14**, in the upper air. Plants take it in with carbon dioxide, animals eat the plants, and we eat both. As long as an organism lives, its share corresponds to that of the air. At **death** the supply ends, and the C-14 decays with a half-life of about **5,730** years. The American chemist **Willard Libby** published the method in **1949** and received the Nobel Prize in **1960**. It is the only great invention for which one has to be dead in order to benefit.",
+        "**What can be dated.** Everything that once **lived** is suitable, such as charcoal, wood, seeds, bone, shell, cloth and leather. Stone and metal cannot be dated in this way. The limit is about **fifty thousand** years, because then almost nothing is left to measure. The older technique counted the decays and needed much material. With the **accelerator** the atoms themselves are counted, and a single grain of rice is enough. This has changed Indian archaeology, for a seed says more about a harvest than a piece of an old tree.",
+        "**Calibration.** Libby assumed that the amount of C-14 in the air had always been the same. This is not quite true. Wood of known age showed deviations of centuries. Dates are therefore **calibrated** by a curve that rests on tree rings, lake sediments, stalagmites and corals. The version of 2020 reaches back about **55,000** years. One must distinguish raw years, written BP, before present, from calibrated ones. The present in this language is the year **1950**. Physicists too have a year in which they stopped the clock.",
+        "**Sources of error.** Fresh roots or old limestone in the water can falsify a sample. **Contamination** is especially dangerous with great age, as a trace of modern carbon makes an old bone young. Then there is the **old wood** problem. A beam from the heart of a tree may be some centuries older than the house. Sea creatures appear too old because the ocean stores old carbon. In the future there will be a further difficulty. By burning coal and oil we are diluting the C-14 of the air, and our cotton shirts look older than they are.",
+        "**Potassium-argon.** Volcanic rock contains potassium, of which a tiny part, **K-40**, decays to the gas **argon** with a half-life of about 1.25 billion years. In molten lava the gas escapes. When the rock becomes solid, the clock starts from **zero**, and new argon is trapped in the crystals. The method suits great ages, from about a hundred thousand years to the age of the earth. It does not date the fossil itself but the **ash** below and above it. The bone lies like a slice of ham between two dated pieces of bread.",
+        "**The shock of Olduvai.** In **1961** **Louis Leakey**, **Jack Evernden** and **Garniss Curtis** dated the layer at Olduvai Gorge with the skull then called Zinjanthropus. The result was **1.75 million** years. Until then most had thought of about half a million. Human evolution had suddenly three times as much time. The date was at first disputed and later confirmed by other methods. Today a refined form, **argon-argon** dating, uses single crystals. The volcanoes of East Africa have thus done two services. They buried our ancestors and issued the receipt.",
+        "**Uranium series.** Stalactites, corals and other limestone take up a little **uranium** from water but no thorium. Uranium decays to thorium, and from the proportion the age follows, up to some **five hundred thousand** years. Caves can be dated in this way, and with them the skulls and the paintings under a crust of lime. By such a crust a hand stencil in a cave of **Indonesia** was dated in 2026 to at least **67,800** years. Europe had long considered itself the cradle of art. The lime on the wall was of a different opinion.",
+        "**Fission tracks.** Atoms of uranium sometimes split of their own accord and leave a tiny **scar** in glass and crystals. If one etches the surface, the scars can be counted under the microscope. Heating wipes them out. The method therefore tells when a volcanic glass was formed or a piece of obsidian last lay in the fire. It served to check the dates of Olduvai. A second, independent clock is of great value. Whoever has one watch knows the time, and whoever has two learns modesty.",
+        "**No volcanoes in the south.** India has no young volcanoes in the valleys in which its Stone Age tools lie, and the bones are few. This has long made dating difficult. One exception is the **ash of Toba**, a huge eruption on Sumatra about **74,000** years ago, which has been found in several river valleys. At **Attirampakkam** in Tamil Nadu another way was chosen. Rays from space create rare atoms in quartz, which decay after burial. They gave the hand axes there an age of about **1.5 million** years. The method was new, and the axe had waited patiently.",
+        "**Assessment.** Radioactivity gave prehistory its years and thereby changed it more than any excavation. But a figure from the laboratory is no verdict. It has an error, it belongs to a sample, and the sample belongs to a layer. **The physicist can say when the tree died. That it died for the fire of a hunter must still be shown by the one who kneels in the trench.**"
+      ],
+      "src": "UGC e-textbook, Archaeological Anthropology, chapter on absolute dating methods; Willard Libby, 1949; Leakey, Evernden and Curtis, Nature, 1961; Reimer and others, IntCal20"
+    },
+    {
+      "h": "Light, magnetism, trees and the use of dates",
+      "q": "Discuss luminescence, archaeomagnetic and tree-ring dating. How should an archaeologist choose and combine methods?",
+      "paras": [
+        "**Stored light.** Grains of quartz and feldspar are constantly hit by weak natural radiation. In their crystals some of the energy is caught as in a **trap**, a little more each year. Heat or light empties the trap, and the energy comes out as a faint glow. The stronger the glow, the more time has passed since the last emptying. This is **luminescence**. One divides the stored dose by the dose received each year. The dullest sand grain has a memory, provided it has been kept in the dark. In this it resembles many of us.",
+        "**Thermoluminescence.** If the clock was set to zero by **fire**, one speaks of thermoluminescence, or **TL**. It is suited to pottery, bricks, hearths and burnt flint. It thus dates the event in which we are interested, the firing of the pot, and not a tree that happened to lie nearby. It also unmasks **forgeries**. A Harappan bull that was fired last year glows very little. The accuracy is about five to ten per cent. Dealers in antiquities do not love this method.",
+        "**Optical dating.** If **sunlight** set the clock to zero, one uses optically stimulated luminescence, or **OSL**. It tells when sand or silt was last exposed to light, that is, when it was **buried**. The range extends to a few hundred thousand years. The samples have to be taken in the dark, in steel tubes. For India with its dunes and river sediments this is a blessing. At **Attirampakkam** the transition to the Middle Palaeolithic was dated to about **385,000** years, with a margin of sixty-four thousand. Nobody had expected it to be so early.",
+        "**Electron spin.** In tooth enamel too energy is stored over time. **Electron spin resonance** measures it without destroying the traps. The method reaches beyond the limit of radiocarbon, to a million years and more, and it dates the **fossil** itself. Its weak point is the history of the uranium in the tooth, which may have entered early or late. Often it is therefore combined with uranium dating. Teeth are the hardest thing we possess. After our death they tell what we ate, where we grew up and how long we have been silent.",
+        "**The wandering pole.** The magnetic north pole moves. When clay is **fired**, tiny particles of iron in it point to the pole of that day and stay so. If one knows the path of the pole, a hearth that has not been moved can be dated. This is **archaeomagnetism**. In the long run the poles have even changed places. The last great **reversal** took place about **780,000** years ago. Layers from before it are magnetised the wrong way round. The method does not give a year but answers the question before or after, like a witness who only remembers the government.",
+        "**Tree rings.** In climates with seasons a tree forms one **ring** each year, broad in good years and narrow in dry ones. The pattern of a region is as unmistakable as a signature. The American astronomer **A. E. Douglass** compared living trees with old beams and extended the series backwards. **Dendrochronology** gives the exact year, which no other method can do. In Europe the sequence reaches back more than twelve thousand years. In the tropics rings are often indistinct, and in India it is used mainly for the climate history of teak and Himalayan conifers.",
+        "**Varves.** In lakes near melting ice coarse sand settles in summer and fine clay in winter. Such annual double layers are called **varves**. The Swede **Gerard de Geer** began to count them in 1884 and thus dated the retreat of the ice. Annual layers are also found in the ice of Greenland and in some stalagmites. A stalagmite from **Meghalaya** gave the latest section of earth history, the **Meghalayan** age, its name. It begins with a great drought about 4,200 years ago. The present thus officially bears an Indian address.",
+        "**How to choose.** Three questions decide. What **material** is available? What **age** is to be expected? And which **event** is to be dated? For charcoal from a village of the third millennium one takes radiocarbon, for a pot luminescence, for sand OSL, and for volcanic ash argon. Several samples from several layers are better than one. They must be in the right order. If they are not, the sample is suspected first and the theory second. In practice the order is unfortunately sometimes reversed.",
+        "**The case of Mehrgarh.** This village in Baluchistan was long regarded as having been settled around **8000 BC**. In **2025** an international team dated the enamel of teeth from twenty-three graves. The oldest were from about **5200 BC**. If this is confirmed, farming came to the Indus region much later than all textbooks say, and probably as a finished knowledge from the west. Some excavators object that the graves may not be the oldest remains. The case shows how research works. A date is not a possession. It is on loan.",
+        "**The case of iron.** In January **2025** the archaeology department of Tamil Nadu published dates for iron objects from burials, above all from **Sivagalai**. The earliest is about **3345 BC**, before all other regions with smelted iron. The samples were examined by several laboratories and with two methods. Many colleagues still ask for further proof, whether the charcoal and the iron really belong together and whether furnaces of this age will be found. The right attitude is neither pride nor mockery. It is the next excavation.",
+        "**Assessment.** No method is the best. Each measures a different event with a different clock and has its own way of erring. Safety comes from **agreement** between independent witnesses. **The aim is not the number but the story in which it finds its place. Whoever writes only that a thing is five thousand years old has not yet said what happened. But whoever does not know the age should not start telling.**"
+      ],
+      "src": "UGC e-textbook, Archaeological Anthropology, chapter on absolute dating methods; Akhilesh, Pappu and others, Nature, 2018; dating of Mehrgarh, Scientific Reports, 2025; Tamil Nadu State Department of Archaeology, Antiquity of Iron, 2025"
+    }
+  ],
+  "sections": [
+    {
+      "h": "Relative and absolute dating compared",
+      "paras": [],
+      "table": {
+        "head": [
+          "Point",
+          "Relative dating",
+          "Absolute dating"
+        ],
+        "rows": [
+          [
+            "Result",
+            "Older or younger",
+            "Age in years with a margin of error"
+          ],
+          [
+            "Basis",
+            "Layers, forms, comparison",
+            "Physics, chemistry, annual growth"
+          ],
+          [
+            "Cost",
+            "Low",
+            "High, needs a laboratory"
+          ],
+          [
+            "Examples",
+            "Stratigraphy, typology, fluorine, pollen",
+            "Radiocarbon, argon, luminescence, tree rings"
+          ],
+          [
+            "Weakness",
+            "No length of time",
+            "Depends on the sample and its link with the event"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Which method for what",
+      "paras": [],
+      "table": {
+        "head": [
+          "Method",
+          "Material",
+          "Approximate range",
+          "Event dated"
+        ],
+        "rows": [
+          [
+            "Radiocarbon",
+            "Charcoal, bone, seed, shell",
+            "To about 50,000 years",
+            "Death of the organism"
+          ],
+          [
+            "Potassium-argon",
+            "Volcanic rock and ash",
+            "More than about 100,000 years",
+            "Cooling of the rock"
+          ],
+          [
+            "Uranium series",
+            "Stalagmite, coral, lime crust",
+            "To about 500,000 years",
+            "Formation of the lime"
+          ],
+          [
+            "Thermoluminescence",
+            "Pottery, burnt flint",
+            "To some hundred thousand years",
+            "Last heating"
+          ],
+          [
+            "OSL",
+            "Sand, silt",
+            "To some hundred thousand years",
+            "Last exposure to light"
+          ],
+          [
+            "Tree rings",
+            "Well-preserved wood",
+            "More than 12,000 years in Europe",
+            "Year of growth"
+          ]
+        ]
+      }
+    }
+  ],
+  "traps": [
+    "Radiocarbon cannot date stone tools or metal directly, and it cannot date fossils of millions of years.",
+    "Potassium-argon dates the volcanic layer and not the fossil in it.",
+    "BP means before 1950 and not before today.",
+    "Fluorine dating is relative. It compares only bones from the same place.",
+    "A deeper find is older only if the layers are undisturbed.",
+    "The early dates for iron in Tamil Nadu are reported and still debated. State them as reported."
+  ],
+  "q": {
+    "text": "Discuss the relative and absolute methods of dating in prehistoric archaeology with suitable examples.",
+    "marks": 20,
+    "frame": [
+      "Introduction: a past without writing needs a clock.",
+      "Relative: stratigraphy, typology, fluorine with Piltdown, pollen with Rajasthan lakes.",
+      "Absolute by decay: radiocarbon with calibration, argon with Olduvai, uranium series.",
+      "Absolute by light and growth: TL, OSL with Attirampakkam, tree rings.",
+      "Limits: contamination, old wood, link between sample and event.",
+      "Debates: Mehrgarh and iron in Tamil Nadu.",
+      "Conclusion: independent methods have to agree."
+    ]
+  },
+  "sources": [
+    {
+      "t": "UGC e-textbook: Relative dating methods",
+      "u": "https://ebooks.inflibnet.ac.in/antp03/chapter/relative-dating-methods/"
+    },
+    {
+      "t": "UGC e-textbook: Absolute dating methods",
+      "u": "https://ebooks.inflibnet.ac.in/antp03/chapter/absolute-dating-methods/"
+    },
+    {
+      "t": "UGC e-textbook: Definition, aim and genesis of archaeology",
+      "u": "https://ebooks.inflibnet.ac.in/antp03/chapter/definition-aim-genesis-of-archaeology/"
+    },
+    {
+      "t": "UGC e-textbook: Environmental archaeology",
+      "u": "https://ebooks.inflibnet.ac.in/antp03/chapter/environmental-archaeology/"
+    },
+    {
+      "t": "American Chemical Society: Radiocarbon dating",
+      "u": "https://www.acs.org/education/whatischemistry/landmarks/radiocarbon-dating.html"
+    },
+    {
+      "t": "IntCal20 and tree rings, Radiocarbon, 2020",
+      "u": "https://www.cambridge.org/core/journals/radiocarbon/article/intcal20-tree-rings-an-archaeological-swot-analysis/3B0B6B44E8ADDE2AF2AFD2D2935C45A8"
+    },
+    {
+      "t": "Olduvai Gorge and human origins, Antiquity",
+      "u": "https://resolve.cambridge.org/core/journals/antiquity/article/olduvai-gorge-and-human-origins/A2331E99D4A280D8B1BA05D24F493740"
+    },
+    {
+      "t": "Attirampakkam: early Middle Palaeolithic in India, Nature, 2018",
+      "u": "https://www.nature.com/articles/nature25444"
+    },
+    {
+      "t": "Kalambo Falls: earliest structural use of wood, Nature, 2023",
+      "u": "https://www.nature.com/articles/s41586-023-06557-9.pdf"
+    },
+    {
+      "t": "Scientific American: oldest cave art found in Indonesia, 2026",
+      "u": "https://www.scientificamerican.com/article/oldest-cave-art-ever-found-discovered-in-indonesia/"
+    },
+    {
+      "t": "Natural History Museum: the Piltdown hoax",
+      "u": "https://www.nhm.ac.uk/discover/piltdown-man-hoax.html"
+    },
+    {
+      "t": "Mehrgarh: farming started later than thought, 2025",
+      "u": "https://www.nature.com/articles/d44151-025-00060-y"
+    },
+    {
+      "t": "Deccan Herald: dates for iron in Tamil Nadu, January 2025",
+      "u": "https://www.deccanherald.com/india/tamil-nadu/indias-iron-age-began-in-tamil-nadu-5300-years-ago-report-3370356"
+    }
+  ],
+  "updated": "2026-12-29",
+  "qa": [
+    {
+      "q": "\"Absolute dating has given prehistory its years, but relative dating still gives it its sense.\" Discuss.",
+      "marks": 20,
+      "words": 400,
+      "paras": [
+        "For a hundred years prehistorians knew the order of the ages but not their length. The laboratory changed this in the middle of the twentieth century. The older methods have nevertheless not retired.",
+        "**Relative dating** determines what is older. The law of superposition, stated by **Steno**, arranges the layers. **Typology** arranges the tools. **Kenneth Oakley** compared the fluorine in bones and exposed the forgery of **Piltdown**, whose skull and jaw did not belong together. Pollen from the lakes of Rajasthan shows the change from wet to dry periods. None of these methods gives a year. All of them establish relations.",
+        "**Absolute dating** measures time. **Willard Libby** showed in 1949 that the decay of C-14 dates everything that has lived within some fifty thousand years. Potassium-argon dating gave the skull from **Olduvai** an age of 1.75 million years in 1961 and trebled the time available for human evolution. Luminescence tells when a pot was fired or sand was buried. With it the Middle Palaeolithic at **Attirampakkam** was dated to about 385,000 years, and an old picture of the peopling of South Asia began to totter.",
+        "But a number refers only to the **sample**. Charcoal can be older than the hearth, or have been dragged down by a mouse. Whether it dates the axe beside it is decided by the layer. The present disputes show this well. New dates from teeth make **Mehrgarh** younger by almost three thousand years. The dates for iron from **Sivagalai** in Tamil Nadu reach back to about 3345 BC. In both cases nobody doubts the instruments. What is discussed is what exactly has been dated and what it is connected with.",
+        "The two families thus depend on one another. The relative order tests the numbers, and the numbers give the order its scale. Serious work takes several samples, uses independent methods and publishes the contradictions as well.",
+        "**The laboratory supplies the date and the trench supplies the meaning. A year without a context is a figure, and a context without a year is a tale. Only together do they become history.**"
+      ],
+      "plus": [
+        {
+          "b": "Scholar",
+          "t": "Willard Libby: radiocarbon, 1949, Nobel Prize 1960."
+        },
+        {
+          "b": "Example",
+          "t": "Attirampakkam: about 1.5 million years for hand axes, about 385,000 for the Middle Palaeolithic."
+        },
+        {
+          "b": "Term",
+          "t": "Calibration: correction of radiocarbon years by tree rings and other records."
+        },
+        {
+          "b": "Debate",
+          "t": "Mehrgarh, 2025: about 5200 BC in place of 8000 BC."
+        }
+      ]
+    },
+    {
+      "q": "Explain the principle of radiocarbon dating. What are its limitations?",
+      "marks": 15,
+      "words": 250,
+      "paras": [
+        "Radiocarbon dating rests on a balance that is ended by death. Cosmic rays form **C-14** in the air. Plants take it up, and through them all animals. While an organism lives, its share is renewed. When it dies, the C-14 decays, and after about **5,730** years half of it is left. From the remainder the time since death can be calculated. **Willard Libby** published the method in 1949.",
+        "It is suitable for charcoal, seeds, bone, shell and textiles. With accelerators a single grain is enough, so that even the paddy in a burial urn can be dated.",
+        "Its limits are of four kinds. First, the **range** ends at about fifty thousand years, so that the greater part of the Palaeolithic remains outside. Secondly, the C-14 content of the air has varied, and results have to be **calibrated** by tree rings and other records. Thirdly, samples can be **contaminated** by roots, ground water or handling. Fourthly, the method dates the death of the organism and not its use. A beam may be centuries older than the house.",
+        "For these reasons a single date proves little. A series from several layers, compared with stratigraphy and with other methods such as luminescence, deserves confidence.",
+        "**Radiocarbon has not made the archaeologist superfluous. It has given him a very good watch and left to him the question of what happened at that hour.**"
+      ],
+      "plus": [
+        {
+          "b": "Number",
+          "t": "Half-life about 5,730 years, range about 50,000."
+        },
+        {
+          "b": "Term",
+          "t": "BP: before present, counted from 1950."
+        },
+        {
+          "b": "Caution",
+          "t": "Old wood effect: the tree may be older than the building."
+        }
+      ]
+    },
+    {
+      "q": "Write a short note on stratigraphy.",
+      "marks": 10,
+      "words": 150,
+      "paras": [
+        "Stratigraphy is the study of layers and the foundation of all dating in archaeology. Its chief rule, stated by **Steno**, is the **law of superposition**. In undisturbed ground the lower layer is older than the upper one. **William Smith** added that layers can be recognised by the fossils contained in them, and thus compared over long distances.",
+        "In a mound such as those of north-western India the remains of successive villages lie one on another. A vertical trench shows their order and thus the change of pottery, tools and food.",
+        "The rule applies only without disturbance. Burrows, pits, wells and floods move objects. River gravels mix ages. The excavator must therefore recognise every disturbance and record each find with its layer.",
+        "Stratigraphy gives no years. But it decides whether a year measured in the laboratory makes sense.",
+        "**The earth writes from bottom to top. The art lies in noticing where somebody has torn out a page.**"
+      ],
+      "plus": [
+        {
+          "b": "Rule",
+          "t": "Superposition: the lower is older, if undisturbed."
+        },
+        {
+          "b": "Use",
+          "t": "Vertical trench for sequence, horizontal excavation for way of life."
+        }
+      ]
+    }
+  ]
+}

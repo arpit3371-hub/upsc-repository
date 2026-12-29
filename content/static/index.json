@@ -3904,5 +3904,31 @@
    "Skeletal changes due to erect posture and their implications"
   ],
   "qa": 3
+ },
+ {
+  "id": "anth-fossil-hominids",
+  "opt": "anthropology",
+  "topic": "an1l11",
+  "topics": [
+   "an1l11",
+   "an1l12",
+   "an1l13",
+   "an1l14",
+   "an1l15"
+  ],
+  "gs": "Paper I",
+  "subject": "Fossil hominids",
+  "title": "Fossil hominids: from the Australopithecines to Cro-Magnon",
+  "summary": "The fossil ancestors and cousins of man, in the order of the syllabus. For each group the note gives the discovery, the features, the distribution and the place in the family tree, with the finds of 2025 and 2026.",
+  "concepts": [
+   "Plio-Pleistocene hominids of South and East Africa: Australopithecines",
+   "Robust forms and the beginning of the genus Homo",
+   "Homo erectus in Africa, Asia and Europe",
+   "Neanderthal man",
+   "Rhodesian man and the Middle Pleistocene",
+   "Homo sapiens: Cro-Magnon, Grimaldi and Chancelade",
+   "Phylogenetic status: one tree, many branches"
+  ],
+  "qa": 3
  }
 ]

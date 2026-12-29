@@ -3728,5 +3728,27 @@
    "Problems of implementation"
   ],
   "qa": 3
+ },
+ {
+  "id": "pa-rural-development",
+  "opt": "public-administration",
+  "topic": "pa2l63",
+  "topics": [
+   "pa2l63",
+   "pa2l64",
+   "pa2l65",
+   "pa2l66"
+  ],
+  "gs": "Paper II",
+  "subject": "Rural Development",
+  "title": "Rural development: institutions, programmes, Panchayati Raj and the 73rd Amendment",
+  "summary": "Which offices India has built for its villages since Independence, how the programmes moved from advice to loans and from loans to rights, and why the panchayat, secured by the Constitution since 1993, still works mostly with the money and the staff of others.",
+  "concepts": [
+   "Institutions and agencies since Independence",
+   "Rural development programmes: foci and strategies",
+   "Decentralisation and Panchayati Raj",
+   "The 73rd Constitutional Amendment"
+  ],
+  "qa": 3
  }
 ]

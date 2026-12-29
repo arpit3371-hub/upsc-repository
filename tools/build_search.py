@@ -57,6 +57,7 @@ for d in days:
 for f in sorted(glob.glob(B + 'months/*.json'), reverse=True):
     x = J('months/' + os.path.basename(f)); m = x['month']
     for n in x['news']: add('n', n['title'], f"Monthly news, {n['subject']}, {m}", 'month-' + m, n['title'], n['text'], flat([n['text'], n.get('background', ''), n.get('pre', []), n.get('analysis', []), n.get('cases', {})]))
+for c in J('live.json')['committees']: add('l', c['name'], "Committee at work" + (f", chair: {c['chair']}" if c['chair'] else ''), 'live', c['id'], c['now'], flat([c['task'], c['now']]))
 for b in J('bank.json'): add('b', b['title'], f"Value addition, {b['type']}, {b['meta']}", 'b-' + b['id'], '', b['gist'] + ' ' + b['line'], flat([b['gist'], b['use'], b['line']]))
 for n in J('numbers.json'): add('f', n['label'], n['asof'], 'n-' + n['id'], '', n['value'] + n['unit'], flat([n['what'], n['reading']]))
 for g in J('figures.json')['groups']:

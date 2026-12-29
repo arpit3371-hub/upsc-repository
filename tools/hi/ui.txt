@@ -762,3 +762,7 @@ Name the principle or the theorem before the first step. ¦ पहले चर�
 Keep one step to a line and draw the diagram with a ruler. ¦ एक पंक्ति में एक ही चरण रखें और चित्र पैमाने से बनाएँ।
 State the final result with its unit and check it once. ¦ अंतिम परिणाम इकाई सहित लिखें और एक बार जाँचें।
 Keep one step to a line, so that the examiner can follow. ¦ एक पंक्ति में एक चरण रखें, ताकि परीक्षक समझ सके।
+Where it stands now: ¦ अब क्या स्थिति है:
+Committees at work ¦ कार्यरत समितियाँ
+~^Committees and commissions whose work is not finished or whose report awaits a decision\. Checked on (.+)\.$ ¦ वे समितियाँ और आयोग जिनका काम पूरा नहीं हुआ या जिनकी रिपोर्ट पर निर्णय बाकी है। जाँच की तिथि: $1।
+Chair: ¦ अध्यक्ष:

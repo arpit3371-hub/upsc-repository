@@ -1,0 +1,150 @@
+{
+  "updated": "2026-12-29",
+  "committees": [
+    {
+      "id": "jpc-129",
+      "name": "Joint Committee on simultaneous elections",
+      "gs": [
+        "GS2"
+      ],
+      "chair": "P.P. Chaudhary",
+      "task": "Examines the Constitution (129th Amendment) Bill, 2024 and the Union Territories Laws (Amendment) Bill, 2024.",
+      "now": "On 28 December 2026 the Lok Sabha gave it more time. The report is now due by the last day of the Budget Session of 2027.",
+      "src": {
+        "t": "ANI, 28 December 2026",
+        "u": "https://www.aninews.in/news/national/politics/lok-sabha-extends-tenure-of-jpc-on-one-nation-one-election-till-last-day-of-budget-session-202720261228132319/"
+      }
+    },
+    {
+      "id": "jpc-130",
+      "name": "Joint Committee on the 130th Amendment Bill",
+      "gs": [
+        "GS2"
+      ],
+      "chair": "Aparajita Sarangi",
+      "task": "Examines the Bill on the removal of a Prime Minister, Chief Minister or minister who stays in custody for 30 days in a row on a serious charge.",
+      "now": "On 23 December 2026 the Lok Sabha extended the time until the end of the Budget Session of 2027. The Congress and the Trinamool Congress did not join the committee.",
+      "src": {
+        "t": "Deccan Chronicle, December 2026",
+        "u": "https://www.deccanchronicle.com/nation/lok-sabha-panel-gets-time-till-2027-budget-session-to-submit-report-on-130th-amendment-bill-2016697"
+      }
+    },
+    {
+      "id": "personnel-170",
+      "name": "Standing Committee on Personnel, Public Grievances, Law and Justice",
+      "gs": [
+        "GS2"
+      ],
+      "chair": "",
+      "task": "In March 2026 it made recommendations to the Election Commission on vacancies, voting machines, protection of voter data and migrant voters.",
+      "now": "Its 170th report of 22 December 2026 says that the Election Commission has not replied to six of them. It wants the replies before the next demands for grants are examined.",
+      "src": {
+        "t": "Business Standard, 26 December 2026",
+        "u": "https://www.business-standard.com/india-news/election-commission-yet-to-respond-to-6-parliamentary-panel-recommendations-126122600494_1.html"
+      }
+    },
+    {
+      "id": "aravalli",
+      "name": "High Powered Committee on the Aravalli Hills",
+      "gs": [
+        "GS3",
+        "GS1"
+      ],
+      "chair": "",
+      "task": "Appointed by the Supreme Court. It looked for a scientific way to define and protect the Aravalli range.",
+      "now": "The Supreme Court has taken the report on record and allowed three weeks for suggestions. The next hearing is listed for 12 January 2027. Some members disagreed with parts of the report.",
+      "src": {
+        "t": "The Wire on the hearing of December 2026",
+        "u": "https://m.thewire.in/article/environment/aravallis-definition-case-sc-gives-stakeholders-three-weeks-to-file-responses-on-expert-panel-report"
+      }
+    },
+    {
+      "id": "banking",
+      "name": "High-Level Committee on Banking for Viksit Bharat",
+      "gs": [
+        "GS3"
+      ],
+      "chair": "Suresh N. Patel, former Central Vigilance Commissioner",
+      "task": "Reviews the banking sector and the rules for lending to priority sectors, and suggests reforms up to 2047. It was announced in the Union Budget for 2026-27.",
+      "now": "It was set up at the end of October 2026 for six months. On 2 and 3 December 2026 it heard the Reserve Bank, banks and industry in Mumbai. Its report is awaited.",
+      "src": {
+        "t": "PIB, 3 December 2026",
+        "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345314"
+      }
+    },
+    {
+      "id": "demography",
+      "name": "High-Level Committee on Demographic Change",
+      "gs": [
+        "GS1",
+        "GS3"
+      ],
+      "chair": "Justice Prakash Prabhakar Navlekar (retired)",
+      "task": "Studies changes of population that arise from illegal immigration and other unusual causes, and suggests measures.",
+      "now": "Set up on 26 May 2026. The report is due within one year, and the time may be extended by up to six months.",
+      "src": {
+        "t": "PIB, 26 May 2026",
+        "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2265494"
+      }
+    },
+    {
+      "id": "cpc-8",
+      "name": "Eighth Central Pay Commission",
+      "gs": [
+        "GS2",
+        "GS3"
+      ],
+      "chair": "Justice Ranjana Prakash Desai (retired)",
+      "task": "Reviews the pay, allowances and pensions of the central government.",
+      "now": "Set up in November 2025 with 18 months for its report, which is therefore expected around May 2027. In August 2026 the government told Parliament that no recommendations had been received.",
+      "src": {
+        "t": "The Hawk on the reply in Parliament",
+        "u": "https://www.thehawk.in/news/india/8th-central-pay-commission-has-not-submitted-report-yet-govt"
+      }
+    },
+    {
+      "id": "dereg",
+      "name": "High-Level Committee on Non-Financial Regulatory Reforms",
+      "gs": [
+        "GS3",
+        "GS2"
+      ],
+      "chair": "Rajiv Gauba, member of NITI Aayog",
+      "task": "Reviews licences, permissions, certificates and inspections of the central government outside the financial sector.",
+      "now": "By December 2026 it had submitted 12 reports with 746 recommendations. About 40% had been carried out, according to its chair.",
+      "src": {
+        "t": "Business Standard, December 2026",
+        "u": "https://www.business-standard.com/amp/economy/news/industry-must-support-real-wage-growth-it-s-responsible-capitalism-gauba-126121400807_1.html"
+      }
+    },
+    {
+      "id": "balakrishnan",
+      "name": "Justice K.G. Balakrishnan Commission",
+      "gs": [
+        "GS2",
+        "GS1"
+      ],
+      "chair": "Justice K.G. Balakrishnan, former Chief Justice of India",
+      "task": "Examines whether Dalits who converted to religions other than Hinduism, Sikhism and Buddhism can have Scheduled Caste status.",
+      "now": "In June 2026 the press reported that the report was ready. We found no official confirmation that it has been submitted.",
+      "src": {
+        "t": "The Statesman on conversion and reservation",
+        "u": "https://www.thestatesman.com/supplements/law/conversions-and-reservation-1503656456.html"
+      }
+    },
+    {
+      "id": "rohini",
+      "name": "Rohini Commission on the sub-categorisation of OBCs",
+      "gs": [
+        "GS2"
+      ],
+      "chair": "Justice G. Rohini (retired)",
+      "task": "Proposed how the list of Other Backward Classes could be divided so that smaller communities also gain.",
+      "now": "The report was handed to the President on 31 July 2023. It has not been made public, and no decision has been announced.",
+      "src": {
+        "t": "ThePrint",
+        "u": "https://theprint.in/india/social-justice-ministry-yet-to-receive-rohini-commission-report-minister/2714189/"
+      }
+    }
+  ]
+}

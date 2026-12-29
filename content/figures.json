@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "groups": [
   {
    "id": "economy",
@@ -369,6 +369,26 @@
       "t": "PIB, 23 November 2026",
       "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2340415"
      }
+    },
+    {
+     "l": "Pumped storage at work",
+     "v": "7.43 GW",
+     "d": "2026",
+     "n": "15.87 GW more are under construction. The plan for 2035-36 is about 100 GW.",
+     "s": {
+      "t": "Central Electricity Authority roadmap",
+      "u": "https://cea.nic.in/wp-content/uploads/news_live/2026/08/Roadmap_to_100_GW_of_Hydro_Pumped_Storage_Projects_3.pdf"
+     }
+    },
+    {
+     "l": "Cabinet support for grid storage",
+     "v": "₹14,500 crore for 92 GWh",
+     "d": "2026-27 to 2030-31",
+     "n": "60 GWh pumped storage, 30 GWh batteries, 2 GWh new technology.",
+     "s": {
+      "t": "PIB, November 2026",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2332486"
+     }
     }
    ]
   },
@@ -542,6 +562,16 @@
      "s": {
       "t": "PIB, Empowering Governance through Digital Infrastructure",
       "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298492&reg=48&lang=1"
+     }
+    },
+    {
+     "l": "Budget of the Department of Space",
+     "v": "₹13,705.63 crore",
+     "d": "2026-27",
+     "n": "The Department had asked for ₹15,604.80 crore.",
+     "s": {
+      "t": "PIB, 25 March 2026",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2245313"
      }
     }
    ]
@@ -1028,6 +1058,16 @@
       "t": "Forbes India on the Economic Survey",
       "u": "https://www.forbesindia.com/article/budget-2026/indias-health-education-spending-lags-brics-peers-despite-economic-growth/2990868/1"
      }
+    },
+    {
+     "l": "Jobs from ₹1 crore spent on education",
+     "v": "14",
+     "d": "calculation for 2022",
+     "n": "In health it is 17. Almost all of these jobs are within India.",
+     "s": {
+      "t": "Dipa Sinha and Rohit Azad, The Hindu",
+      "u": "https://www.thehindu.com/"
+     }
     }
    ]
   },
@@ -1382,6 +1422,16 @@
      "s": {
       "t": "UN, press release on the survey",
       "u": "https://www.un.org/sustainabledevelopment/blog/2026/11/e-government-survey-2026-press-release/"
+     }
+    },
+    {
+     "l": "SDG India Index",
+     "v": "71 of 100",
+     "d": "2023-24",
+     "n": "57 in 2018.",
+     "s": {
+      "t": "PIB, NITI Aayog",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2032857"
      }
     }
    ]

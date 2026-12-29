@@ -1,0 +1,4695 @@
+{
+ "date": "2026-12-29",
+ "issues": [
+  {
+   "id": "collegium-datta",
+   "title": "Who really appoints the judges? A judge answers the critics of the Collegium",
+   "gs": [
+    "GS2"
+   ],
+   "subject": "Polity and judiciary",
+   "summary": "At the end of 2026 the Collegium is criticised from outside and from within the courts. In an opinion of September 2026 Justice Dipankar Datta replied that judges do not appoint judges. In his view the executive holds the reins at every stage.",
+   "syllabus": "Structure, organisation and functioning of the judiciary; separation of powers; appointment to constitutional posts",
+   "facts": [
+    "On 23 September 2026 a Bench of Justices Dipankar Datta and Satish Chandra Sharma gave a split verdict on sending the challenge to the Election Commissioners law of 2023 to a larger Bench. The papers went to the Chief Justice of India.",
+    "The Solicitor General had compared the selection of Election Commissioners with the Collegium and spoken of judges appointing judges.",
+    "Justice Datta called this phrase a myth. He wrote that the judiciary is playing second fiddle and that the executive holds decisive control over appointments.",
+    "He said that selective clearance of names by the government leaves the Collegium with a Hobson's choice. He still called the system the most viable option for independence.",
+    "Former Chief Justice B.R. Gavai criticised the Collegium in November 2026 for disregard of merit and inclusiveness. Justice Girish Kathpalia, on retiring from the Delhi High Court, spoke of total opacity.",
+    "The Collegium grew out of the judgments of 1993 and 1998. The National Judicial Appointments Commission was struck down in 2015.",
+    "Appointments are made by the President under Articles 124 and 217."
+   ],
+   "thesis": "Independence needs a selection in which judges have the first word. The largest litigant in the country is the government. If it chose the judges, every citizen who sues the State would face a court chosen by the other side.",
+   "antithesis": "A body that writes no reasons invites suspicion. When judges choose judges behind closed doors, the poor lawyer from a small town has no way to be noticed and no way to complain. A shield for independence can become a curtain for favour.",
+   "synthesis": "Both complaints can be true at once. The Collegium is opaque towards the public, and the government is opaque towards the Collegium. The cure for both is the same: written reasons, fixed time limits and published criteria.",
+   "cross": [
+    {
+     "lens": "Judge's view",
+     "view": "Justice Dipankar Datta wrote that the executive is involved long before a recommendation takes shape."
+    },
+    {
+     "lens": "Critic from within",
+     "view": "Former Chief Justice B.R. Gavai asked for more respect for merit and for all sections of society."
+    },
+    {
+     "lens": "Government's view",
+     "view": "The Solicitor General argued that independence cannot mean freedom from every scrutiny and correction."
+    },
+    {
+     "lens": "Constitution makers",
+     "view": "Dr Ambedkar warned in 1949 that neither the President alone nor the Chief Justice alone should have the last word."
+    },
+    {
+     "lens": "Comparison",
+     "view": "Britain moved in 2005 to a Judicial Appointments Commission with lay members."
+    }
+   ],
+   "bank": [
+    "third-judges"
+   ],
+   "prelims": [
+    "Article 124 deals with the Supreme Court and Article 217 with judges of the High Courts.",
+    "The Collegium for the Supreme Court consists of the Chief Justice of India and the four senior-most judges.",
+    "The word Collegium does not occur in the Constitution.",
+    "The 99th Amendment created the National Judicial Appointments Commission. The Supreme Court struck it down in October 2015.",
+    "A split verdict of two judges is placed before the Chief Justice of India."
+   ],
+   "q": {
+    "text": "\"The Collegium is blamed for appointments that it does not control.\" Critically examine and suggest reforms.",
+    "marks": 15,
+    "intro": "Begin with the opinion of September 2026.",
+    "body": [
+     "Growth of the Collegium: 1981, 1993, 1998",
+     "What the executive controls: reports, clearance, delay",
+     "What the Collegium controls: names, reasons, transfers",
+     "NJAC judgment of 2015",
+     "Reform: criteria, reasons, time limits, secretariat"
+    ],
+    "close": "Close on openness as the best defence of independence."
+   },
+   "sources": [
+    {
+     "t": "The Hindu, 29 December 2026",
+     "u": ""
+    },
+    {
+     "t": "LiveLaw on the opinion of Justice Datta",
+     "u": "https://www.livelaw.in/top-stories/hope-present-collegium-makes-proper-choices-in-future-judiciary-playing-second-fiddle-to-executive-in-judges-appointment-justice-dipankar-datta-551439"
+    },
+    {
+     "t": "Supreme Court Observer on the split verdict",
+     "u": "https://www.scobserver.in/reports/sc-delivers-split-verdict-sends-eci-appointments-law-challenge-to-larger-bench/"
+    },
+    {
+     "t": "SCC Online: analysis of the opinion",
+     "u": "https://www.scconline.com/blog/post/2026/10/03/justice-dipankar-datta-ec-act-collegium-system-sc/"
+    }
+   ],
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Correct picture",
+       "t": "The opinion shows that every appointment passes through the government before and after the Collegium."
+      },
+      {
+       "b": "Independence",
+       "t": "Judges decide cases against the State, so the State should not choose them alone."
+      },
+      {
+       "b": "Voice from the Bench",
+       "t": "Criticism by serving and retired judges gives reform a chance that outsiders cannot create."
+      },
+      {
+       "b": "Link with elections",
+       "t": "The same case will decide who may choose the Election Commissioners."
+      },
+      {
+       "b": "Trust of citizens",
+       "t": "People obey courts because they believe in them and not because of police."
+      },
+      {
+       "b": "Faster justice",
+       "t": "Vacant posts mean delayed cases, and delay often begins with an unanswered file."
+      },
+      {
+       "b": "Diversity",
+       "t": "The debate puts women, Dalits, Adivasis and small towns on the agenda."
+      },
+      {
+       "b": "Shared duty",
+       "t": "It names two responsible actors where the public sees only one."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "No published reasons",
+       "t": "Resolutions seldom explain why one name was preferred."
+      },
+      {
+       "b": "Silent files",
+       "t": "The government can hold a name for years without saying no."
+      },
+      {
+       "b": "Split of lists",
+       "t": "Clearing some names from a list changes seniority and breaks the plan behind it."
+      },
+      {
+       "b": "Not binding",
+       "t": "Remarks in a split verdict are opinion and no law."
+      },
+      {
+       "b": "Narrow search",
+       "t": "The pool often consists of lawyers whom judges already know."
+      },
+      {
+       "b": "No complaint",
+       "t": "A rejected candidate learns nothing and can ask nobody."
+      },
+      {
+       "b": "Weak data",
+       "t": "There is no regular public report on the background of judges."
+      },
+      {
+       "b": "Temptation of blame",
+       "t": "Each side can point at the other, and the vacancy remains."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Write reasons",
+       "t": "Publish short reasons that protect privacy and explain merit."
+      },
+      {
+       "b": "Set a clock",
+       "t": "Fix a date by which the government must accept a name or return it with reasons."
+      },
+      {
+       "b": "Finish the procedure",
+       "t": "Settle the Memorandum of Procedure that has been open since 2015."
+      },
+      {
+       "b": "Create an office",
+       "t": "A permanent secretariat can collect data on candidates."
+      },
+      {
+       "b": "Widen the pool",
+       "t": "Invite applications and names from district Bars and from women lawyers."
+      },
+      {
+       "b": "Report each year",
+       "t": "Tell Parliament how many names are waiting and since when."
+      },
+      {
+       "b": "Keep lists together",
+       "t": "Do not separate names without the consent of the Collegium."
+      },
+      {
+       "b": "Study models",
+       "t": "Look at commissions in Britain and South Africa and keep a majority of judges."
+      }
+     ]
+    }
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "id": "space-economy-2026",
+   "title": "The space economy grows, the space programme waits",
+   "gs": [
+    "GS3"
+   ],
+   "subject": "Science and space",
+   "summary": "In 2026 private space companies multiplied, while the Indian Space Research Organisation made only two successful orbital launches and left money unspent. The year raises the question how a public programme and a private market should share the work.",
+   "syllabus": "Achievements of Indians in science and technology; indigenisation of technology; awareness in the field of space; public and private sector",
+   "facts": [
+    "The Department of Space asked for ₹15,604.80 crore for 2026-27 and received ₹13,705.63 crore, about 88% of the demand.",
+    "The Parliamentary Standing Committee reported on 25 March 2026 that slow spending had contributed to the lower allocation. It also noted vacancies growing since 2020-21.",
+    "In 2024-25 the Department spent ₹10,949 crore of ₹13,043 crore.",
+    "ISRO had two successful orbital launches in 2026, against about five a year in the decade before. PSLV-C62 failed on 12 January 2026, the second failure of this rocket in eight months.",
+    "Pawan Goenka, chairman of IN-SPACe, said on 21 August 2026 that ISRO would in time stop building launch vehicles and leave this to industry.",
+    "India had about 470 space start-ups in November 2026. The aim is a space economy of 44 billion dollars by 2033.",
+    "The Committee criticised that public technology was given to companies at very low prices."
+   ],
+   "thesis": "Opening space to companies is right. An agency that builds the hundredth copy of a rocket has no time for the first copy of a new one. Industry can repeat, and ISRO can explore.",
+   "antithesis": "Research does not live in a separate room. Engineers learn from building, testing and failing. If ISRO gives production away, it may lose the experience from which new rockets are born, while the State still carries the risk of private firms.",
+   "synthesis": "The division should run by function and not by building. ISRO keeps design authority, quality and enough production to go on learning. Companies receive contracts, pay fair prices for technology and share data with the public that paid for it.",
+   "cross": [
+    {
+     "lens": "Science journalist's view",
+     "view": "Vasudevan Mukunth writes in The Hindu that the growth of the space economy is not the same as the advance of the space programme."
+    },
+    {
+     "lens": "Regulator's view",
+     "view": "Pawan Goenka says that the role of ISRO is by no means shrinking and that it moves to new technology."
+    },
+    {
+     "lens": "Employees' view",
+     "view": "Nine associations of the Department asked the chairman for clarity about the future mandate."
+    },
+    {
+     "lens": "Parliament's view",
+     "view": "The Standing Committee wants better use of funds, filled posts and audits of technology transfer."
+    },
+    {
+     "lens": "Federal view",
+     "view": "Tamil Nadu, Gujarat and Karnataka have begun to support the space industry themselves."
+    }
+   ],
+   "bank": [
+    "space-410"
+   ],
+   "prelims": [
+    "IN-SPACe promotes and authorises private space activity. NewSpace India Limited is the commercial arm under the Department of Space.",
+    "PSLV has four stages, solid and liquid in turn. PSLV-C62 failed in the third stage.",
+    "NavIC is India's regional navigation system. NVS-03 belongs to its second generation.",
+    "The new launch complex at Kulasekarapattinam lies in the Thoothukudi district of Tamil Nadu.",
+    "NISAR is a joint radar satellite of NASA and ISRO."
+   ],
+   "q": {
+    "text": "How should India divide the work between ISRO and private companies so that both the space economy and the space programme gain?",
+    "marks": 15,
+    "intro": "Begin with the contrast of 2026: many start-ups and few launches.",
+    "body": [
+     "Why private participation: capacity, capital, speed",
+     "Why ISRO must keep production knowledge",
+     "Problems: vacancies, unspent funds, cheap transfer",
+     "Role of IN-SPACe and NSIL",
+     "Measures: design authority, fair price, open data, States as customers"
+    ],
+    "close": "Close on space as a public good with private partners."
+   },
+   "sources": [
+    {
+     "t": "The Hindu, 29 December 2026",
+     "u": ""
+    },
+    {
+     "t": "PIB: Standing Committee on the Department of Space",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2245313"
+    },
+    {
+     "t": "Tech Observer: the role of ISRO after the reform",
+     "u": "https://techobserver.in/news/egov/after-isro-staff-backlash-pawan-goenka-says-agencys-role-not-diminishing-328741/"
+    },
+    {
+     "t": "Business Standard on the failure of PSLV-C62",
+     "u": "https://www.business-standard.com/india-news/pslv-c62-stage-3-failure-isro-first-2026-launch-explained-126011200477_1.html"
+    }
+   ],
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "More hands",
+       "t": "Private companies bring money, ideas and factories to a field that one agency cannot fill."
+      },
+      {
+       "b": "Freedom for research",
+       "t": "ISRO can concentrate on human spaceflight, a space station and planets."
+      },
+      {
+       "b": "Jobs for engineers",
+       "t": "Hundreds of start-ups employ young people at home."
+      },
+      {
+       "b": "Service to citizens",
+       "t": "Satellites help farmers, fishers, forests and rescue teams."
+      },
+      {
+       "b": "State as customer",
+       "t": "A constellation of twelve satellites with a government as first buyer gives firms security."
+      },
+      {
+       "b": "Decentralisation",
+       "t": "States can order solutions for water, crops and disasters."
+      },
+      {
+       "b": "Strategic strength",
+       "t": "A broad industry makes the country less dependent on foreign launches."
+      },
+      {
+       "b": "Test of reform",
+       "t": "The rules since 2020 show whether a market can serve a public aim."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Few launches",
+       "t": "Two successes in a year do not support the dream of fifty."
+      },
+      {
+       "b": "Unspent money",
+       "t": "Funds that return unused weaken the next demand."
+      },
+      {
+       "b": "Empty chairs",
+       "t": "Missing engineers delay projects more than missing money."
+      },
+      {
+       "b": "Secret failures",
+       "t": "The report on the PSLV failures has not been published."
+      },
+      {
+       "b": "Cheap knowledge",
+       "t": "A device for fishers was licensed for ₹6,000, and its use was not checked."
+      },
+      {
+       "b": "High barriers",
+       "t": "A net worth of ₹1,000 crore for operators of the new launch site shuts out young firms."
+      },
+      {
+       "b": "Wrong yardsticks",
+       "t": "Counting start-ups says nothing about reliability or science."
+      },
+      {
+       "b": "Risk stays public",
+       "t": "The State pays for ranges, research and demand, while profits are private."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Fill the posts",
+       "t": "Recruit in one campaign with training in the centres."
+      },
+      {
+       "b": "Keep the design",
+       "t": "ISRO should remain design authority for every national rocket."
+      },
+      {
+       "b": "Publish failures",
+       "t": "A technical summary builds trust and teaches industry."
+      },
+      {
+       "b": "Fair price",
+       "t": "Value technology before transfer and ask for a share of later income."
+      },
+      {
+       "b": "Open the door",
+       "t": "Lower the threshold for small firms through consortia."
+      },
+      {
+       "b": "Measure services",
+       "t": "Report warnings delivered, data opened and areas served."
+      },
+      {
+       "b": "Use the States",
+       "t": "Let them share the cost of satellites for farming and disasters."
+      },
+      {
+       "b": "Law for space",
+       "t": "Pass a space activities law on liability, licences and insurance."
+      }
+     ]
+    }
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "id": "cattle-bill",
+   "title": "Karnataka's cattle Bill: when reverence meets the economics of the farm",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "subject": "Agriculture and polity",
+   "summary": "The Karnataka legislature passed a new Bill on the protection of cows and cattle on 11 December 2026. It punishes vigilantism and also raises penalties for slaughter. A lawyer and a veterinary scientist argue that it overlooks how farmers really manage a herd.",
+   "syllabus": "Directive Principles; economics of animal rearing; government policies and their design; State legislation",
+   "facts": [
+    "The Karnataka Protection of Cow and Preservation of Cattle Bill, 2026 is to replace the law of 2020. Reports said after its passage that the assent of the Governor was awaited.",
+    "It forbids the slaughter of cows and calves of all ages, and of bulls, bullocks and buffaloes below 13 years.",
+    "Reports name three to seven years of prison and a fine of ₹2 lakh to ₹5 lakh for each animal. Vigilantism becomes an offence.",
+    "Article 48 asks the State to organise animal husbandry on modern lines and to prohibit the slaughter of cows, calves and other milch and draught cattle.",
+    "In 2005 a Bench of seven judges upheld by 6:1 a total ban in Gujarat that included bulls and bullocks.",
+    "The cattle of Karnataka fell from 108 lakh in 1992 to 84.6 lakh in 2019. In Uttar Pradesh buffaloes rose to 350 lakh, while cattle fell to 188 lakh.",
+    "On 13 July 2026 the Supreme Court stayed an order of the Madras High Court that had banned cow slaughter in Tamil Nadu completely."
+   ],
+   "thesis": "The Constitution itself asks for protection of cattle, and the Supreme Court has accepted strict laws. For millions the cow is part of worship and family life. A law that also punishes self-appointed guardians protects both the animal and the citizen.",
+   "antithesis": "A farmer cannot feed an animal that gives neither milk nor work for ten more years. If he may not sell it openly, he sells it secretly and cheaply, or lets it loose. Then the crop of the neighbour pays for the law.",
+   "synthesis": "Protection succeeds where somebody pays for it. If society wants old cattle to live, it must share the cost of fodder and shelter. Native breeds deserve special care, and decisions on sick or useless animals should rest on veterinary knowledge.",
+   "cross": [
+    {
+     "lens": "Legal scholar's view",
+     "view": "Faizan Mustafa points out that the burden falls on traders, while no law obliges a farmer to keep an uneconomic animal."
+    },
+    {
+     "lens": "Veterinary view",
+     "view": "Abdul Samad recalls that dairy farming works by culling and selecting, and that calves must be born every 13 to 15 months."
+    },
+    {
+     "lens": "Believer's view",
+     "view": "For many Hindus the protection of the cow is a duty and no matter of cost."
+    },
+    {
+     "lens": "Federal view",
+     "view": "Preservation of stock is a subject of the State List, so rules differ from State to State."
+    },
+    {
+     "lens": "Environment",
+     "view": "Large herds without use need fodder and add methane."
+    }
+   ],
+   "bank": [
+    "balaji-freebies"
+   ],
+   "prelims": [
+    "Article 48 belongs to the Directive Principles and is not enforceable by a court.",
+    "Preservation, protection and improvement of stock is Entry 15 of the State List.",
+    "The Livestock Census is held about every five years. The twentieth took place in 2019.",
+    "The Rashtriya Gokul Mission of 2014 supports indigenous breeds.",
+    "Indigenous humped cattle are called Bos indicus."
+   ],
+   "q": {
+    "text": "Laws for the protection of cattle rest on Article 48. Discuss how they can be reconciled with the livelihood of farmers.",
+    "marks": 10,
+    "intro": "Begin with the Karnataka Bill of December 2026.",
+    "body": [
+     "Article 48: two parts, science and protection",
+     "Judgment of 2005",
+     "Economics of dairy farming",
+     "Effects: secret trade, stray cattle",
+     "Way: support for shelters, native breeds, veterinary certificates"
+    ],
+    "close": "Close on a law that shares the cost of its own ideal."
+   },
+   "sources": [
+    {
+     "t": "The Hindu, 29 December 2026",
+     "u": ""
+    },
+    {
+     "t": "The News Minute: the Assembly passes the Bill",
+     "u": "https://www.thenewsminute.com/karnataka/karnataka-assembly-passes-new-cattle-protection-bill-hikes-penalties"
+    },
+    {
+     "t": "Siasat Daily: vigilantism becomes punishable",
+     "u": "https://www.siasat.com/karnataka-passes-anti-cow-slaughter-bill-makes-vigilantism-punishable-3599378/"
+    },
+    {
+     "t": "LiveLaw: stay of the Madras High Court order",
+     "u": "https://www.livelaw.in/top-stories/supreme-court-stays-madras-high-courts-order-banning-cow-slaughter-in-tamil-nadu-540923"
+    }
+   ],
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Against vigilantes",
+       "t": "Punishing private guards returns the use of force to the State."
+      },
+      {
+       "b": "Constitutional aim",
+       "t": "The Bill refers to a duty that the Constitution itself names."
+      },
+      {
+       "b": "Native breeds",
+       "t": "Hardy Indian cattle bear heat and disease better and deserve protection."
+      },
+      {
+       "b": "Milk economy",
+       "t": "Dairying gives small farmers and women a daily income."
+      },
+      {
+       "b": "Federal choice",
+       "t": "States can answer local customs in their own way."
+      },
+      {
+       "b": "Debate on evidence",
+       "t": "Census data allow a sober look at a subject full of feeling."
+      },
+      {
+       "b": "Animal welfare",
+       "t": "Rules on transport can reduce cruelty."
+      },
+      {
+       "b": "Lesson in law making",
+       "t": "The case shows how a good aim can fail through wrong incentives."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Who pays",
+       "t": "The law asks for care and names nobody who bears the cost."
+      },
+      {
+       "b": "Age without proof",
+       "t": "Animals have no birth certificate, and prison depends on the age of 13 years."
+      },
+      {
+       "b": "No veterinarian",
+       "t": "According to the authors, power moves from veterinary officers to revenue officers."
+      },
+      {
+       "b": "Buffaloes included",
+       "t": "They are another species and were not at the centre of the constitutional debate."
+      },
+      {
+       "b": "Machines changed farming",
+       "t": "Working bullocks of native breeds fell from 34.7 lakh to 13.7 lakh between 1997 and 2019."
+      },
+      {
+       "b": "Hidden trade",
+       "t": "Strict bans push the sale into secrecy and lower the price for the farmer."
+      },
+      {
+       "b": "Stray animals",
+       "t": "Abandoned cattle destroy crops and cause accidents."
+      },
+      {
+       "b": "Heavy penalties",
+       "t": "Long prison terms frighten honest farmers away from cattle."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Share the cost",
+       "t": "Pay a monthly sum for old animals or finance shelters with public accounts."
+      },
+      {
+       "b": "Certify by science",
+       "t": "Let a veterinary doctor decide on sick and unproductive animals."
+      },
+      {
+       "b": "Focus on native breeds",
+       "t": "Direct the strongest protection to breeds at risk."
+      },
+      {
+       "b": "Use better breeding",
+       "t": "Sex-sorted semen reduces unwanted male calves."
+      },
+      {
+       "b": "Earn from dung",
+       "t": "Biogas and compost give value to animals without milk."
+      },
+      {
+       "b": "Tag every animal",
+       "t": "A national number would show age, owner and movement."
+      },
+      {
+       "b": "Protect the trader too",
+       "t": "Legal transport with papers needs protection by the police."
+      },
+      {
+       "b": "Review after two years",
+       "t": "Publish data on herds, stray cattle and cases, and correct the law."
+      }
+     ]
+    }
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "id": "cuba-strikes",
+   "title": "American strikes on Cuba: the oldest rule of the Charter under fire",
+   "gs": [
+    "GS2"
+   ],
+   "subject": "International relations",
+   "summary": "On 28 December 2026 the world learned of American air strikes on Havana. Washington speaks of defence against drones and missiles. Many governments and lawyers see a breach of the ban on force. India called the events deeply concerning.",
+   "syllabus": "Effect of policies of developed countries on India's interests; important international institutions; India and global groupings",
+   "facts": [
+    "The United States said that it acted against a build-up of offensive drones and missiles in Cuba. The President of Cuba denied having such weapons and spoke of one injured person.",
+    "News reports said that American intelligence had found no evidence of a serious or imminent threat.",
+    "UN Secretary-General António Guterres called the attack a violation of international law. The Security Council was to meet in an emergency session on 29 December.",
+    "France, China and Russia condemned the strikes. Britain did not go as far as condemnation. Cuba broke off diplomatic relations with Washington.",
+    "India spoke of serious implications for peace in the region and asked for restraint, respect for sovereignty and dialogue. It did not use the word condemn.",
+    "In 1962 President Kennedy gave an assurance against an invasion of Cuba when the Soviet Union withdrew its missiles.",
+    "In January 2026 American forces had seized President Nicolás Maduro of Venezuela, and fuel for Cuba became scarce afterwards."
+   ],
+   "thesis": "Article 2(4) of the Charter forbids the use of force against another State. The only exceptions are self-defence after an armed attack and a decision of the Security Council. Neither has been shown. If the strongest State may judge its own case, the rule is dead for all.",
+   "antithesis": "Washington argues that nobody can wait until drones arrive ninety miles from its coast. States have long claimed a right to act before an attack that is truly imminent. A Council blocked by vetoes, they add, protects nobody.",
+   "synthesis": "A right to act early can exist only with proof of an imminent danger, and proof must be shown to others. The path of 1962 is instructive. The two powers came closer to war than ever, and a quarantine, letters and a promise ended the crisis without an invasion.",
+   "cross": [
+    {
+     "lens": "Realist view",
+     "view": "John Mearsheimer argues in The Tragedy of Great Power Politics that a great power wants no rival near its own region. This explains such acts and does not justify them."
+    },
+    {
+     "lens": "Just war view",
+     "view": "Michael Walzer allows a first strike only where waiting would seriously endanger a State. Fear alone is not enough."
+    },
+    {
+     "lens": "Legal view",
+     "view": "In Nicaragua v. United States (1986) the International Court of Justice tied self-defence to an armed attack, necessity and proportion."
+    },
+    {
+     "lens": "View of the South",
+     "view": "South Africa spoke of a crime of aggression. Many former colonies hear old doctrines in new words."
+    },
+    {
+     "lens": "India's interest",
+     "view": "New Delhi has concluded an interim trade deal with Washington and speaks for sovereignty in the South. Its careful language tries to hold both."
+    }
+   ],
+   "bank": [
+    "learning-resources"
+   ],
+   "prelims": [
+    "Article 2(4) of the UN Charter forbids the threat or use of force. Article 51 recognises self-defence if an armed attack occurs.",
+    "Measures of self-defence must be reported to the Security Council at once.",
+    "Cuba lies between the Caribbean Sea and the Gulf of Mexico. The Straits of Florida separate it from the United States.",
+    "The Bay of Pigs invasion failed in April 1961. The missile crisis followed in October 1962.",
+    "The naval base of Guantánamo Bay lies in the south-east of Cuba."
+   ],
+   "q": {
+    "text": "\"The ban on force in the UN Charter is broken most easily by those who wrote it.\" Discuss with reference to recent events and to India's response.",
+    "marks": 15,
+    "intro": "Begin with the strikes on Havana and Article 2(4).",
+    "body": [
+     "Charter rules: 2(4), 51, Chapter VII",
+     "Claim of anticipatory self-defence",
+     "Nicaragua judgment",
+     "Veto and paralysis",
+     "India: sovereignty, trade, voice of the South",
+     "Way forward"
+    ],
+    "close": "Close on rules as the protection of those without power."
+   },
+   "sources": [
+    {
+     "t": "The Hindu, 29 December 2026",
+     "u": ""
+    },
+    {
+     "t": "Al Jazeera: reactions of the world",
+     "u": "https://aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba"
+    },
+    {
+     "t": "Al Jazeera: legal experts on the strike",
+     "u": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law"
+    },
+    {
+     "t": "The Wire on the Indian statement",
+     "u": "https://m.thewire.in/article/world/india-calls-us-strike-on-cuba-deeply-concerning-refrains-from-condemnation-as-brics-allies-slam-washington"
+    },
+    {
+     "t": "US State Department, history of the missile crisis",
+     "u": "https://history.state.gov/milestones/1961-1968/cuban-missile-crisis"
+    },
+    {
+     "t": "The Indian Express, 29 December 2026",
+     "u": ""
+    }
+   ],
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Core rule at stake",
+       "t": "The ban on force is the foundation on which the United Nations was built."
+      },
+      {
+       "b": "Weight of the actor",
+       "t": "A permanent member of the Council has special duties and special power."
+      },
+      {
+       "b": "Example for others",
+       "t": "Each unpunished strike becomes an argument for the next State."
+      },
+      {
+       "b": "Nuclear memory",
+       "t": "Cuba is the place where the world came nearest to nuclear war."
+      },
+      {
+       "b": "Regional shock",
+       "t": "After Venezuela the small States of the Caribbean feel unsafe."
+      },
+      {
+       "b": "Test for India",
+       "t": "A speaker for the Global South is asked what sovereignty means when a partner breaks it."
+      },
+      {
+       "b": "Oil and trade",
+       "t": "Tension near the Gulf of Mexico can raise prices for importers like India."
+      },
+      {
+       "b": "Role of Congress",
+       "t": "American lawyers also ask whether the President needed the consent of the legislature."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Facts are young",
+       "t": "The reports are only a day old, and numbers of victims and targets may change."
+      },
+      {
+       "b": "Veto",
+       "t": "The Council can debate, but one member can stop every decision on itself."
+      },
+      {
+       "b": "Courts are slow",
+       "t": "A judgment on such a strike would take years, if jurisdiction exists at all."
+      },
+      {
+       "b": "Open question of law",
+       "t": "The Court left the case of an imminent attack undecided in 1986."
+      },
+      {
+       "b": "Divided answers",
+       "t": "Governments weigh trade and alliances before they choose a word."
+      },
+      {
+       "b": "Suffering of civilians",
+       "t": "Lack of fuel and power had weakened Cuba before the first bomb."
+      },
+      {
+       "b": "Risk of reply",
+       "t": "A counterstroke could start a war that nobody planned."
+      },
+      {
+       "b": "Weak united voice",
+       "t": "Regional bodies in Latin America are split between left and right."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Stop first",
+       "t": "A ceasefire and open channels between the two capitals come before all else."
+      },
+      {
+       "b": "Show the evidence",
+       "t": "Claims about drones should go to neutral inspectors."
+      },
+      {
+       "b": "Use the Assembly",
+       "t": "Under Uniting for Peace the General Assembly can speak when the Council is blocked."
+      },
+      {
+       "b": "Offer mediation",
+       "t": "Mexico, Brazil, Norway or the Vatican know both sides."
+      },
+      {
+       "b": "Humanitarian corridor",
+       "t": "Fuel, food and medicine must reach civilians."
+      },
+      {
+       "b": "A clear Indian line",
+       "t": "India can name the principle of Article 2(4) without breaking ties with anybody."
+      },
+      {
+       "b": "Prepare for prices",
+       "t": "Oil reserves and several suppliers reduce the damage of distant wars."
+      },
+      {
+       "b": "Reform the veto",
+       "t": "Support the demand that it should not be used in matters of aggression."
+      }
+     ]
+    }
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "id": "un-caretaker",
+   "title": "A caretaker at the top of the United Nations",
+   "gs": [
+    "GS2"
+   ],
+   "subject": "International relations",
+   "summary": "After eleven straw polls the Security Council could not agree on a successor to António Guterres. Catherine Pollard of Guyana will lead the United Nations from 1 January to 28 February 2027. She is the first woman in this chair, though only for two months.",
+   "syllabus": "Important international institutions, agencies and fora, their structure and mandate",
+   "facts": [
+    "The term of António Guterres ends on 31 December 2026. He declined to stay longer.",
+    "The General Assembly appointed Under-Secretary-General Catherine Pollard as caretaker for the first two months of 2027.",
+    "Article 97 of the Charter says that the Secretary-General is appointed by the General Assembly on the recommendation of the Security Council.",
+    "In the tenth poll no candidate was free from opposition. Rebeca Grynspan of Costa Rica had the strongest support, followed by Rafael Grossi of Argentina and Lana Nusseibeh of the United Arab Emirates.",
+    "By custom the post should go to Latin America and the Caribbean this time. Custom is not law.",
+    "In November 1961, after the death of Dag Hammarskjöld, U Thant was made acting Secretary-General. He was appointed in full a year later.",
+    "The organisation also lacks money, because some members have not paid their dues. In 2025 cuts in budget and staff began."
+   ],
+   "thesis": "The deadlock harms an organisation that is needed more than ever. With wars in several regions the world needs a person who can telephone every capital with full authority. A caretaker can keep the lights on, and hardly more.",
+   "antithesis": "A short pause can be better than a bad choice. A candidate forced through by one bloc would begin without trust. The interim shows that the house can work under an experienced civil servant, and that a woman can lead it.",
+   "synthesis": "The interim should be used to change the method. The Council may recommend, but nothing in the Charter forbids it to present more than one name. A choice made by the whole Assembly would give the next Secretary-General a stronger voice towards the five.",
+   "cross": [
+    {
+     "lens": "Scholar on the office",
+     "view": "Simon Chesterman edited a book with the title Secretary or General? The question describes the office exactly: servant of the States or leader with a voice of his own."
+    },
+    {
+     "lens": "Scholar on the system",
+     "view": "Thomas G. Weiss distinguishes the UN of States, the UN of officials and the UN of experts and civil society. The first often blames the second for its own refusal to act."
+    },
+    {
+     "lens": "Former official",
+     "view": "Raja Karthikeya writes in The Hindu that the five permanent members disagree on much and agree in keeping the choice for themselves."
+    },
+    {
+     "lens": "View of an analyst",
+     "view": "Daniel Forti of the International Crisis Group speaks of a leadership vacuum at a moment that needs a strong hand."
+    },
+    {
+     "lens": "India's view",
+     "view": "India asks for reform of the Council and for more weight of the Assembly, where the South has the majority."
+    }
+   ],
+   "bank": [
+    "u-thant-1961"
+   ],
+   "prelims": [
+    "The Charter names no length for the term of the Secretary-General. Five years are practice since a resolution of 1946.",
+    "The first Secretary-General was Trygve Lie of Norway. No woman has held the office in full.",
+    "A recommendation needs nine votes in the Council without a veto.",
+    "Straw polls are informal. Coloured ballots show whether a No comes from a permanent member.",
+    "Guyana lies on the north-eastern coast of South America. English is its official language."
+   ],
+   "q": {
+    "text": "The selection of the UN Secretary-General shows the strength and the weakness of the United Nations. Discuss.",
+    "marks": 10,
+    "intro": "Begin with the caretaker of January 2027.",
+    "body": [
+     "Article 97 and practice",
+     "Power of the five",
+     "Regional rotation and gender",
+     "Cost of delay",
+     "Reform: several names, one term, open hearings"
+    ],
+    "close": "Close on an office that can persuade only if many have chosen it."
+   },
+   "sources": [
+    {
+     "t": "The Hindu, 29 December 2026",
+     "u": ""
+    },
+    {
+     "t": "Security Council Report: the eleventh straw poll",
+     "u": "https://www.securitycouncilreport.org/whatsinblue/2026/12/eleventh-security-council-straw-poll-on-un-secretary-general-candidates.php"
+    },
+    {
+     "t": "Selection of 2026, overview",
+     "u": "https://en.wikipedia.org/wiki/2026_United_Nations_Secretary-General_selection"
+    },
+    {
+     "t": "United Nations: appointment process",
+     "u": "https://www.un.org/sg/en/node/9427"
+    }
+   ],
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "First woman",
+       "t": "A barrier of eighty years has been opened, even if only for a short time."
+      },
+      {
+       "b": "Continuity",
+       "t": "A veteran of 37 years knows the staff, the budget and the rules."
+      },
+      {
+       "b": "Mirror of the powers",
+       "t": "The deadlock shows how deep the split among the five has become."
+      },
+      {
+       "b": "Voice of small States",
+       "t": "Guyana, a small country, leads the largest organisation of the world."
+      },
+      {
+       "b": "Vision at stake",
+       "t": "The next leader will influence whether the UN keeps development, rights and climate or shrinks to security."
+      },
+      {
+       "b": "Precedent",
+       "t": "The case of U Thant shows that an interim leader can grow into the office."
+      },
+      {
+       "b": "Chance for reform",
+       "t": "Two months of pause can start a debate about the method of choice."
+      },
+      {
+       "b": "India's stake",
+       "t": "Peacekeepers, trade routes and Council reform depend on a working Secretariat."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Short mandate",
+       "t": "Governments may wait for the successor and avoid promises."
+      },
+      {
+       "b": "Little authority",
+       "t": "A caretaker can hardly appoint a new team or launch a plan."
+      },
+      {
+       "b": "Secret bargaining",
+       "t": "The public learns the numbers of the polls and seldom the reasons."
+      },
+      {
+       "b": "Conflict of interest",
+       "t": "A candidate on leave from a government post raises doubts about neutrality."
+      },
+      {
+       "b": "Empty purse",
+       "t": "Unpaid dues force cuts, whoever leads."
+      },
+      {
+       "b": "Rule of one name",
+       "t": "The Assembly is asked to agree and not to choose."
+      },
+      {
+       "b": "Regional quarrel",
+       "t": "Rotation is ignored when it does not suit a bloc."
+      },
+      {
+       "b": "Tired staff",
+       "t": "Uncertainty about posts makes good people leave."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Fix a deadline",
+       "t": "The Council should present a result before the end of February."
+      },
+      {
+       "b": "Several names",
+       "t": "Recommend two or three persons and let the Assembly vote."
+      },
+      {
+       "b": "One long term",
+       "t": "A single term of seven years would free the holder from seeking votes."
+      },
+      {
+       "b": "Open hearings",
+       "t": "Candidates should answer the Assembly and civil society in public."
+      },
+      {
+       "b": "Leave other offices",
+       "t": "A candidate should resign from national posts."
+      },
+      {
+       "b": "Pay the dues",
+       "t": "Members in arrears should lose votes as Article 19 foresees."
+      },
+      {
+       "b": "Balance of women",
+       "t": "Nominate at least as many women as men."
+      },
+      {
+       "b": "India's part",
+       "t": "India can gather the South behind a common proposal on the method."
+      }
+     ]
+    }
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "id": "icj-2026",
+   "title": "The World Court in 2026: genocide, strike and the limits of a judgment",
+   "gs": [
+    "GS2"
+   ],
+   "subject": "International relations",
+   "summary": "In 2026 the International Court of Justice for the first time held a State responsible for committing genocide. It also found that a labour convention protects the right to strike. Many other cases will go on until 2029.",
+   "syllabus": "Important international institutions; India and its neighbourhood; mechanisms for the settlement of disputes; labour",
+   "facts": [
+    "On 19 November 2026 the Court decided The Gambia v. Myanmar. By nine votes to six it held Myanmar responsible for genocide against the Rohingya.",
+    "Eleven of fifteen judges found that Myanmar had failed to punish genocide. Fourteen rejected the claim of direct and public incitement.",
+    "The Court spoke of restitution and of a safe, voluntary and dignified return. It did not order citizenship.",
+    "On 21 May 2026 it gave an advisory opinion by ten votes to four: the ILO Convention No. 87 of 1948 protects the right to strike.",
+    "The opinion does not decide how far this right goes. The ILO called it the first question of its kind put to the Court.",
+    "In South Africa v. Israel the rejoinder of Israel is due by 22 May 2029. No final finding has been made.",
+    "New is a case of June 2026 in which the Democratic Republic of the Congo accuses Rwanda of violating human rights."
+   ],
+   "thesis": "The year shows that law can reach a State, even years after the crime. The Gambia, a small country far away, spoke for a persecuted people. A judgment gives the victims a truth that no government can erase.",
+   "antithesis": "The Court has no police. Many of the victims still live in camps in Bangladesh. The case took seven years, six judges dissented, and the Rohingya themselves were no party. A right that comes so late may comfort historians more than families.",
+   "synthesis": "A judgment is the beginning of pressure and not the end of suffering. Its use depends on neighbours, on the Security Council and on courts that try persons. For the region the practical question is a safe return, and here India and Bangladesh share an interest.",
+   "cross": [
+    {
+     "lens": "Legal historian",
+     "view": "Philippe Sands tells in East West Street how Raphael Lemkin gave the word genocide to law and Hersch Lauterpacht the protection of the individual. The judgment stands in the line of both."
+    },
+    {
+     "lens": "Dissenting voice",
+     "view": "Judge Aurescu doubted that The Gambia could represent the interests of the Rohingya."
+    },
+    {
+     "lens": "Worker's view",
+     "view": "For unions the opinion on Convention No. 87 confirms that the freedom to organise is empty without the freedom to stop work."
+    },
+    {
+     "lens": "Employer's view",
+     "view": "Employers' groups in the ILO had argued for years that the text does not mention strikes."
+    },
+    {
+     "lens": "India's view",
+     "view": "India has not ratified Convention No. 87. Its Supreme Court treats the strike as a statutory and not a fundamental right."
+    }
+   ],
+   "bank": [
+    "gambia-myanmar"
+   ],
+   "prelims": [
+    "The International Court of Justice at The Hague has 15 judges, elected for nine years by the General Assembly and the Security Council.",
+    "Only States can be parties before it. Persons are tried by the International Criminal Court.",
+    "The Genocide Convention was adopted on 9 December 1948.",
+    "Judgments bind the parties. Advisory opinions do not bind.",
+    "Under Article 94 of the Charter a State can go to the Security Council if a judgment is not obeyed."
+   ],
+   "q": {
+    "text": "What did the judgments and opinions of the International Court of Justice in 2026 add to international law, and where do they meet their limits?",
+    "marks": 15,
+    "intro": "Begin with 19 November 2026.",
+    "body": [
+     "Genocide: intent, duty to prevent and punish",
+     "Standing of States not directly injured",
+     "Right to strike",
+     "Limits: consent, time, enforcement",
+     "Meaning for South Asia"
+    ],
+    "close": "Close on law as slow power."
+   },
+   "sources": [
+    {
+     "t": "The Hindu, 29 December 2026",
+     "u": ""
+    },
+    {
+     "t": "International Court of Justice: summary of the judgment of 19 November 2026",
+     "u": "https://www.icj-cij.org/sites/default/files/case-related/178/178-20261119-sum-01-00-en.pdf"
+    },
+    {
+     "t": "International Court of Justice: opinion of 21 May 2026",
+     "u": "https://www.icj-cij.org/sites/default/files/case-related/191/191-20260521-adv-01-00-en.pdf"
+    },
+    {
+     "t": "Lawfare on the judgment",
+     "u": "https://www.lawfaremedia.org/article/parsing-the-icj-s-judgment-in-the-gambia-v.-myanmar"
+    },
+    {
+     "t": "ILO on the opinion",
+     "u": "https://www.ilo.org/topics-and-sectors/freedom-association/interpretation-convention-no-87-respect-right-strike"
+    }
+   ],
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "First of its kind",
+       "t": "No State had been held responsible by the Court for committing genocide itself."
+      },
+      {
+       "b": "Any State may speak",
+       "t": "A country that is not injured can defend a duty owed to all."
+      },
+      {
+       "b": "Truth on record",
+       "t": "The findings will guide other courts, historians and teachers."
+      },
+      {
+       "b": "Hope of return",
+       "t": "The Rohingya receive a legal basis for restitution."
+      },
+      {
+       "b": "Labour rights",
+       "t": "The opinion strengthens workers where national law is silent."
+      },
+      {
+       "b": "Peaceful method",
+       "t": "Belize and Honduras, Mexico and Ecuador argue before judges and not with soldiers."
+      },
+      {
+       "b": "Work for small States",
+       "t": "The Court is one of few places where Gambia and a military government stand on equal ground."
+      },
+      {
+       "b": "Regional meaning",
+       "t": "India and Bangladesh carry the effects of the flight of the Rohingya."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "No enforcement of its own",
+       "t": "The Security Council must act, and vetoes can stop it."
+      },
+      {
+       "b": "Slow",
+       "t": "The Myanmar case lasted from 2019 to 2026."
+      },
+      {
+       "b": "Divided Bench",
+       "t": "Nine to six shows how hard it is to prove intent."
+      },
+      {
+       "b": "Victims outside",
+       "t": "The people concerned had no seat in the courtroom."
+      },
+      {
+       "b": "No citizenship",
+       "t": "The root of the problem, the law on nationality, was not touched."
+      },
+      {
+       "b": "Consent needed",
+       "t": "Many disputes never reach the Court, because a State refuses."
+      },
+      {
+       "b": "Opinions only advise",
+       "t": "The strike opinion does not change national law by itself."
+      },
+      {
+       "b": "Political pressure",
+       "t": "Great powers ignore orders that displease them."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Plan the return",
+       "t": "ASEAN, Bangladesh and the UN should agree on steps with safety on the ground."
+      },
+      {
+       "b": "Report openly",
+       "t": "The report that Myanmar owes within two years should be public."
+      },
+      {
+       "b": "Bring in the victims",
+       "t": "Create a body in which the Rohingya decide on compensation."
+      },
+      {
+       "b": "Join the tracks",
+       "t": "Share evidence with courts that try individuals."
+      },
+      {
+       "b": "India as neighbour",
+       "t": "Offer training, relief and quiet diplomacy with Naypyidaw and Dhaka."
+      },
+      {
+       "b": "Review the labour codes",
+       "t": "Check whether Indian rules on strikes fit the opinion."
+      },
+      {
+       "b": "Accept the Court",
+       "t": "More States should declare that they recognise its jurisdiction."
+      },
+      {
+       "b": "Support its budget",
+       "t": "More judges' staff would shorten the cases."
+      }
+     ]
+    }
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "id": "sdg-budgeting",
+   "title": "A label for every rupee: how States can tie budgets to the global goals",
+   "gs": [
+    "GS3",
+    "GS2"
+   ],
+   "subject": "Economy and governance",
+   "summary": "Budgets tell who spends the money and seldom what it is for. A guide by NITI Aayog, prepared with the Comptroller and Auditor General and the UN Development Programme, shows States how to connect each scheme with a target of the Sustainable Development Goals.",
+   "syllabus": "Government budgeting; inclusive growth; development processes; accountability and institutional measures",
+   "facts": [
+    "The States together have budgeted close to ₹69 lakh crore for 2026-27, about 60% of all government spending.",
+    "The Sustainable Development Goals consist of 17 goals and 169 targets to be reached by 2030.",
+    "India's score in the SDG India Index rose from 57 in 2018 to 71 in 2023-24.",
+    "The Guide on Mapping State Budgets to the SDGs was published at the end of September 2026.",
+    "Officials of 32 States and Union Territories attended a national workshop on the method at Kolkata on 29 September 2026.",
+    "Haryana has aligned five budgets with the goals, Meghalaya four. Odisha has prepared such a budget since 2021-22, and West Bengal has built the tags into its financial system.",
+    "The guide says that 60% of spending tagged on good evidence is worth more than 95% on loose grounds."
+   ],
+   "thesis": "A budget with labels can be read by a citizen. If a State is weak in children's nutrition and spends little on it, everybody can see the reason. If it spends much and nothing changes, everybody can ask about the scheme.",
+   "antithesis": "A label costs nothing and changes nothing. A department can paste a goal on last year's figure and call it reform. India has had performance budgets and outcome budgets, and most of them ended as annexures.",
+   "synthesis": "Tags help only if they are used before the decision and checked after it. The part of the auditor is therefore the most promising idea in the guide. A tag that enters the accounts can be audited, and what can be audited is written with more care.",
+   "cross": [
+    {
+     "lens": "Planner's view",
+     "view": "Rajib Kumar Sen of NITI Aayog and Angela Lusigi of UNDP want a budget statement on the goals in every State from 2027-28."
+    },
+    {
+     "lens": "Theory of budgeting",
+     "view": "Aaron Wildavsky explained in 1964 that budgets grow from last year's base. Tags try to begin from the result."
+    },
+    {
+     "lens": "Auditor's view",
+     "view": "The Comptroller and Auditor General examined India's readiness for the goals already in 2019."
+    },
+    {
+     "lens": "Local view",
+     "view": "Panchayats and towns deliver many services, and their budgets are not yet tagged."
+    }
+   ],
+   "bank": [
+    "devolution-index"
+   ],
+   "prelims": [
+    "The SDG India Index is published by NITI Aayog. Its first edition appeared in 2018.",
+    "The 17 goals were adopted by the UN General Assembly in September 2015 as a part of Agenda 2030.",
+    "The accounts of States are kept in the form prescribed under Article 150 on the advice of the Comptroller and Auditor General.",
+    "Centrally sponsored schemes are financed jointly by the Union and the States.",
+    "Gender budgeting began in the Union Budget in 2005-06."
+   ],
+   "q": {
+    "text": "Can tagging of budgets to the Sustainable Development Goals improve the quality of public spending in the States?",
+    "marks": 10,
+    "intro": "Begin with the size of State spending and the guide of September 2026.",
+    "body": [
+     "What tagging means",
+     "Gains: visibility, priority, audit",
+     "Risks: loose labels, extra paper",
+     "Conditions: before the budget, in the accounts, debate",
+     "Extension to districts and panchayats"
+    ],
+    "close": "Close on the difference between a label and a decision."
+   },
+   "sources": [
+    {
+     "t": "The Hindu, 29 December 2026",
+     "u": ""
+    },
+    {
+     "t": "UNDP India: Guide on Mapping State Budgets to the SDGs",
+     "u": "https://www.undp.org/india/publications/guide-mapping-state-budgets-sdgs"
+    },
+    {
+     "t": "Observer Research Foundation on SDG budget tagging",
+     "u": "https://www.orfonline.org/expert-speak/splitting-the-rupee-getting-sdg-budget-tagging-right-in-indian-states"
+    },
+    {
+     "t": "PIB: SDG India Index 2023-24",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2032857"
+    }
+   ],
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Money meets aim",
+       "t": "Each scheme shows which target it should serve."
+      },
+      {
+       "b": "States decide the goals",
+       "t": "Schools, hospitals, water and roads are mostly paid by States."
+      },
+      {
+       "b": "Common language",
+       "t": "One method allows a comparison between Assam and Kerala."
+      },
+      {
+       "b": "Early warning",
+       "t": "A gap between weak results and low spending becomes visible."
+      },
+      {
+       "b": "Better design",
+       "t": "High spending without progress points to a faulty scheme."
+      },
+      {
+       "b": "Role of audit",
+       "t": "The auditor's presence at the design stage adds credibility."
+      },
+      {
+       "b": "Beyond 2030",
+       "t": "The same tags can serve the plans for 2047."
+      },
+      {
+       "b": "Voice of legislators",
+       "t": "Members can ask about children and water and not only about account heads."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Loose labels",
+       "t": "Almost any expense can be connected with some goal."
+      },
+      {
+       "b": "Many aims at once",
+       "t": "A school meal serves health, education and gender, and shares are hard to divide."
+      },
+      {
+       "b": "After the fact",
+       "t": "Tags added at the end describe and do not decide."
+      },
+      {
+       "b": "Extra burden",
+       "t": "Small offices already fill many forms."
+      },
+      {
+       "b": "Data gaps",
+       "t": "Figures on results are old or missing for districts."
+      },
+      {
+       "b": "Fixed costs",
+       "t": "Salaries, pensions and interest leave little room to move money."
+      },
+      {
+       "b": "Weak debate",
+       "t": "State budgets often pass after a few days of sitting."
+      },
+      {
+       "b": "Local bodies missing",
+       "t": "The chain ends before the panchayat and the municipality."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Tag in advance",
+       "t": "Put the tag into the form by which a department asks for money."
+      },
+      {
+       "b": "Few and firm",
+       "t": "Mark only links that evidence supports."
+      },
+      {
+       "b": "Audit samples",
+       "t": "Let the State auditor test some tags every year."
+      },
+      {
+       "b": "Publish simply",
+       "t": "One page for each goal in the State language."
+      },
+      {
+       "b": "Debate a day",
+       "t": "Reserve one day of the budget session for results."
+      },
+      {
+       "b": "Link with outcomes",
+       "t": "Join the tags with the monitoring of outputs and outcomes."
+      },
+      {
+       "b": "Go local",
+       "t": "Add tags to the common portal for panchayat accounts."
+      },
+      {
+       "b": "Reward honesty",
+       "t": "Give help and not blame to departments that report failure."
+      }
+     ]
+    }
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "id": "extra-vote",
+   "title": "One person, two votes: the seats of graduates and teachers",
+   "gs": [
+    "GS2"
+   ],
+   "subject": "Polity",
+   "summary": "In six States a university degree brings a second vote. Article 171 keeps seats in legislative councils for graduates and teachers. Two researchers ask in The Hindu whether this privilege of 1950 still has a reason.",
+   "syllabus": "Parliament and State legislatures, structure and functioning; Representation of the People Act; comparison with other countries",
+   "facts": [
+    "Six States have a legislative council: Andhra Pradesh, Bihar, Karnataka, Maharashtra, Telangana and Uttar Pradesh.",
+    "Under Article 171 one third of the members are elected by local bodies and one third by the Assembly. One twelfth are elected by graduates and one twelfth by teachers. The Governor nominates the rest.",
+    "A voter in the graduates' seat must have held a degree for three years. A teacher must have taught for three years at a school not lower than secondary level.",
+    "A council has at least 40 members and at most one third of the strength of the Assembly.",
+    "In Narayanaswami v. Pannerselvam (1972) the Supreme Court held that a candidate for a graduates' seat need not be a graduate.",
+    "Article 171 allows Parliament to change this composition by law. The article reports that the Second Administrative Reforms Commission suggested dropping both groups in 2007.",
+    "Britain abolished its university seats when it ended plural voting around 1950."
+   ],
+   "thesis": "The second chamber should bring knowledge into politics. Graduates and teachers look at laws with other eyes than party workers. In a young republic with few schools the makers of the Constitution wished to secure such a voice.",
+   "antithesis": "Democracy counts heads and not certificates. A farm worker without a degree knows more about hunger than many a graduate. The seats do not even guarantee educated members, since the candidate needs no degree.",
+   "synthesis": "If a second chamber is to exist, it should represent what the first one misses. Today that is less the graduate and more the panchayat, the town and the weaker groups. Parliament can change the composition without amending the Constitution.",
+   "cross": [
+    {
+     "lens": "Liberal thinker",
+     "view": "John Stuart Mill defended more votes for the educated in 1861. His argument is honest and shows the danger: somebody must decide who is wise."
+    },
+    {
+     "lens": "Constitution maker",
+     "view": "K.T. Shah asked in the Constituent Assembly what graduates and teachers were peculiarly qualified to serve."
+    },
+    {
+     "lens": "Defender",
+     "view": "Shibban Lal Saksena wanted the council to consist of the intelligentsia of the provinces."
+    },
+    {
+     "lens": "Equality",
+     "view": "One person, one vote, one value was the promise of Dr Ambedkar in November 1949."
+    },
+    {
+     "lens": "Administration",
+     "view": "The rolls for these seats are made afresh for each election, and many voters do not register again."
+    }
+   ],
+   "bank": [
+    "pannerselvam-1972"
+   ],
+   "prelims": [
+    "A legislative council can be created or abolished by Parliament under Article 169 if the Assembly passes a resolution by special majority.",
+    "The council is a permanent body. One third of its members retire every second year.",
+    "The nominated members have special knowledge of literature, science, art, the cooperative movement and social service.",
+    "The council can delay an ordinary Bill for at most four months in all.",
+    "Article 326 provides adult suffrage for the Lok Sabha and the Assemblies."
+   ],
+   "q": {
+    "text": "Do the graduates' and teachers' constituencies of legislative councils still serve a purpose in a democracy of equal votes?",
+    "marks": 10,
+    "intro": "Begin with Article 171.",
+    "body": [
+     "Origin and reasons",
+     "Judgment of 1972",
+     "Case against: plural voting, small turnout, missing primary teachers",
+     "Case for: knowledge and second thought",
+     "Options: replace by local bodies, or abolish"
+    ],
+    "close": "Close on representation of what the first chamber overlooks."
+   },
+   "sources": [
+    {
+     "t": "The Hindu, 29 December 2026",
+     "u": ""
+    },
+    {
+     "t": "Supreme Court: Narayanaswami v. Pannerselvam, 1972",
+     "u": "https://www.legalauthority.in/judgement/s-narayanaswami-vs-g-pannerselvam-ors-34272"
+    },
+    {
+     "t": "PRS: how States have councils",
+     "u": "https://prsindia.org/articles-by-prs-team/bengal-wants-upper-house-back-how-states-have-councils"
+    },
+    {
+     "t": "Constitution of India, Legislative Department",
+     "u": "https://legislative.gov.in/constitution-of-india/"
+    }
+   ],
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Equality of the vote",
+       "t": "The question touches the simplest promise of the republic."
+      },
+      {
+       "b": "Purpose of upper houses",
+       "t": "It forces a fresh look at why a State needs a second chamber."
+      },
+      {
+       "b": "Easy to change",
+       "t": "An ordinary law is enough, so the obstacle is the will and not the text."
+      },
+      {
+       "b": "Teachers as a group",
+       "t": "No other profession has seats of its own."
+      },
+      {
+       "b": "Changed society",
+       "t": "Graduates are no longer a tiny group without influence."
+      },
+      {
+       "b": "Party politics",
+       "t": "These seats have become a side entrance for parties."
+      },
+      {
+       "b": "Primary teachers",
+       "t": "Those who lay the foundation of education have no vote here."
+      },
+      {
+       "b": "Comparison",
+       "t": "Other democracies have ended votes tied to education."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Not only privilege",
+       "t": "The councils have at times improved Bills in quiet work."
+      },
+      {
+       "b": "Few numbers",
+       "t": "Together the two groups fill only a sixth of the seats."
+      },
+      {
+       "b": "Vested interest",
+       "t": "Members who sit in these seats will hardly vote for their end."
+      },
+      {
+       "b": "Danger of a gap",
+       "t": "Without a better idea the seats would simply go to parties."
+      },
+      {
+       "b": "Low attention",
+       "t": "Citizens hardly know that these elections exist."
+      },
+      {
+       "b": "Weak rolls",
+       "t": "Fresh registration each time shrinks the electorate."
+      },
+      {
+       "b": "Costs",
+       "t": "A council costs money whatever its composition."
+      },
+      {
+       "b": "Old habit",
+       "t": "Rules of 1950 survive because nobody is harmed loudly."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Open the debate",
+       "t": "A committee of Parliament should hear States and scholars."
+      },
+      {
+       "b": "Give seats to local bodies",
+       "t": "District panchayats and towns deserve a stronger voice."
+      },
+      {
+       "b": "Reserve for the unheard",
+       "t": "Women and small communities could receive some of the seats."
+      },
+      {
+       "b": "Include all teachers",
+       "t": "If the seat remains, primary teachers should vote too."
+      },
+      {
+       "b": "Automatic rolls",
+       "t": "Link the register of graduates with the electoral roll and protect privacy."
+      },
+      {
+       "b": "Publish work",
+       "t": "Each council should report how many Bills it improved."
+      },
+      {
+       "b": "Decide honestly",
+       "t": "A State that sees no use can ask for abolition."
+      },
+      {
+       "b": "Teach the system",
+       "t": "Schools should explain how councils are elected."
+      }
+     ]
+    }
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "id": "care-jobs",
+   "title": "Teachers and nurses as job creators",
+   "gs": [
+    "GS3",
+    "GS2"
+   ],
+   "subject": "Economy",
+   "summary": "Two economists have calculated what one crore rupees of public money does. Spent on health it creates 17 jobs and on education 14, nearly all of them inside India. The result questions the habit of waiting for private investment.",
+   "syllabus": "Employment and growth; issues relating to the social sector: health, education, human resources; inclusive growth",
+   "facts": [
+    "Dipa Sinha and Rohit Azad used India's input-output table for 2022 and the labour force survey.",
+    "₹1 crore spent in a year gives work to 14 persons in education and to 17 in health, counting direct and indirect jobs.",
+    "Only one of the 17 jobs in health is lost through imports. In education the loss is almost nil.",
+    "Education creates 11% more domestic jobs than the average of the economy and health 28% more.",
+    "Wages take 72% of the money in education and 41% in health.",
+    "Corporate investment was 10.3% of GDP in 2024-25, against 17.3% in 2007-08.",
+    "Government spending on health is about 1.9% of GDP. The National Health Policy of 2017 aimed at 2.5% by 2025."
+   ],
+   "thesis": "Spending on schools and hospitals works twice. Today it pays nurses, teachers and masons, who buy in local shops. Tomorrow it gives the country healthier and better trained workers. Few investments bear fruit in two seasons.",
+   "antithesis": "A calculation with averages is no plan. Money must be raised by taxes or loans, and both have costs. Many posts for teachers and doctors are already sanctioned and empty. More money will not help where recruitment is slow and presence is not checked.",
+   "synthesis": "Roads and factories need healthy and skilled people, and schools need roads. The point is balance. A State that fills its empty posts first can create jobs without a single new scheme and improve services at once.",
+   "cross": [
+    {
+     "lens": "Economists' view",
+     "view": "Sinha and Azad ask that the Budget of 2027 give priority to the social sector."
+    },
+    {
+     "lens": "Keynesian idea",
+     "view": "John Maynard Keynes explained that each spending is another person's income. Low earners spend most of what they receive."
+    },
+    {
+     "lens": "Development thought",
+     "view": "Amartya Sen sees health and education as freedoms in themselves and not only as tools of growth."
+    },
+    {
+     "lens": "Feminist view",
+     "view": "Much care work is done by women as volunteers on small honoraria. Good jobs in this field would change that."
+    },
+    {
+     "lens": "Fiscal view",
+     "view": "Salaries are permanent. States with high debt fear costs that they cannot cut later."
+    }
+   ],
+   "bank": [
+    "health-edu-jobs"
+   ],
+   "prelims": [
+    "An input-output table shows what each sector buys from all others. Wassily Leontief received the Nobel Prize of 1973 for this method.",
+    "The Periodic Labour Force Survey is conducted by the National Statistics Office.",
+    "The multiplier is larger when people spend a greater part of additional income.",
+    "Health and hospitals are a State subject. Education moved to the Concurrent List by the 42nd Amendment.",
+    "Import leakage means that a part of demand creates work abroad."
+   ],
+   "q": {
+    "text": "\"Public spending on health and education is employment policy as much as social policy.\" Discuss.",
+    "marks": 15,
+    "intro": "Begin with the figures of 14 and 17 jobs per crore.",
+    "body": [
+     "Supply side: human capital",
+     "Demand side: direct and indirect jobs, wages, low imports",
+     "Limits: finance, vacancies, quality",
+     "State roles",
+     "Way forward"
+    ],
+    "close": "Close on services that build people and pay people."
+   },
+   "sources": [
+    {
+     "t": "The Hindu, 29 December 2026",
+     "u": ""
+    },
+    {
+     "t": "Business Standard: public health spending below 2% of GDP",
+     "u": "https://www.business-standard.com/health/budget-2026-india-health-spending-under-2-per-cent-gdp-lags-global-norms-126011900402_1.html"
+    },
+    {
+     "t": "PRS: Demand for Grants 2026-27, health",
+     "u": "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-health-and-family-welfare"
+    }
+   ],
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Double return",
+       "t": "The same rupee builds abilities and gives work."
+      },
+      {
+       "b": "Work at home",
+       "t": "Almost nothing of the effect flows abroad."
+      },
+      {
+       "b": "Wages first",
+       "t": "A high share goes to people who will spend it nearby."
+      },
+      {
+       "b": "Women at work",
+       "t": "Schools and clinics are among the largest employers of women."
+      },
+      {
+       "b": "Spread over the map",
+       "t": "A health centre creates jobs in places where no factory comes."
+      },
+      {
+       "b": "Less risk from machines",
+       "t": "Care and teaching are harder to automate."
+      },
+      {
+       "b": "Answer to weak investment",
+       "t": "Public demand can lead when companies hesitate."
+      },
+      {
+       "b": "Equality",
+       "t": "Good public services save poor families from debt."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Model of 2022",
+       "t": "Prices and techniques have changed since the table was made."
+      },
+      {
+       "b": "Averages hide",
+       "t": "A machine for a hospital creates fewer jobs than a nurse."
+      },
+      {
+       "b": "Money is limited",
+       "t": "Interest and salaries already bind most State budgets."
+      },
+      {
+       "b": "Empty posts",
+       "t": "Sanctioned positions remain vacant for years."
+      },
+      {
+       "b": "Low quality",
+       "t": "A job without training helps neither the worker nor the child."
+      },
+      {
+       "b": "Contracts",
+       "t": "Many new posts are temporary and badly paid."
+      },
+      {
+       "b": "Private share",
+       "t": "A large part of health spending goes to private clinics."
+      },
+      {
+       "b": "Delay",
+       "t": "Benefits for the workforce appear after a decade."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Fill vacancies",
+       "t": "Publish a yearly calendar for teachers, nurses and doctors."
+      },
+      {
+       "b": "Pay the volunteers",
+       "t": "Give ASHA and Anganwadi workers a fair and regular income."
+      },
+      {
+       "b": "Move to 2.5%",
+       "t": "Raise health spending step by step with a written path."
+      },
+      {
+       "b": "Train locally",
+       "t": "Open nursing and teacher colleges in districts with few staff."
+      },
+      {
+       "b": "Buy at home",
+       "t": "Prefer Indian equipment where quality allows."
+      },
+      {
+       "b": "Check presence",
+       "t": "Combine better pay with open records of attendance."
+      },
+      {
+       "b": "Count jobs",
+       "t": "Every large scheme should report employment created."
+      },
+      {
+       "b": "Balance",
+       "t": "Keep building roads and power beside schools."
+      }
+     ]
+    }
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "id": "bank-cyber",
+   "title": "When the thief is a program: AI and the safety of banks",
+   "gs": [
+    "GS3"
+   ],
+   "subject": "Security and technology",
+   "summary": "Banks in many countries move money from other projects to cyber defence, because AI tools find weak points faster than people. India has felt it too: ₹92.5 crore were stolen from the Bank of Maharashtra in four days of December 2026.",
+   "syllabus": "Cyber security; challenges to internal security through communication networks; money laundering; awareness in the fields of IT and computers",
+   "facts": [
+    "Between 14 and 17 December 2026 attackers moved about ₹92.5 crore from accounts at the Bank of Maharashtra. The transfers went to accounts at 57 banks.",
+    "Pune police made the first arrests on 27 December: a couple said to have operated accounts for stolen money.",
+    "A payment firm in Bengaluru lost ₹9.04 crore through 242 payouts between 18 and 21 December. The attackers used a leaked certificate and AI tools.",
+    "The Indian Cyber Crime Coordination Centre and CERT-In warned in November 2026 that AI agents attack banks at machine speed.",
+    "The Financial Stability Board considers new guidance on AI agents that act on their own.",
+    "Bank of America spends 1 billion of its 14 billion dollars for technology on cyber security.",
+    "Banks also have to replace old encryption, because future quantum computers could break it."
+   ],
+   "thesis": "Money today is information. Whoever protects the data protects the savings of a pensioner. Spending on defence is therefore no luxury but the price of digital banking, and it must grow as fast as the tools of the attackers.",
+   "antithesis": "More money does not mean more safety. Many attacks begin with a stolen password, a careless supplier or a rented account. If banks only buy software, they build a steel door in a wall of paper.",
+   "synthesis": "Defence needs three layers: systems that assume a break-in, people who are trained to doubt, and a State that follows the stolen money within minutes. AI should stand on both sides of the wall, for it can also see patterns that no clerk would notice.",
+   "cross": [
+    {
+     "lens": "Banker's view",
+     "view": "Jeremy Barnum of JPMorgan Chase says that the weak points are mostly not new. AI agents are better at combining them."
+    },
+    {
+     "lens": "Regulator's view",
+     "view": "Jessica Rusu of the British conduct authority expects at least three times the workload for security teams."
+    },
+    {
+     "lens": "Police view",
+     "view": "An investigator in Karnataka told The Indian Express that a bank or a fintech firm is hacked every day."
+    },
+    {
+     "lens": "Citizen's view",
+     "view": "A customer who loses money needs quick help and no lecture about passwords."
+    },
+    {
+     "lens": "Ethics",
+     "view": "Hiding a break-in protects the name of a bank and harms its customers."
+    }
+   ],
+   "bank": [
+    "cyber-conv"
+   ],
+   "prelims": [
+    "CERT-In is the national agency for computer emergencies under section 70B of the Information Technology Act, 2000.",
+    "The helpline 1930 receives reports of financial cyber fraud.",
+    "A mule account is a bank account through which stolen money is passed on.",
+    "Post-quantum cryptography runs on ordinary computers. It uses problems that quantum computers are not known to solve quickly.",
+    "The Financial Stability Board sits at Basel and was set up by the G20 in 2009."
+   ],
+   "q": {
+    "text": "AI has changed the balance between attack and defence in finance. Examine the risks for India's banking system and suggest a strategy.",
+    "marks": 15,
+    "intro": "Begin with the theft of December 2026.",
+    "body": [
+     "New risks: speed, AI agents, suppliers, leaked certificates",
+     "Mule accounts and crypto",
+     "Institutions: RBI, CERT-In, I4C",
+     "Quantum threat",
+     "Strategy: zero trust, delay for large transfers, shared data, liability"
+    ],
+    "close": "Close on trust as the real capital of a bank."
+   },
+   "sources": [
+    {
+     "t": "The Hindu, 29 December 2026",
+     "u": ""
+    },
+    {
+     "t": "The Indian Express, 28 December 2026",
+     "u": ""
+    },
+    {
+     "t": "Outlook on the theft at the Bank of Maharashtra",
+     "u": "https://www.outlookindia.com/national/bank-of-maharashtra-cyber-theft-how-hackers-siphoned-925-crore"
+    },
+    {
+     "t": "MediaNama: RBI asks for security audits",
+     "u": "https://www.medianama.com/2026/11/223-rbi-bankers-ai-cyber-attacks-security-audits/"
+    },
+    {
+     "t": "Business Insurance: global banks and cyber defence",
+     "u": "https://www.businessinsurance.com/global-banks-focusing-tech-resources-on-cyber-defenses-as-ai-fuels-hacking-threats/"
+    }
+   ],
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Safety of savings",
+       "t": "Public trust in digital payment rests on quiet and safe systems."
+      },
+      {
+       "b": "National security",
+       "t": "A blocked payment system can stop a country without a shot."
+      },
+      {
+       "b": "New speed",
+       "t": "Hundreds of transfers happen before a person opens the alarm."
+      },
+      {
+       "b": "Small firms at risk",
+       "t": "Fintech companies handle large sums with small teams."
+      },
+      {
+       "b": "Crime without borders",
+       "t": "Suspected leaders sit abroad and use crypto currency."
+      },
+      {
+       "b": "Chance for Indian firms",
+       "t": "Security software and audits are a growing market."
+      },
+      {
+       "b": "Better cooperation",
+       "t": "Banks begin to share warnings in real time."
+      },
+      {
+       "b": "Early move to new codes",
+       "t": "Data stolen today can be read later, so encryption must change now."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Hidden costs",
+       "t": "Investors and customers do not learn how much protection is needed."
+      },
+      {
+       "b": "Too few experts",
+       "t": "Skilled people leave for higher pay."
+      },
+      {
+       "b": "Old systems",
+       "t": "Many banks run software that is decades old."
+      },
+      {
+       "b": "Weak suppliers",
+       "t": "A certificate of a partner can open the main door."
+      },
+      {
+       "b": "Rented accounts",
+       "t": "Stolen money disappears through accounts of poor people."
+      },
+      {
+       "b": "Slow recovery",
+       "t": "Only a small part of the money was frozen in the first days."
+      },
+      {
+       "b": "Late notice",
+       "t": "Banks fear for their reputation and speak late."
+      },
+      {
+       "b": "Unclear liability",
+       "t": "It is often disputed who bears the loss of the customer."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Never trust, always verify",
+       "t": "Check each device and program anew, also inside the bank."
+      },
+      {
+       "b": "Slow down large sums",
+       "t": "New receivers and unusual amounts need a waiting time."
+      },
+      {
+       "b": "Follow the money",
+       "t": "Connect all banks with the police centre around the clock."
+      },
+      {
+       "b": "Close mule accounts",
+       "t": "Use pattern search and protect honest small customers."
+      },
+      {
+       "b": "Test with AI",
+       "t": "Let friendly teams attack the bank before criminals do."
+      },
+      {
+       "b": "Plan the change of codes",
+       "t": "Make a list of old encryption and a calendar for its replacement."
+      },
+      {
+       "b": "Tell quickly",
+       "t": "Oblige banks to inform regulator and customers within fixed hours."
+      },
+      {
+       "b": "Protect the victim",
+       "t": "A clear rule for refunds makes banks careful."
+      }
+     ]
+    }
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "id": "pumped-hydro",
+   "title": "Water as a battery: India's bet on pumped storage",
+   "gs": [
+    "GS3"
+   ],
+   "subject": "Energy and environment",
+   "summary": "Solar power is plentiful at noon and missing in the evening. India wants to store it by pumping water uphill. The Cabinet approved support for 92 gigawatt hours of storage in November 2026. A halted project in the Western Ghats shows the price for nature.",
+   "syllabus": "Infrastructure: energy; conservation, environmental pollution and degradation, environmental impact assessment",
+   "facts": [
+    "On 4 November 2026 the Cabinet approved a scheme of ₹14,500 crore for grid storage from 2026-27 to 2030-31.",
+    "It aims at 60 GWh of pumped storage, 30 GWh of batteries and 2 GWh of new technology. The total investment is estimated at ₹97,600 crore.",
+    "India has about 7.43 GW of pumped storage at work. Eleven projects with 15.87 GW are under construction.",
+    "The Central Electricity Authority plans about 100 GW of pumped storage by 2035-36.",
+    "On 13 November 2026 the forest administration of Satara stopped work on the 1,500 MW Tarali project in Maharashtra because approval by the National Board for Wildlife was missing.",
+    "The company answers that no forest land is involved and that the site lies outside the notified buffer of the Sahyadri Tiger Reserve.",
+    "Planners favour water also because battery cells come mostly from China."
+   ],
+   "thesis": "A grid full of sun and wind needs a store. Pumped storage uses known technology, lasts for generations and needs no imported cells. Without it coal plants must run every evening, and the promise of clean power stays a promise of noon.",
+   "antithesis": "Good sites lie in hills, and hills hold the last forests. Two reservoirs, tunnels and roads can cut the paths of tigers and springs of villages. Clean energy that destroys a clean valley has lost its meaning.",
+   "synthesis": "The choice is not between water and batteries. Batteries suit short peaks and can stand anywhere. Pumped storage suits long hours and heavy loads. The best sites are old mines and existing dams, away from rivers and forests.",
+   "cross": [
+    {
+     "lens": "Engineer's view",
+     "view": "A pumped store returns roughly three quarters or a little more of the electricity it takes."
+    },
+    {
+     "lens": "Ecologist's view",
+     "view": "The Western Ghats are a global hotspot of biodiversity, and small streams there feed large rivers."
+    },
+    {
+     "lens": "Strategist's view",
+     "view": "Dependence on one country for battery cells repeats the old dependence on oil."
+    },
+    {
+     "lens": "Local view",
+     "view": "Villagers ask who receives the land, the jobs and the power."
+    },
+    {
+     "lens": "Law",
+     "view": "Precaution and informed consent are cheaper before the first explosion than after it."
+    }
+   ],
+   "bank": [
+    "ham"
+   ],
+   "prelims": [
+    "In an on-stream project the reservoirs lie on a river. In a closed off-stream project neither does.",
+    "Gigawatt measures power, and gigawatt hour measures energy.",
+    "Viability gap funding is a grant that makes a useful but unprofitable project possible.",
+    "The National Board for Wildlife is a statutory body under the Wild Life (Protection) Act, 1972. The Prime Minister chairs it.",
+    "The Sahyadri Tiger Reserve joins the Koyna sanctuary and the Chandoli National Park in Maharashtra."
+   ],
+   "q": {
+    "text": "Pumped storage can solve the evening problem of solar power, but may create a new one for the hills. Discuss.",
+    "marks": 15,
+    "intro": "Begin with the scheme of November 2026.",
+    "body": [
+     "Why storage: evening peak, grid stability",
+     "Water and batteries compared",
+     "Environmental risks: forests, springs, wildlife corridors",
+     "Tarali as example",
+     "Measures: closed loop, old mines, honest assessment, local share"
+    ],
+    "close": "Close on energy that is clean from source to site."
+   },
+   "sources": [
+    {
+     "t": "The Indian Express, 28 December 2026",
+     "u": ""
+    },
+    {
+     "t": "PIB: Cabinet approves viability gap funding for storage",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2332486"
+    },
+    {
+     "t": "Central Electricity Authority: roadmap to 100 GW of pumped storage",
+     "u": "https://cea.nic.in/wp-content/uploads/news_live/2026/08/Roadmap_to_100_GW_of_Hydro_Pumped_Storage_Projects_3.pdf"
+    },
+    {
+     "t": "The Wire: work on the Tarali project halted",
+     "u": "https://m.thewire.in/article/environment/maharashtra-forest-department-halts-adanis-tarali-project"
+    }
+   ],
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Evening power",
+       "t": "Stored noon sun can light homes at eight o'clock."
+      },
+      {
+       "b": "Stable grid",
+       "t": "Turbines start within minutes and balance sudden changes."
+      },
+      {
+       "b": "Long life",
+       "t": "Dams and tunnels work for many decades."
+      },
+      {
+       "b": "Made at home",
+       "t": "Cement, steel and turbines are available in India."
+      },
+      {
+       "b": "Less coal",
+       "t": "Storage lets old plants rest or close."
+      },
+      {
+       "b": "Work in hilly districts",
+       "t": "Construction brings jobs and roads."
+      },
+      {
+       "b": "Large potential",
+       "t": "The Authority has identified more than 300 possible sites."
+      },
+      {
+       "b": "Price signal",
+       "t": "Open bids show the real cost of power around the clock."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Loss of forest",
+       "t": "Reservoirs and roads divide habitats that cannot be replaced."
+      },
+      {
+       "b": "Water stress",
+       "t": "Filling and evaporation compete with farms in dry years."
+      },
+      {
+       "b": "Slow",
+       "t": "A project takes five years or more, a battery a few months."
+      },
+      {
+       "b": "Weak assessment",
+       "t": "Reports can hide the distance to a sanctuary or the true cost."
+      },
+      {
+       "b": "Energy loss",
+       "t": "Pumping uses more power than the turbines return."
+      },
+      {
+       "b": "Landslides",
+       "t": "Blasting in young or wet hills loosens slopes."
+      },
+      {
+       "b": "Consent",
+       "t": "Village assemblies are often informed after the decision."
+      },
+      {
+       "b": "Public money",
+       "t": "Support for private projects needs clear public gain."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Map first",
+       "t": "Mark no-go areas before companies choose a site."
+      },
+      {
+       "b": "Prefer closed loops",
+       "t": "Keep both reservoirs away from living rivers."
+      },
+      {
+       "b": "Use old pits",
+       "t": "Abandoned mines offer depth without new forest loss."
+      },
+      {
+       "b": "All approvals together",
+       "t": "No work before wildlife, forest and environment clearances."
+      },
+      {
+       "b": "Study springs",
+       "t": "Test the effect on groundwater over a full year."
+      },
+      {
+       "b": "Mix the tools",
+       "t": "Combine batteries, pumped storage and flexible demand."
+      },
+      {
+       "b": "Make cells in India",
+       "t": "Support battery factories and new chemistry such as sodium."
+      },
+      {
+       "b": "Share the benefit",
+       "t": "Give local people power, jobs and a part of the income."
+      }
+     ]
+    }
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "id": "low-dose-cancer",
+   "title": "Less medicine, more patients: low-dose immunotherapy for cancer",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "subject": "Health and science",
+   "summary": "The Indian Council of Medical Research plans trials to find out whether a small part of the usual dose of costly cancer drugs is enough. If it works, treatment that costs more than a lakh rupees a dose could reach many more people.",
+   "syllabus": "Issues relating to health; science and technology and their effects in everyday life; intellectual property",
+   "facts": [
+    "The Council is considering support for trials of low and very low doses of immunotherapy drugs that are still under patent.",
+    "Such drugs can cost more than ₹1 lakh a dose. A study of Tata Memorial Hospital found that only 1.6% of those who needed the treatment received it.",
+    "The drugs block receptors on cancer or immune cells. Once these are occupied, a higher dose may bring no further benefit.",
+    "At a cancer congress in May 2026 doctors of Tata Memorial reported on 422 patients with advanced head and neck cancer. With tablets and a very low dose of nivolumab the median survival was 10.3 months, against 6.2 months with chemotherapy.",
+    "In another trial with 500 patients low-dose nivolumab did not reach clear statistical proof for head and neck cancer.",
+    "The Council will choose drugs by medical importance and by the time for which the patent still runs.",
+    "Biosimilars of nivolumab are already sold in India at lower prices."
+   ],
+   "thesis": "The dose of a drug should follow evidence and not the interest of its seller. If a tenth works as well, using ten tenths is waste, and in a poor country waste means that others die without treatment.",
+   "antithesis": "Hope must not run ahead of proof. Results for one kind of cancer do not hold for all. If a small dose is a little weaker, the poor would receive second-class medicine with a scientific label.",
+   "synthesis": "Exactly for this reason public trials are needed. Companies have little interest in proving that less is enough. A public council can compare doses openly, protect the patients in the study and write the result into the standard of care.",
+   "cross": [
+    {
+     "lens": "Researcher's view",
+     "view": "An official told The Indian Express that studies must show the effect of low doses for all or at least the most common cancers."
+    },
+    {
+     "lens": "Patient's view",
+     "view": "A family that sells land for three doses needs an honest answer about the fourth."
+    },
+    {
+     "lens": "Industry's view",
+     "view": "Companies argue that approved doses were tested in large trials and that lower ones carry risk."
+    },
+    {
+     "lens": "Ethics",
+     "view": "Justice asks for access, and non-maleficence asks for proof. A good trial serves both."
+    },
+    {
+     "lens": "Global South",
+     "view": "An answer found in Mumbai can help Lagos and Dhaka."
+    }
+   ],
+   "bank": [
+    "lc-172"
+   ],
+   "prelims": [
+    "Immune checkpoint inhibitors release a brake of the immune system so that it can attack cancer cells.",
+    "PD-1 is a receptor on T cells. Nivolumab and pembrolizumab bind to it.",
+    "A biosimilar is highly similar to an approved biological medicine. It is not called a generic, because living cells make it.",
+    "A patent lasts for twenty years from the date of filing.",
+    "James Allison and Tasuku Honjo received the Nobel Prize in medicine in 2018 for this approach."
+   ],
+   "q": {
+    "text": "How can public research make expensive cancer treatment affordable in India? Discuss with reference to low-dose immunotherapy.",
+    "marks": 10,
+    "intro": "Begin with the plan of the Medical Research Council.",
+    "body": [
+     "Burden and cost",
+     "Idea of low dose",
+     "Evidence so far and its limits",
+     "Role of public trials, insurance, biosimilars",
+     "Ethics of trials"
+    ],
+    "close": "Close on science that asks for whom it works."
+   },
+   "sources": [
+    {
+     "t": "The Indian Express, 28 December 2026",
+     "u": ""
+    },
+    {
+     "t": "STAT: low-dose nivolumab in head and neck cancer",
+     "u": "https://www.statnews.com/2026/05/31/low-dose-nivolumab-extends-survival-trial-head-neck-squamous-cell-carcinoma-asco-2026/"
+    },
+    {
+     "t": "ASCO Post: ultra-low-dose immunotherapy in solid tumours",
+     "u": "https://ascopost.com/issues/february-25-2026/ultra-low-dose-immunotherapy-in-relapsed-or-refractory-solid-tumors"
+    },
+    {
+     "t": "Free Press Journal: study of Tata Memorial",
+     "u": "https://www.freepressjournal.in/mumbai/tata-memorial-study-finds-ultra-low-dose-immunotherapy-improves-survival-cuts-cancer-treatment-costs"
+    }
+   ],
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Access",
+       "t": "A lower dose divides the price and multiplies the patients."
+      },
+      {
+       "b": "Public research",
+       "t": "The Council asks a question that the market does not ask."
+      },
+      {
+       "b": "Insurance",
+       "t": "Once a dose is standard, public schemes can pay for it."
+      },
+      {
+       "b": "Fewer side effects",
+       "t": "Less drug may mean less harm to healthy organs."
+      },
+      {
+       "b": "Indian evidence",
+       "t": "Trials with Indian patients fit Indian bodies and cancers."
+      },
+      {
+       "b": "Head and neck cancer",
+       "t": "It is among the most common cancers in India because of tobacco."
+      },
+      {
+       "b": "Bargaining power",
+       "t": "Proof for low doses strengthens the State in price talks."
+      },
+      {
+       "b": "Export of knowledge",
+       "t": "Poor countries can use the results at once."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Not proven for all",
+       "t": "Each cancer and each drug needs its own study."
+      },
+      {
+       "b": "Mixed results",
+       "t": "One large trial missed clear proof in an important group."
+      },
+      {
+       "b": "Small gain in time",
+       "t": "Some months of life are precious, and still no cure."
+      },
+      {
+       "b": "Patent limits",
+       "t": "Price stays high until the patent ends or a licence is given."
+      },
+      {
+       "b": "Few centres",
+       "t": "Treatment and tests are concentrated in large cities."
+      },
+      {
+       "b": "Late diagnosis",
+       "t": "Many patients arrive when the disease has spread."
+      },
+      {
+       "b": "Cost of trials",
+       "t": "Good studies need years, money and independent monitors."
+      },
+      {
+       "b": "Risk of misuse",
+       "t": "Clinics may offer low doses without evidence and without telling patients."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Compare openly",
+       "t": "Test low against full dose in the same trial where this is ethical."
+      },
+      {
+       "b": "Several cancers at once",
+       "t": "Platform trials save time and patients."
+      },
+      {
+       "b": "Informed consent",
+       "t": "Explain the uncertainty in the language of the patient."
+      },
+      {
+       "b": "Publish all",
+       "t": "Results without benefit must be printed as well."
+      },
+      {
+       "b": "Cover by insurance",
+       "t": "Add proven regimens to the public package."
+      },
+      {
+       "b": "Support biosimilars",
+       "t": "Speed up approval with strict quality checks."
+      },
+      {
+       "b": "Fight the cause",
+       "t": "Tobacco control and early screening save more lives than any drug."
+      },
+      {
+       "b": "Bring care closer",
+       "t": "District day-care centres can give infusions near home."
+      }
+     ]
+    }
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "id": "kamjong-ambush",
+   "title": "Seven Nagas killed in Kamjong: Manipur's second line of conflict",
+   "gs": [
+    "GS3",
+    "GS1"
+   ],
+   "subject": "Internal security",
+   "summary": "On 28 December 2026 seven people of the Tangkhul Naga community were shot in an ambush in the Kamjong district of Manipur. The violence between Nagas and Kukis has cost more than 50 lives this year. It differs from the conflict between Meiteis and Kukis that began in 2023.",
+   "syllabus": "Linkages between development and extremism; security challenges in border areas; communalism, regionalism; role of non-State actors",
+   "facts": [
+    "The attack took place near Chahong Khunou, about 16 kilometres from the headquarters of Kamjong district. Two persons survived with injuries.",
+    "The Tangkhul Naga Long, a body of the community, names four civil society leaders, a student activist and two Naga Village Guards among the dead.",
+    "According to this body the group was on a surveillance mission after reports of armed Kukis in the area. It blames armed Kuki groups.",
+    "The police speak of unknown armed persons. By the first reports no group had claimed the attack.",
+    "The present phase began with a clash at Litan-Sareikhong in February 2026 and spread to Ukhrul, Kamjong, Senapati and Kangpokpi. People of both communities have been killed and abducted.",
+    "In August 2026 the State government complained about breaches of the rules of the Suspension of Operations agreement with Kuki groups.",
+    "Nagas and Kukis had already fought each other in the 1990s. Claims to land overlap in many hill areas."
+   ],
+   "thesis": "The first duty of the State is to protect life on every road. When citizens go out to watch armed groups themselves, they show that they no longer trust this protection. Quick arrest of the killers is the least that the families can expect.",
+   "antithesis": "Force alone has not settled the hills in seventy years. Each side counts its own dead and calls the other the attacker. As long as land claims remain open and weapons stay in the villages, every arrest will look like taking sides.",
+   "synthesis": "Order and talks belong together. Neutral forces must hold the roads, and at the same time churches, women's groups and elders need a safe place to speak. The question of land must come to the table, for it was there before the guns.",
+   "cross": [
+    {
+     "lens": "View of the Naga body",
+     "view": "The Tangkhul Naga Long doubts that the security arrangements in the area are effective."
+    },
+    {
+     "lens": "Police view",
+     "view": "The Director General of Police confirmed the deaths and said that the investigation is going on."
+    },
+    {
+     "lens": "Political voices",
+     "view": "The member for Ukhrul in the Assembly asked for decisive action. Former Chief Minister N. Biren Singh appealed to all communities for restraint."
+    },
+    {
+     "lens": "View of analysts",
+     "view": "They see old claims behind the clashes: a wider Naga homeland on one side, a separate administration on the other. No statement of Kuki bodies on this attack was found when the page was written."
+    },
+    {
+     "lens": "Women's role",
+     "view": "The Naga Mothers' Association has carried messages between armed men for decades."
+    }
+   ],
+   "bank": [
+    "dimasa-2019"
+   ],
+   "prelims": [
+    "Kamjong was separated from Ukhrul as a district of Manipur in December 2016. It borders Myanmar.",
+    "The Tangkhul are a Naga people of Manipur and Myanmar.",
+    "The Suspension of Operations agreement with Kuki groups dates from 2008. The Union and the State are parties to it.",
+    "The hill areas of Manipur have a committee of the Assembly under Article 371C.",
+    "The Framework Agreement with the NSCN (IM) was signed on 3 August 2015."
+   ],
+   "q": {
+    "text": "The conflicts in Manipur have changed from one line of division to several. Examine the causes and suggest a way to lasting peace.",
+    "marks": 15,
+    "intro": "Begin with the ambush of December 2026 and the change since 2023.",
+    "body": [
+     "Lines of conflict: valley and hills, Naga and Kuki",
+     "Causes: land, identity, arms, border, weak trust",
+     "Limits of ceasefire agreements",
+     "Security: neutral forces, roads, weapons",
+     "Peace: talks, land, relief, local councils"
+    ],
+    "close": "Close on trust as the scarcest resource in the hills."
+   },
+   "sources": [
+    {
+     "t": "The Indian Express, 29 December 2026",
+     "u": ""
+    },
+    {
+     "t": "Business Standard on the attack in Kamjong",
+     "u": "https://business-standard.com/amp/india-news/manipur-violence-7-nagas-killed-in-suspected-militant-attack-in-kamjong-126122900132_1.html"
+    },
+    {
+     "t": "The Diplomat: new lines of conflict in Manipur",
+     "u": "https://thediplomat.com/2026/11/as-violence-in-manipur-spirals-new-conflict-faultlines-emerge/"
+    },
+    {
+     "t": "Eurasia Review: analysis of Ukhrul",
+     "u": "https://www.eurasiareview.com/01122026-manipur-ukhrul-on-the-edge-analysis/"
+    }
+   ],
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Loss of civilians",
+       "t": "Leaders of civil society died, the very people who are needed for talks."
+      },
+      {
+       "b": "New front",
+       "t": "The State has to deal with a second conflict beside that of 2023."
+      },
+      {
+       "b": "Border district",
+       "t": "Kamjong touches Myanmar, from where arms and fighters can cross."
+      },
+      {
+       "b": "Test for the government",
+       "t": "The elected government that began in February must show that it protects all."
+      },
+      {
+       "b": "Fate of agreements",
+       "t": "The events question the value of ceasefire rules that nobody enforces."
+      },
+      {
+       "b": "Spill-over",
+       "t": "Nagaland and Mizoram have close ties with the communities."
+      },
+      {
+       "b": "Economy",
+       "t": "Blocked roads raise the price of food and medicine in the hills."
+      },
+      {
+       "b": "Constitutional duty",
+       "t": "Article 355 asks the Union to protect States against internal disturbance."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Facts still open",
+       "t": "The attackers are not known, and early claims come from one side."
+      },
+      {
+       "b": "Private patrols",
+       "t": "Civilians on surveillance missions become targets and may provoke clashes."
+      },
+      {
+       "b": "Too many weapons",
+       "t": "Looted and smuggled arms are spread over villages."
+      },
+      {
+       "b": "Weak mediation",
+       "t": "No neutral person is accepted by all communities."
+      },
+      {
+       "b": "Camps not controlled",
+       "t": "Fighters are said to have left the places agreed upon."
+      },
+      {
+       "b": "Slow justice",
+       "t": "Few cases of violence end with a judgment."
+      },
+      {
+       "b": "Rumours",
+       "t": "Videos and messages travel faster than facts."
+      },
+      {
+       "b": "Tired forces",
+       "t": "Police and army units are themselves accused of partiality."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Protect roads",
+       "t": "Mixed patrols of central forces and escorts for travellers."
+      },
+      {
+       "b": "Independent inquiry",
+       "t": "A team from outside the State should investigate the ambush."
+      },
+      {
+       "b": "Enforce the rules",
+       "t": "Count fighters and weapons in the camps in the presence of observers."
+      },
+      {
+       "b": "Collect arms",
+       "t": "Offer amnesty for weapons handed in, with a date."
+      },
+      {
+       "b": "Name a mediator",
+       "t": "Choose a person trusted by Nagas, Kukis and Meiteis."
+      },
+      {
+       "b": "Map the land",
+       "t": "Record customary claims with village chiefs before new districts are drawn."
+      },
+      {
+       "b": "Use the mothers",
+       "t": "Give women's groups and churches a formal seat."
+      },
+      {
+       "b": "Help all victims",
+       "t": "Equal compensation and schools for displaced children."
+      }
+     ]
+    }
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "id": "rti-dwarka",
+   "title": "He asked, he sued, he was shot: the danger of using the RTI Act",
+   "gs": [
+    "GS2",
+    "GS4"
+   ],
+   "subject": "Governance",
+   "summary": "Three men were arrested in Delhi one day after a user of the Right to Information Act was shot dead. The police connect the murder with his complaints against illegal buildings. The case asks how a State protects those who help to uphold its own rules.",
+   "syllabus": "Transparency and accountability; citizens and governance; probity in governance; right to information",
+   "facts": [
+    "Shambhu Jha, aged 48, was shot on 27 December 2026 in Dwarka on his way home from a gym.",
+    "The police arrested three men. One of them was shot in the leg when, according to the police, he fired during the search for the weapon.",
+    "The police say that one accused had bought a flat in a building that was demolished after complaints by Jha. The accused also claims to have been insulted by him.",
+    "Jha had gone to the Delhi High Court in 2018. In September 2019 the Court told the municipal corporation to act against illegal buildings.",
+    "In a second case the Court noted in April 2026 that a demolition planned for March had failed, because no police force was available.",
+    "The family suspects that others stood behind the murder and asks for a wider investigation.",
+    "The Whistle Blowers Protection Act was passed in 2014 but has not been brought into force."
+   ],
+   "thesis": "The Right to Information Act made every citizen a part of the control of power. A person who reports an illegal building does the work of an inspector without salary. If he dies for it, the State owes more than condolence.",
+   "antithesis": "Not each user of the Act is a hero. Some requests serve private quarrels or pressure for money, and officials complain of a flood of papers. The police also have to prove the motive in court, for an arrest is not a conviction.",
+   "synthesis": "The answer to doubtful requests is quick publication and not silence. If plans, permits and demolition orders are open on a website, nobody has to ask under his own name. Openness by the office is the best protection for the citizen.",
+   "cross": [
+    {
+     "lens": "Police view",
+     "view": "A dispute about a demolished building led to a plan for murder, with a hired role for two others."
+    },
+    {
+     "lens": "Family's view",
+     "view": "Relatives doubt that the arrested men acted alone."
+    },
+    {
+     "lens": "Judge's view",
+     "view": "The High Court had ordered action years ago. Its orders waited for officers and police."
+    },
+    {
+     "lens": "Ethics",
+     "view": "Courage is a virtue of citizens. A good State arranges things so that it is seldom needed."
+    },
+    {
+     "lens": "Law on privacy",
+     "view": "Since November 2025 a changed section 8(1)(j) exempts personal information more widely. Petitions against it are before the Supreme Court."
+    }
+   ],
+   "bank": [
+    "rti-act",
+    "pressure-mkss"
+   ],
+   "prelims": [
+    "An applicant under the Act need not give reasons for his request, as section 6(2) says.",
+    "Section 4 obliges offices to publish information on their own.",
+    "Information that concerns life or liberty must be given within 48 hours.",
+    "Satyendra Dubey, an engineer who had reported corruption in a road project, was murdered in Gaya in 2003.",
+    "The Second Administrative Reforms Commission asked for a law to protect whistle-blowers in its report on ethics of 2007."
+   ],
+   "q": {
+    "text": "\"The right to information is only as strong as the safety of the person who uses it.\" Discuss with suggestions.",
+    "marks": 10,
+    "intro": "Begin with the case of Dwarka.",
+    "body": [
+     "Role of citizens in accountability",
+     "Sources of danger: land, buildings, local contracts",
+     "Gaps in law and practice",
+     "Measures: open data, protection, quick trial",
+     "Misuse and its cure"
+    ],
+    "close": "Close on offices that speak before they are asked."
+   },
+   "sources": [
+    {
+     "t": "The Indian Express, 29 December 2026",
+     "u": ""
+    },
+    {
+     "t": "The Tribune on the arrests",
+     "u": "https://www.tribuneindia.com/news/delhi/delhi-rti-activist-murder-3-arrested-in-dwarka-one-injured-in-exchange-of-fire-with-police/"
+    },
+    {
+     "t": "Millennium Post on the case",
+     "u": "https://www.millenniumpost.in/delhi/3-arrested-for-killing-rti-activist-key-accused-shot-in-leg-during-encounter-688746"
+    },
+    {
+     "t": "The Week on protection for users of the Act",
+     "u": "https://www.theweek.in/theweek/cover/2025/10/04/rti-act-at-20-why-india-needs-better-whistleblower-protection-for-activists.html"
+    }
+   ],
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Citizen as guard",
+       "t": "One man's petitions moved a court, a corporation and the police."
+      },
+      {
+       "b": "Rule of law",
+       "t": "Illegal buildings without fire exits and drains endanger thousands."
+      },
+      {
+       "b": "Quick arrest",
+       "t": "Cameras led the police to the suspects within a day."
+      },
+      {
+       "b": "Signal to others",
+       "t": "How the case ends will decide whether neighbours dare to ask."
+      },
+      {
+       "b": "Link with corruption",
+       "t": "Illegal floors seldom rise without somebody looking away."
+      },
+      {
+       "b": "Judicial orders",
+       "t": "The story shows the gap between a judgment and a bulldozer."
+      },
+      {
+       "b": "Gap in protection",
+       "t": "It brings a forgotten law of 2014 back to the table."
+      },
+      {
+       "b": "Ethics of the State",
+       "t": "The weakest link in transparency is a single unprotected person."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Law asleep",
+       "t": "An Act that is not in force protects nobody."
+      },
+      {
+       "b": "Name on paper",
+       "t": "Requests carry the address of the applicant and can leak."
+      },
+      {
+       "b": "Local power",
+       "t": "Builders, officials and politicians often know each other."
+      },
+      {
+       "b": "Late police help",
+       "t": "Threats are treated as private quarrels until blood flows."
+      },
+      {
+       "b": "Misuse",
+       "t": "Requests made to press for money damage honest users."
+      },
+      {
+       "b": "Buyers as victims",
+       "t": "People who bought flats in good faith lose their savings."
+      },
+      {
+       "b": "Slow commissions",
+       "t": "Long waiting times keep a dispute open and dangerous."
+      },
+      {
+       "b": "Trial by news",
+       "t": "Early reports about motive may prejudice the court."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Bring the Act into force",
+       "t": "Notify the law of 2014 and make rules for threats."
+      },
+      {
+       "b": "Publish first",
+       "t": "Put building permits and demolition lists on a public map."
+      },
+      {
+       "b": "Hide the address",
+       "t": "Offer a numbered post box or online account for applicants."
+      },
+      {
+       "b": "Assess threats",
+       "t": "The police should answer a complaint of threat within a day."
+      },
+      {
+       "b": "If a user is attacked",
+       "t": "Publish the information that he had asked for at once."
+      },
+      {
+       "b": "Punish the inspector",
+       "t": "Follow the chain to officials who allowed illegal floors."
+      },
+      {
+       "b": "Protect buyers",
+       "t": "Every sale should show whether the building has a permit."
+      },
+      {
+       "b": "Fast trial",
+       "t": "Hear attacks on applicants in a special court."
+      }
+     ]
+    }
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "id": "tribal-dialogue",
+   "title": "Adivasi rights in Parliament: dialogue needs a law that is kept",
+   "gs": [
+    "GS2",
+    "GS1"
+   ],
+   "subject": "Society and polity",
+   "summary": "After protesters entered the Assembly of Chhattisgarh, both Houses of Parliament took up the rights of tribal communities. A minister asks for dialogue in place of conflict. The Opposition says that existing laws on forest and village assemblies are not kept.",
+   "syllabus": "Mechanisms, laws and institutions for vulnerable sections; Scheduled Areas; role of protest groups; Indian society",
+   "facts": [
+    "On 15 December 2026 thousands of protesters under the banner of the Sarva Adivasi Samaj entered the Chhattisgarh Assembly during its session. Property was damaged and policemen were hurt.",
+    "They asked for a full use of the laws on Scheduled Areas and forest rights, for protection of land and for reservation. They also opposed a Uniform Civil Code.",
+    "The protesters left in the evening, after the government had formed a committee of 15 members under a minister.",
+    "The Lok Sabha debated the subject on 28 December. The Leader of the Opposition and the government accused each other of neglecting the tribes and quarrelled about the word Vanvasi.",
+    "Durgadas Uikey, Minister of State for Tribal Affairs, wrote that rights and law and order are two pillars of democracy and condemned the entry into the Assembly.",
+    "By 31 August 2026 about 25.42 lakh titles under the Forest Rights Act had been given for nearly 238 lakh acres.",
+    "Nine of ten States with Fifth Schedule areas have rules for the Panchayats (Extension to Scheduled Areas) Act of 1996. Odisha has none yet."
+   ],
+   "thesis": "Violence against an Assembly hurts the very house in which tribal members sit. The Constitution offers other ways: petitions, courts, elections and the councils of the Fifth Schedule. Whoever wants rights must protect the place where rights are made.",
+   "antithesis": "People seldom storm a building when their letters are answered. The law on village assemblies in Scheduled Areas is thirty years old. If a mine opens although the village said no, the call for dialogue sounds like a call for patience without end.",
+   "synthesis": "Dialogue is worth something only if its result binds. The State should punish vandalism by due process and, with the same firmness, stop projects that ignore the Gram Sabha. A right that is kept in the village need not be shouted in the capital.",
+   "cross": [
+    {
+     "lens": "Government's view",
+     "view": "Kiren Rijiju pointed to a separate ministry since 1999, to surrendered insurgents and to tribal leaders in high office."
+    },
+    {
+     "lens": "Opposition's view",
+     "view": "Rahul Gandhi said that Adivasis are the original inhabitants and owners of water, forest and land."
+    },
+    {
+     "lens": "Words matter",
+     "view": "Adivasi means first inhabitant and Vanvasi forest dweller. The Constitution uses neither and speaks of Scheduled Tribes."
+    },
+    {
+     "lens": "Sociologist's view",
+     "view": "Virginius Xaxa warns against seeing tribes only as backward Hindus or as a stage on the way to caste. They are communities with their own language and land."
+    },
+    {
+     "lens": "History",
+     "view": "Birsa Munda led the Ulgulan of 1899 and 1900 for land and forest. The Chotanagpur Tenancy Act followed in 1908."
+    }
+   ],
+   "bank": [
+    "xaxa",
+    "bhuria"
+   ],
+   "prelims": [
+    "The Fifth Schedule applies to Scheduled Areas in ten States. The Sixth Schedule covers areas in Assam, Meghalaya, Tripura and Mizoram.",
+    "Under the Fifth Schedule a Tribes Advisory Council has at most twenty members, about three fourths of them tribal members of the Assembly.",
+    "The Forest Rights Act of 2006 covers Scheduled Tribes and other traditional forest dwellers.",
+    "Article 338A establishes the National Commission for Scheduled Tribes.",
+    "Janjatiya Gaurav Divas falls on 15 November, the birthday of Birsa Munda."
+   ],
+   "q": {
+    "text": "\"Dialogue without implementation of rights deepens distrust in Scheduled Areas.\" Discuss in the light of recent events.",
+    "marks": 15,
+    "intro": "Begin with the events of December 2026.",
+    "body": [
+     "Constitutional frame: Fifth Schedule, laws of 1996 and 2006",
+     "Achievements: titles, rules, representation",
+     "Gaps: consent, rejected claims, councils",
+     "Protest and its limits",
+     "Way forward: binding consent, Governor's report, local officers"
+    ],
+    "close": "Close on consent as the highest form of dialogue."
+   },
+   "sources": [
+    {
+     "t": "The Indian Express, 29 December 2026",
+     "u": ""
+    },
+    {
+     "t": "Deccan Herald on the events at Raipur",
+     "u": "https://www.deccanherald.com/india/chhattisgarh/thousands-of-tribal-protesters-ransack-chhattisgarh-assembly-building-cm-vishnu-deo-sai-ministers-mlas-evacuated-4255133"
+    },
+    {
+     "t": "Deccan Herald on the debate in the Lok Sabha",
+     "u": "https://www.deccanherald.com/india/rahul-rijiju-spar-over-tribal-rights-in-lok-sabha-as-congress-claims-bjp-handed-over-adivasi-owned-land-to-adani-4270436"
+    },
+    {
+     "t": "PIB: titles under the Forest Rights Act",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2336824"
+    }
+   ],
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "National attention",
+       "t": "Parliament gives time to people who are seldom on its agenda."
+      },
+      {
+       "b": "Two duties",
+       "t": "The case joins the right to protest with respect for institutions."
+      },
+      {
+       "b": "Laws exist",
+       "t": "The debate is about keeping rules and not about inventing them."
+      },
+      {
+       "b": "Land and minerals",
+       "t": "Coal, iron and forests lie where tribal people live."
+      },
+      {
+       "b": "Women in the forest",
+       "t": "Titles in the names of women give security to families."
+      },
+      {
+       "b": "End of insurgency",
+       "t": "Areas freed from Naxalite violence now need justice and services."
+      },
+      {
+       "b": "Identity",
+       "t": "A name decides whether people are owners or merely residents."
+      },
+      {
+       "b": "Federal task",
+       "t": "Governors have special duties for Scheduled Areas."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Party quarrel",
+       "t": "Mutual blame took up time that solutions needed."
+      },
+      {
+       "b": "Consent on paper",
+       "t": "Reports speak of village meetings without a real quorum."
+      },
+      {
+       "b": "Many refusals",
+       "t": "A large number of forest claims was rejected, often for lack of papers."
+      },
+      {
+       "b": "Weak councils",
+       "t": "Tribes Advisory Councils meet rarely and under the Chief Minister."
+      },
+      {
+       "b": "Violence",
+       "t": "Damage in the Assembly made it easy to ignore the demands."
+      },
+      {
+       "b": "Different peoples",
+       "t": "More than 700 communities do not have one voice."
+      },
+      {
+       "b": "Few officers",
+       "t": "Posts in remote blocks stay empty."
+      },
+      {
+       "b": "Unclear civil code",
+       "t": "The effect on customs is feared more than explained."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Binding consent",
+       "t": "No lease without a recorded and free decision of the Gram Sabha."
+      },
+      {
+       "b": "Review the refusals",
+       "t": "Examine rejected claims again with help from the village."
+      },
+      {
+       "b": "Finish the rules",
+       "t": "Odisha should notify its rules, and others should apply theirs."
+      },
+      {
+       "b": "Report of the Governor",
+       "t": "Lay the yearly report on Scheduled Areas before Parliament."
+      },
+      {
+       "b": "Fixed date",
+       "t": "The committee in Chhattisgarh should publish its result within months."
+      },
+      {
+       "b": "Fair prosecution",
+       "t": "Punish those who destroyed property and spare peaceful protesters."
+      },
+      {
+       "b": "Share the income",
+       "t": "District mineral funds should follow decisions of the villages."
+      },
+      {
+       "b": "Speak the language",
+       "t": "Officers should learn the language of their area."
+      }
+     ]
+    }
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "id": "america-plus-one",
+   "title": "From China plus one to America plus one: can India be an anchor?",
+   "gs": [
+    "GS3",
+    "GS2"
+   ],
+   "subject": "Economy and foreign policy",
+   "summary": "Companies once looked for a second factory beside China. Samir Saran argues in The Indian Express that States now look for a second anchor beside America. India could be one, if its rules become as reliable as its market is large.",
+   "syllabus": "Effects of liberalisation; mobilisation of resources, growth; bilateral and global groupings and agreements",
+   "facts": [
+    "China plus one began in the early 2000s, when Japanese firms sought a second base in Asia.",
+    "Saran, president of the Observer Research Foundation, writes that American tariffs have started a similar search among allies of the United States.",
+    "In October 2025 Canada set itself the aim of doubling its exports to countries other than the United States within ten years.",
+    "India signed a free trade agreement with the European Union on 16 December 2026. In the same week talks with Canada and on an interim agreement with the United States were concluded.",
+    "The United States bought goods for 87.32 billion dollars in 2025-26, about a fifth of India's merchandise exports of 442 billion dollars.",
+    "India's economy grew by 7.9% in the quarter from July to September 2026.",
+    "American households spend about 20 trillion dollars a year and Indian households about 2.4 trillion, by the figures in the article."
+   ],
+   "thesis": "A partner who fears sudden tariffs looks for a large market, young engineers and courts that work in public. India offers these together. What made it a difficult workshop, its size and its debates, can make it a trusted anchor.",
+   "antithesis": "An anchor must hold in a storm. India has no reserve currency, its households spend an eighth of what Americans spend, and its own rules on quality and tax have changed overnight. Europe has a larger market and a firmer rule book.",
+   "synthesis": "Nobody replaces America, and India need not try. It can become one of several supports for others and gain several for itself. The price of this insurance is reform: rules announced in advance, disputes settled in time and treaties that small firms can use.",
+   "cross": [
+    {
+     "lens": "Author's view",
+     "view": "Samir Saran asks for three promises in 2027: predictable rules, quick use of trade agreements and openness to talent."
+    },
+    {
+     "lens": "Theory of dependence",
+     "view": "Robert Keohane and Joseph Nye showed that uneven dependence is a source of power. The side that needs the other less can press more."
+    },
+    {
+     "lens": "Weaponised networks",
+     "view": "Henry Farrell and Abraham Newman describe how States use the hubs of finance and technology as a means of pressure."
+    },
+    {
+     "lens": "Critic's view",
+     "view": "A smaller partner that signs many agreements may open its market faster than its farmers and small firms can bear."
+    },
+    {
+     "lens": "View of small firms",
+     "view": "An exporter in Tiruppur asks for quick refunds and a clear certificate of origin before he asks for grand strategy."
+    }
+   ],
+   "bank": [
+    "learning-resources"
+   ],
+   "prelims": [
+    "Merchandise trade means goods. Services are counted separately.",
+    "A comprehensive economic partnership agreement covers goods and also services, investment or movement of persons.",
+    "Rules of origin decide whether a product counts as made in the partner country.",
+    "Quality Control Orders make Indian Standards compulsory for a product. The Bureau of Indian Standards certifies it.",
+    "The Observer Research Foundation is a think tank founded in 1990. It holds the Raisina Dialogue with the Ministry of External Affairs."
+   ],
+   "q": {
+    "text": "Can India become an \"America plus one\" for countries that wish to spread their risks? Examine its strengths and the reforms that are needed.",
+    "marks": 15,
+    "intro": "Begin with the change from China plus one.",
+    "body": [
+     "Difference between a factory and an anchor",
+     "Strengths: growth, talent, democracy, new agreements",
+     "Limits: income, currency, rules, logistics",
+     "India's own dependence",
+     "Reforms: predictability, courts, ports, use of treaties"
+    ],
+    "close": "Close on reliability as the export that others are looking for."
+   },
+   "sources": [
+    {
+     "t": "The Indian Express, 29 December 2026",
+     "u": ""
+    },
+    {
+     "t": "Business Standard on exports to the United States",
+     "u": "https://www.business-standard.com/amp/industry/news/us-market-s-big-orders-keep-indian-exporters-interested-despite-tariffs-126120600308_1.html"
+    },
+    {
+     "t": "Euronews: Canada plans to double exports to other countries",
+     "u": "https://www.euronews.com/2025/10/23/carney-says-canada-will-double-non-us-exports-over-trump-trade-tariffs-and-policy"
+    }
+   ],
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "New question",
+       "t": "The search is now for a market and partner and not only for cheap labour."
+      },
+      {
+       "b": "Strong moment",
+       "t": "Growth near 8% gives India attention."
+      },
+      {
+       "b": "Several agreements",
+       "t": "The signed treaty with Europe and the concluded talks with Canada open doors at the same time."
+      },
+      {
+       "b": "Talent",
+       "t": "Indian engineers already design chips, software and medicines."
+      },
+      {
+       "b": "Democracy as asset",
+       "t": "Open debate lets a partner see trouble early."
+      },
+      {
+       "b": "Less exposure",
+       "t": "More markets protect Indian exporters from one tariff."
+      },
+      {
+       "b": "Voice in rules",
+       "t": "A sought-after partner can shape standards for data and climate."
+      },
+      {
+       "b": "Reform pressure",
+       "t": "The hope of investment gives reformers an argument."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Small purses",
+       "t": "Average income limits what the market can buy."
+      },
+      {
+       "b": "No reserve currency",
+       "t": "The rupee cannot take over the role of the dollar."
+      },
+      {
+       "b": "Sudden rules",
+       "t": "Quality orders and tax demands have surprised investors."
+      },
+      {
+       "b": "Slow courts",
+       "t": "A contract dispute can last for years."
+      },
+      {
+       "b": "Own dependence",
+       "t": "A fifth of goods exports still goes to one country."
+      },
+      {
+       "b": "Chinese inputs",
+       "t": "Many Indian factories need parts from China."
+      },
+      {
+       "b": "Unused treaties",
+       "t": "Small firms often do not know the lower tariffs."
+      },
+      {
+       "b": "Competition",
+       "t": "The European Union, Vietnam and Indonesia seek the same role."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Announce early",
+       "t": "Give six months' notice before changes of tariffs and standards."
+      },
+      {
+       "b": "Never backwards",
+       "t": "Exclude taxes that apply to the past."
+      },
+      {
+       "b": "Use the treaties",
+       "t": "Help desks in every export district, with certificates online."
+      },
+      {
+       "b": "Speed up courts",
+       "t": "More commercial benches and fixed dates."
+      },
+      {
+       "b": "Better ports",
+       "t": "Clear goods in hours through trusted-trader schemes."
+      },
+      {
+       "b": "Welcome talent",
+       "t": "Simple visas for researchers, founders and students."
+      },
+      {
+       "b": "Protect the weak",
+       "t": "Give farmers and small firms time and training."
+      },
+      {
+       "b": "Keep balance",
+       "t": "Work with Washington, Brussels and others without promising exclusiveness."
+      }
+     ]
+    }
+   ],
+   "date": "2026-12-29"
+  }
+ ],
+ "bank": [
+  {
+   "id": "gambia-myanmar",
+   "type": "case",
+   "title": "The Gambia v. Myanmar",
+   "meta": "International Court of Justice, 19 November 2026",
+   "topics": [
+    "b21",
+    "b18",
+    "a05"
+   ],
+   "gist": "By nine votes to six the Court held Myanmar responsible for genocide against the Rohingya. It was the first time that a State was found responsible for committing genocide itself. The Court spoke of restitution and safe return, and did not order citizenship.",
+   "use": "International institutions, refugees, India and Myanmar, human rights, limits of international law.",
+   "line": "Law may arrive late, but it writes down the truth.",
+   "src": "Case under the Genocide Convention of 1948, begun in 2019",
+   "link": {
+    "t": "International Court of Justice: summary of the judgment",
+    "u": "https://www.icj-cij.org/sites/default/files/case-related/178/178-20261119-sum-01-00-en.pdf"
+   },
+   "checked": "2026-12-29",
+   "gs": [
+    "GS2"
+   ]
+  },
+  {
+   "id": "pannerselvam-1972",
+   "type": "case",
+   "title": "Narayanaswami v. Pannerselvam",
+   "meta": "Supreme Court of India, 12 April 1972",
+   "topics": [
+    "b05",
+    "b07",
+    "b01"
+   ],
+   "gist": "A person without a degree had won a graduates' seat in Madras. The Court held that the degree is a condition for voters and not for candidates, since the Constitution names no such qualification for candidates.",
+   "use": "Legislative councils, Article 171, interpretation of the Constitution, equality of votes.",
+   "line": "Judges read what the Constitution says and not what they would have written.",
+   "src": "AIR 1972 SC 2284",
+   "link": {
+    "t": "Text of the judgment of 12 April 1972",
+    "u": "https://www.legalauthority.in/judgement/s-narayanaswami-vs-g-pannerselvam-ors-34272"
+   },
+   "checked": "2026-12-29",
+   "gs": [
+    "GS2"
+   ]
+  },
+  {
+   "id": "space-410",
+   "type": "report",
+   "title": "410th Report on the Department of Space",
+   "meta": "Parliamentary Standing Committee, 25 March 2026",
+   "topics": [
+    "c13",
+    "c12",
+    "c03"
+   ],
+   "gist": "The Committee noted that ₹15,604.80 crore were asked for and ₹13,705.63 crore granted for 2026-27. It connected the cut with slow spending, warned of vacancies growing since 2020-21 and asked for quarterly checks of spending.",
+   "use": "Space policy, public expenditure, parliamentary control, human resources in science.",
+   "line": "A rocket needs fuel, and a programme needs people.",
+   "src": "Committee on Science and Technology, Environment, Forests and Climate Change",
+   "link": {
+    "t": "PIB: recommendations of the 410th Report",
+    "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2245313"
+   },
+   "checked": "2026-12-29",
+   "gs": [
+    "GS3",
+    "GS2"
+   ]
+  },
+  {
+   "id": "health-edu-jobs",
+   "type": "study",
+   "title": "Jobs created by spending on health and education",
+   "meta": "Dipa Sinha and Rohit Azad, December 2026",
+   "topics": [
+    "c01",
+    "b13",
+    "b14"
+   ],
+   "gist": "With the input-output table of 2022 the authors calculate that ₹1 crore of public money creates 17 jobs in health and 14 in education, almost all within India. Wages take 72% of the money in education and 41% in health.",
+   "use": "Employment, social sector spending, inclusive growth, fiscal policy.",
+   "line": "A nurse is a cost only for those who do not count her patients.",
+   "src": "The Hindu, 29 December 2026",
+   "link": {
+    "t": "The Hindu, 29 December 2026",
+    "u": ""
+   },
+   "checked": "2026-12-29",
+   "gs": [
+    "GS3",
+    "GS2"
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who will lead the United Nations as caretaker from 1 January 2027?",
+   "options": [
+    "Rebeca Grynspan",
+    "Rafael Grossi",
+    "Lana Nusseibeh",
+    "Catherine Pollard"
+   ],
+   "answer": 3,
+   "why": "The General Assembly appointed Under-Secretary-General Catherine Pollard of Guyana for two months. The other three were candidates for the full office.",
+   "ref": "i-un-caretaker"
+  },
+  {
+   "q": "In how many Indian States does a legislative council exist at present?",
+   "options": [
+    "Six",
+    "Five",
+    "Seven",
+    "Four"
+   ],
+   "answer": 0,
+   "why": "Andhra Pradesh, Bihar, Karnataka, Maharashtra, Telangana and Uttar Pradesh have one. The council of Jammu and Kashmir was abolished in 2019.",
+   "ref": "i-extra-vote"
+  },
+  {
+   "q": "How much support for grid storage did the Union Cabinet approve on 4 November 2026?",
+   "options": [
+    "₹5,400 crore",
+    "₹9,760 crore",
+    "₹14,500 crore",
+    "₹22,000 crore"
+   ],
+   "answer": 2,
+   "why": "The scheme supports 92 GWh of storage up to 2030-31: 60 GWh of pumped storage, 30 GWh of batteries and 2 GWh of new technology.",
+   "ref": "i-pumped-hydro"
+  },
+  {
+   "q": "Which State was held responsible for genocide by the International Court of Justice in November 2026?",
+   "options": [
+    "Rwanda",
+    "Myanmar",
+    "Sudan",
+    "Serbia"
+   ],
+   "answer": 1,
+   "why": "The case was brought by The Gambia in 2019 and concerned the Rohingya. The vote was nine to six.",
+   "ref": "i-icj-2026"
+  }
+ ],
+ "prelims": [
+  {
+   "id": "collegium-facts",
+   "subject": "Polity",
+   "format": "Statements with code",
+   "q": "Consider the following statements about the appointment of judges in India:",
+   "ask": "Select the answer using the code given below:",
+   "statements": [
+    "Judges of the High Courts are appointed by the President.",
+    "The Constitution mentions the Collegium in Article 124.",
+    "The National Judicial Appointments Commission was struck down in 2015."
+   ],
+   "options": [
+    "1 only",
+    "1 and 3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": 1,
+   "why": "Statements 1 and 3 are correct. Judges of the Supreme Court are appointed by the President under Article 124 and those of the High Courts under Article 217. The Collegium only recommends. Statement 2 is wrong, because the word Collegium does not occur in the Constitution. The body grew out of judgments: the Second Judges Case of 1993 gave primacy to the opinion of the Chief Justice formed with senior colleagues, and the opinion of 1998 fixed the number at the Chief Justice and four senior judges. Statement 3 is right. The 99th Amendment and an Act of 2014 created the National Judicial Appointments Commission, and a Constitution Bench struck both down in October 2015, since the independence of the judiciary belongs to the basic structure. The matter is current. In an opinion of September 2026 Justice Dipankar Datta called the phrase of judges appointing judges a myth and wrote that the executive holds decisive control. His remarks came in a case on the law about Election Commissioners.",
+   "sources": [
+    {
+     "t": "The Hindu, 29 December 2026",
+     "u": ""
+    },
+    {
+     "t": "Supreme Court Observer on the case",
+     "u": "https://www.scobserver.in/reports/sc-delivers-split-verdict-sends-eci-appointments-law-challenge-to-larger-bench/"
+    }
+   ],
+   "issue": "collegium-datta"
+  },
+  {
+   "id": "space-bodies",
+   "subject": "Science",
+   "format": "Match the lists",
+   "q": "Match List I with List II and select the answer using the code given below the Lists:",
+   "lists": {
+    "ha": "List I (Body)",
+    "hb": "List II (Role)",
+    "a": [
+     "IN-SPACe",
+     "NewSpace India Limited",
+     "Physical Research Laboratory",
+     "Antrix Corporation"
+    ],
+    "b": [
+     "Company founded in 2019 to work with industry",
+     "Marketing company founded in 1992",
+     "Promotion and authorisation of private activity",
+     "Basic research at Ahmedabad"
+    ]
+   },
+   "options": [
+    "A-3, B-1, C-4, D-2",
+    "A-1, B-3, C-4, D-2",
+    "A-3, B-4, C-1, D-2",
+    "A-2, B-1, C-4, D-3"
+   ],
+   "answer": 0,
+   "why": "The correct match is A-3, B-1, C-4, D-2. IN-SPACe, the Indian National Space Promotion and Authorisation Centre, promotes and authorises the activities of private companies in space. NewSpace India Limited, founded in 2019, is a company of the Department of Space. It markets launches and services and transfers technology to industry. The Physical Research Laboratory at Ahmedabad, founded by Vikram Sarabhai in 1947, does basic research in space and planetary science. Antrix Corporation, founded in 1992, is the older marketing company of the Department. The division of labour is in the news. In August 2026 the chairman of IN-SPACe said that ISRO would in time leave the building of launch vehicles to industry. In March 2026 a parliamentary committee had noted vacancies and slow spending in the Department of Space and had criticised that technology was handed to companies at very low prices.",
+   "sources": [
+    {
+     "t": "The Hindu, 29 December 2026",
+     "u": ""
+    },
+    {
+     "t": "PIB: 410th Report",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2245313"
+    }
+   ],
+   "issue": "space-economy-2026"
+  },
+  {
+   "id": "article-48",
+   "subject": "Polity",
+   "format": "How many statements",
+   "q": "Consider the following statements about the protection of cattle in Indian law:",
+   "ask": "How many of the statements given above are correct?",
+   "statements": [
+    "Article 48 mentions modern and scientific lines for animal husbandry.",
+    "Article 48 speaks of the improvement of breeds.",
+    "A citizen can enforce Article 48 directly in a High Court.",
+    "Preservation of stock is a subject of the State List."
+   ],
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": 2,
+   "why": "Three statements are correct. Statement 1 is right: Article 48 asks the State to organise agriculture and animal husbandry on modern and scientific lines. Statement 2 is right as well. The same Article asks for steps to improve breeds and to prohibit the slaughter of cows and calves and other milch and draught cattle. Statement 3 is wrong. The Directive Principles are not enforceable by any court, as Article 37 says, though they are fundamental in the governance of the country. Statement 4 is right. Preservation, protection and improvement of stock is Entry 15 of the State List, and therefore the laws differ from State to State. In 2005 a Bench of seven judges upheld a total ban in Gujarat by six votes to one. The subject is current because the Karnataka legislature passed a new Bill on 11 December 2026. It forbids the slaughter of bulls, bullocks and buffaloes below 13 years and makes vigilantism an offence.",
+   "sources": [
+    {
+     "t": "The Hindu, 29 December 2026",
+     "u": ""
+    },
+    {
+     "t": "The News Minute on the Bill",
+     "u": "https://www.thenewsminute.com/karnataka/karnataka-assembly-passes-new-cattle-protection-bill-hikes-penalties"
+    }
+   ],
+   "issue": "cattle-bill"
+  },
+  {
+   "id": "charter-force",
+   "subject": "International relations",
+   "format": "Not correct",
+   "q": "Which one of the following statements about the Charter of the United Nations is not correct?",
+   "options": [
+    "Article 2(4) forbids the threat or use of force against the territorial integrity of any State.",
+    "Article 51 recognises the right of individual or collective self-defence.",
+    "Measures of self-defence need the prior permission of the Security Council.",
+    "Chapter VII allows the Security Council to decide on military measures."
+   ],
+   "answer": 2,
+   "why": "Statement (c) is not correct and is therefore the answer. Article 51 calls self-defence an inherent right if an armed attack occurs. A State need not wait for permission. It must, however, report its measures to the Security Council at once, and the right lasts only until the Council has taken the necessary steps. Article 2(4) contains the general ban on the threat or use of force. Under Chapter VII the Council can decide first on sanctions, such as an interruption of trade, and then on military measures. In Nicaragua v. United States of 1986 the International Court of Justice explained that self-defence presupposes an armed attack and must be necessary and proportionate. The rules were widely quoted after the American strikes on Cuba in December 2026. Washington spoke of defence against drones and missiles, while the Secretary-General called the attack a violation of international law.",
+   "sources": [
+    {
+     "t": "The Hindu, 29 December 2026",
+     "u": ""
+    },
+    {
+     "t": "Al Jazeera: legal experts on the strike",
+     "u": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law"
+    }
+   ],
+   "issue": "cuba-strikes"
+  },
+  {
+   "id": "sg-selection",
+   "subject": "International relations",
+   "format": "Statements with code",
+   "q": "Consider the following statements about the Secretary-General of the United Nations:",
+   "ask": "Select the answer using the code given below:",
+   "statements": [
+    "The General Assembly appoints the Secretary-General on the recommendation of the Security Council.",
+    "A permanent member can block the recommendation by a veto.",
+    "Article 97 fixes the term at five years."
+   ],
+   "options": [
+    "1 and 2 only",
+    "2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": 0,
+   "why": "Statements 1 and 2 are correct. Under Article 97 of the Charter the General Assembly appoints the Secretary-General on the recommendation of the Security Council. The recommendation needs nine votes, and a permanent member can stop it by a veto. Statement 3 is wrong. The Charter names no length of the term. The practice of five years goes back to a resolution of the Assembly of January 1946. At the end of 2026 the Council had held eleven informal straw polls without agreement on a successor to António Guterres. The Assembly therefore appointed Catherine Pollard of Guyana as caretaker from 1 January to the end of February 2027. She is the first woman to lead the organisation, though only for the interim. An earlier interim leader was U Thant of Burma. He became acting Secretary-General in November 1961 after the death of Dag Hammarskjöld and was appointed in full in 1962.",
+   "sources": [
+    {
+     "t": "The Hindu, 29 December 2026",
+     "u": ""
+    },
+    {
+     "t": "United Nations: appointment process",
+     "u": "https://www.un.org/sg/en/node/9427"
+    }
+   ],
+   "issue": "un-caretaker"
+  },
+  {
+   "id": "sdg-table",
+   "subject": "Economy",
+   "format": "Table",
+   "q": "Consider the following details about the Sustainable Development Goals:",
+   "ask": "In how many of the above rows are the given details correctly matched?",
+   "table": {
+    "head": [
+     "Sl. No.",
+     "Item",
+     "Detail"
+    ],
+    "rows": [
+     [
+      "1.",
+      "Number of goals and targets",
+      "17 goals and 169 targets"
+     ],
+     [
+      "2.",
+      "Publisher of the SDG India Index",
+      "Reserve Bank of India"
+     ],
+     [
+      "3.",
+      "Score of India in 2023-24",
+      "71"
+     ]
+    ]
+   },
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": 1,
+   "why": "Two rows are correct. The first is right: Agenda 2030, adopted by the General Assembly in September 2015, contains 17 goals and 169 targets. The third is right as well. The national score in the index rose from 57 in 2018 to 71 in 2023-24. The second row is wrong. The SDG India Index is published by NITI Aayog and not by the Reserve Bank. It gives each State and Union Territory a score between 0 and 100. In the edition of 2023-24 the scores of the States ranged from 57 to 79. At the end of September 2026 NITI Aayog, with support from the Comptroller and Auditor General and the UN Development Programme, published a guide that shows States how to connect each scheme in the budget with the targets. This is called tagging. States such as Haryana, Odisha, Meghalaya and West Bengal had begun with it before.",
+   "sources": [
+    {
+     "t": "The Hindu, 29 December 2026",
+     "u": ""
+    },
+    {
+     "t": "PIB: SDG India Index 2023-24",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2032857"
+    }
+   ],
+   "issue": "sdg-budgeting"
+  },
+  {
+   "id": "council-shares",
+   "subject": "Polity",
+   "format": "How many statements",
+   "q": "Consider the following statements about State legislative councils:",
+   "ask": "How many of the statements given above are correct?",
+   "statements": [
+    "One twelfth of the members are elected by graduates.",
+    "A candidate for a graduates' seat must hold a degree.",
+    "Parliament can abolish a council if the Assembly has passed a resolution for it.",
+    "Primary school teachers vote in the teachers' constituencies."
+   ],
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "answer": 1,
+   "why": "Two statements are correct. Statement 1 is right: one twelfth of the members are elected by persons who have held a degree for at least three years. Statement 2 is wrong. In Narayanaswami v. Pannerselvam the Supreme Court held on 12 April 1972 that the degree is a condition for the voters and not for the candidate. Statement 3 is right. Under Article 169 Parliament can create or abolish a council by an ordinary law, if the Assembly of the State has passed a resolution by a special majority. Statement 4 is wrong. The vote in the teachers' constituency belongs to those who have taught for three years in institutions not lower in standard than a secondary school. Primary teachers are left out. At present six States have a council: Andhra Pradesh, Bihar, Karnataka, Maharashtra, Telangana and Uttar Pradesh. The others work with an Assembly alone.",
+   "sources": [
+    {
+     "t": "The Hindu, 29 December 2026",
+     "u": ""
+    },
+    {
+     "t": "Judgment of 12 April 1972",
+     "u": "https://www.legalauthority.in/judgement/s-narayanaswami-vs-g-pannerselvam-ors-34272"
+    }
+   ],
+   "issue": "extra-vote"
+  },
+  {
+   "id": "import-leakage",
+   "subject": "Economy",
+   "format": "Best description",
+   "q": "Which one of the following best describes import leakage in the study of employment?",
+   "options": [
+    "The loss of jobs when workers migrate abroad",
+    "The fall of exports when the currency becomes stronger",
+    "The smuggling of goods without payment of customs duty",
+    "The part of spending on goods from abroad, which creates work in other countries"
+   ],
+   "answer": 3,
+   "why": "Option (d) is correct. When a government or a household spends money, a part of it buys goods made abroad or goods with foreign parts. This part of demand gives work to people in other countries, and economists call it leakage. The smaller the leakage, the more jobs a rupee creates at home. It can be calculated from an input-output table, which shows what every sector buys from all others. The method goes back to Wassily Leontief, who received the Nobel Prize for economics in 1973. In December 2026 Dipa Sinha and Rohit Azad used the Indian table of 2022. They found that ₹1 crore spent on health creates 17 jobs, of which only one is lost abroad, and that the loss in education is almost nil. Option (a) describes migration, option (b) an effect of the exchange rate, and option (c) a crime. The idea also explains why building with local material supports more workers than buying imported machines.",
+   "sources": [
+    {
+     "t": "The Hindu, 29 December 2026",
+     "u": ""
+    }
+   ],
+   "issue": "care-jobs"
+  },
+  {
+   "id": "post-quantum",
+   "subject": "Science",
+   "format": "Identify",
+   "q": "Identify the technology from the following hints: It runs on ordinary computers of today. It is meant to protect data against machines that do not yet exist in full strength. Banks are asked to replace their old systems by it.",
+   "options": [
+    "Post-quantum cryptography",
+    "Quantum key distribution",
+    "Blockchain",
+    "Homomorphic encryption"
+   ],
+   "answer": 0,
+   "why": "The technology is post-quantum cryptography. It consists of new methods of encryption which are based on mathematical problems that even a strong quantum computer is not known to solve quickly. It is software and works on present computers. Quantum key distribution is something else. It sends keys with the help of single particles of light and needs special equipment. A blockchain is a shared ledger, in which entries are linked by codes. Homomorphic encryption allows calculation with data that stay encrypted. The matter is urgent for a simple reason: a criminal can copy encrypted data today and open them years later, when better machines exist. In December 2026 American authorities and companies warned organisations to change faster. Banks also face attacks by AI agents. The Bank of Maharashtra lost about ₹92.5 crore in four days of the same month, though this theft used access to the payment system and not a quantum computer.",
+   "sources": [
+    {
+     "t": "The Hindu, 29 December 2026",
+     "u": ""
+    },
+    {
+     "t": "Business Insurance on banks and cyber defence",
+     "u": "https://www.businessinsurance.com/global-banks-focusing-tech-resources-on-cyber-defenses-as-ai-fuels-hacking-threats/"
+    }
+   ],
+   "issue": "bank-cyber"
+  },
+  {
+   "id": "icj-table",
+   "subject": "International relations",
+   "format": "Table",
+   "q": "Consider the following pairs of cases and decisions of the International Court of Justice in 2026:",
+   "ask": "In how many of the above rows are the given details correctly matched?",
+   "table": {
+    "head": [
+     "Sl. No.",
+     "Case",
+     "Result in 2026"
+    ],
+    "rows": [
+     [
+      "1.",
+      "The Gambia v. Myanmar",
+      "Myanmar held responsible for genocide"
+     ],
+     [
+      "2.",
+      "Question on ILO Convention No. 87",
+      "Right to strike is protected"
+     ],
+     [
+      "3.",
+      "South Africa v. Israel",
+      "Final judgment that genocide was committed"
+     ]
+    ]
+   },
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "answer": 1,
+   "why": "Two rows are correct. The first is right: on 19 November 2026 the Court held Myanmar responsible for genocide against the Rohingya by nine votes to six. The second is right as well. On 21 May 2026 it answered a question of the International Labour Organization and said by ten votes to four that Convention No. 87 of 1948 protects the right to strike. An advisory opinion does not bind, and the Court left open how far the right goes. The third row is wrong. In the case of South Africa against Israel the Court has ordered provisional measures, but no final decision on genocide exists. The last written answer of Israel is due only in May 2029. Provisional measures protect rights while a case is pending and say nothing about its end. The Court sits at The Hague and has fifteen judges, who are elected for nine years. Only States can be parties in a dispute before it.",
+   "sources": [
+    {
+     "t": "The Hindu, 29 December 2026",
+     "u": ""
+    },
+    {
+     "t": "International Court of Justice: summary of 19 November 2026",
+     "u": "https://www.icj-cij.org/sites/default/files/case-related/178/178-20261119-sum-01-00-en.pdf"
+    }
+   ],
+   "issue": "icj-2026"
+  },
+  {
+   "id": "storage-types",
+   "subject": "Environment",
+   "format": "Statements with code",
+   "q": "Consider the following statements about pumped storage of electricity:",
+   "ask": "Select the answer using the code given below:",
+   "statements": [
+    "It uses surplus electricity to lift water to a higher reservoir.",
+    "In a closed off-stream project neither reservoir lies on a river.",
+    "It produces more electricity than it consumes."
+   ],
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "answer": 2,
+   "why": "Statements 1 and 2 are correct. A pumped storage plant uses cheap surplus power, for example from solar plants at noon, to pump water from a lower to an upper reservoir. In the evening the water flows down through turbines. In a closed off-stream project neither of the two reservoirs lies on a natural river, so that the damage to living rivers is smaller. Statement 3 is wrong. The plant returns less electricity than it takes, because pumps, pipes and turbines lose energy. It is a store and not a source. India had about 7.43 gigawatts of such plants in 2026 and plans about 100 gigawatts by 2035-36. On 4 November 2026 the Cabinet approved ₹14,500 crore to support 92 gigawatt hours of storage, of which 60 are to come from pumped storage. Work on a project at Tarali in Maharashtra was stopped in the same month, since the approval of the National Board for Wildlife was missing.",
+   "sources": [
+    {
+     "t": "The Indian Express, 28 December 2026",
+     "u": ""
+    },
+    {
+     "t": "PIB: viability gap funding for storage",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2332486"
+    }
+   ],
+   "issue": "pumped-hydro"
+  },
+  {
+   "id": "checkpoint",
+   "subject": "Science",
+   "format": "Best description",
+   "q": "How do immune checkpoint inhibitors such as nivolumab act against cancer?",
+   "options": [
+    "They poison every cell that divides quickly.",
+    "They repair the damaged genes in the cancer cell.",
+    "They cut off the blood supply of the tumour with heat.",
+    "They release a brake of the immune system, so that its cells can attack the tumour."
+   ],
+   "answer": 3,
+   "why": "Option (d) is correct. The immune system has brakes that stop it from harming the own body. One of them is the receptor PD-1 on T cells. Some tumours press this brake and remain unnoticed. Nivolumab and pembrolizumab bind to PD-1 and release the brake. James Allison and Tasuku Honjo received the Nobel Prize in medicine in 2018 for the discovery of this principle. Option (a) describes classical chemotherapy, option (b) gene therapy, and option (c) is a local method. Because the drugs work by occupying receptors, a higher dose may bring no further benefit once all are occupied. This is why the Indian Council of Medical Research considers trials of low doses. A single dose can cost more than one lakh rupees. In May 2026 doctors of Tata Memorial Hospital reported that tablets with a very low dose of nivolumab gave patients with advanced head and neck cancer a median survival of 10.3 months, against 6.2 months with chemotherapy.",
+   "sources": [
+    {
+     "t": "The Indian Express, 28 December 2026",
+     "u": ""
+    },
+    {
+     "t": "STAT on the trial",
+     "u": "https://www.statnews.com/2026/05/31/low-dose-nivolumab-extends-survival-trial-head-neck-squamous-cell-carcinoma-asco-2026/"
+    }
+   ],
+   "issue": "low-dose-cancer"
+  },
+  {
+   "id": "fifth-schedule",
+   "subject": "Polity",
+   "format": "Statements with code",
+   "q": "Consider the following statements about Scheduled Areas:",
+   "ask": "Select the answer using the code given below:",
+   "statements": [
+    "The Fifth Schedule applies to areas in ten States.",
+    "A Tribes Advisory Council has at most twenty members.",
+    "The Fifth Schedule provides for autonomous district councils."
+   ],
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "answer": 2,
+   "why": "Statements 1 and 2 are correct. The Fifth Schedule applies to Scheduled Areas in ten States, among them Chhattisgarh, Jharkhand and Odisha. In each of them a Tribes Advisory Council advises on the welfare of the tribes. It has at most twenty members, and about three fourths are to be representatives of the Scheduled Tribes in the Assembly. Statement 3 is wrong. The autonomous district councils belong to the Sixth Schedule, which covers areas in Assam, Meghalaya, Tripura and Mizoram. In the Fifth Schedule areas the law of 1996 extended the panchayats with stronger powers for the Gram Sabha. By late 2026 nine of the ten States had made rules for this law, and Odisha had not. The topic came before both Houses of Parliament at the end of December 2026, after protesters had entered the Assembly of Chhattisgarh on 15 December and asked for a full use of the laws on forests and village assemblies.",
+   "sources": [
+    {
+     "t": "The Indian Express, 29 December 2026",
+     "u": ""
+    },
+    {
+     "t": "PIB: titles under the Forest Rights Act",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2336824"
+    }
+   ],
+   "issue": "tribal-dialogue"
+  },
+  {
+   "id": "rti-section",
+   "subject": "Polity",
+   "format": "Not correct",
+   "q": "Which one of the following statements about the Right to Information Act, 2005 is not correct?",
+   "options": [
+    "Every applicant must state the reason for his request.",
+    "Information on life or liberty is to be given within 48 hours.",
+    "Offices must publish certain information on their own.",
+    "A penalty can be imposed on an information officer who delays without reason."
+   ],
+   "answer": 0,
+   "why": "Statement (a) is not correct and is therefore the answer. Section 6(2) says that an applicant need not give any reason, nor any personal detail beyond what is needed to contact him. The other statements are right. The usual time limit is thirty days, but information that concerns the life or liberty of a person must be given within 48 hours. Section 4 obliges offices to publish facts about their work on their own. Under section 20 the Information Commission can fix a penalty of ₹250 for each day of delay, up to ₹25,000. The safety of applicants is a sore point. On 27 December 2026 a user of the Act was shot dead in Dwarka. The police connect the crime with his complaints about illegal buildings, and three men were arrested. A law for the protection of whistle-blowers was passed in 2014, but it has not been brought into force.",
+   "sources": [
+    {
+     "t": "The Indian Express, 29 December 2026",
+     "u": ""
+    },
+    {
+     "t": "The Tribune on the arrests",
+     "u": "https://www.tribuneindia.com/news/delhi/delhi-rti-activist-murder-3-arrested-in-dwarka-one-injured-in-exchange-of-fire-with-police/"
+    }
+   ],
+   "issue": "rti-dwarka"
+  }
+ ],
+ "mains": [
+  {
+   "id": "force-charter-15",
+   "paper": "GS2",
+   "topic": "Effect of policies of developed countries; international institutions",
+   "marks": 15,
+   "words": 250,
+   "q": "(a) When does the Charter of the United Nations permit the use of force, and why is this rule under pressure? (b) How should India respond when a partner breaks it?",
+   "case": null,
+   "parts": [
+    {
+     "h": "(a) The rule and the pressure on it",
+     "points": [
+      {
+       "b": "General ban",
+       "t": "Article 2(4) forbids the threat or use of force against another State."
+      },
+      {
+       "b": "First exception",
+       "t": "Article 51 allows self-defence if an armed attack occurs."
+      },
+      {
+       "b": "Second exception",
+       "t": "The Security Council may act under Chapter VII."
+      },
+      {
+       "b": "Judicial limits",
+       "t": "In the Nicaragua case of 1986 the World Court asked for an armed attack, necessity and proportion."
+      },
+      {
+       "b": "Stretching the term",
+       "t": "States claim a right to act before an attack, often without proof of imminence."
+      },
+      {
+       "b": "Veto",
+       "t": "A permanent member can block every decision about its own acts."
+      },
+      {
+       "b": "New weapons",
+       "t": "Drones and missiles shorten the time for warning."
+      },
+      {
+       "b": "Precedents",
+       "t": "Venezuela in January and Cuba in December 2026 make force look normal."
+      },
+      {
+       "b": "Weak cost",
+       "t": "Trade and alliances keep many governments silent."
+      }
+     ]
+    },
+    {
+     "h": "(b) An Indian response",
+     "points": [
+      {
+       "b": "Name the principle",
+       "t": "Refer to Article 2(4) and sovereignty in every statement."
+      },
+      {
+       "b": "Ask for evidence",
+       "t": "Demand that claims of self-defence reach the Council, as Article 51 requires."
+      },
+      {
+       "b": "Use the Assembly",
+       "t": "Support a debate there when the Council is blocked."
+      },
+      {
+       "b": "Work with the South",
+       "t": "Brazil and South Africa share the interest in the rule."
+      },
+      {
+       "b": "Keep channels open",
+       "t": "Trade talks with Washington need not stop."
+      },
+      {
+       "b": "Offer help",
+       "t": "Medicine and food for civilians are a clear sign."
+      },
+      {
+       "b": "Protect citizens",
+       "t": "Prepare advice and evacuation for Indians in the region."
+      },
+      {
+       "b": "Guard energy",
+       "t": "Several suppliers and reserves reduce pressure."
+      },
+      {
+       "b": "Push reform",
+       "t": "Ask for limits to the veto in cases of aggression."
+      }
+     ]
+    }
+   ],
+   "approach": [
+    "Separate law from politics in the first part.",
+    "In the second part join principle and interest."
+   ],
+   "intro": "The strikes on Havana in December 2026 were explained as defence and criticised as aggression. The words of the Charter are clear. What is unclear is who will insist on them.",
+   "close": "A middle power lives by rules, because it cannot live by fear. India's strongest argument for itself is a rule that it also defends for others.",
+   "sources": [
+    {
+     "t": "Al Jazeera: legal experts on the strike",
+     "u": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law"
+    },
+    {
+     "t": "The Hindu, 29 December 2026",
+     "u": ""
+    }
+   ],
+   "issue": "cuba-strikes"
+  },
+  {
+   "id": "space-state-15",
+   "paper": "GS3",
+   "topic": "Awareness in the field of space; indigenisation of technology",
+   "marks": 15,
+   "words": 250,
+   "q": "(a) Why did India open its space sector to private companies, and what has 2026 shown? (b) Which steps can keep the public purpose of the programme alive?",
+   "case": null,
+   "parts": [
+    {
+     "h": "(a) Reasons and experience",
+     "points": [
+      {
+       "b": "Growing demand",
+       "t": "Communication, maps and weather need more satellites than one agency can build."
+      },
+      {
+       "b": "Focus",
+       "t": "ISRO should have time for human flight and science."
+      },
+      {
+       "b": "Capital",
+       "t": "Companies bring money and accept risk in new products."
+      },
+      {
+       "b": "Institutions",
+       "t": "IN-SPACe has authorised and promoted private activity since the reform of 2020."
+      },
+      {
+       "b": "Many founders",
+       "t": "About 470 start-ups existed in November 2026."
+      },
+      {
+       "b": "Few launches",
+       "t": "ISRO had only two successful orbital launches in the year."
+      },
+      {
+       "b": "Unspent funds",
+       "t": "The Standing Committee linked the lower budget with slow spending."
+      },
+      {
+       "b": "Lost knowledge",
+       "t": "Handing over production may weaken research."
+      },
+      {
+       "b": "Public risk",
+       "t": "The State still pays for ranges, technology and first orders."
+      }
+     ]
+    },
+    {
+     "h": "(b) Keeping the public purpose",
+     "points": [
+      {
+       "b": "Design authority",
+       "t": "ISRO approves changes in national rockets."
+      },
+      {
+       "b": "Fill vacancies",
+       "t": "Recruit engineers in time for retiring ones."
+      },
+      {
+       "b": "Fair transfer",
+       "t": "Price technology openly and audit its use."
+      },
+      {
+       "b": "Open data",
+       "t": "Images paid for by the public should serve farmers and researchers."
+      },
+      {
+       "b": "Failure reports",
+       "t": "Publish causes of failed launches in summary."
+      },
+      {
+       "b": "Small firms",
+       "t": "Lower entry barriers through consortia."
+      },
+      {
+       "b": "States as customers",
+       "t": "Order services for water, crops and disasters."
+      },
+      {
+       "b": "Space law",
+       "t": "Settle liability, insurance and debris."
+      },
+      {
+       "b": "Right measures",
+       "t": "Count services and discoveries and not only launches."
+      }
+     ]
+    }
+   ],
+   "approach": [
+    "Give both sides of the reform.",
+    "Use the report of the Standing Committee as evidence."
+   ],
+   "intro": "Vikram Sarabhai wished to use advanced technology for the real problems of man and society. The reform since 2020 has brought companies to this task. The year 2026 asks whether the task is still the same.",
+   "close": "The market can carry satellites into orbit. Only a public purpose can say for whom they fly.",
+   "sources": [
+    {
+     "t": "PIB: 410th Report on the Department of Space",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2245313"
+    },
+    {
+     "t": "The Hindu, 29 December 2026",
+     "u": ""
+    }
+   ],
+   "issue": "space-economy-2026"
+  },
+  {
+   "id": "storage-hills-15",
+   "paper": "GS3",
+   "topic": "Infrastructure: energy; environmental impact assessment",
+   "marks": 15,
+   "words": 250,
+   "q": "(a) Why does India need large storage of electricity, and what can pumped hydro offer? (b) How can its damage to nature be kept low?",
+   "case": null,
+   "parts": [
+    {
+     "h": "(a) Need and promise",
+     "points": [
+      {
+       "b": "Evening gap",
+       "t": "Solar power ends when demand rises."
+      },
+      {
+       "b": "Wasted sun",
+       "t": "At noon some solar power has to be cut off."
+      },
+      {
+       "b": "Stable grid",
+       "t": "Storage answers sudden changes within minutes."
+      },
+      {
+       "b": "Less coal",
+       "t": "Old plants need not run only for the evening."
+      },
+      {
+       "b": "Long hours",
+       "t": "Pumped storage supplies power for six hours or more."
+      },
+      {
+       "b": "Long life",
+       "t": "The plants work for decades."
+      },
+      {
+       "b": "Home industry",
+       "t": "Cement, turbines and labour are Indian, while cells are imported."
+      },
+      {
+       "b": "Public support",
+       "t": "The Cabinet approved ₹14,500 crore in November 2026 for 92 GWh."
+      },
+      {
+       "b": "Large plan",
+       "t": "About 100 GW are planned by 2035-36, against 7.43 GW today."
+      }
+     ]
+    },
+    {
+     "h": "(b) Protecting nature",
+     "points": [
+      {
+       "b": "Choose the place",
+       "t": "Exclude sanctuaries, corridors and dense forest from the start."
+      },
+      {
+       "b": "Closed loop",
+       "t": "Keep both reservoirs away from living rivers."
+      },
+      {
+       "b": "Old mines",
+       "t": "Use pits and existing dams."
+      },
+      {
+       "b": "One clearance picture",
+       "t": "Judge forest, wildlife and environment together."
+      },
+      {
+       "b": "No early work",
+       "t": "Stop excavation until every approval is there, as in the Tarali case."
+      },
+      {
+       "b": "Study water",
+       "t": "Measure springs and groundwater for a year."
+      },
+      {
+       "b": "Gram Sabha",
+       "t": "Hear the villages before the decision."
+      },
+      {
+       "b": "Mix of tools",
+       "t": "Use batteries for short peaks and shift demand to noon."
+      },
+      {
+       "b": "Watch and repair",
+       "t": "Publish data and restore slopes and forests."
+      }
+     ]
+    }
+   ],
+   "approach": [
+    "Explain the evening peak in simple words.",
+    "Compare water and batteries fairly."
+   ],
+   "intro": "A solar panel earns nothing after sunset. Whoever wants a clean grid must therefore carry the noon into the night. Water lifted uphill is the oldest large battery that we have.",
+   "close": "The energy transition is meant to save nature from the climate. It must not begin by taking away the forest that keeps the climate mild.",
+   "sources": [
+    {
+     "t": "PIB: viability gap funding for storage",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2332486"
+    },
+    {
+     "t": "The Indian Express, 28 December 2026",
+     "u": ""
+    }
+   ],
+   "issue": "pumped-hydro"
+  },
+  {
+   "id": "plural-vote-10",
+   "paper": "GS2",
+   "topic": "State legislatures; representation",
+   "marks": 10,
+   "words": 150,
+   "q": "(a) How are legislative councils composed under Article 171? (b) Should the separate seats of graduates and teachers continue?",
+   "case": null,
+   "parts": [
+    {
+     "h": "(a) Composition",
+     "points": [
+      {
+       "b": "Size",
+       "t": "At least 40 members and at most a third of the Assembly."
+      },
+      {
+       "b": "Local bodies",
+       "t": "One third is elected by members of municipalities and district boards."
+      },
+      {
+       "b": "Members of the Assembly",
+       "t": "One third is elected by the members of the Assembly."
+      },
+      {
+       "b": "Graduates",
+       "t": "One twelfth, by voters who have held a degree for three years."
+      },
+      {
+       "b": "Teachers",
+       "t": "One twelfth, by those who have taught for three years at secondary level or above."
+      },
+      {
+       "b": "Governor",
+       "t": "About one sixth is nominated for knowledge and service."
+      },
+      {
+       "b": "Change",
+       "t": "Parliament may alter this composition by law."
+      }
+     ]
+    },
+    {
+     "h": "(b) Should the seats continue?",
+     "points": [
+      {
+       "b": "Reason of 1950",
+       "t": "The educated were few and their advice was wanted."
+      },
+      {
+       "b": "Unequal vote",
+       "t": "A graduate votes twice and a teacher with a degree up to three times."
+      },
+      {
+       "b": "No guarantee",
+       "t": "Since 1972 it is clear that the candidate needs no degree."
+      },
+      {
+       "b": "Excluded teachers",
+       "t": "Those of primary schools have no vote."
+      },
+      {
+       "b": "Small rolls",
+       "t": "Registration afresh for each election keeps numbers low."
+      },
+      {
+       "b": "Better use",
+       "t": "Panchayats and towns could receive these seats."
+      },
+      {
+       "b": "Fair counterpoint",
+       "t": "Some councils have gained independent voices through them."
+      }
+     ]
+    }
+   ],
+   "approach": [
+    "Give the shares exactly.",
+    "End with a proposal that needs only an ordinary law."
+   ],
+   "intro": "Six States have a second chamber. Two of its groups owe their seat to a certificate, although the republic was built on equal votes.",
+   "close": "Knowledge should convince a legislature by argument. It does not need a second ballot paper.",
+   "sources": [
+    {
+     "t": "Judgment of 12 April 1972",
+     "u": "https://www.legalauthority.in/judgement/s-narayanaswami-vs-g-pannerselvam-ors-34272"
+    },
+    {
+     "t": "The Hindu, 29 December 2026",
+     "u": ""
+    }
+   ],
+   "issue": "extra-vote"
+  },
+  {
+   "id": "social-jobs-10",
+   "paper": "GS3",
+   "topic": "Employment and inclusive growth",
+   "marks": 10,
+   "words": 150,
+   "q": "(a) How does public spending on health and education create employment? (b) What limits this strategy in India?",
+   "case": null,
+   "parts": [
+    {
+     "h": "(a) How it creates work",
+     "points": [
+      {
+       "b": "Direct jobs",
+       "t": "Teachers, nurses and technicians are employed."
+      },
+      {
+       "b": "Indirect jobs",
+       "t": "Buildings, uniforms, meals and medicines need workers too."
+      },
+      {
+       "b": "High numbers",
+       "t": "₹1 crore gives 17 jobs in health and 14 in education by a study of 2026."
+      },
+      {
+       "b": "Little leakage",
+       "t": "Almost all of these jobs stay in India."
+      },
+      {
+       "b": "Wage share",
+       "t": "Workers receive 72% of the money in education."
+      },
+      {
+       "b": "Second round",
+       "t": "Wage earners spend in local markets."
+      },
+      {
+       "b": "Future workers",
+       "t": "Healthy and trained people find better work."
+      }
+     ]
+    },
+    {
+     "h": "(b) Limits",
+     "points": [
+      {
+       "b": "Scarce funds",
+       "t": "Interest, pensions and salaries bind State budgets."
+      },
+      {
+       "b": "Empty posts",
+       "t": "Recruitment takes years."
+      },
+      {
+       "b": "Below target",
+       "t": "Health receives about 1.9% of GDP against an aim of 2.5%."
+      },
+      {
+       "b": "Quality",
+       "t": "Posts without training bring little learning."
+      },
+      {
+       "b": "Contract work",
+       "t": "Temporary staff has low pay and no security."
+      },
+      {
+       "b": "Old data",
+       "t": "The table of 2022 cannot show every change."
+      },
+      {
+       "b": "Need for industry",
+       "t": "Services alone cannot employ all young people."
+      }
+     ]
+    }
+   ],
+   "approach": [
+    "Keep direct, indirect and later effects apart.",
+    "Quote one figure and explain it."
+   ],
+   "intro": "India waits for private investment to create jobs. A classroom and a clinic could do so at once.",
+   "close": "The best employment scheme may be the one that also teaches and heals.",
+   "sources": [
+    {
+     "t": "Business Standard: health spending",
+     "u": "https://www.business-standard.com/health/budget-2026-india-health-spending-under-2-per-cent-gdp-lags-global-norms-126011900402_1.html"
+    },
+    {
+     "t": "The Hindu, 29 December 2026",
+     "u": ""
+    }
+   ],
+   "issue": "care-jobs"
+  },
+  {
+   "id": "breach-silence-10",
+   "paper": "GS4",
+   "topic": "Ethics in private and public institutions; probity",
+   "marks": 10,
+   "words": 150,
+   "q": "You are the security head of a public sector bank. On a Friday night you find that attackers have entered the system and moved ₹8 crore. Your chairman wants to inform nobody before Monday, because the bank is raising capital. (a) Which ethical issues arise? (b) What will you do?",
+   "case": null,
+   "parts": [
+    {
+     "h": "(a) Ethical issues",
+     "points": [
+      {
+       "b": "Honesty",
+       "t": "Silence would deceive customers and investors."
+      },
+      {
+       "b": "Duty of care",
+       "t": "Every hour lets more money disappear."
+      },
+      {
+       "b": "Law and rule",
+       "t": "Banks must report cyber incidents to the authorities within short time limits."
+      },
+      {
+       "b": "Loyalty",
+       "t": "Loyalty to the bank is not loyalty to a mistake of its chairman."
+      },
+      {
+       "b": "Conflict of interest",
+       "t": "The capital issue makes a sober judgment difficult."
+      },
+      {
+       "b": "Fairness",
+       "t": "Small customers suffer most and learn last."
+      },
+      {
+       "b": "Courage",
+       "t": "Speaking up may harm the own career."
+      }
+     ]
+    },
+    {
+     "h": "(b) Course of action",
+     "points": [
+      {
+       "b": "Stop the loss",
+       "t": "Isolate the affected systems and block large transfers."
+      },
+      {
+       "b": "Follow the money",
+       "t": "Alert the police centre and the receiving banks at once."
+      },
+      {
+       "b": "Inform the regulator",
+       "t": "Send the first report the same night, even if it is incomplete."
+      },
+      {
+       "b": "Advise in writing",
+       "t": "Tell the chairman the legal duty and the risk of delay."
+      },
+      {
+       "b": "Go to the board",
+       "t": "Inform the audit or risk committee if he insists."
+      },
+      {
+       "b": "Tell customers",
+       "t": "Give clear facts, a contact and a promise on their money."
+      },
+      {
+       "b": "Learn",
+       "t": "Preserve evidence, find the cause and protect those who reported it."
+      }
+     ]
+    }
+   ],
+   "approach": [
+    "Put the interests of customers and the law first.",
+    "Show respect for the chairman and firmness in the matter."
+   ],
+   "intro": "Trust is the only product that a bank really sells. A theft damages it, and a hidden theft destroys it.",
+   "close": "Reputation is what others believe about us, and integrity is what we do on Friday night. The second protects the first.",
+   "sources": [
+    {
+     "t": "MediaNama: security audits asked by the RBI",
+     "u": "https://www.medianama.com/2026/11/223-rbi-bankers-ai-cyber-attacks-security-audits/"
+    },
+    {
+     "t": "The Indian Express, 28 December 2026",
+     "u": ""
+    }
+   ],
+   "issue": "bank-cyber"
+  },
+  {
+   "id": "hill-peace-15",
+   "paper": "GS3",
+   "topic": "Internal security; border areas",
+   "marks": 15,
+   "words": 250,
+   "q": "(a) Why have the conflicts in Manipur multiplied since 2023? (b) Which steps could lead from ceasefire to peace?",
+   "case": null,
+   "parts": [
+    {
+     "h": "(a) Causes",
+     "points": [
+      {
+       "b": "Land",
+       "t": "Customary claims of Nagas and Kukis overlap, and few are written down."
+      },
+      {
+       "b": "Rival aims",
+       "t": "One side dreams of a wider Naga homeland, the other of a separate administration."
+      },
+      {
+       "b": "Memory",
+       "t": "The killings of the 1990s are still told in every village."
+      },
+      {
+       "b": "Conflict of 2023",
+       "t": "The clash between Meiteis and Kukis broke trust in police and State."
+      },
+      {
+       "b": "Weapons",
+       "t": "Looted and smuggled arms are within reach of civilians."
+      },
+      {
+       "b": "Border",
+       "t": "Unrest in Myanmar sends people and guns across the hills."
+      },
+      {
+       "b": "Weak agreements",
+       "t": "Breaches of ceasefire rules remain without consequence."
+      },
+      {
+       "b": "Self-defence",
+       "t": "Village guards replace the police and become targets."
+      },
+      {
+       "b": "Rumours",
+       "t": "Online messages turn a quarrel into a battle."
+      }
+     ]
+    },
+    {
+     "h": "(b) From ceasefire to peace",
+     "points": [
+      {
+       "b": "Safe roads",
+       "t": "Neutral central forces should guard routes and markets."
+      },
+      {
+       "b": "Joint watch",
+       "t": "Observers check camps, fighters and arms."
+      },
+      {
+       "b": "Hand in arms",
+       "t": "Combine amnesty with a firm date."
+      },
+      {
+       "b": "Independent justice",
+       "t": "Try the gravest cases outside the region of conflict."
+      },
+      {
+       "b": "One table",
+       "t": "Bring Nagas, Kukis and Meiteis together and not one after the other."
+      },
+      {
+       "b": "Land record",
+       "t": "Map customary rights with chiefs and women."
+      },
+      {
+       "b": "Hill councils",
+       "t": "Hold elections and give them money and tasks."
+      },
+      {
+       "b": "Return",
+       "t": "Help displaced families of every community to go home."
+      },
+      {
+       "b": "Work and school",
+       "t": "Give young people a future that needs no gun."
+      }
+     ]
+    }
+   ],
+   "approach": [
+    "Show that there are several lines of conflict.",
+    "Treat all communities with the same fairness."
+   ],
+   "intro": "In 2023 Manipur was divided between valley and hills. In 2026 the hills themselves are divided, and an ambush in Kamjong took seven lives in one evening.",
+   "close": "A ceasefire ends when somebody shoots. Peace begins when nobody needs a guard on the way to the market.",
+   "sources": [
+    {
+     "t": "The Indian Express, 29 December 2026",
+     "u": ""
+    },
+    {
+     "t": "The Diplomat: new lines of conflict in Manipur",
+     "u": "https://thediplomat.com/2026/11/as-violence-in-manipur-spirals-new-conflict-faultlines-emerge/"
+    }
+   ],
+   "issue": "kamjong-ambush"
+  },
+  {
+   "id": "gram-sabha-10",
+   "paper": "GS2",
+   "topic": "Laws and institutions for vulnerable sections",
+   "marks": 10,
+   "words": 150,
+   "q": "(a) What protection does the law offer to tribal people in Scheduled Areas? (b) Why does distrust remain?",
+   "case": null,
+   "parts": [
+    {
+     "h": "(a) Protection by law",
+     "points": [
+      {
+       "b": "Fifth Schedule",
+       "t": "The Governor can adapt or exclude laws for these areas."
+      },
+      {
+       "b": "Advisory Council",
+       "t": "Tribal members of the Assembly advise on welfare."
+      },
+      {
+       "b": "Law of 1996",
+       "t": "The Gram Sabha manages resources and must be consulted on land acquisition."
+      },
+      {
+       "b": "Forest Rights Act",
+       "t": "It recognises land tilled and forests used by the community."
+      },
+      {
+       "b": "Reserved seats",
+       "t": "Tribes are represented in Parliament, Assemblies and panchayats."
+      },
+      {
+       "b": "Commission",
+       "t": "Article 338A gives the tribes a constitutional watchdog."
+      },
+      {
+       "b": "Judgment of 2013",
+       "t": "In the Niyamgiri case the Supreme Court left the decision on religious claims to the Gram Sabhas."
+      }
+     ]
+    },
+    {
+     "h": "(b) Reasons for distrust",
+     "points": [
+      {
+       "b": "Late rules",
+       "t": "Many States needed decades to write rules for the law of 1996."
+      },
+      {
+       "b": "False consent",
+       "t": "Villages complain of meetings that never took place."
+      },
+      {
+       "b": "Rejected claims",
+       "t": "Papers are missing, and refusals are not explained."
+      },
+      {
+       "b": "Land lost",
+       "t": "Mines and dams bring work to others and dust to the village."
+      },
+      {
+       "b": "Quiet Governors",
+       "t": "Special powers are hardly used."
+      },
+      {
+       "b": "Party quarrel",
+       "t": "In December 2026 blame was louder than proposals."
+      },
+      {
+       "b": "Answer after protest",
+       "t": "A committee was formed only when the Assembly had been entered."
+      }
+     ]
+    }
+   ],
+   "approach": [
+    "Name the provisions exactly.",
+    "Condemn violence and still explain its causes."
+   ],
+   "intro": "In December 2026 the rights of tribes reached both Houses of Parliament. The laws under debate were passed in 1996 and 2006.",
+   "close": "Trust will not grow from a new promise. It grows on the day when a village says no and the machine turns back.",
+   "sources": [
+    {
+     "t": "The Indian Express, 29 December 2026",
+     "u": ""
+    },
+    {
+     "t": "PIB: titles under the Forest Rights Act",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2336824"
+    }
+   ],
+   "issue": "tribal-dialogue"
+  }
+ ],
+ "live": {
+  "case": {
+   "id": "live-gambia-myanmar",
+   "title": "The Gambia v. Myanmar",
+   "meta": "International Court of Justice, The Hague, judgment of 19 November 2026 by nine votes to six on the finding of genocide.",
+   "gs": [
+    "GS2"
+   ],
+   "issue": "icj-2026",
+   "why": "The year ends with a look back at the World Court. This is its weightiest judgment of 2026, and it concerns a people of whom about a million live as refugees next to India.",
+   "background": "In 2017 hundreds of thousands of Rohingya fled from Rakhine State to Bangladesh after operations of the army. In 2019 The Gambia, a State in West Africa, brought a case under the Genocide Convention of 1948. In January 2020 the Court ordered measures to protect the Rohingya.",
+   "pointsTitle": "What the Court decided",
+   "points": [
+    "Myanmar is responsible for committing genocide and for failing to prevent it.",
+    "Eleven of fifteen judges found that it had also failed to punish the acts.",
+    "Fourteen judges rejected the claim of direct and public incitement.",
+    "Myanmar owes reparation to the Rohingya as a group and as persons.",
+    "Displaced people should be able to return safely, voluntarily and in dignity.",
+    "The Court did not order that citizenship be granted."
+   ],
+   "value": "Use it for international institutions, refugees, the law of genocide, India and Myanmar, and the question who may speak for victims before a court.",
+   "limit": "The Court cannot enforce its judgment. The victims were no party, and some judges doubted that The Gambia could represent their interests. The law on citizenship, the root of the problem, was left untouched.",
+   "line": "A court cannot bring back the dead, but it can end the denial.",
+   "sources": [
+    {
+     "t": "International Court of Justice: summary of the judgment",
+     "u": "https://www.icj-cij.org/sites/default/files/case-related/178/178-20261119-sum-01-00-en.pdf"
+    },
+    {
+     "t": "Lawfare on the judgment",
+     "u": "https://www.lawfaremedia.org/article/parsing-the-icj-s-judgment-in-the-gambia-v.-myanmar"
+    },
+    {
+     "t": "EJIL: Talk! on restitution",
+     "u": "https://www.ejiltalk.org/displacement-destruction-and-restitution-the-icjs-judgment-in-the-gambia-v-myanmar/"
+    }
+   ],
+   "verified": "Vote, findings and reparation were compared in search extracts from the summary of the Court, Lawfare and EJIL: Talk!. The full judgment was not read from here.",
+   "date": "2026-12-29",
+   "kind": "case"
+  },
+  "committee": {
+   "id": "live-space-410",
+   "title": "Standing Committee on the Department of Space, 410th Report",
+   "meta": "Department-related Parliamentary Standing Committee on Science and Technology, Environment, Forests and Climate Change. Chair: Bhubaneswar Kalita. Presented on 25 March 2026.",
+   "gs": [
+    "GS3",
+    "GS2"
+   ],
+   "issue": "space-economy-2026",
+   "why": "A review of the space year 2026 rests on this report. It explains with figures why ambition and money moved apart.",
+   "background": "Before the Lok Sabha votes on the demands for grants, committees of both Houses examine them. This Committee looked at the money, the staff and the technology transfer of the Department of Space.",
+   "pointsTitle": "What the Committee found and asked for",
+   "points": [
+    "The Department asked for ₹15,604.80 crore for 2026-27 and received ₹13,705.63 crore, about 87.82%.",
+    "By 31 January 2026 it had spent 78.23% of the revised estimate for 2025-26.",
+    "Slow spending appears to have contributed to the lower allocation.",
+    "Vacancies have grown since 2020-21 and must be filled.",
+    "Several institutions had not used 75% of their funds. Spending should be checked every quarter.",
+    "More money should be given at the stage of the revised estimates."
+   ],
+   "value": "Use it for space policy, parliamentary control of expenditure, human resources in science and the reform of the space sector.",
+   "limit": "The recommendations of a committee do not bind the government. The figures end in January 2026 and say nothing about the later months.",
+   "line": "Parliament reads the account book to learn how far the rocket will fly.",
+   "sources": [
+    {
+     "t": "PIB: recommendations of the 410th Report",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2245313"
+    }
+   ],
+   "verified": "All figures were read directly in the release of the Press Information Bureau of 25 March 2026.",
+   "date": "2026-12-29",
+   "kind": "committee"
+  }
+ }
+}

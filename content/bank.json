@@ -4563,5 +4563,99 @@
    "GS2",
    "GS4"
   ]
+ },
+ {
+  "id": "gambia-myanmar",
+  "type": "case",
+  "title": "The Gambia v. Myanmar",
+  "meta": "International Court of Justice, 19 November 2026",
+  "topics": [
+   "b21",
+   "b18",
+   "a05"
+  ],
+  "gist": "By nine votes to six the Court held Myanmar responsible for genocide against the Rohingya. It was the first time that a State was found responsible for committing genocide itself. The Court spoke of restitution and safe return, and did not order citizenship.",
+  "use": "International institutions, refugees, India and Myanmar, human rights, limits of international law.",
+  "line": "Law may arrive late, but it writes down the truth.",
+  "src": "Case under the Genocide Convention of 1948, begun in 2019",
+  "link": {
+   "t": "International Court of Justice: summary of the judgment",
+   "u": "https://www.icj-cij.org/sites/default/files/case-related/178/178-20261119-sum-01-00-en.pdf"
+  },
+  "checked": "2026-12-29",
+  "gs": [
+   "GS2"
+  ]
+ },
+ {
+  "id": "pannerselvam-1972",
+  "type": "case",
+  "title": "Narayanaswami v. Pannerselvam",
+  "meta": "Supreme Court of India, 12 April 1972",
+  "topics": [
+   "b05",
+   "b07",
+   "b01"
+  ],
+  "gist": "A person without a degree had won a graduates' seat in Madras. The Court held that the degree is a condition for voters and not for candidates, since the Constitution names no such qualification for candidates.",
+  "use": "Legislative councils, Article 171, interpretation of the Constitution, equality of votes.",
+  "line": "Judges read what the Constitution says and not what they would have written.",
+  "src": "AIR 1972 SC 2284",
+  "link": {
+   "t": "Text of the judgment of 12 April 1972",
+   "u": "https://www.legalauthority.in/judgement/s-narayanaswami-vs-g-pannerselvam-ors-34272"
+  },
+  "checked": "2026-12-29",
+  "gs": [
+   "GS2"
+  ]
+ },
+ {
+  "id": "space-410",
+  "type": "report",
+  "title": "410th Report on the Department of Space",
+  "meta": "Parliamentary Standing Committee, 25 March 2026",
+  "topics": [
+   "c13",
+   "c12",
+   "c03"
+  ],
+  "gist": "The Committee noted that ₹15,604.80 crore were asked for and ₹13,705.63 crore granted for 2026-27. It connected the cut with slow spending, warned of vacancies growing since 2020-21 and asked for quarterly checks of spending.",
+  "use": "Space policy, public expenditure, parliamentary control, human resources in science.",
+  "line": "A rocket needs fuel, and a programme needs people.",
+  "src": "Committee on Science and Technology, Environment, Forests and Climate Change",
+  "link": {
+   "t": "PIB: recommendations of the 410th Report",
+   "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2245313"
+  },
+  "checked": "2026-12-29",
+  "gs": [
+   "GS3",
+   "GS2"
+  ]
+ },
+ {
+  "id": "health-edu-jobs",
+  "type": "study",
+  "title": "Jobs created by spending on health and education",
+  "meta": "Dipa Sinha and Rohit Azad, December 2026",
+  "topics": [
+   "c01",
+   "b13",
+   "b14"
+  ],
+  "gist": "With the input-output table of 2022 the authors calculate that ₹1 crore of public money creates 17 jobs in health and 14 in education, almost all within India. Wages take 72% of the money in education and 41% in health.",
+  "use": "Employment, social sector spending, inclusive growth, fiscal policy.",
+  "line": "A nurse is a cost only for those who do not count her patients.",
+  "src": "The Hindu, 29 December 2026",
+  "link": {
+   "t": "The Hindu, 29 December 2026",
+   "u": ""
+  },
+  "checked": "2026-12-29",
+  "gs": [
+   "GS3",
+   "GS2"
+  ]
  }
 ]

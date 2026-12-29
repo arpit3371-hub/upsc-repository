@@ -3824,7 +3824,7 @@
     "GS4"
    ],
    "title": "A man who asked questions is shot in Delhi",
-   "text": "A user of the Right to Information Act was shot dead in Dwarka on 27 December 2026. The police are examining whether his requests about unauthorised buildings had anything to do with it. The law that should protect those who report wrongdoing was passed in 2014 and is still not in force.",
+   "text": "A user of the Right to Information Act was shot dead in Dwarka on 27 December 2026. One day later the police arrested three men and connected the crime with his complaints about illegal buildings. The law that should protect those who report wrongdoing was passed in 2014 and is still not in force.",
    "from": "Newspaper",
    "src": [
     {
@@ -3838,9 +3838,13 @@
     {
      "t": "The Week on protection for users of the Act",
      "u": "https://www.theweek.in/theweek/cover/2025/10/04/rti-act-at-20-why-india-needs-better-whistleblower-protection-for-activists.html"
+    },
+    {
+     "t": "The Indian Express, 29 December 2026",
+     "u": ""
     }
    ],
-   "background": "Three men on a motorcycle shot a 48-year-old resident of Dwarka on the morning of 27 December. He had filed requests and complaints about building violations and had gone to court over them in 2018. Shortly before, the municipal corporation had pulled down a building with 18 flats in the area. The police have named no motive, and they say that the victim had cases of his own. The Commonwealth Human Rights Initiative counts at least 107 persons killed since 2005 after they had used the Act. The Whistle Blowers Protection Act was passed in 2014, but the government has not brought it into force.",
+   "background": "Three men on a motorcycle shot a 48-year-old resident of Dwarka on the morning of 27 December. He had filed requests and complaints about building violations and had gone to court over them in 2018. Shortly before, the municipal corporation had pulled down a building with 18 flats in the area. The police say that one of the arrested men owned a flat in a building that was demolished after his complaints. They also say that the victim had cases of his own. The Commonwealth Human Rights Initiative counts at least 107 persons killed since 2005 after they had used the Act. The Whistle Blowers Protection Act was passed in 2014, but the government has not brought it into force.",
    "analysis": [
     {
      "h": "Significance",
@@ -3884,7 +3888,7 @@
      "points": [
       {
        "b": "Motive not proved",
-       "t": "The investigation is at the beginning, and a link with the requests is so far only suspected."
+       "t": "The police have named a motive, but a court has still to examine it."
       },
       {
        "b": "No official count",
@@ -4266,6 +4270,71 @@
    "pre": [
     "A discussion under Rule 193 of the Lok Sabha ends without voting. A motion under Rule 184 ends with a vote.",
     "The Panchayats (Extension to Scheduled Areas) Act dates from 1996."
+   ]
+  },
+  {
+   "id": "gadchiroli-land",
+   "date": "2026-12-14",
+   "subject": "Indian society",
+   "gs": [
+    "GS1",
+    "GS2"
+   ],
+   "title": "Land titles for families from East Pakistan in Gadchiroli",
+   "text": "Maharashtra will give full ownership of their houses to refugees from East Pakistan who were settled in 55 villages of Gadchiroli and Gondia. Farmland becomes freehold against 25% of the market value. About 50,000 people, mostly Namasudras, are concerned.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Indian Express, 28 December 2026",
+     "u": ""
+    }
+   ],
+   "pre": [
+    "The Dandakaranya Project settled refugees from East Pakistan in the forests of central India.",
+    "Freehold land can be sold, inherited and used as security for a loan."
+   ]
+  },
+  {
+   "id": "two-wheeler-deaths",
+   "date": "2026-12-29",
+   "subject": "Governance",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "title": "Two of three dead riders wore no helmet",
+   "text": "About 1.85 lakh people died on the roads in 2025, and nearly 48% of them travelled on two-wheelers. Of these 88,070 dead, 59,161 wore no helmet. Deaths of two-wheeler users rose by 7.7% in one year.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Hindu, 29 December 2026",
+     "u": ""
+    }
+   ],
+   "pre": [
+    "The report Road Accidents in India is published by the Ministry of Road Transport and Highways.",
+    "According to the World Health Organization a correctly worn helmet reduces the risk of brain injury by up to 74%."
+   ]
+  },
+  {
+   "id": "tobacco-exports",
+   "date": "2026-12-28",
+   "subject": "Economy",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Tobacco farmers feel the end of a boom",
+   "text": "Exports of tobacco fell by 7.32% to ₹9,299 crore from April to October 2026. Between 2020-21 and 2025-26 they had risen from ₹6,497 crore to ₹17,192 crore. Growers in Karnataka and Andhra Pradesh ask for more buyers.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Indian Express, 28 December 2026",
+     "u": ""
+    }
+   ],
+   "pre": [
+    "The Tobacco Board has its seat at Guntur in Andhra Pradesh and works under the Ministry of Commerce.",
+    "Flue-cured Virginia tobacco is used mainly for cigarettes."
    ]
   }
  ]

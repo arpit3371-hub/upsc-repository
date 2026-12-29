@@ -3881,5 +3881,28 @@
    "Rules and concepts of evolutionary biology"
   ],
   "qa": 3
+ },
+ {
+  "id": "anth-primates",
+  "opt": "anthropology",
+  "topic": "an1l10",
+  "topics": [
+   "an1l10"
+  ],
+  "gs": "Paper I",
+  "subject": "Primates",
+  "title": "Primates: characteristics, taxonomy, behaviour, fossils and the upright skeleton",
+  "summary": "The order to which we belong. What makes a primate, how the order is classified, how life in the trees and on the ground shaped it, how primates behave, which fossils tell their history, who the living apes are, and how the human skeleton changed when an ape stood up.",
+  "concepts": [
+   "Characteristics of primates and evolutionary trends",
+   "Primate taxonomy",
+   "Primate adaptations: arboreal and terrestrial",
+   "Primate behaviour",
+   "Fossil primates of the Tertiary and Quaternary",
+   "Living major primates",
+   "Comparative anatomy of man and apes",
+   "Skeletal changes due to erect posture and their implications"
+  ],
+  "qa": 3
  }
 ]

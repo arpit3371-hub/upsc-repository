@@ -1,0 +1,467 @@
+{
+  "id": "anth-primates",
+  "opt": "anthropology",
+  "topic": "an1l10",
+  "topics": [
+    "an1l10"
+  ],
+  "gs": "Paper I",
+  "subject": "Primates",
+  "title": "Primates: characteristics, taxonomy, behaviour, fossils and the upright skeleton",
+  "summary": "The order to which we belong. What makes a primate, how the order is classified, how life in the trees and on the ground shaped it, how primates behave, which fossils tell their history, who the living apes are, and how the human skeleton changed when an ape stood up.",
+  "intro": "A human baby closes its fist round any finger that is offered. The grip is older than humanity. It comes from ancestors who held on to a branch or to the fur of a mother. To study the primates is to read the family album before the first page on which somebody looks like us. The syllabus packs this album into one long sentence, and the chapters of this note take it apart.",
+  "concepts": [
+    {
+      "h": "Characteristics of primates and evolutionary trends",
+      "q": "\"The primates are distinguished less by special organs than by the refusal to specialise.\" Discuss the characteristics and evolutionary trends of the order.",
+      "paras": [
+        "**An order hard to define.** The whale can be recognised by its flippers and the bat by its wings. The **primates** have no such badge. The name was given by **Linnaeus** and means the first, which tells more about the author than about the animals. The order includes a mouse lemur that sits in a teaspoon and a gorilla of two hundred kilograms. It is therefore described by a **bundle** of features. Most of them occur elsewhere too, and no single one is sufficient. Together they make a pattern that one learns to recognise like a family face.",
+        "**Hands and feet.** Primates have five fingers and five toes, a very old arrangement which the horse has given up. Thumb or great toe or both are **opposable**, so that hand and foot can grasp. In place of claws there are flat **nails**, at least on most digits, and beneath them sensitive pads with fine ridges. The fingerprint which convicts the burglar was made for a wet branch. The limbs remain mobile, the two bones of the forearm can turn round each other, and the **collarbone** keeps the arm at the side and allows it to swing in every direction.",
+        "**Eyes before nose.** The eyes face **forward**, their fields overlap, and the brain makes from two flat pictures a world with depth. A ring or wall of bone protects them. Many primates see **colours** well. The snout has become shorter and the sense of smell weaker. A dog reads the morning with its nose, while a monkey looks at it. This shift has formed our speech. We say that we see a point, take a view and gain insight. Nobody has ever praised a professor for smelling the solution.",
+        "**Teeth and food.** The teeth are of several kinds and rather simple. This fits a mixed diet of fruit, leaves, insects and sometimes meat. The **dental formula** serves in classification. Lemurs and the monkeys of the New World have three premolars in each half of the jaw, or keep them in most cases. The monkeys of the Old World, the apes and human beings have **two incisors, one canine, two premolars and three molars**. An unspecialised set of teeth is a kind of insurance. Whoever can eat many things survives the year in which one thing fails.",
+        "**Brain and life course.** Primates have large **brains** for their body size, above all in the parts that deal with sight and with the combination of impressions. Usually only one young is born at a time, after a long pregnancy. It clings to its mother, drinks at breasts placed on the chest and remains dependent for long. Childhood, maturity and life itself are drawn out. This is an expensive programme with few copies. It pays because the few learn much. A mouse trusts in numbers, and a primate trusts in **education**.",
+        "**Life in company.** Most primates live in **groups** throughout the year. They know each other as individuals and keep account of friends, rivals and relatives. Grooming, play and quarrel fill a large part of the day. Whoever lives like this needs memory and the ability to foresee what another will do. Many scholars therefore look for the origin of intelligence less in the search for fruit than in the search for allies. The first problem of a primate was perhaps not how to open a nut, but who was watching.",
+        "**The trends.** The British anatomist **W.E. Le Gros Clark** proposed in the 1950s to define the order by **evolutionary trends** instead of fixed marks. John and Prue **Napier** listed them in similar form. The limbs remain generalised, the digits become more mobile, claws give way to nails, the snout recedes, sight improves, the teeth remain simple, the brain grows, and pregnancy and youth are prolonged. The trends are visible in some lines more than in others. They describe a direction in which many went and not an order which all had to obey.",
+        "**Why these features?** The classical answer is the **arboreal theory**. Whoever jumps from branch to branch needs grasping hands and an eye for distance. In the 1970s **Matt Cartmill** objected. Squirrels live in trees very successfully with claws and eyes at the side. He suggested that forward eyes and grasping hands arose for hunting **insects** by sight among thin twigs. Others point to fruit and flowers that ripened at the ends of branches. The three answers do not exclude each other. The end of a branch is a place where everything comes together, the insect, the fruit and the fall.",
+        "**A warning about ladders.** Le Gros Clark arranged living primates in a rising series, from the tree shrew through lemur, monkey and ape to human beings. As an aid for teaching it was clear. As history it is **misleading**. The lemur of today is no ancestor. It has been evolving as long as we have, only in Madagascar and with other results. Modern biology draws a tree. The trends are then parallel tendencies in many branches, and the human being is a twig, though admittedly one that has begun to saw at the trunk.",
+        "**Assessment.** The features of the primates are old, flexible and unfinished, and exactly this was their strength. A hoof is perfect for one purpose. A hand is good enough for a thousand. **What we proudly call human, the skilled hand, the understanding eye, the long childhood and the need for company, was already there in outline before anybody thought of walking upright. Evolution gave us the finishing touches and let us take the credit.**"
+      ],
+      "src": "UGC e-textbook, Physical and Biological Anthropology, chapter on man's place in the animal kingdom; W.E. Le Gros Clark, The Antecedents of Man, 1959, and J.R. and P.H. Napier, 1967, on evolutionary trends; Matt Cartmill, Rethinking Primate Origins, 1974"
+    },
+    {
+      "h": "Primate taxonomy",
+      "q": "Compare the traditional and the modern classification of primates. Where does the human being stand in each?",
+      "paras": [
+        "**Why classify?** A classification is a store with labels, and it is also a theory. For **Linnaeus** it showed the plan of creation. Since Darwin it should show **descent**. The two aims conflict when animals that look alike are not closely related, or when near relatives look different. The history of primate taxonomy is the history of this conflict. It is of interest beyond zoology, since one of the animals to be put into a drawer holds the pen.",
+        "**The human address.** Our full address runs as follows. We are animals with a spinal cord, vertebrates and **mammals**, for we have hair and suckle our young. Among them we belong to the placental mammals, to the order **Primates**, to the superfamily **Hominoidea**, to the family Hominidae, to the genus **Homo** and to the species sapiens. Each line removes many neighbours and leaves fewer. At the last line we are alone. This has been so for only some tens of thousands of years, a short time for a house so large.",
+        "**The traditional system.** **George Gaylord Simpson** gave the classical form in **1945**. He divided the order into two suborders. The **Prosimii**, or half-apes, included tree shrews, lemurs, lorises and tarsiers. The **Anthropoidea** included monkeys, apes and human beings. The division follows the general level of organisation. Prosimians are mostly small, active at night and guided by smell. Anthropoids are mostly larger, active by day and guided by sight. The system is easy to learn and still used in many textbooks and examinations.",
+        "**The modern system.** The newer system looks at the nose. **Strepsirrhini** have a moist, naked skin at the tip of the nose, the rhinarium, like a dog. **Haplorhini** have a dry nose. Lemurs and lorises belong to the first group, and tarsiers, monkeys, apes and human beings to the second. The names go back to French scholars of the nineteenth and early twentieth century. The reason for the change is descent. The **tarsier** looks like a half-ape and is more closely related to monkeys and to us.",
+        "**The tarsier's journey.** This small animal of the islands of Southeast Asia has eyes larger than its brain and jumps like a frog. In the old system it lived with the lemurs, and in the new one it has moved in with us. The case shows the rule of modern taxonomy, which is called **cladistics**. Only shared **derived** features prove close kinship. Old features that were simply kept, such as small size or night life, prove nothing. Two people are not brothers because both have kept their grandfather's furniture.",
+        "**Two worlds of monkeys.** The monkeys and apes are divided by the nose again. **Platyrrhini** have broad noses with nostrils that open sideways. They live in Central and South America, have three premolars, and some can hang by the tail. **Catarrhini** have narrow noses with nostrils that point downward. They live in Africa and Asia. To them belong the **Cercopithecoidea**, the monkeys of the Old World, with macaques, baboons and langurs, and the **Hominoidea**, the apes and human beings, who have no tail. No monkey of the Old World hangs by its tail, whatever children's books may show.",
+        "**The trouble with the apes.** Traditionally the Hominoidea had three families: **Hylobatidae**, the gibbons, **Pongidae**, the great apes, and **Hominidae**, human beings and their upright ancestors. Genetics has upset this order. Chimpanzees are more closely related to us than to **orang-utans**. A family that contains the chimpanzee and the orang-utan but not the human being is therefore no natural group. It was held together by our feeling that all apes are rather alike and that we are rather different.",
+        "**The new family.** Today the family **Hominidae** usually includes all great apes and human beings. Within it the orang-utans form the subfamily Ponginae, and gorillas, chimpanzees and human beings the subfamily **Homininae**. The tribe **Hominini** contains the human line. Hence the change of words. What older books call hominids, meaning upright walkers, newer books call **hominins**. In an answer one should say once which usage one follows. The examiner may have learned the other.",
+        "**How similar are we?** In comparable stretches of the genome human and chimpanzee differ in only a little more than **one per cent** of the letters. The figure has been misused, for it leaves out everything that cannot be laid side by side. In **2025** the complete genomes of six ape species were published in Nature, and with the parts that are hard to compare the difference is considerably larger. The relationship is not affected. It is a matter of who is nearer to whom, and chimpanzees and bonobos remain our nearest.",
+        "**How many species?** The number of species depends on where one draws the line. The UGC textbook speaks of some three hundred living species. The specialist group of the world conservation union counted **539** in 2024. Hardly any of the new ones were found in the forest. They were found in the laboratory, where populations once regarded as varieties were raised to species. Critics speak of **inflation**. There is a practical side as well. A species receives protection more easily than a variety, so that a Latin name may save a valley.",
+        "**Assessment.** Simpson's system asks how far an animal has come, and the modern one asks from whom it comes. For evolution the second question is the right one. The first still helps the memory. **The deepest change concerns ourselves. In the old order we had a family of our own and looked at the apes across a corridor. In the new order we share the room, and the corridor runs between us and the gibbons.**"
+      ],
+      "src": "UGC e-textbook, chapter on man's place in the animal kingdom, with the classifications of Simpson, 1945, and Relethford, 2010; Colin Groves, Primate Taxonomy, 2001; DongAhn Yoo and others, Complete sequencing of ape genomes, Nature, 2025; Primate Specialist Group, International Union for Conservation of Nature, on numbers of species"
+    },
+    {
+      "h": "Primate adaptations: arboreal and terrestrial",
+      "q": "\"The trees made the primate, and the ground made the exceptions.\" Discuss arboreal and terrestrial adaptations among primates.",
+      "paras": [
+        "**A forest with floors.** A tropical forest is a building with several storeys. High up there are sun, flowers and wind, in the middle a network of branches, and below twilight and fallen fruit. Most primates live **arboreally**, that is, in the trees, and each species uses certain floors and certain sizes of branches. Adaptation means that body, food and movement fit each other. One can often read from a shoulder blade what the animal had for breakfast and how it got there.",
+        "**Problems of life in the trees.** The branch is thin, round and moves. The next one is separated by **empty air**. A mistake is made only once. The answer consists of grasping hands and feet, pads that do not slip, eyes that judge distance, a mobile shoulder, and a brain that connects eye and hand in a fraction of a second. The single young that **clings** to the fur also belongs here, for one cannot carry a litter of six across a gap. In the trees a big family is a danger.",
+        "**Climbing on all fours.** The basic form of movement is **quadrupedalism** along the branches. Arms and legs are of about equal length and rather short, so that the body remains low and balanced. A long **tail** serves as a balancing pole. Some monkeys of South America, such as the spider monkey, have a tail with a naked grasping surface and use it as a fifth hand. The langur of India runs and leaps through the crowns with long hind legs, and it comes down to the ground without hesitation when a temple offers something better.",
+        "**Clinging and leaping.** Tarsiers, bushbabies and some lemurs hold on to **vertical** trunks and jump from one to the next. The Napiers described this as a separate type of movement, **vertical clinging and leaping**. The hind legs are very long, the heel is drawn out, and the trunk is held upright. Some scholars thought that this was the original manner of the earliest primates, and even a preparation for our own posture. The first point is disputed. But it shows that an upright trunk is much older than upright **walking**.",
+        "**Hanging and swinging.** The apes hang **below** the branch. This allows a heavy animal to reach fruit at the ends of thin twigs, since it can spread its weight over several hands. Gibbons move by **brachiation**, swinging from arm to arm. Their arms and fingers are extremely long, the thumb is short and out of the way, and the shoulder turns in all directions. The chest of all apes is broad, the back short and stiff, and the tail is gone. When a human being hangs on a bar in the gymnasium, the shoulder remembers.",
+        "**Down to the ground.** Several groups became **terrestrial**, at least for a large part of the day. Baboons and macaques walk on all fours with limbs of nearly equal length, which makes them fast, and with shorter fingers. Their hard sitting pads allow them to sleep upright on rocks. On the ground there is more grass and there are more seeds. There are also **leopards**. Life in the open therefore goes together with larger bodies, larger groups and larger males with dangerous teeth.",
+        "**Knuckles and fists.** Gorillas and chimpanzees spend much time on the ground, yet they have the long arms and curved fingers of climbers. They solve the contradiction by **knuckle-walking**. The weight rests on the backs of the middle joints of the fingers, and the palm remains free for a nut. Orang-utans, who rarely come down, walk on their **fists** or on the sides of the hands. Whether our own ancestors passed through a stage of knuckle-walking is an open question. The hands of early hominins give no clear answer.",
+        "**Food, teeth and gut.** Adaptation goes through the stomach. Eaters of **leaves**, such as langurs, have molars with sharp crests and a stomach with several chambers in which bacteria ferment the food. Eaters of **fruit** have broad, rounded molars and must travel further, since fruit is ripe here today and there tomorrow. Eaters of insects are small, because one cannot fill a gorilla with beetles. As a rough rule large bodies go with leaves and small ones with insects. A gorilla is a kind of cow with hands.",
+        "**Day and night.** Lorises, bushbabies and tarsiers are **nocturnal**. They have huge eyes, good ears and a solitary way of life, and they mark their paths with scent. Most monkeys and all apes are active by **day**, see colours and live in groups. In the open many eyes are a protection, and in the dark a group only makes noise. The slender loris of southern India moves so slowly through the night that it is hardly noticed. It is a different answer to the leopard, invisibility in place of alliance.",
+        "**One species on two legs.** Human beings are the only living primates that walk habitually on **two legs**. All others can do it for a few steps, when they carry something or want to impress. We have kept many arboreal features, the grasping hand, the mobile shoulder and the eyes, and have added a pelvis and a foot for the ground. We are therefore a terrestrial animal in the upper storey of whose body the furniture of the trees is still standing. The furniture has proved useful in other business.",
+        "**Assessment.** The words arboreal and terrestrial name two ends of a scale. A chimpanzee sleeps in a tree, eats in a tree and walks to the next one. **The trees gave the primates hands, eyes and brain, and the ground put them to the test. Whoever remained in the forest was safe as long as the forest stood. This condition was once a matter of course.**"
+      ],
+      "src": "UGC e-textbook, chapters on man's place in the animal kingdom and on the comparative anatomy of man and apes; J.R. Napier and P.H. Napier, A Handbook of Living Primates, 1967; Matt Cartmill, 1974"
+    },
+    {
+      "h": "Primate behaviour",
+      "q": "\"The study of primate behaviour has moved the boundary between animal and human several times, and always in the same direction.\" Discuss.",
+      "paras": [
+        "**Why look at them?** Bones say how an ancestor walked and not how it treated its children. **Primatology** fills the gap by comparison. Three questions guide it. What do primates share with us because of common descent? What have they developed in similar conditions? And what is peculiar to us? The method has its dangers. A chimpanzee is no early human being. It is a modern animal with its own history of several million years. It is a **cousin** in the witness box and not the grandfather.",
+        "**From cage to forest.** Early studies looked at captives. In the 1920s and 1930s the monkeys of a hill in the London Zoo fought to the death, and it was concluded that primate society rests on sex and violence. It rested mostly on **overcrowding**. Japanese scholars under **Kinji Imanishi** began after the war to follow free macaques, gave each a name and noted who was related to whom. In **1960** **Jane Goodall** went to Gombe in Tanzania. She sat, waited and was at last ignored, which is the highest qualification for a field worker.",
+        "**Forms of society.** There are several basic types. Orang-utans live largely **alone**. Gibbons live in **pairs** that sing together in the morning. Gorillas live in groups with usually one leading male and several females. Baboons and macaques live in large troops with many of both sexes. Chimpanzees live in a community of changing parties, called **fission and fusion**, in which the males remain and the females move out when they mature. Food, enemies and the distribution of females explain much of this. Among our nearest relatives there is no single model for the human family.",
+        "**Rank.** In many species there are orders of **dominance**. Rank decides who eats first and who must make way. It saves blood, since not every fight has to be fought anew. But rank is not simply strength. In macaques a daughter **inherits** the place next to her mother. In chimpanzees two smaller males may together bring down a stronger one, and then the third becomes important, whose help is needed. **Frans de Waal** called his book on this subject Chimpanzee Politics. Politicians are said to have read it with profit.",
+        "**Kinship and care.** The strongest tie is that between **mother** and child. Chimpanzees drink milk for four or five years and stay close to their mothers for longer. Relatives groom and support each other. Infants separated from their mothers in the cruel experiments of **Harry Harlow** preferred a soft dummy of cloth to one of wire that gave milk. Affection is therefore no luxury that comes after food. It is itself a need. This result changed children's homes and hospitals as well as zoology.",
+        "**Grooming and peace.** **Grooming** removes parasites, and still more it removes tension. It is a currency with which support is bought and thanks are given. After a quarrel many primates **reconcile** by an embrace or a touch. **Robin Dunbar** showed in **1992** that the size of the usual group rises with the size of the neocortex. He concluded that the brain sets a limit to the number of relationships one can keep. For human beings he calculated about a hundred and fifty. Those with five thousand friends on a screen may think about it.",
+        "**Violence.** The picture has its dark side. **Sarah Blaffer Hrdy** studied the langurs of **Mount Abu** in Rajasthan. Males that took over a troop sometimes killed the infants, and the mothers became fertile again sooner. She explained this as a strategy of individual males and showed how the females resisted. At Gombe chimpanzees of one community killed those of another, one after the other. Bonobos live more peacefully, and their females form alliances. Whoever looks for the true nature of man among the apes will find a suitable ape for every opinion.",
+        "**Tools.** In 1960 Goodall saw a chimpanzee strip a twig of its leaves and fish for **termites** with it. This was not only the use but the **making** of a tool. Up to then the human being had been defined as the maker of tools. In West Africa chimpanzees crack nuts with hammer and anvil of stone, an art that takes years to learn. Orang-utans and some monkeys of South America also use tools. The definition had to be changed, or the chimpanzee admitted. Science decided, after some hesitation, to change the definition.",
+        "**Tradition.** In **1953** a young female macaque named **Imo** on the Japanese island of **Koshima** began to wash the sand from sweet potatoes. The habit spread slowly along the lines of friendship and kinship. In **1999** researchers from seven chimpanzee sites found **thirty-nine** patterns of behaviour that were customary in some places and missing in others, without a reason in the environment. They spoke of **cultures**. Critics ask whether the animals really imitate, or each finds out anew. What seems to be missing is accumulation, that each generation builds on the last.",
+        "**Communication and mind.** Primates communicate by faces, postures, touch and calls. Vervet monkeys have different **alarm calls** for leopard, eagle and snake, and the others react correctly. Apes have learned dozens of signs from human teachers. They ask for things, combine a few signs and hardly tell stories. Many apes recognise themselves in a **mirror**, and they can guess what another sees. **Language** with its grammar, its past and its future remains human. The border exists, but it is a river with stones in it and not a wall.",
+        "**Assessment.** Tool, culture, politics, reconciliation and mourning, one after the other, have ceased to be our private property. What remains is the scale on which we do these things, and the fact that we discuss them. **The study of primates does not make human beings smaller. It makes the world less lonely. It also makes it harder to explain why those with whom we share so much are losing their last forests to our plates and pencils.**"
+      ],
+      "src": "UGC e-textbook, chapter on the transition to apes; Jane Goodall, Nature, 1964; Andrew Whiten and others, Cultures in Chimpanzees, Nature, 1999; Robin Dunbar, 1992; reviews on the macaques of Koshima; Sarah Blaffer Hrdy, The Langurs of Abu, 1977"
+    },
+    {
+      "h": "Fossil primates of the Tertiary and Quaternary",
+      "q": "Trace the evolution of the primates through the Tertiary and Quaternary with the help of important fossils. What is the significance of the finds from India?",
+      "paras": [
+        "**The calendar.** The Tertiary began 66 million years ago with the end of the great dinosaurs and is divided into the **Palaeocene**, Eocene, Oligocene, Miocene and Pliocene. The **Quaternary** followed about 2.6 million years ago with the Pleistocene and the present. Modern geology has replaced the word Tertiary by Palaeogene and Neogene, but the syllabus keeps it. Forest animals rarely become fossils, since the wet soil dissolves the bones. Much of the history of primates is therefore written on **teeth**, the hardest and most discreet of witnesses.",
+        "**Palaeocene: the doubtful relatives.** After the dinosaurs small mammals occupied the empty places. Among them were the **Plesiadapiformes** of North America and Europe. Their molars resemble those of primates. But they had claws, eyes at the side and large front teeth like rodents. Some regard them as archaic primates, others as a side branch close to the root. **Purgatorius** from Montana, known mainly by its teeth, is the usual candidate for the beginning. A tooth is a small basis for so large a claim.",
+        "**Eocene: the first true primates.** About 55 million years ago the earth was warm, and forests reached far to the north. Now appeared primates with nails, grasping feet and eyes in front. Two groups are distinguished. The **adapoids** resembled lemurs, and the **omomyoids** resembled tarsiers. In **2013** the skeleton of **Archicebus** from Hubei in China was described. It is about 55 million years old, weighed some twenty to thirty grams and stands near the root of the tarsiers. Our branch and that of the lemurs had thus already separated at this early time.",
+        "**Oligocene: the Fayum.** The desert of the **Fayum** in Egypt was once a coast with swamps and forest. The expeditions of **Elwyn Simons** found there the richest record of early anthropoids. The best known is **Aegyptopithecus**, some thirty million years old, of the size of a cat, with the dental formula of the Old World and a small brain. Males were much larger than females, which suggests life in groups. It stands near the point at which the monkeys of the Old World and the apes separated. The grandmother of all apes still looked like a monkey.",
+        "**The riddle of America.** Monkeys appear in South America towards the end of the Eocene or in the Oligocene, and nobody knows for certain how they arrived. The continent was an island, and the Atlantic was narrower than today but wide enough. The most accepted answer is **rafting** on islands of torn-off vegetation from Africa. It sounds like a fairy tale. But rodents made the same journey at about the same time. In thirty million years even an unlikely thing has many opportunities, and it needs to succeed only once.",
+        "**Miocene: the planet of the apes.** Between about 23 and 5 million years ago there were many more kinds of **apes** than today. **Proconsul** from Kenya and Uganda had the teeth and skull of an ape and the body of a monkey that ran on branches, probably without a tail. It is named after Consul, a chimpanzee of the variety theatres. When Africa touched Eurasia, apes spread. **Dryopithecus** lived in Europe, and **Pierolapithecus** from Spain, described in 2004, already had the broad chest of a hanging ape. Later the forests shrank and most of them disappeared.",
+        "**The Siwaliks.** The hills at the foot of the **Himalaya** in India and Pakistan are among the great archives of the Miocene. **Sivapithecus** lived there about 13 to 8 million years ago. A face described by **David Pilbeam** in **1982** showed a striking similarity to the **orang-utan**. With this the smaller **Ramapithecus** also lost its fame as the first human ancestor. It was probably a female or a small form of the same group. India thus gave up an ancestor and received a place in the history of the great apes of Asia.",
+        "**New finds from Ramnagar.** In **2020** a small molar from **Ramnagar** in Jammu, about 13 million years old, was described as **Kapi ramnagarensis** and regarded as the oldest known gibbon. Two years later other scholars, on the basis of further material, placed it among the pliopithecoids, an older group without descendants. The case is instructive. The tooth has remained the same, and the family has changed. In palaeontology the last word always comes from the **next excavation**.",
+        "**Pliocene and Quaternary.** In the Pliocene the scene belongs to the upright walkers of Africa, to whom the next topic is devoted. In Asia lived the largest primate of all times, **Gigantopithecus**. The palaeontologist **Ralph von Koenigswald** discovered it in **1935** in a Chinese pharmacy, where its molars were sold as dragon teeth. It was related to the orang-utan. According to a study of **2024** it became extinct between 295,000 and 215,000 years ago, when the forests changed. The orang-utan adapted its food and survived. The giant did not.",
+        "**Lost lemurs.** Extinction did not end in the ice age. On **Madagascar** there were lemurs as large as gorillas, some of which hung in the trees like sloths. They disappeared within the last two thousand years, after human beings had settled the island. In the Quaternary a new force enters the history of the primates. Earlier it was climate and the drift of continents that decided. Now one member of the order decides about the rest, usually without having noticed that it had been asked.",
+        "**Assessment.** The fossils do not show a march towards us. They show several great spreadings and dying-outs, lemur-like forms in the Eocene, apes in the Miocene and monkeys later. **Human beings descend from a group that was already in decline. The apes had their great age fifteen million years ago. We are the survivors of a bankrupt firm, who later did surprisingly well in a different line of business.**"
+      ],
+      "src": "American Museum of Natural History and Xijun Ni and others, Nature, 2013, on Archicebus; David Pilbeam, Nature, 1982, on Sivapithecus; Proceedings of the Royal Society B, 2020, on Kapi ramnagarensis; Nature, 2024, on Gigantopithecus; reviews on the Fayum"
+    },
+    {
+      "h": "Living major primates",
+      "q": "Give an account of the living apes with regard to distribution, movement, food and social life. Why are they in danger?",
+      "paras": [
+        "**The groups in brief.** The living primates are lemurs, lorises, bushbabies, tarsiers, the monkeys of the New and of the Old World, the apes and human beings. **Lemurs** live only on Madagascar, where they developed without competition from monkeys. **Lorises** live in Asia and Africa and bushbabies in Africa. **Tarsiers** live on islands of Southeast Asia. Monkeys live in the warm zones of America, Africa and Asia. Outside human settlement the apes are found only in a few forests of Africa and Asia. Only one primate lives everywhere.",
+        "**Gibbons.** The **gibbons** are called the lesser apes. They weigh between about four and twelve kilograms and live from Northeast India to Indonesia. They are masters of **brachiation**. Male and female are of nearly the same size, which is rare among apes, and usually live in **pairs** with their young. They eat above all fruit. Each morning the pair sings a duet that can be heard far away and tells the neighbours that the territory is occupied. They build no nests and hardly ever come to the ground.",
+        "**Orang-utans.** The name is Malay and means person of the forest. **Orang-utans** live on Borneo and Sumatra. Since **2017** a third species has been distinguished, the **Tapanuli** orang-utan, of which only some hundreds remain. Males weigh about twice as much as females and call with a voice like a badly started engine. They climb slowly with four hands, eat mostly fruit and build a **nest** every evening. They live largely alone. A female has a child only every seven or eight years, longer than almost any other mammal.",
+        "**Gorillas.** **Gorillas** are the largest living primates. Males may weigh around two hundred kilograms. They live in the forests of western and eastern equatorial **Africa**, walk on their knuckles and eat leaves, stems and fruit. The group is led by an older male, called **silverback** because of the grey hair on his back. The beating of the chest is mostly a form of diplomacy. Popular films made monsters of them. **Dian Fossey**, who lived among them in Rwanda, described quiet vegetarians. She was murdered in 1985, and not by a gorilla.",
+        "**Chimpanzees.** **Chimpanzees** live from West to East Africa, in rain forest and in open woodland. They weigh up to about sixty-eight kilograms. They eat fruit, leaves, nuts and insects and hunt monkeys, in the **Taï** forest in coordinated groups. They make tools, have local traditions, form coalitions and lead raids against neighbours. They are noisy, curious, ambitious and quick to be offended. No other animal gives the observer so often the embarrassing feeling of being observed.",
+        "**Bonobos.** **Bonobos** live only south of the great bend of the Congo river, in the Democratic Republic of the Congo. They are more slender than chimpanzees, with longer legs and dark faces from birth. The difference between the sexes is smaller. Females form **alliances** and have much to say, and tension is often released by sexual contact and play. They were recognised as a separate form only in the late 1920s, on the basis of a skull in a museum. Chimpanzee and bonobo are **equally** related to us, a fact which speakers for either side like to forget.",
+        "**Monkeys of the Old World.** Next to the apes stand the **Cercopithecoidea**. The macaques and baboons have cheek pouches and a mixed diet. The leaf monkeys, among them the langurs and the African colobus, have a chambered stomach. The **rhesus** macaque of India gave its name to the Rh factor in the blood, for whose discovery its blood was used. It served medicine in huge numbers until India stopped its **export** in **1978**. The history of this animal is a chapter of the history of medicine that is usually left out of the speech at the ceremony.",
+        "**Primates of India.** India has more than twenty kinds of primates. The only apes are the **hoolock gibbons** of the Northeast. The **lion-tailed** macaque and the Nilgiri langur live in the Western Ghats, the **golden** langur in western Assam, the slender loris in the south and the slow loris in the Northeast. The grey langur is honoured as Hanuman. Respect and conflict live close together. In many towns rhesus monkeys plunder kitchens and fields because people have taken their forest and also feed them. The monkey has understood both messages.",
+        "**In danger.** About **two thirds** of all species of primates are threatened with extinction. Every species of gibbon is at risk. The causes are clearing for fields, oil palms and mines, **hunting** for meat, trade in living young, and diseases which we transmit to them. Ebola has killed great numbers of gorillas. Slow reproduction makes every loss heavier. The loss of even a few grown females each year can push a population of orang-utans into decline. The arithmetic of slow mothers is merciless.",
+        "**What protection needs.** Reserves help only if the people around them can live. Where guards, guides and healers come from the **villages**, the animals have advocates. In the **Hollongapar** sanctuary of Assam a railway line divides the forest. In May **2026** a hoolock gibbon was recorded crossing it on a rope bridge between the crowns, according to the Wildlife Institute of India the first such case anywhere. Anthropology has a double task here. It studies the apes, and it understands the people who must share the forest with them. A conservation that treats forest dwellers as intruders usually loses both.",
+        "**Assessment.** The living apes are few, and each shows another way in which an intelligent, slow and social animal can live. None is a sketch for man. **If they disappear, we lose not only beautiful animals. We lose the only relatives who can tell us which parts of our behaviour are human, and which we have merely brought along. It would be a strange thing to burn the family album in order to boil soap.**"
+      ],
+      "src": "UGC e-textbook, chapter on the comparative anatomy of man and apes; Primate Specialist Group on threatened primates, 2023 to 2025; Zoological Survey of India, checklist of the fauna of India, 2024; Alexander Nater and others, 2017, on the Tapanuli orang-utan"
+    },
+    {
+      "h": "Comparative anatomy of man and apes",
+      "q": "\"The anatomical difference between human beings and apes is the difference between two ways of moving and two ways of eating.\" Compare the skeleton of man and apes.",
+      "paras": [
+        "**Common ground.** Human beings and apes share a **body plan**. Both lack a tail and have a broad chest, long collarbones, a mobile shoulder, a large brain, a long childhood and the same dental formula. **T.H. Huxley** showed in **1863** that in its structure the human being differs less from the gorilla than the gorilla from the lower monkeys. This caused a scandal and is still correct. The differences are mostly differences of **proportion**. They can be derived almost entirely from three causes, upright walking, a changed diet and a larger brain.",
+        "**The braincase.** The human **cranium** is high and rounded and holds on average about 1,300 to 1,450 cubic centimetres. The UGC textbook gives 400 to 500 for the chimpanzee, 400 to 550 for the gorilla and 365 to 425 for the orang-utan. The human brain is thus about three times as large as that of the apes. We have a forehead, and apes hardly have one. Male gorillas have a **crest** of bone on the top of the skull, to which the enormous chewing muscles are attached. What serves us for thinking serves them for biting.",
+        "**The face.** In the ape the face projects as a **snout** in front of the braincase. In human beings it lies below it and is nearly vertical. Above the eyes gorillas and chimpanzees have a strong continuous or prominent **ridge** of bone, which in us is weak. Apes have a flat nose without a bridge. The human nose projects, which helps to moisten the air. The human being also has a **chin**, a feature of which no other primate can boast. What it is good for nobody has been able to explain convincingly.",
+        "**The hole in the skull.** The spinal cord enters the skull through the **foramen magnum**. In human beings it lies in the middle of the base, so that the head balances on the column and small neck muscles suffice. In apes it lies further back and is directed backward, and strong muscles hold the head from behind. This feature is of great value for fossils. **Raymond Dart** recognised in **1925** from the position of this opening that the child of Taung had walked upright. A hole became the most important evidence.",
+        "**Teeth and jaws.** The human row of teeth forms a **parabola**, that of the ape a **U** with parallel sides. Our canines are small and stand level with their neighbours. In apes they are long and pointed, above all in males, and a gap in the opposite row, the **diastema**, makes room for them. Human molars are relatively small with thick enamel. The ape's lower jaw is massive and has at the back of the front part a strengthening plate, the **simian shelf**. Ours is light, for cooking has done a part of the chewing.",
+        "**Spine and chest.** The human spine is curved like an **S**, with forward curves in the neck and the small of the back. It acts as a spring and brings the weight over the feet. That of the ape forms a single **C**-shaped curve. Our vertebrae become larger from top to bottom, since each carries more than the one above. In apes they are of more nearly equal size. The human chest is **barrel-shaped**. That of the great apes resembles a funnel turned upside down, narrow at the top and wide below, to make room for a large gut.",
+        "**The pelvis.** No bone differs more. The ape's **ilium** is long, flat and lies on the back. The human one is short, broad and bent forward, so that the pelvis forms a **basin** which supports the inner organs. The muscles at the side can now hold the trunk steady while one leg is in the air. A chimpanzee on two legs must throw its body from side to side and walks like a sailor. The large muscle of the buttocks, small in apes, keeps us upright when running and climbing. It is a specifically human possession and has received too little poetry.",
+        "**Legs and knees.** In human beings the **legs** are longer than the arms, and in apes the arms are longer than the legs. Our thigh bone runs inward from the hip to the knee, the **carrying angle**, so that the feet stand under the centre of the body. In apes it goes straight down. The lower joint of the human thigh is large and the knee can be stretched fully and locked. We can stand for hours without effort, as any policeman can confirm. A chimpanzee stands with bent knees, which is as tiring for it as it would be for us.",
+        "**The foot.** The ape's foot is a second **hand** with a great toe that stands apart. The human foot is a platform. The **great toe** is large and lies in line with the others, the heel bone is strong, the toes are short, and the bones form **arches** lengthwise and across that work as springs. At each step the heel strikes first, and the great toe pushes off last. We have paid for it with the loss of a pair of hands. Nobody can peel a banana with the foot, at least not elegantly.",
+        "**Arm and hand.** The ape's **hand** is long with curved fingers and a short thumb, a good hook. The human one has straight, shorter fingers and a long, strong **thumb** whose tip can be pressed against that of each finger. The broad finger ends are rich in nerves. The ape's arm bones are robust, since they carry the body. Ours are lighter. A chimpanzee is considerably stronger and cannot thread a needle. In the long run the needle has proved to be the stronger weapon.",
+        "**Assessment.** The list is long, and the principle is short. From the hole in the skull to the great toe the human skeleton is the answer of an ape's body to the task of **standing**. Teeth and face answer to food and fire, and the braincase to the brain. **We are not made of better material. We are the same instrument, tuned differently. Whoever can hear only the difference has not understood the music, and whoever denies it has not listened.**"
+      ],
+      "src": "UGC e-textbook, Physical and Biological Anthropology, chapter on comparative anatomy between man and apes; W.E. Le Gros Clark; chimpanzee genome studies, 2005 and 2025"
+    },
+    {
+      "h": "Skeletal changes due to erect posture and their implications",
+      "q": "\"The human skeleton is an ape's skeleton that has been turned through ninety degrees, and we are still paying the bill.\" Discuss the skeletal changes due to erect posture and their implications.",
+      "paras": [
+        "**The task.** A quadruped is a bridge with four pillars. An upright walker is a **tower** that moves. The weight must be carried on two supports, at every step on one only, and the centre of gravity must stay above a surface not larger than a shoe. Almost every part of the skeleton had to contribute. The changes appear in the fossils at different times, and this makes them the chief criterion of the human line. A hominin is recognised by how it **walked** and not by how it thought.",
+        "**From the top: skull and neck.** The **foramen magnum** moved forward under the skull. The head is balanced and need no longer be held by a thick neck. The area for the neck muscles at the back of the head became smaller and moved downward. The face could retreat below the brain. It has been suggested that the freedom of the skull from heavy muscles helped the braincase to **expand**. Certain it is that the larynx came to lie low and at an angle to the mouth. This is useful for speech, and it is the reason why human beings can choke on a peanut.",
+        "**The spine.** The spine became a column with an **S** curve. A baby is born with one simple bend. The curve of the neck arises when it lifts its head, and that of the **lumbar** region when it stands and walks. Each child thus repeats in its first years a part of the story. The lumbar vertebrae are broad, and the last of them stands on the sloping sacrum, where great forces meet. The spine was designed as a beam and is used as a column. Engineers would have advised against it.",
+        "**The pelvis.** The **ilium** became short and wide and turned to the side, the sacrum broadened, and the pelvis formed a bowl. The gluteal muscles changed their function. The small ones hold the pelvis level when the other foot is lifted, and the large one prevents us from falling forward. These changes were largely complete in **Australopithecus**, more than three million years ago, with a brain of the size of an ape's. The hip therefore belongs to the oldest parts of humanity. The head arrived later and took the chair.",
+        "**Leg and foot.** The leg became **longer**, which lengthens the step and saves energy. The thigh slants inward, the knee can be locked, and the joint surfaces are large. The foot lost its grasping toe and received a strong heel and **arches**. The footprints of **Laetoli** show heel strike and push-off by the great toe. Walking on two legs is economical over long distances. A human being is slower than almost any animal of its size over a hundred metres, and more **enduring** than most over a day.",
+        "**Arms and hands.** The arms were released from carrying the body. They became shorter in relation to the legs, and the bones lighter. The hand could specialise in **precision**. This is the most important indirect result of the upright posture. A free hand can carry food, a child, a stone or a flower. It can point, threaten, bless and write. All tools, all arts and all bribes have passed through it. The foot made the sacrifice, and the hand made the career.",
+        "**The gain.** Upright posture brought several **advantages**. The view is wider. Less of the body is exposed to the vertical sun, and more to the wind. Food can be carried to others, which favours sharing. Long distances between patches of forest can be covered. Breathing is no longer tied to the rhythm of the front legs, which may have helped **speech**. No single one of these need have been the cause. But together they explain why a clumsy beginning was not given up.",
+        "**The bill.** In **1951** the anatomist **W.M. Krogman** wrote of the scars of human evolution. The weight on the lumbar discs causes **back pain** and slipped discs. Knees and hips wear out. Arches sink. The blood must climb from the feet to the heart, and veins in the legs widen. The abdominal wall, on which the organs now press downward, gives way in places as a **hernia**. Hardly any of this kills before the age of reproduction. For this reason selection has shown little interest in it, and leaves it to the orthopaedists.",
+        "**Birth.** The heaviest price is paid by women. **Sherwood Washburn** spoke in **1960** of the **obstetrical dilemma**. Walking demands a narrow pelvis, and the large head of the child demands a wide one. The solution was to give birth to children early and helpless. Human birth is long and dangerous, the child must turn on its way, and nearly everywhere other women **help**. Midwifery is perhaps the oldest profession. In places without help the dilemma still costs lives, so that a fact of evolution becomes a question of health policy.",
+        "**The dilemma discussed.** Newer research has made the picture less simple. Measurements suggest that a wider pelvis does not make walking much more expensive. The time of birth may be determined by the **energy** which a mother can supply. The pelvic floor, which must carry the organs, also limits the opening. And nutrition matters, since girls who were undernourished in childhood have narrower pelvises. In India this is no side issue. **Child marriage** and hunger turn a tight passage into a deadly one. Evolution explains the risk and does not excuse it.",
+        "**Assessment.** The upright posture came first and made the rest possible. It was not a goal but a compromise, and one can still feel the seams in the back, the knee and the womb. **Every human being repeats the great experiment at about the age of one, falls down several hundred times and gets up again. No other animal takes so much trouble to do badly at first what it could do well on all fours.**"
+      ],
+      "src": "UGC e-textbook, chapters on comparative anatomy and hominization; W.M. Krogman, The Scars of Human Evolution, 1951; Sherwood Washburn, 1960, and later reviews on the obstetrical dilemma; Smithsonian Institution on walking upright"
+    }
+  ],
+  "sections": [
+    {
+      "h": "Classification of living primates",
+      "paras": [],
+      "table": {
+        "head": [
+          "Suborder",
+          "Groups",
+          "Marks"
+        ],
+        "rows": [
+          [
+            "Strepsirrhini",
+            "Lemurs, lorises, bushbabies",
+            "Moist nose, mostly nocturnal, good smell"
+          ],
+          [
+            "Haplorhini: Tarsiiformes",
+            "Tarsiers",
+            "Dry nose, huge eyes, long heel"
+          ],
+          [
+            "Haplorhini: Platyrrhini",
+            "Monkeys of the New World",
+            "Broad nose, three premolars, some with grasping tail"
+          ],
+          [
+            "Haplorhini: Cercopithecoidea",
+            "Monkeys of the Old World",
+            "Narrow nose, two premolars, sitting pads"
+          ],
+          [
+            "Haplorhini: Hominoidea",
+            "Gibbons, great apes, human beings",
+            "No tail, broad chest, large brain"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Man and ape compared",
+      "paras": [],
+      "table": {
+        "head": [
+          "Feature",
+          "Human being",
+          "Great apes"
+        ],
+        "rows": [
+          [
+            "Brain",
+            "About 1,300 to 1,450 cc",
+            "About 365 to 550 cc"
+          ],
+          [
+            "Foramen magnum",
+            "Below the skull, central",
+            "Further back"
+          ],
+          [
+            "Dental arch",
+            "Parabolic, small canines",
+            "U-shaped, large canines and gap"
+          ],
+          [
+            "Spine",
+            "S-shaped",
+            "C-shaped"
+          ],
+          [
+            "Pelvis",
+            "Short, broad, bowl-shaped",
+            "Long, narrow, flat"
+          ],
+          [
+            "Limbs",
+            "Legs longer than arms",
+            "Arms longer than legs"
+          ],
+          [
+            "Foot",
+            "Arched, great toe in line",
+            "Grasping, great toe apart"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Fossil primates to remember",
+      "paras": [],
+      "table": {
+        "head": [
+          "Fossil",
+          "Age",
+          "Place",
+          "Importance"
+        ],
+        "rows": [
+          [
+            "Archicebus",
+            "About 55 million years",
+            "China",
+            "Oldest nearly complete primate skeleton"
+          ],
+          [
+            "Aegyptopithecus",
+            "About 30 million years",
+            "Fayum, Egypt",
+            "Near the common root of Old World monkeys and apes"
+          ],
+          [
+            "Proconsul",
+            "About 20 million years",
+            "East Africa",
+            "Early ape with the body of a monkey"
+          ],
+          [
+            "Sivapithecus",
+            "About 13 to 8 million years",
+            "Siwaliks",
+            "Relative of the orang-utan"
+          ],
+          [
+            "Gigantopithecus",
+            "Extinct about 295,000 to 215,000 years ago",
+            "China",
+            "Largest primate"
+          ]
+        ]
+      }
+    }
+  ],
+  "traps": [
+    "The tarsier belongs to the Prosimii in the old system and to the Haplorhini in the new one.",
+    "Hominid in the old sense means the human line. In the new sense it includes the great apes, and the human line is called hominin.",
+    "Only some monkeys of the New World have a grasping tail. No monkey of the Old World has one.",
+    "Ramapithecus is no longer regarded as a human ancestor. It belongs with Sivapithecus.",
+    "Gibbons brachiate, gorillas and chimpanzees walk on their knuckles, and orang-utans walk on their fists.",
+    "Tree shrews were counted among the primates in the old system. Today they form an order of their own."
+  ],
+  "q": {
+    "text": "Describe the skeletal changes due to erect posture in man and discuss their biological and cultural implications.",
+    "marks": 20,
+    "frame": [
+      "Introduction: from bridge to tower.",
+      "Skull and spine: foramen magnum, S curve.",
+      "Pelvis and leg: bowl shape, carrying angle, knee.",
+      "Foot and hand: arches against precision.",
+      "Gains: carrying, endurance, free hands, perhaps speech.",
+      "Costs: back, knees, hernia, difficult birth.",
+      "Culture: care, midwifery, tools, health policy.",
+      "Conclusion: first the feet, then the head."
+    ]
+  },
+  "sources": [
+    {
+      "t": "UGC e-textbook: Man's place in the animal kingdom",
+      "u": "https://ebooks.inflibnet.ac.in/antp01/chapter/mans-place-in-animal-kingdom/"
+    },
+    {
+      "t": "UGC e-textbook: Comparative anatomy between man and apes",
+      "u": "https://ebooks.inflibnet.ac.in/antp01/chapter/comparative-anatomy-between-man-and-apes/"
+    },
+    {
+      "t": "UGC e-textbook: Transition to apes",
+      "u": "https://ebooks.inflibnet.ac.in/antp01/chapter/transition-to-apes-difference-between-pongid-and-hominid/"
+    },
+    {
+      "t": "Smithsonian Institution: Walking upright",
+      "u": "https://humanorigins.si.edu/human-characteristics/walking-upright"
+    },
+    {
+      "t": "The oldest primate skeleton, Nature, 2013",
+      "u": "https://www.nature.com/articles/nature12200.pdf"
+    },
+    {
+      "t": "Pilbeam: New hominoid skull material from the Miocene of Pakistan, Nature, 1982",
+      "u": "https://doi.org/10.1038/295232a0"
+    },
+    {
+      "t": "Pierolapithecus catalaunicus, Science, 2004",
+      "u": "https://doi.org/10.1126/science.1103094"
+    },
+    {
+      "t": "Kapi ramnagarensis, 2020",
+      "u": "https://par.nsf.gov/servlets/purl/10276298"
+    },
+    {
+      "t": "Extinction of Gigantopithecus, report on the study in Nature, 2024",
+      "u": "https://www.sciencenews.org/article/largest-ape-extinct-earlier-than-thought"
+    },
+    {
+      "t": "Complete sequencing of ape genomes, Nature, 2025",
+      "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12058530/"
+    },
+    {
+      "t": "Goodall: Tool-using in free-living chimpanzees, Nature, 1964",
+      "u": "https://doi.org/10.1038/2011264a0"
+    },
+    {
+      "t": "Whiten and others: Cultures in chimpanzees, Nature, 1999",
+      "u": "https://www.emory.edu/LIVING_LINKS/publications/articles/Whiten_etal_1999.pdf"
+    },
+    {
+      "t": "Dunbar: Neocortex size and group size in primates, 1992",
+      "u": "https://doi.org/10.1016/0047-2484(92)90081-j"
+    },
+    {
+      "t": "Primate Specialist Group, International Union for Conservation of Nature",
+      "u": "https://iucn.org/our-union/commissions/group/iucn-ssc-primate-specialist-group"
+    },
+    {
+      "t": "The world's 25 most endangered primates",
+      "u": "https://www.rewild.org/press/the-worlds-25-most-endangered-primates-2023-2025"
+    },
+    {
+      "t": "Zoological Survey of India: checklist of mammals",
+      "u": "https://zsi.gov.in/public/uploads/documents/checklist/hindi/121_MAMMALIA_(1).pdf"
+    },
+    {
+      "t": "Hoolock gibbon on a canopy bridge over a railway, May 2026",
+      "u": "https://eastmojo.com/assam/2026/05/15/hollongapar-sanctuary-records-first-gibbon-crossing-on-railway-canopy-bridge/"
+    },
+    {
+      "t": "Review: the obstetrical dilemma",
+      "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8518115"
+    }
+  ],
+  "updated": "2026-12-29",
+  "qa": [
+    {
+      "q": "Discuss the evolutionary trends of the order Primates, and examine how far they are the result of arboreal life.",
+      "marks": 20,
+      "words": 400,
+      "paras": [
+        "The primates have no single organ that distinguishes them from other mammals. They have to be described by tendencies, and the question is which way of life produced these tendencies.",
+        "**Le Gros Clark** and the **Napiers** listed the most important ones. The limbs remained generalised with five digits. Thumb and great toe became opposable, and claws gave way to nails and sensitive pads. The snout became shorter, smell lost and **sight** gained. The eyes moved forward and were protected by bone. The teeth remained simple. The brain grew, above all in the visual and associative parts. Pregnancy and youth became longer, and usually one young is born. The trends are marked differently in lemurs, monkeys and apes, for they describe a tree and not a ladder.",
+        "The **arboreal theory** explains them by life in the branches. A grasping hand prevents the fall, two eyes with overlapping fields measure the jump, and a single clinging infant is safer than a litter. Much speaks for it, for most primates still live in trees. But **Matt Cartmill** pointed out in **1974** that squirrels manage the same life with claws and lateral eyes. He derived the eyes and hands of primates from the hunting of **insects** by sight in the fine branches. Others stress that flowering plants offered fruit at the ends of twigs.",
+        "A further group of features cannot be explained by branches alone. The large brain and the long youth are connected with **social life**. **Robin Dunbar (1992)** found that species with a larger neocortex live in larger groups. Allies and rivals have to be remembered. The trees gave safety enough to raise few young slowly, and the group gave a reason to make them clever.",
+        "The later history confirms that the inheritance was flexible. Baboons went to the ground and kept their hands. The apes learned to hang, and one of them stood up. The **mobile shoulder** and the grasping hand, acquired in the crown of the forest, became the basis of the throw and of the tool.",
+        "**The trends of the primates are thus an arboreal foundation on which food and society have built further storeys. They were not a preparation for man. Man is one of the uses to which they were later put.**"
+      ],
+      "plus": [
+        {
+          "b": "Scholar",
+          "t": "W.E. Le Gros Clark: definition of the order by trends."
+        },
+        {
+          "b": "Scholar",
+          "t": "Matt Cartmill, 1974: visual predation in place of mere life in trees."
+        },
+        {
+          "b": "Fossil",
+          "t": "Archicebus, 55 million years: nails, small size, life in the branches."
+        },
+        {
+          "b": "Caution",
+          "t": "Living lemurs are cousins and not ancestors."
+        }
+      ]
+    },
+    {
+      "q": "Bring out the similarities and differences between the social behaviour of non-human primates and human beings.",
+      "marks": 15,
+      "words": 250,
+      "paras": [
+        "Human society did not begin with human beings. Many of its materials are found among monkeys and apes, and the difference lies in what is made of them.",
+        "The similarities are considerable. Primates recognise individuals and relatives, have a long bond between **mother** and child, form ranks and make peace after quarrels. **Goodall** observed in the 1960s that chimpanzees make tools. In **1999** a comparison of seven sites found thirty-nine local customs, so that one speaks of cultures. The macaques of **Koshima** handed on the washing of potatoes. **Hrdy** showed among the langurs of Mount Abu that conflict between the sexes too has a long history.",
+        "The differences are equally clear. Human beings have **language** and can agree about what is absent, past or merely possible. Their kinship includes **affines**, so that marriage links groups that would otherwise be strangers. Apes know their mothers, but no ape has a brother-in-law. Human culture **accumulates**, since each generation adds something. Rank among us may rest on office, birth or a piece of paper, and rules are followed even when nobody strong is present.",
+        "Caution is needed in both directions. There is no single ape society. Peaceful bonobos and warlike chimpanzees are equally close to us.",
+        "**Apes live in societies. Human beings live in societies and also in ideas about them. That second storey, built of words, is the subject of social anthropology.**"
+      ],
+      "plus": [
+        {
+          "b": "Case",
+          "t": "Imo of Koshima, 1953: a young female as inventor."
+        },
+        {
+          "b": "Term",
+          "t": "Fission and fusion: changing parties within one community."
+        },
+        {
+          "b": "Contrast",
+          "t": "Chimpanzee: alliances of males. Bonobo: alliances of females."
+        }
+      ]
+    },
+    {
+      "q": "Write a short note on Sivapithecus and its significance.",
+      "marks": 10,
+      "words": 150,
+      "paras": [
+        "Sivapithecus is a fossil ape of the Miocene, found in the **Siwalik** hills of India and Pakistan and about 13 to 8 million years old.",
+        "Its large molars with thick enamel had led scholars to connect it, and above all the smaller form **Ramapithecus**, with the origin of man. In **1982** **David Pilbeam** described a well-preserved face. The high narrow eye sockets, the concave profile and the structure of the palate resembled the **orang-utan**. Molecular studies at the same time showed that the human line had separated from that of the African apes much later than had been supposed. Ramapithecus lost its place among our ancestors.",
+        "The bones of the limbs do not fit completely, for they suggest movement on top of the branches and not hanging. The relationship is therefore still discussed.",
+        "**The significance of the find lies in two things. It gives Asia a part in the history of the great apes, and it reminds us how easily a jaw is taken for an ancestor when one is being looked for.**"
+      ],
+      "plus": [
+        {
+          "b": "Place",
+          "t": "Siwaliks: one of the great archives of the Miocene."
+        },
+        {
+          "b": "Later find",
+          "t": "Kapi ramnagarensis, Jammu, 2020: first called a gibbon, later placed elsewhere."
+        }
+      ]
+    }
+  ]
+}

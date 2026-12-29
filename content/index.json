@@ -23,6 +23,11 @@
  "log": [
   {
    "date": "2026-12-29",
+   "text": "Anthropology Paper I, topic 1.5: primates in eight chapters, with taxonomy, behaviour, fossils, the living apes and the upright skeleton.",
+   "ref": "s-anth-primates"
+  },
+  {
+   "date": "2026-12-29",
    "text": "Anthropology Paper I, topic 1.4: human evolution in seven chapters, from the factors that made us to the theories and the rules of evolutionary biology.",
    "ref": "s-anth-evolution"
   },
@@ -165,11 +170,6 @@
    "date": "2026-12-25",
    "text": "Public Administration, Paper I, Unit 8 (Development Dynamics): 7 chapters from the concept of development to the self-help group movement, with 4 model answers.",
    "ref": "s-pa-development-administration"
-  },
-  {
-   "date": "2026-12-25",
-   "text": "Public Administration, Paper I, Unit 7 (Comparative Public Administration): 5 chapters from administrative traditions to the models of Riggs and his own revision, with 3 model answers.",
-   "ref": "s-pa-comparative-administration"
   }
  ],
  "months": [

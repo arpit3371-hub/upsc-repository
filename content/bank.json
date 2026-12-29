@@ -80,7 +80,7 @@
    "t": "Columbia Global Freedom of Expression",
    "u": "https://globalfreedomofexpression.columbia.edu/cases/puttaswamy-v-india"
   },
-  "checked": "2026-12-23",
+  "checked": "2026-12-29",
   "topics": [
    "b01",
    "c18"
@@ -149,7 +149,7 @@
    "t": "Supreme Court Observer",
    "u": "https://www.scobserver.in/reports/sub-classification-within-reserved-categories-judgement-summary/amp/"
   },
-  "checked": "2026-12-23",
+  "checked": "2026-12-29",
   "topics": [
    "b12",
    "a06"
@@ -4655,6 +4655,30 @@
   "checked": "2026-12-29",
   "gs": [
    "GS3",
+   "GS2"
+  ]
+ },
+ {
+  "id": "official-languages",
+  "type": "law",
+  "title": "Official Languages Act",
+  "meta": "Parliament, 1963, amended in 1967",
+  "topics": [
+   "a04",
+   "a12",
+   "b02"
+  ],
+  "gist": "The Constitution allowed English for official work of the Union until January 1965. The Act let it continue beside Hindi. Since the amendment of 1967 English can be dropped only after resolutions of the legislatures of all States that have not adopted Hindi, followed by a resolution of each House of Parliament.",
+  "use": "Post-independence consolidation, language and unity, federal accommodation.",
+  "line": "India kept its unity by giving those who feared a language the right to say when they were ready.",
+  "src": "Official Languages Act, 1963, section 3",
+  "link": {
+   "t": "Official Languages Act, 1963, as amended",
+   "u": "https://www.mumbaiport.gov.in/writereaddata/linkimages/7117082742.pdf"
+  },
+  "checked": "2026-12-29",
+  "gs": [
+   "GS1",
    "GS2"
   ]
  }

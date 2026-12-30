@@ -1311,8 +1311,8 @@
     "GS1",
     "GS3"
    ],
-   "title": "Tamil Nadu declares 24 districts drought-affected",
-   "text": "The State acted after a poor northeast monsoon and ordered ₹1,000 crore as first relief for farmers. The Manual for Drought Management looks at rainfall, dry spells, satellite indices of crop condition and soil moisture. The other districts will be reviewed when the season ends.",
+   "title": "Tamil Nadu declares the whole State drought-affected",
+   "text": "The State acted after a poor northeast monsoon and ordered ₹1,000 crore as first relief for farmers. The Manual for Drought Management looks at rainfall, dry spells, satellite indices of crop condition and soil moisture. On 29 December the other 14 districts followed, and ₹6,000 crore were set aside for relief, water and rural work.",
    "from": "Newspaper",
    "src": [
     {
@@ -1322,9 +1322,13 @@
     {
      "t": "The South First",
      "u": "https://thesouthfirst.com/tamilnadu/tamil-nadu-declares-24-districts-drought-hit-allocates-rs-1000-crore-for-relief/"
+    },
+    {
+     "t": "The Hindu, 30 December 2026",
+     "u": ""
     }
    ],
-   "background": "Tamil Nadu receives nearly half of its yearly rain from the northeast monsoon between October and December. In 2026 it failed in many districts. On 23 December the State declared 24 of its 38 districts affected and gave ₹1,000 crore as first relief. The rest will be reviewed after the season ends. El Niño years have often brought good rain in this season, but this is a tendency and not a rule.",
+   "background": "Tamil Nadu receives nearly half of its yearly rain from the northeast monsoon between October and December. In 2026 it failed in many districts. On 23 December the State declared 24 of its 38 districts affected and gave ₹1,000 crore as first relief. On 29 December the remaining 14 districts followed. El Niño years have often brought good rain in this season, but this is a tendency and not a rule.",
    "analysis": [
     {
      "h": "Significance",
@@ -2780,8 +2784,8 @@
    "gs": [
     "GS3"
    ],
-   "title": "Lok Sabha passes the three GST Bills",
-   "text": "The Bills end the power of arrest under GST law, raise the threshold for prosecution to ₹5 crore and stop notices for sums below ₹10,000. The Finance Minister said that officers had already been told not to make arrests, and that small pending disputes would be closed. The Bills were brought as Money Bills.",
+   "title": "Parliament passes the three GST Bills",
+   "text": "The Bills end the power of arrest under GST law, raise the threshold for prosecution to ₹5 crore and stop notices for sums below ₹10,000. The Finance Minister said that officers had already been told not to make arrests, and that small pending disputes would be closed. The Bills were brought as Money Bills. The Rajya Sabha returned them on 28 December.",
    "from": "Newspaper",
    "src": [
     {
@@ -4335,6 +4339,120 @@
    "pre": [
     "The Tobacco Board has its seat at Guntur in Andhra Pradesh and works under the Ministry of Commerce.",
     "Flue-cured Virginia tobacco is used mainly for cigarettes."
+   ]
+  },
+  {
+   "id": "gi-bill-rs",
+   "date": "2026-12-29",
+   "subject": "Economy",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Rajya Sabha passes a Bill on geographical indications",
+   "text": "Producers will be able to use and defend a protected name without a separate registration. The registration itself will no longer have to be renewed every ten years, and words such as kind or style may not hide an imitation. The Bill also prepares an agreement with the European Union.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Indian Express, 30 December 2026",
+     "u": ""
+    },
+    {
+     "t": "ANI on the Bill",
+     "u": "https://www.aninews.in/news/national/general-news/rajya-sabha-passes-geographical-indications-amendment-bill-to-simplify-registration-strengthen-protection-for-indian-products20261230020117/"
+    }
+   ],
+   "pre": [
+    "The Act on geographical indications dates from 1999. Darjeeling tea was the first Indian product registered.",
+    "A geographical indication belongs to a group of producers and not to one firm."
+   ]
+  },
+  {
+   "id": "payment-fraud-2026",
+   "date": "2026-12-28",
+   "subject": "Economy",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Payment frauds rise by 28% in value",
+   "text": "From January to November 2026 fraudulent payments came to ₹5,022.4 crore, against ₹3,923.7 crore in the same months of 2025. The number of cases rose from 25.03 lakh to 35.2 lakh. The increase began in June.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Hindu, 30 December 2026",
+     "u": ""
+    }
+   ],
+   "pre": [
+    "The data come from the Reserve Bank of India and cover payment frauds within the country.",
+    "In November 2026 about ₹2 of every ₹1 lakh transferred were lost to fraud."
+   ]
+  },
+  {
+   "id": "medical-travel-panel",
+   "date": "2026-12-29",
+   "subject": "Governance",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "title": "Estimates Committee wants one plan for medical travel",
+   "text": "The Committee asks that the Health Ministry should lead in medical travel and the Ayush Ministry in wellness travel. It names weak insurance across borders, unclear prices and poor handling of complaints as obstacles. Its eleventh report came before the Lok Sabha on 29 December.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Indian Express, 30 December 2026",
+     "u": ""
+    },
+    {
+     "t": "Indian Opinion on the report",
+     "u": "https://indianopinion.org/panel-seeks-health-ministry-lead-and-budget-for-medical-travel"
+    }
+   ],
+   "pre": [
+    "The Committee on Estimates has 30 members, all from the Lok Sabha.",
+    "Heal in India is the initiative for patients from abroad."
+   ]
+  },
+  {
+   "id": "neutrino-ino",
+   "date": "2026-12-30",
+   "subject": "Science and technology",
+   "gs": [
+    "GS3"
+   ],
+   "title": "The Indian neutrino observatory will not be built",
+   "text": "According to an investigation of The Indian Express the project has filed a closure report. The Cabinet had approved about ₹1,583 crore in 2015 for a laboratory under a hill at Pottipuram in Tamil Nadu. Protests, court cases and the lack of another site stopped it.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Indian Express, 30 December 2026",
+     "u": ""
+    }
+   ],
+   "pre": [
+    "Neutrinos are very light particles without electric charge that hardly react with matter.",
+    "Atmospheric neutrinos were first detected in 1965, among other places in the Kolar Gold Fields."
+   ]
+  },
+  {
+   "id": "cloud-seeding-delhi",
+   "date": "2026-12-29",
+   "subject": "Environment",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Did cloud seeding bring the rain to Delhi?",
+   "text": "The Delhi government connected light rain and better air with a flight on 27 December, on which 22 flares were fired. The Meteorological Department had forecast the rain days before because of a western disturbance. Its Director said that an effect has still to be proven.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Indian Express, 30 December 2026",
+     "u": ""
+    }
+   ],
+   "pre": [
+    "Cloud seeding brings particles such as silver iodide or salt into clouds. It cannot make clouds.",
+    "Western disturbances come from the Mediterranean region and bring winter rain to north-west India."
    ]
   }
  ]

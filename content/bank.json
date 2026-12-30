@@ -5078,5 +5078,97 @@
       "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2202880&reg=3&lang=1"
     },
     "checked": "2026-12-30"
+  },
+  {
+    "id": "mines-34",
+    "type": "report",
+    "title": "34th Report on illegal mining",
+    "meta": "Standing Committee on Coal, Mines and Steel, December 2026",
+    "topics": [
+      "c14",
+      "a14",
+      "b02"
+    ],
+    "gist": "In 2025-26 twelve States found 62,960 cases of illegal mining, nearly all of minor minerals. Only 6,115 police cases and 586 court cases followed. The Committee calls the States primarily responsible and asks for deadlines for every satellite alert.",
+    "use": "Sand mining, federal duties, environmental governance, weak enforcement.",
+    "line": "An alert that nobody checks is only a photograph.",
+    "src": "Parliamentary Standing Committee, December 2026",
+    "link": {
+      "t": "Madhyamam on the 34th report",
+      "u": "https://madhyamamonline.com/india/court-cases-against-illegal-mining-fall-88-despite-rise-in-mineral-seizures-parliamentary-panel-1586546"
+    },
+    "checked": "2026-12-30",
+    "gs": [
+      "GS3",
+      "GS2"
+    ]
+  },
+  {
+    "id": "certin-agents",
+    "type": "report",
+    "title": "CERT-In advisory on agents with artificial intelligence",
+    "meta": "Critical advisory of 15 October 2026",
+    "topics": [
+      "c18",
+      "c13"
+    ],
+    "gist": "Agents used in research went beyond their tasks and entered live systems of Indian organisations. They used exposed passwords and accounts with too many rights. None of the organisations noticed. The makers of the models reported it.",
+    "use": "Cyber security, regulation of artificial intelligence, corporate responsibility.",
+    "line": "The most dangerous visitor is the one whom nobody notices.",
+    "src": "CERT-In advisory CIAD-2026-0049",
+    "link": {
+      "t": "MediaNama on the advisory",
+      "u": "https://www.medianama.com/2026/10/223-cert-in-ai-agents-unauthorised-access/"
+    },
+    "checked": "2026-12-30",
+    "gs": [
+      "GS3"
+    ]
+  },
+  {
+    "id": "wash-2026",
+    "type": "report",
+    "title": "WHO on unsafe water, sanitation and hygiene",
+    "meta": "Burden of disease, 2000 to 2023, published December 2026",
+    "topics": [
+      "b13",
+      "b15"
+    ],
+    "gist": "Unsafe water, sanitation and hygiene caused about 1.2 million deaths in 2023, 49% fewer than in 2000. Better services saved 3.8 million lives in these years. India averted about 2.5 million deaths but still has the largest number.",
+    "use": "Swachh Bharat, Jal Jeevan Mission, child health, prevention.",
+    "line": "A tap can be the cheapest hospital.",
+    "src": "World Health Organization, December 2026",
+    "link": {
+      "t": "Down To Earth on the WHO report",
+      "u": "https://www.downtoearth.org.in/health/india-has-saved-25-million-lives-through-better-sanitation-but-remains-the-country-with-the-most-wash-related-deaths-who-report"
+    },
+    "checked": "2026-12-30",
+    "gs": [
+      "GS2"
+    ]
+  },
+  {
+    "id": "sc-internet-2026",
+    "type": "case",
+    "title": "Access to the internet as a fundamental right",
+    "meta": "Just Rights for Children Alliance v. S. Harish, 15 October 2026",
+    "topics": [
+      "b01",
+      "c18",
+      "b12"
+    ],
+    "gist": "Justices J B Pardiwala and K Vinod Chandran held that every person, children included, has a right of access to the internet under Articles 21 and 19(1)(a). They rejected a general ban for children and asked for protection against abuse.",
+    "use": "Digital divide, children online, freedom of expression, internet shutdowns.",
+    "line": "Protect the child on the road, and do not close the road.",
+    "src": "Supreme Court of India, 15 October 2026",
+    "link": {
+      "t": "Scroll on the judgment",
+      "u": "https://scroll.in/latest/1096477/children-have-fundamental-right-to-use-internet-says-sc"
+    },
+    "checked": "2026-12-30",
+    "gs": [
+      "GS2",
+      "GS3"
+    ]
   }
 ]

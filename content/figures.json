@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "groups": [
     {
       "id": "economy",
@@ -506,6 +506,16 @@
             "t": "Ground Report on the IMD statement",
             "u": "https://www.groundreport.in/extreme-weather/india-weather-2025-8th-warmest-year-kills-2760-imd-reports/"
           }
+        },
+        {
+          "l": "Illegal mining cases found",
+          "v": "62,960",
+          "d": "2025-26, twelve States",
+          "n": "Only 586 went to court. Nearly all concerned sand, stone and gravel.",
+          "s": {
+            "t": "Madhyamam on the parliamentary report",
+            "u": "https://madhyamamonline.com/india/court-cases-against-illegal-mining-fall-88-despite-rise-in-mineral-seizures-parliamentary-panel-1586546"
+          }
         }
       ]
     },
@@ -680,6 +690,16 @@
             "t": "The Policy Edge on the Committee's report",
             "u": "https://www.policyedge.in/p/55-of-62-indiachina-border-roads-complete-parliamentary-panel-seeks-quality-checks-and-bro-overhaul"
           }
+        },
+        {
+          "l": "Money in payment frauds",
+          "v": "₹5,022.4 crore",
+          "d": "January to November 2026",
+          "n": "₹3,923.7 crore in the same months of 2025.",
+          "s": {
+            "t": "The Hindu on RBI data, 30 December 2026",
+            "u": ""
+          }
         }
       ]
     },
@@ -826,6 +846,16 @@
           "s": {
             "t": "North Block South Block, on a reply in the Rajya Sabha",
             "u": "https://www.northblocksouthblock.com/govt-tables-comprehensive-cadre-wise-bureaucratic-data-in-rs/"
+          }
+        },
+        {
+          "l": "Women judges in the Supreme Court",
+          "v": "3 of 38",
+          "d": "December 2026",
+          "n": "The first woman Chief Justice is expected in September 2027.",
+          "s": {
+            "t": "The Indian Express, 30 December 2026",
+            "u": ""
           }
         }
       ]
@@ -1077,6 +1107,16 @@
           "s": {
             "t": "Dipa Sinha and Rohit Azad, The Hindu",
             "u": "https://www.thehindu.com/"
+          }
+        },
+        {
+          "l": "Children with a midday meal",
+          "v": "10.23 crore",
+          "d": "2025-26",
+          "n": "12.21 crore in 2021-22. The number of meals fell by nearly 27%.",
+          "s": {
+            "t": "Open magazine on the reply in Parliament",
+            "u": "https://openthemagazine.com/india/explained-india-served-644-crore-fewer-mid-day-meals-in-fy26-where-have-nearly-2-crore-children-gone"
           }
         }
       ]

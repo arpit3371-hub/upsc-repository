@@ -12,6 +12,7 @@
   }
  ],
  "days": [
+  "2026-12-30",
   "2026-12-29",
   "2026-12-28",
   "2026-12-27",
@@ -21,6 +22,16 @@
   "2026-12-23"
  ],
  "log": [
+  {
+   "date": "2026-12-30",
+   "text": "Seventeen topics for 30 December: drought in Tamil Nadu, the voters' list of Jharkhand, the truce in Manipur, illegal mining, the hacks of 2026, poverty, joint logistics, GST, seats for women, the Supreme Court in 2026 and 2027, El Niño and smog, Delhi and Dhaka, school meals, Cuba and Latin America, public spaces and accountability in health.",
+   "ref": "i-tn-drought-38"
+  },
+  {
+   "date": "2026-12-30",
+   "text": "Four new value additions: the 34th report on illegal mining, the CERT-In advisory on software agents, the WHO report on water and sanitation and the judgment on access to the internet.",
+   "ref": "b-mines-34"
+  },
   {
    "date": "2026-12-30",
    "text": "Anthropology Paper I, topic 2.5: kinship in six chapters, from blood and marriage ties to descent, descent groups, terminology, complementary filiation and alliance.",
@@ -160,16 +171,6 @@
    "date": "2026-12-27",
    "text": "Public Administration, Paper II, Unit 6 complete: Chief Secretary, State Secretariat and Directorates in 3 chapters, with 3 model answers.",
    "ref": "s-pa-chief-secretary-secretariat"
-  },
-  {
-   "date": "2026-12-27",
-   "text": "Five issues for 27 December: mine inspectors after Chinakuri, 50 crore out of poverty, the conference of Chief Secretaries, a record year for solar power, and Nepal.",
-   "ref": "i-mine-inspectors"
-  },
-  {
-   "date": "2026-12-27",
-   "text": "Public Administration, Paper II, Unit 6 begins: Union and States, Finance Commission, Governor and Chief Minister in 4 chapters, with 3 model answers.",
-   "ref": "s-pa-state-government-relations"
   }
  ],
  "months": [

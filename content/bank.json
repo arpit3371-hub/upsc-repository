@@ -1120,7 +1120,7 @@
    "t": "The Pioneer",
    "u": "https://dailypioneer.com/india/india-enters-high-human-development-category-of-undp-for-first-time"
   },
-  "checked": "2026-12-23",
+  "checked": "2026-12-31",
   "topics": [
    "a09",
    "b14"
@@ -1143,7 +1143,7 @@
    "t": "The Wire",
    "u": "https://m.thewire.in/article/health/india-ranks-100th-among-122-countries-in-global-hunger-index"
   },
-  "checked": "2026-12-23",
+  "checked": "2026-12-31",
   "topics": [
    "b15",
    "c05"
@@ -5350,6 +5350,28 @@
   "link": {
    "t": "Office of the Historian on Bandung",
    "u": "https://history.state.gov/milestones/1953-1960/bandung-conf"
+  },
+  "checked": "2026-12-31"
+ },
+ {
+  "id": "rbi-fraud-relief",
+  "type": "law",
+  "title": "RBI rules on fraud in electronic payments",
+  "meta": "Directions of June 2026, in force from 1 January 2027",
+  "gs": [
+   "GS3"
+  ],
+  "topics": [
+   "c11",
+   "c18"
+  ],
+  "gist": "If the bank is at fault, the customer bears no loss. The same holds when a third party is at fault and the fraud is reported within five days. Even a careless victim of a small fraud, up to ₹50,000, can get 85% of the loss or ₹25,000, whichever is less, but only once in a lifetime and only on reporting within five days. The Reserve Bank bears most of this cost, and the scheme runs for one year at first.",
+  "use": "Digital payments, cyber fraud, consumer protection, trust in technology.",
+  "line": "A payment system is as strong as the help it gives to the person who was cheated.",
+  "src": "Reserve Bank of India, June 2026",
+  "link": {
+   "t": "RBI, text of the directions for commercial banks",
+   "u": "https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13543"
   },
   "checked": "2026-12-31"
  }

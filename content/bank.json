@@ -755,7 +755,7 @@
    "t": "World Meteorological Organization",
    "u": "https://wmo.int/media/news/disaster-preparedness-limits-toll-from-cyclone-fani"
   },
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "topics": [
    "c15",
    "a15"
@@ -908,7 +908,7 @@
    "GS2",
    "GS3"
   ],
-  "gist": "Consent, purpose limits, data portability and a right to erasure, with fines up to 4% of worldwide turnover.",
+  "gist": "Consent, purpose limits, data portability and a right to erasure, with fines up to 4% of worldwide turnover. A reform to simplify it is being negotiated: member states agreed their position on 21 October 2026, but nothing had been adopted by the middle of December.",
   "use": "Compare with India's Digital Personal Data Protection Act, 2023.",
   "line": "The GDPR treats personal data as an extension of the person.",
   "src": "Regulation (EU) 2016/679",
@@ -916,7 +916,7 @@
    "t": "Council of the European Union",
    "u": "https://www.consilium.europa.eu/en/policies/data-protection-regulation/"
   },
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "topics": [
    "c18",
    "b04"
@@ -5234,6 +5234,28 @@
   "link": {
    "t": "NITI Aayog, the pipeline",
    "u": "https://www.niti.gov.in/sites/default/files/2026-02/National-Monetisation-Pipeline.pdf"
+  },
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "naksha-urban",
+  "type": "report",
+  "title": "NAKSHA, the survey of urban land",
+  "meta": "Department of Land Resources, status of December 2026",
+  "gs": [
+   "GS3",
+   "GS2"
+  ],
+  "topics": [
+   "c07"
+  ],
+  "gist": "The pilot maps land in 150 towns from the air and then checks it on the ground. Flights were complete in 145 of them by December 2026, but the check on the ground only in 70. Across the country 41.21 crore parcels already have a unique number of 14 characters, the ULPIN or Bhu-Aadhaar.",
+  "use": "Land records, urban property tax, fewer land disputes, technology in administration.",
+  "line": "The aircraft maps a town in days, and the neighbours need longer to agree on the wall.",
+  "src": "Ministry of Rural Development, review of 17 December 2026",
+  "link": {
+   "t": "PIB, year-end review of land resources",
+   "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351092"
   },
   "checked": "2026-12-30"
  }

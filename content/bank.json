@@ -2002,7 +2002,7 @@
    "t": "PRS",
    "u": "https://prsindia.org/files/parliament/discussion_papers/1370586468_Strengthening%20Parliamentary%20Committees.pdf"
   },
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "gs": [
    "GS2"
   ]
@@ -2237,7 +2237,7 @@
    "t": "Full report",
    "u": "https://nhm.gov.in/images/pdf/publication/Planning_Commission/rep_uhc0812.pdf"
   },
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "gs": [
    "GS2"
   ]
@@ -2714,7 +2714,7 @@
    "t": "PRS summary",
    "u": "https://prsindia.org/files/policy/policy_committee_reports/1493207354_FRBM%20Review%20Committee%20Report%20Summary.pdf"
   },
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "gs": [
    "GS2",
    "GS3"
@@ -4872,10 +4872,10 @@
  },
  {
   "type": "committee",
-  "checked": "2026-12-29",
+  "checked": "2026-12-30",
   "id": "finance-vda",
   "title": "Standing Committee on Finance on virtual digital assets",
-  "meta": "Parliament, report adopted on 16 December 2026. Chair: Bhartruhari Mahtab",
+  "meta": "Parliament, 46th report, 29 December 2026. Chair: Bhartruhari Mahtab",
   "topics": [
    "c18",
    "c01",
@@ -4884,13 +4884,13 @@
   "gs": [
    "GS3"
   ],
-  "gist": "The committee does not favour legal recognition of crypto assets at present. Press reports say that it wants stronger oversight, rules for foreign platforms and a review of the tax of 30% and of the 1% deducted at source.",
+  "gist": "The committee holds that India is not yet prepared for a complete law on crypto assets. It wants investors protected in the meantime, and it asks the tax board to review the tax of 30% and the 1% deducted at source. The financial intelligence unit had found 67 foreign platforms that served Indian users without following the rules against money laundering.",
   "use": "Money laundering, financial stability, taxation of new assets, regulation of technology.",
   "line": "To tax a thing is not yet to trust it.",
-  "src": "ANI, 16 December 2026, and Daily Pioneer; the report itself was not yet available",
+  "src": "ANI, 29 December 2026, and Business Standard, 30 December 2026",
   "link": {
-   "t": "ANI, 16 December 2026",
-   "u": "https://www.aninews.in/news/business/finance-panel-adopts-vda-report-legalisation-at-present-wrong-step-says-committee-chief-bhartruhari-mahtab20261216143959/"
+   "t": "ANI, 29 December 2026",
+   "u": "https://www.aninews.in/news/business/parliamentary-panel-says-india-not-adequately-prepared-for-comprehensive-vda-regulation-stresses-investor-protection20261229192003/"
   }
  },
  {

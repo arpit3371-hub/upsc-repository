@@ -1187,8 +1187,8 @@
    "gs": [
     "GS2"
    ],
-   "title": "Winter Session of Parliament begins",
-   "text": "The session is scheduled from 21 to 30 December. Business listed includes Bills to amend the GST laws, company law and the governance of banks.",
+   "title": "Winter Session of Parliament, 21 to 30 December",
+   "text": "Both Houses were adjourned without a fixed date on 30 December. Parliament passed the three GST Bills, the Railways (Amendment) Bill and the National Anti-Doping (Amendment) Bill. The Bill on geographical indications passed only the Rajya Sabha, as far as reported.",
    "from": "Official or news source",
    "src": [
     {
@@ -1198,11 +1198,20 @@
     {
      "t": "ANI",
      "u": "https://www.aninews.in/news/national/general-news/proceedings-begin-in-both-houses-of-parliament-gst-bills-delhi-legislation-on-agenda20261223110815/"
+    },
+    {
+     "t": "Daily Pioneer, last day of the session",
+     "u": "https://dailypioneer.com/india/parliament-winter-session-day-7-live-updates-tobacco-board-bill"
+    },
+    {
+     "t": "Deccan Herald, last day of the session",
+     "u": "https://www.deccanherald.com/india/parliament-winter-session-live-updates-parliament-winter-session-lok-sabha-rajya-sabha-tribal-rights-railways-amendment-bill-sansad-tv-4271982"
     }
    ],
    "pre": [
     "Article 85 lets the President summon Parliament. The gap between two sessions must be less than six months.",
-    "The Constitution does not name the three yearly sessions."
+    "The Constitution does not name the three yearly sessions.",
+    "Under Article 107 a pending Bill does not lapse when Parliament is prorogued."
    ]
   },
   {
@@ -4371,7 +4380,7 @@
     "The Geographical Indications Registry is at Chennai.",
     "Articles 22 to 24 of the TRIPS Agreement protect geographical indications, with stronger protection for wines and spirits."
    ],
-   "background": "The Act of 1999 protects names of goods whose quality or fame comes from a place. So far only the registered association and enrolled authorised users could defend such a name. Few weavers and farmers ever enrolled. The Rajya Sabha passed the amending Bill on 29 December 2026, and the Lok Sabha has still to decide. It gives every genuine producer the right, makes registration permanent and allows foreign names to be recognised under agreements. This prepares a pact with the European Union.",
+   "background": "The Act of 1999 protects names of goods whose quality or fame comes from a place. So far only the registered association and enrolled authorised users could defend such a name. Few weavers and farmers ever enrolled. The Rajya Sabha passed the amending Bill on 29 December 2026. No decision of the Lok Sabha was reported when the session ended on 30 December. It gives every genuine producer the right, makes registration permanent and allows foreign names to be recognised under agreements. This prepares a pact with the European Union.",
    "analysis": [
     {
      "h": "Significance",

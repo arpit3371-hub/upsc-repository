@@ -617,7 +617,7 @@
    "t": "RBI press release",
    "u": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=31191"
   },
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "topics": [
    "b09",
    "c08"
@@ -639,7 +639,7 @@
    "t": "UK Government",
    "u": "https://www.gov.uk/government/publications/the-7-principles-of-public-life"
   },
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "topics": [
    "d07",
    "d03"
@@ -5191,6 +5191,27 @@
   "link": {
    "t": "PIB, reply on the programme",
    "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2117268"
+  },
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "bimstec-charter",
+  "type": "law",
+  "title": "BIMSTEC Charter",
+  "meta": "Signed at Colombo in 2022, in force since 2024",
+  "gs": [
+   "GS2"
+  ],
+  "topics": [
+   "b19"
+  ],
+  "gist": "The Charter was signed on 30 March 2022 and came into force on 20 May 2024, after Nepal ratified it. It gives the group of seven countries around the Bay of Bengal a legal personality of its own and rules for admitting new members and observers. The free trade area, under discussion since 2004, is still incomplete.",
+  "use": "Regional groupings, neighbourhood and Act East policy, alternatives to SAARC, Bay of Bengal.",
+  "line": "A charter gives a group a voice, and only trade gives it weight.",
+  "src": "BIMSTEC Charter, 2022",
+  "link": {
+   "t": "Ministry of External Affairs, text of the Charter",
+   "u": "https://www.mea.gov.in/Portal/LegalTreatiesDoc/022M3847.pdf"
   },
   "checked": "2026-12-30"
  }

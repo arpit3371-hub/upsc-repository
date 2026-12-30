@@ -328,7 +328,7 @@
       "t": "PRS on the case",
       "u": "https://prsindia.org/articles-by-prs-team/the-dead-ordinance"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "topics": [
       "b07",
       "d07"
@@ -351,7 +351,7 @@
       "t": "Verdictum report",
       "u": "https://www.verdictum.in/supreme-court/national-highways-authority-of-india-v-sugandha-sawhney-toll-on-highway-under-construction-1628079"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "topics": [
       "c09",
       "b16"
@@ -5007,6 +5007,29 @@
     "link": {
       "t": "PIB",
       "u": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/sep/doc_9806_20260906_10533201.pdf"
+    },
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "railways-bill-2026",
+    "type": "law",
+    "title": "Railways (Amendment) Bill, 2026",
+    "meta": "Passed by Parliament on 29 December 2026",
+    "topics": [
+      "c09",
+      "c19"
+    ],
+    "gs": [
+      "GS3",
+      "GS2"
+    ],
+    "gist": "The Centre may notify a railway, such as a high-speed line, and make separate rules for its building, finance and safety. Throwing stones at trains brings a civil penalty of ₹3,000, and jail up to one year if someone is hurt or property is damaged. The National Investigation Agency may look into deadly attempts to wreck trains.",
+    "use": "Infrastructure, railway safety, smaller penalties in place of prison, powers given to the executive.",
+    "line": "Fast trains need new rules, and new rules need Parliament to keep watching.",
+    "src": "PRS; Deccan Herald, 29 December 2026",
+    "link": {
+      "t": "PRS",
+      "u": "https://prsindia.org/billtrack/the-railways-amendment-bill-2026"
     },
     "checked": "2026-12-30"
   }

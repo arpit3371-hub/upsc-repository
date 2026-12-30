@@ -870,7 +870,7 @@
    "t": "New Zealand legislation",
    "u": "https://www.legislation.govt.nz/act/public/2017/7/en/latest/"
   },
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "topics": [
    "b04",
    "c14"
@@ -893,7 +893,7 @@
    "t": "Gibson Dunn on the 2026 changes",
    "u": "https://www.gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes/"
   },
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "topics": [
    "c13",
    "b04"
@@ -5256,6 +5256,30 @@
   "link": {
    "t": "PIB, year-end review of land resources",
    "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351092"
+  },
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "bbnj",
+  "type": "law",
+  "title": "High Seas Treaty (BBNJ Agreement)",
+  "meta": "In force since 17 January 2026. Ratification approved by the Cabinet on 10 December 2026",
+  "gs": [
+   "GS3",
+   "GS2",
+   "GS1"
+  ],
+  "topics": [
+   "c14",
+   "a15"
+  ],
+  "gist": "The treaty protects living nature in the high seas, beyond the 200 nautical miles that belong to the coastal States. It rests on the Convention on the Law of the Sea and covers four matters: sharing of benefits from marine genes, protected areas, assessment of environmental impact, and help with skills and technology. India signed it in September 2024. The first conference of the parties meets in New York in January 2027.",
+  "use": "Global commons, marine biodiversity, law of the sea, blue economy.",
+  "line": "What belongs to nobody needs the care of everybody.",
+  "src": "Cabinet decision of 10 December 2026",
+  "link": {
+   "t": "PIB on the ratification",
+   "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347874&reg=3&lang=1"
   },
   "checked": "2026-12-30"
  }

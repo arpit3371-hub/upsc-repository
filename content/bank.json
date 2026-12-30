@@ -709,7 +709,7 @@
    "t": "Down To Earth",
    "u": "https://www.downtoearth.org.in/agriculture/organic-trial-57517"
   },
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "topics": [
    "c04",
    "c14"
@@ -5212,6 +5212,28 @@
   "link": {
    "t": "Ministry of External Affairs, text of the Charter",
    "u": "https://www.mea.gov.in/Portal/LegalTreatiesDoc/022M3847.pdf"
+  },
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "nmp-2",
+  "type": "report",
+  "title": "National Monetisation Pipeline 2.0",
+  "meta": "NITI Aayog, launched on 23 February 2026",
+  "gs": [
+   "GS3"
+  ],
+  "topics": [
+   "c10",
+   "c09"
+  ],
+  "gist": "The Centre puts the value that can be raised from existing public assets at ₹16.72 lakh crore for the five years up to 2029-30. About ₹10.82 lakh crore of it is expected as money within these years, 39% of that as direct private investment. Assets are mostly handed over for a limited period, and twelve sectors are covered, led by highways with 26%.",
+  "use": "Investment models, public private partnership, financing of infrastructure, debate on privatisation.",
+  "line": "The road is let, not sold, and the rent should build the next one.",
+  "src": "NITI Aayog, February 2026",
+  "link": {
+   "t": "NITI Aayog, the pipeline",
+   "u": "https://www.niti.gov.in/sites/default/files/2026-02/National-Monetisation-Pipeline.pdf"
   },
   "checked": "2026-12-30"
  }

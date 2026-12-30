@@ -462,7 +462,7 @@
       "t": "PIB on the Committee",
       "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=1842783"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "topics": [
       "c04",
       "c06"
@@ -476,7 +476,7 @@
     "gs": [
       "GS3"
     ],
-    "gist": "Target CPI inflation at 4% with a band of 2 points either side, set by a committee.",
+    "gist": "Target CPI inflation at 4% with a band of 2 points either side, set by a committee. The government renewed the same target in March 2026, up to March 2031.",
     "use": "Inflation targeting, central bank autonomy.",
     "line": "A clear target turned monetary policy from judgement to accountability.",
     "src": "RBI Expert Committee report, January 2014",
@@ -484,7 +484,7 @@
       "t": "RBI, full report",
       "u": "https://rbi.org.in/scripts/PublicationReportDetails.aspx?ID=750"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "topics": [
       "c01"
     ]
@@ -5054,6 +5054,28 @@
     "link": {
       "t": "Indian Culture portal, Government of India",
       "u": "https://indianculture.gov.in/reports-proceedings/report-linguistic-provinces-commission-1948"
+    },
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "pmfme",
+    "type": "study",
+    "title": "PMFME scheme for small food units",
+    "meta": "Micro food processing, since 2020",
+    "topics": [
+      "c06",
+      "c04"
+    ],
+    "gs": [
+      "GS3"
+    ],
+    "gist": "Small food units receive a subsidy of 35% of the project cost, up to ₹10 lakh, linked to a bank loan. By July 2026 the scheme had reached its target of 2 lakh units, and the ministry said that 44% of those helped were women.",
+    "use": "Food processing, small enterprises, work for rural women.",
+    "line": "Value stays in the village when the mango leaves it as pickle.",
+    "src": "Ministry of Food Processing Industries, July 2026; PIB",
+    "link": {
+      "t": "PIB on the scheme",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2202880&reg=3&lang=1"
     },
     "checked": "2026-12-30"
   }

@@ -938,7 +938,7 @@
    "t": "Constitution of South Africa, Chapter 9",
    "u": "https://www.gov.za/documents/constitution/constitution-republic-south-africa-1996-chapter-9-state-institutions"
   },
-  "checked": "2026-12-23",
+  "checked": "2026-12-31",
   "topics": [
    "b04",
    "b08"
@@ -1065,7 +1065,7 @@
   "gs": [
    "GS3"
   ],
-  "gist": "Legally binding carbon budgets for five-year periods and an independent committee that advises Parliament. The Act remains in force, though the opposition has proposed its repeal.",
+  "gist": "Legally binding carbon budgets for five-year periods and an independent committee that advises Parliament. The Act remains in force, though the opposition has proposed its repeal. In June 2026 Parliament approved the seventh budget, for 2038 to 2042.",
   "use": "Case for a climate law in India.",
   "line": "A climate law gives long-term direction, but it still needs political support to last.",
   "src": "Climate Change Act 2008",
@@ -1073,7 +1073,7 @@
    "t": "UK Parliament briefing, December 2026",
    "u": "https://researchbriefings.files.parliament.uk/documents/CBP-9888/CBP-9888.pdf"
   },
-  "checked": "2026-12-23",
+  "checked": "2026-12-31",
   "topics": [
    "c14",
    "b04"
@@ -5328,5 +5328,29 @@
    "u": "https://thewire.in/history/santhal-hul-wasnt-just-the-first-anti-british-revolt-it-was-against-all-exploitation"
   },
   "checked": "2026-12-30"
+ },
+ {
+  "id": "bandung-1955",
+  "type": "study",
+  "title": "Bandung Conference",
+  "meta": "Indonesia, 18 to 24 April 1955",
+  "gs": [
+   "GS1",
+   "GS2"
+  ],
+  "topics": [
+   "a05",
+   "a04",
+   "b19"
+  ],
+  "gist": "Twenty-nine governments of Asia and Africa met without the great powers. Burma, Ceylon, India, Indonesia and Pakistan had called the meeting. Its ten principles joined the United Nations Charter with the Five Principles of Peaceful Coexistence of 1954. It prepared the ground for the Non-Aligned Movement.",
+  "use": "Decolonisation, Panchsheel, origins of non-alignment, voice of the Global South.",
+  "line": "For the first time the former colonies sat at a table that they had laid themselves.",
+  "src": "Office of the Historian, United States; final communiqué of 1955",
+  "link": {
+   "t": "Office of the Historian on Bandung",
+   "u": "https://history.state.gov/milestones/1953-1960/bandung-conf"
+  },
+  "checked": "2026-12-31"
  }
 ]

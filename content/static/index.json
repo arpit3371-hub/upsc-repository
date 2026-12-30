@@ -4104,5 +4104,26 @@
    "Descent and alliance"
   ],
   "qa": 3
+ },
+ {
+  "id": "anth-economic-organization",
+  "opt": "anthropology",
+  "topic": "an1l29",
+  "topics": [
+   "an1l29"
+  ],
+  "gs": "Paper I",
+  "subject": "Economy",
+  "title": "Economic organization: from the shared kangaroo to the world market",
+  "summary": "What economic anthropology studies, why formalists and substantivists quarrelled for a decade, how gifts, tribute and prices move goods, how hunters, fishers, herders and cultivators make a living, and what happens to them when the world market comes to the village. With Indian examples throughout.",
+  "concepts": [
+   "Economic anthropology: meaning, scope and relevance",
+   "The formalist and substantivist debate",
+   "Reciprocity, redistribution and market",
+   "Hunters, fishers and herders",
+   "Swidden, horticulture and settled agriculture",
+   "Globalisation and indigenous economic systems"
+  ],
+  "qa": 3
  }
 ]

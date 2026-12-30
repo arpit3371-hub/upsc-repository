@@ -823,7 +823,7 @@
    "t": "Summary of the record",
    "u": "https://en.wikipedia.org/wiki/Satyendra_Dubey"
   },
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "topics": [
    "d06",
    "d07"
@@ -1020,7 +1020,7 @@
    "GS1",
    "GS3"
   ],
-  "gist": "Public limited companies must have about 40% of each sex on their boards. The rule bound all such companies from 2008, with dissolution as the final penalty.",
+  "gist": "Public limited companies must have about 40% of each sex on their boards. The rule bound all such companies from 2008, with dissolution as the final penalty. Since the end of 2024 the rule is being extended in steps to larger private companies, until 2028.",
   "use": "Women in leadership, corporate governance.",
   "line": "Targets worked in Norway once they carried consequences.",
   "src": "Public Limited Liability Companies Act",
@@ -1028,7 +1028,7 @@
    "t": "Government of Norway",
    "u": "https://regjeringen.no/en/historical-archive/Bondeviks-2nd-Government/bfd/Nyheter-og-pressemeldinger/2003/two-year_deadline_to_increase_female/id249787"
   },
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "topics": [
    "a07",
    "d08"
@@ -5304,6 +5304,28 @@
   "link": {
    "t": "PIB, 29 April 2026",
    "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2256637&reg=3&lang=1"
+  },
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "santal-hul",
+  "type": "study",
+  "title": "Santal Hul",
+  "meta": "Rajmahal hills, 1855 to 1856",
+  "gs": [
+   "GS1"
+  ],
+  "topics": [
+   "a02",
+   "c16"
+  ],
+  "gist": "On 30 June 1855 the Santals rose at Bhognadih under the brothers Sidhu, Kanhu, Chand and Bhairav against landlords, moneylenders and the East India Company. The Company proclaimed martial law in November and crushed the rising by January 1856. Act 37 of 1855 then placed the Santhal Parganas under a separate administration.",
+  "use": "Tribal movements before 1857, land alienation, moneylending, roots of special laws for tribal areas.",
+  "line": "Two years before the sepoys, the Santals had already presented the account.",
+  "src": "Act 37 of 1855; The Wire on the Hul",
+  "link": {
+   "t": "The Wire on the Santal Hul",
+   "u": "https://thewire.in/history/santhal-hul-wasnt-just-the-first-anti-british-revolt-it-was-against-all-exploitation"
   },
   "checked": "2026-12-30"
  }

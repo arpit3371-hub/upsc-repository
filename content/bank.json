@@ -373,7 +373,7 @@
       "t": "Commission summary",
       "u": "https://en.wikipedia.org/wiki/Sarkaria_Commission"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "topics": [
       "b02"
     ]
@@ -417,7 +417,7 @@
       "t": "Full report",
       "u": "https://delhihighcourt.nic.in/web/sites/default/files/reports/ethics4.pdf"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "topics": [
       "d07",
       "b17",
@@ -5030,6 +5030,30 @@
     "link": {
       "t": "PRS",
       "u": "https://prsindia.org/billtrack/the-railways-amendment-bill-2026"
+    },
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "dhar-jvp",
+    "type": "committee",
+    "title": "Dhar Commission and JVP Committee",
+    "meta": "Linguistic States, 1948 and 1949",
+    "topics": [
+      "a04",
+      "b02",
+      "a12"
+    ],
+    "gs": [
+      "GS1",
+      "GS2"
+    ],
+    "gist": "Both advised against forming States mainly by language so soon after Partition. The JVP Committee, named after Jawaharlal Nehru, Vallabhbhai Patel and Pattabhi Sitaramayya, left the door open for Andhra. Andhra was formed on 1 October 1953, after the death of Potti Sreeramulu during a fast.",
+    "use": "Consolidation after Independence, linguistic States, demands for new States.",
+    "line": "The leaders feared language would divide India; giving it a place helped to hold India together.",
+    "src": "Report of the Linguistic Provinces Commission, December 1948",
+    "link": {
+      "t": "Indian Culture portal, Government of India",
+      "u": "https://indianculture.gov.in/reports-proceedings/report-linguistic-provinces-commission-1948"
     },
     "checked": "2026-12-30"
   }

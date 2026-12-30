@@ -1005,7 +1005,7 @@
    "t": "Inter-Parliamentary Union",
    "u": "https://data.ipu.org/parliament/RW/RW-LC01/data-on-women"
   },
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "topics": [
    "a07",
    "b04"
@@ -5280,6 +5280,30 @@
   "link": {
    "t": "PIB on the ratification",
    "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347874&reg=3&lang=1"
+  },
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "mission-mausam",
+  "type": "report",
+  "title": "Mission Mausam",
+  "meta": "Ministry of Earth Sciences, launched in September 2024",
+  "gs": [
+   "GS1",
+   "GS3"
+  ],
+  "topics": [
+   "a13",
+   "a15",
+   "c15"
+  ],
+  "gist": "The mission strengthens weather forecasting with radars, instruments and models, and began with ₹2,000 crore for two years. India had 14 Doppler weather radars in 2014 and 50 in April 2026. The first plan was to add 87 by 2026, so the work is behind its date. The Bharat Forecast System now computes the weather on a grid of 6 km.",
+  "use": "Cyclones and cloudbursts, early warning, farm advice, targets and delivery of missions.",
+  "line": "A radar cannot stop the cloud, but it can tell the village an hour earlier.",
+  "src": "Ministry of Earth Sciences, releases of 2024 to 2026",
+  "link": {
+   "t": "PIB, 29 April 2026",
+   "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2256637&reg=3&lang=1"
   },
   "checked": "2026-12-30"
  }

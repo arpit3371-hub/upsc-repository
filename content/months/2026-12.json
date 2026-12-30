@@ -4359,12 +4359,151 @@
     {
      "t": "ANI on the Bill",
      "u": "https://www.aninews.in/news/national/general-news/rajya-sabha-passes-geographical-indications-amendment-bill-to-simplify-registration-strengthen-protection-for-indian-products20261230020117/"
+    },
+    {
+     "t": "PRS on the Bill",
+     "u": "https://prsindia.org/billtrack/the-geographical-indications-of-goods-registration-and-protection-amendment-bill-2026"
     }
    ],
    "pre": [
     "The Act on geographical indications dates from 1999. Darjeeling tea was the first Indian product registered.",
-    "A geographical indication belongs to a group of producers and not to one firm."
-   ]
+    "A geographical indication belongs to a group of producers and not to one firm.",
+    "The Geographical Indications Registry is at Chennai.",
+    "Articles 22 to 24 of the TRIPS Agreement protect geographical indications, with stronger protection for wines and spirits."
+   ],
+   "background": "The Act of 1999 protects names of goods whose quality or fame comes from a place. So far only the registered association and enrolled authorised users could defend such a name. Few weavers and farmers ever enrolled. The Rajya Sabha passed the amending Bill on 29 December 2026, and the Lok Sabha has still to decide. It gives every genuine producer the right, makes registration permanent and allows foreign names to be recognised under agreements. This prepares a pact with the European Union.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Rights without a second form",
+       "t": "A weaver in the region may use and defend the name without enrolling as an authorised user."
+      },
+      {
+       "b": "No renewal",
+       "t": "Registration lasts until it is cancelled, so poor associations no longer lose a name by missing a date."
+      },
+      {
+       "b": "Stronger shield",
+       "t": "Words such as kind or style no longer excuse an imitation of any registered product."
+      },
+      {
+       "b": "Trade marks give way",
+       "t": "A later trade mark that would infringe a protected name has to be refused or cancelled."
+      },
+      {
+       "b": "Door to Europe",
+       "t": "Foreign names can be recognised under agreements, which the European Union expects in return."
+      },
+      {
+       "b": "One application abroad",
+       "t": "The Bill prepares international registration under the Geneva Act of the Lisbon Agreement."
+      },
+      {
+       "b": "Voluntary certificate",
+       "t": "A public body may certify that goods meet the registered description."
+      },
+      {
+       "b": "Income from heritage",
+       "t": "A trusted name lets crafts and farm goods earn more than anonymous copies."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Quality not assured",
+       "t": "Members of the Opposition said that the Bill contains no firm rule on quality control."
+      },
+      {
+       "b": "Producers may not hear",
+       "t": "Legal commentators warn that unregistered producers may not be told when a registration is changed."
+      },
+      {
+       "b": "Less time to object",
+       "t": "The period for opposing an application falls from three months to two."
+      },
+      {
+       "b": "Police without advice",
+       "t": "Officers may search and seize without first asking the Registrar for an opinion."
+      },
+      {
+       "b": "No money",
+       "t": "The Bill brings no fund for artisans who cannot pay for lawyers or marketing."
+      },
+      {
+       "b": "Quick passage",
+       "t": "It was introduced on 28 December and passed on the next day without a committee."
+      },
+      {
+       "b": "Foreign names bind India",
+       "t": "Recognition of European names may force Indian makers of cheese or wine to change their labels."
+      },
+      {
+       "b": "Traders may gain most",
+       "t": "Without strong producer groups the higher price can stay with exporters and shops."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Write the standard",
+       "t": "Each product needs a clear description of material, method and place that can be tested."
+      },
+      {
+       "b": "Tell the producers",
+       "t": "Notices on changes should go to panchayats, craft bodies and local newspapers."
+      },
+      {
+       "b": "Help with law",
+       "t": "State cells can bring cases against copies on behalf of small makers."
+      },
+      {
+       "b": "Mark the goods",
+       "t": "A code on the label can show the maker, the village and the test."
+      },
+      {
+       "b": "Strengthen groups",
+       "t": "Cooperatives and producer companies should set prices together."
+      },
+      {
+       "b": "Watch online shops",
+       "t": "Platforms should remove false claims within a fixed time."
+      },
+      {
+       "b": "Register abroad first",
+       "t": "Tea, rice and textiles with large exports deserve foreign protection before others."
+      },
+      {
+       "b": "Count the benefit",
+       "t": "A yearly survey should ask producers whether their income has really risen."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Kolhapuri chappals",
+      "t": "The sandals of Maharashtra and Karnataka received the tag in 2019. In 2025 a similar design appeared on an Italian catwalk, and the company later acknowledged the Indian inspiration."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "Champagne and Champanillo",
+      "t": "In 2021 the Court of Justice of the European Union held that the protection of the name Champagne also covers services. A Spanish chain of bars had called itself Champanillo, and a court in Barcelona found an infringement in 2022."
+     }
+    ]
+   },
+   "mq": {
+    "text": "A geographical indication is only as strong as the producers behind it. Discuss in the light of the amending Bill of 2026.",
+    "gs": "GS3",
+    "marks": 15
+   }
   },
   {
    "id": "payment-fraud-2026",

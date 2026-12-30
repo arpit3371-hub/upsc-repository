@@ -1,0 +1,385 @@
+{
+  "id": "anth-kinship",
+  "opt": "anthropology",
+  "topic": "an1l28",
+  "topics": [
+    "an1l28"
+  ],
+  "gs": "Paper I",
+  "subject": "Kinship",
+  "title": "Kinship: descent, descent groups, terminology and alliance",
+  "summary": "What kinship is and what it is not, how people trace their descent, which groups arise from it, why one word may stand for father and uncle, what Fortes meant by complementary filiation, and why Lévi-Strauss began not with the father but with the brother-in-law. With Indian examples throughout.",
+  "intro": "Kinship is considered the most difficult part of anthropology. Students fear it as others fear algebra. The reason is a curious one. Everyone has mastered at least one kinship system perfectly before starting school. A child of five in Lucknow knows whom to call chacha and whom mama, who may tease whom, and from whom money is to be expected at a festival. The science has only to explain what the child does. It has needed a hundred and fifty years so far, and the child would probably have been quicker.",
+  "concepts": [
+    {
+      "h": "Consanguinity and affinity",
+      "q": "What is kinship? Distinguish between consanguinity and affinity and show that kinship is more than biology.",
+      "paras": [
+        "**The two threads.** Kinship is woven from two threads. **Consanguinity** joins those who are regarded as being of one blood, parents and children, brothers and sisters, cousins. **Affinity** joins those who are related through marriage, husband and wife, father-in-law and son-in-law. **Lewis Henry Morgan** put both words into the title of his great work of **1871**, Systems of Consanguinity and Affinity of the Human Family. The first thread is given to a person at birth. The second one ties. It is said that one cannot choose one's relatives. One can, however, choose those of one's children, and in India this is taken very seriously.",
+        "**Regarded as.** The two small words are the most important in the definition. Blood relationship in the social sense is not a finding of the laboratory. It is what a society **recognises**. **William Rivers** therefore called kinship the social recognition of biological ties. Where descent goes only through the father, the mother's sister may count as a stranger in law, although she shares as many genes with the child as the father's brother. Biology draws a net without gaps. Culture takes a pair of scissors and calls what remains the family.",
+        "**Pater and genitor.** Anthropology distinguishes the **genitor**, who is believed to have begotten the child, from the **pater**, who is its father in law. Usually they are the same man. Among the **Nuer** a woman could marry in the name of a dead man, and his ghost became the father of the children. In adoption the pater replaces the genitor completely. The same applies to women, for whom one says **genetrix** and mater. Since egg donation and surrogacy there may even be three mothers. The Nuer would not have been surprised. They would have asked who had paid the cattle.",
+        "**Degrees.** Relatives are ordered by distance. **Primary** kin are father, mother, brothers, sisters, spouse and children. The primary kin of these are **secondary** kin, such as the mother's brother or the wife's sister. Their primary kin again are **tertiary** kin. With every step the number of possible kinds multiplies. Nobody can love so many people. For this purpose there are weddings, at which one can at least greet them.",
+        "**Lineal and collateral.** Among blood relatives a further distinction is necessary. **Lineal** kin stand in a direct line above or below, such as grandfather, father, son. **Collateral** kin descend from the same ancestor through a different line, such as uncles and cousins. Cousins are **parallel** if their parents are siblings of the same sex, and **cross** if they are of different sexes. For an English person this is a hair-splitting matter. For a Tamil it used to decide whether a girl was a sister or a possible bride.",
+        "**What Fox reduced it to.** **Robin Fox** said in **1967** that kinship is what a man does with the basic facts of life. There are four of them. Women have the children, men impregnate the women, men usually exercise control, and primary kin do not mate with one another. The third is no fact of life but one of power, and feminist scholars said so. Still, the list has the merit of brevity. All the systems of the world are answers to the same few questions. As at an examination, the variety of the answers astonishes the examiner.",
+        "**Kin by milk, oath and water.** Many ties are neither of blood nor of marriage. In Islamic law a woman who has nursed a child becomes its **milk** mother, and her children are forbidden to it as spouses. In Nepal and north India men bind themselves as **mit**, ritual friends, whose families then behave as relatives. In Latin America godparents become **compadres**. At Raksha Bandhan a thread makes a neighbour a brother. These relations were long called **fictive**. The word is unfortunate. A fictive uncle who pays the school fees is more real than a genuine one who does not reply.",
+        "**What it is good for.** In societies without a state kinship was nearly everything at once. It was law, insurance, party, business firm and register of births. It said with whom one worked, for whom one fought and whom one could not marry. **Radcliffe-Brown** saw in it a system of rights and duties, which made behaviour predictable. In modern societies offices have taken over many of these tasks. It returns, however, whenever the offices fail, in every war, in every epidemic and at every admission to a good school.",
+        "**Behaviour.** Certain relations have prescribed manners. In **avoidance** a woman veils her face before her husband's elder brother or a man does not speak to his mother-in-law. In the **joking relationship** a man may tease his wife's younger sister, and a woman her husband's younger brother. **Radcliffe-Brown** explained in **1940** that both are solutions to the same difficulty. Marriage brings together people who have interests both in common and opposed. One can prevent the quarrel by silence or by laughter. Most families try a mixture, and it is served with tea.",
+        "**The great doubt.** **David Schneider** asked in 1968 and more sharply in **1984** whether kinship exists at all. Anthropologists, he thought, had carried the European belief that **blood** is thicker than water into the whole world and had then found it everywhere. On the island of **Yap** what had been called father and child was a relation of land and work. Kinship had been a mirror. **Janet Carsten** replaced the term by **relatedness**. Among Malays on **Langkawi**, people become kin by living together and eating rice from the same hearth. Blood is there also made of rice.",
+        "**Assessment.** Kinship is neither pure nature nor pure invention. Every society must assign children, regulate desire and divide what the dead leave behind. **Marshall Sahlins** called kin in 2013 persons who belong to one another's existence and spoke of a **mutuality of being**. **It is a beautiful formula. One should add that they also know where the others have hidden the keys, and that precisely this is what distinguishes relatives from friends.**"
+      ],
+      "src": "Lewis Henry Morgan, 1871; William Rivers, Kinship and Social Organisation, 1914; Robin Fox, Kinship and Marriage, 1967; David Schneider, 1984; UGC e-textbook on kinship"
+    },
+    {
+      "h": "Principles and types of descent",
+      "q": "Discuss the principles and types of descent with suitable examples.",
+      "paras": [
+        "**What descent is.** **Descent** is the rule that connects a person with ancestors and thereby with a group. It must not be confused with relationship in general. Everybody has four grandparents and loves them, if things go well. But in a patrilineal society only one of them, the father's father, determines which group one belongs to, whose land one tills and at whose shrine one bows. Descent is thus a **selection**. It answers the question to whom the child belongs. That the child belongs to itself is a late idea, which appears first around the age of fourteen.",
+        "**Unilineal descent.** Here one line counts for membership and the other does not. In **patrilineal** or agnatic descent the child belongs to the father's group. This is the commonest form in the world. It was found in ancient Rome and China and among the Nuer, and it applies to most Hindus and most tribes of central India such as the Santals, Mundas and Gonds. A daughter belongs to her father's group too, but she cannot pass this on. She is like a branch which blossoms and whose fruit is counted on another tree.",
+        "**Matrilineal descent.** Here the child belongs to the mother's group. The **Ashanti** of Ghana, the Trobriand Islanders, the **Minangkabau** of Sumatra and the Hopi are examples. In India there are the **Khasis**, **Jaintias** and **Garos** of Meghalaya, formerly the Nayars of Kerala, and the Muslims of Lakshadweep, whom **Leela Dube** described in **1969**. There Islam, which prescribes shares for sons and daughters, and matrilineal tarwad property lived side by side. The islanders had two kinds of property and two kinds of law. Contradictions disturb chiefly the visitor.",
+        "**The matrilineal puzzle.** Matriliny is not patriliny in reverse. **Audrey Richards** showed in **1950** why. Descent goes through women, but authority is generally with men. Thus a man has authority in his sister's house and lives with his wife, whose children belong to another. He must be in two places at the same time. The Nayars solved this by letting the husband only visit. The Trobrianders send the son to his mother's brother. The Khasi husband moves in and practises patience. Each solution displeases one man in a different way.",
+        "**Double descent.** In some societies both lines are used, but for different purposes. **Daryll Forde** described the **Yakö** of Nigeria in **1950**. A Yakö belonged to the patrilineal clan of his father, called yepun, which held land and houses. At the same time he belonged to the matrilineal clan of his mother, called lejima, through which money, livestock and other movable goods were inherited. In India the **Todas** of the Nilgiris have patrilineal clans and in addition, as **Murray Emeneau** pointed out in 1937, matrilineal ones. One inherits the field from one side and the cow from the other. The two must afterwards be brought together.",
+        "**Bilateral descent.** Where both sides count equally one speaks of **bilateral** or cognatic reckoning. It is found among the English, the Inuit, the Iban and many hunters and gatherers. Its advantage is width. A person has relatives in all directions and may move to any of them if the game fails. Its disadvantage is that no clear groups result. My relatives are not my cousin's relatives, and hers are not mine. Only full brothers and sisters have the same ones. Strictly speaking one should therefore call it bilateral **kinship** rather than descent.",
+        "**Ambilineal descent.** Here the group descends from one ancestor, but the link may go through a man or a woman in each generation. The individual **chooses**, usually by residence, whether to belong to the father's or the mother's side. **Raymond Firth** and **Ward Goodenough** described this for **Polynesia** and the **Gilbert Islands**. The Maori hapu and the Samoan aiga are examples. Firth used the old word **ramage**, a branching. The system is elastic. On small islands, where one family has too many children and the next has too much land, elasticity is no luxury. It keeps people from rowing.",
+        "**Parallel descent.** For the sake of completeness a rare form should be mentioned, in which women belong to the line of the mother and men to that of the father. It has been reported of the **Apinayé** in Brazil, though later research has cast doubt on it. The case is instructive. It shows that anthropologists love a complete table, and that a gap in it almost always finds somebody who has seen the missing piece in the forest.",
+        "**Why one and not the other?** Attempts at explanation go back a long way. Patriliny is frequently connected with **cattle**, the plough and war, for whoever has herds to defend keeps the sons together. **Matriliny** is found more often with hoe cultivation without large animals, where women do the main work, or where the men are away for long periods, as soldiers, traders or sailors. **Kathleen Gough** and **David Schneider** collected the evidence in **1961**. These are tendencies and not laws. The Khasis keep cattle, and nobody has told them that they are an exception.",
+        "**Descent and rights.** Descent decides about name, land, office, worship and **exogamy**. In India the gotra still settles whether a marriage is permitted, for people who have not held a plough for three generations. Unless custom permits it, the Hindu Marriage Act forbids marriage between **sapindas**, counted up to the fifth generation on the father's side and the third on the mother's. The law thus recognises both sides, but not equally. In the arithmetic of the statute the father weighs two generations more.",
+        "**Assessment.** The types are ideal pictures. In real life patrilineal peoples pay close attention to the mother's brother, and bilateral ones prefer the name of the father. **A rule of descent is a way of making many relatives into few heirs. Nature gives every human being two parents, four grandparents and eight great-grandparents. Society takes a look at the size of the field and says that this is too many.**"
+      ],
+      "src": "UGC e-textbook on descent and alliance; Daryll Forde on the Yakö, 1950; Audrey Richards, 1950; Irawati Karve; Leela Dube, Matriliny and Islam, 1969"
+    },
+    {
+      "h": "Forms of descent groups",
+      "q": "Explain lineage, clan, phratry, moiety and kindred with examples from Indian tribes.",
+      "paras": [
+        "**From rule to group.** A rule of descent is a thought. A descent group is people, who own something, celebrate something or defend something. The groups differ in size, in the depth of their memory and in what they do in common. One may picture them as boxes placed inside one another, lineages in clans, clans in phratries, phratries in moieties. Not every society possesses all the boxes. Some have only one and are quite content. The kindred does not fit into this set at all, and for this reason it will be discussed last.",
+        "**Lineage.** A **lineage** consists of persons who can name the common ancestor and every link that leads to him or her. It generally has a depth of three to ten generations. It is often a **corporate** group. It holds land, answers for the misdeeds of its members and continues to exist when individuals die. In north Indian villages the **khandan** or kul comes close to it. Its archive is the memory of old men, and in some places that of the genealogist. He comes every few years, recites the ancestors, and discovers fresh glory each time his fee has risen.",
+        "**Clan.** Members of a **clan** believe that they have a common ancestor, but they can no longer prove the connection. The ancestor is often mythical, an animal, a plant or a rock. The clan is almost always **exogamous**. It is large, often scattered, and it rarely owns land in common. The Hindu **gotra**, the **kili** of the Mundas, the **paris** of the Santals and the **kur** of the Khasis are clans in this sense. Two strangers in a railway carriage who discover that they are of the same gotra are brother and sister at once. For some young people this is the worst news of the journey.",
+        "**Totem.** Many clans bear the name of a species which they do not kill or eat. Among the Santals **Hansda** is connected with the wild goose, **Murmu** with the nilgai and **Marandi** with a grass. **Emile Durkheim** saw in this the origin of religion. **Claude Lévi-Strauss** explained it in 1962 more soberly. The species serve to think with. As goose differs from nilgai, so one clan differs from the other. Nature provides the alphabet, and society writes its list of marriageable persons with it.",
+        "**Phratry.** Several clans that feel closer to one another form a **phratry**. The word means brotherhood in Greek. It is usually connected with common rituals and sometimes with exogamy. Among the **Gonds** of the Deccan the clans are divided into four groups according to the number of gods they honour, **seven, six, five or four**. Whoever has the same number of gods may not intermarry. It is a practical arrangement. The religious question at a match can be settled by counting.",
+        "**Moiety.** When a society is divided into exactly **two** halves one speaks of **moieties**, from the French word for half. **Morgan** reported that the Seneca **Iroquois** had eight clans in two such groups, with the Bear, Wolf, Beaver and Turtle in one and the Deer, Snipe, Heron and Hawk in the other. He himself called them phratries. They sat facing each other at ceremonies and buried each other's dead. In most cases moieties are exogamous. The **Todas** are an exception. Their two divisions, **Tartharol** and **Teivaliol**, married only within themselves. Two halves suffice for exchange, for games and for mutual contempt.",
+        "**Segments.** Some lineages divide like the branches of a tree. **Evans-Pritchard** showed this in **1940** for the **Nuer**. A clan is divided into maximal, major, minor and minimal lineages. Which of these acts depends on the opponent. Brothers quarrel, but against cousins they stand together, and cousins stand together against strangers. This **segmentary** system maintained order among some two hundred thousand people without a government. It recalls the Indian joint family, whose unity also reaches its peak when a neighbour builds a wall six inches too far to the left.",
+        "**The kindred.** The **kindred** is something else. It is not descended from an ancestor. It is centred on a living person, **ego**. All relatives on both sides up to a certain degree belong to it. It is therefore different for everybody except full siblings, and it dissolves with the death of the person at its centre. **Derek Freeman** described it in 1961 for the **Iban** of Borneo. It cannot own land, but it can come. It appears at weddings, sickness and the harvest. It is less a house than a crowd which knows the address.",
+        "**Comparison.** Lineage and clan ask from whom one descends. The kindred asks who is related to me. The first are **ancestor-focused**, permanent and have borders, the second is **ego-focused**, temporary and overlapping. In India the two exist side by side. The gotra determines whom one may not marry, while the **rishtedari** on all sides determines who must be invited. The caterers of the country live from the latter.",
+        "**What has become of them?** With the state, the police and the land register the lineages lost much of their work. Feuds are forbidden, and fields are registered in the names of individuals. Nevertheless they live on. In Haryana **khap** councils claim the authority of clan and village over marriages. In **2018** the Supreme Court declared in the **Shakti Vahini** case that nobody may interfere if two adults marry each other. In elections clans are counted like shares. A form of organisation older than writing has adapted to the opinion poll without difficulty.",
+        "**Assessment.** Descent groups were the answer to the question how people could act together without an office. They were criticised as well. **Adam Kuper** wrote in 1982 that the lineage model corresponds nowhere to what people really do. **He may be right. But the same could be said of constitutions, and here, too, one is glad in an emergency to have been told once in which group one is standing.**"
+      ],
+      "src": "Edward Evans-Pritchard, The Nuer, 1940; Lewis Henry Morgan, Ancient Society, 1877; William Rivers, The Todas, 1906; Robert Russell on the Gonds, 1916; Derek Freeman, 1961"
+    },
+    {
+      "h": "Kinship terminology",
+      "q": "Distinguish between descriptive and classificatory kinship terminology. Why has the distinction been criticised?",
+      "paras": [
+        "**Words for people.** Every language has a limited number of kinship words and an unlimited number of relatives. So it must bundle them. How it does this differs astonishingly. One distinguishes terms of **reference**, with which one speaks about somebody, and terms of **address**, with which one speaks to somebody. In Hindi one's father is pita in documents and papa at breakfast. A term can say much with few letters. **Bhabhi** states sex, marriage, the age of the brother and the degree of familiarity permitted. An English sister-in-law must introduce herself first.",
+        "**Morgan's discovery.** **Morgan** was a lawyer in the State of New York. Among the **Iroquois** he found that a child called not only its father but also the father's brother father, and the mother's sister mother. He first took this for a peculiarity. Then he learned of the same usage among the Ojibwa and, through a missionary, among the **Tamils**. He sent questionnaires all over the world and in **1871** published the results. The study of kinship thus began with a lawyer who was surprised by an uncle.",
+        "**Descriptive and classificatory.** He distinguished two kinds. A **descriptive** term is used for a single kind of relative or combines basic words, so that every person is described exactly, like father's brother's son. A **classificatory** term covers several kinds of relatives, and above all it puts **lineal** kin together with **collateral** kin, such as father and father's brother. Morgan ascribed the first to the Aryan, Semitic and Uralian peoples and the second to the rest. From this he constructed an evolution. If a child calls several men father, he thought, there must once have been group marriage.",
+        "**The criticism.** The conclusion was false. Whoever calls a man father does not believe that he was begotten by him. The child knows very well which of its fathers scolds it at night. The dichotomy is also crooked. English is regarded as descriptive, but **uncle**, **aunt** and **cousin** each cover several kinds. Cousin does not even reveal the sex. **Alfred Kroeber** said in **1909** that every language does both, since otherwise it would need hundreds of words. The terms reflect language and psychology and not directly social institutions.",
+        "**Kroeber's eight principles.** Instead of two types he named eight distinctions that a language may make or omit. They are **generation**, lineal or collateral, age within a generation, **sex of the relative**, sex of the speaker, sex of the person through whom one is related, blood or **marriage**, and whether this connecting person is alive. Hindi makes much use of the third and sixth. Father's elder brother is **tau**, father's younger brother **chacha** and mother's brother **mama**. For an Englishman all three are uncle. He is spared vocabulary and misses all the news.",
+        "**Rivers replies.** **William Rivers** defended the social meaning in **1914**. Where a man must marry the daughter of his mother's brother, mother's brother and father-in-law are the same person, and it is sensible to have only one word. In Tamil **mama** is indeed used for both. Kinship terms are thus traces of marriage rules, sometimes also of those that have disappeared. **Radcliffe-Brown** took a middle path. Terms go with rights and duties that exist today. Whoever is called by the same word is to be treated in a similar manner.",
+        "**Murdock's six types.** **George Peter Murdock** arranged the systems in **1949** according to the words for sisters and cousins. In the **Hawaiian** system all of one generation are brothers and sisters. In the **Eskimo** system siblings are separated from cousins, and all cousins are alike, as in English. In the **Sudanese** system each has a word of its own. In the **Iroquois** system parallel cousins are siblings, and cross cousins are not. The **Crow** and **Omaha** systems ignore generations on one side. The names come from examples. Hawaiians are not required for a Hawaiian system.",
+        "**Crow and Omaha.** The two last cause headaches and are logical. In the matrilineal **Crow** system the father's sister and her daughter have the same term, since both are women of the father's lineage. In the patrilineal **Omaha** system the mother's brother and his son are both called uncle, for they are men of the mother's lineage. An uncle may then be in his cradle. Among the **Sumi Nagas** mother's brother and mother's brother's son share a word. Seen from the lineage, the difference of generations matters as little as the number of a coach in a train.",
+        "**Indian systems.** In the north the words for the parents' generation are of the Sudanese kind, very exact, whereas in one's own generation all cousins are **bhai** and **behan**, in the Hawaiian manner. This fits the rule that cousins do not marry. The **Dravidian** system, investigated by **Louis Dumont** and **Thomas Trautmann**, divides the world into kin and **affines**. Parallel cousins are siblings, and cross cousins are potential spouses. The words for affines are inherited like property. The terminology does not record the marriage. It has been expecting it for a long time.",
+        "**What it is used for.** Terminology shows what a society pays attention to. Where inheritance depends on it, words multiply. Where it no longer matters, they decline. In Indian cities **uncle** and **aunty** are displacing a dozen terms and are extended to neighbours, shopkeepers and strangers above forty. Linguists regret this. An anthropologist recognises a new classificatory system, whose only principles are generation and sex. It also has its rules of conduct. One does not call a woman of thirty aunty twice.",
+        "**Assessment.** The contrast between descriptive and classificatory survived because it is easy to remember, not because it is exact. Today it is used for single terms and no longer for entire peoples. **Kinship terms are a map. Like every map it leaves out nearly everything, so that one can find the way. Only he goes astray who believes that the village is red because it is marked in red.**"
+      ],
+      "src": "Lewis Henry Morgan, 1871; Alfred Kroeber, Classificatory Systems of Relationship, 1909; William Rivers, 1914; George Peter Murdock, 1949; UGC e-textbook on kinship terms"
+    },
+    {
+      "h": "Descent, filiation and complementary filiation",
+      "q": "Distinguish between descent and filiation. What did Fortes mean by complementary filiation, and what was Leach's objection?",
+      "paras": [
+        "**A necessary distinction.** In everyday life descent and being the child of one's parents seem to be one. **Meyer Fortes** separated them in **1953**. He had worked among the **Tallensi** in the north of present-day Ghana, among whom the patrilineal lineages are strong. He asked a simple question. If only the father's line counts, why do people talk so much about the mother's brother? An answer needs two words. One is for the relation to the ancestors, the other for the relation to the parents.",
+        "**Filiation.** **Filiation** is the relation which arises from being the legitimate child of one's parents. It concerns only two generations. It is always **bilateral**, for every person is the child of a father and of a mother. In all societies children have claims on both, to food, care and affection. Filiation belongs above all to the **domestic** sphere, the house, the hearth and the evening. One does not have to prove it. One is called to dinner.",
+        "**Descent.** **Descent**, on the other hand, connects a person with an **ancestor** at a distance of at least two generations, and through him or her with a group. In unilineal societies it is one-sided. It belongs to the **politico-jural** sphere, as Fortes called it, to law, land, office, feud and sacrifice. A child is thus related by filiation to two persons and by descent to one lineage. The matter resembles a passport. One has two parents, but at the border only one nationality is asked for, and the feelings are not stamped.",
+        "**Complementary filiation.** Now the main point. In a patrilineal society descent uses the filiation with the father. The filiation with the **mother** remains over. It does not make one a member of her lineage, but it is not without significance. Fortes called it **complementary**, since it completes what descent leaves out. In a matrilineal society it is the reverse, and the tie to the father is the complementary one. Through it the individual gets a second circle of kin, in which he has no rights by law and therefore frequently more warmth.",
+        "**How it works among the Tallensi.** A Tallensi is subject to his father and to the elders of his lineage. His mother's brother has no power over him. For this very reason he may go to him when he has quarrelled at home, may ask for a goat and may make sacrifices to the maternal ancestors. The children of one man by **different mothers** are also distinguished in this manner. Each mother brings a different set of kin. When the lineage later divides, it often divides along the lines of the mothers. The united brotherhood contains the cracks from the beginning. They have the names of women.",
+        "**The matrilineal case.** Among the **Ashanti** a person belongs to the lineage, the abusua, of the mother. Land and office come from there. From the father one receives, however, the spirit, and with it character and certain food taboos. A father has no authority over his children by descent, but he names them and is expected to bring them up and to help the sons to a wife. Fortes regarded this as a clear example. The one side gives the child a position. The other gives it a personality. Which of the two is more useful in life has been debated by the Ashanti as well.",
+        "**In India.** The idea is easily recognised. In the north the child belongs to the father's gotra. Yet the **mama** plays a role at its first solid food, at the thread ceremony and at the wedding, where he brings the **bhat** or mayra. The mother's natal home, the **nanihal**, is the place of the summer holidays and of mangoes without supervision. In law nothing was due from there. In the matrilineal Khasi family, in turn, the father's kin, the **kha**, are honoured with affection, and they have ritual tasks at birth and death. Everywhere the side without power gives the sweets.",
+        "**Leach's objection.** **Edmund Leach** raised a protest at the end of the 1950s. What Fortes calls filiation, he said, is partly **affinity**. The mother's brother is important not only because he is the mother's brother but because he is the father's **brother-in-law**. Two groups are bound together by marriage, and gifts and duties flow between them through the generations. Fortes translated this relation between groups into a feeling between individuals. He hid the marriage behind the mother. In some societies, such as the **Kachins**, one cannot see the uncle without the alliance.",
+        "**Fortes answers.** Fortes replied in **1959**. Affinity belongs to the couple and, for their children, turns into kinship. The mother's brother is an affine for the father and a kinsman for the son. Both views are possible, since they look at different persons. The discussion was conducted with some vehemence. It has a national background as well. The British students of Africa saw lineages, and Leach had been in Burma, where he saw marriages. A person's theory frequently consists of the first village in which he fell ill.",
+        "**Later criticism.** Critics argued in the journal Man in **1983** that part of what Fortes described among the Tallensi was not filiation at all but descent through women, by which the children of daughters keep a claim on the ancestors of the lineage. **John Barnes** had warned in **1962** against applying African models in the highlands of **New Guinea**. There men lived with the lineage of the mother or the wife's brother if it suited them. Recruitment came by cumulative filiation, step by step from father to son, without any ideology of ancestors. The genealogy was afterwards adjusted to the neighbourhood.",
+        "**Assessment.** The distinction remains useful. It explains why one-sided systems are bearable. **Law needs a line, and the child needs two parents. Descent says where one will be buried. Complementary filiation says where one could run to as a child. A society which forgot the second would have order and no nephews.**"
+      ],
+      "src": "Meyer Fortes, The Structure of Unilineal Descent Groups, 1953, and Descent, Filiation and Affinity, 1959; Edmund Leach, Rethinking Anthropology, 1961; John Barnes, 1962"
+    },
+    {
+      "h": "Descent and alliance",
+      "q": "Compare descent theory and alliance theory. Which of them is better suited to understanding kinship in India?",
+      "paras": [
+        "**Two schools.** About the middle of the twentieth century there were two answers to the question of what holds a society together. **Descent theory**, connected with Radcliffe-Brown, Evans-Pritchard and Fortes, said that groups of common ancestry do. **Alliance theory**, founded by **Claude Lévi-Strauss**, said that marriages between groups do. For the first marriage is a means of getting children for the lineage. For the second the lineage is a means of having somebody to marry. The first was mostly written in English, the second in French. This may be a coincidence.",
+        "**The argument of 1949.** In The Elementary Structures of Kinship **Lévi-Strauss** started from the **incest** prohibition. It is universal, he said, and it is less a prohibition than a command. Whoever has to renounce his sister must give her to another and may expect another's sister. Thus **exchange** begins, and with it society. He built on **Marcel Mauss**, who had shown that a gift demands a return. The smallest unit is accordingly not father, mother and child. It includes the wife's **brother**, who gave her. The brother-in-law stands at the cradle of civilisation, and he has remained there.",
+        "**Elementary and complex.** In **elementary** structures there is a **positive** rule. It says into which class one should marry, generally that of a cross cousin. In **complex** structures there is only a **negative** rule, which forbids certain kin and leaves the rest to money, love or an application. South India approaches the first type and north India the second. Between them Lévi-Strauss later put the Crow and Omaha systems, which prohibit so many lineages that hardly any choice remains. Something similar is experienced by educated daughters of small castes.",
+        "**Restricted exchange.** If two groups give each other wives directly one speaks of **restricted** exchange. The model is sister exchange. The **Kariera** of Western Australia, with four sections, are the classic example. Ego marries a woman who is both his mother's brother's and his father's sister's daughter. The account is balanced at once. This creates firm bonds, but only between pairs. It resembles two shopkeepers who buy only from one another. They will never go bankrupt, and they will never hear anything new.",
+        "**Generalised exchange.** Here one group gives to a second, the second to a third and the third again to the first. The rule is marriage with the **mother's brother's daughter**. Wives go in one direction and goods in the other. Nobody receives from the one to whom he gives. It requires trust, a credit in women. Many groups can be integrated. **Leach** described it among the **Kachins** of Burma in **1954**. The wife-givers, **mayu**, stand above the wife-takers, **dama**. A circle of equals thus generates ranks. In north India it is the other way round, and the takers of the bride are superior.",
+        "**Dumont and South India.** **Louis Dumont** applied the idea to the **Pramalai Kallar** and others in Tamil Nadu. Affinity is there not an event which ends with the wedding but a relation that is **inherited**. A man's mother's brother and his son are affines, as his father's were. Gifts express this for generations. In **1983** he gave his essays the title **Affinity as a Value**. The brother-in-law is not a relative by accident. In the south he is an institution, and Tamil cinema has devoted a considerable part of its work to him.",
+        "**Karve's zones.** **Irawati Karve** compared India as a whole in **1953**. She distinguished four zones, the **northern**, **central**, **southern** and **eastern**. In the north marriage goes outward. It avoids kin, villages and gotras, and it turns strangers into relatives. In the south it goes inward and confirms existing ties. A northern bride enters a house of unknown people with a covered face. A southern bride may have known her mother-in-law as her father's sister from childhood. This has advantages. The mother-in-law knows her, too.",
+        "**Criticism of descent theory.** It took jural rules for reality, neglected women as well as marriage, and exported African models to places where they did not fit. **Adam Kuper** thought in **1982** that it should be given up. It explains the Nuer well, though even there many people lived with maternal kin. It is weak where there are no lineages, that is, among a considerable part of mankind.",
+        "**Criticism of alliance theory.** Lévi-Strauss made **women** into signs exchanged by men. **Gayle Rubin** took him at his word in **1975** and asked who had arranged it so. The model fits badly the marriage with the **father's brother's daughter**, preferred among many Arabs and Muslims of South Asia, by which nothing is exchanged and the family keeps everything. In practice even the Kallar marry the prescribed cousin only in a part of the cases. **Pierre Bourdieu** showed in Algeria that the official rule often merely crowns what interest had already decided.",
+        "**Bringing them together.** Today the two theories are regarded as two views of one house. Descent looks at how a group persists through **time**, alliance at how groups are connected in **space**. In India one needs both. Gotra, land and shraddha follow descent, and wedding gifts, visits and politics follow alliance. **Rodney Needham** declared in 1971 that kinship does not exist as a separate thing. What exists are rights, words and choices. It was the boldest sentence of the debate, and it was dedicated, like most books, to somebody's wife or parents.",
+        "**Assessment.** Descent theory explains better who inherits, and alliance theory who sits beside whom at the feast. **A society needs ancestors, so that it knows where it comes from, and brothers-in-law, so that it does not remain among itself. The former are honoured once a year. The latter come more often.**"
+      ],
+      "src": "Claude Lévi-Strauss, The Elementary Structures of Kinship, 1949; Edmund Leach, 1954; Louis Dumont, Affinity as a Value, 1983; Irawati Karve, Kinship Organization in India, 1953; Thomas Trautmann, Dravidian Kinship, 1981"
+    }
+  ],
+  "sections": [
+    {
+      "h": "Types of descent",
+      "paras": [],
+      "table": {
+        "head": [
+          "Type",
+          "Rule",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Patrilineal",
+            "Membership through the father",
+            "Nuer, Santal, most Hindus"
+          ],
+          [
+            "Matrilineal",
+            "Membership through the mother",
+            "Ashanti, Khasi, Garo"
+          ],
+          [
+            "Double",
+            "Both lines, for different purposes",
+            "Yakö of Nigeria, Toda"
+          ],
+          [
+            "Bilateral",
+            "Both sides alike, no clear groups",
+            "English, Inuit, Iban"
+          ],
+          [
+            "Ambilineal",
+            "Father's or mother's side, by choice",
+            "Samoa, Maori, Gilbert Islands"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Forms of kin groups",
+      "paras": [],
+      "table": {
+        "head": [
+          "Group",
+          "Basis",
+          "Indian example"
+        ],
+        "rows": [
+          [
+            "Lineage",
+            "Ancestor and all links known",
+            "Khandan of a village"
+          ],
+          [
+            "Clan",
+            "Common ancestor assumed, usually exogamous",
+            "Gotra, Munda kili, Santal paris"
+          ],
+          [
+            "Phratry",
+            "Several related clans",
+            "Gond groups of seven, six, five and four gods"
+          ],
+          [
+            "Moiety",
+            "Division into two halves",
+            "Toda Tartharol and Teivaliol"
+          ],
+          [
+            "Kindred",
+            "Relatives of one person on both sides",
+            "Rishtedari invited to a wedding"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Descent theory and alliance theory",
+      "paras": [],
+      "table": {
+        "head": [
+          "Point",
+          "Descent theory",
+          "Alliance theory"
+        ],
+        "rows": [
+          [
+            "Leading names",
+            "Radcliffe-Brown, Evans-Pritchard, Fortes",
+            "Lévi-Strauss, Dumont, Leach in part"
+          ],
+          [
+            "Basic tie",
+            "Parent and child, ancestor",
+            "Marriage, brother-in-law"
+          ],
+          [
+            "Main region",
+            "Africa",
+            "Australia, South and Southeast Asia"
+          ],
+          [
+            "Strength",
+            "Property, office, continuity",
+            "Relations between groups"
+          ],
+          [
+            "Weakness",
+            "Neglects marriage",
+            "Treats women as objects of exchange"
+          ]
+        ]
+      }
+    }
+  ],
+  "traps": [
+    "Descent connects with an ancestor and a group, filiation with one's two parents.",
+    "A clan assumes the common ancestor. A lineage can name every link.",
+    "The kindred is centred on a living person and is not a descent group.",
+    "Double descent and bilateral descent are different. In the first, two separate lines have separate tasks.",
+    "Matrilineal descent does not mean that women rule.",
+    "Calling several men father does not prove that there was once group marriage.",
+    "Toda moieties are endogamous, contrary to the usual rule."
+  ],
+  "q": {
+    "text": "\"Descent and alliance are two ways of looking at the same reality.\" Discuss with Indian examples.",
+    "marks": 20,
+    "frame": [
+      "Introduction: the two questions, continuity and connection.",
+      "Descent theory: Nuer, Tallensi, corporate lineages.",
+      "Alliance theory: incest prohibition, exchange, elementary structures.",
+      "Fortes and Leach on complementary filiation and affinity.",
+      "India: gotra and land in the north, inherited affinity in the south, Karve's zones.",
+      "Criticism: Kuper, Rubin, Bourdieu, Schneider.",
+      "Conclusion: complementary perspectives."
+    ]
+  },
+  "sources": [
+    {
+      "t": "UGC e-textbook: Descent, alliance and kinship terms",
+      "u": "https://ebooks.inflibnet.ac.in/antp02/chapter/kinship-descent-and-alliance-kinshipterms/"
+    },
+    {
+      "t": "UGC e-textbook: Kinship, definition and approaches",
+      "u": "https://ebooks.inflibnet.ac.in/antp02/chapter/kinship-definition-and-approaches/"
+    },
+    {
+      "t": "UGC e-textbook: Kinship studies in India",
+      "u": "https://ebooks.inflibnet.ac.in/antp02/chapter/kinship-studies-in-india/"
+    },
+    {
+      "t": "William Rivers: Kinship and Social Organisation, 1914",
+      "u": "https://www.gutenberg.org/ebooks/44728"
+    },
+    {
+      "t": "William Rivers: The Todas, 1906",
+      "u": "https://www.gutenberg.org/ebooks/71828"
+    },
+    {
+      "t": "Robert Russell: Tribes and Castes of the Central Provinces, volume 3, 1916",
+      "u": "https://www.gutenberg.org/files/41424/41424-h/41424-h.htm"
+    },
+    {
+      "t": "Lewis Henry Morgan: Ancient Society, 1877",
+      "u": "https://www.gutenberg.org/ebooks/45950"
+    },
+    {
+      "t": "Radcliffe-Brown and Forde: African Systems of Kinship and Marriage, 1950",
+      "u": "https://ia802607.us.archive.org/4/items/africansystemsof00radc/africansystemsof00radc.pdf"
+    },
+    {
+      "t": "Edmund Leach: Complementary filiation and bilateral kinship",
+      "u": "https://www.cambridge.org/core/books/abs/character-of-kinship/complementary-filiation-and-bilateral-kinship/183C8EEC255389B378CD65EEF52E6182"
+    },
+    {
+      "t": "David Schneider: A Critique of the Study of Kinship",
+      "u": "https://press.umich.edu/Books/A/A-Critique-of-the-Study-of-Kinship"
+    },
+    {
+      "t": "Janet Carsten: Cultures of Relatedness, introduction",
+      "u": "https://assets.cambridge.org/97805216/51936/sample/9780521651936wsc00.pdf"
+    }
+  ],
+  "updated": "2026-12-30",
+  "qa": [
+    {
+      "q": "Compare the descent and alliance approaches to kinship with reference to India.",
+      "marks": 20,
+      "words": 400,
+      "paras": [
+        "The two approaches answer different questions. **Descent theory** asks how a group lasts beyond the lives of its members. **Alliance theory** asks how groups enter into relations with each other.",
+        "Descent theory arose chiefly in Africa. **Evans-Pritchard** showed in 1940 that the lineages of the Nuer keep order without a State. **Fortes** described lineages as corporations with land, law and ancestors. Marriage appears there mainly as a means of recruiting children. The ties to the mother's side he called **complementary filiation**.",
+        "**Lévi-Strauss** reversed the view in 1949. The incest prohibition compels men to give away sisters and to receive the sisters of others. Society arises from **exchange**. In elementary structures a rule prescribes the class of the spouse, and in complex ones it only prohibits certain kin. **Leach** showed among the Kachins that such an exchange also produces rank.",
+        "In India both are needed. In the **north** the gotra, village exogamy, patrilineal land and rites for ancestors correspond to descent. But the regular gifts to the daughter's in-laws and the superiority of the wife-takers can be explained only by alliance. In the **south** Dravidian terminology divides kin from affines, and cross cousin marriage repeats old bonds. **Dumont** spoke of affinity as a value. **Karve** put the contrast in simple terms. The north extends the circle of kin, and the south confirms it. Among the matrilineal **Khasis** the clan holds the house, while the father's kin have ritual duties.",
+        "Both have weaknesses. Descent theory took rules for practice, as **Kuper** objected. Alliance theory made women into objects of exchange, as **Gayle Rubin** remarked, and it has difficulties with marriage to the father's brother's daughter among Muslims. **Schneider** doubted whether kinship as such can be compared at all.",
+        "**The gotra tells an Indian whom he comes from. The wedding album tells him whom he can telephone. A theory that opens only one of the two books has read half of the family.**"
+      ],
+      "plus": [
+        {
+          "b": "Concept",
+          "t": "Mayu and dama: wife-givers and wife-takers among the Kachins."
+        },
+        {
+          "b": "Scholar",
+          "t": "Trautmann, 1981: Dravidian kinship and its history."
+        },
+        {
+          "b": "Data",
+          "t": "Hindu Marriage Act: sapinda relationship to the fifth generation on the father's side, the third on the mother's."
+        },
+        {
+          "b": "Case",
+          "t": "Shakti Vahini, 2018: clan councils may not obstruct the marriage of adults."
+        }
+      ]
+    },
+    {
+      "q": "Explain descent, filiation and complementary filiation. Critically examine the debate between Fortes and Leach.",
+      "marks": 15,
+      "words": 250,
+      "paras": [
+        "**Meyer Fortes** introduced the distinction in 1953 to explain a contradiction. In strictly patrilineal societies people maintain close relations with the mother's kin.",
+        "**Filiation** is the relation to one's own parents. It is always bilateral and belongs to the domestic sphere. **Descent** connects a person with an ancestor and makes him or her a member of a group with rights to land and office. It may be one-sided. **Complementary filiation** is the tie to that parent through whom descent is not traced. Among the Tallensi it is the tie to the mother and her brother, and among the matrilineal Ashanti the tie to the father. It gives support without authority and explains why lineages often divide between the sons of different mothers. In north India the role of the **mama** at weddings is a familiar example.",
+        "**Edmund Leach** objected that the concept conceals **affinity**. The mother's brother is important since two groups have been bound by marriage. **Fortes** answered in 1959 that what is an affine for the father is a kinsman for the son. Later critics added that some cases are really descent through women.",
+        "The dispute reflects field experience. In Africa lineages stood in the foreground, and in Burma marriages did. The concept fits best where lineages are strong and marriages are scattered. It is less useful where alliances are repeated.",
+        "**The uncle comes to the wedding with a bag full of gifts. Whether he does so out of love for his sister or because of a treaty between two houses can be discussed at length. He himself is looking for a chair.**"
+      ],
+      "plus": [
+        {
+          "b": "Term",
+          "t": "Bhat or mayra: gifts of the mother's brother at a wedding."
+        },
+        {
+          "b": "Comparison",
+          "t": "Iban of Borneo: the child belongs to the household of the father or of the mother, by residence."
+        }
+      ]
+    },
+    {
+      "q": "Distinguish between classificatory and descriptive kinship terminology.",
+      "marks": 10,
+      "words": 150,
+      "paras": [
+        "**Morgan** proposed the distinction in 1871. A **descriptive** term denotes one kind of relative. A **classificatory** term combines several kinds, in particular lineal and collateral kin. Among the Iroquois father and father's brother have the same word.",
+        "Hindi offers both. **Tau**, **chacha** and **mama** separate exactly what English unites in uncle. On the other hand, **bhai** may be a brother or any male cousin.",
+        "Morgan concluded from classificatory terms that there had once been group marriage. This has been rejected. **Kroeber** showed in 1909 that all languages classify and named eight principles, among them generation, sex, age and affinity. **Rivers** insisted, however, that some terms reflect marriage rules, such as the Tamil word mama for mother's brother and father-in-law. **Murdock** replaced the pair in 1949 by six types.",
+        "Today the terms are applied to individual words and not to whole languages.",
+        "**No language is purely descriptive. It would need so many words for its relatives that nobody would have time to visit them.**"
+      ],
+      "plus": [
+        {
+          "b": "Term",
+          "t": "Dravidian terminology: parallel cousins as siblings, cross cousins as possible spouses."
+        },
+        {
+          "b": "Example",
+          "t": "Sumi Naga: one word for mother's brother and his son, an Omaha feature."
+        }
+      ]
+    }
+  ]
+}

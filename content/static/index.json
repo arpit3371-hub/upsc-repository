@@ -4083,5 +4083,26 @@
    "Feminist movements and the family"
   ],
   "qa": 3
+ },
+ {
+  "id": "anth-kinship",
+  "opt": "anthropology",
+  "topic": "an1l28",
+  "topics": [
+   "an1l28"
+  ],
+  "gs": "Paper I",
+  "subject": "Kinship",
+  "title": "Kinship: descent, descent groups, terminology and alliance",
+  "summary": "What kinship is and what it is not, how people trace their descent, which groups arise from it, why one word may stand for father and uncle, what Fortes meant by complementary filiation, and why Lévi-Strauss began not with the father but with the brother-in-law. With Indian examples throughout.",
+  "concepts": [
+   "Consanguinity and affinity",
+   "Principles and types of descent",
+   "Forms of descent groups",
+   "Kinship terminology",
+   "Descent, filiation and complementary filiation",
+   "Descent and alliance"
+  ],
+  "qa": 3
  }
 ]

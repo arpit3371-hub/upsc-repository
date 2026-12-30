@@ -1,6 +1,6 @@
 {
  "title": "Mimansa: Where Inquiry Meets UPSC",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "exam": [
   {
    "label": "Prelims 2027",
@@ -21,6 +21,11 @@
   "2026-12-23"
  ],
  "log": [
+  {
+   "date": "2026-12-30",
+   "text": "Anthropology Paper I, topic 2.5: kinship in six chapters, from blood and marriage ties to descent, descent groups, terminology, complementary filiation and alliance.",
+   "ref": "s-anth-kinship"
+  },
   {
    "date": "2026-12-29",
    "text": "Anthropology Paper I, topic 2.4: the family in six chapters, from definition and household to functions, types, and the impact of the city, the factory and the feminist movements.",
@@ -165,11 +170,6 @@
    "date": "2026-12-27",
    "text": "Public Administration, Paper II, Unit 6 begins: Union and States, Finance Commission, Governor and Chief Minister in 4 chapters, with 3 model answers.",
    "ref": "s-pa-state-government-relations"
-  },
-  {
-   "date": "2026-12-27",
-   "text": "Four new value additions: the asbestos judgment, National Population Policy, Naoroji on the drain, and the Bandyopadhyay Commission on land.",
-   "ref": "b-cerc-asbestos"
   }
  ],
  "months": [

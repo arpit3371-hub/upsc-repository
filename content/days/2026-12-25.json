@@ -2583,63 +2583,99 @@
  ],
  "quiz": [
   {
-   "q": "Under the UN Charter, the Secretary-General is appointed by",
+   "q": "Which of the following statements about the principal organs of the United Nations is/are correct?",
+   "ask": "Select the answer using the code given below:",
+   "statements": [
+    "The Secretary-General is appointed by the General Assembly on the recommendation of the Security Council.",
+    "The Trusteeship Council suspended its work in 1994.",
+    "The members of the Economic and Social Council are chosen by the Security Council."
+   ],
    "options": [
-    "the Security Council alone",
-    "the General Assembly on the recommendation of the Security Council",
-    "the five permanent members by consensus",
-    "the International Court of Justice"
+    "1 only",
+    "1 and 2",
+    "2 and 3",
+    "3 only"
    ],
    "answer": 1,
-   "why": "Article 97 gives the appointment to the General Assembly on the Council's recommendation. A veto by a permanent member can therefore block a name before it reaches the Assembly.",
+   "why": "Statements 1 and 2 are correct. Article 97 governs the appointment of the Secretary-General. The Trusteeship Council stopped after Palau became independent in 1994. The 54 members of the Economic and Social Council are elected by the General Assembly.",
    "ref": "b-u-thant-1961"
   },
   {
-   "q": "A country's 'model' bilateral investment treaty is best described as",
+   "q": "Consider the following statements about bilateral investment treaties:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "statements": [
+    "A model treaty is a starting text for talks with other countries.",
+    "A new model automatically changes the treaties already signed.",
+    "Such a treaty protects the investors of one State in the territory of the other."
+   ],
    "options": [
-    "a law that applies to all foreign investors",
-    "a treaty signed with every partner country",
-    "a starting text for talks with other countries",
-    "a list of sectors open to foreign investment"
+    "All three statements are correct.",
+    "There is only one correct statement.",
+    "There are two correct statements, that include statement 3.",
+    "There are two correct statements, that include statement 2."
    ],
    "answer": 2,
-   "why": "A model treaty is only a draft position. Each treaty is then negotiated separately, and the final text may differ. A new model does not change treaties already signed.",
+   "why": "Statements 1 and 3 are correct. A model is only a draft position. Each treaty is negotiated separately, and treaties already signed stay as they are until both sides change or end them.",
    "ref": "i-bit-2026"
   },
   {
-   "q": "In an impulse turbine, the wheel turns mainly because",
+   "q": "Match List I with List II and select the answer using the code given below the Lists:",
+   "ask": "",
+   "lists": {
+    "ha": "List I (Turbine)",
+    "a": [
+     "Pelton",
+     "Francis",
+     "Kaplan"
+    ],
+    "hb": "List II (Main feature)",
+    "b": [
+     "Reaction turbine with adjustable blades, for a low fall of water",
+     "Impulse turbine with buckets, for a high fall of water",
+     "Reaction turbine for a medium fall of water"
+    ]
+   },
    "options": [
-    "steam expands inside sealed blades",
-    "water fully surrounds the runner under pressure",
-    "wind pressure falls behind the blades",
-    "fast jets of water strike its buckets"
+    "A-1, B-2, C-3",
+    "A-3, B-1, C-2",
+    "A-2, B-1, C-3",
+    "A-2, B-3, C-1"
    ],
    "answer": 3,
-   "why": "The Pelton wheel is the best-known impulse turbine and suits a high fall of water. In reaction turbines such as Francis and Kaplan the runner works fully inside the water.",
+   "why": "Jets of water strike the buckets of a Pelton wheel, which suits a high fall. The runners of Francis and Kaplan turbines work fully inside the water. Kaplan blades can be adjusted for a low fall.",
    "ref": "i-tibet-turbine"
   },
   {
-   "q": "Which one of the following Articles protects every person and not citizens alone?",
-   "options": [
-    "Article 15",
+   "q": "Which of the following Articles of the Constitution of India protect all persons and not citizens alone?",
+   "ask": "Select the answer using the code given below:",
+   "statements": [
+    "Article 14",
     "Article 16",
-    "Article 19",
-    "Article 21"
+    "Article 21",
+    "Article 25"
    ],
-   "answer": 3,
-   "why": "Article 21 uses the word person, so a foreigner is also protected in life and personal liberty. Articles 15, 16 and 19 give their rights to citizens only.",
+   "options": [
+    "1, 3 and 4",
+    "1 and 2",
+    "2 and 3",
+    "3 only"
+   ],
+   "answer": 0,
+   "why": "Articles 14 and 21 speak of any person, and Article 25 of all persons. A foreigner in India is therefore also protected. Article 16 on public employment gives its right to citizens only.",
    "ref": "i-oci-protest"
   },
   {
-   "q": "Nominated members of the Puducherry Assembly can vote on a motion of no confidence. Which case settled this?",
+   "q": "",
+   "passage": "'X' told a class that the nominated members of the Puducherry Assembly may speak in the House but can never vote on a motion of no confidence. 'Y' replied that the Supreme Court has held that the law makes no difference between elected and nominated members. 'X' was not convinced.",
+   "ask": "Based on the above, select the correct conclusion from the options given below:",
    "options": [
-    "S.R. Bommai",
-    "K. Lakshminarayanan",
-    "Kihoto Hollohan",
-    "NCT of Delhi, 2018"
+    "'X' is correct, since nominated members can never vote in any House.",
+    "The views of both 'X' and 'Y' are correct.",
+    "The view of only 'Y' is correct.",
+    "Neither view is correct, since Puducherry has no Assembly."
    ],
-   "answer": 1,
-   "why": "In K. Lakshminarayanan (2018) three judges held that the Act of 1963 makes no difference between elected and nominated members, so both vote on every question before the house.",
+   "answer": 2,
+   "why": "In K. Lakshminarayanan (2018) three judges held that the Act of 1963 makes no difference between elected and nominated members. Both may therefore vote on every question before the House.",
    "ref": "b-lakshminarayanan"
   }
  ],
@@ -2780,8 +2816,8 @@
   {
    "id": "poona-pact",
    "subject": "History",
-   "format": "Conclusion",
-   "q": "Which one of the following conclusions based on the above statements is correct?",
+   "format": "Conclusions",
+   "q": "Consider the following statements about reserved seats before and after independence:",
    "premises": [
     "The Communal Award of 1932 offered separate electorates and 71 provincial seats to the Depressed Classes.",
     "The Poona Pact replaced separate electorates with 148 reserved seats in a general electorate.",
@@ -2806,7 +2842,8 @@
     }
    ],
    "issue": "",
-   "date": "2026-12-25"
+   "date": "2026-12-25",
+   "ask": "Which one of the following conclusions based on the above statements is correct?"
   },
   {
    "id": "rivers-table",
@@ -2897,7 +2934,7 @@
    "id": "oci-rights",
    "subject": "Polity",
    "format": "Statements with code",
-   "q": "Consider the following statements about Overseas Citizens of India (OCI):",
+   "q": "Which of the following statements about Overseas Citizens of India (OCI) is/are correct?",
    "ask": "Select the answer using the code given below:",
    "statements": [
     "Their status is governed by the Citizenship Act, 1955.",

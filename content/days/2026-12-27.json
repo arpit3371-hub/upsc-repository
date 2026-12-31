@@ -1109,39 +1109,68 @@
  ],
  "quiz": [
   {
-   "q": "Firedamp, the gas that causes many explosions in coal mines, consists mainly of",
+   "q": "Match List I with List II and select the answer using the code given below the Lists:",
+   "ask": "",
+   "lists": {
+    "ha": "List I (Mine gas)",
+    "a": [
+     "Firedamp",
+     "Blackdamp",
+     "Whitedamp",
+     "Stinkdamp"
+    ],
+    "hb": "List II (Main component)",
+    "b": [
+     "Carbon monoxide",
+     "Hydrogen sulphide",
+     "Methane",
+     "Carbon dioxide and nitrogen"
+    ]
+   },
    "options": [
-    "carbon monoxide",
-    "hydrogen sulphide",
-    "methane",
-    "nitrogen dioxide"
+    "A-3, B-4, C-2, D-1",
+    "A-4, B-3, C-1, D-2",
+    "A-3, B-4, C-1, D-2",
+    "A-1, B-2, C-3, D-4"
    ],
    "answer": 2,
-   "why": "Firedamp is mainly methane, which is stored in the coal seam and escapes during digging. It explodes when its share in the air lies roughly between 5 and 15 per cent, so ventilation and gas sensors decide over life.",
+   "why": "Firedamp is mainly methane and explodes when its share in the air lies roughly between 5 and 15 per cent. Blackdamp takes away the oxygen, whitedamp poisons the blood and stinkdamp smells of rotten eggs.",
    "ref": "i-mine-inspectors"
   },
   {
-   "q": "The poverty line that the World Bank uses for lower middle income countries since June 2025 is",
+   "q": "Which of the following statements about the poverty lines of the World Bank since June 2025 is/are correct?",
+   "ask": "Select the answer using the code given below:",
+   "statements": [
+    "The line for extreme poverty is 3 dollars a day.",
+    "The lines are stated in purchasing power of 2021.",
+    "The line of 4.20 dollars is meant for upper middle income countries."
+   ],
    "options": [
-    "$4.20 a day",
-    "$1.90 a day",
-    "$2.15 a day",
-    "$8.30 a day"
+    "1 and 2",
+    "2 and 3",
+    "1 only",
+    "3 only"
    ],
    "answer": 0,
-   "why": "The three lines, in purchasing power of 2021, are $3.00 for extreme poverty, $4.20 for lower middle income and $8.30 for upper middle income countries. The older figures of $1.90 and $2.15 are no longer used.",
+   "why": "Statements 1 and 2 are correct. The line of 4.20 dollars is meant for lower middle income countries. For upper middle income countries the line is 8.30 dollars a day.",
    "ref": "i-poverty-50-crore"
   },
   {
-   "q": "The Treaty of Peace and Friendship between India and Nepal, whose review was agreed in November 2026, was signed in",
+   "q": "Consider the following statements about India and Nepal:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "statements": [
+    "The Treaty of Peace and Friendship was signed in Kathmandu in 1950.",
+    "The Mahakali Treaty provides for the Pancheshwar project.",
+    "The river Mahakali forms a part of the eastern border of Nepal."
+   ],
    "options": [
-    "1947",
-    "1962",
-    "1996",
-    "1950"
+    "All three statements are correct.",
+    "There is no correct statement.",
+    "There is only one correct statement, that is statement 3.",
+    "There are two correct statements, that include statement 2."
    ],
    "answer": 3,
-   "why": "It was signed on 31 July 1950 in Kathmandu. The year 1996 belongs to the Mahakali Treaty, which provides for the Pancheshwar project. Both governments have agreed that the older treaty may be reviewed by mutual consent.",
+   "why": "Statements 1 and 2 are correct. The Mahakali, called Sharda in its lower course in India, forms a part of the western border of Nepal. The Mechi flows on the eastern border.",
    "ref": "i-nepal-followup"
   }
  ],

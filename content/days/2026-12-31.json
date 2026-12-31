@@ -2811,52 +2811,83 @@
  ],
  "quiz": [
   {
-   "q": "Who heads the Delimitation Commission formed on 30 December 2026?",
+   "q": "Consider the following statements about the Delimitation Commission formed on 30 December 2026:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "statements": [
+    "Its chair is a retired judge of the Supreme Court.",
+    "The associate members have a right to vote.",
+    "The Chief Election Commissioner is a member by office."
+   ],
    "options": [
-    "Justice Satish Chandra Sharma",
-    "Justice Ranjana Desai",
-    "Justice Kuldip Singh",
-    "Gyanesh Kumar"
+    "There are two correct statements, that are statements 1 and 3.",
+    "There are two correct statements, that include statement 2.",
+    "There is only one correct statement.",
+    "All three statements are correct."
    ],
    "answer": 0,
-   "why": "He retired from the Supreme Court in November 2026. The Chief Election Commissioner is a member by office.",
+   "why": "Statements 1 and 3 are correct. Justice Satish Chandra Sharma heads the Commission. Members of the Lok Sabha and of the Assembly assist it as associate members, but they have no vote.",
    "ref": "i-delimitation-chair"
   },
   {
-   "q": "The word gerrymander goes back to a governor of which American State?",
+   "q": "Consider the following statements:",
+   "premises": [
+    "The voters of a rival party are pressed into a few constituencies.",
+    "Another group of voters is spread over so many constituencies that it wins nowhere."
+   ],
+   "ask": "The above statements are associated with which one of the following?",
    "options": [
-    "Virginia",
-    "Texas",
-    "Massachusetts",
-    "Ohio"
+    "Apportionment",
+    "Proportional representation",
+    "Gerrymandering",
+    "Rotation of reserved seats"
    ],
    "answer": 2,
-   "why": "Elbridge Gerry was Governor of Massachusetts in 1812. A district on the map looked like a salamander.",
+   "why": "The two methods are called packing and cracking. The word goes back to Elbridge Gerry, Governor of Massachusetts. In 1812 a district on the map of his State looked like a salamander.",
    "ref": "i-gerrymander"
   },
   {
-   "q": "At about what share of the long-period average did the southwest monsoon of 2026 end?",
-   "options": [
-    "97%",
-    "87%",
-    "77%",
-    "107%"
+   "q": "Consider the following statements about the southwest monsoon of 2026 in India:",
+   "premises": [
+    "The season ended at about 87% of the long-period average.",
+    "A strong El Niño developed in the Pacific Ocean.",
+    "In June the deficit was 40%."
    ],
-   "answer": 1,
-   "why": "It ended at about 87%, after a deficit of 40% in June. A strong El Niño had developed.",
+   "mid": "Which of the following relationships among the above statements is/are correct?",
+   "statements": [
+    "Statement II offers a likely cause of statement I.",
+    "Statement III shows that the shortage began early in the season.",
+    "Statements I and II together prove that every El Niño brings a drought in India."
+   ],
+   "ask": "Select the answer using the code given below:",
+   "options": [
+    "1 only",
+    "2 and 3",
+    "3 only",
+    "1 and 2"
+   ],
+   "answer": 3,
+   "why": "Relationships 1 and 2 are correct. One year proves no rule. In 1997 a very strong El Niño was followed by nearly normal rain, helped by a positive Indian Ocean Dipole.",
    "ref": "i-climate-ledger"
   },
   {
-   "q": "Which country sheltered Polish children through the Jam Saheb of Nawanagar in the Second World War?",
-   "options": [
-    "Egypt",
-    "Iran",
-    "Ceylon",
-    "India"
+   "q": "",
+   "passage": "Mr. K is in charge of a voters' list. A week before the final list is due, a senior officer asks him on the telephone to remove 200 names of migrant workers at once, without notice to them. No written order follows.",
+   "mid": "What amongst the following should Mr. K do now?",
+   "statements": [
+    "Ask for a written order that gives the reasons",
+    "Remove the names and wait for complaints",
+    "Send notices to the persons concerned and hear them before any decision"
    ],
-   "answer": 3,
-   "why": "Nawanagar was a princely State in today's Gujarat. The new textbook speaks of 650 children.",
-   "ref": "i-ncert-class10"
+   "ask": "Select the answer using the code given below:",
+   "options": [
+    "2 only",
+    "1 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "answer": 1,
+   "why": "Steps 1 and 3 protect the right to vote and make the decision accountable. Obeying an oral order against the rules would harm those who cannot complain in time.",
+   "ref": "i-democracy-inch"
   }
  ],
  "prelims": [
@@ -2864,7 +2895,7 @@
    "id": "export-regimes",
    "subject": "International relations",
    "format": "Statements with code",
-   "q": "Consider the following statements about export control regimes:",
+   "q": "Which of the following statements about export control regimes is/are correct?",
    "ask": "Select the answer using the code given below:",
    "statements": [
     "India is a member of the Missile Technology Control Regime.",
@@ -2891,7 +2922,7 @@
    "id": "ocean-dipole",
    "subject": "Geography",
    "format": "Statements with code",
-   "q": "Consider the following statements about the Indian Ocean Dipole:",
+   "q": "Which of the following statements about the Indian Ocean Dipole is/are correct?",
    "ask": "Select the answer using the code given below:",
    "statements": [
     "In its positive phase the western part of the ocean is warmer than usual.",
@@ -2919,7 +2950,7 @@
    "subject": "Polity",
    "format": "Statements with code",
    "q": "Consider the following statements about the jurisdiction of the Supreme Court:",
-   "ask": "Select the answer using the code given below:",
+   "ask": "Which of the statements given above is/are correct?",
    "statements": [
     "Special leave to appeal under Article 136 lies in the discretion of the Court.",
     "A Governor can ask the Court for an advisory opinion under Article 143.",
@@ -2944,23 +2975,23 @@
   {
    "id": "astronomy-works",
    "subject": "History",
-   "format": "Match the table",
-   "q": "Consider the following pairs of works and authors:",
-   "ask": "How many of the pairs are correctly matched?",
+   "format": "Pairs",
+   "q": "Which of the following pairs of works and authors is/are correctly matched?",
+   "ask": "Select the answer using the code given below:",
    "statements": [
-    "Aryabhatiya: Aryabhata",
-    "Brahmasphutasiddhanta: Varahamihira",
-    "Brihat Samhita: Varahamihira",
-    "Siddhanta Shiromani: Bhaskara II"
+    "Aryabhatiya : Aryabhata",
+    "Brahmasphutasiddhanta : Varahamihira",
+    "Brihat Samhita : Varahamihira",
+    "Siddhanta Shiromani : Bhaskara II"
    ],
    "options": [
-    "Only one pair",
-    "Only two pairs",
-    "Only three pairs",
-    "All four pairs"
+    "1 and 2",
+    "2 and 4",
+    "1, 3 and 4",
+    "3 only"
    ],
    "answer": 2,
-   "why": "Three pairs are correct. Aryabhata finished the Aryabhatiya in 499 CE at the age of 23. He explained the daily movement of the sky by the rotation of the earth. Varahamihira wrote the Brihat Samhita in the sixth century, a large work on the sky, weather, buildings, plants and gems. Bhaskara II wrote the Siddhanta Shiromani in 1150. Lilavati is its part on arithmetic. The second pair is wrong. The Brahmasphutasiddhanta of 628 CE is the work of Brahmagupta, who gave rules for calculating with zero and negative numbers. Varahamihira's Panchasiddhantika summarises five older schools of astronomy, and the Surya Siddhanta is one of them. The Surya Siddhanta itself also appears in the new textbook for Class 10.",
+   "why": "Pairs 1, 3 and 4 are correct. Aryabhata finished the Aryabhatiya in 499 CE at the age of 23. He explained the daily movement of the sky by the rotation of the earth. Varahamihira wrote the Brihat Samhita in the sixth century, a large work on the sky, weather, buildings, plants and gems. Bhaskara II wrote the Siddhanta Shiromani in 1150. Lilavati is its part on arithmetic. Pair 2 is wrong. The Brahmasphutasiddhanta of 628 CE is the work of Brahmagupta, who gave rules for calculating with zero and negative numbers. Varahamihira's Panchasiddhantika summarises five older schools of astronomy, and the Surya Siddhanta is one of them. The Surya Siddhanta itself also appears in the new textbook for Class 10.",
    "sources": [
     {
      "t": "The Hindu, 31 December 2026",
@@ -2997,19 +3028,19 @@
   {
    "id": "panchayat-reserve",
    "subject": "Governance",
-   "format": "Statements with code",
+   "format": "Conclusions",
    "q": "Consider the following statements about reservation in Panchayats:",
-   "ask": "Select the answer using the code given below:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
    "statements": [
     "At least one third of the directly elected seats are reserved for women.",
     "The third includes seats for women of the Scheduled Castes and Scheduled Tribes.",
     "States may reserve seats for backward classes."
    ],
    "options": [
-    "1 and 2 only",
-    "2 and 3 only",
-    "1 and 3 only",
-    "1, 2 and 3"
+    "There are two correct statements, that include statement 1.",
+    "There is only one correct statement.",
+    "There is no correct statement.",
+    "All three statements are correct."
    ],
    "answer": 3,
    "why": "All three statements are correct. Article 243D came with the 73rd Amendment of 1992, in force since April 1993. Seats are reserved for Scheduled Castes and Scheduled Tribes in proportion to their share of the population. At least one third of all directly elected seats must be reserved for women, and this includes the seats for women of the Scheduled Castes and Tribes. The offices of chairpersons are also covered. The seats may rotate among constituencies. The Constitution lets States reserve seats for backward classes too. More than twenty States have raised the share of women to one half by their own laws. The 106th Amendment of 2023 brought a similar one third to the Lok Sabha and the Assemblies, and it was linked to delimitation.",
@@ -3071,7 +3102,7 @@
    "id": "rebalance-clause",
    "subject": "Economy",
    "format": "Statements with code",
-   "q": "Consider the following statements about India's trade agreements:",
+   "q": "Which of the following statements about India's trade agreements is/are correct?",
    "ask": "Select the answer using the code given below:",
    "statements": [
     "The interim deal with the United States fixes a penalty if India buys less than 500 billion dollars.",
@@ -3097,19 +3128,19 @@
   {
    "id": "safety-paper",
    "subject": "Governance",
-   "format": "Statements with code",
+   "format": "Conclusions",
    "q": "Consider the following statements about the regulation of online platforms in India:",
-   "ask": "Select the answer using the code given below:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
    "statements": [
     "Section 79 of the Information Technology Act protects intermediaries on certain conditions.",
     "Grievance Appellate Committees were added to the IT Rules in 2022.",
     "The online safety paper of December 2026 already binds all platforms."
    ],
    "options": [
-    "1 only",
-    "1 and 2 only",
-    "2 and 3 only",
-    "1, 2 and 3"
+    "There is only one correct statement.",
+    "There are two correct statements, that include statement 2.",
+    "There are two correct statements, that include statement 3.",
+    "All three statements are correct."
    ],
    "answer": 1,
    "why": "Statements 1 and 2 are correct. Section 79 of the Information Technology Act, 2000 frees intermediaries from liability for content of others if they observe due diligence and act on lawful orders. The Rules of 2021 require grievance officers, and an amendment of 2022 created Grievance Appellate Committees. Statement 3 is wrong. The paper on online safety of December 2026 is a consultation and not a law. It proposes a ladder from the platform to a State body, an independent central body and the courts. Comments can be sent until 31 January 2027. In Shreya Singhal in 2015 the Supreme Court struck down Section 66A but left Section 79 in force with a narrow reading.",
@@ -3175,7 +3206,7 @@
    "id": "women-work-data",
    "subject": "Economy",
    "format": "Statements with code",
-   "q": "Consider the following statements about women and work in India:",
+   "q": "Which of the following statements about women and work in India is/are correct?",
    "ask": "Select the answer using the code given below:",
    "statements": [
     "The participation of women in the labour force rose between 2017-18 and 2025.",
@@ -3205,29 +3236,40 @@
   {
    "id": "wto-three-agreements",
    "subject": "Economy",
-   "format": "Statements with code",
-   "q": "Consider the following statements about agreements of the World Trade Organization:",
-   "ask": "Select the answer using the code given below:",
-   "statements": [
-    "TRIPS permits compulsory licences under certain conditions.",
-    "TRIMs concerns investment measures that affect trade in goods.",
-    "Sanitary measures must be based on scientific principles."
-   ],
+   "format": "Match the lists",
+   "q": "Match List I with List II and select the answer using the code given below the Lists:",
+   "ask": "",
    "options": [
-    "1 and 2 only",
-    "2 and 3 only",
-    "1 and 3 only",
-    "1, 2 and 3"
+    "A-4, B-3, C-2, D-1",
+    "A-3, B-4, C-1, D-2",
+    "A-3, B-1, C-2, D-4",
+    "A-3, B-4, C-2, D-1"
    ],
    "answer": 3,
-   "why": "All three statements are correct. TRIPS sets minimum standards for patents, trade marks, geographical indications and copyright. It lets members grant compulsory licences, and the Doha Declaration of 2001 confirmed this for public health. India granted its first such licence in 2012 for a cancer medicine. TRIMs forbids investment rules that treat foreign goods worse, such as a duty to use local parts. The agreement on sanitary and phytosanitary measures permits rules for the protection of human, animal and plant life if they rest on science. In his article of 31 December 2026 Sanjaya Baru recalls that rich States linked trade with such subjects long ago. What looks like a new weapon therefore has an old handle.",
+   "why": "TRIPS sets minimum standards for patents, trade marks, geographical indications and copyright. It lets members grant compulsory licences, and the Doha Declaration of 2001 confirmed this for public health. India granted its first such licence in 2012 for a cancer medicine. TRIMs forbids investment rules that treat foreign goods worse, such as a duty to use local parts. The agreement on sanitary and phytosanitary measures permits rules for the protection of human, animal and plant life if they rest on science. GATS covers trade in services, from banking to tourism. In his article of 31 December 2026 Sanjaya Baru recalls that rich States linked trade with such subjects long ago. What looks like a new weapon therefore has an old handle.",
    "sources": [
     {
      "t": "The Indian Express, 31 December 2026",
      "u": ""
     }
    ],
-   "issue": "weaponised-trade"
+   "issue": "weaponised-trade",
+   "lists": {
+    "ha": "List I (WTO agreement)",
+    "a": [
+     "TRIPS",
+     "TRIMs",
+     "SPS",
+     "GATS"
+    ],
+    "hb": "List II (Subject)",
+    "b": [
+     "Trade in services",
+     "Health of people, animals and plants",
+     "Patents, trade marks and copyright",
+     "Investment measures that affect goods"
+    ]
+   }
   }
  ],
  "mains": [

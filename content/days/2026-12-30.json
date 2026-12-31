@@ -3387,51 +3387,80 @@
  ],
  "quiz": [
   {
-   "q": "How many districts of Tamil Nadu were declared drought-hit by 29 December 2026?",
+   "q": "Match List I with List II and select the answer using the code given below the Lists:",
+   "ask": "",
+   "lists": {
+    "ha": "List I (Type of drought)",
+    "a": [
+     "Meteorological",
+     "Hydrological",
+     "Agricultural"
+    ],
+    "hb": "List II (Main sign)",
+    "b": [
+     "Too little moisture in the soil for the crop",
+     "Rainfall well below the normal",
+     "Low water in rivers, reservoirs and aquifers"
+    ]
+   },
    "options": [
-    "24",
-    "38",
-    "14",
-    "32"
+    "A-1, B-3, C-2",
+    "A-2, B-3, C-1",
+    "A-3, B-2, C-1",
+    "A-2, B-1, C-3"
    ],
    "answer": 1,
-   "why": "First 24 districts were named on 23 December, and the other 14 followed on 29 December.",
+   "why": "Lack of rain comes first, then the soil dries, and at last rivers and wells sink. Tamil Nadu declared all its 38 districts drought-hit by 29 December 2026.",
    "ref": "i-tn-drought-38"
   },
   {
-   "q": "Who is expected to become the first woman Chief Justice of India in September 2027?",
-   "options": [
-    "Justice B V Nagarathna",
-    "Justice V Mohana",
-    "Justice Sunita Agarwal",
-    "Justice Indu Malhotra"
+   "q": "Which of the following statements about the Chief Justice of India is/are correct?",
+   "ask": "Select the answer using the code given below:",
+   "statements": [
+    "By convention the senior judge considered fit for the office is appointed.",
+    "The age of retirement is 65 years.",
+    "Justice B V Nagarathna is expected to be the first woman in this office."
    ],
-   "answer": 0,
-   "why": "She is next in seniority after Justice Vikram Nath. Her term would last 36 days.",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": 3,
+   "why": "All three are correct. The Constitution does not mention seniority, which is a convention. Justice Nagarathna is due to take office in September 2027 for 36 days.",
    "ref": "i-court-2027"
   },
   {
-   "q": "From which amount will criminal prosecution under GST begin after the new law?",
+   "q": "",
+   "passage": "'X' told a seminar that every recommendation of the Goods and Services Tax Council binds Parliament and the State legislatures. 'Y' replied that the Supreme Court has given the recommendations persuasive value only. 'X' was not convinced.",
+   "ask": "Based on the above, select the correct conclusion from the options given below:",
    "options": [
-    "₹1 crore",
-    "₹2 crore",
-    "₹10 crore",
-    "₹5 crore"
+    "'X' is correct, since the Council is a constitutional body.",
+    "The view of only 'Y' is correct.",
+    "The views of both 'X' and 'Y' are correct.",
+    "Neither view is correct, since the Council has no power to recommend."
    ],
-   "answer": 3,
-   "why": "The threshold rises from ₹1 crore to ₹5 crore. No notice will be sent for tax amounts below ₹10,000.",
+   "answer": 1,
+   "why": "In Mohit Minerals (2022) the Supreme Court held that the recommendations have persuasive value, because Parliament and the States have equal power to make laws on this tax under Article 246A.",
    "ref": "i-gst-maturity"
   },
   {
-   "q": "Which neighbour of India was certified free of malaria in December 2026?",
+   "q": "Which of the following statements about malaria is/are correct?",
+   "ask": "Select the answer using the code given below:",
+   "statements": [
+    "It is caused by a virus.",
+    "It is spread by the bite of the female Anopheles mosquito.",
+    "Bhutan was certified free of it in December 2026."
+   ],
    "options": [
-    "Nepal",
-    "Bangladesh",
-    "Bhutan",
-    "Myanmar"
+    "1 and 2",
+    "2 only",
+    "2 and 3",
+    "1 and 3"
    ],
    "answer": 2,
-   "why": "The World Health Organization certified Bhutan on 16 December 2026. Its last local case was in November 2021.",
+   "why": "Statements 2 and 3 are correct. Malaria is caused by a parasite of the genus Plasmodium. The World Health Organization certified Bhutan on 16 December 2026. Its last local case was in November 2021.",
    "ref": "i-health-accountability"
   }
  ],
@@ -3440,7 +3469,7 @@
    "id": "ne-monsoon",
    "subject": "Geography",
    "format": "Statements with code",
-   "q": "Consider the following statements about the northeast monsoon:",
+   "q": "Which of the following statements about the northeast monsoon is/are correct?",
    "ask": "Select the answer using the code given below:",
    "statements": [
     "It brings rain mainly between October and December.",
@@ -3496,7 +3525,7 @@
    "id": "assam-rifles",
    "subject": "Governance",
    "format": "Statements with code",
-   "q": "Consider the following statements about the Assam Rifles:",
+   "q": "Which of the following statements about the Assam Rifles is/are correct?",
    "ask": "Select the answer using the code given below:",
    "statements": [
     "It is the oldest paramilitary force of India.",
@@ -3528,7 +3557,7 @@
    "subject": "Environment",
    "format": "Statements with code",
    "q": "Consider the following statements about minor minerals in India:",
-   "ask": "Select the answer using the code given below:",
+   "ask": "Which of the statements given above is/are correct?",
    "statements": [
     "Ordinary sand and gravel are minor minerals.",
     "Leases for them are granted by the Union Ministry of Mines.",
@@ -3583,7 +3612,7 @@
    "id": "poverty-lines-wb",
    "subject": "Economy",
    "format": "Statements with code",
-   "q": "Consider the following statements about the measurement of poverty:",
+   "q": "Which of the following statements about the measurement of poverty is/are correct?",
    "ask": "Select the answer using the code given below:",
    "statements": [
     "The line for extreme poverty has been $3 a day since 2025.",
@@ -3613,19 +3642,19 @@
   {
    "id": "jointness",
    "subject": "Governance",
-   "format": "Statements with code",
+   "format": "Conclusions",
    "q": "Consider the following statements about joint structures of the armed forces:",
-   "ask": "Select the answer using the code given below:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
    "statements": [
     "The Andaman and Nicobar Command was the first joint command.",
     "The Chief of Defence Staff heads the Department of Military Affairs.",
     "An Act of 2023 gives joint commanders powers of discipline over all services."
    ],
    "options": [
-    "1 and 2 only",
-    "2 and 3 only",
-    "1 and 3 only",
-    "1, 2 and 3"
+    "There are two correct statements, that include statement 2.",
+    "There is only one correct statement.",
+    "There is no correct statement.",
+    "All three statements are correct."
    ],
    "answer": 3,
    "why": "All three statements are correct. The Andaman and Nicobar Command was set up in 2001 at Port Blair as the first command in which the Army, the Navy, the Air Force and the Coast Guard serve under one commander. The post of Chief of Defence Staff was approved in December 2019, and its holder also heads the Department of Military Affairs in the Ministry of Defence. The Inter-Services Organisations (Command, Control and Discipline) Act of 2023 gave the heads of joint bodies disciplinary powers over personnel of all services. The next step is the creation of theatre commands. A former brigadier recalls in The Hindu that joint command also needs joint logistics. Nodes at Mumbai, Guwahati and Port Blair were opened in 2021, and those at Siliguri and Leh are nearly complete.",
@@ -3641,7 +3670,7 @@
    "id": "money-bill-gst",
    "subject": "Polity",
    "format": "Statements with code",
-   "q": "Consider the following statements about money Bills:",
+   "q": "Which of the following statements about money Bills is/are correct?",
    "ask": "Select the answer using the code given below:",
    "statements": [
     "They can be introduced only in the Lok Sabha.",
@@ -3700,19 +3729,19 @@
   {
    "id": "bench-strength",
    "subject": "Polity",
-   "format": "Statements with code",
+   "format": "Conclusions",
    "q": "Consider the following statements about the Supreme Court of India:",
-   "ask": "Select the answer using the code given below:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
    "statements": [
     "A Constitution Bench has at least five judges.",
     "The number of judges can be raised only by an amendment of the Constitution.",
     "The Court can review its own judgments."
    ],
    "options": [
-    "1 and 3 only",
-    "2 only",
-    "2 and 3 only",
-    "1, 2 and 3"
+    "There are two correct statements, that are statements 1 and 3.",
+    "There is only one correct statement.",
+    "There are two correct statements, that include statement 2.",
+    "All three statements are correct."
    ],
    "answer": 0,
    "why": "Statements 1 and 3 are correct. Article 145(3) asks for at least five judges when a case involves a substantial question of law about the interpretation of the Constitution. Such a group is called a Constitution Bench. Article 137 gives the Court the power to review its own judgments. In 2002 it added the curative petition as a last remedy. Statement 2 is wrong. The number of judges can be changed by an ordinary law of Parliament, since Article 124 leaves it to Parliament to prescribe a larger number. In this manner the strength was raised in 2026 from 34 to 38, the Chief Justice included. At the end of the year all posts were filled. Three of the 38 judges are women, and Justice B V Nagarathna is expected to become the first woman Chief Justice in September 2027.",
@@ -3733,7 +3762,7 @@
    "subject": "Geography",
    "format": "Statements with code",
    "q": "Consider the following statements about winter air pollution over the Gangetic plain:",
-   "ask": "Select the answer using the code given below:",
+   "ask": "Which of the statements given above is/are correct?",
    "statements": [
     "A shallow boundary layer raises the concentration of pollutants.",
     "In a temperature inversion warmer air lies above colder air.",
@@ -3788,7 +3817,7 @@
    "id": "midday-law",
    "subject": "Governance",
    "format": "Statements with code",
-   "q": "Consider the following statements about PM POSHAN:",
+   "q": "Which of the following statements about PM POSHAN is/are correct?",
    "ask": "Select the answer using the code given below:",
    "statements": [
     "It covers Classes 1 to 8 and the pre-primary class.",
@@ -3844,7 +3873,7 @@
    "id": "elimination",
    "subject": "Science",
    "format": "Statements with code",
-   "q": "Consider the following statements about the control of diseases:",
+   "q": "Which of the following statements about the control of diseases is/are correct?",
    "ask": "Select the answer using the code given below:",
    "statements": [
     "Elimination refers to a certain area and eradication to the whole world.",

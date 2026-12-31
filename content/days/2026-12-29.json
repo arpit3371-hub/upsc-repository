@@ -3299,7 +3299,8 @@
  ],
  "quiz": [
   {
-   "q": "Who will lead the United Nations as caretaker from 1 January 2027?",
+   "q": "'X', an Under-Secretary-General from Guyana, was appointed by the General Assembly to lead the United Nations as caretaker for two months from 1 January 2027. Identify 'X':",
+   "ask": "",
    "options": [
     "Rebeca Grynspan",
     "Rafael Grossi",
@@ -3307,43 +3308,64 @@
     "Catherine Pollard"
    ],
    "answer": 3,
-   "why": "The General Assembly appointed Under-Secretary-General Catherine Pollard of Guyana for two months. The other three were candidates for the full office.",
+   "why": "The General Assembly appointed Catherine Pollard because the Security Council had not agreed on a name. The other three were candidates for the full office.",
    "ref": "i-un-caretaker"
   },
   {
-   "q": "In how many Indian States does a legislative council exist at present?",
+   "q": "Which of the following States have a Legislative Council?",
+   "ask": "Select the answer using the code given below:",
+   "statements": [
+    "Bihar",
+    "Tamil Nadu",
+    "Telangana",
+    "West Bengal"
+   ],
    "options": [
-    "Six",
-    "Five",
-    "Seven",
-    "Four"
+    "1 and 3",
+    "1 and 2",
+    "2 and 4",
+    "3 and 4"
    ],
    "answer": 0,
-   "why": "Andhra Pradesh, Bihar, Karnataka, Maharashtra, Telangana and Uttar Pradesh have one. The council of Jammu and Kashmir was abolished in 2019.",
+   "why": "Bihar and Telangana have one, as do Andhra Pradesh, Karnataka, Maharashtra and Uttar Pradesh. The councils of West Bengal and Tamil Nadu were abolished in 1969 and 1986.",
    "ref": "i-extra-vote"
   },
   {
-   "q": "How much support for grid storage did the Union Cabinet approve on 4 November 2026?",
-   "options": [
-    "₹5,400 crore",
-    "₹9,760 crore",
-    "₹14,500 crore",
-    "₹22,000 crore"
+   "q": "Consider the following assertion:",
+   "passage": "A power system with a large share of solar energy needs storage.",
+   "mid": "Which of the following is/are the basis of the above assertion?",
+   "statements": [
+    "Solar output falls in the evening, when demand is often high.",
+    "Surplus power at noon can be lost if nobody uses or stores it.",
+    "Hydroelectric plants cannot work after sunset."
    ],
-   "answer": 2,
-   "why": "The scheme supports 92 GWh of storage up to 2030-31: 60 GWh of pumped storage, 30 GWh of batteries and 2 GWh of new technology.",
+   "ask": "Select the answer using the code given below:",
+   "options": [
+    "1 only",
+    "1 and 2",
+    "2 and 3",
+    "3 only"
+   ],
+   "answer": 1,
+   "why": "Statements 1 and 2 support the assertion. Hydroelectric plants work at any hour, and pumped storage uses this strength. On 4 November 2026 the Cabinet approved ₹14,500 crore for 92 GWh of storage.",
    "ref": "i-pumped-hydro"
   },
   {
-   "q": "Which State was held responsible for genocide by the International Court of Justice in November 2026?",
-   "options": [
-    "Rwanda",
-    "Myanmar",
-    "Sudan",
-    "Serbia"
+   "q": "Consider the following statements about the International Court of Justice:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "statements": [
+    "Only States can be parties to its contentious cases.",
+    "Its judges are elected for nine years.",
+    "Its judgment in a case binds all members of the United Nations."
    ],
-   "answer": 1,
-   "why": "The case was brought by The Gambia in 2019 and concerned the Rohingya. The vote was nine to six.",
+   "options": [
+    "There is only one correct statement.",
+    "All three statements are correct.",
+    "There are two correct statements, that include statement 1.",
+    "There are two correct statements, that include statement 3."
+   ],
+   "answer": 2,
+   "why": "Statements 1 and 2 are correct. By Article 59 of its Statute a decision binds only the parties. In November 2026 the Court held Myanmar responsible for genocide in the case brought by The Gambia.",
    "ref": "i-icj-2026"
   }
  ],
@@ -3352,7 +3374,7 @@
    "id": "collegium-facts",
    "subject": "Polity",
    "format": "Statements with code",
-   "q": "Consider the following statements about the appointment of judges in India:",
+   "q": "Which of the following statements about the appointment of judges in India is/are correct?",
    "ask": "Select the answer using the code given below:",
    "statements": [
     "Judges of the High Courts are appointed by the President.",
@@ -3423,9 +3445,9 @@
   {
    "id": "article-48",
    "subject": "Polity",
-   "format": "How many statements",
+   "format": "Conclusions",
    "q": "Consider the following statements about the protection of cattle in Indian law:",
-   "ask": "How many of the statements given above are correct?",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
    "statements": [
     "Article 48 mentions modern and scientific lines for animal husbandry.",
     "Article 48 speaks of the improvement of breeds.",
@@ -3433,10 +3455,10 @@
     "Preservation of stock is a subject of the State List."
    ],
    "options": [
-    "Only one",
-    "Only two",
-    "Only three",
-    "All four"
+    "All four statements are correct.",
+    "There are three correct statements, that include statement 3.",
+    "There are three correct statements, that include statement 4.",
+    "There are only two correct statements."
    ],
    "answer": 2,
    "why": "Three statements are correct. Statement 1 is right: Article 48 asks the State to organise agriculture and animal husbandry on modern and scientific lines. Statement 2 is right as well. The same Article asks for steps to improve breeds and to prohibit the slaughter of cows and calves and other milch and draught cattle. Statement 3 is wrong. The Directive Principles are not enforceable by any court, as Article 37 says, though they are fundamental in the governance of the country. Statement 4 is right. Preservation, protection and improvement of stock is Entry 15 of the State List, and therefore the laws differ from State to State. In 2005 a Bench of seven judges upheld a total ban in Gujarat by six votes to one. The subject is current because the Karnataka legislature passed a new Bill on 11 December 2026. It forbids the slaughter of bulls, bullocks and buffaloes below 13 years and makes vigilantism an offence.",
@@ -3481,7 +3503,7 @@
    "id": "sg-selection",
    "subject": "International relations",
    "format": "Statements with code",
-   "q": "Consider the following statements about the Secretary-General of the United Nations:",
+   "q": "Which of the following statements about the Secretary-General of the United Nations is/are correct?",
    "ask": "Select the answer using the code given below:",
    "statements": [
     "The General Assembly appoints the Secretary-General on the recommendation of the Security Council.",
@@ -3561,9 +3583,9 @@
   {
    "id": "council-shares",
    "subject": "Polity",
-   "format": "How many statements",
+   "format": "Conclusions",
    "q": "Consider the following statements about State legislative councils:",
-   "ask": "How many of the statements given above are correct?",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
    "statements": [
     "One twelfth of the members are elected by graduates.",
     "A candidate for a graduates' seat must hold a degree.",
@@ -3571,10 +3593,10 @@
     "Primary school teachers vote in the teachers' constituencies."
    ],
    "options": [
-    "Only one",
-    "Only two",
-    "Only three",
-    "All four"
+    "There is only one correct statement.",
+    "There are two correct statements, that are statements 1 and 3.",
+    "There are two correct statements, that include statement 2.",
+    "All four statements are correct."
    ],
    "answer": 1,
    "why": "Two statements are correct. Statement 1 is right: one twelfth of the members are elected by persons who have held a degree for at least three years. Statement 2 is wrong. In Narayanaswami v. Pannerselvam the Supreme Court held on 12 April 1972 that the degree is a condition for the voters and not for the candidate. Statement 3 is right. Under Article 169 Parliament can create or abolish a council by an ordinary law, if the Assembly of the State has passed a resolution by a special majority. Statement 4 is wrong. The vote in the teachers' constituency belongs to those who have taught for three years in institutions not lower in standard than a secondary school. Primary teachers are left out. At present six States have a council: Andhra Pradesh, Bihar, Karnataka, Maharashtra, Telangana and Uttar Pradesh. The others work with an Assembly alone.",
@@ -3691,7 +3713,7 @@
    "subject": "Environment",
    "format": "Statements with code",
    "q": "Consider the following statements about pumped storage of electricity:",
-   "ask": "Select the answer using the code given below:",
+   "ask": "Which of the statements given above is/are correct?",
    "statements": [
     "It uses surplus electricity to lift water to a higher reservoir.",
     "In a closed off-stream project neither reservoir lies on a river.",
@@ -3746,7 +3768,7 @@
    "id": "fifth-schedule",
    "subject": "Polity",
    "format": "Statements with code",
-   "q": "Consider the following statements about Scheduled Areas:",
+   "q": "Which of the following statements about Scheduled Areas is/are correct?",
    "ask": "Select the answer using the code given below:",
    "statements": [
     "The Fifth Schedule applies to areas in ten States.",

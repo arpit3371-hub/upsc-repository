@@ -37,6 +37,12 @@ for _p in glob.glob(B + '**/*.json', recursive=True):
         if h.endswith('upsc.gov.in') or h in ('github.com', 'www.ias.ac.in'): continue  # www.ias.ac.in is the Indian Academy of Sciences
         if re.search(r'ias\b|^ias|\.ias|upsc|currentaffairs|civils|coaching|exam|prep', h) or re.search(r'/(upsc|current-affairs|daily-current-affairs)[/-]', path): _bad.append((os.path.relpath(_p, B), h + path))
 if _bad: raise SystemExit('Exam-preparation links found, replace them with official, academic or news sources:\n' + '\n'.join(map(' '.join, _bad)))
+# The Prelims and quick quiz questions follow the pattern of the UPSC paper of 2026: no "how many statements", hardly any one-line recall
+_f = lambda z: any(z.get(k) for k in ('statements', 'premises', 'passage', 'table', 'lists')) or bool(re.search(r"best describes|[Ii]dentify|following (statements|pairs|conclusions)", z['q']))
+for _p in glob.glob(B + 'days/*.json'):
+    _x = json.load(open(_p, encoding='utf-8')); _z = _x.get('quiz') or []; _a = _z + (_x.get('prelims') or [])
+    if any('How many of the statements' in q.get('ask', '') for q in _a): raise SystemExit(_p + ': the 2026 paper does not ask how many statements are correct')
+    if sum(map(_f, _z)) < .75 * len(_z): raise SystemExit(_p + ': quick quiz is not in the pattern of the 2026 paper')
 R = []  # type, title, group, link, jump, gist, text
 add = lambda t, title, sub, link, jump, gist, text: R.append([t, title, sub, link, jump, cut(gist), text])
 for e in J('static/index.json'):

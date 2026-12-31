@@ -1462,7 +1462,7 @@
       "t": "US National Archives",
       "u": "https://www.archives.gov/milestone-documents/marshall-plan"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-31",
     "gs": [
       "GS1",
       "GS2"
@@ -1479,7 +1479,7 @@
       "b12",
       "d01"
     ],
-    "gist": "Struck down Section 377 as it applied to consenting adults. Constitutional morality must prevail over social morality.",
+    "gist": "Struck down Section 377 as it applied to consenting adults. Constitutional morality must prevail over social morality. The criminal code in force since July 2024 no longer contains this section, and critics miss a rule for sexual acts against men without consent.",
     "use": "Diversity, dignity, social change through law.",
     "line": "Constitutional morality protects those whom popular morality leaves out.",
     "src": "(2018) 10 SCC 1",
@@ -1487,7 +1487,7 @@
       "t": "Columbia Global Freedom of Expression",
       "u": "https://globalfreedomofexpression.columbia.edu/cases/navtej-singh-johar-v-union-india/"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-31",
     "gs": [
       "GS1",
       "GS2",
@@ -5685,6 +5685,29 @@
     "checked": "2026-12-31",
     "gs": [
       "GS1"
+    ]
+  },
+  {
+    "id": "graduation-approach",
+    "type": "study",
+    "title": "Graduation approach for the poorest",
+    "meta": "BRAC, Bangladesh, tested in six countries",
+    "topics": [
+      "a09",
+      "b12"
+    ],
+    "gist": "The poorest families receive an asset such as livestock, help with food for a time, training, regular visits and a way to save. Trials in Ethiopia, Ghana, Honduras, India, Pakistan and Peru, published in 2015, found higher consumption a year after the programme ended, except in Honduras. The gains were real but modest.",
+    "use": "Poverty, livelihood missions, evidence in policy.",
+    "line": "One push helps more when it comes with a hand that stays for a while.",
+    "src": "Abhijit Banerjee, Esther Duflo and others, Science, 2015",
+    "link": {
+      "t": "MIT, text of the study",
+      "u": "https://economics.mit.edu/sites/default/files/2022-08/science.1260799.pdf"
+    },
+    "checked": "2026-12-31",
+    "gs": [
+      "GS1",
+      "GS2"
     ]
   }
 ]

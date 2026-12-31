@@ -1486,7 +1486,7 @@
     "GS1"
    ],
    "title": "High Court strikes down backward class quota for some Christian groups",
-   "text": "The Madurai Bench of the Madras High Court struck down ten entries in a Tamil Nadu law of 2016 that gave reservation to several Christian communities and converts. It said that the State had not shown data on backwardness or poor representation. Past appointments are safe, and the State will go to the Supreme Court.",
+   "text": "The Madurai Bench of the Madras High Court struck down ten entries in a Tamil Nadu law of 2016 that gave reservation to several Christian communities and converts. It said that the State had not shown data on backwardness or poor representation. Past appointments are safe. On 30 December the State appealed to the Supreme Court.",
    "from": "Newspaper",
    "src": [
     {
@@ -4601,6 +4601,157 @@
    "pre": [
     "Cloud seeding brings particles such as silver iodide or salt into clouds. It cannot make clouds.",
     "Western disturbances come from the Mediterranean region and bring winter rain to north-west India."
+   ]
+  },
+  {
+   "id": "fast-ds-extended",
+   "date": "2026-12-30",
+   "subject": "Economy",
+   "gs": [
+    "GS3"
+   ],
+   "title": "More time to declare small foreign assets",
+   "text": "The government has extended the disclosure scheme for foreign assets of small taxpayers from 31 December 2026 to 31 January 2027. By 29 December more than 36,000 persons had declared assets worth over ₹22,000 crore. The scheme began on 16 August 2026.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Indian Express, 31 December 2026",
+     "u": ""
+    },
+    {
+     "t": "ANI on the extension",
+     "u": "https://www.aninews.in/news/business/govt-extends-deadline-for-foreign-asset-disclosures-under-fast-ds-2026-to-january-3120261230204817/"
+    }
+   ],
+   "pre": [
+    "The Black Money (Undisclosed Foreign Income and Assets) and Imposition of Tax Act dates from 2015.",
+    "Residents have to report foreign assets in Schedule FA of the income tax return."
+   ]
+  },
+  {
+   "id": "smbc-yes-bank",
+   "date": "2026-12-30",
+   "subject": "Economy",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Japanese bank wants to control YES Bank",
+   "text": "The board of YES Bank approved an investment of up to ₹53,180 crore by Sumitomo Mitsui Banking Corporation. The share of the Japanese bank would rise from 24.9% to about 62%, and its four branches in India would be merged. Shareholders and regulators still have to agree.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Indian Express, 31 December 2026",
+     "u": ""
+    },
+    {
+     "t": "ANI on the plan",
+     "u": "https://www.aninews.in/news/business/yes-bank-board-approves-up-to-rs-53180-crore-investment-by-japans-smbc-targets-62-stake20261230153303/"
+    }
+   ],
+   "pre": [
+    "Foreign investment in private banks is allowed up to 74% in total.",
+    "YES Bank was rescued under a reconstruction scheme in March 2020."
+   ]
+  },
+  {
+   "id": "saf-draft",
+   "date": "2026-12-30",
+   "subject": "Environment",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Green fuel for international flights from 2027",
+   "text": "A draft of the Civil Aviation Ministry demands 1% sustainable fuel on international flights in 2027, 2% in 2028, 3% in 2029 and 5% in 2030. By 2040 the share should reach 20%, according to press reports. Suppliers and airlines that fail would pay penalties, and comments are possible until 12 January 2027.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Indian Express, 31 December 2026",
+     "u": ""
+    },
+    {
+     "t": "Business Standard on the draft",
+     "u": "https://www.business-standard.com/amp/industry/aviation/govt-proposes-phased-green-fuel-blending-targets-for-international-flights-126123000462_1.html"
+    }
+   ],
+   "pre": [
+    "Sustainable aviation fuel can be made from used cooking oil, farm waste or alcohol.",
+    "CORSIA is the scheme of the International Civil Aviation Organization for limiting emissions of international flights."
+   ]
+  },
+  {
+   "id": "assam-ghg",
+   "date": "2026-12-29",
+   "subject": "Environment",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Assam counts greenhouse gases by district",
+   "text": "Assam has opened a database and a dashboard on greenhouse gas emissions for each district. It is the second State after Gujarat to do so. WRI India and the Vasudha Foundation gave technical help.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Hindu, 31 December 2026",
+     "u": ""
+    },
+    {
+     "t": "ThePrint on the database",
+     "u": "https://theprint.in/india/assam-launches-district-wise-greenhouse-gas-emission-database-second-state-after-gujarat/3139663/"
+    }
+   ],
+   "pre": [
+    "The main greenhouse gases are carbon dioxide, methane, nitrous oxide and fluorinated gases.",
+    "Carbon dioxide equivalent makes the effect of different gases comparable."
+   ]
+  },
+  {
+   "id": "bit-model-cabinet",
+   "date": "2026-12-24",
+   "subject": "Economy",
+   "gs": [
+    "GS3",
+    "GS2"
+   ],
+   "title": "Cabinet approves a new model for investment treaties",
+   "text": "The new model replaces that of 2015. The fixed period of five years in Indian courts before arbitration will give way to a period agreed in each treaty. Tax matters remain outside.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "The Hindu, 31 December 2026",
+     "u": ""
+    },
+    {
+     "t": "Business Standard on local remedies",
+     "u": "https://www.business-standard.com/economy/news/partners-to-get-more-leeway-on-local-legal-remedies-under-new-bit-framework-126122401444_1.html"
+    }
+   ],
+   "pre": [
+    "A Bilateral Investment Treaty protects investors of one State in the other.",
+    "India ended most of its older treaties after 2016."
+   ]
+  },
+  {
+   "id": "foreign-secretary-kapoor",
+   "date": "2026-12-30",
+   "subject": "International relations",
+   "gs": [
+    "GS2"
+   ],
+   "title": "Pavan Kapoor is the new Foreign Secretary",
+   "text": "Pavan Kapoor took charge on 30 December 2026 as successor to Vikram Misri. He belongs to the 1990 batch of the Indian Foreign Service and was Deputy National Security Adviser. His term runs until 29 December 2028.",
+   "from": "Newspaper",
+   "src": [
+    {
+     "t": "ThePrint on the new Foreign Secretary",
+     "u": "https://theprint.in/diplomacy/pavan-kapoor-diplomat-behind-indias-key-strategic-engagements-takes-over-as-foreign-secretary/3140080/"
+    },
+    {
+     "t": "Millennium Post",
+     "u": "https://www.millenniumpost.in/big-stories/pavan-kapoor-takes-charge-as-indias-new-foreign-secretary-688897"
+    }
+   ],
+   "pre": [
+    "The Foreign Secretary is the administrative head of the Ministry of External Affairs.",
+    "The Appointments Committee of the Cabinet decides on senior posts."
    ]
   }
  ]

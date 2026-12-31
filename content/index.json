@@ -12,6 +12,7 @@
   }
  ],
  "days": [
+  "2026-12-31",
   "2026-12-30",
   "2026-12-29",
   "2026-12-28",
@@ -22,6 +23,16 @@
   "2026-12-23"
  ],
  "log": [
+  {
+   "date": "2026-12-31",
+   "text": "Fourteen topics for 31 December: the trade deal with Washington, the chair of the Delimitation Commission, reservation for converts in Tamil Nadu, online safety, the new textbook of Class 10, the climate year 2026, economic regions, self-defence and Cuba, export controls, gerrymandering, trade as a weapon, women beyond the quota, the loss of democracy and artificial intelligence in banks.",
+   "ref": "i-trade-clawback"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "Four new value additions: the Rathod case on delimitation, the FREE-AI Committee, Nicaragua v. United States and the new model investment treaty.",
+   "ref": "b-rathod-2024"
+  },
   {
    "date": "2026-12-31",
    "text": "Anthropology Paper I, topic 4: political organization and social control in six chapters, from bands, chiefdoms and the origin of the State to authority, sanctions and law without courts.",
@@ -161,16 +172,6 @@
    "date": "2026-12-28",
    "text": "Public Administration, Paper II, Unit 8 begins: constitutional position, capacity, good governance and discipline of the civil services in 4 chapters, with 3 model answers.",
    "ref": "s-pa-civil-services"
-  },
-  {
-   "date": "2026-12-28",
-   "text": "Two topics of the month with full analysis: the killing of a user of the Right to Information Act in Delhi, and tribal consent on Great Nicobar.",
-   "ref": "month-2026-12"
-  },
-  {
-   "date": "2026-12-28",
-   "text": "Nine topics for 28 December: Callisto, youth and democracy, the India-US trade deal, mine safety, canal farmers, safer design for children, backward class quotas, barrier-free tolls and detectors of AI writing.",
-   "ref": "i-genz-democracy"
   }
  ],
  "months": [

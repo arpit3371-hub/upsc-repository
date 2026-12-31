@@ -1232,7 +1232,7 @@
    "t": "PIB on the heritage policy",
    "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347434&reg=3&lang=1"
   },
-  "checked": "2026-12-23",
+  "checked": "2026-12-31",
   "gs": [
    "GS1"
   ]
@@ -5417,6 +5417,29 @@
   "link": {
    "t": "PIB, criteria and dates",
    "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2061660&reg=3&lang=1"
+  },
+  "checked": "2026-12-31"
+ },
+ {
+  "id": "delimitation-commission",
+  "type": "committee",
+  "title": "Delimitation Commission",
+  "meta": "Set up on 30 December 2026. Chair: Justice Satish Chandra Sharma",
+  "gs": [
+   "GS2"
+  ],
+  "topics": [
+   "b04",
+   "b08",
+   "b07"
+  ],
+  "gist": "The Commission has two years to redraw the constituencies of the Lok Sabha and the Assemblies. Its other members are the Chief Election Commissioner and the State Election Commissioner of the State concerned. Seats rise by half in every State, and one third of them go to women. The last Commission was formed in 2002 and finished in 2008.",
+  "use": "Delimitation, federal balance, women's reservation, independence of constitutional work.",
+  "line": "Whoever draws the line must stand on neither side of it.",
+  "src": "ANI and LiveLaw, 31 December 2026; PRS on the Bill",
+  "link": {
+   "t": "ANI, 31 December 2026",
+   "u": "https://www.aninews.in/news/national/general-news/centre-constitutes-delimitation-commission-retired-sc-judge-satish-chandra-sharma-to-head-panel-cec-gyanesh-kumar-named-ex-officio-member20261231015217/"
   },
   "checked": "2026-12-31"
  }

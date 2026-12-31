@@ -2,6 +2,20 @@
   "updated": "2026-12-30",
   "committees": [
     {
+      "id": "delimitation-2026",
+      "name": "Delimitation Commission",
+      "gs": [
+        "GS2"
+      ],
+      "chair": "Justice Satish Chandra Sharma (retired)",
+      "task": "Redraws the constituencies of the Lok Sabha and the Assemblies after the 107th Amendment and marks the seats reserved for women.",
+      "now": "The government set it up on 30 December 2026 for two years. The Chief Election Commissioner and the State Election Commissioner of the State concerned are members. A challenge to the new laws is listed in the Supreme Court for 6 January 2027.",
+      "src": {
+        "t": "ANI, 31 December 2026",
+        "u": "https://www.aninews.in/news/national/general-news/centre-constitutes-delimitation-commission-retired-sc-judge-satish-chandra-sharma-to-head-panel-cec-gyanesh-kumar-named-ex-officio-member20261231015217/"
+      }
+    },
+    {
       "id": "katakey",
       "name": "Justice B.P. Katakey Committee",
       "gs": [

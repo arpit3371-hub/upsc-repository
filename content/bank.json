@@ -1512,7 +1512,7 @@
       "t": "Indra Sawhney v. Union of India",
       "u": "https://en.wikipedia.org/wiki/Indra_Sawhney_and_Others_v._Union_of_India"
     },
-    "checked": "2026-12-23",
+    "checked": "2027-01-01",
     "gs": [
       "GS1",
       "GS2"
@@ -1535,7 +1535,7 @@
       "t": "Bar and Bench",
       "u": "https://barandbench.com/unconstitutional-triple-talaq-supreme-court/"
     },
-    "checked": "2026-12-23",
+    "checked": "2027-01-01",
     "gs": [
       "GS1"
     ]
@@ -5708,6 +5708,28 @@
     "gs": [
       "GS1",
       "GS2"
+    ]
+  },
+  {
+    "id": "kcc-2027",
+    "type": "law",
+    "title": "New rules for the Kisan Credit Card",
+    "meta": "Reserve Bank of India, for loans from 1 January 2027",
+    "topics": [
+      "c04",
+      "c02"
+    ],
+    "gist": "The Reserve Bank issued final directions in June 2026, and they apply to loans sanctioned from 1 January 2027. Short and long term needs of a farmer are joined in one limit that runs for six years. Above ₹2 lakh each bank decides on security and margin.",
+    "use": "Farm credit, financial inclusion, animal husbandry and fisheries.",
+    "line": "A field needs money by the season, and the farmer needs a bank that knows the season.",
+    "src": "Reserve Bank of India, directions of June 2026",
+    "link": {
+      "t": "Reserve Bank of India, press release",
+      "u": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=62981"
+    },
+    "checked": "2027-01-01",
+    "gs": [
+      "GS3"
     ]
   }
 ]

@@ -1550,15 +1550,15 @@
       "b11",
       "c02"
     ],
-    "gist": "A union of women in informal work that joined organising with a cooperative bank, insurance and childcare.",
+    "gist": "A union of women in informal work that joined organising with a cooperative bank, insurance and childcare. It names more than 3.2 million women as its members.",
     "use": "Informal labour, women's organisations, social security.",
     "line": "SEWA gave informal women workers a name, a union and a bank.",
-    "src": "SEWA",
+    "src": "SEWA, own figures of 2026",
     "link": {
       "t": "Harvard, Mittal Institute",
       "u": "https://mittalsouthasiainstitute.harvard.edu/2022/11/ela-bhatt/"
     },
-    "checked": "2026-12-23",
+    "checked": "2027-01-01",
     "gs": [
       "GS1",
       "GS2",
@@ -1573,15 +1573,15 @@
     "topics": [
       "a08"
     ],
-    "gist": "Fertility is below the replacement level of 2.1; the National Family Health Survey of 2019 to 2021 had put it at 2.0. Six northern States are still above replacement, while Delhi is at 1.2.",
+    "gist": "Fertility is below the replacement level of 2.1. The National Family Health Surveys of 2019 to 2021 and of 2023-24 both put it at 2.0. Six northern States are still above replacement, while Delhi is at 1.2.",
     "use": "Demographic dividend, regional variation, delimitation debate.",
     "line": "India's population question is now less about how many and more about how old and how skilled.",
-    "src": "SRS Statistical Report 2024; NFHS-5",
+    "src": "SRS Statistical Report 2024; NFHS-5 and NFHS-6",
     "link": {
       "t": "SRS 2024 report, The Wire",
       "u": "https://m.thewire.in/article/health/all-the-states-except-six-in-north-india-are-below-replacement-fertility-levels-govt-report-suggests"
     },
-    "checked": "2026-12-23",
+    "checked": "2027-01-01",
     "gs": [
       "GS1"
     ]
@@ -5730,6 +5730,27 @@
     "checked": "2027-01-01",
     "gs": [
       "GS3"
+    ]
+  },
+  {
+    "id": "bardoli-1928",
+    "type": "study",
+    "title": "Bardoli Satyagraha",
+    "meta": "Gujarat, 1928",
+    "topics": [
+      "a03"
+    ],
+    "gist": "Peasants of Bardoli refused to pay after the land revenue had been raised by 22%. Vallabhbhai Patel led a disciplined and peaceful campaign. The Broomfield and Maxwell inquiry found the increase unjustified and cut it to about 6%. The name Sardar for Patel goes back to this struggle.",
+    "use": "Peasant movements, leadership, organisation without violence.",
+    "line": "The peasants kept accounts as carefully as the collector did, and they won with arithmetic.",
+    "src": "Report of the Broomfield and Maxwell inquiry",
+    "link": {
+      "t": "Wikipedia, Bardoli Satyagraha",
+      "u": "https://en.wikipedia.org/wiki/Bardoli_Satyagraha"
+    },
+    "checked": "2027-01-01",
+    "gs": [
+      "GS1"
     ]
   }
 ]

@@ -1051,7 +1051,7 @@
       "t": "Directorate of Equality, Iceland",
       "u": "https://island.is/en/o/directorate-of-equality/news/new-requirements-for-reporting-on-the-gender-pay-gap"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-31",
     "topics": [
       "a07",
       "c01"
@@ -1300,7 +1300,7 @@
       "t": "Nehru Report",
       "u": "https://en.wikipedia.org/wiki/Nehru_Report"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-31",
     "gs": [
       "GS1",
       "GS2"
@@ -5599,6 +5599,28 @@
     "checked": "2026-12-31",
     "gs": [
       "GS3"
+    ]
+  },
+  {
+    "id": "glocalisation",
+    "type": "thinker",
+    "title": "Glocalisation",
+    "meta": "Roland Robertson, 1990s",
+    "topics": [
+      "a11",
+      "a06"
+    ],
+    "gist": "The sociologist Robertson brought this word from Japanese business into social science. The Japanese term dochakuka first meant fitting farm methods to local conditions. It says that global goods and ideas are reshaped by local culture instead of simply replacing it.",
+    "use": "Effects of globalisation on Indian society, culture and food.",
+    "line": "The world arrives in every town and has to learn the local language first.",
+    "src": "Roland Robertson on glocalisation, 1990s",
+    "link": {
+      "t": "UGC e-textbook on glocalisation",
+      "u": "https://ebooks.inflibnet.ac.in/soc15/chapter/glocalisation-global-local-and-the-political/"
+    },
+    "checked": "2026-12-31",
+    "gs": [
+      "GS1"
     ]
   }
 ]

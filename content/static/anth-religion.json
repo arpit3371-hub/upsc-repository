@@ -1,0 +1,421 @@
+{
+  "id": "anth-religion",
+  "opt": "anthropology",
+  "topic": "an1l31",
+  "topics": [
+    "an1l31"
+  ],
+  "gs": "Paper I",
+  "subject": "Religion",
+  "title": "Religion: spirits, rituals, magic and those who handle them",
+  "summary": "What religion is and how anthropologists have explained it, from the dreaming ancestor of Tylor to the symbols of Geertz. The sacred and the profane, one god and many, myths and rituals, animism, animatism, fetishism, naturism and totemism, the difference between magic, religion and science, and the persons who serve the unseen. With Indian examples in every chapter.",
+  "intro": "There are peoples without kings, without money and without trousers, but nobody has yet found one without some dealings with the unseen. This is remarkable, since the unseen is by definition difficult to observe. Anthropologists do not ask whether the gods exist. That question belongs to theologians, and in quiet hours to everyone. They ask what people do, say and spend because of them. The answer fills libraries. Even the reader who believes in nothing probably has a pen which must not be lent to anyone before the examination.",
+  "concepts": [
+    {
+      "h": "What is religion? The evolutionary approach",
+      "q": "Discuss the evolutionary approach to the study of religion with reference to Tylor, Marett, Max Müller and Frazer. What are its limitations?",
+      "paras": [
+        "**A word for everything unseen.** Religion is easy to recognise and hard to define. In 1871 **Edward Tylor** proposed what he called a minimum definition, the **belief in spiritual beings**. It has the advantage of brevity. It covers the angel, the ancestor and the ghost in the tamarind tree. Critics missed the ritual, the feeling and the community in it. Others remarked that early Buddhism does not depend on gods. A definition is like a mosquito net. If the holes are too large everything comes in, and if they are too small nobody can breathe.",
+        "**Belief and action.** **James Frazer** understood religion as a **propitiation or conciliation** of powers superior to man, which are believed to direct the course of nature and of human life. It has two parts, a belief and an attempt to please. Whoever believes but does nothing has a theology and no religion. Whoever acts without believing is at least polite. Many wedding guests belong to the second group.",
+        "**The evolutionary question.** The scholars of the nineteenth century wished above all to know how religion **began**. Since nobody had been present, they looked at peoples whom they considered early, and arranged beliefs like steps of a staircase. At the top they usually found themselves. The method is called **classical evolutionism**. We smile about it today. But it had one great merit. It treated the beliefs of a forest people as the work of reason and not of the devil.",
+        "**Tylor and the dream.** Tylor imagined ancient men before two riddles. What makes the difference between a living body and a dead one? And who are the figures that appear in dreams? They joined both answers in one and concluded that man has a **soul**, which leaves the body for a while in sleep and for ever in death. Souls were then attributed to animals, plants and things. Tylor called this doctrine **animism**, from the Latin word for soul. The first philosopher was therefore a man who had slept badly and thought about it at breakfast.",
+        "**From souls to God.** From souls came spirits, from spirits the gods of a **polytheism**, and from these at last one supreme God. Beliefs which had lost their meaning lived on as **survivals**, like the buttons on the sleeve of a coat. We still wish a person health when he sneezes. Nobody remembers which spirit was leaving at that moment, and everybody would be offended if we kept silent.",
+        "**Before the soul.** **Robert Marett** found this ancestor too intellectual. Early man, he thought, danced out his religion before he thought it out. At the beginning stood awe before an impersonal power, for which Marett took the Melanesian word **mana** from the missionary **Robert Codrington**. A canoe that is fast, a spear that hits, a man who succeeds have mana. This stage before animism he called **animatism**. Whoever refuses to leave his chair during a match because it has brought runs understands him at once.",
+        "**The sun and the grammar.** The linguist **Friedrich Max Müller** derived religion from the great spectacle of nature, from sun, dawn, storm and fire. Language, he believed, then played a trick. Names of things became names of persons, and so myths arose. He spoke of a **disease of language**. This theory is known as **naturism**. It impressed readers of the **Rig Veda**. Andrew Lang and others replied that peoples told myths whose languages showed no sign of illness.",
+        "**Frazer's three ages.** Frazer saw first an age of **magic**, in which man believed that he could command nature by the correct trick. When the more thoughtful noticed that the trick did not work, they turned humbly to gods. This was **religion**. Later still they discovered the real laws, and **science** began. The scheme is elegant. It has the disadvantage that all three ages are found today in one and the same hospital corridor.",
+        "**God at the beginning.** Father **Wilhelm Schmidt** turned the staircase upside down. In a work of many volumes, published from **1912** onwards, he collected reports of a high god among the simplest hunters. The oldest religion, he concluded, was a **primitive monotheism**, which had later decayed. He was a scholar and a priest, and his critics thought that on this question the priest had been the quicker of the two. But his material disturbed the simple picture of progress from many gods to one.",
+        "**An Indian test.** India fits badly into such ladders. The **Munda** and the **Ho** know a high being, **Singbonga**, and beside it a crowd of spirits of hill, grove and stream. The village Hindu worships the goddess of smallpox at the edge of the village and may in the same evening speak of one God in all things. High and low stages stand here next to each other like pots in a kitchen. Nobody has asked them to evolve.",
+        "**The limits.** Against evolutionism three objections are decisive. First, there is **no evidence** for the beginning. Edward Evans-Pritchard called such reasoning the fallacy of **if I were a horse**. The scholar imagines himself as early man and reports what he would have thought. Second, living peoples are not fossils, for their history is as long as ours. Third, religion is treated as a mistake of the intellect. But people rarely climb a mountain barefoot because of an error in logic.",
+        "**Assessment.** And yet these books are worth reading. Tylor's animism still names something real, and his definition is still the first which students learn. The evolutionists collected the material of the whole world and compared it. They asked the wrong question with enormous diligence. The next generation asked a smaller one, namely what religion does for those who have it. As often happens, the smaller question turned out to be the larger."
+      ],
+      "src": "Edward Tylor, Primitive Culture, 1871; James Frazer, The Golden Bough, abridged edition of 1922; Émile Durkheim, The Elementary Forms of the Religious Life, 1912; UGC e-textbook on religion and magic"
+    },
+    {
+      "h": "Psychological, functional and symbolic approaches",
+      "q": "Compare the psychological and functional approaches to the study of religion. How does the symbolic approach go beyond them?",
+      "paras": [
+        "**From origin to use.** If one cannot know how religion began, one can still observe what it does. Two answers were given. The **psychological** approach looks at the person who is afraid. The **functional** approach in its social form looks at the group that must hold together. The two are not enemies. The frightened person usually has relatives.",
+        "**Malinowski and the sea.** **Bronislaw Malinowski** made the famous observation on the **Trobriand Islands**. In the calm lagoon fishing was safe and reliable, and it was done without magic. On the open sea it was dangerous and uncertain, and there magic surrounded every step. Magic begins where knowledge ends. It does not replace skill, for no islander ever tried to repair a canoe with a spell alone. It gives courage for the rest. Students will know the lagoon as the subject they have revised, and the open sea as the other one.",
+        "**Death.** For Malinowski the greatest source of religion is **death**. The survivors are torn between love and horror. They would like to keep the dead person and to run away from him. Ritual gives them something to do. It says that life goes on and that the village stands by them. Religion is thus a tool of **adaptation**, which relieves tension and restores balance. No theory explains so well why at a funeral so many people are needed to make tea.",
+        "**Freud.** **Sigmund Freud** went down into the cellar of the soul. In **Totem and Taboo** of **1913** he told of a first horde whose sons killed the tyrannical father, ate him and then repented. They forbade the killing of the totem, which stood for the father, and so religion and the prohibition of incest arose. Gods are fathers seen through the eyes of a frightened child. As history the story has found hardly any believers among anthropologists. As a description of certain families it is considered less exaggerated.",
+        "**Durkheim.** For **Émile Durkheim** religion was no illusion and no error. An institution that has carried all societies cannot rest upon a lie. There are, he wrote in **1912**, no religions which are false. What men worship is real, only they are mistaken about its address. It is **society** itself, which was there before us, gives us language and conscience, demands sacrifices and survives us. When the clan gathers and dances, everyone is seized by a power that he does not have alone. Durkheim called this **collective effervescence**. Cricket stadiums confirm it regularly.",
+        "**Radcliffe-Brown.** **Alfred Radcliffe-Brown** built on this. In his study of the **Andaman Islanders** of **1922** he asked what a rite does for the social order. It keeps alive the **sentiments** on which the group depends, above all the feeling of dependence. For him the question whether a belief is true was not the business of the anthropologist. A rite can be useful even when nobody can say why it is performed. This has been observed at inaugurations as well.",
+        "**A quarrel about fear.** The two functionalists contradicted each other. Malinowski said that rites free us from anxiety. Radcliffe-Brown answered that rites often create it. The Andaman father avoids certain foods before a birth, and without the custom he would eat in peace. **George Homans** reconciled them in **1941**. There is a first anxiety, that something may go wrong. The rite calms it. Then comes a second one, whether the rite was done properly. Whoever has wondered on the train whether the lamp in the prayer room was put out safely has passed through both stages.",
+        "**Srinivas in Coorg.** India supplied a classic of this school. **Mysore Narasimhachar Srinivas** showed in **1952** in his book on the **Coorgs** how ritual strengthens the solidarity of the joint family, the village and the wider region. Each festival tells people who belongs together. The same book made the idea of **Sanskritization** widely known. A group that wishes to rise takes over the rites of those above it. The gods receive more visitors, and the neighbours receive a message.",
+        "**What function cannot explain.** Functionalism explains too much. If every rite holds society together, one cannot understand how religion can split a village or start a war. It explains the general use, but not why here a goat is offered and there a coconut. It also has little to say about history. And the pilgrim does not walk for three weeks in order to strengthen social solidarity. He would be surprised to hear it, and his feet would object.",
+        "**Meaning.** **Clifford Geertz** therefore asked in **1966** what religion **means**. He described it as a system of **symbols** that creates powerful and lasting moods and motivations, by giving ideas of a general order of existence and clothing them with an air of reality. Symbols are models **of** the world and models **for** life. They tell how things are and how one should behave. Religion does not remove suffering. It makes suffering bearable, because it gives it a place in a story.",
+        "**Critics and additions.** **Talal Asad** objected that Geertz made a universal definition from a modern Christian idea, in which belief stands in the foreground, and that he forgot power. Who decides which symbol is correct? **Max Weber** had asked much earlier how religious ideas move economic life. Marxists saw in religion comfort and deception at the same time. For **Karl Marx** it was the **opium of the people**, but also, in the same passage, the sigh of the oppressed creature. The second half is quoted less often.",
+        "**Assessment.** Each approach holds a lamp to one side of the elephant. The psychological one shows the fear, the functional one the group, and the symbolic one the meaning. A village festival in Odisha needs all three. A mother asks for the recovery of her child, the lineages take their places in order, and the drama tells how the goddess defeated disorder. The anthropologist writes it down. If he is wise he also accepts the sweets."
+      ],
+      "src": "Bronislaw Malinowski, Magic, Science and Religion; Alfred Radcliffe-Brown, 1922 and 1952; Sigmund Freud, Totem and Taboo, 1913; Clifford Geertz, Religion as a Cultural System, 1966; Émile Durkheim, 1912; UGC e-textbooks on approaches to religion and on belief and rituals"
+    },
+    {
+      "h": "The sacred and the profane, one god and many",
+      "q": "What did Durkheim mean by the sacred and the profane? How useful are this distinction and that between monotheism and polytheism for the study of religion in India?",
+      "paras": [
+        "**Two worlds.** Durkheim defined religion as a unified system of beliefs and practices relative to **sacred things**, that is things set apart and forbidden, which unite in one moral community called a **Church** all those who adhere to them. By Church he meant any community of believers. The essential point is the division of the world. On one side stands the **sacred**, on the other the **profane**, which is the ordinary business of cooking, trading and looking for spectacles.",
+        "**Not good and bad.** The sacred is not simply the good. Durkheim said that good and evil are two kinds of the same thing, namely morals, as health and illness are both states of life. Sacred and profane have nothing in common. Therefore they must be kept apart in space and time. One takes off the shoes, washes, fasts and lowers the voice. A stone on the road is a stone. If somebody puts vermilion on it, one drives round it, and so does the lorry.",
+        "**Nothing is sacred by nature.** Anything can become sacred, a river, a book, a Friday, a piece of cloth. The quality does not lie in the thing. It is **added** by the community. Durkheim compared the totem to a **flag**. A soldier may die for it, though he knows the price of cotton. In Australia the sacred boards called **churinga** might not even be seen by women and by boys who had not been initiated.",
+        "**The Toda dairy.** The **Todas** of the Nilgiris, whom **William Rivers** studied, have made the sacred out of milk. The holiest buffaloes had their own dairy, and it was served by a priest called **palol**. He had to live without women, could not cross a river by a bridge, and spoke with ordinary people only from a distance. The work itself was churning. The greater the holiness, the more complicated the butter. It would be difficult to find a clearer proof that the sacred is made by rules.",
+        "**Purity.** **Mary Douglas** connected the matter in **1966** with order. **Dirt**, she said, is matter out of place. Shoes are not dirty in themselves, but they are so on the dining table. Rules of purity protect the lines by which a society orders its world. This helps to understand caste, food and touch in India. It does not justify them. People who are treated as dirt have good reasons to ask who drew the lines.",
+        "**Doubts.** Is the wall between the two worlds as high as Durkheim thought? **Evans-Pritchard** and others found that many peoples do not separate them so sharply. The Zande leans his spear against the shrine of the ancestors when he does not need it for prayer. In the Indian house the gods live on a shelf in the kitchen, share the smell of the lentils and are woken in the morning. The peasant ploughs, and he also worships the plough. For him the sacred is a season more than a place.",
+        "**Gaya.** **Lalita Prasad Vidyarthi** made the idea useful for the study of pilgrimage. In his book of **1961** on **Gaya** he described a **sacred complex** with three parts. **Sacred geography** comprises the temples, tanks and trees. **Sacred performances** are the rites, above all those for the dead. **Sacred specialists** are the priests, the Gayawal at their head. The scheme fits Varanasi, Ajmer and Amritsar. One may add a fourth part that is found everywhere, the parking space.",
+        "**Many gods.** **Polytheism** is the worship of several gods, who often divide the work among themselves. One sends rain, another looks after smallpox, and a third after examinations. The heaven of a kingdom frequently has a court, with ministers and jealousies. Guy Swanson and others found a connection between complex, layered societies and belief in high gods. In such a world tolerance comes easily. One more god is only one more guest.",
+        "**One God.** **Monotheism** recognises one God who created the world and usually demands moral conduct. Judaism, Christianity and Islam are the great examples, and Sikhism proclaims the One in its first words. The jealous God has no colleagues. Hence unity of doctrine is important, and so is the question who has left it. Yet practice is richer than theory. Saints, angels and tombs help the believer with matters that seem too small for the Almighty, such as a lost cow.",
+        "**Between the two.** Reality often lies between. Max Müller coined the word **henotheism** for the Vedic poet who praises each god in turn as if he were the highest. In the religion of the **Nuer**, according to Evans-Pritchard, one Spirit appears in many forms, so that it may be called monotheistic or polytheistic, depending on where one stands. Many tribes of India combine a distant creator with busy local spirits. The creator is respected. The offerings go to those who can cause trouble.",
+        "**No ladder.** Tylor saw a progress from many gods to one, and Schmidt a decline from one to many. Neither can be proved. The two forms are better seen as different ways of ordering the unseen. A Hindu may be a polytheist in the temple, a monotheist in prayer and a monist in philosophy, and he may manage all this before lunch. Census forms have never been able to record it. They provide one box.",
+        "**Assessment.** The pair of sacred and profane remains one of the most useful tools of anthropology, if it is used as a question and not as an answer. Where do people draw a line? Who may cross it, and at what price? In India these questions lead from the dairy of the Todas to the entry of women and Dalits into temples. Many battles over the Constitution have been fought at the threshold of a sacred place. The threshold is low, but it has a long history."
+      ],
+      "src": "Émile Durkheim, The Elementary Forms of the Religious Life, 1912; William Rivers, The Todas, 1906; Lalita Prasad Vidyarthi, The Sacred Complex in Hindu Gaya, 1961; Mary Douglas, Purity and Danger, 1966; Edward Evans-Pritchard, Nuer Religion, 1956; UGC e-textbook on belief and rituals"
+    },
+    {
+      "h": "Myths and rituals",
+      "q": "What are myths and rituals? Discuss the relationship between them and the anthropological theories that explain them.",
+      "paras": [
+        "**Myth is not a lie.** In daily speech a myth is something that is not true, for example that a dry cough can be cured by one more cup of tea. In anthropology a **myth** is a sacred story about how the world, death, a custom or a people came into being. Those who tell it take it seriously. It differs from the **legend**, which speaks of heroes in historical time, and from the **folktale**, which is told for pleasure. The borders are open, and grandmothers cross them without a passport.",
+        "**The charter.** Malinowski protested in **1926** against scholars who read myths in the armchair as poor astronomy. In the Trobriands he saw that a myth **works**. It tells that the first ancestors of a clan came out of the ground at a certain spot, and thereby proves that the clan owns the garden there. Myth is a **charter** for institutions. It gives them age and dignity. Modern institutions have foundation stories as well. Few of them would survive an inspection of the records.",
+        "**An Indian charter.** Such charters are common in India. Many castes possess a story of how they once were higher and lost their rank through an accident, a curse or excessive kindness. **Santal** tradition tells how the forbidden marriages of the first brothers and sisters ended when the clans were created. The story orders society and the past at the same time. A person who wishes to change his position therefore begins with his myth. He looks for a better great-grandfather.",
+        "**The grammar of myth.** **Claude Lévi-Strauss** was interested neither in truth nor in use. He asked how myths **think**. They work with **oppositions** such as life and death, raw and cooked, nature and culture, and look for something in the middle that softens the contradiction. In many North American stories this is the trickster, a raven or a coyote, who eats what is dead but does not kill. Single myths make little sense, but all versions together do. Critics admired the brilliance and asked whether the Indians had been informed.",
+        "**Ritual.** A **ritual** is a formal and repeated action, prescribed by tradition and related to things which are held sacred. It has its order, its words and its proper time. Whether it warms the heart of the participant is secondary. What counts is that it is done correctly. In this it resembles filling in a form, except that at the end one often gets something to eat.",
+        "**Kinds of ritual.** Rites may be sorted by their purpose. **Calendrical** rites follow the seasons, as **Sarhul** in Chotanagpur greets the flowering of the sal tree. **Rites of crisis** answer illness or drought. **Rites of passage** accompany birth, puberty, marriage and death. **Rites of intensification** strengthen the group as a whole. In a **rite of rebellion** the order is turned upside down for a day, so that it can stand up refreshed on the next.",
+        "**Three steps.** **Arnold van Gennep** discovered in **1909** that all rites of passage have the same plan. First comes **separation** from the old state. Then follows **transition**, in which one is neither the one nor the other. At the end stands **incorporation** into the new state. The Hindu bride leaves her house in tears, spends days between two families, and enters the new home by overturning a pot of rice with her foot. The rice has to be swept up. This also belongs to the new state.",
+        "**Betwixt and between.** **Victor Turner** looked more closely at the middle phase among the **Ndembu** of today's Zambia. He called it **liminal**, from the Latin word for threshold. Rank, property and name are taken away. The novices are equal, and among them grows a warm fellowship, **communitas**. Society needs both, structure and its interruption. Pilgrims know this state. On the road to **Pandharpur** a clerk and a peasant share one blanket. At home they return to separate cups, though research has shown that in the pilgrimage too some differences walk along.",
+        "**Which came first?** **William Robertson Smith** held that in ancient religion the rite came first and the myth was its explanation. Others saw rites as performed myths. **Clyde Kluckhohn** showed in **1942** that neither can claim the first place everywhere. There are myths without rites and rites without myths. Mostly they support each other, the one by words and the other by deeds. They resemble an old couple. Nobody remembers who began, and each finishes the sentences of the other.",
+        "**Great and little traditions.** **McKim Marriott** studied the festivals of a village in Uttar Pradesh, which he called **Kishan Garhi**. He saw two movements between the **little tradition** of the village and the **great tradition** of the texts. In **universalization** a local custom rises and receives a Sanskrit form. In **parochialization** a learned rite comes down and is adapted to the village. In this way a goddess of the great tradition ends up as a small figure of cow dung on the wall. She seems to feel at home there.",
+        "**Rituals in motion.** Rituals are said to be unchangeable, and they change all the time. Weddings that used to last a week now fit into a weekend. Durga stands in pavilions which imitate foreign monuments. Priests recite over the telephone. Tribal festivals become State holidays and meet the loudspeaker. **Eric Hobsbawm** and **Terence Ranger** showed that many venerable traditions were **invented** not long ago. A tradition needs surprisingly little time to become ancient. Three repetitions and a committee are enough.",
+        "**Assessment.** Myth and ritual tell a people who it is, the one by story and the other by step and gesture. They can unite and they can exclude. Women and lower castes have often been absent from the sacred stage or stood on it in minor roles, and they have answered with **songs and stories of their own**. The anthropologist listens to both versions. The official one is usually better dressed. The other one is as a rule more amusing."
+      ],
+      "src": "Bronislaw Malinowski, Myth in Primitive Psychology, 1926; Arnold van Gennep, The Rites of Passage, 1909; Victor Turner, The Ritual Process, 1969; Claude Lévi-Strauss, The Structural Study of Myth, 1955; McKim Marriott, 1955; UGC e-textbook on belief and rituals"
+    },
+    {
+      "h": "Forms of religion in tribal and peasant societies",
+      "q": "Describe animism, animatism, fetishism, naturism and totemism with suitable examples. How do tribal and peasant religions differ and meet in India?",
+      "paras": [
+        "**Five words.** The syllabus names five forms of religion. They were invented by scholars and not by believers. No Santal has ever introduced himself as an animist. The words describe **elements**, several of which usually occur together. They are not five religions with five offices. Whoever uses them in the examination should say so in the first paragraph and will make a good impression.",
+        "**Animism.** **Animism** is the belief that not only men but also animals, trees, hills and streams have a soul or are inhabited by spirits. These beings have a will, and so one can speak, bargain and quarrel with them. Before a tree is felled its spirit is asked for pardon. The **Maler** of the Rajmahal Hills see the world as full of spirits. **Vidyarthi** described their life in **1963** as a complex of **nature, man and spirit**, in which none of the three can be understood alone. Ecologists have arrived at a similar opinion, by a longer route and with more footnotes.",
+        "**Animism thought anew.** For a long time the word sounded like a mistake. **Nurit Bird-David**, who worked among the **Nayaka** in the forests of the Nilgiris, has suggested another reading. For them a hill or an elephant is a person because one stands in a **relationship** to it, and not because one has a false theory of its inside. We too talk to the car on a cold morning. We do so for the same reason, and with the same success.",
+        "**Animatism.** **Animatism** is the belief in an **impersonal** power that can dwell in persons and things. **Codrington** reported in **1891** of the Melanesian **mana** that it is not physical and in a way supernatural, but shows itself in physical force or in any kind of excellence. One can gain and lose it. The Sioux speak of **wakan** and the Iroquois of **orenda**. **Dhirendra Nath Majumdar** saw a similar idea in the **bonga** of the **Ho**, a power that may live in a hill as well as in a bicycle. A spirit has moods, but mana has a voltage.",
+        "**Fetishism.** Portuguese sailors gave the name **feitiço** to the charms of West Africa. **Charles de Brosses** made a theory of it in **1760** and spoke of **fetishism**. A **fetish** is an object, for example a tooth, a stone or a bundle, in which a power lives or to which it is bound. It is cared for, and if it fails it may be scolded or thrown away. The word was often used with contempt and is avoided today for whole religions. The thing itself is widespread. It hangs from the mirror of many taxis in the form of a lemon with seven chillies.",
+        "**Naturism.** **Naturism** means the worship of the great phenomena of nature, of sun, moon, fire, rivers and mountains. It is found in the hymns of the Veda and in the **Donyi-Polo** faith of **Arunachal Pradesh**, whose name means Sun and Moon. At **Chhath** in Bihar the setting sun is honoured before the rising one, which is a rare courtesy. The theory that all religion arose from such worship has been given up. The worship has not.",
+        "**Totemism.** In **totemism** a clan stands in a special relation to an animal, a plant or, more rarely, a thing. The word comes from the language of the **Ojibwa** of North America. Members bear its name, often think of it as an ancestor, do not kill or eat it, and do not marry within the group. Among the **Munda**, **Oraon** and **Santal** many clans are named after animals and plants, such as tortoise, tiger or a kind of fish. A man of the tiger clan enjoys a certain respect. The man of the paddy clan has a more difficult question to answer at every meal.",
+        "**What is a totem for?** Durkheim considered totemism the most elementary form of religion, because in the totem the clan worships itself. **Alexander Goldenweiser** showed in **1910** that its features do not always occur together. **Radcliffe-Brown** saw in it a part of the ritual relation of man to nature. **Lévi-Strauss** finally dissolved the problem in **1962**. Species are chosen not because they are good to eat, but because they are **good to think**. The differences between bear and eagle serve to express the difference between two clans. Political parties have understood this and carry elephants and lotuses on their flags.",
+        "**Ancestors, groves and snakes.** Other forms belong to the picture. The **Khasis** held that no clan can prosper which neglects its dead, and **Gurdon** compared their rites with those of Japan. He also reports the fear of the **thlen**, a giant snake that demanded human blood and brought wealth to its keeper. **Sacred groves** in Meghalaya, Jharkhand and the Western Ghats protect plants which have disappeared elsewhere. The gods were the first forest officers. They had no jeep, but nobody dared to bribe them.",
+        "**Peasant religion.** **Peasant** communities live with a temple, a market and a book in the background. They worship village deities, often goddesses of illness such as **Shitala**, keep vows and honour saints of several religions at the same tomb. **Robert Redfield** saw in them a bridge between little and great traditions. Tribal religion has no founder, no scripture and mostly no permanent temple. Peasant religion shares gods with a whole civilisation. In between lie centuries of neighbourhood, and nobody has put up a customs post.",
+        "**Conversion and revival.** The gods of the tribes have been under pressure from several sides. Missions brought schools and a new faith, and Hindu influence brought new festivals and new prohibitions. In answer arose movements such as the **Birsaite** faith of the Munda and the reformed **Donyi-Polo** with prayer halls. In the Census of **2011** nearly **50 lakh** persons gave **Sarna**, the faith of the sacred grove, as their religion. In **2020** the Assembly of **Jharkhand** asked for a separate code for it. A grove that had managed for centuries without paper now needs a number.",
+        "**Assessment.** The five terms are useful as long as one remembers that they are drawers made by a visitor. The people themselves have the whole cupboard. When the **Dongria Kondh** of Odisha defended the hill of their god **Niyam Raja** against a mine, the Supreme Court in **2013** left the question of their religious rights to the village assemblies, and these said no. For the company the hill was bauxite. For the Kondh it was a person of high rank. It was one of the rare occasions on which a mountain has won a case."
+      ],
+      "src": "Edward Tylor, 1871; Robert Codrington, The Melanesians, 1891, as quoted by Durkheim; Émile Durkheim, 1912; Claude Lévi-Strauss, Totemism, 1962; Philip Gurdon, The Khasis, 1907; Lalita Prasad Vidyarthi, The Maler, 1963; Census of India, 2011; UGC e-textbook on religion and magic"
+    },
+    {
+      "h": "Magic, religion and science",
+      "q": "Distinguish between magic, religion and science. Critically examine the views of Frazer, Malinowski and Evans-Pritchard.",
+      "paras": [
+        "**Three ways of coping.** The rain does not come. The farmer can calculate, pray or pour water over a frog. The first is a beginning of **science**, the second is **religion**, and the third is **magic**. In practice he does all three, and in this order or another. The scholar would like to keep them in separate jars. The farmer would like to have rain.",
+        "**The laws of magic.** Frazer found that magic rests on two principles. By the **Law of Similarity** like produces like. From this comes **homoeopathic** or **imitative** magic. One makes a figure of the enemy and pierces it. By the **Law of Contact** things that were once joined continue to act upon each other. This is **contagious** magic. It works with hair, nails, clothing or footprints. Both together he called **sympathetic magic**. Whoever has ever torn up a photograph after a disappointment has used the two laws at once.",
+        "**The frog of the Central Provinces.** Frazer had an Indian example. In the **Central Provinces** people tied a **frog** to a rod covered with green leaves of the **neem** tree and carried it from door to door, singing that it might send the jewel of water. In Chotanagpur, according to the UGC textbook, stones are rolled down a hill so that the noise resembles thunder. The logic is clear. Nature is given a hint. That she so rarely takes it has not harmed the custom.",
+        "**Black and white.** Magic can be sorted by its aim. **Productive** magic is to help the garden, the hunt and the boat. **Protective** magic keeps away illness, theft and the evil eye. **Destructive** magic is meant to harm. The first two are done openly and are called **white magic**, and the third is secret and called **black magic**. The same person often knows all three. A locksmith too learns how doors are opened.",
+        "**The bastard sister of science.** For Frazer magic and science are related. Both assume that nature follows **fixed laws** and that nobody needs to be begged. But magic applies the laws of thought wrongly. He called it the **bastard sister of science**. Religion on the other hand assumes that the world is governed by persons who can be moved by prayer. The magician commands, the priest implores and the scientist measures. The patient, who consults all three, pays three bills.",
+        "**The missing Church.** Durkheim drew the line elsewhere. Religion unites its followers in a moral community. Magic has only **clients**. There is, he wrote, **no Church of magic**. The relation between magician and customer is like that between doctor and patient. One goes when one has a complaint, and one does not greet the other patients. The distinction is helpful, although some magic is performed by the whole village and for the whole village.",
+        "**Malinowski's map.** Malinowski showed that every people, however simple, possesses **real knowledge**. The Trobriander knows soil, wind and tides, and uses them. Where this knowledge reaches its limit, magic begins. Magic has a **practical** aim outside itself. Religion is an **end in itself**. A rite to protect the birth of a child is magic. A rite to celebrate the birth is religion. Science lives in the profane world of reason and observation, and the other two in the sacred. So the three live side by side in one man, and do not follow one another like dynasties.",
+        "**Reason among the Azande.** **Evans-Pritchard** gave the deepest answer in **1937**. A granary collapses and kills those who were sitting in its shade. The **Azande** know perfectly well that termites had eaten the posts. But why did it fall at that moment, and upon these persons? This is the work of **witchcraft**. Our science answers the question how, and calls the rest chance. The Azande do not accept chance. It is an exacting attitude. Insurance companies share it.",
+        "**Why does failure not refute it?** The Azande were not stupid, and they noticed that spells and oracles sometimes failed. But they had an explanation each time. The poison was old, a taboo had been broken, or a stronger magic had interfered. Within the system each doubt is answered by another part of the system. **Robin Horton** compared African thought with scientific theory and saw both likeness and difference. The great difference is that science offers a reward to the person who proves the teacher wrong. At least it does so in principle.",
+        "**Magic as language.** **Stanley Tambiah** suggested that one should not measure magic by its results. A spell is a **performative** act, like a promise or a blessing. When the judge says that you are married, the sentence does not describe a fact but creates one. Magic expresses a wish in a form that others can see and share. Nobody asks a birthday candle for proof of its effect. One blows, and everyone claps.",
+        "**Side by side today.** The three have not separated. Rockets are launched after a visit to a temple. Surgeons have lucky caps. In Indian villages, and in towns too, the sick visit the clinic and the healer, and explain that the one works against the fever and the other against its cause. Trouble begins where magic replaces treatment. Laws such as that of **Maharashtra** of **2013** against black magic punish fraud and cruelty, and not faith. The line between them is drawn case by case.",
+        "**Assessment.** Frazer's distinction is still the clearest and his history the weakest. Malinowski shows when people turn to magic, and Evans-Pritchard shows how they think in doing so. Between the three there are differences of **attitude**, command, prayer and test, more than of peoples or ages. Every mind keeps all three in stock. An honest student will admit that on the evening before the result he owns a library, a prayer and a lucky pen."
+      ],
+      "src": "James Frazer, The Golden Bough; Émile Durkheim, 1912; Bronislaw Malinowski, Magic, Science and Religion; Edward Evans-Pritchard, Witchcraft, Oracles and Magic among the Azande, 1937; Stanley Tambiah, 1990; UGC e-textbook on religion and magic"
+    },
+    {
+      "h": "Priest, shaman, medicine man, sorcerer and witch",
+      "q": "Distinguish between the priest, the shaman, the medicine man, the sorcerer and the witch. What part do they play in tribal societies of India?",
+      "paras": [
+        "**A profession older than others.** Some persons are better at dealing with the unseen, or at least say so. Many scholars have held that the religious specialist was the first specialist at all. In small societies he hunts and digs like the others and practises in the evening. Where there is a surplus he can live from his office. The textbook lists shaman, sorcerer or witch, medium and priest. In life one person may carry several of these titles, as in small towns the photographer also sells insurance.",
+        "**The priest.** The **priest** holds an **office**. He has learnt the rites, serves a permanent cult and acts for the whole community at fixed times. His power belongs to the post and not to him. If he falls ill, another can take his place, and the god does not notice. Usually he inherits his office or is appointed. Priests are found mainly in farming societies with settled villages. He speaks **to** the gods on behalf of men, in a language that both sides have to regard as correct.",
+        "**Indian priests.** The **pahan** serves the sacred grove of the Mundas and Oraons, and the **naeke** that of the Santals. Among the **Khasis** the **lyngdoh** is the priest of a clan or State, and in some small States he was even its ruler. The Todas had, as we have seen, the **palol** in the sacred dairy. The Brahman of the great tradition is a priest as well, but his rank does not depend on his doing this work. The pahan opens the season. Until he has offered the first sal flowers, a careful woman does not put them in her hair.",
+        "**The shaman.** The word **shaman** comes from the **Tungus** languages of Siberia. The shaman is called by the spirits, often through an illness which nobody can cure. He learns to master the **trance**. With drum and song he sends his soul on a journey or lets a spirit speak through him. **Mircea Eliade** saw in this ecstasy the heart of shamanism. The spirits come to him, or he goes to them. In contrast to the priest his authority is **personal**. It must be proved again at every performance, like that of a singer.",
+        "**The bride of the spirit.** **Verrier Elwin** described the **Saora** of Odisha in **1955**. Beside hereditary priests almost every village had a male or female shaman, called **kuran** and **kuranboi**. The shamanin is married to a **tutelary spirit** from the underworld, who has often courted her in dreams since she was a girl. In trance she lends her voice to him and to the dead. She heals, comforts and settles quarrels. She may have an earthly husband too. He has to live with the thought that his rival never grows old.",
+        "**Why women?** **Ioan Lewis** noticed in **1971** that in many societies possession strikes mainly those who have little to say, women and poor men above all. The spirit may demand new clothes, rest or respect, and nobody can refuse a spirit. He spoke of **peripheral cults**. Possession is then a protest in a permitted form. The explanation is not complete, for it does not do justice to the art and the faith of these women. But many a daughter-in-law will understand the spirit's demands.",
+        "**The medicine man.** The **medicine man** is a healer. He knows herbs, massage and bones, and he also knows spells, since an illness has two sides. The Santal **ojha** finds out by means of oil and leaves which spirit or which person has caused the trouble. The Todas distinguished the **teuol**, a diviner who danced and spoke as the mouth of a god, from the priests of the dairy. Part of this knowledge is real medicine, and research on plants has profited from it. The healer has besides one remedy which hospitals run out of. He has time.",
+        "**Sorcerer and witch.** Both do harm by unseen means, but in different ways. The Azande drew the distinction which has become classical. **Witchcraft** is an inborn power, a substance in the body which is inherited and may work without the knowledge of its owner. **Sorcery** is learnt. The sorcerer uses spells, bones, hair and medicines on purpose. In theory the sorcerer can therefore be caught with his tools. The witch has none, and for this very reason nobody can prove his innocence. In many societies the two are not separated so neatly.",
+        "**What are witches good for?** **Clyde Kluckhohn** found in **1944** that among the **Navaho** the fear of witches gave an outlet to anger that could not be shown otherwise, and warned the rich and the old to share. Accusations follow the lines of tension between neighbours, wives and heirs. **Max Marwick** spoke of a **strain gauge** of society. A stranger is rarely accused. One needs to know a person rather well to consider him capable of everything.",
+        "**The victims.** For those accused the function is no comfort. In parts of **Jharkhand**, **Bihar**, **Odisha**, **Assam** and other States women have been driven out, beaten and killed as witches. Often they were widows or had land that a relative wanted. The local diviner, the **jan guru** of the Santals, names the guilty one. Bihar passed the first special law in **1999**, and Jharkhand, Odisha, Assam and others followed. **Birubala Rabha** of Assam, who fought against the practice for decades, received the **Padma Shri** in **2021**. A law can punish the crowd. To convince it, one needs a teacher, a nurse and a road.",
+        "**Priest and shaman compared.** The great contrast remains that between **office** and **gift**. The priest stands for order, calendar and repetition. The shaman stands for crisis, call and improvisation. Max Weber knew the same pair as **priest and prophet**. Societies need both. When the harvest is due one sends for the priest, and when the child has fever in the middle of the night for the other. It has been observed that he also comes more quickly.",
+        "**Assessment.** These figures lose some of their clients to the clinic and win others through television. The astrologer has an application, and the healer a visiting card. But as long as people ask not only what is wrong with them but also why it happened to them, somebody will offer an answer. Anthropology does not have to share the answer. It has to understand the question, and to stand by the woman whom the answer accuses."
+      ],
+      "src": "William Rivers, The Todas, 1906; Philip Gurdon, The Khasis, 1907; Verrier Elwin, The Religion of an Indian Tribe, 1955; Edward Evans-Pritchard, 1937; Clyde Kluckhohn, Navaho Witchcraft, 1944; UGC e-textbook on magico-religious functionaries"
+    }
+  ],
+  "sections": [
+    {
+      "h": "Forms of religion",
+      "paras": [],
+      "table": {
+        "head": [
+          "Form",
+          "Main idea",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Animism",
+            "Souls and spirits in nature",
+            "Maler, Munda and Santal spirits"
+          ],
+          [
+            "Animatism",
+            "Impersonal power",
+            "Mana in Melanesia, bonga among the Ho"
+          ],
+          [
+            "Fetishism",
+            "Power bound to an object",
+            "Charms of West Africa"
+          ],
+          [
+            "Naturism",
+            "Worship of sun, moon, rivers",
+            "Donyi-Polo, Vedic hymns"
+          ],
+          [
+            "Totemism",
+            "Clan linked with animal or plant",
+            "Munda, Oraon, Ojibwa"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Magic, religion and science",
+      "paras": [],
+      "table": {
+        "head": [
+          "Point",
+          "Magic",
+          "Religion",
+          "Science"
+        ],
+        "rows": [
+          [
+            "Attitude",
+            "Command",
+            "Prayer",
+            "Test"
+          ],
+          [
+            "Aim",
+            "Practical result",
+            "End in itself, meaning",
+            "Knowledge and use"
+          ],
+          [
+            "Social form",
+            "Practitioner and client",
+            "Moral community",
+            "Open community of critics"
+          ],
+          [
+            "Failure is explained by",
+            "Wrong performance or counter magic",
+            "Will of the god",
+            "Revision of the theory"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Specialists of the unseen",
+      "paras": [],
+      "table": {
+        "head": [
+          "Person",
+          "Source of power",
+          "Task",
+          "Indian example"
+        ],
+        "rows": [
+          [
+            "Priest",
+            "Office and learning",
+            "Regular public rites",
+            "Pahan, naeke, lyngdoh"
+          ],
+          [
+            "Shaman",
+            "Call by spirits, trance",
+            "Healing, contact with the dead",
+            "Kuran and kuranboi of the Saora"
+          ],
+          [
+            "Medicine man",
+            "Learnt knowledge and spells",
+            "Cure, finding the cause",
+            "Santal ojha"
+          ],
+          [
+            "Sorcerer",
+            "Learnt technique",
+            "Harm on purpose",
+            "Feared in many villages"
+          ],
+          [
+            "Witch",
+            "Inborn power, by belief",
+            "Harm, perhaps unknowingly",
+            "Victims of accusation, often widows"
+          ]
+        ]
+      }
+    }
+  ],
+  "traps": [
+    "Tylor stands for animism, and Marett for animatism.",
+    "Mana is an impersonal power and not a spirit.",
+    "Durkheim's opposite of the sacred is the profane and not the evil.",
+    "Frazer, not Malinowski, placed magic, religion and science one after the other.",
+    "Universalization goes up from the village, and parochialization comes down to it.",
+    "A priest holds an office, and a shaman has a personal gift.",
+    "Among the Azande witchcraft is inborn and sorcery is learnt."
+  ],
+  "q": {
+    "text": "\"Magic, religion and science are not stages of history but attitudes of the mind.\" Discuss.",
+    "marks": 20,
+    "frame": [
+      "Introduction: three ways of meeting the unknown.",
+      "Frazer: laws of magic and the three ages.",
+      "Durkheim: moral community and clients.",
+      "Malinowski: lagoon and open sea, practical aim and end in itself.",
+      "Evans-Pritchard: the granary and the question why.",
+      "Indian examples: frog rite, healer and clinic, laws against black magic.",
+      "Conclusion: coexistence instead of succession."
+    ]
+  },
+  "sources": [
+    {
+      "t": "UGC e-textbook: Religion and magic",
+      "u": "https://ebooks.inflibnet.ac.in/antp02/chapter/religion-and-magic/"
+    },
+    {
+      "t": "UGC e-textbook: Anthropological approaches to study religion",
+      "u": "https://ebooks.inflibnet.ac.in/antp02/chapter/anthropological-approaches-to-study-religion/"
+    },
+    {
+      "t": "UGC e-textbook: Belief and rituals",
+      "u": "https://ebooks.inflibnet.ac.in/antp02/chapter/belief-and-rituals/"
+    },
+    {
+      "t": "UGC e-textbook: Magico-religious functionaries",
+      "u": "https://ebooks.inflibnet.ac.in/antp02/chapter/magico-religious-functions/"
+    },
+    {
+      "t": "Edward Tylor: Primitive Culture, 1871",
+      "u": "https://www.gutenberg.org/ebooks/70458"
+    },
+    {
+      "t": "James Frazer: The Golden Bough",
+      "u": "https://www.gutenberg.org/ebooks/3623"
+    },
+    {
+      "t": "Émile Durkheim: The Elementary Forms of the Religious Life",
+      "u": "https://www.gutenberg.org/ebooks/41360"
+    },
+    {
+      "t": "William Rivers: The Todas, 1906",
+      "u": "https://www.gutenberg.org/ebooks/71828"
+    },
+    {
+      "t": "Philip Gurdon: The Khasis, 1907",
+      "u": "https://www.gutenberg.org/ebooks/12786"
+    },
+    {
+      "t": "Edward Evans-Pritchard: Witchcraft, 1935",
+      "u": "https://therai.org.uk//wp-content/uploads/2023/04/witchcraft.pdf"
+    },
+    {
+      "t": "Verrier Elwin: The Religion of an Indian Tribe, review",
+      "u": "https://cambridge.org/core/journals/journal-of-asian-studies/article/abs/religion-of-an-indian-tribe-by-verrier-elwin-london-oxford-university-press-1955-xxiv-597-bibliography-index-655/3A82250F5BEEEB7FE8B093412F7471A7"
+    },
+    {
+      "t": "The Statesman on the Sarna code, 2026",
+      "u": "https://www.thestatesman.com/india/tribal-faith-recognition-back-in-focus-as-jharkhand-writes-to-centre-1503589170.html"
+    }
+  ],
+  "updated": "2026-12-31",
+  "qa": [
+    {
+      "q": "Critically examine the anthropological approaches to the study of religion.",
+      "marks": 20,
+      "words": 400,
+      "paras": [
+        "Anthropology asks not whether a religion is true, but how it arises, what it does and what it means. Three groups of answers can be distinguished, the evolutionary, the psychological and functional, and the symbolic.",
+        "The **evolutionary** approach sought the origin. **Tylor** defined religion in 1871 as the belief in spiritual beings and derived it from dreams and death. From **animism** the way led to polytheism and monotheism. **Marett** placed a stage of impersonal power before it, and **Frazer** arranged magic, religion and science in a row. **Evans-Pritchard** mocked such guesses as reasoning in the manner of \"if I were a horse\". No evidence shows the beginning, and Indian tribes such as the Ho combine a high being with local spirits.",
+        "The **psychological** approach begins with the individual. **Malinowski** observed that Trobrianders used magic on the dangerous open sea and not in the safe lagoon. Religion helps man through crises, above all through death. **Freud** saw in the gods the image of the father, but his story of the first horde has no historical basis.",
+        "The **functional** approach in the sense of **Durkheim** looks at the group. In the sacred, society worships itself, and the common rite renews its unity. **Radcliffe-Brown** and, for India, **Srinivas** in his study of the Coorgs in 1952 followed this path. It explains cohesion better than conflict, and it has little to say about history.",
+        "**Geertz** turned to meaning in 1966. Religion is a system of symbols that gives an image of the world and a guide for life. **Asad** objected that he overlooked power and generalised a modern Christian idea of belief.",
+        "**The approaches do not cancel each other. The first asks where the river comes from, the second why people bathe in it, and the third what they see in the water.**"
+      ],
+      "plus": [
+        {
+          "b": "India",
+          "t": "Vidyarthi, 1961: sacred geography, performances and specialists at Gaya."
+        },
+        {
+          "b": "Debate",
+          "t": "Schmidt: high gods among hunters against Tylor's sequence."
+        },
+        {
+          "b": "Case",
+          "t": "Niyamgiri, 2013: village assemblies decided on the claim of the Dongria Kondh to their sacred hill."
+        },
+        {
+          "b": "Data",
+          "t": "Census 2011: nearly 50 lakh persons gave Sarna as their religion."
+        }
+      ]
+    },
+    {
+      "q": "What is totemism? Examine the theories about it with Indian examples.",
+      "marks": 15,
+      "words": 250,
+      "paras": [
+        "**Totemism** is the special relation between a social group, usually a clan, and a natural species or, more rarely, an object. The word comes from the Ojibwa. Typical features are the common name, the idea of descent, the ban on killing or eating, and exogamy.",
+        "In India it is found among the **Munda**, **Oraon**, **Santal**, **Gond** and others, whose clans bear names of animals and plants. Members of a clan regard each other as brothers and sisters and do not marry.",
+        "**Durkheim** saw in it the elementary form of religion. The totem is the flag of the clan, and in it the clan honours itself. **Freud** connected it with the murder of the father. **Radcliffe-Brown** explained it as a part of the ritual relation to nature on which people live.",
+        "**Goldenweiser** showed in 1910 that the features do not always occur together. **Lévi-Strauss** concluded in 1962 that totemism is no separate institution but a way of **classifying**. Species are good to think, because their differences can express differences between groups.",
+        "In India the totem today often serves as a surname and a sign of identity, while the food taboos weaken. The rule of exogamy mostly remains.",
+        "**The clan did not descend from the tortoise. But it learnt from it how to carry its house along.**"
+      ],
+      "plus": [
+        {
+          "b": "Scholar",
+          "t": "Durkheim used Australian material that he knew only from books."
+        },
+        {
+          "b": "Link",
+          "t": "Protection of species in sacred groves and by clan taboos."
+        }
+      ]
+    },
+    {
+      "q": "Distinguish between a priest and a shaman.",
+      "marks": 10,
+      "words": 150,
+      "paras": [
+        "A **priest** is the holder of an office in an organised cult. He conducts regular rites for the community, has learnt fixed forms and often inherits his position. The **pahan** of the Mundas and the **lyngdoh** of the Khasis are examples.",
+        "A **shaman** is called by spirits, often through illness. In **trance** he travels to them or lends them his voice, and he heals and advises individuals in a crisis. Among the **Saora**, as **Elwin** described in 1955, women shamans are married to a spirit of the underworld.",
+        "The priest's power lies in the office, and that of the shaman in the person. The first speaks to the gods, and the second lets them speak.",
+        "The boundary is not strict. Some persons fill both roles, and with settled farming and the State the priest often gains the upper hand.",
+        "**The priest knows the words by heart. The shaman hopes that they will come to him.**"
+      ],
+      "plus": [
+        {
+          "b": "Scholar",
+          "t": "Lewis, 1971: possession as a voice of the powerless."
+        },
+        {
+          "b": "Comparison",
+          "t": "Weber: priest and prophet."
+        }
+      ]
+    }
+  ]
+}

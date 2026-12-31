@@ -4146,5 +4146,27 @@
    "Law and justice in simple societies"
   ],
   "qa": 3
+ },
+ {
+  "id": "anth-religion",
+  "opt": "anthropology",
+  "topic": "an1l31",
+  "topics": [
+   "an1l31"
+  ],
+  "gs": "Paper I",
+  "subject": "Religion",
+  "title": "Religion: spirits, rituals, magic and those who handle them",
+  "summary": "What religion is and how anthropologists have explained it, from the dreaming ancestor of Tylor to the symbols of Geertz. The sacred and the profane, one god and many, myths and rituals, animism, animatism, fetishism, naturism and totemism, the difference between magic, religion and science, and the persons who serve the unseen. With Indian examples in every chapter.",
+  "concepts": [
+   "What is religion? The evolutionary approach",
+   "Psychological, functional and symbolic approaches",
+   "The sacred and the profane, one god and many",
+   "Myths and rituals",
+   "Forms of religion in tribal and peasant societies",
+   "Magic, religion and science",
+   "Priest, shaman, medicine man, sorcerer and witch"
+  ],
+  "qa": 3
  }
 ]

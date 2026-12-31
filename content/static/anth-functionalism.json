@@ -1,0 +1,416 @@
+{
+  "id": "anth-functionalism",
+  "opt": "anthropology",
+  "topic": "an1l34",
+  "topics": [
+    "an1l34"
+  ],
+  "gs": "Paper I",
+  "subject": "Anthropological theories",
+  "title": "Functionalism and structural functionalism: Malinowski and Radcliffe-Brown",
+  "summary": "The theory that stopped asking where customs come from and asked what they are good for. Its roots in Comte, Spencer and Durkheim, Malinowski and modern fieldwork, his theory of needs and institutions, Radcliffe-Brown on social structure and function, the Andamans and the joking relationship, the quarrel of the two, the criticism by Merton and others, and functionalism in India.",
+  "intro": "The evolutionists asked how old a custom is, and the diffusionists asked from where it was stolen. In the nineteen-twenties two gentlemen in London asked a simpler question. What does it do? Both wanted to found a science of living societies, both were vain, and they could not bear each other. The one saw behind every custom a human being who is hungry, afraid or in love. The other saw a structure that wants to last. From this quarrel came the best books that anthropology has written, and also some of its poorest explanations.",
+  "concepts": [
+    {
+      "h": "A new question: what does it do?",
+      "q": "Explain the rise of functionalism in anthropology. What were its basic assumptions and its intellectual sources?",
+      "paras": [
+        "**The year 1922.** In **1922** two books appeared, the **Argonauts of the Western Pacific** by **Bronislaw Malinowski** and The Andaman Islanders by **Alfred Radcliffe-Brown**. Both dealt with islanders, and both broke with the older anthropology. In the same year died **William Rivers**, the last great diffusionist of Britain. Historians love such years. They need not be proved, only pointed out.",
+        "**The change of question.** **Functionalism** explains a custom by the part that it plays in the **present** life of the society. It does not ask for the first beginning, since nobody was present with a notebook. A watch can be understood without the biography of the watchmaker. One must know what the wheel turns, and which wheel turns it. The older scholars had collected wheels and labelled them by age.",
+        "**The whole.** The most important assumption is that a culture is an **integrated whole**. Economy, religion, kinship and law are connected with one another. Whoever pulls at one thread moves the cloth. If a government forbids a festival, it may find that the marriages, the credit and the repair of the canal have also stopped. From this follows a rule for the researcher. No custom may be described alone. An isolated custom is like a single shoe, about which one can say a great deal and with which one cannot walk.",
+        "**Society as a body.** The comparison with an **organism** is old. **Herbert Spencer** spoke at length of the nerves, vessels and organs of society. **Radcliffe-Brown** wrote in **1922** that every custom of a primitive society plays some part in its life, just as every **organ** of a living body plays a part in the life of the organism. The study of customs is therefore a kind of social **physiology**. It must be separated from the study of origins, as the doctor is separated from the palaeontologist.",
+        "**Durkheim's precaution.** The real teacher was **Émile Durkheim**. In **1895** he demanded that one should seek **separately** the cause that produces a social fact and the function that it fulfils. That a thing is useful does not explain how it came into being. Function for him meant the correspondence between an institution and the needs of the social organism. It was a good precaution, and his English admirers forgot it often. A roof keeps the rain out, but rain has never yet built a roof.",
+        "**Synchronic.** The view is called **synchronic**, directed at one time, in contrast to the **diachronic** view, which follows a thing through the ages. Functionalism is a photograph and history a film. A sharp photograph shows more than a bad film. That the persons in it were moving at the moment of exposure can, however, no longer be seen.",
+        "**Farewell to survivals.** For the functionalist there are no idle customs. **Malinowski** made fun of the **survival**. The horse cab in New York, he wrote, is no longer the best means of transport. But it is not a mere remnant either. It serves for a sentimental ride. It has **changed its function**, and he who pays for it knows exactly what he is getting. The horse alone could speak of a survival.",
+        "**The field.** A question about the present can be answered only by one who is present. So functionalism and long **fieldwork** belong together. The theory needed connections, and connections are noticed only by those who stay until everybody has become bored with them. In a week one sees customs. In a year one sees that the priest owes money to the fisherman, and one understands the sermon better.",
+        "**A practical time.** There was also a practical reason. Britain governed its colonies by **indirect rule**, through local chiefs. For this it was useful to know how these societies worked, and less useful to know what they had been like four thousand years before. Foundations gave money. Functionalism thus became the science of societies which were still working, at a moment when much was being done to disturb them.",
+        "**Two kinds.** One distinguishes the functionalism of **Malinowski**, which begins with the needs of the **individual**, and the **structural functionalism** of **Radcliffe-Brown**, which begins with the **social structure**. The first is close to biology and psychology, the second to the sociology of Durkheim. The same word therefore does not mean the same thing. Many answers in examinations suffer from this, and so did the two gentlemen.",
+        "**An invented school.** **Radcliffe-Brown** wrote later that the Functional School did not exist. It was a **myth invented by Professor Malinowski**. He quoted Malinowski's own words, that he had bestowed the magnificent title on himself, to a large extent out of his own sense of irresponsibility. One seldom sees a school whose one head denies its existence while the other laughs at having founded it. The pupils nevertheless had to pass examinations in it.",
+        "**Assessment.** The new question was a liberation. It ended the endless disputes about origins and gave **dignity** to living peoples, whose customs now had reasons instead of being leftovers. But every question makes blind to what it does not ask. Whoever only asks what a thing is good for will find something in the end, and will forget to ask for **whom** it is good. This omission was noticed about forty years later."
+      ],
+      "src": "Émile Durkheim, The Rules of Sociological Method, 1895; Herbert Spencer, Principles of Sociology; Bronislaw Malinowski, 1922 and 1944; Alfred Radcliffe-Brown, 1922 and 1952; UGC e-textbook on functionalism"
+    },
+    {
+      "h": "Malinowski and the art of fieldwork",
+      "q": "Discuss Malinowski's contribution to the method of fieldwork.",
+      "paras": [
+        "**A Pole in England.** **Bronislaw Malinowski** (1884 to 1942) was born in **Kraków**, which then belonged to Austria. He took his doctorate in **1908** in philosophy, fell ill and read The Golden Bough. In **1910** he went to the **London School of Economics**. He said that Rivers was the Rider Haggard of anthropology and that he himself would be its **Conrad**. Joseph Conrad too was a Pole who wrote in English about distant islands. Modesty was not among the gifts with which he had crossed the Channel.",
+        "**A fortunate misfortune.** When the war broke out in **1914** he was in **Australia**, and as an Austrian subject he was formally an enemy. The authorities treated him kindly and even gave him money for research. In three expeditions he spent about **two years** in the **Trobriand Islands** near New Guinea. The often told story that he was banished there is not true. He merely had good reason not to go home.",
+        "**The famous sentence.** Imagine yourself, he begins, suddenly set down with all your gear, **alone on a tropical beach** near a native village, while the boat that brought you sails out of sight. With this sentence modern ethnography begins. It is good literature and at the same time an instruction. The researcher must lose sight of the boat. That a trader or missionary usually lived round the corner is mentioned by him more softly.",
+        "**Off the verandah.** Until then scholars had sat on the **verandah** of the official and had the natives sent for. Malinowski put up his **tent** in the middle of the village, learnt the language and worked without an interpreter. In the morning he walked through the village and saw what people were cooking, quarrelling about and repairing. After a time nobody noticed him any longer. They regarded him, he says, as a necessary evil, made bearable by gifts of tobacco.",
+        "**The skeleton.** He describes three tasks. The first is the firm **skeleton** of tribal life, the rules of kinship, land and exchange. It must be established completely, with maps, genealogies and tables, from many concrete cases. This he called **statistic documentation**. The ordinary counts as much as the strange. Before him travellers had reported mainly what was strange, and so whole peoples seemed to consist only of festivals.",
+        "**Flesh and blood.** The second task concerns the **imponderabilia of actual life**. How does a man care for his body, with what tone do people talk at the fire, who avoids whom? No informant can be asked about this, for nobody notices it in himself. One has to be **present** and write it down in the diary of the field. He advised the ethnographer to put aside the notebook sometimes and to take part in the games. Whether the Trobrianders thought him gifted has not been handed down.",
+        "**The spirit.** The third task is what people **think** and feel, their sayings, stories and magical formulas in the original language. He called it a **corpus inscriptionum**, as the scholars of antiquity collect inscriptions. The final goal is to grasp the **native's point of view**, his relation to life, to realise his vision of his world. Every ethnographer since then can recite this sentence. It is the national anthem of the discipline.",
+        "**What people do.** He taught further to separate what people **say**, what they **do** and what they think. A Trobriander will solemnly tell you that nobody marries within the clan. Then one hears whispering about the neighbour. Both belong in the book, the **rule** and the way round it. Without the difference an ethnography describes a people of saints. Such a people has not yet been found, although many have reported on it.",
+        "**The great books.** From the islands he drew a whole shelf, on the exchange ring of the **Kula**, on **Crime and Custom** in **1926**, on **sexual life** in **1929** and on the gardens in **Coral Gardens and Their Magic** in **1935**. Each begins with one institution and arrives at the whole society. A necklace of shells leads to canoes, magic, rank and trade. This was functionalism as **art of narration**. It convinced more people than all his definitions.",
+        "**The diary.** In **1967** his widow published his private **diary**. The world read with horror that the master of sympathy had been bored, had cursed his natives in ugly words and had read novels for days. The myth of the perfectly understanding researcher was finished. In a certain way the diary completed the method. The observer is also a human being and belongs in the **picture**, preferably before his death.",
+        "**What he did not see.** **Annette Weiner** went to the same islands in the nineteen-seventies. She found that **women** distribute large quantities of bundles of **banana leaves** at mourning feasts and thereby hold wealth and power. Malinowski had seen the bundles and considered them unimportant. He had lived there for two years. The remark that women know more about it could have been obtained in an afternoon, from any woman.",
+        "**Assessment.** As a method his work is a **revolution** that has never been reversed. Every Indian student who sets out for a village with a tent, a torch and too much luggage follows him. His weaknesses, the silence about traders and officials and about his own person, were discovered with the very measure that he had himself introduced. There is hardly a better certificate for a teacher."
+      ],
+      "src": "Bronislaw Malinowski, Argonauts of the Western Pacific, 1922, Introduction, and A Diary in the Strict Sense of the Term, 1967; Annette Weiner, Women of Value, Men of Renown, 1976; UGC e-textbook on functionalism"
+    },
+    {
+      "h": "Malinowski's theory of needs",
+      "q": "Critically examine Malinowski's theory of needs and his concept of institution.",
+      "paras": [
+        "**The starting point.** The theory was published in **1944**, two years after his death, in **A Scientific Theory of Culture**. It begins with a fact that philosophers like to pass over. Man is an **animal**. He must eat, breathe, sleep, rest and reproduce wherever he lives. This is his **human nature**. Culture is the apparatus with which he solves these tasks. A temple is also part of this apparatus, but one arrives at it only after several floors.",
+        "**What function means.** **Function** is defined as the **satisfaction of a need** by an activity in which human beings cooperate, use artefacts and consume goods. This is a clear definition. It has the advantage that one can test it on every spoon, and the disadvantage that afterwards one knows nothing about soup. For him, however, the spoon leads further, to table manners, to the hearth, to the company at table and so to the family.",
+        "**Seven basic needs.** He names **seven** basic needs with their **cultural responses**. **Metabolism** is answered by the supply of food, **reproduction** by kinship, **bodily comforts** by shelter, **safety** by protection, **movement** by activities, **growth** by training and **health** by hygiene. This table is much loved by examiners. One can remember it by following a baby through its day. It needs everything on the list, and at once.",
+        "**Derived needs.** The answers create new tasks. Whoever builds houses and boats needs tools, order and instruction. These are the **instrumental needs**, and to them correspond **economics**, **social control**, **education** and **political organization**. An animal that is hungry needs food. A man who is hungry needs a job, a ration card and a shop that is open. In this sense culture gives us as many worries as it takes away.",
+        "**Integrative needs.** At the top stand the **integrative** or symbolic needs. Men require **knowledge**, **magic** and **religion**, which give them confidence, meaning and a common mind, and also art and play. Magic, he had observed, fills the gap where knowledge ends and danger begins. The fisherman in the lagoon needs none, and the one on the open sea a great deal. The candidate before the examination hall belongs to the open sea.",
+        "**The chain.** Between the impulse and the satisfaction lies in the case of man a **detour** through culture. The body feels hunger, but it is custom that says when, with whom and what is eaten. A pious Jain and a hungry Naga feel the same emptiness of the stomach and look with very different eyes at the same insect. Culture **shapes** the need itself. With this Malinowski answers those who accuse him of reducing men to stomachs.",
+        "**The institution.** The unit of analysis is not the trait but the **institution**. It is a group of people who have organised themselves for a purpose. Each has a **charter**, that is its purpose and its founding values, **personnel**, **norms**, a **material apparatus**, **activities** and a **function**. The scheme fits a clan, a guild, a temple and a State public service commission. The charter tells what it is for. The function is what really happens. Between the two lies the life of most offices.",
+        "**Principles of union.** Institutions arise everywhere from the same few **principles**. People unite through **reproduction** and descent, through **territory**, through bodily differences of sex and age, through voluntary **association**, through **occupation** and through **rank**. Therefore one can compare cultures although each is different. Here the particularist Malinowski becomes a general scientist. The details vary, but nobody has yet found a people without any of these groups.",
+        "**Culture change.** He was also interested in **change**. In Africa he saw three realities, that of the Europeans, that of the Africans, and a **third** between them that belongs to neither. Mines, missions and towns follow their own laws. This was more modern than his critics admitted. **Jomo Kenyatta** studied in his seminar and wrote Facing Mount Kenya. Later he governed the country. Few supervisors have had a student with so much applied anthropology.",
+        "**The objections.** The needs are **universal**, but customs are **different**. A constant cannot explain a variable. That all men must eat does not explain why some may not eat beef and others no pork. The theory explains why there is marriage at all, and leaves us alone with cross-cousins. Moreover the list is **arbitrary**. One can easily invent an additional need for every additional custom, for instance a need for wrestling with bulls.",
+        "**The circle.** Often the reasoning goes round in a **circle**. How do we know that there is a need? Because there is the custom. Why is there the custom? Because there is the need. Of magic he says that it gives confidence. **Radcliffe-Brown** answered drily that without the rite and the beliefs connected with it people would perhaps not be **anxious** at all. The medicine is sometimes the disease. Every reader of advertisements understands this at once.",
+        "**Assessment.** The theory of needs is the **weaker** part of his work. It is a tidy cupboard for things that we already had. But two thoughts remain. Culture has a **bodily basis**, which later symbolic schools liked to forget, and institutions are to be measured by what they **do** and not by what stands over the door. In the villages of the Trobriands he knew more than in his tables. He would have been offended to hear it, and pleased to be still discussed."
+      ],
+      "src": "Bronislaw Malinowski, A Scientific Theory of Culture, 1944; Alfred Radcliffe-Brown, 1952; UGC e-textbook on functionalism"
+    },
+    {
+      "h": "Radcliffe-Brown: structure and function",
+      "q": "Explain Radcliffe-Brown's concepts of social structure, structural form and function.",
+      "paras": [
+        "**From anarchist to architect.** **Alfred Radcliffe-Brown** (1881 to 1955) was the son of a clerk from Birmingham and was at first called simply **Brown**. At **Cambridge** he read Kropotkin and received the nickname **Anarchy Brown**. Later he added his mother's name, wore a cape and carried a stick. The anarchist became the theorist of order. He is not the only one with this career, but most need a post in the ministry for it. His pupils found him cool, brilliant and a little theatrical.",
+        "**A travelling throne.** After fieldwork in the **Andamans** and in **Western Australia** he held chairs in **Cape Town**, **Sydney**, **Chicago** and **Oxford**. Everywhere he left pupils who thought clearly. He wrote little and lectured without notes. So he became the only missionary of the discipline who really covered all the continents. Malinowski had the better villages. Radcliffe-Brown had the better map of the universities.",
+        "**A natural science.** He wanted a **natural science of society**, which seeks general laws by **comparison**. A single tribe described in ever so much detail remains an example. He distinguished **ethnography**, which describes, from **comparative sociology**, which generalises. He called himself neither a historian nor a psychologist. Chemistry too does not write the biography of each molecule. Whether human beings are obliging enough to behave like molecules remained an open question.",
+        "**Social structure.** Human beings are connected by a complex **network of social relations**. **Social structure**, he says, is this network of **actually existing** relations. It is not an idea in the head but as real as a seashell. It includes groups that last, such as lineages and clans, the relations of person to person, such as father and son, and the differentiation by role and rank. He regarded its study as the most fundamental part of social anthropology.",
+        "**Individual and person.** He separates the **individual** from the **person**. As an individual man is an organism, a bundle of molecules and processes. As a **person** he is a complex of social relations, son, taxpayer, member of a caste and secretary of the cricket club. Anthropology studies persons. If the secretary dies, the individual is burnt or buried, and the post is advertised. The structure does not weep. It fills the vacancy.",
+        "**Structural form.** The relations between particular people change every day through birth, death and quarrel. But the **structural form**, the general pattern, remains almost the same for a long time. A village visited after ten years contains many new faces, and still the potter gives way to the landlord. The field worker sees the first and describes the second. The body too renews its cells and keeps its nose. A political party exchanges its members and keeps its speeches.",
+        "**Function.** The **function** of a recurrent activity, such as a funeral or the punishment of a crime, is the part that it plays in the social life as a whole, and thus the **contribution** that it makes to the **maintenance of the structural continuity**. This is his most quoted definition. Durkheim's word need sounded to him too much like purpose. He preferred **necessary conditions of existence**. Nobody has to want them. They must merely be fulfilled, like the breathing of a sleeping man.",
+        "**Functional unity.** A social system has a **functional unity**, a condition in which all parts work together with enough harmony that no lasting conflicts arise which can neither be settled nor regulated. He called this expressly a **hypothesis** that has to be tested. He did not claim that every custom has a function. The critics have often overlooked these sentences, and so, it must be said, did many of his followers.",
+        "**The limits of the comparison.** He knew too where the comparison with the body **fails**. An animal's structure can be seen without watching it live, whereas social structure is visible only in its functioning. An animal does not change its type. A pig does not become a hippopotamus. But a society can change its structural form and still continue. He himself therefore gave the critics their best argument. They used it and seldom thanked him.",
+        "**Social coaptation.** Order is supported by **sanctions**, by law, ritual and good manners. They adjust the conduct of people to one another, and he speaks of **coaptation**. The Greek terms **eunomia** and **dysnomia** describe good and bad order in a society. He once doubted whether such health could be determined objectively. Durkheim had tried it with **suicide**. It is easier to say that a society has a fever than to find the place for the thermometer.",
+        "**Against conjecture.** He did not reject history. He rejected **conjectural history**. Where there are documents, let them be used. Among peoples without writing the claims about origins cannot be tested, and one should leave them. This was sensible in the Andamans. In **India**, with its inscriptions, chronicles and land records of two thousand years, it was a comfortable excuse, and some fieldworkers accepted it with gratitude.",
+        "**Assessment.** Radcliffe-Brown gave the discipline a precise **language**. Structure, person, sanction, corporate group and lineage are still used by those who smile at him. He had the virtues of a good grammar, clarity, order and economy. He also shares its fault. One can know the grammar of a language perfectly and have no idea what the people are saying to each other. For this one still had to go to Malinowski."
+      ],
+      "src": "Alfred Radcliffe-Brown, Structure and Function in Primitive Society, 1952, with the essays On the Concept of Function in Social Science, 1935, and On Social Structure, 1940; UGC e-textbook on structural functionalism"
+    },
+    {
+      "h": "Radcliffe-Brown at work, and the quarrel of the two",
+      "q": "Compare the functionalism of Malinowski with the structural functionalism of Radcliffe-Brown, with suitable ethnographic examples.",
+      "paras": [
+        "**In the Andamans.** From **1906** to **1908** he studied the people of the **Great Andaman**, near the British penal settlement. Epidemics had already killed most of them, and he worked partly through interpreters. As fieldwork this cannot be compared with the Trobriands. The book became famous through its last chapters, in which he interprets what he had not seen quite so often. He had read Durkheim after his return, and suddenly the islands made sense.",
+        "**The tears of the Andamanese.** When two friends meet after a long separation, they sit down, embrace and **weep** aloud. They weep also at weddings, at peace ceremonies and at mourning. No one is necessarily sad. The weeping is prescribed. It **renews** a bond that had been interrupted or has changed. At our railway stations the same can be seen, only without the rule that one must begin sitting down.",
+        "**Sentiments.** From such examples he drew his theory of **ritual**. A society depends on certain **sentiments** in its members. Ceremonies give them **collective expression**, keep them at the necessary strength and hand them on to the next generation. That is their **social function**. The dance, the painting of the body and the rules about **food** say again and again that you are nothing without the others. In a small forest camp this is not philosophy but a plain fact.",
+        "**The mother's brother.** In parts of **South Africa** a nephew may joke with his **mother's brother** and even take his food, although he has to respect his father's people. The evolutionists saw here a **survival** of mother right. In **1924** Radcliffe-Brown explained it from the present. The tenderness for the mother is **extended** to her brother, who becomes a kind of male mother, and the authority of the father to his sister. In India too the **mama** is the uncle to whom one turns for money and the cinema.",
+        "**Joking.** In many societies certain relatives **must** tease one another, and nobody may take offence. In **1940** he interpreted this **joking relationship** as an answer to a problem. Marriage joins two groups and yet keeps them apart. The relation contains both friendship and possible **enmity**. One can solve this by extreme respect, as in the **avoidance** of the mother-in-law, or by prescribed disrespect. The jokes with the younger **sister-in-law** in northern India need after this no further explanation, and often no further encouragement.",
+        "**Totems.** In **1929** he had said that animals become totems because they are good for the survival of the people. In **1951** he found something better. In Australia **eaglehawk** and **crow** stand for two halves of the tribe, similar and opposed, friends and rivals at the same time. Not the use of the animal counts but the **relation** between two animals. Here he already stood at the threshold of structuralism, and Lévi-Strauss politely held the door open for him.",
+        "**Principles of kinship.** From terms and customs he derived a few **principles**, such as the **unity of the sibling group**, by which brothers are treated alike, and the **unity of the lineage**, by which outsiders treat its members alike. Thus the father's brother becomes a father without anyone having to invent an ancient group marriage. For this the ghost of Morgan could finally be dismissed. It was the most elegant application of the new method.",
+        "**Individual or society.** Now to the quarrel. For **Malinowski** the final reference is the **individual** with his needs, and society is a means. For **Radcliffe-Brown** it is the **structure**, and the individual passes through it. Asked why there is marriage, the first speaks of children and tenderness and the second of alliance and legal status. The parents of a bride usually discuss both on the same evening, the first aloud.",
+        "**Culture or structure.** Malinowski speaks of **culture**, Radcliffe-Brown of **social structure**. Culture, said the latter, cannot be observed. It is an abstraction. One sees people and what they do to each other. Malinowski found that this was a skeleton without flesh. He himself described the flesh so lovingly that one sometimes looks in vain for the bones. The two books on a desk side by side produce a complete human being.",
+        "**Method.** The one wished to know **one** society thoroughly, and generalised from it to mankind with the courage of a man who has only one example. The other compared **many** societies, which he often knew from the reports of others. Malinowski's Trobriander therefore became the savage in general, who appears in London before every wrong theory and refutes it. Radcliffe-Brown's Andamanese hardly speaks. He carries out functions.",
+        "**Pupils.** Both trained the generation that made British anthropology great, **Raymond Firth**, **Edward Evans-Pritchard**, **Meyer Fortes**, **Audrey Richards**, **Lucy Mair**, **Edmund Leach** and others. Malinowski's seminar gave them the **field**, and Radcliffe-Brown gave them the **concepts**. In African Political Systems of **1940** both came together. The pupils usually began with the one, continued with the other and ended by contradicting both. It is the correct order.",
+        "**Assessment.** Seen from today the difference appears smaller than to the two men concerned. Both rejected guessing about origins, believed in the whole and trusted in observation. A part of the dispute was about **chairs** and pupils and not about ideas. Radcliffe-Brown declared that he was no functionalist at all, if Malinowski was one. As a function of this quarrel one may regard the higher **solidarity** of their pupils, who had something to laugh about together."
+      ],
+      "src": "Alfred Radcliffe-Brown, The Andaman Islanders, 1922, The Mother's Brother in South Africa, 1924, On Joking Relationships, 1940, and Taboo, 1939; Bronislaw Malinowski, 1944; UGC e-textbooks on functionalism and on structural functionalism"
+    },
+    {
+      "h": "Criticism and further development",
+      "q": "Critically evaluate functionalism with reference to change, conflict, history and power.",
+      "paras": [
+        "**A success and its price.** From the **1930s** to the **1950s** functionalism ruled in Britain and, through **Talcott Parsons**, in American sociology. Parsons gave every society four tasks, **adaptation**, **goal attainment**, **integration** and **latency**, that is the preservation of patterns. The scheme was called **AGIL**. Every institution was assigned to one of the four like luggage to a room. The society in it ran like a well managed hotel. Strikes, revolutions and hungry guests were provided for only in a footnote.",
+        "**No time.** The first objection concerns **history**. A theory of equilibrium describes how something remains and not how it becomes different. Peoples whose land had been taken a generation before were presented in a timeless **ethnographic present**, as if they had always lived so. The tax collector stood beside the photographer. He was asked to step aside, for he had no function in the tribe.",
+        "**No quarrel.** The second concerns **conflict**. If everything contributes to stability, then so do hunger and the whip. **Ralf Dahrendorf** and other theorists of conflict answered that societies are held together also by **force**. Inequality of caste, class and sex appears in functional prose as a division of labour. Those who carry the load have seldom written such prose. They would have found other words for the division, and perhaps also another division.",
+        "**The logic.** The third is logical. An **effect** cannot be the **cause** of what brings it about. That rituals strengthen solidarity does not explain why there are rituals, unless one shows a mechanism by which the effect acts back. Otherwise the explanation is **teleological**. The nose holds the spectacles and was not made for them. **Carl Hempel** added in **1959** that something else could perhaps fulfil the same function. One then has explained why there is something, and not why this.",
+        "**Merton repairs.** The best repair came from the sociologist **Robert Merton** in **1949**. He examined three **postulates**, that a custom is useful for the **whole** society, that **every** custom has a function, and that each is **indispensable**. None of the three holds. A custom can be useful to some and harmful to others. He spoke of **dysfunctions** and of **functional alternatives**. The theory was thus rescued by being contradicted on every point.",
+        "**Manifest and latent.** He distinguished **manifest** functions, which are intended and known, from **latent** ones, which are neither. The **rain dance** of the Hopi does not bring rain. But it brings together people who live scattered and strengthens the group. In the same way a lecture on a hopeless subject may have a latent function for the tea stall in front of the hall. With this pair of terms one can keep an irrational custom without declaring people to be irrational.",
+        "**Gluckman and rebellion.** **Max Gluckman** in Manchester built conflict in. In **rituals of rebellion** in south-east Africa people insult the king and women behave like men, once a year and by permission. Such permitted disorder **confirms** the order. **Holi** has been described in the same way. Even in a feud there is peace, for everyone has relatives on the other side who urge him to be sensible. It was functionalism with a boxing ring. The ropes remained standing.",
+        "**Leach and the swing.** **Edmund Leach** went further. In **1954** he showed that the **Kachin** of Highland Burma **swing** between an aristocratic and an egalitarian order. Equilibrium exists only in the model of the anthropologist. Real societies are never in it. He laughed at those who sort societies like **butterflies** by their colour. He had been a student of Malinowski. Good teachers may be recognised by the rudeness of their pupils.",
+        "**Evans-Pritchard turns away.** The hardest blow came from within. In his Marett Lecture of **1950** **Edward Evans-Pritchard** declared that social anthropology is closer to **history** than to the natural sciences. It seeks **patterns** and not laws, it interprets and does not explain. He had inherited the chair of Radcliffe-Brown at Oxford. The latter lived for another five years and had time to read it.",
+        "**The colonial shadow.** From the nineteen-seventies the discipline examined its own conscience. In **Anthropology and the Colonial Encounter**, edited by **Talal Asad** in **1973**, it was asked why the books so rarely mention the government that had made the research possible. Most anthropologists were not servants of power, and officials often thought them a nuisance. But a science that explains why everything is in its place suits those who have the good places.",
+        "**What replaced it.** **Structuralism** asked for the order of thought instead of society, the **neo-evolutionists** and **Marvin Harris** for energy and matter, Marxists for exploitation, and the interpretive school of **Geertz** for meaning. A **neo-functionalism** returned with **Jeffrey Alexander** in the nineteen-eighties. Ecological anthropologists asked what rituals do for pigs and forests. The question what does it do has never died. It has only learnt to add for whom and at whose cost. With this addition it is even better than before.",
+        "**Assessment.** Functionalism failed as a **theory** and triumphed as a **habit**. No anthropologist today would describe a wedding without asking about economy, kinship and politics. This is Malinowski's and Radcliffe-Brown's inheritance, and it is used so naturally that nobody mentions the source any more. In scholarship this is the highest form of success, and the most annoying for the founders."
+      ],
+      "src": "Robert Merton, Social Theory and Social Structure, 1949; Edward Evans-Pritchard, Marett Lecture, 1950; Edmund Leach, Political Systems of Highland Burma, 1954; Max Gluckman, 1955; Carl Hempel, 1959; Talal Asad, 1973; UGC e-textbooks"
+    },
+    {
+      "h": "Functionalism and India",
+      "q": "Assess the influence of functionalism and structural functionalism on Indian anthropology.",
+      "paras": [
+        "**The Andamans once more.** One of the founding books of the school was written on what is today Indian soil. Of the peoples whom **Radcliffe-Brown** described hardly more than a few dozen **Great Andamanese** are left, and their languages are almost silent. He had analysed how ceremonies preserve a society. Measles, syphilis and settlement decided the matter otherwise. A theory of equilibrium has seldom had so sad an example, and he mentioned the reason mostly in the introduction.",
+        "**Srinivas in Oxford.** **Mysore Narasimhachar Srinivas** brought the theory to India. He had written on the **Coorgs** under **Ghurye** in Bombay. At **Oxford** Radcliffe-Brown persuaded him to go through the same material again with structural functional eyes, and **Evans-Pritchard** saw the work through. In Religion and Society among the Coorgs of **1952** rites, purity and the great house, the **okka**, form one connected system. The notes had not changed. The author had been given new spectacles.",
+        "**What the book shows.** The Coorg ritual, he argues, strengthens the unity of **okka**, village and country. Ideas of **purity** and pollution support the order of the castes. At the same time the book contains the word that burst its frame, **Sanskritisation**. A theory of order had discovered **movement**, because low castes refused to remain where their function wanted them. Srinivas was too good an observer to obey his theory completely.",
+        "**The village as a whole.** In the **1950s** came the great time of **village studies**. **Shyama Charan Dube** described **Shamirpet** near Hyderabad in **1955** in all its aspects, and collections by Srinivas and by **McKim Marriott** appeared in the same year. The village was well suited to the method. It had a temple, a quarrel and visible borders. The idea of an **integrated** whole fitted a young nation which very much wished to be one.",
+        "**Field against book.** The greatest merit was the replacement of the **book view** by the **field view**. The scholars of the texts had known four varnas. The fieldworkers found dozens of jatis which disputed their rank with energy. What Manu had ordered and what the washerman did were two things. This correction was due to **Malinowski's** method, and it is still needed before every election, when the newspapers again count four varnas.",
+        "**Jajmani.** The hereditary exchange of services between castes was the favourite example. **William Wiser** presented it in **1936** as a system of mutual support, in which each serves all. Later **Thomas Beidelman** and others saw in it the **power** of those who own land. The barber received grain, certainly, but he could not strike. Both descriptions deal with the same heap of grain. It depends on which side of the heap one is standing.",
+        "**The functions of caste.** Thus one could draw up long lists of what **caste** does. It gives occupation, spouse, insurance and identity. **John Hutton** did so in **1946** at some length. All this may be true, and prisons too provide lodging and regular meals. With **Merton** one must ask about the **dysfunctions**, humiliation, wasted talent, and children who may not drink from the vessel. **Ambedkar** had put this question in **1936** without any help from the sociologists.",
+        "**Tribes.** In tribal studies the approach yielded good descriptions of the **ghotul** of the Muria, of youth houses, feasts and shifting cultivation. Shifting cultivation, long abused as robbery of the forest, appeared as part of a **working system** with its own calendar. Whoever forbids it without replacing it also abolishes the festival, the marriage gift and the vegetables. In policy the thought came late and is still regarded as an objection by the forest department.",
+        "**Development.** The best use is in planning. A **latrine** that is not used, a well at the wrong end of the village, a cooperative which lends only to cousins, all can be explained when one asks for the **connections**. The old well was also the parliament of the women. The pipe brought water to the house and dissolved the parliament. **Applied anthropology** lives on such latent functions. The engineers call them surprises.",
+        "**The Indian critics.** The criticism came here too. **Dhurjati Prasad Mukerji** demanded that Indian scholars know the **tradition** and its history. **Akshay Ramanlal Desai** missed the **classes** and the State, and **Louis Dumont** the **ideology**. Dalit and feminist scholars asked who had been interviewed. Often it had been the men of the dominant caste, who also had the best chairs. **Srinivas** admitted openly how much his own house in Rampura had determined what he saw.",
+        "**A burnt field.** In **1970** a fire at **Stanford** destroyed the processed notes of Srinivas about **Rampura**. He then wrote the village down from memory, and **The Remembered Village** of **1976** became his most beautiful book. Without tables there were suddenly people in it, with moods, jokes and debts. One should not conclude from this that notes ought to be burnt. But perhaps they ought to be forgotten from time to time.",
+        "**Assessment.** Functionalism gave Indian anthropology its **discipline**, long residence, patience and an eye for connections. It withheld from it for a time the questions of power, history and change, for which India would have been the best place in the world. Today both are united as a matter of course. When a politician praises the old order, one may calmly answer with the functionalist question and its supplement. What does it do, **and for whom**?"
+      ],
+      "src": "Mysore Narasimhachar Srinivas, Religion and Society among the Coorgs of South India, 1952, and The Remembered Village, 1976; Shyama Charan Dube, Indian Village, 1955; Alfred Radcliffe-Brown, The Andaman Islanders, 1922; William Wiser, The Hindu Jajmani System, 1936; UGC e-textbooks on functionalism and on Srinivas"
+    }
+  ],
+  "sections": [
+    {
+      "h": "Malinowski and Radcliffe-Brown",
+      "paras": [],
+      "table": {
+        "head": [
+          "Point",
+          "Malinowski",
+          "Radcliffe-Brown"
+        ],
+        "rows": [
+          [
+            "Name of the approach",
+            "Functionalism, theory of needs",
+            "Structural functionalism"
+          ],
+          [
+            "Starting point",
+            "Needs of the individual",
+            "Social structure"
+          ],
+          [
+            "Meaning of function",
+            "Satisfaction of a need",
+            "Contribution to structural continuity"
+          ],
+          [
+            "Key concept",
+            "Culture, institution",
+            "Social structure, person"
+          ],
+          [
+            "Influence",
+            "Frazer, biology, psychology",
+            "Durkheim, natural science"
+          ],
+          [
+            "Method",
+            "One society in depth",
+            "Comparison of many societies"
+          ],
+          [
+            "Fieldwork",
+            "Trobriand Islands",
+            "Andamans, Western Australia"
+          ],
+          [
+            "Main weakness",
+            "Universal needs explain no differences",
+            "Little on change and conflict"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Malinowski's seven basic needs",
+      "paras": [],
+      "table": {
+        "head": [
+          "Basic need",
+          "Cultural response"
+        ],
+        "rows": [
+          [
+            "Metabolism",
+            "Food supply"
+          ],
+          [
+            "Reproduction",
+            "Kinship"
+          ],
+          [
+            "Bodily comforts",
+            "Shelter"
+          ],
+          [
+            "Safety",
+            "Protection"
+          ],
+          [
+            "Movement",
+            "Activities"
+          ],
+          [
+            "Growth",
+            "Training"
+          ],
+          [
+            "Health",
+            "Hygiene"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Merton's correction",
+      "paras": [],
+      "table": {
+        "head": [
+          "Postulate",
+          "Correction"
+        ],
+        "rows": [
+          [
+            "Functional unity of the whole society",
+            "Useful for some, harmful for others"
+          ],
+          [
+            "Every custom has a function",
+            "There are also dysfunctions"
+          ],
+          [
+            "Each custom is indispensable",
+            "There are functional alternatives"
+          ],
+          [
+            "Functions are intended",
+            "There are manifest and latent functions"
+          ]
+        ]
+      }
+    }
+  ],
+  "traps": [
+    "Malinowski begins with the individual, Radcliffe-Brown with the social structure.",
+    "Function is not the same as cause or purpose.",
+    "Radcliffe-Brown rejected conjectural history and not history as such.",
+    "Structural functionalism is not the structuralism of Lévi-Strauss.",
+    "Social structure means existing relations, structural form their lasting pattern.",
+    "A Scientific Theory of Culture appeared in 1944, after Malinowski's death.",
+    "Manifest and latent functions are Merton's terms."
+  ],
+  "q": {
+    "text": "\"Functionalism explained why societies last and forgot why they change.\" Critically discuss with Indian examples.",
+    "marks": 20,
+    "frame": [
+      "Introduction: from origins to present function.",
+      "Malinowski: needs, institution, fieldwork.",
+      "Radcliffe-Brown: structure, form, function.",
+      "Strength: integrated whole, end of conjecture.",
+      "Criticism: history, conflict, logic, power.",
+      "Merton, Gluckman, Leach: repair and movement.",
+      "India and conclusion: Srinivas, jajmani, for whom?"
+    ]
+  },
+  "sources": [
+    {
+      "t": "UGC e-textbook: Functionalism, Malinowski",
+      "u": "https://ebooks.inflibnet.ac.in/antp10/chapter/functionalism-malinowsk/"
+    },
+    {
+      "t": "UGC e-textbook: Structural functionalism, Radcliffe-Brown",
+      "u": "https://ebooks.inflibnet.ac.in/antp10/chapter/structural-functionalism-radcliffe-brown/"
+    },
+    {
+      "t": "UGC e-textbook: Manchester School",
+      "u": "https://ebooks.inflibnet.ac.in/antp10/chapter/manchester-school-conflict-theories/"
+    },
+    {
+      "t": "UGC e-textbook: Structural functional approach of Srinivas",
+      "u": "https://ebooks.inflibnet.ac.in/socp4/chapter/54"
+    },
+    {
+      "t": "Bronislaw Malinowski: Argonauts of the Western Pacific, 1922",
+      "u": "https://www.gutenberg.org/ebooks/55822"
+    },
+    {
+      "t": "Bronislaw Malinowski: A Scientific Theory of Culture, 1944",
+      "u": "https://archive.org/details/dli.ernet.233379"
+    },
+    {
+      "t": "Alfred Radcliffe-Brown: The Andaman Islanders, 1922",
+      "u": "https://www.gutenberg.org/ebooks/78356"
+    },
+    {
+      "t": "Alfred Radcliffe-Brown: Structure and Function in Primitive Society, 1952",
+      "u": "https://archive.org/details/structurefunctio00radc"
+    },
+    {
+      "t": "Annette Weiner: Women of Value, Men of Renown, 1976",
+      "u": "https://ehrafworldcultures.yale.edu/cultures/ol06/documents/025"
+    },
+    {
+      "t": "University of Oxford: Srinivas",
+      "u": "https://www.anthro.ox.ac.uk/sites/default/files/anthro/documents/media/dp6-mns.pdf"
+    }
+  ],
+  "updated": "2026-12-31",
+  "qa": [
+    {
+      "q": "Compare Malinowski's functionalism with Radcliffe-Brown's structural functionalism and assess their relevance.",
+      "marks": 20,
+      "words": 400,
+      "paras": [
+        "**Functionalism** arose in the nineteen-twenties as a reaction to conjectures about origins. It explains customs by their part in the present life of an **integrated whole**.",
+        "**Malinowski** begins with the **individual**. In A Scientific Theory of Culture he names seven **basic needs**, to which culture responds, for example reproduction by kinship. From them arise **instrumental** and **integrative** needs. Function is the satisfaction of a need, and the unit of analysis is the **institution**. His lasting achievement is the method. Two years in the Trobriands made long residence, the local language and the native's point of view the standard.",
+        "**Radcliffe-Brown** followed **Durkheim**. **Social structure** is the network of actually existing relations, and its lasting pattern is the **structural form**. Function is the contribution of an activity to the **continuity** of the structure. Thus Andamanese weeping renews social bonds, and the **joking relationship** regulates the tension between groups joined by marriage. He looked for general laws by comparison.",
+        "Common to both are the synchronic view, holism and the rejection of survivals. They differ in the reference to individual or society, culture or structure, one case or many.",
+        "The criticism concerns both. Universal needs do not explain different customs, and an effect is not a cause. Change, **conflict** and colonial power remained at the margin. **Merton** introduced dysfunctions and latent functions, **Leach** showed structures in motion, and **Evans-Pritchard** turned to history.",
+        "In India **Srinivas** used the approach for the Coorgs and yet discovered **Sanskritisation**. The jajmani system shows its limit, since mutual service was also dependence. For planning the question of latent functions remains valuable.",
+        "**The one described the organs and the other the body. For the pain of the patient one had to ask others.**"
+      ],
+      "plus": [
+        {
+          "b": "Example",
+          "t": "The well as meeting place of women: latent function of water supply."
+        },
+        {
+          "b": "Critic",
+          "t": "Merton, 1949: functional alternatives and dysfunctions."
+        },
+        {
+          "b": "Quotation",
+          "t": "\"The Functional School does not really exist\" (Radcliffe-Brown)."
+        },
+        {
+          "b": "India",
+          "t": "Srinivas, 1952, on the Coorgs."
+        }
+      ]
+    },
+    {
+      "q": "Discuss Radcliffe-Brown's concept of social structure and function.",
+      "marks": 15,
+      "words": 250,
+      "paras": [
+        "**Alfred Radcliffe-Brown** wanted a natural science of society based on observation and comparison.",
+        "**Social structure** is for him the complex network of actually existing social relations. It includes lasting groups, relations from person to person, and differences of role and rank. He separates the **person** as a complex of relations from the individual as an organism. Particular relations change daily, while the **structural form** remains relatively constant.",
+        "**Function** is the contribution that a recurrent activity makes to the maintenance of structural continuity. In the Andamans ceremonies strengthen the **sentiments** on which society depends. The **joking relationship** solves the tension between groups connected by marriage. Special relations with the mother's brother are explained from the present and not as survivals.",
+        "He regarded functional unity as a **hypothesis** and saw the limits of the comparison with an organism.",
+        "Critics missed **change**, conflict and power. **Leach** held that equilibrium exists only in the model, and **Lévi-Strauss** looked for structure in thought and not in observed relations. Still his concepts carry the study of kinship and politics.",
+        "In India **Srinivas** applied them to the Coorgs.",
+        "**He taught us to see the building. Who had to carry the stones he mentioned seldom.**"
+      ],
+      "plus": [
+        {
+          "b": "Distinction",
+          "t": "Structure is concrete reality, structural form is what the field worker describes."
+        },
+        {
+          "b": "Source",
+          "t": "On the Concept of Function in Social Science, 1935."
+        }
+      ]
+    },
+    {
+      "q": "Write a short note on Malinowski's theory of needs.",
+      "marks": 10,
+      "words": 150,
+      "paras": [
+        "**Malinowski** explains culture as an apparatus for the satisfaction of human **needs**. The theory appeared in 1944 in A Scientific Theory of Culture.",
+        "There are three levels. The seven **basic** needs are metabolism, reproduction, bodily comforts, safety, movement, growth and health. The answers to them create **instrumental** needs, such as economics, social control, education and political organization. **Integrative** needs are met by knowledge, religion and magic.",
+        "They are satisfied by **institutions** with a charter, personnel, norms, material apparatus, activities and function.",
+        "The strength lies in the link between body and culture. But universal needs do not explain the **variety** of customs, and the reasoning is often circular. **Radcliffe-Brown** preferred to speak of the conditions under which a structure lasts.",
+        "**That all men are hungry is certain. Why one of them is fasting has to be explained by the culture.**"
+      ],
+      "plus": [
+        {
+          "b": "Example",
+          "t": "Magic on the open sea, and none in the lagoon."
+        },
+        {
+          "b": "Critic",
+          "t": "A constant cannot explain a variable."
+        }
+      ]
+    }
+  ]
+}

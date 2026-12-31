@@ -4211,5 +4211,27 @@
    "Diffusion, history and India"
   ],
   "qa": 3
+ },
+ {
+  "id": "anth-functionalism",
+  "opt": "anthropology",
+  "topic": "an1l34",
+  "topics": [
+   "an1l34"
+  ],
+  "gs": "Paper I",
+  "subject": "Anthropological theories",
+  "title": "Functionalism and structural functionalism: Malinowski and Radcliffe-Brown",
+  "summary": "The theory that stopped asking where customs come from and asked what they are good for. Its roots in Comte, Spencer and Durkheim, Malinowski and modern fieldwork, his theory of needs and institutions, Radcliffe-Brown on social structure and function, the Andamans and the joking relationship, the quarrel of the two, the criticism by Merton and others, and functionalism in India.",
+  "concepts": [
+   "A new question: what does it do?",
+   "Malinowski and the art of fieldwork",
+   "Malinowski's theory of needs",
+   "Radcliffe-Brown: structure and function",
+   "Radcliffe-Brown at work, and the quarrel of the two",
+   "Criticism and further development",
+   "Functionalism and India"
+  ],
+  "qa": 3
  }
 ]

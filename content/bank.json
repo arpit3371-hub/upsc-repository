@@ -1370,7 +1370,7 @@
       "t": "Usha Mehta and Congress Radio, mkgandhi.org",
       "u": "https://mkgandhi.org/articles/Usha-Mehta-and-Congress-radio.php"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-31",
     "gs": [
       "GS1"
     ]
@@ -1439,7 +1439,7 @@
       "t": "United States Holocaust Memorial Museum",
       "u": "https://encyclopedia.ushmm.org/content/en/article/treaty-of-versailles"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-31",
     "gs": [
       "GS1",
       "GS2"
@@ -5660,6 +5660,27 @@
     "link": {
       "t": "Global Volcanism Program, volcanoes of India",
       "u": "https://volcano.si.edu/volcanolist_countries.cfm?country=India"
+    },
+    "checked": "2026-12-31",
+    "gs": [
+      "GS1"
+    ]
+  },
+  {
+    "id": "meiji-1868",
+    "type": "foreign",
+    "title": "Meiji Restoration",
+    "meta": "Japan, from 1868",
+    "topics": [
+      "a05"
+    ],
+    "gist": "In 1868 power in Japan returned in name to the emperor, and reformers rebuilt the State. The feudal domains were replaced by prefectures in 1871, an education order for girls and boys followed in 1872, and a constitution in 1889.",
+    "use": "Modern world history, reform from above, comparison with colonial Asia.",
+    "line": "Japan opened its schools soon after it had closed its castles.",
+    "src": "Histories of the Meiji period",
+    "link": {
+      "t": "World History Encyclopedia, Meiji period",
+      "u": "https://www.worldhistory.org/Meiji_Period/"
     },
     "checked": "2026-12-31",
     "gs": [

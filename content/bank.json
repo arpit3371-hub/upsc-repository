@@ -1324,7 +1324,7 @@
       "t": "Government of India Act, 1935",
       "u": "https://en.wikipedia.org/wiki/Government_of_India_Act_1935"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-31",
     "gs": [
       "GS1",
       "GS2"
@@ -1347,7 +1347,7 @@
       "t": "Satyagraha in Champaran, mkgandhi.org",
       "u": "https://www.mkgandhi.org/ebks/satyagraha-in-champaran.pdf"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-31",
     "gs": [
       "GS1",
       "GS4"
@@ -5642,6 +5642,28 @@
     "checked": "2026-12-31",
     "gs": [
       "GS2"
+    ]
+  },
+  {
+    "id": "barren-island",
+    "type": "study",
+    "title": "Barren Island volcano",
+    "meta": "Andaman Sea",
+    "topics": [
+      "a13",
+      "a15"
+    ],
+    "gist": "Barren Island in the Andaman Sea is known as the only active volcano of India. The Smithsonian Institution lists an eruption with ash and lava from 30 July 2025 to 11 January 2026. It belongs to the belt where the Indian Plate sinks below the Burma microplate.",
+    "use": "Volcanoes, plate boundaries, natural hazards in the islands.",
+    "line": "A map shows an uninhabited island, and the sea floor shows a busy plate boundary.",
+    "src": "Smithsonian Institution, Global Volcanism Program",
+    "link": {
+      "t": "Global Volcanism Program, volcanoes of India",
+      "u": "https://volcano.si.edu/volcanolist_countries.cfm?country=India"
+    },
+    "checked": "2026-12-31",
+    "gs": [
+      "GS1"
     ]
   }
 ]

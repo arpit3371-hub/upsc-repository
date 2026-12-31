@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "groups": [
     {
       "id": "economy",
@@ -132,8 +132,18 @@
           "d": "End of September 2026",
           "n": "A low of several decades. Use it for banking reform and the IBC.",
           "s": {
-            "t": "The Hans India on the RBI banking report of 28 December 2026",
-            "u": "https://www.thehansindia.com/business/banks-gross-npas-declines-to-multi-decadal-low-of-15-pc-at-end-sep-2026-rbi-1156865"
+            "t": "RBI, report on banking, 28 December 2026",
+            "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64263"
+          }
+        },
+        {
+          "l": "Capital of banks against risk",
+          "v": "17.6%",
+          "d": "End of September 2026",
+          "n": "Capital held for every 100 rupees of loans weighted by risk. A high ratio lets banks bear losses.",
+          "s": {
+            "t": "RBI, report on banking, 28 December 2026",
+            "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64263"
           }
         },
         {

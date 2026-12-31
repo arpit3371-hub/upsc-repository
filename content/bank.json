@@ -1165,7 +1165,7 @@
    "t": "WIPO results",
    "u": "https://www.wipo.int/web-publications/global-innovation-index-2026/en/gii-2026-results.html"
   },
-  "checked": "2026-12-23",
+  "checked": "2026-12-31",
   "topics": [
    "c12",
    "c11"
@@ -1188,7 +1188,7 @@
    "t": "Business Standard",
    "u": "https://www.business-standard.com/world-news/corruption-perception-index-india-ranks-91st-among-182-nations-scores-39-126021001355_1.html"
   },
-  "checked": "2026-12-23",
+  "checked": "2026-12-31",
   "topics": [
    "b16",
    "d07"
@@ -1210,7 +1210,7 @@
    "t": "The Wire",
    "u": "https://thewire.in/media/india-is-157th-out-of-180-countries-on-rsfs-2026-world-press-freedom-index"
   },
-  "checked": "2026-12-23",
+  "checked": "2026-12-31",
   "topics": [
    "b16",
    "b06"
@@ -5372,6 +5372,29 @@
   "link": {
    "t": "RBI, text of the directions for commercial banks",
    "u": "https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13543"
+  },
+  "checked": "2026-12-31"
+ },
+ {
+  "id": "fsr-dec-2026",
+  "type": "report",
+  "title": "Financial Stability Report, December 2026",
+  "meta": "Reserve Bank of India, 30 December 2026",
+  "gs": [
+   "GS3"
+  ],
+  "topics": [
+   "c01",
+   "c08",
+   "c18"
+  ],
+  "gist": "The report calls Indian banks strong, because in its stress tests their capital stays well above the legal minimum even in bad conditions. Bad loans were 1.5% of all loans at the end of September 2026, a low of several decades. It names three dangers from outside: high public debt in the world, risky finance for artificial intelligence, and cyber attacks.",
+  "use": "Banking reform, external shocks, cyber risk, regulation of new technology.",
+  "line": "A bank is tested in calm weather so that it may stand in the storm.",
+  "src": "RBI releases of 28 and 30 December 2026",
+  "link": {
+   "t": "RBI, 30 December 2026",
+   "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64288"
   },
   "checked": "2026-12-31"
  }

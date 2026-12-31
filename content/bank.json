@@ -663,7 +663,7 @@
       "t": "Kudumbashree Mission",
       "u": "https://www.kudumbashree.org/pages/292"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-31",
     "topics": [
       "a07",
       "b11",
@@ -5530,6 +5530,30 @@
     },
     "checked": "2026-12-31",
     "gs": [
+      "GS2"
+    ]
+  },
+  {
+    "id": "poona-pact",
+    "type": "study",
+    "title": "Poona Pact",
+    "meta": "Agreement on the Depressed Classes, September 1932",
+    "topics": [
+      "a03",
+      "a02",
+      "b04"
+    ],
+    "gist": "After the Communal Award had offered separate electorates, Gandhi fasted in Yeravda jail. The agreement brought joint electorates with 148 reserved seats in the provinces and 18% of the general seats of British India in the Central Legislature. For ten years the Depressed Classes were first to choose a panel of four candidates for each seat.",
+    "use": "Freedom struggle, reserved seats, Gandhi and Ambedkar, delimitation.",
+    "line": "One vote was shared, and a place in the house was secured.",
+    "src": "Text of the Pact in B.R. Ambedkar, Pakistan or the Partition of India, Appendix XX",
+    "link": {
+      "t": "Text of the Poona Pact, Columbia edition by Frances Pritchett",
+      "u": "https://franpritchett.com/00ambedkar/ambedkar_partition/appendices/20app.html"
+    },
+    "checked": "2026-12-31",
+    "gs": [
+      "GS1",
       "GS2"
     ]
   }

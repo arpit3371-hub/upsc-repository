@@ -801,7 +801,7 @@
    "t": "PPP in India, Government of India",
    "u": "https://www.pppinindia.gov.in/bestpractices/best-practice-detail/gobardhan-bio-cng-plant"
   },
-  "checked": "2026-12-23",
+  "checked": "2026-12-31",
   "topics": [
    "a10",
    "c14"
@@ -1269,7 +1269,7 @@
    "a11",
    "c13"
   ],
-  "gist": "Protects names linked with a place and its skill. The official register had 822 entries on 31 March 2026, including some foreign products.",
+  "gist": "Protects names linked with a place and its skill. The official register had 822 entries on 31 March 2026, including some foreign products. A Bill that the Rajya Sabha passed on 29 December 2026 would let every genuine producer defend the name.",
   "use": "Culture and livelihoods, intellectual property, global markets.",
   "line": "A GI tag turns a tradition into a legal asset.",
   "src": "GI of Goods Act, 1999; GI Registry",
@@ -1277,7 +1277,7 @@
    "t": "GI tags in India",
    "u": "https://en.wikipedia.org/wiki/Geographical_indications_in_India"
   },
-  "checked": "2026-12-23",
+  "checked": "2026-12-31",
   "gs": [
    "GS1",
    "GS3"
@@ -5395,6 +5395,28 @@
   "link": {
    "t": "RBI, 30 December 2026",
    "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64288"
+  },
+  "checked": "2026-12-31"
+ },
+ {
+  "id": "classical-languages",
+  "type": "report",
+  "title": "Classical languages of India",
+  "meta": "Eleven languages, last addition by the Cabinet on 3 October 2024",
+  "gs": [
+   "GS1"
+  ],
+  "topics": [
+   "a06",
+   "a01"
+  ],
+  "gist": "Tamil was the first in 2004, followed by Sanskrit, Telugu, Kannada, Malayalam and Odia. In 2024 the Cabinet added Marathi, Pali, Prakrit, Assamese and Bengali. The language must have texts or recorded history of 1,500 to 2,000 years and an ancient literature that is valued as heritage. In July 2024 the experts dropped the older demand that the tradition be original, and asked for prose and inscriptions as well.",
+  "use": "Diversity, language policy, Prelims lists, culture and employment.",
+  "line": "A language becomes classical by its past and stays alive by its children.",
+  "src": "Union Cabinet, 3 October 2024",
+  "link": {
+   "t": "PIB, criteria and dates",
+   "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2061660&reg=3&lang=1"
   },
   "checked": "2026-12-31"
  }

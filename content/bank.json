@@ -1678,7 +1678,7 @@
       "t": "Ministry of Housing and Urban Affairs",
       "u": "https://mohua.gov.in/cms/urban-infrastructure.php"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-31",
     "gs": [
       "GS1",
       "GS2",
@@ -2302,7 +2302,7 @@
       "t": "Commission report",
       "u": "https://cprindia.org/wp-content/uploads/2023/04/Kothari-Commission-Report-Education-and-National-Development-Report-of-the-education-Commission-1964-66.pdf"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-31",
     "gs": [
       "GS2"
     ]
@@ -2669,7 +2669,7 @@
       "t": "RBI press release",
       "u": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=30353"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-31",
     "gs": [
       "GS3"
     ]
@@ -5621,6 +5621,27 @@
     "checked": "2026-12-31",
     "gs": [
       "GS1"
+    ]
+  },
+  {
+    "id": "jpc-fcra",
+    "type": "committee",
+    "title": "Joint Committee on the FCRA Amendment Bill",
+    "meta": "Chair Sanjay Jaiswal, set up in September 2026",
+    "topics": [
+      "b11"
+    ],
+    "gist": "A panel of 31 members studies the Foreign Contribution (Regulation) Amendment Bill, 2026. Under the Bill an authority of the Centre could take over, manage or sell assets built with foreign money when an organisation loses its licence. The report is due in the last week of the Budget Session of 2027.",
+    "use": "Voluntary organisations, foreign funding, scrutiny of Bills by Parliament.",
+    "line": "Foreign money may need a watchman, and the watchman needs rules too.",
+    "src": "Motion of the Lok Sabha, 22 December 2026",
+    "link": {
+      "t": "ThePrint, 22 December 2026",
+      "u": "https://theprint.in/india/tenure-of-joint-panel-on-fcra-bill-extended-till-last-week-of-budget-session/3133474/"
+    },
+    "checked": "2026-12-31",
+    "gs": [
+      "GS2"
     ]
   }
 ]

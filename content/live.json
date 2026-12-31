@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "committees": [
     {
       "id": "delimitation-2026",
@@ -9,10 +9,10 @@
       ],
       "chair": "Justice Satish Chandra Sharma (retired)",
       "task": "Redraws the constituencies of the Lok Sabha and the Assemblies after the 107th Amendment and marks the seats reserved for women.",
-      "now": "The government set it up on 30 December 2026 for two years. The Chief Election Commissioner and the State Election Commissioner of the State concerned are members. A challenge to the new laws is listed in the Supreme Court for 6 January 2027.",
+      "now": "The government set it up on 30 December 2026 for two years, and the chair took office on 31 December. The Chief Election Commissioner and the State Election Commissioner of the State concerned are members. Opposition parties question the impartiality of the chair. A challenge to the new laws is listed in the Supreme Court for 6 January 2027.",
       "src": {
-        "t": "ANI, 31 December 2026",
-        "u": "https://www.aninews.in/news/national/general-news/centre-constitutes-delimitation-commission-retired-sc-judge-satish-chandra-sharma-to-head-panel-cec-gyanesh-kumar-named-ex-officio-member20261231015217/"
+        "t": "The Tribune, 31 December 2026",
+        "u": "https://www.tribuneindia.com/news/india/former-supreme-court-judge-satish-chandra-sharma-takes-charge-as-head-of-delimitation-commission/"
       }
     },
     {
@@ -24,10 +24,10 @@
       ],
       "chair": "Justice B.P. Katakey (retired)",
       "task": "Watches for the Meghalaya High Court over illegal coal mining, the closing of old pits and the repair of the land.",
-      "now": "After the explosion of 24 December 2026 in an illegal mine in the East Jaintia Hills, the committee rejected the claim that such mining has ended. It ordered a full search of two pits and asked for the owners to be traced. The district administration has confirmed eight deaths, all of them workers from Assam, while the Assam Police speak of ten and relatives fear that there are more. Four persons had been arrested by 30 December, and a special team is investigating. The High Court is to hear the matter on 2 February 2027.",
+      "now": "After the explosion of 24 December 2026 in an illegal mine in the East Jaintia Hills, the committee rejected the claim that such mining has ended. It ordered a full search of the pits and asked for the owners to be traced. By 31 December rescue teams had recovered 13 bodies, according to the news agency PTI, and the search went on. Five persons had been arrested. Families speak of further workers who are missing. The High Court is to hear the matter on 2 February 2027.",
       "src": {
-        "t": "The Shillong Times, 30 December 2026",
-        "u": "https://theshillongtimes.com/2026/12/30/umsngad-mine-blast-8-dead-or-18/"
+        "t": "PTI in Vartha Bharati, 31 December 2026",
+        "u": "https://english.varthabharati.in/india/3-more-bodies-recovered-from-blast-hit-meghalaya-coal-mine-toll-rises-to-13-2303109"
       }
     },
     {
@@ -56,6 +56,21 @@
       "src": {
         "t": "Deccan Chronicle, December 2026",
         "u": "https://www.deccanchronicle.com/nation/lok-sabha-panel-gets-time-till-2027-budget-session-to-submit-report-on-130th-amendment-bill-2016697"
+      }
+    },
+    {
+      "id": "jpc-fcra",
+      "name": "Joint Committee on the FCRA Amendment Bill",
+      "gs": [
+        "GS2",
+        "GS3"
+      ],
+      "chair": "Sanjay Jaiswal",
+      "task": "Examines the Foreign Contribution (Regulation) Amendment Bill, 2026. An authority of the Centre could manage or sell assets built with foreign money when an organisation loses its licence.",
+      "now": "On 22 December 2026 the Lok Sabha extended the time until the last week of the Budget Session of 2027.",
+      "src": {
+        "t": "ThePrint, 22 December 2026",
+        "u": "https://theprint.in/india/tenure-of-joint-panel-on-fcra-bill-extended-till-last-week-of-budget-session/3133474/"
       }
     },
     {

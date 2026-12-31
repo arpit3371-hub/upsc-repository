@@ -1,0 +1,397 @@
+{
+  "id": "anth-classical-evolutionism",
+  "opt": "anthropology",
+  "topic": "an1l32",
+  "topics": [
+    "an1l32"
+  ],
+  "gs": "Paper I",
+  "subject": "Anthropological theories",
+  "title": "Classical evolutionism: Tylor, Morgan and Frazer",
+  "summary": "The first great theory of anthropology and its three masters. The idea of one ladder for all mankind, psychic unity, the comparative method and survivals, Tylor on culture, Morgan on savagery, barbarism and civilization, Frazer on magic, religion and science, the criticism by Boas and others, and what remains of it, also in India.",
+  "intro": "In the nineteenth century a number of learned gentlemen discovered that all mankind had been on its way to them. They sat in good libraries, read the reports of missionaries and arranged the peoples of the earth like books on a shelf, the simple ones below and their own on top. It is easy to laugh at them. But before them many had believed that the simpler peoples had fallen from grace or were no real people at all. The evolutionists said that they were our relatives, only a little late. It was an insult and a compliment in one sentence.",
+  "concepts": [
+    {
+      "h": "The idea of a ladder",
+      "q": "What is classical evolutionism? Discuss its intellectual background, basic assumptions and method.",
+      "paras": [
+        "**The claim.** **Classical evolutionism** is the theory that human culture has developed everywhere from simple to complex forms, and through the same stages in the same order. It ruled anthropology from about **1860** to the end of the century. Because it knows only one line, it is called **unilinear**. Peoples differ, according to it, not because they have gone different ways but because they have gone different distances on the same road. The road led to London. The scholars who drew the map happened to live there.",
+        "**The older idea.** The thought was older than anthropology. French and Scottish writers of the eighteenth century, such as **Turgot** and **Adam Ferguson**, had spoken of the progress of mankind from hunting to herding, farming and trade. **Auguste Comte** saw the mind pass through three stages, the theological, the metaphysical and the positive or scientific. The nineteenth century had railways, gaslight and growing colonies. In such a time it was not difficult to believe in progress. One could hear it whistle.",
+        "**Not simply Darwin.** Many think that these scholars only applied **Charles Darwin** to society. That is half true. His Origin of Species of **1859** gave courage to all who thought in long periods. But **Herbert Spencer** had written about social evolution before, as a movement from the simple and alike to the complex and varied. And stages that everyone must pass have little to do with natural selection, which knows no goal. Darwin's finches never tried to become eagles.",
+        "**The discovery of time.** More important was perhaps the spade. In the **1850s** stone tools were found together with the bones of extinct animals. Suddenly man was far older than the scriptures allowed. The archaeologists arranged their finds in ages of **stone, bronze and iron**. What had happened in these immense periods? The living peoples who used stone tools seemed to offer the answer. One could visit the past by ship.",
+        "**The founders.** Several of them were **lawyers**, for the first quarrel was about the family. In **1861** the Swiss **Johann Jakob Bachofen** argued that mothers had once ruled. In the same year **Henry Maine**, who soon went to India as a member of the government, held that society began with the power of the father. **John McLennan**, another lawyer, gave us in **1865** the words **endogamy** and **exogamy** and a theory of marriage by capture. Each proved his case with great learning. None of them had asked a mother.",
+        "**Psychic unity.** The first pillar of the theory is the **psychic unity of mankind**, an idea connected with the German **Adolf Bastian**. The human mind is essentially the same everywhere. Under similar conditions it finds similar solutions. Therefore the bow, the clan or the belief in souls could be invented independently in many places. This was a noble assumption at a time when others measured skulls in order to prove the opposite. It deserves to be remembered in favour of the evolutionists.",
+        "**The comparative method.** The second pillar is the **comparative method**. Customs were collected from all parts of the world and arranged by similarity. The simplest were placed at the beginning, the most complicated at the end, and the gaps between were filled with imagination. Living simple societies were used as pictures of early stages. The method worked like a family album in which photographs of different families have been pasted in the order of the hats.",
+        "**Survivals.** The third pillar are **survivals**. Tylor described them as processes, customs and opinions which have been carried on by **force of habit** into a new state of society, different from that in which they had their home. They are proofs of an older condition. The bow with which children play was once a weapon. The buttons on the back of a tailcoat once held up a sword belt. Whoever understands survivals can read the past in the present, just as a doctor finds the traces of an old illness.",
+        "**Progress against decay.** The evolutionists had an opponent whom we easily forget. Many theologians taught that God had created man civilised and that savages had **degenerated**. Tylor fought this doctrine patiently over long chapters. Decline does occur, he admitted, but progress is the main movement. Without this quarrel his books cannot be understood. He defended the savage against the bishop, and only later was the savage in need of a defence against Tylor.",
+        "**The question of kind.** They spoke of **institutions**, not of peoples as living wholes. The family, religion, law and technology were each given a staircase of their own. How the marriage of one people was connected with its fields and its gods was seldom asked. A custom was taken from its place like a butterfly from a meadow, pinned and labelled. The collection was splendid. The butterflies no longer flew.",
+        "**Variety inside the school.** The evolutionists did not agree on everything. Maine began with the father, and Bachofen and Morgan with the mother. Tylor cared for ideas and religion, Morgan for tools and property. Maine distrusted the general laws of the others and kept to Rome and India. One should therefore not treat them as a choir. They were soloists who had by chance the same tune in their ears.",
+        "**Assessment.** Classical evolutionism gave the young science its question, its material and its self-confidence. It put all human beings into **one history**, and it replaced miracle by explanation. At the same time it carried the pride of its age in its luggage. Its words savage, barbarian and civilised sound to us like insults. For its authors they were technical terms. That the lowest place was never offered to anyone in London should however have made them suspicious."
+      ],
+      "src": "Edward Tylor, Primitive Culture, 1871; Lewis Henry Morgan, Ancient Society, 1877; Henry Maine, Ancient Law, 1861; UGC e-textbook on evolution, unilinear, multilinear and universal"
+    },
+    {
+      "h": "Edward Tylor: the science of culture",
+      "q": "Evaluate the contribution of Edward Burnett Tylor to anthropology.",
+      "paras": [
+        "**A cough and its results.** **Edward Tylor**, in full Edward Burnett Tylor (1832 to 1917) came from a family of London **Quakers** who made brass. He had no university degree. Because of weak lungs he was sent travelling, and in Cuba he met on an omnibus the collector **Henry Christy**, with whom he rode through **Mexico** in **1856**. So anthropology owes one of its founders to a cough. He later became the first **professor of anthropology** at Oxford. His subject was known there for a time as Mr Tylor's science.",
+        "**The definition.** **Primitive Culture** of **1871** begins with the most quoted sentence of the discipline. Culture or civilization is that **complex whole** which includes knowledge, belief, art, morals, law, custom and any other capabilities and habits **acquired by man as a member of society**. Two points are decisive. Culture is **learnt** and not born, and it is a possession of **every** people. Before this a gentleman had culture, and it came from the opera. After it the Andaman Islander had it as well.",
+        "**A science with laws.** Tylor wanted to make the study of culture a **science**. If the actions of men are caused, he argued, they can be investigated like the movements of stones and plants. He knew the objection that man has a free will. But even free people, he observed, act in very regular ways. Every year about the same number of letters is posted without an address. Freedom seems to be fond of habits.",
+        "**Classify first.** He proceeded like a naturalist. Culture was to be **dissected** into details, and these were to be put into groups, such as spear, sling and bow, or myths of sunrise and of eclipse. For the ethnographer the bow and arrow is a species. Its distribution and its changes can be studied. This gave order to a mass of travellers' tales. Tylor also laid down a test. If two witnesses who do not know each other report the same strange custom from distant lands, it can hardly be an invention.",
+        "**A rough scale.** On the basis of industry, knowledge, morals, belief and political organization Tylor thought that one could set up at least a **rough scale** of civilization. Few would dispute, he wrote, that the following races are placed rightly in order of culture: **Australian, Tahitian, Aztec, Chinese, Italian**. It is a sentence worth remembering, for it shows the strength and the blindness of the age in one line. The Chinese were not consulted. The Italians were probably surprised to be so far ahead.",
+        "**Animism.** His most famous theory concerns religion. Its minimum is the belief in **spiritual beings**. From the riddle of death and the figures of dreams early man concluded that there is a soul. From this grew spirits, gods and at last one God. In the previous topic we have looked at this theory more closely. Here its form matters. Religion is explained as an answer of the **intellect** to a question. Tylor's savage is a colleague, a philosopher without a chair.",
+        "**Survivals at work.** With survivals Tylor explained the odd corners of modern life. Why do we bless a person who **sneezes**? Why do nursery rhymes and games contain so much that is old? The sceptic could thus be shown that the peasant of Europe and the so-called savage think alike. Tylor saw in this a duty as well. Ethnography, he wrote at the end, should expose what remains of crude old superstition. He called it a **reformer's science**. He had found his superstitions, and they were at home.",
+        "**Counting customs.** In **1889** he surprised his colleagues with **statistics**. For some **350** peoples he drew up tables and examined which customs occur together more often than chance would allow. He called such connections **adhesions**. Thus the rule that husband and mother-in-law avoid each other was found to go together with residence in the wife's family. This was the birth of quantitative comparison. Mothers-in-law had entered science, and they have never quite left it.",
+        "**Galton's question.** After the lecture **Francis Galton** rose and asked whether the cases were **independent**. If two peoples have taken a custom from the same source, one is counting one case twice. This is still known as **Galton's problem**. It troubles every comparison between cultures, and also every student who compares his answer with that of his neighbour and is glad about the agreement.",
+        "**Diffusion allowed.** Tylor was no fanatic of independent invention. He studied how the Indian game of **pachisi** resembles the Mexican **patolli**, and thought that such a likeness pointed to contact in the past. Historians of games now think that he was mistaken in this case. Civilization, he said, is a plant much more often **propagated** than developed. In this he was wiser than his reputation and wiser than some of his followers. Books of theory require people to belong to one school. Tylor had not read them.",
+        "**Limits.** His weakness is the reverse of his strength. He explains by **ideas** and has little eye for economy, power or feeling. He treats culture as a sum of pieces, although his own definition speaks of a **whole**. Of **cultures** in the plural, each with its own shape, he does not speak. And the figures on his scale are judged by one measure, that of industrial Europe. A people that is poor in tools and rich in relatives gets a low mark.",
+        "**Assessment.** Tylor gave the discipline its **central concept**, its first textbook and a style of calm reason. He held that mankind is one, and that differences of culture are not differences of race. Most later schools defined themselves against him, and yet they used his definition while doing so. A teacher can hardly hope for more. He himself remained modest. He was, it is said, a very handsome man, and this may also have helped the new science."
+      ],
+      "src": "Edward Tylor, Primitive Culture, 1871, and On a Method of Investigating the Development of Institutions, 1889; UGC e-textbook on evolution"
+    },
+    {
+      "h": "Lewis Henry Morgan: from savagery to civilization",
+      "q": "Discuss Morgan's scheme of ethnical periods and his theory of the development of the family. What is their significance?",
+      "paras": [
+        "**A lawyer among the Iroquois.** **Lewis Henry Morgan** (1818 to 1881) was a lawyer in **Rochester** in the State of New York and made money with railways. As a young man he founded a club that imitated the **Iroquois**. Such games are usually given up at the first beard. Morgan went on and visited the real Iroquois, helped the **Seneca** in a dispute about land, and was adopted in **1847** into their **Hawk clan**. With the help of the Seneca **Ely Parker** he wrote in **1851** the League of the Iroquois, one of the first scientific descriptions of a people. Of our three masters he alone knew his savages by name.",
+        "**Father and uncle.** One thing puzzled him. An Iroquois calls his father's brother **father** too, and his mother's sister **mother**. Morgan sent **questionnaires** to missionaries, consuls and traders all over the world. In this way arose the Systems of Consanguinity and Affinity of **1871**. He distinguished **classificatory** systems, which put several relatives under one word, from **descriptive** ones, which separate the father from all others. With this he founded the study of **kinship**. Aunts and uncles have been a serious subject ever since.",
+        "**The Tamil connection.** For Indian readers one discovery is of special interest. The system of the **Tamil** people of South India and that of the Seneca of New York, he wrote, are identical through **two hundred relationships**. He took this as evidence that the American Indians had come from Asia. That conclusion does not follow, for similar rules of marriage can produce similar words. But the observation was sound, and research on **Dravidian kinship** begins with it. A lawyer in Rochester had found that his Indians and ours count their cousins alike.",
+        "**Seven periods.** In **Ancient Society** of **1877** he divided history into three great epochs, **savagery**, **barbarism** and **civilization**. The first two have a lower, a middle and an upper status each. He looked for a clear mark at every threshold and found it mostly in **technology**. For a historian of ideas this may be crude. For an examiner it is a gift, because it can be learnt by heart.",
+        "**The marks.** Savagery begins with fruits, nuts and the first speech. The middle status opens with **fish and fire**, and the upper with the **bow and arrow**. With **pottery** barbarism begins. Its middle status is marked in the Old World by the **domestication of animals** and in the New by **maize and irrigation**, and its upper status by the smelting of **iron**. Civilization starts with the **phonetic alphabet** and writing. Whoever has lost his pen may ask himself on which step he stands at the moment.",
+        "**Four lines of growth.** Not only tools develop. Morgan followed the growth of **inventions and discoveries**, of the idea of **government**, of the idea of the **family** and of the idea of **property**. The progress of government leads from a society founded on persons and clans, which he called **societas**, to the State founded on territory and property, **civitas**. Maine had said something similar. The clan asks who your mother is. The State asks for proof of residence.",
+        "**Five forms of the family.** Marriage, Morgan believed, had begun in a general promiscuity. Then came the **consanguine** family, in which brothers and sisters married in a group, and the **punaluan** family, in which groups of brothers and groups of sisters shared their spouses. The **syndyasmian** or pairing family joined single couples loosely. The **patriarchal** family gave one man several wives. At the end stood the **monogamian** family of two. Morgan himself was happily married. He took the last chapter of history from his own dining room.",
+        "**How did he know?** His proof lay in the **words**. If a language calls all men of the father's generation father, there must once have been a time when nobody knew who it was. Kinship terms are **fossils** of extinct marriages. The idea is ingenious, and it is wrong. The terms express duties and status and not biology. An Indian child has many uncles and says brother to the driver of the rickshaw. No historian should draw conclusions from this.",
+        "**Errors of the scheme.** The marks do not fit. The **Polynesians** knew neither pottery nor the bow, and Morgan had to put them among the middle savages, although they had kings, priests and ships that crossed the ocean. The **Inca** ruled an empire without writing. Group marriage of the kind he assumed has never been observed. No people known to us lives in promiscuity. There are only neighbours who say so of each other.",
+        "**Property and prophecy.** Morgan was no enemy of business, but the power of **property** worried him. A mere property career, he wrote, is not the final destiny of mankind. He expected a higher plane of society, with democracy, brotherhood, equality of rights and general education, which would be a revival in a higher form of the liberty, equality and fraternity of the **ancient clans**. Railway shareholders have seldom written such sentences.",
+        "**Marx and Engels.** **Karl Marx** made long excerpts from the book. After his death **Friedrich Engels** used them in **1884** for his Origin of the Family, Private Property and the State. The subjection of women, he concluded, came with private property and can disappear with it. So the respectable Republican of Rochester became an authority in Moscow, and his seven periods were taught there long after they had been forgotten in New York. Nobody can choose his readers.",
+        "**Assessment.** Morgan's staircase has collapsed, and his foundations stand. He made kinship a **system** that can be compared. He linked society with its **means of subsistence** and thus prepared the way for Leslie White, Julian Steward and Marvin Harris. And he took the word of the people he studied seriously. Lévi-Strauss dedicated his great book on kinship to him. A man can be mistaken in every chapter and still have written the right book."
+      ],
+      "src": "Lewis Henry Morgan, League of the Iroquois, 1851, Systems of Consanguinity and Affinity, 1871, and Ancient Society, 1877; Friedrich Engels, 1884; UGC e-textbook on evolution"
+    },
+    {
+      "h": "James Frazer: magic, religion and science",
+      "q": "Critically examine the contribution of James George Frazer to anthropology.",
+      "paras": [
+        "**The man in the library.** **James George Frazer** (1854 to 1941) was a classical scholar from Glasgow and spent his life at **Trinity College**, Cambridge, mostly at his desk. He is said to have worked twelve hours a day and to have taken few holidays. Tylor's Primitive Culture and his friend **William Robertson Smith** won him for anthropology. He wrote to missionaries and officials all over the world and sent them questions. He never lived with any of the peoples about whom he wrote. According to a famous story he was once asked about it and exclaimed: Heaven forbid!",
+        "**A murder by a lake.** **The Golden Bough** begins like a detective novel. By the lake of **Nemi** near Rome there was a sacred grove of Diana. Its priest was a runaway slave who had won his office by killing his predecessor, after breaking a branch from a certain tree. He held it until a stronger one came and did the same to him. Why? To solve this riddle Frazer needed two volumes in **1890** and in the end **twelve**. Seldom has a question been answered so thoroughly by an author who forgot it in between.",
+        "**The dying god.** His solution is the **divine king**. In early society the king is responsible for rain and harvest. His strength is the strength of the land. If he grows weak, the fields wither. Therefore he must be killed in time, so that the power may pass to a fresh body. Frazer connected this with gods who die and rise again with the seasons, such as **Adonis**, **Attis** and **Osiris**. The educated reader noticed whom he did not mention, and bought the next volume.",
+        "**Two laws.** He sorted the endless magical practices under two principles. By the **Law of Similarity** like produces like, and by the **Law of Contact** things once joined go on acting upon each other. Both together make up **sympathetic magic**. We have met them in the previous topic. They remain his most durable achievement, and later psychologists have confirmed that people do think in this way. Few of us would gladly wear the washed pullover of a murderer.",
+        "**Three stages of thought.** The history of the mind is for Frazer a movement from **magic** through **religion** to **science**. As there was everywhere an age of stone, he supposed, so there was everywhere an **age of magic**. The magician trusts in fixed laws, but the wrong ones. The more thoughtful notice the failure and throw themselves upon the mercy of gods. At last the most thoughtful return to laws, now to the right ones. It is Tylor's intellectual man once more, who gives up a mistake only to make a better one.",
+        "**Doubt at the end.** Frazer was not so sure of science as is often believed. In the last pages he remarks that science too is a way of explaining appearances and may one day be **superseded** by a better hypothesis. He compares the course of thought to a web woven of three threads, the **black thread** of magic, the red of religion and the **white thread** of science. The colour of the next part nobody can tell. The great believer in progress closed his book with a question mark.",
+        "**The volcano.** Behind the polite prose there is unease. Civilization, Frazer thought, is a **thin crust** over a layer of savagery that has hardly changed, and it may be torn at any moment by the forces slumbering below. He mentioned an image stuck with pins that had been found in Scotland. He wrote this before **1914**. Later readers no longer found it exaggerated.",
+        "**Other work.** He also wrote four volumes on **Totemism and Exogamy** in **1910**, a work on **Folklore in the Old Testament** and an edition of an ancient travel writer. In **1907** he received a chair of **social anthropology** at **Liverpool**, the first with this name, and left it after a year since he missed his library. In **1914** he was knighted. The honours came in the order in which the books did, only more slowly.",
+        "**The magic of the book.** Frazer's influence went far beyond the discipline. Poets such as **Thomas Stearns Eliot** and **William Butler Yeats** drew on him, and Freud built Totem and Taboo partly on his material. A young Pole called **Malinowski** read the book when he was ill, and was, as he said, **enslaved** by it. So the man who never left the library sent into the field the man who made fieldwork a duty. Cause and effect are not always similar.",
+        "**The faults.** His method is the comparative method at its most extreme. A custom from Africa, one from Bengal and one from ancient Sweden stand in one sentence, joined by a semicolon. What each meant in its own place we do not learn. Differences in the **reliability** of the sources disappear in the beauty of the style. **Edmund Leach** judged harshly that he had improved his reports where they did not say what he wanted. The philosopher **Ludwig Wittgenstein** objected that Frazer explains as error what is not an opinion at all. Whoever kisses the picture of a beloved person does not have a false theory of paper.",
+        "**No line of descent.** Nor can the three stages be found in history. Malinowski saw magic, religion and practical knowledge side by side in every village, and Evans-Pritchard found that the simplest hunters sometimes have a god and little magic. The ritual murder of kings is disputed to this day. The **Shilluk** of the Sudan served as the best example, and there it was perhaps more a way of talking about succession than a habit.",
+        "**Assessment.** Frazer had fewer pupils than readers. His theories are hardly held by anybody. But he made magic and ritual a subject about which educated people talked at dinner, and he left a storehouse of facts from which one can still draw, if one washes them first. He asked why reasonable people do strange things. This is still the best question of anthropology. He only looked for the answer too far from home, and not far enough from his desk."
+      ],
+      "src": "James Frazer, The Golden Bough, first edition of 1890, abridged edition of 1922; Edmund Leach on Frazer; UGC e-textbooks on evolution and on religion and magic"
+    },
+    {
+      "h": "The criticism",
+      "q": "Why was classical evolutionism rejected in the early twentieth century? Critically examine.",
+      "paras": [
+        "**A court of several judges.** Around the turn of the century the theory lost its throne. It was attacked from three sides at once, by the American historians of culture around **Franz Boas**, by the **diffusionists** of Britain and Germany, and by the British **functionalists**. They could not stand each other. On one point they agreed. The staircase had been built without looking at the house.",
+        "**Boas.** The most important blow was a lecture of only a few pages. In **1896** Boas examined the **comparative method** and found its foundation weak. It assumes that like phenomena have like causes. But this has to be proved. The same custom can arise in **many different ways**. Clans may grow when a tribe splits, or when small groups unite. Masks may serve to deceive spirits, to honour the dead or to amuse. Whoever puts all masks into one drawer has a collection of masks and no history.",
+        "**First history, then laws.** Boas did not reject laws in principle. But he demanded that one should first study a **limited area** thoroughly, its history, its environment and its contacts. Only then may one compare. The great theories had taken the second step before the first. In The Mind of Primitive Man of **1911** he showed that inventions do not follow the same order everywhere. Large regions with highly developed arts never made **pottery**. The people there did not know that they had to wait for it.",
+        "**Borrowing.** The **diffusionists** pointed out that peoples do not live in glass jars. They trade, marry, fight and copy. Most of what any people possesses it has taken from others. If a tribe receives iron from its neighbours, it does not pass through the age of bronze. It skips it, as many Indian villages have gone from no telephone to the mobile phone. The evolutionists knew borrowing, but there was no proper place for it on the staircase.",
+        "**Armchair.** The third objection concerned the **sources**. Apart from Morgan the masters had not done fieldwork. They depended on travellers who often did not know the language and wrote what amused their readers. The question arrived by post and the answer came back by post, and in between somebody had asked the wrong person. Malinowski moved the anthropologist from the **verandah** into the village. After that the armchair became a term of abuse. It is an injustice to a useful piece of furniture.",
+        "**Conjectural history.** **Radcliffe-Brown** spoke of **conjectural history**. Where no documents exist, one can make up a story of origins, and nobody can refute it. For this reason it is worthless. He preferred to ask how the institutions of a society fit together **today**. A custom that is called a survival has perhaps a present function that the observer has not noticed. The buttons on the sleeve are useless. But try to sell a suit without them.",
+        "**The horse.** **Evans-Pritchard** aimed at the psychology. Tylor and Frazer asked how they would have arrived at such a belief themselves. He compared this to a man who has lost his horse and tries to find it by asking where he would go **if he were a horse**. Primitive man was given the thoughts of an Oxford professor, together with less information. The result was logical, and nobody had ever thought it.",
+        "**Pride.** The scale was measured with one's **own** ruler. Technology, monogamy, one God and private property stood at the top because they stood at home. This is **ethnocentrism** in learned form. If one had measured by the care of old people, by leisure or by peace within the group, the order would have been different. On a scale of the knowledge of kinship terms the Australians would be professors and the British would still be learning to walk.",
+        "**In the service of empire.** The theory was convenient. If the others stand on a lower step, one may lead them by the hand, and hold the hand rather firmly. Colonial governments spoke of **tutelage** and of peoples not yet ripe for freedom. The authors were often more humane than those who used them. Tylor was a Quaker, and Morgan defended the land of the Seneca. But an idea does not carry a certificate about the character of its father.",
+        "**Denying time.** The most recent criticism is also the subtlest. **Johannes Fabian** spoke in **1983** of the **denial of coevalness**. The evolutionist treats a living person as if he lived in another time. The Australian of 1870 was not a man of the Stone Age. He was a man of 1870, who had just lost his land. Whoever puts him in a museum of the past no longer has to answer his questions in the present.",
+        "**What the critics overlooked.** The criticism sometimes went too far. The evolutionists did know diffusion, they did fight racism of the cruder kind, and they had not claimed that every tribe goes through every stage without exception. Long-term development is also a fact. For most of their past all human beings were foragers, and States are young. One can doubt the staircase and still notice that there is an upper floor.",
+        "**Assessment.** Evolutionism fell because it answered the question of **history** without history, and that of **meaning** without asking the persons concerned. Its fall brought fieldwork, relativism and the plural of the word culture. But for some decades it also made anthropologists afraid of large questions. When Leslie White raised them again, his colleagues looked at him as if he had come to dinner in Frazer's coat."
+      ],
+      "src": "Franz Boas, The Limitations of the Comparative Method of Anthropology, 1896, and The Mind of Primitive Man, 1911; Edward Evans-Pritchard, Theories of Primitive Religion, 1965; Alfred Radcliffe-Brown, 1952; Johannes Fabian, Time and the Other, 1983"
+    },
+    {
+      "h": "Evolutionism, India and the present",
+      "q": "How did classical evolutionism influence the study and administration of Indian society? Assess its relevance today.",
+      "paras": [
+        "**India as a museum.** For the evolutionists India was a treasure house. Here one could find, it was said, all stages side by side, the forager in the hills, the shifting cultivator, the village, the city and the railway. **Henry Maine**, who served in Calcutta from **1862** to **1869**, saw in the Indian **village community** the living past of Europe. What had died in England could be observed here at work. It was meant as praise. The villagers had not been told that they were ancestors.",
+        "**Village republics.** The picture of the unchanging, self-sufficient village has a long history, from **Charles Metcalfe** through Maine to **Karl Marx**, and it was later used by nationalists in the opposite sense. Later research by **Mysore Narasimhachar Srinivas** and others showed villages that were connected by marriage, markets, pilgrimage and taxes. The village had never stood still. The visitors had only stayed too short a time.",
+        "**Risley.** **Herbert Risley** was an official and a scholar. He admired Tylor and Spencer and directed the Census of **1901**. He measured **noses**, arranged castes by social rank and believed that race was the key to caste. Here evolutionism joined with **racial theory**, which Tylor had kept apart. The Bengali scholar **Ramaprasad Chanda** took up the callipers himself and contradicted Risley with his own figures. It is one of the finest forms of protest to measure again.",
+        "**The tribe as a stage.** In the reports of the time the **tribe** became the lower step from which one rises to caste. Words such as aboriginal, backward and primitive entered the files. The Constitution avoided the last one. But in **1965** the **Lokur Committee** still named **primitive traits** as one mark of a Scheduled Tribe. A theory that nobody defended in the lecture room had found a permanent post in the administration. Files have their own survivals.",
+        "**A change of name.** From the **1970s** certain groups with old techniques, small numbers and little schooling were listed as **Primitive Tribal Groups**. There are **75** of them. Later the government itself found the word derogatory, and they are now called **Particularly Vulnerable Tribal Groups**. The new name does not say how far they have come but what threatens them. It is a small change on paper. In theory it is the step from Morgan to Boas.",
+        "**The Jarawa question.** The dispute lives on in the **Andamans**. Should the **Jarawa** be led into the so-called mainstream or be left in peace? Whoever says that they live in the Stone Age has already decided. They use iron from wrecks, know the timetable of the road, and have their own opinion of tourists. They are contemporaries with a different way of life. The Policy of **2004** therefore provided that change should not be forced upon them.",
+        "**Development as a staircase.** The staircase has not disappeared. It has changed its address. **Walt Rostow** described in **1960** five stages of economic growth, at the end of which waited the age of high mass consumption. Countries are called developed or developing, as if all were travelling by the same train. Politicians promise to catch up. Critics of development answer that the train burns too much coal. Morgan would have recognised the timetable.",
+        "**Return in America.** In anthropology evolution came back in new clothes. **Leslie White** measured culture by the **energy** that is harnessed per head. **Julian Steward** preferred several lines, **multilinear** evolution, adapted to different environments. **Marshall Sahlins** and **Elman Service** distinguished in **1960** between **general** evolution, the overall rise of complexity, and **specific** evolution, the adaptation of a single culture. The word progress was used with gloves. We shall meet these authors again under neo-evolutionism.",
+        "**What biology adds.** Today genetics and archaeology write the long history of mankind with new means. Domestication, writing and the State did arise in some regions independently and in similar sequences. In this the comparativists were right. But there was no plan. Peoples entered, left, returned and mixed. Some farmers went back to hunting. The picture resembles less a staircase than a **delta**, in which arms divide and join again. It is harder to draw and closer to the truth.",
+        "**Useful errors.** Why should one learn a theory that is refuted? Because it still speaks through us. We say that a custom is **medieval**, that a region is **fifty years behind**, that a people must be **brought into** the twenty-first century. Each time Tylor nods. A student who hears the staircase creak in such sentences has understood evolutionism better than one who can recite the seven periods. In the examination it is advisable to do both.",
+        "**An Indian balance.** Indian anthropology has taken from the evolutionists the love of **comparison** and the respect for customs that seemed worthless to officials. **Sarat Chandra Roy** began in their spirit and ended by letting the Munda and Oraon speak. The question of how old and new live together in one society is still an Indian question. Here survivals do not lie in a museum. They have a ration card and a vote.",
+        "**Assessment.** Classical evolutionism was wrong in its **ladder** and right in its **family tree**. It taught that all human beings belong together and that their differences have a history and no curse. Of its three masters Tylor left us a concept, Morgan a field of study and Frazer a good question. One can climb onto their shoulders. One should only refrain from telling them that one has therefore reached the top."
+      ],
+      "src": "Henry Maine, Village-Communities in the East and West, 1871; Herbert Risley, 1891 and 1915; Lewis Henry Morgan, 1871; reports on Particularly Vulnerable Tribal Groups; Leslie White, 1949 and 1959; Marshall Sahlins and Elman Service, 1960; UGC e-textbook on evolution"
+    }
+  ],
+  "sections": [
+    {
+      "h": "The three masters",
+      "paras": [],
+      "table": {
+        "head": [
+          "Point",
+          "Tylor",
+          "Morgan",
+          "Frazer"
+        ],
+        "rows": [
+          [
+            "Main work",
+            "Primitive Culture, 1871",
+            "Ancient Society, 1877",
+            "The Golden Bough, 1890"
+          ],
+          [
+            "Main subject",
+            "Culture and religion",
+            "Technology, kinship, property",
+            "Magic, ritual, kingship"
+          ],
+          [
+            "Sequence",
+            "Animism, polytheism, monotheism",
+            "Savagery, barbarism, civilization",
+            "Magic, religion, science"
+          ],
+          [
+            "Lasting gift",
+            "Definition of culture",
+            "Study of kinship",
+            "Laws of sympathetic magic"
+          ],
+          [
+            "Fieldwork",
+            "Travel in Mexico",
+            "Among the Iroquois",
+            "None"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Morgan's seven periods",
+      "paras": [],
+      "table": {
+        "head": [
+          "Period",
+          "Mark at its beginning"
+        ],
+        "rows": [
+          [
+            "Lower savagery",
+            "Infancy of mankind, fruits and nuts"
+          ],
+          [
+            "Middle savagery",
+            "Fish and fire"
+          ],
+          [
+            "Upper savagery",
+            "Bow and arrow"
+          ],
+          [
+            "Lower barbarism",
+            "Pottery"
+          ],
+          [
+            "Middle barbarism",
+            "Domestic animals in the Old World, maize and irrigation in the New"
+          ],
+          [
+            "Upper barbarism",
+            "Smelting of iron"
+          ],
+          [
+            "Civilization",
+            "Phonetic alphabet and writing"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Evolutionism and its critics",
+      "paras": [],
+      "table": {
+        "head": [
+          "Assumption",
+          "Objection",
+          "Critic"
+        ],
+        "rows": [
+          [
+            "Like customs have like causes",
+            "The same custom can arise in many ways",
+            "Boas"
+          ],
+          [
+            "Each people invents for itself",
+            "Most things are borrowed",
+            "Diffusionists"
+          ],
+          [
+            "Useless customs are survivals",
+            "They may have a present function",
+            "Radcliffe-Brown, Malinowski"
+          ],
+          [
+            "Early man reasoned like a scholar",
+            "If I were a horse",
+            "Evans-Pritchard"
+          ],
+          [
+            "Simple peoples show the past",
+            "They live in the same time as we do",
+            "Fabian"
+          ]
+        ]
+      }
+    }
+  ],
+  "traps": [
+    "Social evolutionism is not simply Darwinism. Spencer wrote earlier, and stages are not natural selection.",
+    "Psychic unity is Bastian's idea and speaks against racial explanations.",
+    "Pottery marks the beginning of barbarism, and the alphabet that of civilization.",
+    "Morgan did fieldwork, Frazer did not.",
+    "Maine began with the father, Bachofen and Morgan with the mother.",
+    "Tylor also recognised diffusion.",
+    "Neo-evolutionism is a later school and not the same as classical evolutionism."
+  ],
+  "q": {
+    "text": "\"The evolutionists asked the right questions and climbed the wrong ladder.\" Discuss with reference to Tylor, Morgan and Frazer.",
+    "marks": 20,
+    "frame": [
+      "Introduction: one history for all mankind.",
+      "Assumptions: psychic unity, comparative method, survivals.",
+      "Tylor: culture and animism. Morgan: seven periods and kinship.",
+      "Frazer: magic, religion and science.",
+      "Criticism: Boas, diffusionists, functionalists, Fabian.",
+      "India: Maine, Risley, change from primitive to vulnerable groups.",
+      "Conclusion: unity of mankind without a fixed order."
+    ]
+  },
+  "sources": [
+    {
+      "t": "UGC e-textbook: Evolution, unilinear, multilinear and universal",
+      "u": "https://ebooks.inflibnet.ac.in/antp02/chapter/evolution-unilinear-multilinear-and-universal/"
+    },
+    {
+      "t": "Edward Tylor: Primitive Culture, 1871",
+      "u": "https://www.gutenberg.org/ebooks/70458"
+    },
+    {
+      "t": "Lewis Henry Morgan: Ancient Society, 1877",
+      "u": "https://www.gutenberg.org/ebooks/45950"
+    },
+    {
+      "t": "James Frazer: The Golden Bough",
+      "u": "https://www.gutenberg.org/ebooks/3623"
+    },
+    {
+      "t": "Franz Boas: The Mind of Primitive Man, 1911",
+      "u": "https://www.gutenberg.org/ebooks/71630"
+    },
+    {
+      "t": "Franz Boas: The Limitations of the Comparative Method of Anthropology, 1896",
+      "u": "https://zenodo.org/record/2132631"
+    },
+    {
+      "t": "Edward Tylor: On a Method of Investigating the Development of Institutions, 1889",
+      "u": "https://hraf.yale.edu/ehc/documents/458"
+    },
+    {
+      "t": "Henry Maine: Ancient Law, 1861",
+      "u": "https://www.gutenberg.org/ebooks/22910"
+    },
+    {
+      "t": "Pitt Rivers Museum: Edward Burnett Tylor",
+      "u": "https://sma.prm.ox.ac.uk/index.php/articles/article-index/335-edward-burnett-tylor-1832-1917.html"
+    },
+    {
+      "t": "Mary Beard: Frazer, Leach and Virgil",
+      "u": "https://www.cambridge.org/core/journals/comparative-studies-in-society-and-history/article/frazer-leach-and-virgil-the-popularity-and-unpopularity-of-the-golden-bough/EC23C6832BB63742E6B0A2B389820ABA"
+    }
+  ],
+  "updated": "2026-12-31",
+  "qa": [
+    {
+      "q": "Critically evaluate the contribution of classical evolutionists to anthropological theory.",
+      "marks": 20,
+      "words": 400,
+      "paras": [
+        "**Classical evolutionism** was the first general theory of anthropology. It held that culture has developed everywhere from simple to complex forms through the same stages. Its pillars were the **psychic unity** of mankind, the **comparative method** and the doctrine of **survivals**.",
+        "**Tylor** defined culture in 1871 as a complex whole acquired by man as a member of society. He thus separated culture from race and made it the subject of a science. He traced religion from animism to monotheism, and in 1889 he introduced statistical comparison. **Morgan** described the Iroquois from his own observation, founded the study of kinship by the contrast of classificatory and descriptive systems, and in **Ancient Society** of 1877 marked seven periods from savagery to civilization by inventions. **Frazer** collected magic and ritual from the whole world, formulated the laws of similarity and contact, and arranged magic, religion and science in a sequence.",
+        "The criticism was severe. **Boas** showed in 1896 that similar customs can have different causes and demanded historical study of limited areas. **Diffusionists** pointed to borrowing. **Radcliffe-Brown** rejected conjectural history, and **Evans-Pritchard** the reasoning in the manner of \"if I were a horse\". The scale was ethnocentric, and colonial governments could use it. **Fabian** added in 1983 that living peoples were treated as inhabitants of the past.",
+        "For India the theory had practical results. **Maine** saw the village as Europe's living past, and **Risley** combined stages with race. Even the administrative term primitive tribal groups was given up only later in favour of particularly vulnerable groups.",
+        "And yet the evolutionists placed all peoples in one history and made customs worth studying. **White**, **Steward** and **Sahlins** took up their questions with better methods.",
+        "**The ladder has been carried out of the house. The house, with rooms for all mankind, was built by the same people.**"
+      ],
+      "plus": [
+        {
+          "b": "Example",
+          "t": "Morgan: the Tamil and Seneca systems agree in about two hundred relationships."
+        },
+        {
+          "b": "Problem",
+          "t": "Galton, 1889: are the compared cases independent?"
+        },
+        {
+          "b": "Influence",
+          "t": "Engels, 1884, used Morgan for his theory of family and property."
+        },
+        {
+          "b": "India",
+          "t": "75 Particularly Vulnerable Tribal Groups, formerly called primitive."
+        }
+      ]
+    },
+    {
+      "q": "Discuss Morgan's contribution to the study of kinship and social evolution.",
+      "marks": 15,
+      "words": 250,
+      "paras": [
+        "**Lewis Henry Morgan**, a lawyer from Rochester, came to anthropology through the **Iroquois**. His **League of the Iroquois** of 1851 is one of the first systematic descriptions of a people.",
+        "He noticed that the Iroquois used one word for the father and his brothers. With questionnaires he collected terms from the whole world. In his work of 1871 he distinguished **classificatory** and **descriptive** systems. He found that the **Tamil** and Seneca systems agree in about two hundred relationships. With this the comparative study of kinship began.",
+        "In **Ancient Society** of 1877 he divided history into **savagery**, **barbarism** and **civilization**, marked by fire, bow, pottery, domestication, iron and alphabet. The family was to have developed from group marriage to monogamy, and government from kinship to territory.",
+        "The scheme has failed. The Polynesians lacked pottery and bow but had complex chiefdoms, and group marriage was never observed. **Kroeber** objected in 1909 that kinship terms reflect language and psychology and not past marriages.",
+        "But Morgan linked society with the means of subsistence. **Engels**, **White** and **Steward** built on this, and **Lévi-Strauss** dedicated his book on kinship to him.",
+        "**He misread the family tree of mankind, but he taught us that relatives have a grammar.**"
+      ],
+      "plus": [
+        {
+          "b": "Concept",
+          "t": "Societas rests on persons and clans, civitas on territory and property."
+        },
+        {
+          "b": "Quotation",
+          "t": "\"A mere property career is not the final destiny of mankind.\""
+        }
+      ]
+    },
+    {
+      "q": "What are survivals? How did the evolutionists use this concept?",
+      "marks": 10,
+      "words": 150,
+      "paras": [
+        "**Survivals** are, according to **Tylor** in 1871, processes, customs and opinions which have been carried on by force of habit into a new state of society. They no longer fit their surroundings and so point to an older one.",
+        "Examples are the blessing after a sneeze, or the bow and arrow as a toy. **Morgan** treated kinship terms in the same way, as traces of former marriages, and **McLennan** the mock capture of the bride as a memory of real capture.",
+        "Survivals were to supply the evidence that written sources could not give.",
+        "**Malinowski** objected that a custom which lives has a **function** in the present. The mock fight at a wedding expresses the pain of the family that loses a daughter. It does not have to recall a robbery.",
+        "The concept is useful where the history can be proved, and dangerous where it replaces it.",
+        "**Not everything whose purpose we do not know has lost it.**"
+      ],
+      "plus": [
+        {
+          "b": "India",
+          "t": "Similar caution is needed with the idea that a tribe shows an earlier stage of caste society."
+        },
+        {
+          "b": "Critic",
+          "t": "Radcliffe-Brown: conjectural history."
+        }
+      ]
+    }
+  ]
+}

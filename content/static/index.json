@@ -4168,5 +4168,26 @@
    "Priest, shaman, medicine man, sorcerer and witch"
   ],
   "qa": 3
+ },
+ {
+  "id": "anth-classical-evolutionism",
+  "opt": "anthropology",
+  "topic": "an1l32",
+  "topics": [
+   "an1l32"
+  ],
+  "gs": "Paper I",
+  "subject": "Anthropological theories",
+  "title": "Classical evolutionism: Tylor, Morgan and Frazer",
+  "summary": "The first great theory of anthropology and its three masters. The idea of one ladder for all mankind, psychic unity, the comparative method and survivals, Tylor on culture, Morgan on savagery, barbarism and civilization, Frazer on magic, religion and science, the criticism by Boas and others, and what remains of it, also in India.",
+  "concepts": [
+   "The idea of a ladder",
+   "Edward Tylor: the science of culture",
+   "Lewis Henry Morgan: from savagery to civilization",
+   "James Frazer: magic, religion and science",
+   "The criticism",
+   "Evolutionism, India and the present"
+  ],
+  "qa": 3
  }
 ]

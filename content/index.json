@@ -1,6 +1,6 @@
 {
  "title": "Mimansa: Where Inquiry Meets UPSC",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "exam": [
   {
    "label": "Prelims 2027",
@@ -22,6 +22,11 @@
   "2026-12-23"
  ],
  "log": [
+  {
+   "date": "2026-12-31",
+   "text": "Anthropology Paper I, topic 4: political organization and social control in six chapters, from bands, chiefdoms and the origin of the State to authority, sanctions and law without courts.",
+   "ref": "s-anth-political-organization"
+  },
   {
    "date": "2026-12-30",
    "text": "Anthropology Paper I, topic 3: economic organization in six chapters, from the formalist debate, gifts and markets to hunters, herders, swidden farmers and globalisation.",
@@ -166,11 +171,6 @@
    "date": "2026-12-28",
    "text": "Nine topics for 28 December: Callisto, youth and democracy, the India-US trade deal, mine safety, canal farmers, safer design for children, backward class quotas, barrier-free tolls and detectors of AI writing.",
    "ref": "i-genz-democracy"
-  },
-  {
-   "date": "2026-12-28",
-   "text": "Four new value additions: Learning Resources v. Trump, the Rohini Commission, piped canal water in Raichur and the European fine for addictive design.",
-   "ref": "b-learning-resources"
   }
  ],
  "months": [

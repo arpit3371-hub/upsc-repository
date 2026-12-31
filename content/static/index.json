@@ -4125,5 +4125,26 @@
    "Globalisation and indigenous economic systems"
   ],
   "qa": 3
+ },
+ {
+  "id": "anth-political-organization",
+  "opt": "anthropology",
+  "topic": "an1l30",
+  "topics": [
+   "an1l30"
+  ],
+  "gs": "Paper I",
+  "subject": "Polity",
+  "title": "Political organization and social control: from the band to the State",
+  "summary": "How people keep order with and without a government. Bands, tribes, chiefdoms, kingdoms and States, the theories of how the State arose, the difference between power, authority and legitimacy, and the ways in which small societies control, judge and reconcile their members. With Indian examples throughout.",
+  "concepts": [
+   "Bands and tribes: order without rulers",
+   "Chiefdoms and kingdoms",
+   "The State and its origin",
+   "Power, authority and legitimacy",
+   "Social control",
+   "Law and justice in simple societies"
+  ],
+  "qa": 3
  }
 ]

@@ -732,7 +732,7 @@
       "t": "Down To Earth",
       "u": "https://www.downtoearth.org.in/water/untouched-by-drought-57666"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-31",
     "topics": [
       "a14",
       "c04",
@@ -846,7 +846,7 @@
       "t": "Harvard Mittal Institute",
       "u": "https://mittalsouthasiainstitute.harvard.edu/2018/06/peoples-road-connecting-rural-populations/"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-31",
     "topics": [
       "d03",
       "b17",
@@ -5555,6 +5555,28 @@
     "gs": [
       "GS1",
       "GS2"
+    ]
+  },
+  {
+    "id": "lapiere-1934",
+    "type": "thinker",
+    "title": "What people say and what they do",
+    "meta": "Richard LaPiere, United States, 1934",
+    "topics": [
+      "d02",
+      "d01"
+    ],
+    "gist": "LaPiere travelled through the United States with a Chinese couple. They visited 251 hotels and restaurants and were refused only once. When he later asked the same places by letter, 118 of the 128 that replied said they would not accept Chinese guests.",
+    "use": "Attitude and behaviour, prejudice, limits of surveys.",
+    "line": "A form records the opinion, and only the front door shows the conduct.",
+    "src": "Attitudes vs. Actions, Social Forces, 1934",
+    "link": {
+      "t": "Wikipedia, Richard LaPiere",
+      "u": "https://en.wikipedia.org/wiki/Richard_LaPiere"
+    },
+    "checked": "2026-12-31",
+    "gs": [
+      "GS4"
     ]
   }
 ]

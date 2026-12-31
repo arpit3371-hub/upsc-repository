@@ -960,7 +960,7 @@
       "t": "US Census Bureau",
       "u": "https://www.census.gov/about/history/historical-censuses-and-surveys/census-programs-surveys/decennial-census/legislation-1890-present.html"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-31",
     "topics": [
       "b04",
       "b05"
@@ -982,7 +982,7 @@
       "t": "EU law, 2023 decision",
       "u": "https://eur-lex.europa.eu/eli/dec/2023/2061/oj"
     },
-    "checked": "2026-12-23",
+    "checked": "2026-12-31",
     "topics": [
       "b04",
       "b05"
@@ -5577,6 +5577,28 @@
     "checked": "2026-12-31",
     "gs": [
       "GS4"
+    ]
+  },
+  {
+    "id": "nia-act-2008",
+    "type": "law",
+    "title": "National Investigation Agency Act",
+    "meta": "India, 2008, amended in 2019",
+    "topics": [
+      "c17",
+      "c20"
+    ],
+    "gist": "The law was passed after the attack on Mumbai in November 2008 and created a central agency for terror cases in the whole country. Since 2019 it may also investigate listed offences committed abroad, subject to treaties and foreign law, and the list includes human trafficking and cyber terrorism.",
+    "use": "Terrorism, organised crime, police powers of the Union and the States.",
+    "line": "Terror crosses borders without a permit, so the inquiry needs a longer reach.",
+    "src": "Act 34 of 2008; Amendment Act, 2019",
+    "link": {
+      "t": "PRS on the amendment of 2019",
+      "u": "https://prsindia.org/billtrack/the-national-investigation-agency-amendment-bill-2019"
+    },
+    "checked": "2026-12-31",
+    "gs": [
+      "GS3"
     ]
   }
 ]

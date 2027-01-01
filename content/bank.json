@@ -1866,7 +1866,7 @@
       "t": "Indian Economic Service, Arthapedia",
       "u": "https://ies.gov.in/arthapedia/concept/local-governance-system-rural-india-panchayati-raj-and-73rd-amendment"
     },
-    "checked": "2026-12-23",
+    "checked": "2027-01-01",
     "gs": [
       "GS2"
     ]
@@ -1912,7 +1912,7 @@
       "t": "Judiciary of England and Wales",
       "u": "https://www.judiciary.uk/judicial-appointments-commission/"
     },
-    "checked": "2026-12-23",
+    "checked": "2027-01-01",
     "gs": [
       "GS2"
     ]
@@ -5883,6 +5883,29 @@
     "gs": [
       "GS2",
       "GS3"
+    ]
+  },
+  {
+    "id": "nuclear-sites-1988",
+    "type": "law",
+    "title": "Pact against attacks on nuclear installations",
+    "meta": "India and Pakistan, signed on 31 December 1988, in force since 27 January 1991",
+    "topics": [
+      "c17",
+      "b18"
+    ],
+    "gist": "Each side promises not to attack the nuclear installations of the other or to help others do so. Every year on 1 January both exchange lists of these sites. The first exchange was in 1992, and the one of January 2026 was the thirty-fifth in a row, even after the fighting of May 2025.",
+    "use": "India and Pakistan, confidence building, nuclear safety, border security.",
+    "line": "Two neighbours who trust each other in little still tell each other where not to strike.",
+    "src": "Agreement of Islamabad, 1988",
+    "link": {
+      "t": "Text of the agreement, Stimson Center",
+      "u": "https://www.stimson.org/1998/agreement-on-the-prohibition-of-attack-against-nuclear-installations-and-fa/"
+    },
+    "checked": "2027-01-01",
+    "gs": [
+      "GS3",
+      "GS2"
     ]
   }
 ]

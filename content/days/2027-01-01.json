@@ -1,0 +1,1419 @@
+{
+ "date": "2027-01-01",
+ "issues": [
+  {
+   "id": "heat-2026",
+   "title": "The hottest year since 1901: India begins 2027 with a fever",
+   "gs": [
+    "GS1",
+    "GS3"
+   ],
+   "subject": "Environment",
+   "summary": "The India Meteorological Department says that 2026 was the warmest year in India since records began in 1901. Land temperature was 0.67 °C above normal, more than in 2024. Rain reached only 86% of the long-period average. Nearly 1,800 people died in extreme weather, most of them from lightning.",
+   "syllabus": "Climate and weather phenomena; changes in critical geographical features; disaster management; environmental degradation",
+   "facts": [
+    "The mean land temperature of 2026 was 0.67 °C above normal. The old record was 0.65 °C in 2024.",
+    "Annual rainfall was 86% of the long-period average, the sixth lowest since 1901.",
+    "The department counted 1,778 deaths from extreme weather. Thunderstorms and lightning caused 1,208 and heavy rain and floods 500.",
+    "A very strong El Niño is expected to last until about May 2027.",
+    "January 2027 should be warmer than normal in most parts of the country, with fewer cold wave days.",
+    "In 2026 the Home Ministry added heatwaves and lightning to the notified natural calamities for the period 2026 to 2031. The list now has 14 entries."
+   ],
+   "thesis": "One year is weather, but a row of records is climate. Two warmest years within three years show that the base has moved, and El Niño only adds to it. Planning with the averages of the past has become planning for a country that no longer exists.",
+   "antithesis": "El Niño will pass, and a single record should not be read as a straight line. Deaths by lightning have more to do with open fields and missing shelters than with degrees. Much can be saved with means that are known and cheap.",
+   "synthesis": "Both are true. India must cut emissions with the world and protect its people by itself. The quickest gain lies in warnings that reach the field, shade and water at work, and plans for heat that have a budget and a name behind them.",
+   "cross": [
+    {
+     "lens": "Farmer's view",
+     "view": "Rain that comes late or all at once ruins the calendar of sowing."
+    },
+    {
+     "lens": "Worker's view",
+     "view": "An hour of rest at noon costs wages, unless the law protects it."
+    },
+    {
+     "lens": "City's view",
+     "view": "Concrete stores the heat and gives it back at night."
+    },
+    {
+     "lens": "Scientist's view",
+     "view": "El Niño explains part of the year, and greenhouse gases explain the trend."
+    }
+   ],
+   "prelims": [
+    "The long-period average is the mean rainfall over a long span, such as 50 years, against which a season is measured.",
+    "El Niño is the unusual warming of the central and eastern equatorial Pacific.",
+    "The State Disaster Response Fund and the National Disaster Response Fund rest on the Disaster Management Act, 2005."
+   ],
+   "q": {
+    "text": "India's warmest year was also a year of weak rain and many deaths by lightning. What does this demand of disaster management?",
+    "marks": 15,
+    "intro": "The record of 2026 joins heat, drought and storms in one year, so that separate plans no longer suffice.",
+    "body": [
+     "Early warning must reach the last field and building site.",
+     "Heat plans need legal force, money and an officer in charge.",
+     "Lightning shelters and training save lives at low cost.",
+     "Water storage must be planned for 86% rain and not for the average.",
+     "The notified status opens disaster funds and must be used before the season."
+    ],
+    "close": "A hotter country needs cooler administration, which prepares in January for the month of May."
+   },
+   "sources": [
+    {
+     "t": "Business Standard on the statement of the department, 31 December 2026",
+     "u": "https://www.business-standard.com/india-news/india-records-warmest-year-since-1901-rainfall-below-normal-in-2026-imd-126123101239_1.html"
+    },
+    {
+     "t": "Deccan Herald on the outlook for January",
+     "u": "https://www.deccanherald.com/india/2026-was-indias-hottest-year-since-1901-says-imd-january-to-remain-warmer-than-normal-4273778"
+    },
+    {
+     "t": "Mongabay India on notified disasters",
+     "u": "https://india.mongabay.com/short-article/2026/08/heatwaves-and-lightning-notified-as-national-disasters-government-says/"
+    },
+    {
+     "t": "CEEW on heat and health",
+     "u": "https://www.ceew.in/publications/india-heat-health-action"
+    }
+   ],
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Broken record",
+       "t": "Two of the last three years were the warmest since 1901."
+      },
+      {
+       "b": "Food",
+       "t": "Low rain and heat strike grain, milk and vegetables together."
+      },
+      {
+       "b": "Work",
+       "t": "Heat shortens the safe hours of labour in fields and on sites."
+      },
+      {
+       "b": "Health",
+       "t": "Hot nights give the body no time to recover."
+      },
+      {
+       "b": "Water",
+       "t": "Reservoirs start the summer with less than usual."
+      },
+      {
+       "b": "Energy",
+       "t": "Cooling raises the demand for power when water power is weak."
+      },
+      {
+       "b": "Lightning",
+       "t": "It killed more people than floods in 2026."
+      },
+      {
+       "b": "Legal step",
+       "t": "Heatwaves and lightning now open the way to national disaster money."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Undercounted heat",
+       "t": "Deaths from heat often appear in the books as heart failure."
+      },
+      {
+       "b": "Plans on paper",
+       "t": "A study of 37 heat plans found that none named a legal source of authority."
+      },
+      {
+       "b": "Thin money",
+       "t": "Most plans name no budget of their own."
+      },
+      {
+       "b": "Wide averages",
+       "t": "A national mean hides the burden of a single district."
+      },
+      {
+       "b": "Poor reach",
+       "t": "A message on a smartphone does not reach every herder."
+      },
+      {
+       "b": "Language",
+       "t": "Few plans offer material in regional languages."
+      },
+      {
+       "b": "Informal work",
+       "t": "Daily earners cannot obey advice that costs them their wage."
+      },
+      {
+       "b": "Short memory",
+       "t": "After the first rain the summer is forgotten."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Act by season",
+       "t": "Review every heat plan in January and not in May."
+      },
+      {
+       "b": "Officer in charge",
+       "t": "Name one person in each city who answers for heat."
+      },
+      {
+       "b": "Safe hours",
+       "t": "Fix rest, shade and water by rule for outdoor work."
+      },
+      {
+       "b": "Lightning drill",
+       "t": "Teach schools and villages when to leave the field."
+      },
+      {
+       "b": "Cool roofs",
+       "t": "Paint and plant first in the poorest settlements."
+      },
+      {
+       "b": "Count honestly",
+       "t": "Train doctors to record heat as a cause of death."
+      },
+      {
+       "b": "Store water",
+       "t": "Repair tanks and recharge wells before the monsoon."
+      },
+      {
+       "b": "Local data",
+       "t": "Give warnings by block and in the language of the place."
+      }
+     ]
+    }
+   ],
+   "date": "2027-01-01",
+   "bank": []
+  },
+  {
+   "id": "sim-binding",
+   "title": "No SIM, no chat: messaging apps are tied to the telephone number",
+   "gs": [
+    "GS3",
+    "GS2"
+   ],
+   "subject": "Internal security",
+   "summary": "From 1 January 2027 apps such as WhatsApp, Telegram and Signal may open new accounts only when the SIM card of the registered number is in the device. Old accounts will be checked step by step. The government wants to make life harder for fraudsters who use Indian numbers from abroad. Users who travel and friends of privacy are worried.",
+   "syllabus": "Cyber security; role of media and social networking sites in internal security challenges; government policies and interventions; right to privacy",
+   "facts": [
+    "The Department of Telecommunications issued the directions on 28 November 2025 under the Telecom Cyber Security Rules, 2024.",
+    "A release of 12 December 2026 explains them. New accounts need SIM binding from 1 January 2027.",
+    "Accounts that existed on 31 December 2026 are to be checked automatically and in steps. Notices and help come first, then restrictions, and only at the end a logout.",
+    "A computer needs no SIM. The web version works after it has been linked to the phone.",
+    "According to figures cited by ThePrint, losses from so-called digital arrests were ₹1,918 crore in 2024 and ₹644 crore in 2025.",
+    "WhatsApp had offered to bind only accounts with high risk, about 3 to 4% of its users in India. A government panel did not accept this."
+   ],
+   "thesis": "A number is an identity, and nobody should use it without holding it. Many frauds run from foreign rooms with Indian numbers whose cards were never in the caller's phone. If the app asks for the card, the police have a trace and the thief has a problem.",
+   "antithesis": "Criminals rent cards by the thousand, while honest people lose comfort. An Indian student abroad with a local card, a family with one shared phone or a shop with several devices may be locked out. A general check of everybody is a heavy answer to the crimes of a few.",
+   "synthesis": "The aim is legitimate, and the method must remain proportionate. The stepwise approach of December is an improvement. It needs clear rules for Indians abroad, a right to complain, a ban on other uses of the data and a public review after a year.",
+   "cross": [
+    {
+     "lens": "Victim's view",
+     "view": "Whoever lost the savings of a lifetime asks why this came so late."
+    },
+    {
+     "lens": "Traveller's view",
+     "view": "A local card abroad must not cut the line to home."
+    },
+    {
+     "lens": "Company's view",
+     "view": "Different rules in each country make one global app difficult."
+    },
+    {
+     "lens": "Judge's view",
+     "view": "A limit on privacy needs law, a proper aim and the mildest means."
+    }
+   ],
+   "prelims": [
+    "SIM stands for subscriber identity module. It stores the identity of the subscriber for the network.",
+    "The Telecommunications Act dates from 2023.",
+    "The Supreme Court named legality, need and proportionality as tests for limits on privacy in the Puttaswamy judgment of 2017."
+   ],
+   "q": {
+    "text": "Does SIM binding of messaging apps strike a fair balance between cyber security and privacy? Examine.",
+    "marks": 15,
+    "intro": "SIM binding ties a messaging account to the physical card of its number. It serves the tracing of fraud and touches the daily communication of millions.",
+    "body": [
+     "The aim of preventing fraud is legitimate and urgent.",
+     "The rule has a basis in the Telecom Cyber Security Rules.",
+     "Whether it is necessary depends on proof that bound accounts are used less for crime.",
+     "Milder means include checks of risky accounts and quick blocking of cards.",
+     "Safeguards are needed for users abroad, shared devices and wrongly blocked persons."
+    ],
+    "close": "Security that the honest can live with will also be supported by them."
+   },
+   "sources": [
+    {
+     "t": "PIB release of 12 December 2026 on SIM binding",
+     "u": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2348812&lang=1&reg=1"
+    },
+    {
+     "t": "Business Standard on new accounts",
+     "u": "https://www.business-standard.com/india-news/whatsapp-telegram-to-enforce-sim-binding-for-new-accounts-from-jan-1-dot-126121200831_1.html"
+    },
+    {
+     "t": "ThePrint on users abroad",
+     "u": "https://theprint.in/tech/sim-binding-from-1-january-faster-tracing-of-cybercriminals-but-crores-of-nris-could-be-affected/3132138/"
+    },
+    {
+     "t": "Medianama on the changes of the directions",
+     "u": "https://www.medianama.com/2026/12/223-dot-changes-sim-binding-mandate-again-48-hours/"
+    }
+   ],
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Traceability",
+       "t": "Each new account leads back to a card and a registered person."
+      },
+      {
+       "b": "Foreign scam rooms",
+       "t": "Indian numbers without the card become harder to use abroad."
+      },
+      {
+       "b": "Trust",
+       "t": "People may answer unknown messages with less fear."
+      },
+      {
+       "b": "Shared duty",
+       "t": "Apps carry a part of the burden and not only banks and police."
+      },
+      {
+       "b": "Legal basis",
+       "t": "The step rests on rules under the telecom law."
+      },
+      {
+       "b": "Gentle start",
+       "t": "Old accounts get notices and help before any block."
+      },
+      {
+       "b": "Victims",
+       "t": "Fewer hijacked accounts mean fewer ruined families."
+      },
+      {
+       "b": "Signal to firms",
+       "t": "Large platforms must answer to Indian rules."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Mule cards",
+       "t": "Gangs buy cards in the names of the poor."
+      },
+      {
+       "b": "Users abroad",
+       "t": "The release does not say how Indians with a foreign card are treated."
+      },
+      {
+       "b": "Shared phones",
+       "t": "Families and small shops use one number on several devices."
+      },
+      {
+       "b": "Changing text",
+       "t": "The directions were altered more than once within weeks."
+      },
+      {
+       "b": "Privacy",
+       "t": "Regular checks of the device can become a habit of control."
+      },
+      {
+       "b": "No proof yet",
+       "t": "The effect on fraud has not been shown publicly."
+      },
+      {
+       "b": "Wrong blocks",
+       "t": "A logout can stop a small business for days."
+      },
+      {
+       "b": "Shift of crime",
+       "t": "Fraudsters may move to apps that obey no one."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Clear rules",
+       "t": "Publish one final text with answers for users abroad."
+      },
+      {
+       "b": "Right to complain",
+       "t": "Decide wrong blocks within a day or two."
+      },
+      {
+       "b": "Purpose limit",
+       "t": "Forbid the use of the check for advertising or profiling."
+      },
+      {
+       "b": "Mule cards",
+       "t": "Punish dealers who sell cards without proper identity checks."
+      },
+      {
+       "b": "Review",
+       "t": "Publish after one year whether fraud has fallen."
+      },
+      {
+       "b": "Risk first",
+       "t": "Look hardest at accounts with suspicious behaviour."
+      },
+      {
+       "b": "Awareness",
+       "t": "Repeat that no police officer arrests anybody by video call."
+      },
+      {
+       "b": "Cooperation",
+       "t": "Work with the countries from which scam rooms operate."
+      }
+     ]
+    }
+   ],
+   "date": "2027-01-01",
+   "bank": []
+  },
+  {
+   "id": "un-2027",
+   "title": "New faces, old veto: the United Nations enters 2027 with a caretaker",
+   "gs": [
+    "GS2"
+   ],
+   "subject": "International relations",
+   "summary": "On 1 January 2027 Catherine Pollard of Guyana began two months as caretaker at the head of the United Nations. On the same day five new members took their seats in the Security Council, among them Kyrgyzstan for the first time. Pakistan has left the Council. India is campaigning for a seat in 2028 and 2029.",
+   "syllabus": "Important international institutions, agencies and fora, their structure and mandate; effect of policies of developed and developing countries on India",
+   "facts": [
+    "António Guterres ended his second term on 31 December 2026. Eleven straw polls in the Council had brought no successor.",
+    "The General Assembly appointed Catherine Pollard until 28 February 2027, on the recommendation of the Council in resolution 2846. She cannot become the next permanent Secretary-General.",
+    "Austria, Kyrgyzstan, Portugal, Trinidad and Tobago, and Zimbabwe sit in the Council for 2027 and 2028.",
+    "Denmark, Greece, Pakistan, Panama and Somalia left at the end of 2026.",
+    "Bahrain, Colombia, the Democratic Republic of the Congo, Latvia and Liberia stay until the end of 2027.",
+    "India seeks the seat of the Asia-Pacific group for 2028 and 2029. Tajikistan is also a candidate, and the vote is due in June 2027.",
+    "Richard Gowan of the International Crisis Group told the Associated Press in December 2026 that a caretaker may lack the political mandate for peacemaking. He also fears that the five great powers now feel no pressure to agree.",
+    "The Korea Times wrote in an editorial of 26 December 2026 that the deadlock reveals a deeper crisis and a failure of the five permanent members."
+   ],
+   "thesis": "The office is empty because the veto was full. The five permanent members treated the choice of a servant of the world as a contest among themselves. An organisation that cannot fill its own chair will hardly fill a gap in Sudan or Ukraine.",
+   "antithesis": "The Charter did not break. The Assembly and the Council found a lawful bridge, the work goes on, and elected members bring fresh energy. In 1961 U Thant also began as acting head and became one of the respected holders of the office.",
+   "synthesis": "The bridge must not become a residence. The elected ten can set a timetable, demand open ballots and keep the question on the agenda each month. For India the lesson is double. It should win the seat of 2028 and use it for reform of the method, which needs no amendment of the Charter.",
+   "cross": [
+    {
+     "lens": "Small State's view",
+     "view": "A weak head of the organisation leaves the small without a voice."
+    },
+    {
+     "lens": "Great power's view",
+     "view": "A caretaker who disturbs nobody is not the worst result."
+    },
+    {
+     "lens": "Staff's view",
+     "view": "Money is short, and nobody knows whose plan will count in March."
+    },
+    {
+     "lens": "India's view",
+     "view": "The contest for 2028 needs votes from Africa, the islands and Central Asia."
+    }
+   ],
+   "prelims": [
+    "The Security Council has 15 members. Ten are elected by the General Assembly for two years.",
+    "Five of the ten elected seats are filled each year. A candidate needs two thirds of the votes.",
+    "Article 97 of the Charter deals with the appointment of the Secretary-General.",
+    "India has been an elected member of the Council eight times, last in 2021 and 2022."
+   ],
+   "q": {
+    "text": "The caretaker at the head of the United Nations is a symptom and not the disease. Discuss with reference to the reform of the Security Council and India's interests.",
+    "marks": 15,
+    "intro": "The United Nations has begun 2027 with a caretaker, since the Council could not agree on a name.",
+    "body": [
+     "The veto works also in the choice of the Secretary-General.",
+     "Elected members have little influence on the straw polls.",
+     "The delay weakens mediation, budget reform and trust.",
+     "Reform of working methods is possible without changing the Charter.",
+     "India can link its candidature for 2028 with open procedures and wider representation."
+    ],
+    "close": "A house that changes only its doorkeeper has not yet repaired its door."
+   },
+   "sources": [
+    {
+     "t": "United Nations on the election of five members, June 2026",
+     "u": "https://press.un.org/en/2026/ga12762.doc.htm"
+    },
+    {
+     "t": "Security Council Report on the caretaker",
+     "u": "https://www.securitycouncilreport.org/whatsinblue/2026/12/secretary-general-selection-process-consultations-and-vote-on-a-draft-resolution-recommending-a-caretaker-secretary-general.php"
+    },
+    {
+     "t": "Associated Press in PBS News, December 2026",
+     "u": "https://www.pbs.org/newshour/world/un-enters-2027-in-uncharted-waters-with-a-caretaker-chief-and-deeply-divided-major-powers"
+    },
+    {
+     "t": "The Korea Times, editorial of 26 December 2026",
+     "u": "https://www.koreatimes.co.kr/opinion/editorial/20261226/ed-caretaker-era-at-the-un-exposing-the-deeper-crisis"
+    },
+    {
+     "t": "Council on Foreign Relations on the deadlock",
+     "u": "https://www.cfr.org/articles/a-caretaker-secretary-general-wont-end-the-uns-leadership-deadlock"
+    }
+   ],
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Continuity",
+       "t": "The organisation has a lawful head on the first day of the year."
+      },
+      {
+       "b": "First woman",
+       "t": "A woman leads the United Nations for the first time, if only for two months."
+      },
+      {
+       "b": "Fresh members",
+       "t": "Kyrgyzstan brings Central Asia to the table."
+      },
+      {
+       "b": "Small islands",
+       "t": "Trinidad and Tobago gives a voice to States threatened by the sea."
+      },
+      {
+       "b": "Change for India",
+       "t": "Pakistan no longer sits in the Council."
+      },
+      {
+       "b": "Pressure to reform",
+       "t": "The public has seen how the five powers choose."
+      },
+      {
+       "b": "Precedent",
+       "t": "The year 1961 shows that an acting head can succeed."
+      },
+      {
+       "b": "Campaign",
+       "t": "India can present itself as an alternative to deadlock."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Weak mandate",
+       "t": "A caretaker will avoid hard words to great powers."
+      },
+      {
+       "b": "Veto",
+       "t": "One objection among five can block every name."
+      },
+      {
+       "b": "Secrecy",
+       "t": "The public learns of the polls only through leaks."
+      },
+      {
+       "b": "Empty purse",
+       "t": "Members pay late, and staff are being cut."
+      },
+      {
+       "b": "Short term",
+       "t": "Two months are too few for any plan."
+      },
+      {
+       "b": "Elected ten",
+       "t": "Their votes count, but they decide little."
+      },
+      {
+       "b": "Habit",
+       "t": "One extension may follow another."
+      },
+      {
+       "b": "Reform fatigue",
+       "t": "Talks on new permanent seats have lasted for decades."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Deadline",
+       "t": "The Council should fix the date of the final ballot."
+      },
+      {
+       "b": "Open polls",
+       "t": "Publish the results of each straw poll officially."
+      },
+      {
+       "b": "Role of the Assembly",
+       "t": "Ask for more than one name from the Council."
+      },
+      {
+       "b": "Pay dues",
+       "t": "India can remind others by paying early and in full."
+      },
+      {
+       "b": "Coalition of ten",
+       "t": "Elected members should speak with one voice on method."
+      },
+      {
+       "b": "Campaign for 2028",
+       "t": "Seek early promises from Africa, the Pacific and Central Asia."
+      },
+      {
+       "b": "Peace work",
+       "t": "Keep special envoys in office during the gap."
+      },
+      {
+       "b": "Women",
+       "t": "Put women candidates on equal footing for the full term."
+      }
+     ]
+    }
+   ],
+   "date": "2027-01-01",
+   "bank": []
+  },
+  {
+   "id": "bihar-ppp",
+   "title": "Sixteen medical colleges look for a manager: the Bihar model of partnership",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "subject": "Health",
+   "summary": "On 30 December 2026 the Bihar Cabinet decided that 16 existing medical colleges and hospitals may be run in partnership with private operators. The Health Minister speaks of more hospitals and more doctors. Conditions on fees, free beds and the length of contracts have not been published.",
+   "syllabus": "Issues relating to development and management of social sector services relating to health; investment models; government policies and interventions",
+   "facts": [
+    "The decision concerns so-called brownfield institutions, which means existing ones.",
+    "₹8.27 crore was approved for an adviser who is to prepare the contracts, according to press reports.",
+    "An audit of the Comptroller and Auditor General found 58,144 allopathic doctors in Bihar in January 2022. By the norm of the World Health Organization 1,24,919 were needed.",
+    "A committee of Parliament reported about 21 seats for MBBS students per million people in Bihar. The national average was 75.",
+    "In Karnataka the government gave up a partnership for a medical college in Vijayapura after a protest of 115 days.",
+    "Karnataka took back a hospital in Raichur from a private group in 2012. Few poor patients had received beds there, a later report said."
+   ],
+   "thesis": "Bihar needs doctors now and cannot wait for a perfect treasury. Buildings without teachers heal nobody. A private operator can recruit faster, buy equipment sooner and be paid for results, while the land and the buildings remain public.",
+   "antithesis": "A hospital is not a toll road. The patient cannot compare prices on the way to the emergency room. Where the contract is vague, fees rise, free beds shrink and the State loses the skill to run hospitals itself. The poor pay for the experiment.",
+   "synthesis": "Partnership is a tool and no creed. It can be tried in a few colleges with public contracts, capped fees, a fixed share of free beds and the right to take the hospital back. At the same time the State must fill its own vacant posts, for no contract replaces a government that cares.",
+   "cross": [
+    {
+     "lens": "Patient's view",
+     "view": "Who runs the hospital matters less than whether the bed is free and the doctor present."
+    },
+    {
+     "lens": "Student's view",
+     "view": "Public colleges are the only road to medicine for many families."
+    },
+    {
+     "lens": "Investor's view",
+     "view": "Without reliable payments from the State nobody will stay for thirty years."
+    },
+    {
+     "lens": "Officer's view",
+     "view": "Supervising a contract needs more skill than running a ward."
+    }
+   ],
+   "prelims": [
+    "Health and hospitals belong to the State List. Medical education is in the Concurrent List.",
+    "The National Medical Commission replaced the Medical Council of India in 2020.",
+    "Brownfield means an existing facility. Greenfield means a new one on open land."
+   ],
+   "q": {
+    "text": "Public private partnership can build a hospital but cannot replace public responsibility. Discuss with reference to medical education in poorer States.",
+    "marks": 15,
+    "intro": "Poorer States lack doctors, teachers and money at the same time. Partnership promises speed, and it also carries risks for equity.",
+    "body": [
+     "The shortage of doctors and seats is real and urgent.",
+     "Private operators can recruit and equip faster.",
+     "Experience in Karnataka shows protest and failure where terms were weak.",
+     "Contracts need free beds, fee caps, open data and a right to take back.",
+     "The State must go on building its own capacity and filling posts."
+    ],
+    "close": "The signature under the contract may be private, but the duty of Article 47 remains public."
+   },
+   "sources": [
+    {
+     "t": "ANI on the statement of the Health Minister",
+     "u": "https://www.aninews.in/news/national/politics/8220goal-is-to-increase-number-of-hospitals-doctors8221-bihar-health-minister-nishant-kumar-on-cabinet-nod-to-ppp-model20261230170231/"
+    },
+    {
+     "t": "The News Mill on the Cabinet decision",
+     "u": "https://thenewsmill.com/2026/12/bihar-cabinet-approves-ppp-operation-of-16-medical-colleges/"
+    },
+    {
+     "t": "Deccan Herald on the audit of health in Bihar",
+     "u": "https://www.deccanherald.com/amp/story/india%2Fbihar%2Fcag-audit-report-finds-acute-shortage-of-doctors-in-bihar-3296284"
+    },
+    {
+     "t": "The News Minute on Vijayapura",
+     "u": "https://www.thenewsminute.com/karnataka/after-115-day-protest-ktaka-govt-says-no-ppp-model-for-vijayapura-medical-college"
+    },
+    {
+     "t": "Highland Post on earlier partnerships",
+     "u": "https://highlandpost.com/bad-ppp-healthcare-experiences-nationally-raise-fears-for-meghalayas-experiments/"
+    }
+   ],
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Speed",
+       "t": "Existing buildings could be used sooner."
+      },
+      {
+       "b": "More doctors",
+       "t": "Running colleges train doctors for a State that lacks them."
+      },
+      {
+       "b": "Near home",
+       "t": "Patients may travel less to Patna, Varanasi or Delhi."
+      },
+      {
+       "b": "Skills",
+       "t": "Operators bring systems for purchase, beds and records."
+      },
+      {
+       "b": "Public land",
+       "t": "Ownership can stay with the State."
+      },
+      {
+       "b": "Jobs",
+       "t": "Nurses, technicians and teachers are needed in the districts."
+      },
+      {
+       "b": "Test case",
+       "t": "Other poor States will watch the result."
+      },
+      {
+       "b": "Money",
+       "t": "The State spreads its spending over years."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "Hidden terms",
+       "t": "Fees and free beds have not been made public."
+      },
+      {
+       "b": "Equity",
+       "t": "Costly seats shut out able students from poor homes."
+      },
+      {
+       "b": "Cream first",
+       "t": "Operators prefer profitable departments to rural work."
+      },
+      {
+       "b": "Weak control",
+       "t": "The State often lacks people who can supervise contracts."
+      },
+      {
+       "b": "Past failures",
+       "t": "Raichur shows what happens when rules are loose."
+      },
+      {
+       "b": "Lock in",
+       "t": "Contracts for decades bind later governments."
+      },
+      {
+       "b": "Empty posts",
+       "t": "More than half of the posts in public facilities were vacant in the audit."
+      },
+      {
+       "b": "Teachers",
+       "t": "The same few professors cannot teach everywhere."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Publish terms",
+       "t": "Put every draft contract on the internet before signing."
+      },
+      {
+       "b": "Begin small",
+       "t": "Start with a few colleges and measure for some years."
+      },
+      {
+       "b": "Free beds",
+       "t": "Reserve a fixed share and check it by surprise visits."
+      },
+      {
+       "b": "Cap fees",
+       "t": "Keep government seats at government fees."
+      },
+      {
+       "b": "Right of return",
+       "t": "Allow the State to take a failing hospital back."
+      },
+      {
+       "b": "Outside audit",
+       "t": "Let the Comptroller and Auditor General see the books."
+      },
+      {
+       "b": "Fill posts",
+       "t": "Recruit for public hospitals at the same time."
+      },
+      {
+       "b": "Rural service",
+       "t": "Link cheap seats with some years of work in the districts."
+      }
+     ]
+    }
+   ],
+   "date": "2027-01-01",
+   "bank": []
+  }
+ ],
+ "bank": [
+  {
+   "id": "bhasin-2020",
+   "type": "case",
+   "title": "Anuradha Bhasin v. Union of India",
+   "meta": "Supreme Court, 3 judges, 10 January 2020",
+   "topics": [
+    "c18",
+    "b01"
+   ],
+   "gist": "Speech and trade over the internet enjoy the protection of Article 19. An order that suspends the internet without limit of time is not permitted. Every order must be published, proportionate and open to review by the courts.",
+   "use": "Internet shutdowns, free speech, proportionality, Section 144.",
+   "line": "A switch that silences millions needs a reason in writing and a date for its end.",
+   "src": "Writ Petition (Civil) 1031 of 2019",
+   "link": {
+    "t": "Supreme Court of India: judgment of 10 January 2020",
+    "u": "https://api.sci.gov.in/supremecourt/2019/28817/28817_2019_2_1501_19350_Judgement_10-Jan-2020.pdf"
+   },
+   "checked": "2027-01-01",
+   "gs": [
+    "GS2",
+    "GS3"
+   ]
+  },
+  {
+   "id": "bhore-1946",
+   "type": "committee",
+   "title": "Bhore Committee",
+   "meta": "Health Survey and Development Committee, 1943 to 1946. Chair: Joseph Bhore",
+   "topics": [
+    "b13"
+   ],
+   "gist": "The committee joined prevention and cure in one public service that begins at the primary unit near the village. Nobody should miss adequate care because of inability to pay. It wished to train doctors as social physicians.",
+   "use": "Primary health care, public health, medical education.",
+   "line": "The report of 1946 is old, and the waiting room of today still quotes it.",
+   "src": "Report of 1946, four volumes",
+   "link": {
+    "t": "Report of the Health Survey and Development Committee, volume II, 1946",
+    "u": "https://archive.org/details/india.history.resource.109616"
+   },
+   "checked": "2027-01-01",
+   "gs": [
+    "GS2"
+   ]
+  },
+  {
+   "id": "ecom-rules-2026",
+   "type": "law",
+   "title": "E-commerce rules against dark patterns",
+   "meta": "Consumer Protection (E-Commerce) Amendment Rules, 2026, in force from 1 January 2027",
+   "topics": [
+    "b10",
+    "c08"
+   ],
+   "gist": "Every online market must follow the guidelines of 2023 against dark patterns and check itself once a year. Sellers have to name the country of origin and the importer of foreign goods. Paid listings must be marked as such.",
+   "use": "Consumer protection, digital markets, regulation by self audit.",
+   "line": "A fair shop does not hide the exit.",
+   "src": "Rules notified in September 2026",
+   "link": {
+    "t": "Overview of the amended rules",
+    "u": "https://www.argus-p.com/updates/updates/overview-of-the-consumer-protection-e-commerce-amendment-rules-2026/"
+   },
+   "checked": "2027-01-01",
+   "gs": [
+    "GS2",
+    "GS3"
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Mr. K heads the office of a district. A forecast announces severe lightning for the afternoon. Hundreds of labourers work in open fields on a government scheme, and stopping the work would lower the figures of the month.",
+   "ask": "What amongst the following should Mr. K do now?",
+   "options": [
+    "Wait until the first strike confirms the forecast.",
+    "Stop work in the open in time, move people to safe buildings and record the reason.",
+    "Continue the work, but send a general message to the press.",
+    "Ask his superiors for written permission and continue until the answer arrives."
+   ],
+   "answer": 1,
+   "why": "The life of the workers ranks above monthly figures. The danger is known, and the means are simple. A short written note makes the decision transparent, and the lost hours can be made up later.",
+   "ref": "i-heat-2026"
+  },
+  {
+   "q": "Which of the following statements about the Bhore Committee is/are correct?",
+   "ask": "Select the answer using the code given below:",
+   "statements": [
+    "It was appointed during the Second World War and reported in 1946.",
+    "It wanted prevention and cure to be joined in one service.",
+    "It proposed that medical care should depend on the ability to pay."
+   ],
+   "options": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "answer": 2,
+   "why": "The committee worked from 1943 to 1946 and proposed one public service for prevention and cure. Its report demands the opposite of statement 3. Nobody should fail to secure adequate care because of inability to pay.",
+   "ref": "b-bhore-1946"
+  },
+  {
+   "q": "Consider the following pairs of judgments and what the Court decided:",
+   "ask": "Which of the pairs given above is/are correctly matched?",
+   "statements": [
+    "Shreya Singhal (2015): Section 66A of the Information Technology Act was struck down",
+    "Puttaswamy (2017): privacy is a fundamental right",
+    "Anuradha Bhasin (2020): Section 144 of the Code of Criminal Procedure was struck down"
+   ],
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": 0,
+   "why": "Pair 3 is wrong. In 2020 the Court did not remove Section 144. It bound the use of this power to reasons, proportion and review.",
+   "ref": "b-bhasin-2020"
+  },
+  {
+   "q": "Consider the following statements:",
+   "premises": [
+    "A travel website says that only one room is left, although many rooms are free.",
+    "A countdown for an offer starts again whenever the page is opened."
+   ],
+   "ask": "The above statements are associated with which one of the following dark patterns?",
+   "options": [
+    "Basket sneaking",
+    "Drip pricing",
+    "Forced action",
+    "False urgency"
+   ],
+   "answer": 3,
+   "why": "False urgency pushes the customer into a quick decision by a false claim of scarcity or time. Basket sneaking adds goods without consent. Drip pricing reveals parts of the price late. Forced action makes the customer do something extra to get what was wanted.",
+   "ref": "b-ecom-rules-2026"
+  }
+ ],
+ "prelims": [
+  {
+   "id": "unsc-2027",
+   "subject": "International relations",
+   "format": "Statements with code",
+   "q": "Which of the following statements about the elected members of the United Nations Security Council is/are correct?",
+   "ask": "Select the answer using the code given below:",
+   "statements": [
+    "Five of the ten elected members are chosen every year for a term of two years.",
+    "A candidate needs a two-thirds majority in the General Assembly.",
+    "A member whose term ends can be elected again at once for the next term."
+   ],
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": 1,
+   "why": "Statements 1 and 2 are correct. The Council has fifteen members, and ten of them are elected by the General Assembly. Every year five seats are filled for two years, so that the Council never changes completely. The vote is secret and needs two thirds of the members present and voting, even where a regional group has only one candidate. Statement 3 is wrong. Article 23 of the Charter says that a retiring member shall not be eligible for immediate re-election. This is why even large States have to pause. On 1 January 2027 Austria, Kyrgyzstan, Portugal, Trinidad and Tobago, and Zimbabwe took their seats. Denmark, Greece, Pakistan, Panama and Somalia left. India sat in the Council for the eighth time in 2021 and 2022. It is a candidate for 2028 and 2029, and the Assembly is expected to vote in June 2027. Elected members have no veto, but on most questions nothing passes without some of their votes.",
+   "sources": [
+    {
+     "t": "United Nations on the election of June 2026",
+     "u": "https://press.un.org/en/2026/ga12762.doc.htm"
+    }
+   ],
+   "issue": "un-2027"
+  },
+  {
+   "id": "elnino-relation",
+   "subject": "Geography",
+   "format": "Relationships",
+   "q": "Consider the following statements:",
+   "premises": [
+    "During an El Niño the trade winds over the equatorial Pacific become weaker.",
+    "Warm surface water spreads towards the central and eastern Pacific.",
+    "The upwelling of cold water off the coast of Peru becomes weaker."
+   ],
+   "ask": "Which one of the following relationships among the above statements is correct?",
+   "options": [
+    "Statement I contributes to what is described in Statements II and III.",
+    "Statement III is the cause of Statement I, and Statement II is unrelated.",
+    "Statements I and II exclude each other.",
+    "Statement II is correct, but Statements I and III are not correct."
+   ],
+   "answer": 0,
+   "why": "In normal years the trade winds blow from east to west and push warm water towards Indonesia. Off the coast of Peru cold water rich in nutrients rises from below, and fish are plentiful. When the trade winds weaken, the warm water flows back to the east. The layer of warm water off Peru becomes thicker, and less cold water reaches the surface. Statement I therefore contributes to Statements II and III. The warming in turn weakens the winds further, so that the process feeds itself. Scientists call this link the Bjerknes feedback. The rising air moves eastwards together with the warm water. Over South Asia sinking air becomes more frequent, and the monsoon is often weaker, though not in every event. In 1997 a strong El Niño did little harm in India, because a positive Indian Ocean Dipole worked against it. In 2026 the annual rainfall reached only 86% of the long-period average.",
+   "sources": [
+    {
+     "t": "Business Standard on the statement of the department",
+     "u": "https://www.business-standard.com/india-news/india-records-warmest-year-since-1901-rainfall-below-normal-in-2026-imd-126123101239_1.html"
+    },
+    {
+     "t": "NOAA Climate.gov on the rise of El Niño",
+     "u": "https://www.climate.gov/news-features/blogs/enso/rise-el-ni%C3%B1o-and-la-ni%C3%B1a"
+    }
+   ],
+   "issue": "heat-2026"
+  },
+  {
+   "id": "disaster-funds",
+   "subject": "Disaster management",
+   "format": "Table rows",
+   "q": "Consider the following information:",
+   "table": {
+    "head": [
+     "Fund",
+     "Section of the Disaster Management Act, 2005",
+     "Who pays into it"
+    ],
+    "rows": [
+     [
+      "National Disaster Response Fund",
+      "Section 46",
+      "Mainly the Union government"
+     ],
+     [
+      "State Disaster Response Fund",
+      "Section 48",
+      "Union and State governments"
+     ],
+     [
+      "National Disaster Mitigation Fund",
+      "Section 47",
+      "Only the States"
+     ]
+    ]
+   },
+   "ask": "In which of the above rows is the information correctly matched?",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": 1,
+   "why": "Rows 1 and 2 are correct. The National Disaster Response Fund rests on Section 46 and is financed by the Union. It helps a State when a severe calamity goes beyond the means of its own fund. The State Disaster Response Fund was created under Section 48. The Union pays 75% in most States and 90% in the north-eastern and Himalayan States, and the State adds the rest. Row 3 is wrong in its last column. The National Disaster Mitigation Fund does rest on Section 47, but the money comes from the Union and not from the States. Response means help after the event. Mitigation means work that reduces the damage before it. Since 2026 heatwaves and lightning are on the list of notified natural calamities, which now has 14 entries. Before that the States could use only up to 10% of their fund for calamities of local importance. The change matters, since lightning killed 1,208 people in 2026 by the count of the weather department.",
+   "sources": [
+    {
+     "t": "Mongabay India on notified disasters",
+     "u": "https://india.mongabay.com/short-article/2026/08/heatwaves-and-lightning-notified-as-national-disasters-government-says/"
+    },
+    {
+     "t": "Disaster Management Act, 2005",
+     "u": "https://prsindia.org/files/bills_acts/bills_parliament/2024/Disaster_Management_Act_2005.pdf"
+    }
+   ],
+   "issue": "heat-2026"
+  },
+  {
+   "id": "razzaq-vijayanagara",
+   "subject": "History",
+   "format": "Identify",
+   "q": "Identify 'X' with the help of the following clues:",
+   "premises": [
+    "'X' came to India in the fifteenth century as an envoy of Shah Rukh, the Timurid ruler of Herat.",
+    "'X' first stayed at Calicut and then travelled to Vijayanagara in the reign of Deva Raya II.",
+    "'X' wrote that the eye had never seen a place like this city, and described its seven walls."
+   ],
+   "ask": "Who is 'X'?",
+   "options": [
+    "Nicolo Conti",
+    "Domingo Paes",
+    "Abdur Razzaq",
+    "Athanasius Nikitin"
+   ],
+   "answer": 2,
+   "why": "The clues describe Abdur Razzaq Samarqandi. He was sent by Shah Rukh, a son of Timur, and reached Calicut in 1442. The ruler of Vijayanagara then invited him, and he stayed there in 1443 under Deva Raya II. His report praises the seven rings of walls, the markets and the festival of Mahanavami. Nicolo Conti was a Venetian merchant who visited the city earlier, around 1420, in the reign of Deva Raya I. Domingo Paes came from Portugal and described the court of Krishnadevaraya about 1520. Fernao Nuniz followed him and wrote a history of the kings. Athanasius Nikitin was a Russian trader from Tver who lived in the Bahmani kingdom between 1469 and 1472. Such reports are valuable because they describe prices, streets and ceremonies that inscriptions leave out. They also have limits, since a guest of the court sees the feast and seldom the kitchen. The ruins of the city at Hampi have been a World Heritage Site since 1986.",
+   "sources": [
+    {
+     "t": "UNESCO on Hampi",
+     "u": "https://whc.unesco.org/en/list/241/"
+    },
+    {
+     "t": "Abdur Razzaq in the collection of R.H. Major, India in the Fifteenth Century",
+     "u": "https://archive.org/details/indiainfifteenth00majorich"
+    }
+   ],
+   "issue": ""
+  },
+  {
+   "id": "internet-conclusions",
+   "subject": "Polity",
+   "format": "Conclusions",
+   "q": "Consider the following statements about the judgment in Anuradha Bhasin v. Union of India (2020):",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "statements": [
+    "It declared that access to the internet is itself a separate fundamental right.",
+    "It held that an order suspending internet services without limit of time is not permitted.",
+    "It directed that orders of suspension be published."
+   ],
+   "options": [
+    "There is only one correct statement.",
+    "There are two correct statements, that include statement 1.",
+    "All three statements are correct.",
+    "There are two correct statements, that include statement 3."
+   ],
+   "answer": 3,
+   "why": "Statements 2 and 3 are correct, and statement 1 is not. The Court protected two existing freedoms when they are used over the internet, namely the freedom of speech under Article 19(1)(a) and the freedom of trade under Article 19(1)(g). It expressly did not decide whether access to the internet is a right of its own, because nobody had argued this. It held that an indefinite suspension is impermissible under the Suspension Rules of 2017. Orders must be necessary and proportionate, and they must not last longer than required. They have to be published, so that citizens can go to court. Until the rules contained a time limit, the review committee was to look at each order again within seven working days. The Court also said that Section 144 cannot be used to suppress legitimate opinion, and that repeated orders are an abuse of power. The open question was answered later. In October 2026 another bench recognised access to the internet as a right under Articles 21 and 19(1)(a).",
+   "sources": [
+    {
+     "t": "Supreme Court of India: judgment of 10 January 2020",
+     "u": "https://api.sci.gov.in/supremecourt/2019/28817/28817_2019_2_1501_19350_Judgement_10-Jan-2020.pdf"
+    }
+   ],
+   "issue": "sim-binding"
+  },
+  {
+   "id": "weather-tools",
+   "subject": "Science and technology",
+   "format": "Match the lists",
+   "q": "Match List I with List II and select the answer using the code given below the Lists:",
+   "ask": "",
+   "lists": {
+    "ha": "List I (Instrument)",
+    "a": [
+     "Anemometer",
+     "Hygrometer",
+     "Pyranometer",
+     "Barometer"
+    ],
+    "hb": "List II (What it measures)",
+    "b": [
+     "Solar radiation on a surface",
+     "Atmospheric pressure",
+     "Speed of the wind",
+     "Humidity of the air"
+    ]
+   },
+   "options": [
+    "A-3, B-4, C-1, D-2",
+    "A-4, B-3, C-1, D-2",
+    "A-3, B-4, C-2, D-1",
+    "A-2, B-4, C-1, D-3"
+   ],
+   "answer": 0,
+   "why": "The anemometer measures the speed of the wind. The common form has three or four small cups that turn faster as the wind grows. The hygrometer measures humidity. A simple form compares a dry and a wet thermometer, because evaporation cools more strongly in dry air. The pyranometer measures the solar radiation that falls on a surface. It is important for solar power plants, which must know what their panels can expect. The barometer measures the pressure of the air. A quick fall of pressure is a sign of an approaching cyclone. All four belong to a good automatic weather station, together with a thermometer and a rain gauge. High humidity makes heat more dangerous, because sweat no longer evaporates. For this reason doctors look at the wet-bulb temperature and not only at the ordinary thermometer. India wants to place more such stations, so that warnings of heat and lightning can be given for a block and not only for a district.",
+   "sources": [
+    {
+     "t": "India Meteorological Department",
+     "u": "https://mausam.imd.gov.in/"
+    },
+    {
+     "t": "Business Standard on the statement of the department",
+     "u": "https://www.business-standard.com/india-news/india-records-warmest-year-since-1901-rainfall-below-normal-in-2026-imd-126123101239_1.html"
+    }
+   ],
+   "issue": "heat-2026"
+  }
+ ],
+ "mains": [
+  {
+   "id": "un-caretaker-15",
+   "paper": "GS2",
+   "topic": "Important international institutions; India and global groupings",
+   "marks": 15,
+   "words": 250,
+   "q": "(a) Why could the Security Council not agree on a new Secretary-General, and what are the consequences? (b) How can India use its candidature for 2028 to promote reform?",
+   "case": null,
+   "parts": [
+    {
+     "h": "(a) Causes and consequences",
+     "points": [
+      {
+       "b": "Article 97",
+       "t": "The Assembly appoints, but only on the recommendation of the Council."
+      },
+      {
+       "b": "Veto",
+       "t": "Each of the five can stop a candidate without giving reasons."
+      },
+      {
+       "b": "Rivalry",
+       "t": "Great powers treated the choice as a contest for influence."
+      },
+      {
+       "b": "Custom",
+       "t": "The claim of Latin America is a habit and not a rule."
+      },
+      {
+       "b": "Secrecy",
+       "t": "Closed polls remove the cost of saying no."
+      },
+      {
+       "b": "Weak office",
+       "t": "A caretaker can hardly lead peace talks."
+      },
+      {
+       "b": "Money",
+       "t": "Budget reform waits while members pay late."
+      },
+      {
+       "b": "Trust",
+       "t": "Small States see that equality ends at the door of the Council."
+      },
+      {
+       "b": "Precedent",
+       "t": "U Thant began as acting head in 1961 and was later confirmed."
+      }
+     ]
+    },
+    {
+     "h": "(b) What India can do",
+     "points": [
+      {
+       "b": "Win the seat",
+       "t": "The Asia-Pacific vote of June 2027 needs two thirds of the Assembly."
+      },
+      {
+       "b": "Early visits",
+       "t": "Islands, Africa and Central Asia decide such elections."
+      },
+      {
+       "b": "Open ballots",
+       "t": "Propose that results of straw polls be published."
+      },
+      {
+       "b": "Timetable",
+       "t": "Ask for a final date for every selection."
+      },
+      {
+       "b": "Coalition",
+       "t": "Work with the elected ten on rules of procedure."
+      },
+      {
+       "b": "Reform talks",
+       "t": "Keep the demand of the G4 for new permanent seats alive."
+      },
+      {
+       "b": "Peacekeeping",
+       "t": "Use the record of Indian troops as proof of service."
+      },
+      {
+       "b": "Dues",
+       "t": "Pay in time and say so."
+      },
+      {
+       "b": "Voice of the South",
+       "t": "Bring debt, climate and food to the table."
+      }
+     ]
+    }
+   ],
+   "approach": [
+    "Begin with the fact of 1 January 2027.",
+    "Separate the law of the Charter from the custom of straw polls."
+   ],
+   "intro": "On 1 January 2027 the United Nations began the year with a caretaker, Catherine Pollard of Guyana. Eleven straw polls had produced no name on which the five permanent members agreed.",
+   "close": "A caretaker keeps the lights on. To open the windows the members must do more, and India has reason to lend a hand.",
+   "sources": [
+    {
+     "t": "United Nations on the election of June 2026",
+     "u": "https://press.un.org/en/2026/ga12762.doc.htm"
+    },
+    {
+     "t": "Security Council Report on the caretaker",
+     "u": "https://www.securitycouncilreport.org/whatsinblue/2026/12/secretary-general-selection-process-consultations-and-vote-on-a-draft-resolution-recommending-a-caretaker-secretary-general.php"
+    },
+    {
+     "t": "Associated Press in PBS News",
+     "u": "https://www.pbs.org/newshour/world/un-enters-2027-in-uncharted-waters-with-a-caretaker-chief-and-deeply-divided-major-powers"
+    }
+   ],
+   "issue": "un-2027"
+  },
+  {
+   "id": "elnino-india-10",
+   "paper": "GS1",
+   "topic": "Climatology; important geophysical phenomena",
+   "marks": 10,
+   "words": 150,
+   "q": "(a) How does El Niño influence the weather of India? (b) Why are its effects not the same every year?",
+   "case": null,
+   "parts": [
+    {
+     "h": "(a) Influence on India",
+     "points": [
+      {
+       "b": "Shifted air",
+       "t": "The rising branch of the Walker circulation moves eastwards."
+      },
+      {
+       "b": "Weak monsoon",
+       "t": "Sinking air over South Asia hinders clouds."
+      },
+      {
+       "b": "Late rain",
+       "t": "Breaks in the monsoon become longer."
+      },
+      {
+       "b": "Heat",
+       "t": "Dry ground and clear skies raise temperatures."
+      },
+      {
+       "b": "Mild winter",
+       "t": "Cold wave days tend to become fewer."
+      },
+      {
+       "b": "Farming",
+       "t": "Pulses, oilseeds and rainfed rice suffer first."
+      },
+      {
+       "b": "Power",
+       "t": "Demand for cooling grows while reservoirs are low."
+      }
+     ]
+    },
+    {
+     "h": "(b) Reasons for variation",
+     "points": [
+      {
+       "b": "Strength",
+       "t": "A weak event leaves little trace."
+      },
+      {
+       "b": "Place",
+       "t": "Warming in the central Pacific acts differently from warming in the east."
+      },
+      {
+       "b": "Timing",
+       "t": "An event that begins after September misses the monsoon."
+      },
+      {
+       "b": "Indian Ocean Dipole",
+       "t": "A positive phase can balance the loss, as in 1997."
+      },
+      {
+       "b": "Warmer world",
+       "t": "The general trend changes the starting point."
+      },
+      {
+       "b": "Chance",
+       "t": "Short waves of weather remain hard to predict."
+      },
+      {
+       "b": "Irrigation",
+       "t": "The same lack of rain hurts less where wells and canals exist."
+      }
+     ]
+    }
+   ],
+   "approach": [
+    "Draw the normal Walker circulation in two lines.",
+    "Use 2026 as the example."
+   ],
+   "intro": "El Niño is the unusual warming of the central and eastern equatorial Pacific. In 2026 it accompanied the warmest year of India since 1901 and only 86% of normal annual rain.",
+   "close": "El Niño deals the cards. How badly India plays them depends on storage, seeds and early warning.",
+   "sources": [
+    {
+     "t": "Business Standard on the statement of the department",
+     "u": "https://www.business-standard.com/india-news/india-records-warmest-year-since-1901-rainfall-below-normal-in-2026-imd-126123101239_1.html"
+    },
+    {
+     "t": "NOAA Climate.gov on the rise of El Niño",
+     "u": "https://www.climate.gov/news-features/blogs/enso/rise-el-ni%C3%B1o-and-la-ni%C3%B1a"
+    }
+   ],
+   "issue": "heat-2026"
+  }
+ ],
+ "live": {
+  "case": {
+   "id": "live-bhasin",
+   "title": "Anuradha Bhasin v. Union of India",
+   "meta": "Supreme Court of India, Justices N.V. Ramana, R. Subhash Reddy and B.R. Gavai, 10 January 2020.",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "issue": "sim-binding",
+   "why": "Since 1 January 2027 messaging accounts depend on a SIM card. This judgment gives the test for every limit on communication over the internet.",
+   "background": "After August 2019 telephone and internet services in Jammu and Kashmir were restricted. Anuradha Bhasin, editor of the Kashmir Times, and Ghulam Nabi Azad went to the Court.",
+   "pointsTitle": "What the Court decided",
+   "points": [
+    "Freedom of speech and the freedom of trade over the internet are protected by Article 19(1)(a) and Article 19(1)(g).",
+    "Restrictions must respect Article 19(2) and 19(6) and the test of proportionality.",
+    "An order that suspends the internet indefinitely is impermissible.",
+    "All orders must be published, so that affected persons can challenge them.",
+    "The review committee has to look at such orders again within seven working days.",
+    "Section 144 of the Code of Criminal Procedure may not be used to suppress the legitimate expression of opinion."
+   ],
+   "value": "Use it for privacy and security, internet shutdowns, federal policing and judicial review.",
+   "limit": "The Court did not itself restore the services. It ordered a review by the same authorities. It also left open whether access to the internet is a fundamental right. Another bench recognised this right on 15 October 2026.",
+   "line": "The internet may be paused for a reason, but never for an unlimited time.",
+   "sources": [
+    {
+     "t": "Supreme Court of India: judgment of 10 January 2020",
+     "u": "https://api.sci.gov.in/supremecourt/2019/28817/28817_2019_2_1501_19350_Judgement_10-Jan-2020.pdf"
+    },
+    {
+     "t": "Columbia Global Freedom of Expression on the case",
+     "u": "https://globalfreedomofexpression.columbia.edu/cases/bhasin-v-union-of-india"
+    },
+    {
+     "t": "Newslaundry on the judgment",
+     "u": "https://www.newslaundry.com/2020/01/10/kashmir-lockdown-supreme-court-internet-fundamental-right"
+    }
+   ],
+   "verified": "The directions were read in the original judgment on the website of the Supreme Court.",
+   "date": "2027-01-01",
+   "kind": "case"
+  },
+  "committee": {
+   "id": "live-bhore",
+   "title": "Bhore Committee",
+   "meta": "Health Survey and Development Committee. Chair: Joseph Bhore. Appointed in 1943, report of 1946.",
+   "gs": [
+    "GS2"
+   ],
+   "issue": "bihar-ppp",
+   "why": "Bihar wants to hand the running of 16 medical colleges to private partners. The Bhore report is the measure by which Indian health policy has been tested for eighty years.",
+   "background": "The government of British India asked for a survey of health and a plan for the time after the war. The committee compared other countries and proposed a national service.",
+   "pointsTitle": "What the committee recommended",
+   "points": [
+    "No individual should fail to secure adequate medical care because of inability to pay for it.",
+    "Prevention and cure belong in one service.",
+    "In the first stage a primary unit should serve 40,000 people.",
+    "In the long run units for 10,000 to 20,000 people should each have a hospital of 75 beds.",
+    "Village health committees should bring in the people themselves.",
+    "The doctor of the future should be a social physician who protects the people."
+   ],
+   "value": "Use it for primary health care, universal coverage, medical education and the role of the State.",
+   "limit": "The plan asked for more money and staff than the country gave. Most of its standards were never reached, and later committees had to begin lower.",
+   "line": "India planned a doctor for the healthy in 1946 and is still looking for one for the sick.",
+   "sources": [
+    {
+     "t": "Report of the Health Survey and Development Committee, volume II, 1946",
+     "u": "https://archive.org/details/india.history.resource.109616"
+    },
+    {
+     "t": "CEHAT on the report",
+     "u": "https://cehat.org/uploads/files/a8.pdf"
+    },
+    {
+     "t": "Indian Journal of Medical Research on health planning",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3516019"
+    }
+   ],
+   "verified": "The aim on inability to pay, the sizes of the primary units and the social physician were read in volume II of the report.",
+   "date": "2027-01-01",
+   "kind": "committee"
+  }
+ }
+}

@@ -2237,7 +2237,7 @@
       "t": "Full report",
       "u": "https://nhm.gov.in/images/pdf/publication/Planning_Commission/rep_uhc0812.pdf"
     },
-    "checked": "2026-12-30",
+    "checked": "2027-01-01",
     "gs": [
       "GS2"
     ]
@@ -5815,6 +5815,73 @@
     },
     "checked": "2027-01-01",
     "gs": [
+      "GS3"
+    ]
+  },
+  {
+    "id": "bhasin-2020",
+    "type": "case",
+    "title": "Anuradha Bhasin v. Union of India",
+    "meta": "Supreme Court, 3 judges, 10 January 2020",
+    "topics": [
+      "c18",
+      "b01"
+    ],
+    "gist": "Speech and trade over the internet enjoy the protection of Article 19. An order that suspends the internet without limit of time is not permitted. Every order must be published, proportionate and open to review by the courts.",
+    "use": "Internet shutdowns, free speech, proportionality, Section 144.",
+    "line": "A switch that silences millions needs a reason in writing and a date for its end.",
+    "src": "Writ Petition (Civil) 1031 of 2019",
+    "link": {
+      "t": "Supreme Court of India: judgment of 10 January 2020",
+      "u": "https://api.sci.gov.in/supremecourt/2019/28817/28817_2019_2_1501_19350_Judgement_10-Jan-2020.pdf"
+    },
+    "checked": "2027-01-01",
+    "gs": [
+      "GS2",
+      "GS3"
+    ]
+  },
+  {
+    "id": "bhore-1946",
+    "type": "committee",
+    "title": "Bhore Committee",
+    "meta": "Health Survey and Development Committee, 1943 to 1946. Chair: Joseph Bhore",
+    "topics": [
+      "b13"
+    ],
+    "gist": "The committee joined prevention and cure in one public service that begins at the primary unit near the village. Nobody should miss adequate care because of inability to pay. It wished to train doctors as social physicians.",
+    "use": "Primary health care, public health, medical education.",
+    "line": "The report of 1946 is old, and the waiting room of today still quotes it.",
+    "src": "Report of 1946, four volumes",
+    "link": {
+      "t": "Report of the Health Survey and Development Committee, volume II, 1946",
+      "u": "https://archive.org/details/india.history.resource.109616"
+    },
+    "checked": "2027-01-01",
+    "gs": [
+      "GS2"
+    ]
+  },
+  {
+    "id": "ecom-rules-2026",
+    "type": "law",
+    "title": "E-commerce rules against dark patterns",
+    "meta": "Consumer Protection (E-Commerce) Amendment Rules, 2026, in force from 1 January 2027",
+    "topics": [
+      "b10",
+      "c08"
+    ],
+    "gist": "Every online market must follow the guidelines of 2023 against dark patterns and check itself once a year. Sellers have to name the country of origin and the importer of foreign goods. Paid listings must be marked as such.",
+    "use": "Consumer protection, digital markets, regulation by self audit.",
+    "line": "A fair shop does not hide the exit.",
+    "src": "Rules notified in September 2026",
+    "link": {
+      "t": "Overview of the amended rules",
+      "u": "https://www.argus-p.com/updates/updates/overview-of-the-consumer-protection-e-commerce-amendment-rules-2026/"
+    },
+    "checked": "2027-01-01",
+    "gs": [
+      "GS2",
       "GS3"
     ]
   }

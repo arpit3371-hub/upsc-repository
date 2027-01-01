@@ -1,0 +1,79 @@
+{
+ "month": "2027-01",
+ "news": [
+  {
+   "id": "mp-ucc",
+   "date": "2027-01-01",
+   "subject": "Polity",
+   "gs": [
+    "GS2",
+    "GS1"
+   ],
+   "title": "Madhya Pradesh turns to a uniform civil code",
+   "text": "The Chief Minister announced that the Uniform Civil Code of Madhya Pradesh would apply from 1 January 2027. The Assembly passed the bill on 21 July 2026, and the President has given assent. Marriages and live-in relationships must be registered, and polygamy is forbidden. Scheduled Tribes keep their own customs. We have not yet seen the official notification of the start.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "Deccan Herald on the announcement",
+     "u": "https://www.deccanherald.com/india/madhya-pradesh/mp-gets-presidents-assent-to-ucc-implementation-from-january-cm-mohan-yadav-4251942"
+    },
+    {
+     "t": "Free Press Journal on tribal communities",
+     "u": "https://www.freepressjournal.in/indore/madhya-pradesh-to-implement-ucc-from-january-1-tribal-communities-to-retain-traditional-customs"
+    }
+   ],
+   "pre": [
+    "Article 44 asks the State to endeavour to secure a uniform civil code for the citizens.",
+    "Uttarakhand passed its code in 2024.",
+    "Marriage, divorce and succession stand in the Concurrent List."
+   ]
+  },
+  {
+   "id": "ecommerce-rules",
+   "date": "2027-01-01",
+   "subject": "Governance",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "title": "New duties for online shops",
+   "text": "The amended e-commerce rules apply from 1 January 2027. A shop that advertises a discount must show the lowest price of the previous 30 days. Platforms have to follow the guidelines against dark patterns and check themselves every year. Sponsored offers must be recognisable.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "Overview of the amended rules",
+     "u": "https://www.argus-p.com/updates/updates/overview-of-the-consumer-protection-e-commerce-amendment-rules-2026/"
+    },
+    {
+     "t": "Lawbeat on audits and prices",
+     "u": "https://lawbeat.in/news-updates/consumer-protection-e-commerce-rules-2026-govt-mandates-annual-dark-pattern-audits-prior-price-disclosures-1630683"
+    }
+   ],
+   "pre": [
+    "The Consumer Protection Act dates from 2019 and created the Central Consumer Protection Authority.",
+    "The guidelines of 2023 name 13 dark patterns, among them false urgency and basket sneaking."
+   ]
+  },
+  {
+   "id": "upi-december-2026",
+   "date": "2027-01-01",
+   "subject": "Economy",
+   "gs": [
+    "GS3"
+   ],
+   "title": "UPI ends the year with 25.85 billion payments",
+   "text": "In December 2026 people made 25.85 billion payments through UPI, 20% more than a year earlier. Their value was ₹32.37 lakh crore, a rise of 16%. On an average day about 834 million payments were made.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "Telangana Today on NPCI data",
+     "u": "https://telanganatoday.com/upi-transactions-up-16-pc-to-rs-32-37-lakh-crore-in-dec-volumes-rise-20-pc"
+    }
+   ],
+   "pre": [
+    "UPI was launched in 2016 by the National Payments Corporation of India.",
+    "No single app may hold more than 30% of the volume. The time limit for this cap now runs until December 2027."
+   ]
+  }
+ ]
+}

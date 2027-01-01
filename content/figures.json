@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "groups": [
     {
       "id": "economy",
@@ -148,12 +148,12 @@
         },
         {
           "l": "UPI payments in a month",
-          "v": "24.72 billion, worth ₹31.13 lakh crore",
-          "d": "November 2026",
+          "v": "25.85 billion, worth ₹32.37 lakh crore",
+          "d": "December 2026",
           "n": "Shows the reach of digital public infrastructure.",
           "s": {
-            "t": "Zee Business on NPCI data",
-            "u": "https://www.zeebiz.com/india/news-upi-transactions-november-2026-24-72-billion-transactions-406248"
+            "t": "Telangana Today on NPCI data",
+            "u": "https://telanganatoday.com/upi-transactions-up-16-pc-to-rs-32-37-lakh-crore-in-dec-volumes-rise-20-pc"
           }
         },
         {
@@ -555,6 +555,26 @@
           "s": {
             "t": "World Meteorological Organization, update for COP31",
             "u": "https://wmo.int/resources/publication-series/state-of-climate-update-cop/state-of-climate-update-cop31"
+          }
+        },
+        {
+          "l": "Mean land temperature of India above normal",
+          "v": "0.67 °C",
+          "d": "2026",
+          "n": "The warmest year since 1901. The old record was 0.65 °C in 2024.",
+          "s": {
+            "t": "Business Standard on the weather department",
+            "u": "https://www.business-standard.com/india-news/india-records-warmest-year-since-1901-rainfall-below-normal-in-2026-imd-126123101239_1.html"
+          }
+        },
+        {
+          "l": "Deaths from extreme weather in India",
+          "v": "1,778",
+          "d": "2026",
+          "n": "Thunderstorms and lightning caused 1,208 of them.",
+          "s": {
+            "t": "Deccan Herald on the weather department",
+            "u": "https://www.deccanherald.com/india/2026-was-indias-hottest-year-since-1901-says-imd-january-to-remain-warmer-than-normal-4273778"
           }
         }
       ]
@@ -1321,6 +1341,16 @@
           "s": {
             "t": "Dataful on land use statistics",
             "u": "https://dataful.in/datasets/21421/"
+          }
+        },
+        {
+          "l": "Annual rainfall of India",
+          "v": "86% of the long-period average",
+          "d": "2026",
+          "n": "The sixth lowest value since 1901.",
+          "s": {
+            "t": "Business Standard on the weather department",
+            "u": "https://www.business-standard.com/india-news/india-records-warmest-year-since-1901-rainfall-below-normal-in-2026-imd-126123101239_1.html"
           }
         }
       ]

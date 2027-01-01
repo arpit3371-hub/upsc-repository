@@ -2191,7 +2191,7 @@
       "t": "Down To Earth",
       "u": "https://www.downtoearth.org.in/environment/report-on-indias-tribal-population-kept-under-wraps-48006"
     },
-    "checked": "2026-12-23",
+    "checked": "2027-01-01",
     "gs": [
       "GS1",
       "GS2",
@@ -2207,7 +2207,7 @@
       "b12",
       "b10"
     ],
-    "gist": "Recognises 21 disabilities, requires accessibility and reserves at least 4% of government vacancies for persons with benchmark disabilities, meaning 40% or more.",
+    "gist": "Recognises 21 disabilities, requires accessibility and reserves at least 4% of government vacancies for persons with benchmark disabilities, meaning 40% or more. In 2026 the Supreme Court held that 40% is a floor, and that a State may not set an arbitrary upper limit for a capable candidate.",
     "use": "Inclusion, accessible infrastructure.",
     "line": "A ramp is not a favour but a right in concrete.",
     "src": "Act 49 of 2016",
@@ -2215,7 +2215,7 @@
       "t": "Act, India Code",
       "u": "https://indiacode.nic.in/bitstream/123456789/15939/1/the_rights_of_persons_with_disabilities_act%2C_2016.pdf"
     },
-    "checked": "2026-12-23",
+    "checked": "2027-01-01",
     "gs": [
       "GS2"
     ]
@@ -6041,6 +6041,30 @@
     "link": {
       "t": "PIB on One Nation One Ration Card",
       "u": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335306&reg=3&lang=1"
+    },
+    "checked": "2027-01-01",
+    "gs": [
+      "GS3",
+      "GS2"
+    ]
+  },
+  {
+    "id": "vohra-1993",
+    "type": "committee",
+    "title": "Vohra Committee",
+    "meta": "Chair: Home Secretary N.N. Vohra. Report of October 1993",
+    "topics": [
+      "c19",
+      "b08",
+      "d07"
+    ],
+    "gist": "After the blasts of Bombay in March 1993 the government asked for a study of crime syndicates. The report describes a nexus between criminal gangs, officials and politicians. It was laid before Parliament on 1 August 1995, but its annexures have never been published.",
+    "use": "Organised crime and terrorism, criminalisation of politics, police reform.",
+    "line": "A gang becomes a second government when the first one looks away.",
+    "src": "Ministry of Home Affairs, 1993",
+    "link": {
+      "t": "Text of the report, Association for Democratic Reforms",
+      "u": "https://www.adrindia.org/sites/default/files/VOHRA%20COMMITTEE%20REPORT_0.pdf"
     },
     "checked": "2027-01-01",
     "gs": [

@@ -9,21 +9,21 @@
     "GS3",
     "GS1"
    ],
-   "title": "Avalanche buries a village in Gurez",
-   "text": "An avalanche struck the village of Gund Gul Sheikh in Gurez in Jammu and Kashmir on 27 December 2026. Communication was cut, and the administration learnt of it only on 31 December. By the afternoon of 1 January 41 bodies had been recovered and about 13 persons were still missing, according to the Deccan Herald. Eight teams of the Army reached the village on foot after about ten hours. National Herald reports a second buried village, Abdulahan, and puts the toll of both villages above 60. The counts of the sources still differ.",
+   "title": "Avalanches bury two villages in Gurez",
+   "text": "An avalanche struck the village of Gund Gul Sheikh in Gurez in Jammu and Kashmir on 27 December 2026. Communication was cut, and the administration learnt of it only on 31 December. The village of Abdulahan was buried as well. By the night of 1 January newspapers spoke of 72 dead and about ten missing, while the news agency ANI counted 49 bodies. Chief Minister Omar Abdullah ordered an inquiry, because protective works for the village had been delayed over a forest clearance.",
    "from": "Official or news source",
    "src": [
     {
-     "t": "Deccan Herald on the rescue, 1 January 2027",
-     "u": "https://www.deccanherald.com/india/jammu-and-kashmir/gurez-avalanche-41-bodies-recovered-army-iaf-battle-harsh-weather-as-rescue-operation-continues-4274101"
+     "t": "Onmanorama on the toll and the inquiry",
+     "u": "https://www.onmanorama.com/news/india/2027/01/01/gurez-avalanche-death-toll-rises.html"
+    },
+    {
+     "t": "ANI on both avalanches",
+     "u": "https://www.aninews.in/news/national/general-news/gurez-avalanche-death-toll-rises-to-36-over-300-evacuated-13-killed-in-separate-avalanche-in-j-k20270101221953/"
     },
     {
      "t": "DT Next on the Army teams",
      "u": "https://www.dtnext.in/news/national/eight-army-teams-reach-avalanche-hit-gurez-village-after-10-hour-trek-death-toll-31-25-missing"
-    },
-    {
-     "t": "National Herald on the second village",
-     "u": "https://nationalheraldindia.com/national/gurez-avalanche-another-village-buried-death-toll-crosses-60"
     }
    ],
    "pre": [

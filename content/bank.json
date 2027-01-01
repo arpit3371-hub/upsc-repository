@@ -1748,7 +1748,7 @@
       "t": "India Water Portal",
       "u": "https://www.indiawaterportal.org/climate-change/why-the-wettest-hills-of-india-are-running-dry-the-changing-water-story-of-meghalaya"
     },
-    "checked": "2026-12-23",
+    "checked": "2027-01-01",
     "gs": [
       "GS1"
     ]
@@ -1763,7 +1763,7 @@
       "c08",
       "c17"
     ],
-    "gist": "The Centre alone auctions listed critical minerals, while revenue goes to the States. The Mission has an outlay of ₹16,300 crore across the value chain.",
+    "gist": "The Centre alone auctions listed critical minerals, while revenue goes to the States. The Mission runs to 2030-31 with ₹16,300 crore from the government, and ₹18,000 crore more is expected from public enterprises and others.",
     "use": "Resource security, energy transition, supply chains.",
     "line": "The clean energy race will be won in mines and refineries as well as in laboratories.",
     "src": "Act of 2023; Cabinet decision, 2025",
@@ -1771,7 +1771,7 @@
       "t": "PIB, Ministry of Mines",
       "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1945102"
     },
-    "checked": "2026-12-23",
+    "checked": "2027-01-01",
     "gs": [
       "GS1",
       "GS3"
@@ -5772,6 +5772,28 @@
     "checked": "2027-01-01",
     "gs": [
       "GS1"
+    ]
+  },
+  {
+    "id": "vgf-scheme",
+    "type": "law",
+    "title": "Viability Gap Funding",
+    "meta": "Central scheme, revised by the Cabinet in November 2020",
+    "topics": [
+      "c10",
+      "c09"
+    ],
+    "gist": "Some public works are useful but bring too little income for a private partner. The State closes the gap with a capital grant. For water, waste, health and education the Centre may give up to 30% of the cost, and up to 40% for pilot projects. In November 2026 the Cabinet used the same tool for 92 GWh of energy storage with ₹14,500 crore.",
+    "use": "Investment models, public private partnership, energy storage.",
+    "line": "The grant pays for the gap, and the contract must make sure that it does not pay for the profit.",
+    "src": "Cabinet decisions of 11 November 2020 and 4 November 2026",
+    "link": {
+      "t": "PIB, Cabinet decision of November 2020",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1671914"
+    },
+    "checked": "2027-01-01",
+    "gs": [
+      "GS3"
     ]
   }
 ]

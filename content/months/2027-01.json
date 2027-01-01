@@ -2,6 +2,58 @@
  "month": "2027-01",
  "news": [
   {
+   "id": "gurez-avalanche",
+   "date": "2027-01-01",
+   "subject": "Disaster management",
+   "gs": [
+    "GS3",
+    "GS1"
+   ],
+   "title": "Avalanche buries a village in Gurez",
+   "text": "An avalanche struck the village of Gund Gul Sheikh in Gurez in Jammu and Kashmir on 27 December 2026. Communication was cut, and the administration learnt of it only on 31 December. By the evening of 1 January reports spoke of 36 dead, and the search went on. Eight teams of the Army reached the village on foot after about ten hours.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "The Hawk on the rescue",
+     "u": "https://www.thehawk.in/news/states-and-uts/jammu-and-kashmir/gurez-avalanche-tragedy-gg-sheikh-village-death-toll-rises-to-36-seven-children-rescued"
+    },
+    {
+     "t": "DT Next on the Army teams",
+     "u": "https://www.dtnext.in/news/national/eight-army-teams-reach-avalanche-hit-gurez-village-after-10-hour-trek-death-toll-31-25-missing"
+    }
+   ],
+   "pre": [
+    "Gurez lies in the valley of the Kishanganga close to the Line of Control.",
+    "Most slab avalanches begin on slopes of about 30 to 45 degrees."
+   ]
+  },
+  {
+   "id": "anti-doping-assent",
+   "date": "2027-01-01",
+   "subject": "Governance",
+   "gs": [
+    "GS2",
+    "GS4"
+   ],
+   "title": "Anti-doping law receives assent",
+   "text": "The President gave assent to the National Anti-Doping (Amendment) Act, 2026 on 31 December 2026. Whoever supplies athletes with forbidden substances can be jailed for up to 10 years in serious cases. Athletes who take a substance themselves face sports sanctions and no criminal charge.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "DD India on the assent",
+     "u": "https://ddindia.co.in/2027/01/president-gives-assent-to-national-anti-doping-amendment-bill-supply-of-peds-criminalised/"
+    },
+    {
+     "t": "Outlook on the Act",
+     "u": "https://www.outlookindia.com/sports/president-droupadi-murmu-approves-anti-doping-amendment-act-2026"
+    }
+   ],
+   "pre": [
+    "Article 111 deals with the assent of the President to Bills.",
+    "The World Anti-Doping Agency publishes the list of forbidden substances."
+   ]
+  },
+  {
    "id": "nuclear-lists-2027",
    "date": "2027-01-01",
    "subject": "International relations",

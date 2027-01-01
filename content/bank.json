@@ -2044,10 +2044,10 @@
     "line": "An investigator who can be transferred at will cannot investigate at will.",
     "src": "(1998) 1 SCC 226",
     "link": {
-      "t": "The Wire on the independence of agencies",
-      "u": "https://thewire.in/law/centres-move-to-subvert-cbi-and-ed-undoes-years-of-effort-to-secure-their-independence"
+      "t": "Judgment of 18 December 1997, Supreme Court of India",
+      "u": "https://api.sci.gov.in/jonew/judis/13548.pdf"
     },
-    "checked": "2026-12-23",
+    "checked": "2027-01-01",
     "gs": [
       "GS2",
       "GS3",
@@ -2058,7 +2058,7 @@
     "id": "pressure-mkss",
     "type": "study",
     "title": "Mazdoor Kisan Shakti Sangathan",
-    "meta": "Rajasthan, 1990s",
+    "meta": "Rajasthan, founded on 1 May 1990",
     "topics": [
       "b06",
       "b11",
@@ -2073,7 +2073,7 @@
       "t": "Mazdoor Kisan Shakti Sangathan",
       "u": "https://mkssindia.org/"
     },
-    "checked": "2026-12-23",
+    "checked": "2027-01-01",
     "gs": [
       "GS2",
       "GS4"
@@ -4942,8 +4942,8 @@
   {
     "id": "anti-doping-2026",
     "type": "law",
-    "title": "National Anti-Doping (Amendment) Bill, 2026",
-    "meta": "Passed by Parliament on 29 December 2026",
+    "title": "National Anti-Doping (Amendment) Act, 2026",
+    "meta": "Passed by Parliament on 29 December 2026, assent of the President on 31 December 2026",
     "topics": [
       "d02",
       "b10",
@@ -4956,12 +4956,12 @@
     "gist": "Coaches, suppliers and others who help athletes to dope can be jailed for up to 5 years, and up to 10 years where the athlete is below 18 or a crime group is involved. Athletes who take a substance themselves face sports sanctions and not criminal charges.",
     "use": "Integrity, responsibility of those with influence, sports policy, meeting international standards.",
     "line": "Fault should follow power: first the supplier, then the young athlete who trusted.",
-    "src": "PIB, 29 December 2026; PRS",
+    "src": "PIB, 29 December 2026; Gazette of 31 December 2026 in press reports",
     "link": {
       "t": "PIB",
       "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356667&reg=48&lang=1"
     },
-    "checked": "2026-12-29"
+    "checked": "2027-01-01"
   },
   {
     "id": "quantum-mission",
@@ -5953,6 +5953,30 @@
     "checked": "2027-01-01",
     "gs": [
       "GS1",
+      "GS2"
+    ]
+  },
+  {
+    "id": "nandini-sundar",
+    "type": "case",
+    "title": "Nandini Sundar v. State of Chhattisgarh",
+    "meta": "Supreme Court, 5 July 2011; closed on 15 May 2025",
+    "topics": [
+      "c16",
+      "b17",
+      "c20"
+    ],
+    "gist": "The Court ordered Chhattisgarh to stop using special police officers from the villages against Maoists and to take back their weapons. The State had to prevent groups such as Salwa Judum from taking the law into private hands. In 2025 the Court closed the case and held that a law passed by a legislature is not contempt of court.",
+    "use": "Left-wing extremism, tribal rights, limits of counter-insurgency, human rights.",
+    "line": "A State that arms the villager against the rebel has given away its own duty.",
+    "src": "(2011) 7 SCC 547; order of 15 May 2025",
+    "link": {
+      "t": "Supreme Court of India: order of 15 May 2025",
+      "u": "https://api.sci.gov.in/supremecourt/2007/14030/14030_2007_6_18_61786_Order_15-May-2025.pdf"
+    },
+    "checked": "2027-01-01",
+    "gs": [
+      "GS3",
       "GS2"
     ]
   }

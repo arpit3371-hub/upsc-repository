@@ -88,12 +88,12 @@
         },
         {
           "l": "Foreign exchange reserves",
-          "v": "$700.87 billion",
-          "d": "18 December 2026",
+          "v": "$702.43 billion",
+          "d": "25 December 2026",
           "n": "A cushion against oil and capital shocks. The record was $785.7 billion in September 2026.",
           "s": {
             "t": "The Tribune on RBI data",
-            "u": "https://www.tribuneindia.com/news/business/forex-reserves-decline-usd-1-17-billion-to-usd-700-87-billion-in-week-ended-december-18-rbi"
+            "u": "https://www.tribuneindia.com/news/business/indias-forex-reserves-rise-by-usd-1-56-billion-to-usd-702-43-billion-rbi"
           }
         },
         {
@@ -745,7 +745,7 @@
           "l": "Money lost to cyber fraud",
           "v": "About ₹19,813 crore",
           "d": "2025, I4C",
-          "n": "Other official counts give a higher figure, so name the source.",
+          "n": "A reply of the Home Ministry in Parliament, as reported, gives ₹22,495 crore for 2025, so name the source.",
           "s": {
             "t": "The420 on I4C data",
             "u": "https://the420.in/india-cyber-fraud-losses-i4c-data-statewise-investment-scams/"

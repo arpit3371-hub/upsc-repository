@@ -2251,7 +2251,7 @@
       "b13",
       "b04"
     ],
-    "gist": "A tax-funded scheme that took in the uninsured, about 30% of the population, and people outside formal jobs. It began with a fee of 30 baht a visit and works mainly through public providers.",
+    "gist": "A tax-funded scheme that took in the uninsured, about 30% of the population, and people outside formal jobs. It began with a fee of 30 baht a visit and works mainly through public providers. In 2026 it covered about 48 million people, and its rising cost is debated.",
     "use": "Universal health coverage at modest income.",
     "line": "Thailand did not wait to be rich before it made care universal.",
     "src": "National Health Security Act, 2002",
@@ -2259,7 +2259,7 @@
       "t": "Universal Coverage in Thailand",
       "u": "https://en.wikipedia.org/wiki/Universal_Coverage_(Thailand)"
     },
-    "checked": "2026-12-23",
+    "checked": "2027-01-01",
     "gs": [
       "GS2"
     ]
@@ -2273,15 +2273,15 @@
       "b13",
       "b12"
     ],
-    "gist": "Denial of emergency treatment in a public hospital violates Article 21. Lack of money is no excuse for the State.",
+    "gist": "Denial of emergency treatment in a public hospital violates Article 21. Lack of money is no excuse for the State. The injured labourer Hakim Seikh received ₹25,000 as compensation.",
     "use": "Right to health, hospital accountability.",
     "line": "An emergency ward cannot turn away the Constitution.",
     "src": "(1996) 4 SCC 37",
     "link": {
-      "t": "ESCR-Net case summary",
-      "u": "https://www.escr-net.org/caselaw/2006/paschim-banga-khet-mazdoor-samity-ors-v-state-west-bengal-anor-cited-1996-air-sc-2426"
+      "t": "Judgment of 6 May 1996, Supreme Court of India",
+      "u": "https://api.sci.gov.in/jonew/judis/15597.pdf"
     },
-    "checked": "2026-12-23",
+    "checked": "2027-01-01",
     "gs": [
       "GS2"
     ]
@@ -6070,6 +6070,27 @@
     "gs": [
       "GS3",
       "GS2"
+    ]
+  },
+  {
+    "id": "asch-1951",
+    "type": "study",
+    "title": "The line experiments of Solomon Asch",
+    "meta": "Swarthmore College, United States, 1951",
+    "topics": [
+      "d02"
+    ],
+    "gist": "Each test person had to compare the length of lines, while helpers of the researcher gave wrong answers in agreement. People joined the wrong majority in about one third of the critical trials, and about three quarters did so at least once. One single dissenting voice reduced conformity sharply.",
+    "use": "Social influence, attitude, peer pressure in offices, moral courage.",
+    "line": "The first honest voice in the room makes the second one easier.",
+    "src": "S.E. Asch, studies of 1951 to 1956",
+    "link": {
+      "t": "Asch conformity experiments",
+      "u": "https://en.wikipedia.org/wiki/Asch_conformity_experiments"
+    },
+    "checked": "2027-01-01",
+    "gs": [
+      "GS4"
     ]
   }
 ]

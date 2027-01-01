@@ -2316,7 +2316,7 @@
       "b14",
       "b10"
     ],
-    "gist": "Basic reading and number skills for all, flexible degrees, and a gross enrolment ratio of 50% in higher education by 2035.",
+    "gist": "Basic reading and number skills for all, flexible degrees, and a gross enrolment ratio of 50% in higher education by 2035. In 2023-24 the ratio stood at 30.0%.",
     "use": "Human resources, skills, federal role in education.",
     "line": "Access brings a child to school; foundational learning keeps the promise.",
     "src": "NEP 2020",
@@ -2324,7 +2324,7 @@
       "t": "PRS on the policy",
       "u": "https://prsindia.org/articles-by-prs-team/the-national-education-policy-2020-recommendations-and-the-current-situation"
     },
-    "checked": "2026-12-23",
+    "checked": "2027-01-02",
     "gs": [
       "GS2"
     ]
@@ -2341,12 +2341,12 @@
     "gist": "Teaching needs a research-based master's degree. Basic education has no national examinations; pupils are assessed by their teachers.",
     "use": "Teacher quality, learning outcomes.",
     "line": "Finland trusts its schools because it first invested in its teachers.",
-    "src": "Eurydice",
+    "src": "Ministry of Education and Culture, Finland",
     "link": {
-      "t": "Eurydice, European Commission",
-      "u": "https://eurydice.eacea.ec.europa.eu/eurypedia/finland/teachers-and-education-staff"
+      "t": "Ministry of Education and Culture, Finland",
+      "u": "https://stm.fi/en/web/okm/koulutusjarjestelman-erityispiirteet"
     },
-    "checked": "2026-12-23",
+    "checked": "2027-01-02",
     "gs": [
       "GS2"
     ]
@@ -6091,6 +6091,28 @@
     "checked": "2027-01-01",
     "gs": [
       "GS4"
+    ]
+  },
+  {
+    "id": "kolhapuri-prada",
+    "type": "study",
+    "title": "Kolhapuri sandals and a fashion house in Milan",
+    "meta": "Maharashtra and Karnataka, 2025",
+    "topics": [
+      "a11"
+    ],
+    "gist": "In June 2025 Prada showed sandals in Milan that looked like Kolhapuri chappals and did not name their origin. The sandals have carried a geographical indication since 2019, held by public leather corporations of both States. The Bombay High Court dismissed a public interest petition, since only the registered holders can sue. Prada later acknowledged the origin and agreed to work with artisans of Athani.",
+    "use": "Effects of globalisation on Indian society, geographical indications, crafts and fair trade.",
+    "line": "Globalisation carries the sandal to Milan; law and pride must carry the name along.",
+    "src": "Deccan Herald, 2025",
+    "link": {
+      "t": "Deccan Herald on the agreement with the artisans",
+      "u": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fprada-acknowledges-kolhapuri-chappal-designs-partners-with-athani-artisans-3782407"
+    },
+    "checked": "2027-01-02",
+    "gs": [
+      "GS1",
+      "GS3"
     ]
   }
 ]

@@ -2134,15 +2134,15 @@
       "a06",
       "a12"
     ],
-    "gist": "Recognised transgender persons as a third gender with the right to decide their own identity. The Amendment Act of 2026 removed self-perceived identity from the statute and requires a medical board's view; challenges are pending in the Supreme Court.",
+    "gist": "Recognised transgender persons as a third gender with the right to decide their own identity. The Amendment Act of 2026 removed self-perceived identity from the statute and requires a medical board's view. On 15 December 2026 the Supreme Court protected doctors who give care with consent from coercive action, and the final hearing is still to come.",
     "use": "Vulnerable groups, dignity, inclusion.",
     "line": "NALSA placed identity in the person's own hands; the 2026 law has reopened that question.",
     "src": "(2014) 5 SCC 438",
     "link": {
-      "t": "Supreme Court Observer on the 2026 law",
-      "u": "https://www.scobserver.in/reports/challenge-to-transgender-amendment-act-2026-supreme-court-issues-notice-declines-interim-stay/"
+      "t": "LiveLaw on the order of December 2026",
+      "u": "https://www.livelaw.in/top-stories/supreme-court-transgender-persons-amendment-act-validity-challenge-562594"
     },
-    "checked": "2026-12-23",
+    "checked": "2027-01-01",
     "gs": [
       "GS1",
       "GS2"
@@ -2158,7 +2158,7 @@
       "a12",
       "d06"
     ],
-    "gist": "Raised compensation for sewer deaths to ₹30 lakh and gave 14 directions to end manual scavenging.",
+    "gist": "Raised compensation for sewer deaths to ₹30 lakh and gave 14 directions to end manual scavenging. In 2026 the Court issued contempt notices to the chief secretaries of five States, because such deaths continue.",
     "use": "Dignity of labour, caste, urban sanitation.",
     "line": "A clean city is not clean if a person must enter its sewers.",
     "src": "2023 INSC 950",
@@ -2166,7 +2166,7 @@
       "t": "LiveLaw",
       "u": "https://www.livelaw.in/supreme-court/completely-eradicate-manual-scavenging-supreme-court-directs-union-states-increases-compensation-for-sewer-deaths-to-rs-30-lakh-240650"
     },
-    "checked": "2026-12-23",
+    "checked": "2027-01-01",
     "gs": [
       "GS1",
       "GS2",
@@ -6023,6 +6023,29 @@
     "checked": "2027-01-01",
     "gs": [
       "GS3"
+    ]
+  },
+  {
+    "id": "onorc",
+    "type": "study",
+    "title": "One Nation One Ration Card",
+    "meta": "India, works in all 36 States and Union Territories",
+    "topics": [
+      "c05",
+      "b12"
+    ],
+    "gist": "A family entitled under the food law can draw its grain at any fair price shop in the country. Part of the family may collect at home and part at the place of work. By November 2026 more than 233 crore such transactions had been recorded, about 3.27 crore in a month.",
+    "use": "Food security, migrant workers, digital public infrastructure.",
+    "line": "The right to food should travel with the worker and not wait at home.",
+    "src": "PIB, 12 November 2026",
+    "link": {
+      "t": "PIB on One Nation One Ration Card",
+      "u": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335306&reg=3&lang=1"
+    },
+    "checked": "2027-01-01",
+    "gs": [
+      "GS3",
+      "GS2"
     ]
   }
 ]

@@ -2089,7 +2089,7 @@
       "d07",
       "b09"
     ],
-    "gist": "Citizens can seek records, normally within 30 days. About 3.85 lakh cases were pending before 28 commissions in June 2026. Since November 2025 the data protection law has widened the exemption for personal information; a challenge is before the Supreme Court.",
+    "gist": "Citizens can seek records, normally within 30 days. About 3.85 lakh cases were pending before 28 commissions in June 2026. Since November 2025 the data protection law has widened the exemption for personal information; in February 2026 the Supreme Court referred the challenge to a larger bench.",
     "use": "Accountability, citizen's charter, probity.",
     "line": "Secrecy needs a reason; openness should not.",
     "src": "Act 22 of 2005",
@@ -2097,7 +2097,7 @@
       "t": "RTI at 21, Daily Excelsior",
       "u": "https://www.dailyexcelsior.com/rti-at-21-3-85-lakh-cases-pending-procedural-hurdles-flagged-in-returned-appeals/"
     },
-    "checked": "2026-12-23",
+    "checked": "2027-01-01",
     "gs": [
       "GS2",
       "GS4"
@@ -2111,7 +2111,7 @@
     "topics": [
       "b11"
     ],
-    "gist": "Upheld the 2020 changes to the foreign contribution law. There is no absolute right to receive foreign funds. Critics fear harm to small groups.",
+    "gist": "Upheld the 2020 changes to the foreign contribution law. There is no absolute right to receive foreign funds. The demand for Aadhaar as the only proof of identity was relaxed. Critics fear harm to small groups.",
     "use": "Regulation of NGOs, civil society space.",
     "line": "Civil society needs both freedom to work and duty to account.",
     "src": "8 April 2022",
@@ -2119,7 +2119,7 @@
       "t": "Supreme Court Observer",
       "u": "https://www.scobserver.in/cases/noel-harper-union-of-india-fcra-amendment-foreign-contribution-regulation-case-background/"
     },
-    "checked": "2026-12-23",
+    "checked": "2027-01-01",
     "gs": [
       "GS2"
     ]
@@ -6002,6 +6002,27 @@
     "gs": [
       "GS2",
       "GS1"
+    ]
+  },
+  {
+    "id": "raman-1928",
+    "type": "study",
+    "title": "The Raman effect",
+    "meta": "C.V. Raman with K.S. Krishnan, Calcutta, 28 February 1928",
+    "topics": [
+      "c11"
+    ],
+    "gist": "When light passes through a substance, a small part of it changes its wavelength. The change is a fingerprint of the substance. Raman received the Nobel Prize in Physics in 1930 and was the first Asian to win a Nobel Prize in science. India keeps 28 February as National Science Day.",
+    "use": "Achievements of Indians in science, scientific temper, research with modest means.",
+    "line": "A question about the colour of the sea became a tool for reading matter.",
+    "src": "Nobel Prize in Physics, 1930",
+    "link": {
+      "t": "The Nobel Prize: C.V. Raman",
+      "u": "https://www.nobelprize.org/prizes/physics/1930/raman/biographical/"
+    },
+    "checked": "2027-01-01",
+    "gs": [
+      "GS3"
     ]
   }
 ]

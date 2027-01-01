@@ -1787,15 +1787,15 @@
       "c15",
       "a13"
     ],
-    "gist": "Of 2,431 lakes larger than 10 hectares, 676 have grown since 1984, and 130 of these are in India.",
+    "gist": "Of 2,431 lakes larger than 10 hectares, 676 have grown since 1984, and 130 of these are in India. The Central Water Commission later reported that lakes inside India grew by more than a fifth in area between 2011 and 2025.",
     "use": "Cryosphere, floods from glacial lakes, dam safety.",
     "line": "A melting glacier stores its danger in a lake.",
-    "src": "ISRO satellite study, 1984 to 2023",
+    "src": "ISRO satellite study, 1984 to 2023; Central Water Commission, 2025",
     "link": {
       "t": "The Hindu report",
       "u": "https://www.pressreader.com/india/the-hindu-erode-9WW6/20240424/281822878857306"
     },
-    "checked": "2026-12-23",
+    "checked": "2027-01-01",
     "gs": [
       "GS1",
       "GS3"
@@ -1819,7 +1819,7 @@
       "t": "Mongabay India",
       "u": "https://india.mongabay.com/2023/01/46-years-on-there-is-mountain-of-studies-but-joshimath-is-still-sinking/"
     },
-    "checked": "2026-12-23",
+    "checked": "2027-01-01",
     "gs": [
       "GS1",
       "GS3"
@@ -5790,6 +5790,28 @@
     "link": {
       "t": "PIB, Cabinet decision of November 2020",
       "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1671914"
+    },
+    "checked": "2027-01-01",
+    "gs": [
+      "GS3"
+    ]
+  },
+  {
+    "id": "pli-food",
+    "type": "report",
+    "title": "Production linked incentives for food processing",
+    "meta": "NITI Aayog, impact assessment of November 2026",
+    "topics": [
+      "c06",
+      "c08"
+    ],
+    "gist": "The scheme has an outlay of ₹10,900 crore. By March 2026 firms had invested ₹9,207 crore and the jobs were put at about 3.29 lakh. Large firms gained most, and small ones did less well. The report also says it is not clear how much of this production would have come without the incentive.",
+    "use": "Food processing, industrial policy, evaluation of schemes.",
+    "line": "A subsidy should be judged by what would not have happened without it.",
+    "src": "NITI Aayog, Impact Assessment of PLI Schemes, 2026",
+    "link": {
+      "t": "NITI Aayog, Impact Assessment of PLI Schemes",
+      "u": "https://www.niti.gov.in/sites/default/files/2026-11/Impact-Assessment-of-PLI-Schemes.pdf"
     },
     "checked": "2027-01-01",
     "gs": [

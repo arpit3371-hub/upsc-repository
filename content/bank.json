@@ -2439,7 +2439,7 @@
       "t": "Summary by the Centre for Good Governance",
       "u": "https://cgg.gov.in/wp-content/uploads/2017/07/CivilServicesReform.pdf"
     },
-    "checked": "2026-12-23",
+    "checked": "2027-01-01",
     "gs": [
       "GS2",
       "GS4"
@@ -2854,7 +2854,7 @@
       "t": "NITI Aayog report",
       "u": "https://www.niti.gov.in/sites/default/files/2023-02/Report-of-the-Expert-Committee-and-Model-Law-on-Agricultural-Land-Leasing.pdf"
     },
-    "checked": "2026-12-23",
+    "checked": "2027-01-01",
     "gs": [
       "GS3"
     ]
@@ -2876,7 +2876,7 @@
       "t": "Narasimham Committee",
       "u": "https://en.wikipedia.org/wiki/Narasimham_Committee"
     },
-    "checked": "2026-12-23",
+    "checked": "2027-01-01",
     "gs": [
       "GS3"
     ]
@@ -5978,6 +5978,30 @@
     "gs": [
       "GS3",
       "GS2"
+    ]
+  },
+  {
+    "id": "delhi-ucc-2027",
+    "type": "committee",
+    "title": "Delhi Expert Committee on the Uniform Civil Code",
+    "meta": "Chair: Justice Ranjana Prakash Desai. Approved on 1 January 2027",
+    "topics": [
+      "b01",
+      "a06",
+      "b12"
+    ],
+    "gist": "The committee studies the laws on marriage, divorce, inheritance and adoption for Delhi and looks at the experience of Uttarakhand and Goa. Its members include Shatrughna Singh, Yogesh Singh and Trilochan Singh. No report exists yet.",
+    "use": "Article 44, personal laws, gender justice, federal experiments.",
+    "line": "One code can unite only if many voices are heard before it is written.",
+    "src": "Delhi Cabinet, 1 January 2027",
+    "link": {
+      "t": "India TV on the committee",
+      "u": "https://www.indiatvnews.com/delhi/delhi-cm-rekha-gupta-announces-high-level-expert-committee-on-ucc-former-judge-ranjana-desai-to-head-panel-2027-01-01-1063387"
+    },
+    "checked": "2027-01-01",
+    "gs": [
+      "GS2",
+      "GS1"
     ]
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "committees": [
     {
       "id": "delimitation-2026",
@@ -16,6 +16,21 @@
       }
     },
     {
+      "id": "delhi-ucc",
+      "name": "Delhi Expert Committee on the Uniform Civil Code",
+      "gs": [
+        "GS2",
+        "GS1"
+      ],
+      "chair": "Justice Ranjana Prakash Desai (retired)",
+      "task": "Studies the laws on marriage, divorce, inheritance and adoption and is to propose a model for Delhi.",
+      "now": "The Delhi Cabinet approved it on 1 January 2027. The chair also led the committee that prepared the code of Uttarakhand. Press reports expect a report within about three months, but we found no official time limit.",
+      "src": {
+        "t": "ANI, 1 January 2027",
+        "u": "https://www.aninews.in/news/national/general-news/delhi-cabinet-approves-high-level-expert-committee-to-study-various-aspects-of-uniform-civil-code20270101153704/"
+      }
+    },
+    {
       "id": "katakey",
       "name": "Justice B.P. Katakey Committee",
       "gs": [
@@ -24,10 +39,10 @@
       ],
       "chair": "Justice B.P. Katakey (retired)",
       "task": "Watches for the Meghalaya High Court over illegal coal mining, the closing of old pits and the repair of the land.",
-      "now": "After the explosion of 24 December 2026 in an illegal mine in the East Jaintia Hills, the committee rejected the claim that such mining has ended. It ordered a full search of the pits and asked for the owners to be traced. By 31 December rescue teams had recovered 13 bodies, according to the news agency PTI, and the search went on. Five persons had been arrested. Families speak of further workers who are missing. The High Court is to hear the matter on 2 February 2027.",
+      "now": "After the explosion of 24 December 2026 in an illegal mine in the East Jaintia Hills, the committee rejected the claim that such mining has ended. It ordered a full search of the pits and asked for the owners to be traced. Three more bodies were recovered on 31 December, and the toll rose to 13. Most victims were migrant workers from Assam. Five persons had been arrested. The High Court is to hear the matter on 2 February 2027.",
       "src": {
-        "t": "PTI in Vartha Bharati, 31 December 2026",
-        "u": "https://english.varthabharati.in/india/3-more-bodies-recovered-from-blast-hit-meghalaya-coal-mine-toll-rises-to-13-2303109"
+        "t": "The Shillong Times, 1 January 2027",
+        "u": "https://theshillongtimes.com/2027/01/01/recovery-of-three-bodies-takes-toll-to-13/"
       }
     },
     {
@@ -38,7 +53,7 @@
       ],
       "chair": "P.P. Chaudhary",
       "task": "Examines the Constitution (129th Amendment) Bill, 2024 and the Union Territories Laws (Amendment) Bill, 2024.",
-      "now": "On 28 December 2026 the Lok Sabha gave it more time. The report is now due by the last day of the Budget Session of 2027.",
+      "now": "On 28 December 2026 the Lok Sabha gave it more time. The report is now due by the last day of the Budget Session of 2027. In January 2027 the committee plans visits to States and talks with those concerned.",
       "src": {
         "t": "ANI, 28 December 2026",
         "u": "https://www.aninews.in/news/national/politics/lok-sabha-extends-tenure-of-jpc-on-one-nation-one-election-till-last-day-of-budget-session-202720261228132319/"
@@ -88,20 +103,6 @@
       }
     },
     {
-      "id": "personnel-170",
-      "name": "Standing Committee on Personnel, Public Grievances, Law and Justice",
-      "gs": [
-        "GS2"
-      ],
-      "chair": "",
-      "task": "In March 2026 it made recommendations to the Election Commission on vacancies, voting machines, protection of voter data and migrant voters.",
-      "now": "Its 170th report of 22 December 2026 says that the Election Commission has not replied to six of them. It wants the replies before the next demands for grants are examined.",
-      "src": {
-        "t": "Business Standard, 26 December 2026",
-        "u": "https://www.business-standard.com/india-news/election-commission-yet-to-respond-to-6-parliamentary-panel-recommendations-126122600494_1.html"
-      }
-    },
-    {
       "id": "finance-vda",
       "name": "Standing Committee on Finance: virtual digital assets",
       "gs": [
@@ -124,10 +125,10 @@
       ],
       "chair": "",
       "task": "Appointed by the Supreme Court. It looked for a scientific way to define and protect the Aravalli range.",
-      "now": "The Supreme Court has taken the report on record and allowed three weeks for suggestions. The next hearing is listed for 12 January 2027. Some members disagreed with parts of the report.",
+      "now": "The report rejects a fixed limit of 100 metres for the height of a hill, because only 844 of 14,992 mapped landforms would pass it. The Supreme Court has taken it on record and allowed three weeks for suggestions. The next hearing is listed for 12 January 2027.",
       "src": {
-        "t": "The Wire on the hearing of December 2026",
-        "u": "https://m.thewire.in/article/environment/aravallis-definition-case-sc-gives-stakeholders-three-weeks-to-file-responses-on-expert-panel-report"
+        "t": "The Tribune on the report",
+        "u": "https://www.tribuneindia.com/news/india/sc-appointed-panel-rejects-100-metre-aravalli-height-criterion-calls-for-stricter-mining-curbs"
       }
     },
     {
@@ -168,10 +169,10 @@
       ],
       "chair": "Justice Ranjana Prakash Desai (retired)",
       "task": "Reviews the pay, allowances and pensions of the central government.",
-      "now": "Set up in November 2025 with 18 months for its report, which is therefore expected around May 2027. In August 2026 the government told Parliament that no recommendations had been received.",
+      "now": "Set up in November 2025 with 18 months for its report, which is therefore expected around May 2027. On 31 December 2026 a leader of the staff side said that it may slip to December 2027. The government has announced no extension.",
       "src": {
-        "t": "The Hawk on the reply in Parliament",
-        "u": "https://www.thehawk.in/news/india/8th-central-pay-commission-has-not-submitted-report-yet-govt"
+        "t": "Business Today, 31 December 2026",
+        "u": "https://www.businesstoday.in/latest/economy/story/8th-pay-commission-report-may-slip-to-december-2027-what-employees-can-expect-in-the-meantime-576598-2026-12-31"
       }
     },
     {
@@ -202,20 +203,6 @@
       "src": {
         "t": "The Statesman on conversion and reservation",
         "u": "https://www.thestatesman.com/supplements/law/conversions-and-reservation-1503656456.html"
-      }
-    },
-    {
-      "id": "rohini",
-      "name": "Rohini Commission on the sub-categorisation of OBCs",
-      "gs": [
-        "GS2"
-      ],
-      "chair": "Justice G. Rohini (retired)",
-      "task": "Proposed how the list of Other Backward Classes could be divided so that smaller communities also gain.",
-      "now": "The report was handed to the President on 31 July 2023. It has not been made public, and no decision has been announced.",
-      "src": {
-        "t": "ThePrint",
-        "u": "https://theprint.in/india/social-justice-ministry-yet-to-receive-rohini-commission-report-minister/2714189/"
       }
     }
   ]

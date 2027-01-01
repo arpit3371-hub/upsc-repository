@@ -4753,6 +4753,31 @@
     "The Foreign Secretary is the administrative head of the Ministry of External Affairs.",
     "The Appointments Committee of the Cabinet decides on senior posts."
    ]
+  },
+  {
+   "id": "five-chief-justices",
+   "date": "2026-12-31",
+   "subject": "Polity",
+   "gs": [
+    "GS2"
+   ],
+   "title": "Five High Courts get new Chief Justices",
+   "text": "On 31 December 2026 the Centre notified new Chief Justices for the High Courts of Gujarat, Delhi, Telangana, Uttarakhand and Tripura. Justice Sam Koshy will lead the Delhi High Court. Each appointment begins when the judge takes charge.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "The Tribune on the notification",
+     "u": "https://www.tribuneindia.com/news/india/centre-notifies-appointment-of-chief-justices-for-five-high-courts"
+    },
+    {
+     "t": "Verdictum on the five High Courts",
+     "u": "https://www.verdictum.in/court-updates/high-courts/appointment-of-chief-justices-for-five-high-courts-1628844"
+    }
+   ],
+   "pre": [
+    "Article 217 deals with the appointment of High Court judges by the President.",
+    "Article 222 permits the transfer of a judge from one High Court to another."
+   ]
   }
  ]
 }

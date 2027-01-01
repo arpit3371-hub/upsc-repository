@@ -1926,15 +1926,15 @@
       "b03",
       "b09"
     ],
-    "gist": "Meant to give legal force to mediated settlements and to encourage mediation before court. Only part is in force: reports say the sections on mediation before a suit and on enforcement still await commencement.",
+    "gist": "Meant to give legal force to mediated settlements and to encourage mediation before court. Only 21 of its 65 sections are in force. The Mediation Council of India was set up in August 2026 and received its first chairperson, Justice Shalinder Kaur, in December. The sections on mediation before a suit and on enforcement still wait.",
     "use": "Pendency of cases, alternative dispute redressal.",
     "line": "Not every dispute needs a winner; many only need a settlement.",
     "src": "Act 32 of 2023",
     "link": {
-      "t": "Mediation Act, 2023",
-      "u": "https://en.wikipedia.org/wiki/Mediation_Act,_2023"
+      "t": "Verdictum on the Manipur High Court and the Act",
+      "u": "https://www.verdictum.in/manipur-high-court/state-of-manipur-and-others-v-konsam-ningol-khagembam-ongbi-rebina-devi-and-another-2026mnhc260-db-1625288"
     },
-    "checked": "2026-12-23",
+    "checked": "2027-01-01",
     "gs": [
       "GS2"
     ]
@@ -1957,7 +1957,7 @@
       "t": "Judgment, Supreme Court Reports",
       "u": "https://digiscr.sci.gov.in/admin/judgement_file/judgement_pdf/1997/volume%202/Part%20I/1997_2_1186-1250_1702203566.pdf"
     },
-    "checked": "2026-12-23",
+    "checked": "2027-01-01",
     "gs": [
       "GS2"
     ]
@@ -5906,6 +5906,31 @@
     "gs": [
       "GS3",
       "GS2"
+    ]
+  },
+  {
+    "id": "bhoodan-1951",
+    "type": "study",
+    "title": "Bhoodan, the gift of land",
+    "meta": "Begun by Vinoba Bhave at Pochampally, 18 April 1951",
+    "topics": [
+      "c07",
+      "d04",
+      "a04"
+    ],
+    "gist": "Landless families asked for land, and the landowner V. Ramachandra Reddy offered 100 acres. Vinoba then walked through India and asked others to do the same. More than four million acres were promised, but a large part was never distributed.",
+    "use": "Land reforms, Gandhian values, persuasion and law.",
+    "line": "Conscience can open the gate of a field, but only a land record keeps it open.",
+    "src": "Reference entry on the movement",
+    "link": {
+      "t": "Bhoodan movement",
+      "u": "https://en.wikipedia.org/wiki/Bhoodan_movement"
+    },
+    "checked": "2027-01-01",
+    "gs": [
+      "GS1",
+      "GS3",
+      "GS4"
     ]
   }
 ]

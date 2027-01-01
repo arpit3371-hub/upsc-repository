@@ -74,6 +74,31 @@
     "UPI was launched in 2016 by the National Payments Corporation of India.",
     "No single app may hold more than 30% of the volume. The time limit for this cap now runs until December 2027."
    ]
+  },
+  {
+   "id": "gst-december-2026",
+   "date": "2027-01-01",
+   "subject": "Economy",
+   "gs": [
+    "GS3"
+   ],
+   "title": "GST brings in ₹2.16 lakh crore in December",
+   "text": "Gross collections of GST in December 2026 were about ₹2.16 lakh crore, 24% more than a year earlier. Refunds rose by 44.2%, so that net revenue grew by 19.9% to ₹1.75 lakh crore. Net revenue from imports rose by 37.3%, and net domestic revenue rose by 13%. The figures are provisional.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "Business Standard on December collections",
+     "u": "https://www.business-standard.com/economy/news/gst-collections-december-2026-net-revenue-rises-19-9-per-cent-refunds-127010100415_1.html"
+    },
+    {
+     "t": "The Hawk on domestic revenue and imports",
+     "u": "https://www.thehawk.in/news/economy-and-business/gst-collections-surge-24-pc-to-rs-216-lakh-crore-in-dec"
+    }
+   ],
+   "pre": [
+    "GST began on 1 July 2017 after the 101st Constitutional Amendment.",
+    "Integrated GST is charged on trade between States and on imports."
+   ]
   }
  ]
 }

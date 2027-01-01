@@ -2,6 +2,32 @@
  "month": "2027-01",
  "news": [
   {
+   "id": "nuclear-lists-2027",
+   "date": "2027-01-01",
+   "subject": "International relations",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "title": "India and Pakistan exchange nuclear lists for the 36th time",
+   "text": "On 1 January 2027 India and Pakistan exchanged lists of their nuclear installations, as the agreement of 1988 demands. They also exchanged lists of prisoners and fishermen. India asked Pakistan to release 196 Indian fishermen and civil prisoners who have served their sentences.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "ANI on the exchange of lists",
+     "u": "https://www.aninews.in/news/world/asia/india-exchanges-prisoners-and-nuclear-installation-lists-with-pakistan-presses-for-early-repatriation20270101140557/"
+    },
+    {
+     "t": "Daily Times on the statement from Islamabad",
+     "u": "https://dailytimes.com.pk/1604778/fo-confirms-pakistan-india-exchange-of-nuclear-prisoner-lists/"
+    }
+   ],
+   "pre": [
+    "The agreement of 1988 forbids attacks on the nuclear installations of the other side. It has been in force since January 1991.",
+    "Under the agreement on consular access of 2008 prisoner lists are exchanged on 1 January and 1 July."
+   ]
+  },
+  {
    "id": "mp-ucc",
    "date": "2027-01-01",
    "subject": "Polity",

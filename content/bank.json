@@ -1979,7 +1979,7 @@
       "t": "Supreme Court Observer",
       "u": "https://www.scobserver.in/reports/mlas-bribery-judgment-summary-sita-soren/"
     },
-    "checked": "2026-12-23",
+    "checked": "2027-01-01",
     "gs": [
       "GS2",
       "GS4"
@@ -2021,10 +2021,10 @@
     "line": "When a Speaker sits as a judge, the decision can be judged.",
     "src": "1992 Supp (2) SCC 651",
     "link": {
-      "t": "Judgment, Casemine",
-      "u": "https://www.casemine.com/judgement/in/5609ac6ae4b014971140ecdf"
+      "t": "Judgment of 18 February 1992, Indian Kanoon",
+      "u": "https://indiankanoon.org/doc/1686885/"
     },
-    "checked": "2026-12-23",
+    "checked": "2027-01-01",
     "gs": [
       "GS2"
     ]
@@ -5894,7 +5894,7 @@
       "c17",
       "b18"
     ],
-    "gist": "Each side promises not to attack the nuclear installations of the other or to help others do so. Every year on 1 January both exchange lists of these sites. The first exchange was in 1992, and the one of January 2026 was the thirty-fifth in a row, even after the fighting of May 2025.",
+    "gist": "Each side promises not to attack the nuclear installations of the other or to help others do so. Every year on 1 January both exchange lists of these sites. The first exchange was in 1992, and the one of 1 January 2027 was the thirty-sixth in a row, even after the fighting of May 2025.",
     "use": "India and Pakistan, confidence building, nuclear safety, border security.",
     "line": "Two neighbours who trust each other in little still tell each other where not to strike.",
     "src": "Agreement of Islamabad, 1988",
@@ -5931,6 +5931,29 @@
       "GS1",
       "GS3",
       "GS4"
+    ]
+  },
+  {
+    "id": "china-one-child",
+    "type": "foreign",
+    "title": "China's one-child policy",
+    "meta": "China, 1979 to 2015",
+    "topics": [
+      "a08",
+      "a06"
+    ],
+    "gist": "The State limited many families to one child, often by pressure and fines. From 2016 all couples were allowed two. Births still fell to 7.92 million in 2025, and the population shrank for the fourth year in a row.",
+    "use": "Population policy, ageing, sex ratio, limits of State control.",
+    "line": "A State can forbid a second child more easily than it can bring one back.",
+    "src": "National Bureau of Statistics of China, January 2026",
+    "link": {
+      "t": "Caixin Global on the births of 2025",
+      "u": "https://www.caixinglobal.com/2026-01-19/chinas-population-decline-accelerates-as-births-hit-modern-era-low-in-2025-102405521.html"
+    },
+    "checked": "2027-01-01",
+    "gs": [
+      "GS1",
+      "GS2"
     ]
   }
 ]

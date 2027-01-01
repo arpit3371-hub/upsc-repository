@@ -1604,7 +1604,7 @@
       "t": "ILO care portal",
       "u": "https://webapps.ilo.org/globalcare/south-4-care/24"
     },
-    "checked": "2026-12-23",
+    "checked": "2027-01-01",
     "gs": [
       "GS1",
       "GS2"
@@ -1694,15 +1694,15 @@
       "a10",
       "b12"
     ],
-    "gist": "Nearly four in five residents live in public flats, and most own them. Homes are planned with transport, schools and markets.",
+    "gist": "About three in four residents live in public flats, 75.7% at the end of March 2026, and most own them. Homes are planned with transport, schools and markets.",
     "use": "Affordable housing, slum policy, planned cities.",
     "line": "Singapore treated housing as national infrastructure and not as charity.",
-    "src": "HDB; Singapore Department of Statistics",
+    "src": "HDB, key statistics 2026",
     "link": {
-      "t": "National Library Board, Singapore",
-      "u": "https://eresources.nlb.gov.sg/infopedia/articles/SIP_1585_2009-10-26.html"
+      "t": "HDB, key statistics 2026",
+      "u": "https://www.hdb.gov.sg/-/media/hdb-pulse/reports/annual-reports-and-financial-statements/HDB-KeyStats-2026.pdf"
     },
-    "checked": "2026-12-23",
+    "checked": "2027-01-01",
     "gs": [
       "GS1",
       "GS2"
@@ -5747,6 +5747,27 @@
     "link": {
       "t": "Wikipedia, Bardoli Satyagraha",
       "u": "https://en.wikipedia.org/wiki/Bardoli_Satyagraha"
+    },
+    "checked": "2027-01-01",
+    "gs": [
+      "GS1"
+    ]
+  },
+  {
+    "id": "goa-1961",
+    "type": "study",
+    "title": "Liberation of Goa",
+    "meta": "Operation Vijay, December 1961",
+    "topics": [
+      "a04"
+    ],
+    "gist": "Portugal refused to leave Goa, Daman and Diu after 1947. Indian forces acted in December 1961, and the Portuguese governor surrendered on 19 December. The Twelfth Amendment of 1962 made the area a Union Territory, and Goa became a State on 30 May 1987.",
+    "use": "Consolidation after independence, decolonisation, limits of negotiation.",
+    "line": "Freedom reached the coast of Goa fourteen years after it had reached Delhi.",
+    "src": "Government of Goa, milestones; Twelfth Amendment Act, 1962",
+    "link": {
+      "t": "Government of Goa, milestones",
+      "u": "https://dip.goa.gov.in/milestones-of-goa/"
     },
     "checked": "2027-01-01",
     "gs": [

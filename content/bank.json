@@ -2360,15 +2360,15 @@
       "b15",
       "c05"
     ],
-    "gist": "Treated food schemes as entitlements. The order of 28 November 2001 told States to serve a cooked mid-day meal in government and aided primary schools. The food security law followed in 2013.",
+    "gist": "Treated food schemes as entitlements. The order of 28 November 2001 told States to serve a cooked mid-day meal in government and aided primary schools. Each meal had to give at least 300 calories and 8 to 12 grams of protein. The food security law followed in 2013.",
     "use": "Right to food, judicial activism, nutrition.",
     "line": "The Court asked why granaries were full and stomachs empty.",
     "src": "Writ Petition (Civil) 196 of 2001",
     "link": {
-      "t": "Human Rights Law Network",
-      "u": "https://www.hrln.org/litigation/2001-pucl-vs-union-of-india-and-others-civil-writ-petition-196-of-2001"
+      "t": "Record of the order of 28 November 2001, Supreme Court of India",
+      "u": "https://api.sci.gov.in/jonew/bosir/orderpdfold/33378.pdf"
     },
-    "checked": "2026-12-23",
+    "checked": "2027-01-02",
     "gs": [
       "GS2",
       "GS3"
@@ -2408,7 +2408,7 @@
       "b04",
       "c11"
     ],
-    "gist": "About 99% of public services are online, joined by the X-Road data exchange. Citizens can see who has looked at their records.",
+    "gist": "Nearly all public services are online, from taxes to marriage applications, and the X-Road data exchange joins them. Citizens can see who has looked at their records.",
     "use": "E-governance, data trust, interoperability.",
     "line": "Estonia made the State ask for data once and answer for every look.",
     "src": "OECD",
@@ -2416,7 +2416,7 @@
       "t": "e-Estonia summary",
       "u": "https://en.wikipedia.org/wiki/E-Estonia"
     },
-    "checked": "2026-12-23",
+    "checked": "2027-01-02",
     "gs": [
       "GS2",
       "GS3"
@@ -6108,6 +6108,30 @@
     "link": {
       "t": "Deccan Herald on the agreement with the artisans",
       "u": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fprada-acknowledges-kolhapuri-chappal-designs-partners-with-athani-artisans-3782407"
+    },
+    "checked": "2027-01-02",
+    "gs": [
+      "GS1",
+      "GS3"
+    ]
+  },
+  {
+    "id": "avalanche-warning",
+    "type": "study",
+    "title": "Avalanche warnings and the lesson of Gurez",
+    "meta": "Defence Geoinformatics Research Establishment, Chandigarh",
+    "topics": [
+      "a13",
+      "a15",
+      "c15"
+    ],
+    "gist": "The establishment belongs to the Defence Research and Development Organisation. It publishes a bulletin for the Himalayan districts, each valid for 24 hours, with five levels from green to black. On 31 December 2026 it put Bandipora on level four, red. Greater Kashmir reports that the villagers of Gund Gul Sheikh had asked for help before, and that they were not moved to safety.",
+    "use": "Early warning, last mile of disaster management, mountain hazards.",
+    "line": "A warning saves nobody until someone opens the road to safety.",
+    "src": "Bulletin of 31 December 2026 in press reports",
+    "link": {
+      "t": "Greater Kashmir on warnings and evacuation",
+      "u": "https://www.greaterkashmir.com/kashmir/gurez-avalanche-warnings-issued-villagers-pleas-ignored-why-was-tulail-not-evacuated-12976350"
     },
     "checked": "2027-01-02",
     "gs": [

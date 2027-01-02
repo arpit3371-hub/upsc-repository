@@ -2,6 +2,301 @@
  "month": "2027-01",
  "news": [
   {
+   "id": "steel-carbon-market",
+   "date": "2027-01-01",
+   "subject": "Environment",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Steel enters the Indian carbon market",
+   "text": "On 29 December 2026 the Union set targets for the emission intensity of 255 iron and steel units. The compliance part of the Indian carbon market now covers 745 units. Whoever stays below the target earns certificates, and whoever misses it must hand in certificates for the gap.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "PIB release of 1 January 2027",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358019&reg=48&lang=1"
+    },
+    {
+     "t": "Business Standard on the notification",
+     "u": "https://www.business-standard.com/amp/industry/news/govt-brings-255-iron-and-steel-units-under-carbon-market-compliance-norms-127010100895_1.html"
+    }
+   ],
+   "pre": [
+    "The Carbon Credit Trading Scheme was notified in 2023 under the Energy Conservation Act, 2001, as amended in 2022.",
+    "It has two parts, a compliance mechanism and an offset mechanism.",
+    "Emission intensity means emissions for each unit of output and not total emissions."
+   ],
+   "background": "India does not yet put a limit on the total emissions of its factories. It asks them to emit less for every tonne they produce. The first targets of October 2025 covered 282 units in aluminium, cement, chlor-alkali and paper. In January 2026 another 208 units in refining, petrochemicals, textiles and secondary aluminium followed. Steel was the great missing sector, because it burns much coal and sells to markets that now ask for the carbon content.",
+   "analysis": [
+    {
+     "h": "Significance",
+     "points": [
+      {
+       "b": "Large emitter",
+       "t": "Steel belongs to the industries with the highest emissions."
+      },
+      {
+       "b": "Price signal",
+       "t": "A certificate gives every saved tonne a value."
+      },
+      {
+       "b": "Exports",
+       "t": "Measured emissions help with the border charges of Europe and Britain."
+      },
+      {
+       "b": "Flexibility",
+       "t": "Each plant chooses the cheapest way to save."
+      },
+      {
+       "b": "Climate goal",
+       "t": "India has promised to lower the emission intensity of its economy."
+      },
+      {
+       "b": "New technology",
+       "t": "Scrap, gas and green hydrogen become more attractive."
+      },
+      {
+       "b": "Data",
+       "t": "Verified figures for 745 units create a basis for policy."
+      },
+      {
+       "b": "Growth",
+       "t": "Intensity targets leave room for new steel plants."
+      }
+     ]
+    },
+    {
+     "h": "Limitations",
+     "points": [
+      {
+       "b": "No ceiling",
+       "t": "Total emissions can rise while the intensity falls."
+      },
+      {
+       "b": "Mild targets",
+       "t": "Easy targets would produce many cheap certificates."
+      },
+      {
+       "b": "Small units",
+       "t": "Secondary steel makers lack money and measuring devices."
+      },
+      {
+       "b": "Price risk",
+       "t": "Nobody knows yet what a certificate will cost."
+      },
+      {
+       "b": "Old furnaces",
+       "t": "Blast furnaces run for decades once they are built."
+      },
+      {
+       "b": "Power left out",
+       "t": "Electricity generation is not yet under these targets."
+      },
+      {
+       "b": "Checking",
+       "t": "Weak verification would destroy trust."
+      },
+      {
+       "b": "Recognition",
+       "t": "Europe decides by its own rules what it counts as a carbon price."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "points": [
+      {
+       "b": "Clear path",
+       "t": "Announce targets several years ahead."
+      },
+      {
+       "b": "Stable price",
+       "t": "Set a lower and an upper limit for certificates."
+      },
+      {
+       "b": "Help the small",
+       "t": "Offer audits and cheap loans to small units."
+      },
+      {
+       "b": "Honest meters",
+       "t": "Use continuous measurement and independent auditors."
+      },
+      {
+       "b": "Open register",
+       "t": "Publish results for every unit."
+      },
+      {
+       "b": "Use the income",
+       "t": "Spend public revenue on clean technology and workers."
+      },
+      {
+       "b": "Talk to partners",
+       "t": "Seek recognition of the Indian carbon price in trade talks."
+      },
+      {
+       "b": "Green purchase",
+       "t": "Let public works buy a share of low-carbon steel."
+      }
+     ]
+    }
+   ],
+   "cases": {
+    "india": [
+     {
+      "b": "Perform, Achieve and Trade",
+      "t": "The energy saving scheme of 2012 gave factories targets and tradable certificates. The carbon market builds on this experience."
+     }
+    ],
+    "abroad": [
+     {
+      "b": "European Union",
+      "t": "Its emissions trading system began in 2005 and sets a falling limit on total emissions."
+     },
+     {
+      "b": "China",
+      "t": "Its national carbon market started with power plants in 2021 and was extended to steel, cement and aluminium in 2025."
+     }
+    ]
+   },
+   "mq": {
+    "text": "India regulates the emission intensity of industry and not its total emissions. Examine the merits and limits of this choice with reference to the steel sector.",
+    "gs": "GS3",
+    "marks": 15
+   }
+  },
+  {
+   "id": "cotton-duty-2027",
+   "date": "2027-01-01",
+   "subject": "Economy",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Cotton may come in without duty for six more months",
+   "text": "Imports of raw cotton remain free of customs duty until 30 June 2027. The textile industry needs cheap fibre, and the exemption would have ended on 31 December 2026. Growers fear that imports will press the price of their harvest.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "PIB release of 1 January 2027",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358166&reg=48&lang=1"
+    }
+   ],
+   "pre": [
+    "Cotton grows well in black soil and is a kharif crop in most of India.",
+    "The Cotton Corporation of India buys at the minimum support price."
+   ]
+  },
+  {
+   "id": "wma-2027",
+   "date": "2027-01-01",
+   "subject": "Economy",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "title": "States may borrow more from the Reserve Bank for short gaps",
+   "text": "The limit for Ways and Means Advances to the States rose by 11.2% to ₹67,839 crore. Such advances bridge days on which spending runs ahead of income. The rules for overdrafts stay as they are. A State may be in overdraft for at most 14 working days in a row.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "Business Standard on the decision",
+     "u": "https://www.business-standard.com/economy/news/rbi-raises-states-wma-limit-by-11-2-to-67-839-crore-from-january-1-2027-126123101040_1.html"
+    },
+    {
+     "t": "ANI on the decision",
+     "u": "https://www.aninews.in/news/business/rbi-raises-aggregate-wma-limit-for-states-by-112-to-rs-67839-crore-from-january-120261231202307/"
+    }
+   ],
+   "pre": [
+    "Section 17(5) of the Reserve Bank of India Act, 1934 allows such advances, to be repaid within three months.",
+    "Ways and Means Advances are not a source of finance for the deficit."
+   ]
+  },
+  {
+   "id": "cheetah-68",
+   "date": "2027-01-01",
+   "subject": "Environment",
+   "gs": [
+    "GS3"
+   ],
+   "title": "Five cheetah cubs on New Year's Day",
+   "text": "The cheetah Veera gave birth to five cubs in Kuno National Park. India now has 68 cheetahs, and 49 of them were born in the country. The project began in 2022 with animals from Namibia.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "PIB release of 1 January 2027",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358273&reg=48&lang=1"
+    }
+   ],
+   "pre": [
+    "The cheetah was declared extinct in India in 1952.",
+    "The African cheetah is listed as vulnerable and the Asiatic cheetah as critically endangered. The last wild Asiatic cheetahs live in Iran."
+   ]
+  },
+  {
+   "id": "modhera-1000",
+   "date": "2027-01-01",
+   "subject": "Culture",
+   "gs": [
+    "GS1"
+   ],
+   "title": "A thousand years of the Sun Temple at Modhera",
+   "text": "The Sun Temple at Modhera in Gujarat celebrated its thousandth year with a coin and a stamp. It is on the tentative list of UNESCO. The temple dates from the time of the Solanki king Bhima I.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "PIB release of 1 January 2027",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358081&reg=48&lang=1"
+    }
+   ],
+   "pre": [
+    "The complex has a sanctum hall, a separate assembly hall and a stepped tank called Surya Kund.",
+    "It is built in the Maru-Gurjara style on the bank of the Pushpavati.",
+    "Other well-known sun temples stand at Konark in Odisha and Martand in Kashmir."
+   ]
+  },
+  {
+   "id": "tv-radio-rules",
+   "date": "2027-01-01",
+   "subject": "Governance",
+   "gs": [
+    "GS2"
+   ],
+   "title": "One rule book for television and radio",
+   "text": "New rules join six sets of guidelines for satellite channels, direct-to-home services, private radio, community radio and internet television. They stand under the Telecommunications Act, 2023. Companies now need an authorisation instead of a licence.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "PIB release of 1 January 2027",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358054&reg=48&lang=1"
+    }
+   ],
+   "pre": [
+    "The Act of 2023 replaced the Indian Telegraph Act of 1885.",
+    "In 1995 the Supreme Court held that the airwaves are public property."
+   ]
+  },
+  {
+   "id": "jal-jeevan-review",
+   "date": "2027-01-01",
+   "subject": "Governance",
+   "gs": [
+    "GS2"
+   ],
+   "title": "Tap water: more than four of five rural homes connected",
+   "text": "The year-end review says that over 16 crore rural homes have a tap connection, more than 82% of all. The mission now runs until December 2028. In their own assessment 93.66% of the villages with full coverage reported regular supply, but only 51.72% met the rules for testing the water.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "PIB year-end review of 1 January 2027",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358332&reg=48&lang=1"
+    }
+   ],
+   "pre": [
+    "The Jal Jeevan Mission began on 15 August 2019, when 16.72% of rural homes had a tap.",
+    "Drinking water is among the 29 subjects of the Eleventh Schedule."
+   ]
+  },
+  {
    "id": "tripura-ucc-panel",
    "date": "2027-01-01",
    "subject": "Polity",

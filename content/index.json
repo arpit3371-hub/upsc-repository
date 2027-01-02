@@ -27,6 +27,11 @@
  "log": [
   {
    "date": "2027-01-02",
+   "text": "Daily update: steel in the Indian carbon market and six more news items, an Ethics case study on a pension computer and three new key figures.",
+   "ref": "n-steel-carbon-market"
+  },
+  {
+   "date": "2027-01-02",
    "text": "Twelve topics for 2 January 2027, among them the Maldives, China in 2027, avalanche warnings, the year of artificial intelligence, Nagas and Kukis, the neutrino laboratory and the Delimitation Commission.",
    "ref": "i-maldives-redline"
   },
@@ -169,11 +174,6 @@
    "date": "2026-12-29",
    "text": "Public Administration Paper II, Unit 14: values, regulators, human rights, coalitions, citizens, corruption and disasters in seven chapters. With it the optional is complete.",
    "ref": "s-pa-significant-issues"
-  },
-  {
-   "date": "2026-12-29",
-   "text": "Public Administration Paper II, Unit 13: law and order administration in seven chapters, from the colonial police to the reforms of today, with three model answers.",
-   "ref": "s-pa-law-order"
   }
  ],
  "months": [

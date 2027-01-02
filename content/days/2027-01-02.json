@@ -3221,6 +3221,154 @@
     }
    ],
    "issue": "river-accords-2026"
+  },
+  {
+   "id": "algorithm-case-20",
+   "paper": "GS4",
+   "topic": "Case study",
+   "marks": 20,
+   "words": 250,
+   "q": "(a) Which ethical issues does the case raise? (b) Evaluate the options open to Nandini. (c) What should she do, and which safeguards should be built into such systems?",
+   "case": "Nandini is the director of social welfare in a State. Six months ago the department introduced a computer system that compares several databases and marks doubtful pension cases. Payment to marked persons stops automatically. The system has saved a large sum, and the Minister will receive a national award for it next week. A field officer now reports that 300 of 400 marked widows whom she visited are alive and entitled to the pension. One of them has sold her cooking vessels to buy medicine. The company that built the system says that its method is a trade secret. The Minister's office asks Nandini to keep the report back until after the award. Her own appraisal is due this month.",
+   "parts": [
+    {
+     "h": "(a) Ethical issues",
+     "points": [
+      {
+       "b": "Dignity of the poor",
+       "t": "Widows lose their only income without having done anything wrong."
+      },
+      {
+       "b": "Justice in procedure",
+       "t": "Payment stops without notice, reasons or a hearing."
+      },
+      {
+       "b": "Who is responsible",
+       "t": "A machine marks the case, but an office must answer for the result."
+      },
+      {
+       "b": "Honesty",
+       "t": "Keeping the report back would deceive the public and the jury of the award."
+      },
+      {
+       "b": "Secrecy of the method",
+       "t": "A trade secret cannot justify an unexplained public decision."
+      },
+      {
+       "b": "Use of public money",
+       "t": "Real fraud exists, and the fight against it is a legitimate duty."
+      },
+      {
+       "b": "Conflict of interest",
+       "t": "Nandini's appraisal depends on people who want silence."
+      },
+      {
+       "b": "Loyalty",
+       "t": "Respect for the Minister does not include hiding harm."
+      },
+      {
+       "b": "Courage below",
+       "t": "The field officer needs protection, because she told the truth."
+      }
+     ]
+    },
+    {
+     "h": "(b) Options",
+     "points": [
+      {
+       "b": "Keep silent: gain",
+       "t": "The award passes without trouble, and her appraisal is safe."
+      },
+      {
+       "b": "Keep silent: cost",
+       "t": "Every further week harms people who cannot wait."
+      },
+      {
+       "b": "Keep silent: test",
+       "t": "It fails the talisman of Gandhi, who asks us to recall the face of the poorest."
+      },
+      {
+       "b": "Switch off at once: gain",
+       "t": "Wrong stops end immediately, and trust can return."
+      },
+      {
+       "b": "Switch off at once: cost",
+       "t": "Real fraud would go on, and a useful tool might be lost."
+      },
+      {
+       "b": "Switch off at once: test",
+       "t": "It respects dignity but solves only half of the problem."
+      },
+      {
+       "b": "Pay and verify: gain",
+       "t": "Payments resume at once while officers check each marked case."
+      },
+      {
+       "b": "Pay and verify: cost",
+       "t": "It costs money and staff for some months and may annoy the Minister."
+      },
+      {
+       "b": "Pay and verify: test",
+       "t": "It joins compassion with care for public funds and is the best course."
+      }
+     ]
+    },
+    {
+     "h": "(c) Action and safeguards",
+     "points": [
+      {
+       "b": "Restore payment",
+       "t": "Order provisional payment to all marked persons the same day."
+      },
+      {
+       "b": "Inform in writing",
+       "t": "Put the facts before the Secretary and the Minister with the field report."
+      },
+      {
+       "b": "Advise on the award",
+       "t": "Suggest that the jury be told or the award be postponed."
+      },
+      {
+       "b": "Pay arrears",
+       "t": "Return the missed amounts with an apology."
+      },
+      {
+       "b": "Protect the officer",
+       "t": "Record her report and shield her from reprisals."
+      },
+      {
+       "b": "Human decision",
+       "t": "Let the system only suggest, while an officer decides after a visit."
+      },
+      {
+       "b": "Notice and appeal",
+       "t": "Send a reason in the local language and keep a simple appeal open."
+      },
+      {
+       "b": "Audit of the system",
+       "t": "Publish error rates and test the system before wider use."
+      },
+      {
+       "b": "Contract terms",
+       "t": "Demand access to the method in every public contract."
+      }
+     ]
+    }
+   ],
+   "approach": [
+    "Name the persons affected before the principles.",
+    "Judge each option by gain, cost and ethical test.",
+    "End with a system that prevents the next case."
+   ],
+   "intro": "The case sets a celebrated saving against the silent loss of people who have no voice. It asks who answers when a machine is wrong.",
+   "close": "A saving that is taken from widows is no saving. Technology serves the State well only when a human being remains ready to say: this was our mistake, and we correct it.",
+   "sources": [
+    {
+     "t": "Second Administrative Reforms Commission, Ethics in Governance",
+     "u": "https://prsindia.org/files/bills_acts/bills_parliament/2010/ARC_report_on_ethics_in_gov.pdf"
+    }
+   ],
+   "issue": "ai-reckoning"
   }
  ],
  "live": {

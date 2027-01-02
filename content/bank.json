@@ -3112,7 +3112,7 @@
       "t": "Rural India Online",
       "u": "https://ruralindiaonline.org/en/library/resource/development-challenges-in-extremist-affected-areas-report-of-an-expert-group-to-planning-commission/"
     },
-    "checked": "2026-12-23",
+    "checked": "2027-01-02",
     "gs": [
       "GS2",
       "GS3"
@@ -3149,15 +3149,15 @@
       "c17",
       "c20"
     ],
-    "gist": "Found gaps in intelligence and coordination. Its ideas led to a Group of Ministers' review in 2001 and, in time, to the post of Chief of Defence Staff.",
+    "gist": "Found gaps in intelligence and coordination. Its ideas led to the report of a Group of Ministers in February 2001 and, much later, to the post of Chief of Defence Staff.",
     "use": "Intelligence reform, jointness, border surveillance.",
     "line": "Kargil taught that a gap in information can be wider than a gap in the border.",
-    "src": "Report, submitted January 2000",
+    "src": "Report of 15 December 1999",
     "link": {
-      "t": "Kargil Review Committee",
-      "u": "https://en.wikipedia.org/wiki/Kargil_Review_Committee"
+      "t": "PIB on the Kargil Review Committee",
+      "u": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=83711&reg=3&lang=2"
     },
-    "checked": "2026-12-23",
+    "checked": "2027-01-02",
     "gs": [
       "GS3"
     ]
@@ -3265,15 +3265,15 @@
       "c03",
       "c12"
     ],
-    "gist": "Asked for a better balance between fighting units and support, and a review of non-combat bodies.",
+    "gist": "Asked for a better balance between fighting units and support, and a review of non-combat bodies. The ministry approved 65 of 99 recommendations for the Army. In 2020 three more on building roads at the border were put into practice.",
     "use": "Defence reform, military spending.",
     "line": "A modern army needs sharper teeth and a shorter tail.",
     "src": "Report, December 2016",
     "link": {
-      "t": "PIB release",
-      "u": "https://business-standard.com/article/government-press-release/reducing-defence-spending-117020300860_1.html"
+      "t": "PIB on the recommendations for the border",
+      "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1624882&reg=48&lang=2"
     },
-    "checked": "2026-12-23",
+    "checked": "2027-01-02",
     "gs": [
       "GS3"
     ]
@@ -6361,6 +6361,29 @@
     "checked": "2027-01-02",
     "gs": [
       "GS2"
+    ]
+  },
+  {
+    "id": "tripura-ucc-2027",
+    "type": "committee",
+    "title": "Tripura High-Level Committee on the Uniform Civil Code",
+    "meta": "Chair: Justice Ranjana Prakash Desai. Announced on 1 January 2027",
+    "topics": [
+      "a12",
+      "b01"
+    ],
+    "gist": "Seven members are to examine a uniform civil code for Tripura, where tribal communities have customs and an autonomous council of their own. They look at marriage, divorce, adoption and inheritance and will hear the public. No report exists yet.",
+    "use": "Article 44, Sixth Schedule, tribal customs, federal experiments.",
+    "line": "Where custom has its own council, one code must first learn to listen.",
+    "src": "Government of Tripura, notification reported on 1 January 2027",
+    "link": {
+      "t": "IANS on the committee",
+      "u": "https://ianslive.in/former-sc-judge-ranjana-prakash-desai-to-head-panel-on-ucc-implementation-in-tripura--20270101203401"
+    },
+    "checked": "2027-01-02",
+    "gs": [
+      "GS2",
+      "GS1"
     ]
   }
 ]

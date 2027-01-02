@@ -1,209 +1,224 @@
 {
-  "updated": "2027-01-01",
-  "committees": [
-    {
-      "id": "delimitation-2026",
-      "name": "Delimitation Commission",
-      "gs": [
-        "GS2"
-      ],
-      "chair": "Justice Satish Chandra Sharma (retired)",
-      "task": "Redraws the constituencies of the Lok Sabha and the Assemblies after the 107th Amendment and marks the seats reserved for women.",
-      "now": "The government set it up on 30 December 2026 for two years, and the chair took office on 31 December. The Chief Election Commissioner and the State Election Commissioner of the State concerned are members. Opposition parties question the impartiality of the chair. A challenge to the new laws is listed in the Supreme Court for 6 January 2027.",
-      "src": {
-        "t": "The Tribune, 31 December 2026",
-        "u": "https://www.tribuneindia.com/news/india/former-supreme-court-judge-satish-chandra-sharma-takes-charge-as-head-of-delimitation-commission/"
-      }
-    },
-    {
-      "id": "delhi-ucc",
-      "name": "Delhi Expert Committee on the Uniform Civil Code",
-      "gs": [
-        "GS2",
-        "GS1"
-      ],
-      "chair": "Justice Ranjana Prakash Desai (retired)",
-      "task": "Studies the laws on marriage, divorce, inheritance and adoption and is to propose a model for Delhi.",
-      "now": "The Delhi Cabinet approved it on 1 January 2027. The chair also led the committee that prepared the code of Uttarakhand. Press reports expect a report within about three months, but we found no official time limit.",
-      "src": {
-        "t": "ANI, 1 January 2027",
-        "u": "https://www.aninews.in/news/national/general-news/delhi-cabinet-approves-high-level-expert-committee-to-study-various-aspects-of-uniform-civil-code20270101153704/"
-      }
-    },
-    {
-      "id": "katakey",
-      "name": "Justice B.P. Katakey Committee",
-      "gs": [
-        "GS3",
-        "GS2"
-      ],
-      "chair": "Justice B.P. Katakey (retired)",
-      "task": "Watches for the Meghalaya High Court over illegal coal mining, the closing of old pits and the repair of the land.",
-      "now": "After the explosion of 24 December 2026 in an illegal mine in the East Jaintia Hills, the committee rejected the claim that such mining has ended. It ordered a full search of the pits and asked for the owners to be traced. Three more bodies were recovered on 31 December, and the toll rose to 13. Most victims were migrant workers from Assam. Five persons had been arrested. The High Court is to hear the matter on 2 February 2027.",
-      "src": {
-        "t": "The Shillong Times, 1 January 2027",
-        "u": "https://theshillongtimes.com/2027/01/01/recovery-of-three-bodies-takes-toll-to-13/"
-      }
-    },
-    {
-      "id": "jpc-129",
-      "name": "Joint Committee on simultaneous elections",
-      "gs": [
-        "GS2"
-      ],
-      "chair": "P.P. Chaudhary",
-      "task": "Examines the Constitution (129th Amendment) Bill, 2024 and the Union Territories Laws (Amendment) Bill, 2024.",
-      "now": "On 28 December 2026 the Lok Sabha gave it more time. The report is now due by the last day of the Budget Session of 2027. In January 2027 the committee plans visits to States and talks with those concerned.",
-      "src": {
-        "t": "ANI, 28 December 2026",
-        "u": "https://www.aninews.in/news/national/politics/lok-sabha-extends-tenure-of-jpc-on-one-nation-one-election-till-last-day-of-budget-session-202720261228132319/"
-      }
-    },
-    {
-      "id": "jpc-130",
-      "name": "Joint Committee on the 130th Amendment Bill",
-      "gs": [
-        "GS2"
-      ],
-      "chair": "Aparajita Sarangi",
-      "task": "Examines the Bill on the removal of a Prime Minister, Chief Minister or minister who stays in custody for 30 days in a row on a serious charge.",
-      "now": "On 23 December 2026 the Lok Sabha extended the time until the end of the Budget Session of 2027. The Congress and the Trinamool Congress did not join the committee.",
-      "src": {
-        "t": "Deccan Chronicle, December 2026",
-        "u": "https://www.deccanchronicle.com/nation/lok-sabha-panel-gets-time-till-2027-budget-session-to-submit-report-on-130th-amendment-bill-2016697"
-      }
-    },
-    {
-      "id": "jpc-fcra",
-      "name": "Joint Committee on the FCRA Amendment Bill",
-      "gs": [
-        "GS2",
-        "GS3"
-      ],
-      "chair": "Sanjay Jaiswal",
-      "task": "Examines the Foreign Contribution (Regulation) Amendment Bill, 2026. An authority of the Centre could manage or sell assets built with foreign money when an organisation loses its licence.",
-      "now": "On 22 December 2026 the Lok Sabha extended the time until the last week of the Budget Session of 2027.",
-      "src": {
-        "t": "ThePrint, 22 December 2026",
-        "u": "https://theprint.in/india/tenure-of-joint-panel-on-fcra-bill-extended-till-last-week-of-budget-session/3133474/"
-      }
-    },
-    {
-      "id": "jpc-vbsa",
-      "name": "Joint Committee on the Viksit Bharat Shiksha Adhishthan Bill",
-      "gs": [
-        "GS2"
-      ],
-      "chair": "D. Purandeswari",
-      "task": "Examines the Bill of December 2025 for a single regulator of higher education.",
-      "now": "The Lok Sabha has given it more time once again. The report is due by the last day of the Budget Session of 2027.",
-      "src": {
-        "t": "The Morning Voice, 29 December 2026",
-        "u": "https://tmv.in/article/lok-sabha-extends-deadlines-for-joint-committees-on-higher-education-and-election-reform-bills"
-      }
-    },
-    {
-      "id": "finance-vda",
-      "name": "Standing Committee on Finance: virtual digital assets",
-      "gs": [
-        "GS3"
-      ],
-      "chair": "Bhartruhari Mahtab",
-      "task": "Studied crypto assets, their taxation and the way ahead for regulation.",
-      "now": "Its 46th report came before Parliament on 29 December 2026. It says that India is not yet prepared for a complete law on crypto assets, but that investors must not be left without protection. It asks for a review of the tax within a fixed time. The answer of the government is awaited.",
-      "src": {
-        "t": "ANI, 29 December 2026",
-        "u": "https://www.aninews.in/news/business/parliamentary-panel-says-india-not-adequately-prepared-for-comprehensive-vda-regulation-stresses-investor-protection20261229192003/"
-      }
-    },
-    {
-      "id": "aravalli",
-      "name": "High Powered Committee on the Aravalli Hills",
-      "gs": [
-        "GS3",
-        "GS1"
-      ],
-      "chair": "",
-      "task": "Appointed by the Supreme Court. It looked for a scientific way to define and protect the Aravalli range.",
-      "now": "The report rejects a fixed limit of 100 metres for the height of a hill, because only 844 of 14,992 mapped landforms would pass it. The Supreme Court has taken it on record and allowed three weeks for suggestions. The next hearing is listed for 12 January 2027.",
-      "src": {
-        "t": "The Tribune on the report",
-        "u": "https://www.tribuneindia.com/news/india/sc-appointed-panel-rejects-100-metre-aravalli-height-criterion-calls-for-stricter-mining-curbs"
-      }
-    },
-    {
-      "id": "banking",
-      "name": "High-Level Committee on Banking for Viksit Bharat",
-      "gs": [
-        "GS3"
-      ],
-      "chair": "Suresh N. Patel, former Central Vigilance Commissioner",
-      "task": "Reviews the banking sector and the rules for lending to priority sectors, and suggests reforms up to 2047. It was announced in the Union Budget for 2026-27.",
-      "now": "It was set up at the end of October 2026 for six months. On 2 and 3 December 2026 it heard the Reserve Bank, banks and industry in Mumbai. Its report is awaited.",
-      "src": {
-        "t": "PIB, 3 December 2026",
-        "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345314"
-      }
-    },
-    {
-      "id": "demography",
-      "name": "High-Level Committee on Demographic Change",
-      "gs": [
-        "GS1",
-        "GS3"
-      ],
-      "chair": "Justice Prakash Prabhakar Navlekar (retired)",
-      "task": "Studies changes of population that arise from illegal immigration and other unusual causes, and suggests measures.",
-      "now": "Set up on 26 May 2026. The report is due within one year, and the time may be extended by up to six months.",
-      "src": {
-        "t": "PIB, 26 May 2026",
-        "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2265494"
-      }
-    },
-    {
-      "id": "cpc-8",
-      "name": "Eighth Central Pay Commission",
-      "gs": [
-        "GS2",
-        "GS3"
-      ],
-      "chair": "Justice Ranjana Prakash Desai (retired)",
-      "task": "Reviews the pay, allowances and pensions of the central government.",
-      "now": "Set up in November 2025 with 18 months for its report, which is therefore expected around May 2027. On 31 December 2026 a leader of the staff side said that it may slip to December 2027. The government has announced no extension.",
-      "src": {
-        "t": "Business Today, 31 December 2026",
-        "u": "https://www.businesstoday.in/latest/economy/story/8th-pay-commission-report-may-slip-to-december-2027-what-employees-can-expect-in-the-meantime-576598-2026-12-31"
-      }
-    },
-    {
-      "id": "dereg",
-      "name": "High-Level Committee on Non-Financial Regulatory Reforms",
-      "gs": [
-        "GS3",
-        "GS2"
-      ],
-      "chair": "Rajiv Gauba, member of NITI Aayog",
-      "task": "Reviews licences, permissions, certificates and inspections of the central government outside the financial sector.",
-      "now": "By December 2026 it had submitted 12 reports with 746 recommendations. About 40% had been carried out, according to its chair.",
-      "src": {
-        "t": "Business Standard, December 2026",
-        "u": "https://www.business-standard.com/amp/economy/news/industry-must-support-real-wage-growth-it-s-responsible-capitalism-gauba-126121400807_1.html"
-      }
-    },
-    {
-      "id": "balakrishnan",
-      "name": "Justice K.G. Balakrishnan Commission",
-      "gs": [
-        "GS2",
-        "GS1"
-      ],
-      "chair": "Justice K.G. Balakrishnan, former Chief Justice of India",
-      "task": "Examines whether Dalits who converted to religions other than Hinduism, Sikhism and Buddhism can have Scheduled Caste status.",
-      "now": "In June 2026 the press reported that the report was ready. We found no official confirmation that it has been submitted.",
-      "src": {
-        "t": "The Statesman on conversion and reservation",
-        "u": "https://www.thestatesman.com/supplements/law/conversions-and-reservation-1503656456.html"
-      }
-    }
-  ]
+ "updated": "2027-01-02",
+ "committees": [
+  {
+   "id": "delimitation-2026",
+   "name": "Delimitation Commission",
+   "gs": [
+    "GS2"
+   ],
+   "chair": "Justice Satish Chandra Sharma (retired)",
+   "task": "Redraws the constituencies of the Lok Sabha and the Assemblies after the 107th Amendment and marks the seats reserved for women.",
+   "now": "The chair took office on 31 December 2026 and has two years. On 1 January 2027 he asked the Speakers to name the associate members, five members of the Lok Sabha and five of the Assembly for each State. They have no vote. The Chief Election Commissioner and the State Election Commissioner concerned are members. The Supreme Court is to hear a challenge to the new laws on 6 January 2027.",
+   "src": {
+    "t": "Deccan Herald, 1 January 2027",
+    "u": "https://www.deccanherald.com/india/delimitation-panel-chief-writes-to-speakers-of-lok-sabha-state-assemblies-to-nominate-associate-members-4274479"
+   }
+  },
+  {
+   "id": "delhi-ucc",
+   "name": "Delhi Expert Committee on the Uniform Civil Code",
+   "gs": [
+    "GS2",
+    "GS1"
+   ],
+   "chair": "Justice Ranjana Prakash Desai (retired)",
+   "task": "Studies the laws on marriage, divorce, inheritance and adoption and is to propose a model for Delhi.",
+   "now": "The Delhi Cabinet approved it on 1 January 2027. The chair also led the committee that prepared the code of Uttarakhand. Press reports expect a report within about three months, but we found no official time limit.",
+   "src": {
+    "t": "ANI, 1 January 2027",
+    "u": "https://www.aninews.in/news/national/general-news/delhi-cabinet-approves-high-level-expert-committee-to-study-various-aspects-of-uniform-civil-code20270101153704/"
+   }
+  },
+  {
+   "id": "tripura-ucc",
+   "name": "Tripura High-Level Committee on the Uniform Civil Code",
+   "gs": [
+    "GS2",
+    "GS1"
+   ],
+   "chair": "Justice Ranjana Prakash Desai (retired)",
+   "task": "Examines whether and how a uniform civil code could be introduced in Tripura and studies the experience of other States.",
+   "now": "The State government announced the committee of seven members on 1 January 2027. It will invite suggestions and objections from the public. No date for the report has been named.",
+   "src": {
+    "t": "IANS, 1 January 2027",
+    "u": "https://ianslive.in/former-sc-judge-ranjana-prakash-desai-to-head-panel-on-ucc-implementation-in-tripura--20270101203401"
+   }
+  },
+  {
+   "id": "mahanadi",
+   "name": "Mahanadi Water Disputes Tribunal",
+   "gs": [
+    "GS2"
+   ],
+   "chair": "Justice Bela M. Trivedi (retired)",
+   "task": "Decides how Odisha and Chhattisgarh share the water of the Mahanadi.",
+   "now": "On 28 December 2026 the two Chief Ministers reached an understanding, and both Cabinets approved it. The Advocate General of Odisha expects a decision of the tribunal by 13 January 2027, when its term ends.",
+   "src": {
+    "t": "Sambad English on the agreement",
+    "u": "https://sambadenglish.com/latest-news/mahanadi-dispute-odisha-chhattisgarh-reach-bilateral-agreement-tribunal-verdict-soon-says-ag-12975401"
+   }
+  },
+  {
+   "id": "katakey",
+   "name": "Justice B.P. Katakey Committee",
+   "gs": [
+    "GS3",
+    "GS2"
+   ],
+   "chair": "Justice B.P. Katakey (retired)",
+   "task": "Watches for the Meghalaya High Court over illegal coal mining, the closing of old pits and the repair of the land.",
+   "now": "After the explosion of 24 December 2026 in an illegal mine in the East Jaintia Hills, the committee rejected the claim that such mining has ended. It ordered a full search of the pits and asked for the owners to be traced. Three more bodies were recovered on 31 December, and the toll rose to 13. Most victims were migrant workers from Assam. Five persons had been arrested. The High Court is to hear the matter on 2 February 2027.",
+   "src": {
+    "t": "The Shillong Times, 1 January 2027",
+    "u": "https://theshillongtimes.com/2027/01/01/recovery-of-three-bodies-takes-toll-to-13/"
+   }
+  },
+  {
+   "id": "jpc-129",
+   "name": "Joint Committee on simultaneous elections",
+   "gs": [
+    "GS2"
+   ],
+   "chair": "P.P. Chaudhary",
+   "task": "Examines the Constitution (129th Amendment) Bill, 2024 and the Union Territories Laws (Amendment) Bill, 2024.",
+   "now": "On 28 December 2026 the Lok Sabha gave it more time. The report is now due by the last day of the Budget Session of 2027. In January 2027 the committee plans visits to States and talks with those concerned.",
+   "src": {
+    "t": "ANI, 28 December 2026",
+    "u": "https://www.aninews.in/news/national/politics/lok-sabha-extends-tenure-of-jpc-on-one-nation-one-election-till-last-day-of-budget-session-202720261228132319/"
+   }
+  },
+  {
+   "id": "jpc-130",
+   "name": "Joint Committee on the 130th Amendment Bill",
+   "gs": [
+    "GS2"
+   ],
+   "chair": "Aparajita Sarangi",
+   "task": "Examines the Bill on the removal of a Prime Minister, Chief Minister or minister who stays in custody for 30 days in a row on a serious charge.",
+   "now": "On 23 December 2026 the Lok Sabha extended the time until the end of the Budget Session of 2027. The Congress and the Trinamool Congress did not join the committee.",
+   "src": {
+    "t": "Deccan Chronicle, December 2026",
+    "u": "https://www.deccanchronicle.com/nation/lok-sabha-panel-gets-time-till-2027-budget-session-to-submit-report-on-130th-amendment-bill-2016697"
+   }
+  },
+  {
+   "id": "jpc-fcra",
+   "name": "Joint Committee on the FCRA Amendment Bill",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "chair": "Sanjay Jaiswal",
+   "task": "Examines the Foreign Contribution (Regulation) Amendment Bill, 2026. An authority of the Centre could manage or sell assets built with foreign money when an organisation loses its licence.",
+   "now": "On 22 December 2026 the Lok Sabha extended the time until the last week of the Budget Session of 2027.",
+   "src": {
+    "t": "ThePrint, 22 December 2026",
+    "u": "https://theprint.in/india/tenure-of-joint-panel-on-fcra-bill-extended-till-last-week-of-budget-session/3133474/"
+   }
+  },
+  {
+   "id": "jpc-vbsa",
+   "name": "Joint Committee on the Viksit Bharat Shiksha Adhishthan Bill",
+   "gs": [
+    "GS2"
+   ],
+   "chair": "D. Purandeswari",
+   "task": "Examines the Bill of December 2025 for a single regulator of higher education.",
+   "now": "The Lok Sabha has given it more time once again. The report is due by the last day of the Budget Session of 2027.",
+   "src": {
+    "t": "The Morning Voice, 29 December 2026",
+    "u": "https://tmv.in/article/lok-sabha-extends-deadlines-for-joint-committees-on-higher-education-and-election-reform-bills"
+   }
+  },
+  {
+   "id": "aravalli",
+   "name": "High Powered Committee on the Aravalli Hills",
+   "gs": [
+    "GS3",
+    "GS1"
+   ],
+   "chair": "",
+   "task": "Appointed by the Supreme Court. It looked for a scientific way to define and protect the Aravalli range.",
+   "now": "The report rejects a fixed limit of 100 metres for the height of a hill, because only 844 of 14,992 mapped landforms would pass it. The Supreme Court has taken it on record and allowed three weeks for suggestions. The next hearing is listed for 12 January 2027.",
+   "src": {
+    "t": "The Tribune on the report",
+    "u": "https://www.tribuneindia.com/news/india/sc-appointed-panel-rejects-100-metre-aravalli-height-criterion-calls-for-stricter-mining-curbs"
+   }
+  },
+  {
+   "id": "banking",
+   "name": "High-Level Committee on Banking for Viksit Bharat",
+   "gs": [
+    "GS3"
+   ],
+   "chair": "Suresh N. Patel, former Central Vigilance Commissioner",
+   "task": "Reviews the banking sector and the rules for lending to priority sectors, and suggests reforms up to 2047. It was announced in the Union Budget for 2026-27.",
+   "now": "It was set up at the end of October 2026 for six months. On 2 and 3 December 2026 it heard the Reserve Bank, banks and industry in Mumbai. Its report is awaited.",
+   "src": {
+    "t": "PIB, 3 December 2026",
+    "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345314"
+   }
+  },
+  {
+   "id": "demography",
+   "name": "High-Level Committee on Demographic Change",
+   "gs": [
+    "GS1",
+    "GS3"
+   ],
+   "chair": "Justice Prakash Prabhakar Navlekar (retired)",
+   "task": "Studies changes of population that arise from illegal immigration and other unusual causes, and suggests measures.",
+   "now": "Set up on 26 May 2026. The report is due within one year, and the time may be extended by up to six months.",
+   "src": {
+    "t": "PIB, 26 May 2026",
+    "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2265494"
+   }
+  },
+  {
+   "id": "cpc-8",
+   "name": "Eighth Central Pay Commission",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "chair": "Justice Ranjana Prakash Desai (retired)",
+   "task": "Reviews the pay, allowances and pensions of the central government.",
+   "now": "Set up in November 2025 with 18 months for its report, which is therefore expected around May 2027. On 31 December 2026 a leader of the staff side said that it may slip to December 2027. The government has announced no extension.",
+   "src": {
+    "t": "Business Today, 31 December 2026",
+    "u": "https://www.businesstoday.in/latest/economy/story/8th-pay-commission-report-may-slip-to-december-2027-what-employees-can-expect-in-the-meantime-576598-2026-12-31"
+   }
+  },
+  {
+   "id": "dereg",
+   "name": "High-Level Committee on Non-Financial Regulatory Reforms",
+   "gs": [
+    "GS3",
+    "GS2"
+   ],
+   "chair": "Rajiv Gauba, member of NITI Aayog",
+   "task": "Reviews licences, permissions, certificates and inspections of the central government outside the financial sector.",
+   "now": "By December 2026 it had submitted 12 reports with 746 recommendations. About 40% had been carried out, according to its chair.",
+   "src": {
+    "t": "Business Standard, December 2026",
+    "u": "https://www.business-standard.com/amp/economy/news/industry-must-support-real-wage-growth-it-s-responsible-capitalism-gauba-126121400807_1.html"
+   }
+  },
+  {
+   "id": "balakrishnan",
+   "name": "Justice K.G. Balakrishnan Commission",
+   "gs": [
+    "GS2",
+    "GS1"
+   ],
+   "chair": "Justice K.G. Balakrishnan, former Chief Justice of India",
+   "task": "Examines whether Dalits who converted to religions other than Hinduism, Sikhism and Buddhism can have Scheduled Caste status.",
+   "now": "In June 2026 the press reported that the report was ready. We found no official confirmation that it has been submitted.",
+   "src": {
+    "t": "The Statesman on conversion and reservation",
+    "u": "https://www.thestatesman.com/supplements/law/conversions-and-reservation-1503656456.html"
+   }
+  }
+ ]
 }

@@ -2454,15 +2454,15 @@
       "b17",
       "d06"
     ],
-    "gist": "Asked for civil services boards, minimum tenure and written orders in place of oral instructions.",
+    "gist": "Asked for civil services boards, minimum tenure and written orders in place of oral instructions. The boards set up after the judgment only recommend, and the final word stays with the competent authority.",
     "use": "Political neutrality, transfers, accountability.",
     "line": "An oral order leaves no record and no responsibility.",
     "src": "[2013] 11 SCR 991",
     "link": {
-      "t": "Judgment summary",
-      "u": "https://en.wikipedia.org/wiki/T._S._R._Subramanian_v._Union_of_India"
+      "t": "Judgment of 31 October 2013, Supreme Court of India",
+      "u": "https://api.sci.gov.in/jonew/judis/40943.pdf"
     },
-    "checked": "2026-12-23",
+    "checked": "2027-01-02",
     "gs": [
       "GS2",
       "GS4"
@@ -2477,7 +2477,7 @@
       "b18",
       "c19"
     ],
-    "gist": "111 Indian enclaves went to Bangladesh and 51 came to India. Residents could choose their citizenship.",
+    "gist": "111 Indian enclaves went to Bangladesh and 51 came to India. Residents could choose their citizenship. The exchange took effect at midnight on 31 July 2015.",
     "use": "Neighbourhood policy, border management, treaty-making.",
     "line": "A line drawn with consent is stronger than a fence.",
     "src": "Constitution (100th Amendment) Act, 2015",
@@ -2485,7 +2485,7 @@
       "t": "One Hundredth Amendment",
       "u": "https://en.wikipedia.org/wiki/One_Hundredth_Amendment_of_the_Constitution_of_India"
     },
-    "checked": "2026-12-23",
+    "checked": "2027-01-02",
     "gs": [
       "GS2",
       "GS3"
@@ -6136,6 +6136,30 @@
     "checked": "2027-01-02",
     "gs": [
       "GS1",
+      "GS3"
+    ]
+  },
+  {
+    "id": "solar-alliance",
+    "type": "foreign",
+    "title": "International Solar Alliance",
+    "meta": "Launched by India and France in 2015, seat in Gurugram",
+    "topics": [
+      "b19",
+      "c14",
+      "c09"
+    ],
+    "gist": "The alliance was announced at the climate conference in Paris to spread solar energy, above all in sunny developing countries. In January 2026 officials counted about 125 member and signatory countries. In the same month the United States ordered its withdrawal from the alliance and 65 other bodies, and India said that the work would go on.",
+    "use": "Groupings led by India, climate diplomacy, energy transition.",
+    "line": "The sun sends no bill, but an alliance needs members who stay.",
+    "src": "Ministry of External Affairs in press reports, January 2026",
+    "link": {
+      "t": "Business Standard on the alliance after the American withdrawal",
+      "u": "https://www.business-standard.com/industry/news/india-led-isa-to-keep-working-to-meet-goals-despite-us-withdrawal-126010801165_1.html"
+    },
+    "checked": "2027-01-02",
+    "gs": [
+      "GS2",
       "GS3"
     ]
   }

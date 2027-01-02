@@ -2501,7 +2501,7 @@
       "a14",
       "c17"
     ],
-    "gist": "India links its return to an end to cross-border terrorism. In August 2026 a Court of Arbitration held that the treaty remains in force; India rejects the court's authority.",
+    "gist": "India links its return to an end to cross-border terrorism. In August 2026 a Court of Arbitration held that the treaty remains in force; India rejects the court's authority. The Neutral Expert, who works separately, plans the final decision for July 2027.",
     "use": "Water diplomacy, Pakistan policy, international law.",
     "line": "When trust runs dry, even a treaty on water can stop flowing.",
     "src": "Treaty of 1960; award of 31 August 2026",
@@ -2509,7 +2509,7 @@
       "t": "Award, Jus Mundi",
       "u": "https://jusmundi.com/en/document/decision/en-indus-waters-western-rivers-arbitration-pakistan-v-india-award-on-the-status-of-the-indus-waters-treaty-in-respect-of-india-s-decision-on-abeyance-monday-31st-august-2026"
     },
-    "checked": "2026-12-23",
+    "checked": "2027-01-02",
     "gs": [
       "GS1",
       "GS2",
@@ -2532,7 +2532,7 @@
       "t": "Stimson Center, text",
       "u": "https://www.stimson.org/1997/the-gujral-doctrine/"
     },
-    "checked": "2026-12-23",
+    "checked": "2027-01-02",
     "gs": [
       "GS2"
     ]
@@ -6161,6 +6161,28 @@
     "gs": [
       "GS2",
       "GS3"
+    ]
+  },
+  {
+    "id": "unni-krishnan-1993",
+    "type": "case",
+    "title": "Unni Krishnan v. State of Andhra Pradesh",
+    "meta": "Supreme Court, 5 judges, 4 February 1993",
+    "topics": [
+      "b14",
+      "b01"
+    ],
+    "gist": "The Court held that a child has a right to free education until the age of fourteen, as part of Article 21. Beyond that age the right depends on the economic capacity of the State. The 86th Amendment of 2002 added Article 21A for children from six to fourteen. The scheme of the judgment for private colleges was set aside in the T.M.A. Pai case of 2002.",
+    "use": "Right to education, judicial creativity, directive principles and rights.",
+    "line": "The Court opened the school gate, and Parliament later wrote it into the Constitution.",
+    "src": "1993 SCR (1) 594",
+    "link": {
+      "t": "ESCR-Net on the case",
+      "u": "https://www.escr-net.org/caselaw/2006/unni-krishnan-jp-ors-v-state-andhra-pradesh-ors-cited-1993-air-217-1993-scr-1-594-1993-2"
+    },
+    "checked": "2027-01-02",
+    "gs": [
+      "GS2"
     ]
   }
 ]

@@ -1,6 +1,6 @@
 {
  "title": "Mimansa: Where Inquiry Meets UPSC",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "exam": [
   {
    "label": "Prelims 2027",
@@ -24,6 +24,11 @@
   "2026-12-23"
  ],
  "log": [
+  {
+   "date": "2027-01-02",
+   "text": "Anthropology Paper I, topic 6 (d): structuralism in eight chapters, with Lévi-Strauss on kinship, totemism and myth, Edmund Leach on Highland Burma and taboo, the criticism, and the use in India.",
+   "ref": "s-anth-structuralism"
+  },
   {
    "date": "2027-01-01",
    "text": "Four topics for 1 January 2027: the hottest year since 1901, SIM binding of messaging apps, the United Nations under a caretaker and the partnership plan for medical colleges in Bihar.",
@@ -168,11 +173,6 @@
    "date": "2026-12-29",
    "text": "Further model answers on emergency powers and on the removal of judges.",
    "ref": "s-polity-emergency"
-  },
-  {
-   "date": "2026-12-29",
-   "text": "Sixteen topics for 29 December: the Collegium, the space economy, the Karnataka cattle Bill, the strikes on Cuba, the UN caretaker, the World Court, SDG budgets, votes of graduates, jobs in health and education, cyberattacks on banks, pumped storage, low-dose cancer treatment, Manipur, the RTI murder in Delhi, tribal rights and the search for an America plus one.",
-   "ref": "i-collegium-datta"
   }
  ],
  "months": [

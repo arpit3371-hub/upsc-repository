@@ -1,0 +1,466 @@
+{
+  "id": "anth-structuralism",
+  "opt": "anthropology",
+  "topic": "an1l35",
+  "topics": [
+    "an1l35"
+  ],
+  "gs": "Paper I",
+  "subject": "Anthropological theories",
+  "title": "Structuralism: Lévi-Strauss and Edmund Leach",
+  "summary": "The theory that looked for the order behind customs in the human mind. The model of linguistics, models and social structure, kinship as exchange, totemism and the savage mind, the grammar of myth, Edmund Leach in Highland Burma and Ceylon, his work on categories and taboo, and the criticism of structuralism with its use in India.",
+  "intro": "The functionalists had asked what a custom does. A Frenchman who had studied philosophy and disliked long stays in the field asked what it means, and above all what it is opposed to. He found that marriages, recipes and stories are built like sentences, and that nobody who speaks knows the grammar. In England an engineer read him, admired him, contradicted him and made him known. Claude Lévi-Strauss wanted to understand the human mind. Edmund Leach wanted to know first what the people of a village do with it on a Tuesday.",
+  "concepts": [
+    {
+      "h": "Under the surface: the idea and its teachers",
+      "q": "What is structuralism? Explain its debt to linguistics and to the French school of sociology.",
+      "paras": [
+        "**The idea in one sentence.** **Structuralism** explains customs by the **relations** between their parts and looks behind these relations for rules that the people themselves do not know. Whoever speaks Hindi uses its grammar without a mistake and can hardly explain it to a foreigner. So it is with marriage, cooking and mourning. People follow rules, and if they are asked for the reason, they say that it has always been so. The structuralist is polite, thanks them for the answer and goes on searching.",
+        "**Saussure.** The model came from linguistics. **Ferdinand de Saussure** taught at the beginning of the twentieth century that language is a **system of signs**. The link between a sound and its meaning is **arbitrary**. Nothing in the word cow moos. A sign has value only because it differs from the others, as a knight in chess is defined by its moves and not by its wood. Saussure also separated the **system** of a language from the single act of speech. The anthropologist learned to hear in the customs a speech and to ask for the language.",
+        "**Jakobson.** In New York, during the Second World War, Lévi-Strauss met the linguist **Roman Jakobson**. He had shown with others that the sounds of a language are ordered by **pairs of opposites**, such as voiced and voiceless. The smallest sound that changes a meaning is the **phoneme**. Pin and bin differ by one such step. From a few oppositions a whole language can be built. Lévi-Strauss heard this and saw a door. If the sounds of the mouth are ordered in this manner, perhaps the relatives at the wedding are too.",
+        "**Four steps.** From the linguist **Nikolai Troubetzkoy** he took a programme. One goes from the conscious phenomena to their **unconscious** basis. One does not treat the terms as independent things but studies the **relations** between them. One looks for a **system**. One aims at **general laws**. It sounds dry, and it turned anthropology upside down. Until then one had collected uncles. Now one studied the distance between uncle and father.",
+        "**Binary opposition.** The most famous tool is the **binary opposition**. The mind cuts the world into pairs such as **nature and culture**, raw and cooked, left and right, life and death, kin and stranger. Neither half means anything alone. Day is day because there is night. Every culture fills the pairs differently. Shoes are good outside the house and bad on the table, and no chemist can find the dirt that makes the difference.",
+        "**Durkheim and Mauss.** The second root is French. The sociologist **Émile Durkheim** and his nephew **Marcel Mauss** had shown in **1903** that the classes in which people put plants, winds and directions of the sky follow the groups of their own society. In **The Gift** of **1925** Mauss described the three duties to give, to receive and to return. Lévi-Strauss kept the gift and reversed the direction. Classes are not a copy of society. Society and classes both come from the same workshop, which is the mind.",
+        "**A life with few villages.** **Claude Lévi-Strauss** was born in **1908** in Brussels, studied law and philosophy in Paris and went to São Paulo in **1935** as a professor of sociology. His journeys took him to the **Bororo** and the **Nambikwara**. In **1941** he fled from the racial laws of the Vichy government to New York. He became professor at the Collège de France in **1959** and died in **2009**, a hundred years old. His most read book, **Tristes Tropiques** of **1955**, begins with the sentence that he hates travelling and explorers. It is a good beginning for a book of travels.",
+        "**Not the structure of the functionalists.** The word structure had been used before. For **Radcliffe-Brown** social structure is the network of relations that really exist and can be observed, like the structure of a shell. For Lévi-Strauss it is a **model** that the scholar builds, and it lies deeper than what can be seen. The one photographs the building. The other looks for the plan, and if the building deviates from it, he shrugs his shoulders with great elegance.",
+        "**The traffic light.** **Edmund Leach** explained the method by a **traffic light**. In nature the colours run into one another without a border. We cut out red and green and make them opposites, stop and go. Then we look for something in the middle and take yellow, which also lies between the two in the spectrum. The order of the colours and the order of the commands have the same structure. Nobody thinks of this at the crossing. At some Indian crossings nobody thinks of the red light either, but that is a question for the functionalists.",
+        "**Psychic unity.** From all this follows a great claim. The **human mind** is everywhere the same. The hunter in Brazil and the professor in Paris think with the same instruments, only about different things. It is the old **psychic unity** of Adolf Bastian and Edward Tylor, but without the ladder. Nobody stands lower. The differences between cultures are variations on one theme, and the theme itself has never been played alone."
+      ],
+      "src": "Claude Lévi-Strauss, Structural Anthropology, 1958, and Tristes Tropiques, 1955; Ferdinand de Saussure, Course in General Linguistics, 1916; Marcel Mauss, The Gift, 1925; UGC e-textbook on structuralism"
+    },
+    {
+      "h": "Models, structures and history",
+      "q": "Discuss Lévi-Strauss's concept of social structure and his use of models. How does it differ from that of Radcliffe-Brown?",
+      "paras": [
+        "**A sentence of 1952.** In an essay of **1952** Lévi-Strauss wrote that the term social structure has nothing to do with **empirical reality**, but with **models** that are built up after it. The British were offended. They had spent years in tents collecting this reality. He did not mean that facts are useless. **Social relations** are the **raw material**, and from them the scholar makes the model that shows the structure. Nobody confuses flour with bread, and nobody should despise flour.",
+        "**What a model must do.** A model deserves the name structure if it fulfils some conditions. It is a **system**, so that a change of one element changes the others. It belongs to a group of **transformations**, that is, it can be turned step by step into related models. One can **predict** how it reacts to a change. And it must make all the observed facts **intelligible**. It is the demand of an engineer, made by a man who could write like a poet.",
+        "**Transformation.** The most important of these words is **transformation**. A mirror turns left into right and keeps everything else. In the same manner two neighbouring tribes may tell the same story with reversed roles. What was high becomes low, and the giver becomes the thief. For the collector these are two stories. For the structuralist it is one story that has put on its coat inside out.",
+        "**Conscious and unconscious models.** People have ideas of their own about their society. Lévi-Strauss called them **conscious models**. They are usually called norms, and they are poor guides, since their purpose is to maintain belief and not to explain it. The observer may build an **unconscious model** that fits better. Every Indian family can explain how brides are chosen. If one counts the marriages of three generations, one learns something else, and the family is the last to be told.",
+        "**Two maps of one village.** An example comes from the **Winnebago** of North America. Their villages consisted of two halves. When old men were asked to draw the plan, those of one half drew a circle cut through the middle. Those of the other half drew a small circle inside a large one, with a **centre** and an edge. Both had lived in the same village. Lévi-Strauss did not ask who was mistaken. The two plans together show the **structure**, equality in one respect and rank in the other. Anyone who has heard landlord and tenant describe the same lane will understand it.",
+        "**Mechanical and statistical.** He distinguished two further kinds. A **mechanical** model is on the same scale as the facts, such as a rule that prescribes whom one marries. A **statistical** model works with averages. In a small society with fixed rules of marriage the first is enough. In Delhi, where income, schooling, caste and a friend of the aunt decide, one needs the second. The theory thus admits that not every society can be drawn on the back of an envelope.",
+        "**Three communications.** In a society three things circulate, **women**, **goods** and **messages**. Rules of kinship serve the first exchange, economic rules the second and the rules of language the third. Hence one may hope for a single science of **communication**. The comparison has earned him much anger, for women are not words. He had seen this himself and noted in **1949** that a woman is a sign and at the same time a producer of signs. The remark is correct, and it came late in the book.",
+        "**Culture as language.** Three statements must be kept apart. Language is a product of culture. It is a part of culture. And it is a condition of culture, since we learn nearly everything by speaking. The structuralist adds that both are built of the same material, namely oppositions and relations. The **rules of a kitchen** may therefore be read like a grammar, and a feast with the wrong order of dishes sounds like a sentence without a verb.",
+        "**History, hot and cold.** Lévi-Strauss did not deny history. But he distinguished **cold** societies, which try to cancel the effect of events, from **hot** societies, which turn change into their motor. The first resemble a **clock** and the second a **steam engine**. Both live in time. The one pretends that nothing has happened and the other that everything is new. His quarrel with the philosopher **Jean-Paul Sartre** in **1962** concerned this point. History, he held, is one way of ordering facts among others, and not the crown of reason.",
+        "**Comparison with Radcliffe-Brown.** Both wanted a science and both loved Durkheim. But **Radcliffe-Brown** compared societies as a naturalist compares shells, and found laws by **induction**. Lévi-Strauss thinks out the possible combinations first and then asks which of them exist. It is **deduction**, and it has the charm and the danger of deduction. Whoever knows beforehand what there can be will seldom come home with empty hands."
+      ],
+      "src": "Claude Lévi-Strauss, Social Structure, 1952, and Language and the Analysis of Social Laws, both in Structural Anthropology, 1958; Claude Lévi-Strauss, The Savage Mind, 1962; Alfred Radcliffe-Brown, On Social Structure, 1940; UGC e-textbook on structuralism"
+    },
+    {
+      "h": "Kinship as exchange",
+      "q": "Critically examine Lévi-Strauss's theory of marriage alliance with reference to restricted and generalised exchange.",
+      "paras": [
+        "**The great book.** In **1949** appeared **The Elementary Structures of Kinship**. The title bows to Durkheim's book on the elementary forms of religion. It begins with the **incest taboo**. This rule is found everywhere, like a fact of nature, and it is a rule, like a fact of culture. It stands exactly on the threshold. Before it there are animals that mate. After it there are brothers-in-law.",
+        "**A command to give.** The prohibition is for him less a ban than a **command to give**. I renounce my sister and my daughter, so that another man may marry them, and I have a claim to his. Thus **exogamy** makes allies out of strangers. Edward Tylor had already seen that peoples had the choice between marrying out and being killed out. Lévi-Strauss made of it a theory of society. The basic bond is not descent from one father but **alliance** between families.",
+        "**Positive and negative rules.** He speaks of **elementary structures** where the system tells a person whom to marry, by naming a category of kin. They use a positive rule. **Complex structures** only forbid some relatives and leave the rest to love, money and the astrologer. Europe and most of North India belong here. Between the two stand the **Crow** and **Omaha** systems, which forbid so many clans that little choice remains. One can also lead a person to a door by locking the others.",
+        "**Restricted exchange.** In **restricted** or direct exchange two groups give each other wives. Group A gives to B, and B gives to A in return. The result is marriage with the **bilateral cross cousin**, who is the child of the mother's brother and of the father's sister at the same time. Many Australian systems with their two or four sections follow this principle. It is safe, for the debt is paid at once. But it joins only few partners, like a friendship in which two people always invite each other.",
+        "**Generalised exchange.** In **generalised** exchange A gives to B, B to C, and C finally closes the circle. A man marries the daughter of his mother's brother, and never the other way round. It can join any number of groups. It needs **credit**, since the giver must trust that a wife will come from another side. Of all forms it creates the widest **solidarity**. Of all forms it is also the most exposed to **speculation**, and here the trouble with the Kachin began.",
+        "**The atom of kinship.** The smallest unit of kinship is not father, mother and child. It includes the **maternal uncle**, for somebody must have given the wife. This is the **atom of kinship**. Four relations belong together, those between brother and sister, husband and wife, father and son, uncle and nephew. If one is warm, its partner is cool. In the matrilineal **Trobriands** father and son are intimate, and the maternal uncle is strict. Elsewhere it is reversed. One does not explain the uncle by the uncle. One explains him by the whole table.",
+        "**Example of South India.** In the Dravidian south the cross cousin is the preferred partner, and the word for father-in-law is often the word for mother's brother. **Louis Dumont** showed in **1953** that the terms divide the world into kin and affines, and that the relation of affinity is inherited like land. The brother-in-law of the father becomes the uncle and father-in-law of the son. In the north one asks at a wedding who the stranger is. In the south one has known him since childhood, and this does not always help.",
+        "**Example of North India.** In the north the circle does not close. The bride is given away as a **gift**, and a gift must not be returned. Her family therefore does not take a wife from the house into which it has given one. Among many castes the takers of the bride stand higher, and with the girl goes a stream of presents in the same direction. This is **hypergamy**. Among the Kachin the givers rank above, and here below. The structure is the same arrow with another sign. The father of the bride, who bows at the door, needs no theory to know where he stands.",
+        "**Leach on the Kachin.** Lévi-Strauss had taken the **Kachin** of Burma as a prime example. He believed that the system must break down, because the chiefs collect wives. **Edmund Leach**, who had lived there, answered in **1951**. Wives do not rise to the top. The **givers** of wives, called **mayu**, rank above the **takers**, called **dama**, and women move downwards. In return cattle, goods and services move **upwards**. What looks like a debt in the table of marriages is paid in buffaloes. One must count the whole account and not only the brides.",
+        "**Further criticism.** British scholars of Africa found the theory of little use where lineages and not alliances hold society together. **George Homans** and **David Schneider** explained in **1955** the preference for the mother's brother's daughter by the warmth of feeling towards the uncle. **Gayle Rubin** asked in **1975** why it is always men who exchange women, and called for an account of this trade. Many marriages prescribed by the rule are also rare in practice. The theory survived all this as the theory of alliance. That one marries families and not persons had been known in India for some time."
+      ],
+      "src": "Claude Lévi-Strauss, The Elementary Structures of Kinship, 1949, and Structural Analysis in Linguistics and in Anthropology, 1945; Edmund Leach, The Structural Implications of Matrilateral Cross-Cousin Marriage, 1951; Louis Dumont, 1953 and 1957; Gayle Rubin, 1975"
+    },
+    {
+      "h": "The savage mind and the end of totemism",
+      "q": "\"Totemic species are chosen not because they are good to eat but because they are good to think.\" Discuss with reference to Lévi-Strauss.",
+      "paras": [
+        "**Two books in one year.** In **1962** Lévi-Strauss published **Totemism** and **The Savage Mind**. The first dissolves a problem, and the second puts something in its place. The French title of the second is a pun, for pensée means thought and also the flower pansy. The translators despaired. In **2021** a new translation called it Wild Thought. It does not mean the thought of savages. It means thought in its **untamed** state, in all of us, as distinct from thought that has been cultivated to yield a return.",
+        "**What totemism was.** Generations had wondered why a clan calls itself after the bear or the wild goose, refuses to eat it and regards it as an ancestor. **James Frazer** filled four volumes with examples. **Durkheim** saw in the totem the flag of the clan and the beginning of religion. **Malinowski** explained it by the stomach, since useful animals deserve respect. Only, many totems are of no use, and some are a plain nuisance. A theory of appetite does not do well with these.",
+        "**Good to think.** Lévi-Strauss looked at the **relation between the relations**. It is not that clan A resembles the bear and clan B the eagle. The **difference** between bear and eagle resembles the difference between the two clans. Nature offers a ready series of distinct **species**, and society uses it to think its own divisions. Species are chosen not because they are good to eat but because they are good to think. Totemism is thus no separate institution. It is one case of **classification**.",
+        "**Totem and caste.** From here he took a surprising step to India. Totemic groups differ by nature and are alike in culture, and therefore they exchange women. **Castes** treat themselves as if they were different by nature, and therefore they marry within, but they differ in occupation and exchange **goods and services**. The barber gives a shave, and the potter gives a pot, and nobody gives a daughter. One system can be turned into the other by a simple **transformation**. Indians were surprised to find themselves beside the eagle clan. But the comparison is meant seriously, and it insults neither.",
+        "**Science of the concrete.** The hunter knows hundreds of plants, far more than he can use. Knowledge comes before use. People classify because they want **order in the world**, and disorder troubles them like a stone in the shoe. This Lévi-Strauss calls the **science of the concrete**. It works with colours, smells and forms where modern science works with abstract quantities. To it we owe pottery, weaving, agriculture and the taming of animals. The laboratory came later, and it still eats what the older science has bred.",
+        "**Bricoleur and engineer.** His most charming image is the **bricoleur**, the handyman. He repairs things with what lies in his box, a piece of wire, half a hinge, the spring of an old clock. The **engineer** begins with a plan and orders the material. Mythical thought works like the handyman. It builds new structures out of the **remains of events**. In India one need not explain the image. It is called **jugaad**, and it has carried whole districts through the monsoon.",
+        "**Hot and cold food.** An Indian example of this science is the division of foods into **hot and cold**. It has nothing to do with the thermometer. Mango and egg are counted as hot, cucumber and curd as cold, and the lists differ from region to region. The pair orders the kitchen, the seasons, pregnancy and fever. A doctor who recommends a hot food to a feverish child will be politely ignored. If he knows the **classification**, he can recommend something else with the same value, and the child will eat it. Here structural analysis saves more than a footnote.",
+        "**Savage and civilised.** With this fell a frontier. **Lucien Lévy-Bruhl** had spoken of a prelogical mentality of the primitives. Lévi-Strauss held that the savage is as **logical** as we are. He asks the same questions of other material. Magic is not a bad beginning of science but a complete system beside it. The logic of a myth is as strict as that of science. The difference lies not in the quality of thought but in the **things** to which it is applied.",
+        "**Doubts.** **Clifford Geertz** wrote in **1967** under the title The Cerebral Savage that this hunter does nothing but think. He does not fear, hope or cheat. Totems are also prayed to, and a clan may feel for its animal something that cannot be drawn as a table. Others remarked that the differences which matter are chosen by the scholar. The bear may be opposed to the eagle, but also to the salmon. Whoever seeks pairs will find pairs, as anyone knows who has sorted socks.",
+        "**Its worth in India.** Among the **Santal**, **Munda** and **Oraon** clans bear the names of animals, plants and things, and marriage within the clan is forbidden. The names of tortoise, tiger or a grass do not describe a cult. They order **marriage**. The old question of what the Munda believe about the tortoise is less fruitful than the question of whom a tortoise may marry. The answer is known to every grandmother, and she needs no French for it."
+      ],
+      "src": "Claude Lévi-Strauss, Totemism, 1962, and The Savage Mind, 1962; Émile Durkheim, The Elementary Forms of the Religious Life, 1912; Clifford Geertz, The Cerebral Savage, 1967; UGC e-textbook on structuralism"
+    },
+    {
+      "h": "The grammar of myth",
+      "q": "Explain the structural analysis of myth by Lévi-Strauss with suitable examples. What are its limits?",
+      "paras": [
+        "**The puzzle.** In a myth everything can happen. Animals speak, women marry stars and heads roll after their owners. One should expect endless variety. But the myths of distant peoples **resemble** one another astonishingly. In his essay of **1955** Lévi-Strauss concluded that the freedom is only apparent. If even here, where the mind seems to play, it obeys **laws**, then it obeys laws everywhere. Myth is the proof by the most difficult case.",
+        "**Language and more.** Myth is told in words, yet its substance is not in the style or the sound. A poem is destroyed by a bad translation. A **myth** survives the worst one. Its meaning lies in the **story**, and the story consists of large units. He called them **mythemes**. A mytheme is not a word and not a person but a relation, such as a hero kills a monster. He wrote each on a card and laid the cards out on a table that soon was too small.",
+        "**Reading like a score.** A myth must be read like the score of an **orchestra**. From left to right runs the melody, which is the sequence of events. From top to bottom sounds the **harmony**, which consists of events that belong together although they are told at different places. Whoever only follows the plot hears the flute alone. The repetitions, which bore the European listener, are there to make the structure audible.",
+        "**Oedipus.** His example is **Oedipus**, whom everybody believes he knows. He arranges the events in **four columns**. In the first blood relations are **overrated**, for Oedipus marries his mother and Antigone buries her brother against the law. In the second they are **underrated**, for he kills his father and the brothers kill each other. In the third monsters born of the earth are slain. In the fourth stand names that hint at difficulty in walking, such as Swollen Foot. The third denies that man comes from the **earth**, and the fourth confirms it.",
+        "**What the myth does.** The Greeks believed that man was born from the earth, and they knew that he is born of two parents. Both cannot be true. The myth does not solve the **contradiction**. It places a second one beside it, that between too much and too little kinship, and shows that the two correspond. This soothes. Myth is a logical instrument that helps to live with a contradiction which cannot be removed. Political speeches have a similar function, but they are less well constructed.",
+        "**The mediator.** Mythical thought moves from an opposition towards its **mediation**. In many stories of North America the **trickster** is a **coyote** or a **raven**. Why just these? Life and death cannot be reconciled. So they are replaced by agriculture and hunting, and these by plant eaters and beasts of prey. Between them stand the **eaters of carrion**. They eat meat and do not kill. Hence the trickster is ambiguous, wise and foolish at once, like everyone who earns his bread between two parties.",
+        "**Raw and cooked.** The four volumes of **Mythologiques**, from **1964** to **1971**, follow hundreds of myths from the Bororo of Brazil to the north-west of America. The first is called The Raw and the Cooked. **Cooking** turns nature into culture. In the **culinary triangle** stand raw, cooked and rotten, and beside them roasting, boiling and smoking. What is **boiled** needs a pot, which is culture, and is served within the family. What is **roasted** touches the fire and is offered to guests. In many Indian houses too the guest gets the fried dish and the son the lentils.",
+        "**Charter or logic.** **Malinowski** had called the myth a **charter**. It tells why this clan owns the land and that magic belongs to those men. For Lévi-Strauss this is the use of the story and not its construction. A chair can be used to stand on, but this does not explain why it has four legs. He collected all **versions** and counted even Freud's interpretation of Oedipus among them. There is no original, and none is the false one. For a judge who must decide about the land this is a nightmare. For the student of thought it is a gift.",
+        "**Asdiwal.** In **1958** he examined the story of **Asdiwal**, told by the **Tsimshian** of the coast of Canada. The hero wanders between mountain and sea, hunger and plenty, and lives with the kin of his wives. This living is the opposite of what people there really did. So a myth need not mirror society, as the functionalists believed. It may **invert** it and try out a possibility that fails. It is a comfort to those who stay at home.",
+        "**Limits.** The analysis is brilliant, but can another scholar **repeat** it and reach the same columns? Often not. **Stanley Diamond** objected that life and death are not enemies for everyone and that the coyote also hunts. The narrator, the audience and the occasion hardly appear. Who tells the story, and against whom? Of the epics in India there are versions in which the defeated speaks. The structure may be the same, but the listeners know very well why this version is told in this village."
+      ],
+      "src": "Claude Lévi-Strauss, The Structural Study of Myth, 1955, The Story of Asdiwal, 1958, The Culinary Triangle, 1965, and Mythologiques, 1964 to 1971; Stanley Diamond on the trickster; UGC e-textbook on structuralism"
+    },
+    {
+      "h": "Edmund Leach in Burma and Ceylon",
+      "q": "Discuss Edmund Leach's Political Systems of Highland Burma as a criticism of the equilibrium model. What did Pul Eliya add to it?",
+      "paras": [
+        "**An engineer.** **Edmund Leach**, born in **1910**, took a degree in engineering at Cambridge and then worked for a trading firm in China. He decided never again to sit on an office stool. In London he came into the seminar of **Malinowski** and worked with **Raymond Firth**. All his life he drew societies as an engineer draws a bridge. He wished to know what it carries and where it will crack.",
+        "**Lost notes.** In **1939** he went to the **Kachin** hills of Burma and lived in the village of **Hpalang**. Then came the war. He served as an officer, led Kachin soldiers and marched through the whole region. His notes were **lost**, more than once. So he wrote his great book partly from memory and from archives. A colleague with complete notes would have described one village. Leach had none and had to describe the country.",
+        "**Three orders.** **Political Systems of Highland Burma** appeared in **1954**. In the valleys live the **Shan**, who grow wet rice and have princes. In the hills live the Kachin, and they know two ideals. **Gumlao** is egalitarian and has no hereditary chiefs. **Gumsa** has ranks, and the chief receives a thigh of every animal killed. Gumsa is a kind of **compromise** between gumlao and the Shan order. A chief who succeeds behaves more and more like a Shan prince. A chief who forgets his relatives gets a **revolt**.",
+        "**Who is a Kachin?** Before Leach a tribe was an island with its own language and customs. In the Kachin hills people speak several languages, **Jinghpaw**, Maru, Lisu and others, and their villages lie mixed. Kachin become Shan when they settle in the valley, grow wet rice and take over the religion of the Buddhists. So the boundary of **culture** and the boundary of **society** do not coincide. Differences of dress and speech are signs which people use to say who they are in relation to others. The census officer of today, who has one line for the name of the tribe, should have read this chapter.",
+        "**The swing.** So communities **oscillate** between the two ideals. Gumsa contains a contradiction. The chief is bound to his followers by **kinship**, and as the giver of wives he owes them consideration, but a prince has only subjects. Gumlao is unstable as well, since the relation of **mayu** and **dama** makes one lineage higher than another. What looks like two tribes is one system in motion, seen over about **150 years**. The photograph shows a man on one leg. The film shows that he is walking.",
+        "**Equilibrium as fiction.** Here lies the theoretical importance. Leach wrote that models of society are necessarily models of **equilibrium**, and that **real societies** can never be in equilibrium. The anthropologist must think as if everything were at rest, and must not forget the little words as if. Functionalism had forgotten them. **Change** is for Leach not a disturbance that comes with the missionary. It is the normal condition.",
+        "**Choice and power.** Structures do not move by themselves. People **choose**. The Kachin could appeal to the titles of a Shan prince and in the next moment to gumlao equality, when the tax was due. Leach assumed that men commonly use such choices to gain **power** or esteem. He thus put the calculating **individual** back into the structure, where Radcliffe-Brown had seen only persons with roles. His pupil **Fredrik Barth** went further on this road.",
+        "**Ritual as argument.** Myth and ritual are for him a **language**. Ritual says something about the **status** of those who take part. But it is a language of argument and not a chorus of harmony. In Hpalang every lineage told the same story of origin with a different eldest brother. None was the false version. Each was a claim. Whoever has heard two villages explain which of them founded the temple needs no translation from the Kachin.",
+        "**Pul Eliya.** In **1961** followed a study of a village in the dry zone of Ceylon, **Pul Eliya**. There life depends on the water of the **tank**. Leach measured the fields and followed each strip through decades. His result was heresy. The **kinship** system is not a thing in itself but a way of thinking about **rights in land**. The land stays where it is, and people adjust their relations to it. The pupils of Radcliffe-Brown, for whom descent was the skeleton of society, heard that the skeleton was made of mud and water.",
+        "**Objections.** The Kachin model has been criticised ever since. **Jonathan Friedman** explained the swing by economics, by debts of bride price and falling yields of the fields. **David Nugent** demanded in **1982** more attention to history and to influences from outside. The Kachin scholar **Maran La Raw** did not find the marriage circles of the gumlao as Leach had described them. Leach admitted himself that his equilibrium was a fiction. The book is still read, and in the hills between **Assam** and Burma people still argue about it. Few ethnographies are honoured by the disagreement of their heroes."
+      ],
+      "src": "Edmund Leach, Political Systems of Highland Burma, 1954, with the note of 1964, and Pul Eliya: A Village in Ceylon, 1961; Jonathan Friedman; Maran La Raw and Mandy Sadan in Social Dynamics in the Highlands of Southeast Asia, 2007; UGC e-textbook on structuralism"
+    },
+    {
+      "h": "Leach the structuralist: categories, taboo and communication",
+      "q": "Examine Edmund Leach's contribution to structuralism. In what respects did he differ from Lévi-Strauss?",
+      "paras": [
+        "**Against the butterflies.** In the title essay of **Rethinking Anthropology**, given as a lecture in **1959** and printed in **1961**, Leach attacked his teachers. Radcliffe-Brown's comparison, he said, is **butterfly collecting**. One sorts societies into matrilineal and patrilineal, as one sorts butterflies into blue and not blue. This proves nothing about butterflies. Instead one should look for **mathematical patterns**, for relations that remain when the thing is stretched. An engineer was speaking, and the collectors closed their boxes, offended.",
+        "**The ambassador.** He made Lévi-Strauss known to English readers. His small book of **1970** is still the best introduction, and it is not reverent. He remarked that the writings are difficult to understand in French and in English, and that some readers suspect a **confidence trick**. He did not share the suspicion, but he understood it. In many books one learns about the subject. In this one learns also how one admires a man without believing him.",
+        "**Categories.** The world is a **continuum**, and language cuts it into pieces. To keep the pieces apart we must suppress what lies between them. On this rests his theory of **taboo** of **1964**. What belongs to **two categories** at once, or to none, is taboo. Hence the strong feeling about hair, nails, blood and spittle, which belong to me and no longer belong to me. Hence gods who are half man and half animal. The gap between the boxes is not empty. It is full of holiness and disgust.",
+        "**Animals and insults.** In English one can insult a person with dog, pig or bitch, but not with polar bear. Leach compared two series. **Pets**, farm animals, **game** and wild beasts stand at growing distance from the house. So do **sister**, cousin, neighbour and stranger. Pets are not eaten, and sisters are not married. Game is eaten and hunted with rules, and with the neighbour one may flirt and make an alliance. The analogy does not fit everywhere. But the next time one is called a donkey one may at least think about the classification.",
+        "**Beside Mary Douglas.** Two years later **Mary Douglas** published **Purity and Danger**. For her dirt is **matter out of place**, and the animals forbidden in the Bible are those that do not fit into the classes of creation. She and Leach thus arrived at the same door by different roads, and like good neighbours they quarrelled about the way. Both explain why a border is guarded so strictly. In India the **threshold** of the house shows it every morning. It is washed, painted and crossed with care, for it belongs neither to the house nor to the street.",
+        "**Time and its noses.** In two short essays he treated **time**. We make time by cutting it with **festivals**. Each festival leads out of ordinary life, through a sacred time in which things stand on their head, and back again. So people put on a **uniform** at one point and a **false nose** at another. **Holi** shows all the phases in one morning, disorder, colour, reversal of rank, and in the afternoon white clothes and visits to the elders. Without such cuts life would be one long Wednesday.",
+        "**Hair.** In **Magical Hair** of **1958** he examined Hindu and Buddhist customs. Long hair, short hair, **matted** hair and the **shaven** head correspond to different states of sexuality, from freedom to celibacy. The psychoanalyst explains the private symbol, and the anthropologist the **public** one. It works because everybody reads it. **Gananath Obeyesekere** answered in **1981** in Medusa's Hair that the matted locks of ascetics in Sri Lanka are both at once, public and deeply personal. The ascetics themselves were not asked by the first author.",
+        "**The Bible.** Lévi-Strauss had not dared to analyse the stories of his own tradition. Leach did, with pleasure. In **Genesis as Myth** of **1962** he read the stories of Eden, Cain and the patriarchs as variations on one problem, whom may one **marry** and whom may one kill. A people that marries within itself must explain how brother and sister once became the parents of mankind. Theologians were not amused. He became later the president of the British Humanist Association.",
+        "**Culture and Communication.** In **1976** he wrote an introduction for students. He distinguishes the **signal**, which triggers a reaction, the **sign**, which belongs to the same context as its object, and the **symbol**, which joins different contexts. A sign works by **metonymy**, as a crown stands for the king, and a symbol by **metaphor**, as the serpent stands for evil. Ritual uses both. Here stands also his fine comparison. The **empiricist** studies the performances of a symphony and the **rationalist** the score. Leach sat between the two, with a good view of both.",
+        "**The difference.** Lévi-Strauss looked for the **human mind** in general. Leach looked for what these categories do in **one society**. The first needed few villages, the second could not do without them. He demanded that structure be tested against **field data**, and he kept interest, power and individuals in the picture. He called himself at heart still a **functionalist**. The French found him too English and the English too French. It is a good place for thinking, though draughty."
+      ],
+      "src": "Edmund Leach, Magical Hair, 1958, Rethinking Anthropology, 1961, Genesis as Myth, 1962, Anthropological Aspects of Language, 1964, Lévi-Strauss, 1970, Culture and Communication, 1976, and Social Anthropology, 1982; Gananath Obeyesekere, Medusa's Hair, 1981"
+    },
+    {
+      "h": "Criticism, heirs and India",
+      "q": "Critically evaluate structuralism in anthropology. How far has it been useful for the study of Indian society?",
+      "paras": [
+        "**Its achievements.** Structuralism took the so-called primitives **seriously** as thinkers. It ended the hunt for origins and the belief that every custom must be useful. It gave the study of **kinship** the theory of alliance, and the study of **myth** and ritual a method. It joined anthropology to linguistics, literature and philosophy. For a few years people in Paris discussed the marriage rules of Australia in cafés. This had not happened to the discipline before and has not happened since.",
+        "**Cannot be tested.** The first objection concerns **proof**. The oppositions are found by the scholar, and there is no rule that says when he is wrong. No experiment has shown that the brain works only in **pairs of opposites**. Many peoples count in threes, in colours that fade into one another, in more or less. **Leach** himself complained that Lévi-Strauss finds always what he is looking for. A key that opens every lock is useful to a burglar. To a scientist it should be suspicious.",
+        "**Where are the people?** The second objection concerns the **subject**. In the system nobody decides, lies or suffers. The philosopher **Paul Ricoeur** spoke of a Kantianism without a transcendental subject, and Lévi-Strauss accepted the description with pleasure. **Pierre Bourdieu** showed in Algeria that people do not execute rules. They play with them, and for the preferred marriage with the father's brother's daughter they have reasons of property and honour. He replaced the rule by **strategy** and **habitus**.",
+        "**History and power.** The third concerns **change**. Structure is a cut through time. Why one structure gives way to another, and who profits, is seldom asked. The Marxist **Maurice Godelier** tried to join structure with relations of production. Feminists such as **Gayle Rubin** asked who had made women into gifts. The structure of a feudal village may be of great beauty. The labourer sees it from below, where the symmetry is less striking.",
+        "**Poststructuralism.** In **1966** **Jacques Derrida** used Lévi-Strauss's own bricoleur to show that a structure has no firm centre and that one half of a pair is always valued more than the other. **Poststructuralism** made of the opposition a question of **power**. Man and woman, culture and nature, civilised and wild are not only pairs but ranks. In America **Clifford Geertz** and **Victor Turner** turned to the meaning of symbols for the actors, and **David Schneider** to kinship as culture. The children moved out, but they took the furniture with them.",
+        "**Louis Dumont in India.** In India structuralism bore its greatest and most disputed fruit. **Louis Dumont** rested in **Homo Hierarchicus** of **1966** the whole caste system on one opposition, that of the **pure** and the **impure**. Hierarchy is for him a relation in which the higher **encompasses** the lower, and status stands above power. The Brahman is thus higher than the king, though poorer. **McKim Marriott** and others criticised that he took the view of the books and of the Brahmans for that of the country. Nobody has asked the **Dalits** whether they feel encompassed.",
+        "**Leach on caste.** Leach edited in **1960** a volume on caste in South India, Ceylon and north-west Pakistan. Caste, he argued, rests on **interdependence**. Each group has a privileged task, and where castes **compete** as groups for the same thing, they act against the principles of caste. This helps to understand modern India. Caste associations that struggle for votes and quotas use the old name for a new thing. The name remains, and the structure has moved out.",
+        "**Myth and ritual.** **Veena Das** analysed in **Structure and Cognition** of **1977** the **Dharmaranya Purana** and the Grihya Sutras, and looked in them for the ideas behind caste and ritual. **Wendy Doniger** examined in **1973** the myths of **Shiva**, who is the great ascetic and the great lover. Shiva himself is the middle that holds both together, and the tension is told again and again. Here the method is at its best, for these texts themselves love oppositions. The old commentators would have understood the French professor sooner than his colleagues did.",
+        "**For the tribes.** The pairs of **village and forest**, of tame and wild, order rites, hunting and marriage in many communities of central India. To see this helps the officer who wants to move a **sacred grove** by two kilometres. For him it is a piece of land with trees. For the village it is one half of an opposition, and the other half is the village itself. But the structure does not tell him who owns the coal under the grove. For this one needs the other chapters as well.",
+        "**What remains of structuralism.** Structuralism is today hardly anybody's creed and almost everybody's **tool**. We ask what a thing is opposed to, what it means when the order is reversed, and which rule is followed without being named. We no longer believe that the answer lies in the brain alone. Lévi-Strauss looked through the customs of mankind as through a window and saw the mind. Leach pointed out that there were people standing in front of the window, and that they were waving."
+      ],
+      "src": "Clifford Geertz, 1967; Pierre Bourdieu, Outline of a Theory of Practice, 1972; Jacques Derrida, 1966; Gayle Rubin, 1975; Louis Dumont, Homo Hierarchicus, 1966; Edmund Leach, Aspects of Caste, 1960; Veena Das, Structure and Cognition, 1977; McKim Marriott; UGC e-textbooks on structuralism and on post-structuralism"
+    }
+  ],
+  "sections": [
+    {
+      "h": "Structure in two schools",
+      "paras": [],
+      "table": {
+        "head": [
+          "Point",
+          "Radcliffe-Brown",
+          "Lévi-Strauss"
+        ],
+        "rows": [
+          [
+            "Nature of structure",
+            "Observable social relations",
+            "Model built by the scholar"
+          ],
+          [
+            "Place",
+            "In society",
+            "In the unconscious mind"
+          ],
+          [
+            "Basis of kinship",
+            "Descent",
+            "Alliance and exchange"
+          ],
+          [
+            "Method",
+            "Induction, comparison",
+            "Deduction, transformation"
+          ],
+          [
+            "Model science",
+            "Natural science",
+            "Linguistics"
+          ],
+          [
+            "Aim",
+            "Laws of society",
+            "Laws of the human mind"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Lévi-Strauss and Leach",
+      "paras": [],
+      "table": {
+        "head": [
+          "Point",
+          "Lévi-Strauss",
+          "Leach"
+        ],
+        "rows": [
+          [
+            "Training",
+            "Philosophy and law",
+            "Engineering"
+          ],
+          [
+            "Field",
+            "Short stays in Brazil",
+            "Kachin hills, Ceylon"
+          ],
+          [
+            "Question",
+            "How does the human mind work?",
+            "What do categories do in one society?"
+          ],
+          [
+            "Key works",
+            "1949, 1958, 1962, Mythologiques",
+            "1954, 1961, 1976"
+          ],
+          [
+            "View of change",
+            "Cold and hot societies",
+            "Oscillation, moving equilibrium"
+          ],
+          [
+            "Individual",
+            "Hardly visible",
+            "Chooses and seeks power"
+          ],
+          [
+            "Basis",
+            "Rationalist",
+            "Between empiricist and rationalist"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Forms of marriage exchange",
+      "paras": [],
+      "table": {
+        "head": [
+          "Form",
+          "Rule",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Restricted exchange",
+            "A gives to B, B gives to A",
+            "Australian section systems"
+          ],
+          [
+            "Generalised exchange",
+            "A gives to B, B to C, C to A",
+            "Kachin"
+          ],
+          [
+            "Complex structure",
+            "Only prohibitions, free choice",
+            "Europe, most of North India"
+          ],
+          [
+            "Semi-complex structure",
+            "Very many prohibitions",
+            "Crow and Omaha"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Three orders in Highland Burma",
+      "paras": [],
+      "table": {
+        "head": [
+          "Order",
+          "Principle",
+          "Weak point"
+        ],
+        "rows": [
+          [
+            "Gumlao",
+            "Equality of lineages, no hereditary chiefs",
+            "Givers of wives rank above takers"
+          ],
+          [
+            "Gumsa",
+            "Ranks, chief with dues",
+            "Chief is kinsman and wants to be prince"
+          ],
+          [
+            "Shan",
+            "Prince and subjects, wet rice",
+            "Serves as ideal for ambitious chiefs"
+          ]
+        ]
+      }
+    }
+  ],
+  "traps": [
+    "Structure is a model for Lévi-Strauss and an observable network for Radcliffe-Brown.",
+    "Structural functionalism and structuralism are two different theories.",
+    "The Savage Mind speaks of untamed thought in all people and not of the thought of savages.",
+    "Generalised exchange rests on marriage with the mother's brother's daughter.",
+    "The atom of kinship includes the mother's brother.",
+    "Gumsa and gumlao are ideals within one system and not two tribes.",
+    "Leach criticised Lévi-Strauss on the Kachin and still made him known in Britain.",
+    "Good to think is a statement about totemism and not about food."
+  ],
+  "q": {
+    "text": "\"Lévi-Strauss looked for the mind behind customs, and Leach for the people behind the mind.\" Critically discuss.",
+    "marks": 20,
+    "frame": [
+      "Introduction: structure as relation and model.",
+      "Linguistics: Saussure, Jakobson, binary opposition.",
+      "Lévi-Strauss: kinship, totemism, myth.",
+      "Leach: Highland Burma, Pul Eliya, categories and taboo.",
+      "Differences: mind and society, model and field, change and power.",
+      "Criticism: proof, subject, history, gender.",
+      "India and conclusion: Dumont, Veena Das, a tool and no creed."
+    ]
+  },
+  "sources": [
+    {
+      "t": "UGC e-textbook: Structuralism, Lévi-Strauss and Edmund Leach",
+      "u": "https://ebooks.inflibnet.ac.in/antp10/chapter/structuralism-levi-strauss-and-edmund-leach/"
+    },
+    {
+      "t": "UGC e-textbook: Post-structuralism",
+      "u": "https://ebooks.inflibnet.ac.in/antp10/chapter/post-structuralism/"
+    },
+    {
+      "t": "University of Alabama: Structuralism",
+      "u": "https://anthropology.ua.edu/theory/structuralism/"
+    },
+    {
+      "t": "Claude Lévi-Strauss: chapter from Structural Anthropology, 1958",
+      "u": "https://www.marxists.org/reference/subject/philosophy/works/fr/levistra.htm"
+    },
+    {
+      "t": "Claude Lévi-Strauss: The Savage Mind, 1962",
+      "u": "https://archive.org/details/savagemindnature00clau"
+    },
+    {
+      "t": "Edmund Leach: Political Systems of Highland Burma, 1954",
+      "u": "https://archive.org/details/politicalsystems00leac"
+    },
+    {
+      "t": "Edmund Leach: Rethinking Anthropology, 1961",
+      "u": "https://archive.org/details/rethinkinganthro00leacrich"
+    },
+    {
+      "t": "Edmund Leach: Claude Lévi-Strauss, 1970",
+      "u": "https://archive.org/details/claudelvistrau00leac"
+    },
+    {
+      "t": "Reference entry on Claude Lévi-Strauss",
+      "u": "https://en.wikipedia.org/wiki/Claude_L%C3%A9vi-Strauss"
+    },
+    {
+      "t": "Reference entry on alliance theory",
+      "u": "https://en.wikipedia.org/wiki/Alliance_theory"
+    },
+    {
+      "t": "Reference entry on Edmund Leach",
+      "u": "https://en.wikipedia.org/wiki/Edmund_Leach"
+    },
+    {
+      "t": "Veena Das: Structure and Cognition, 1977",
+      "u": "https://mitpressbookstore.mit.edu/book/9780198077404"
+    }
+  ],
+  "updated": "2027-01-02",
+  "qa": [
+    {
+      "q": "Discuss the structuralism of Claude Lévi-Strauss and show how Edmund Leach modified it.",
+      "marks": 20,
+      "words": 400,
+      "paras": [
+        "**Structuralism** explains customs by the relations between their elements and looks behind them for **unconscious** rules of the human mind. **Claude Lévi-Strauss** took the method from linguistics, from **Saussure** the system of signs and from **Jakobson** the ordering of sounds by **binary oppositions**.",
+        "Structure is for him a **model** built after reality, and not the observable network of **Radcliffe-Brown**. He applied it in three fields. In **The Elementary Structures of Kinship** of 1949 marriage is **exchange**, and the incest taboo is a command to give. Restricted exchange joins two groups, generalised exchange many. In **Totemism** and **The Savage Mind** of 1962 species are good to think, and the thought of so-called primitives is as logical as ours. In **Mythologiques** myths consist of **mythemes** and mediate contradictions such as nature and culture.",
+        "**Edmund Leach** was the critic and ambassador of this theory in Britain. In **Political Systems of Highland Burma** of 1954 he showed the Kachin moving between **gumlao** and **gumsa**. Equilibrium exists only in the model. People choose between ideals in order to gain **power**. In **Pul Eliya** of 1961 kinship is a way of thinking about rights in land. From Lévi-Strauss he took the interest in **categories**. What lies between two categories becomes taboo, and ritual is a system of communication.",
+        "He differed in three points. He asked about one society and not about the mind in general. He demanded proof in **field data**, for example when he corrected the account of Kachin marriage in 1951. And he kept the individual and change in the picture. He called himself at heart still a functionalist.",
+        "Critics object that the oppositions cannot be tested, that the acting person disappears (**Bourdieu**), that women appear only as gifts (**Rubin**) and that history is neglected. In India **Dumont** based caste on the opposition of pure and impure, and **Veena Das** read ritual texts structurally. Both show the strength of the method and its closeness to the view of the texts.",
+        "**Lévi-Strauss gave anthropology a grammar. Leach reminded it that grammar is spoken by people who want something.**"
+      ],
+      "plus": [
+        {
+          "b": "Example",
+          "t": "Totem and caste: the one exchanges women, the other goods and services."
+        },
+        {
+          "b": "Thinker",
+          "t": "Leach, 1954: real societies can never be in equilibrium."
+        },
+        {
+          "b": "Critic",
+          "t": "Geertz, 1967: The Cerebral Savage."
+        },
+        {
+          "b": "India",
+          "t": "Dumont, 1966, on pure and impure; Veena Das, 1977."
+        },
+        {
+          "b": "Diagram",
+          "t": "Draw A, B and C in a circle for generalised exchange."
+        }
+      ]
+    },
+    {
+      "q": "Critically examine Lévi-Strauss's structural analysis of myth.",
+      "marks": 15,
+      "words": 250,
+      "paras": [
+        "**Claude Lévi-Strauss** asked in 1955 why the myths of distant peoples are so alike although anything can happen in them. His answer is that the **human mind** obeys laws even when it seems to play.",
+        "A myth consists of large units, the **mythemes**, which are relations and not single words. It must be read like an **orchestral score**, along the story and across it at the same time. In the myth of **Oedipus** four columns appear, overrated and underrated kinship, and denial and affirmation of man's origin from the earth. The myth does not solve the contradiction but makes it bearable.",
+        "Mythical thought moves from opposition to **mediation**. The **trickster** of North America is a coyote or raven, since eaters of carrion stand between plant eaters and beasts of prey. In **The Raw and the Cooked** the kitchen mediates between nature and culture. The story of **Asdiwal** shows that a myth may also **invert** social reality.",
+        "The method has freed myth from the search for origins and from the simple charter of **Malinowski**. But the columns depend on the analyst, and another reaches other results. **Diamond** doubted that life and death are opposites for everyone. Narrator, audience and power are missing.",
+        "In India **Wendy Doniger** showed how the myths of Shiva, ascetic and lover, mediate a contradiction.",
+        "**The method hears the harmony very well. It sometimes forgets that somebody is singing.**"
+      ],
+      "plus": [
+        {
+          "b": "Key word",
+          "t": "Mytheme, opposition, mediation, transformation."
+        },
+        {
+          "b": "Comparison",
+          "t": "Malinowski: charter. Lévi-Strauss: logic."
+        },
+        {
+          "b": "India",
+          "t": "Veena Das, 1977, on the Dharmaranya Purana."
+        }
+      ]
+    },
+    {
+      "q": "Write a short note on Leach's concept of gumsa and gumlao.",
+      "marks": 10,
+      "words": 150,
+      "paras": [
+        "**Edmund Leach** described in **Political Systems of Highland Burma** of 1954 two ideals of the **Kachin**.",
+        "**Gumlao** is egalitarian. Lineages are equal, and there are no hereditary chiefs. **Gumsa** knows ranks, and the chief receives dues. It is a compromise between gumlao and the princely order of the **Shan** in the valleys.",
+        "Communities **oscillate** between the two. A gumsa chief who behaves like a Shan prince offends his kinsmen and provokes revolt. In gumlao the rank of **mayu**, the givers of wives, above **dama**, the takers, brings back inequality.",
+        "Leach used this against functionalism. **Equilibrium** exists in the model and not in reality, and individuals choose between ideals to gain power.",
+        "**Friedman** stressed economic causes, and Kachin scholars corrected details.",
+        "**Two flags do not make two tribes. They show a society that has not finished arguing with itself.**"
+      ],
+      "plus": [
+        {
+          "b": "Diagram",
+          "t": "Arrow from gumlao over gumsa to Shan and back."
+        },
+        {
+          "b": "Parallel",
+          "t": "Surajit Sinha on tribe and State in central India."
+        }
+      ]
+    }
+  ]
+}

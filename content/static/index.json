@@ -4233,5 +4233,28 @@
    "Functionalism and India"
   ],
   "qa": 3
+ },
+ {
+  "id": "anth-structuralism",
+  "opt": "anthropology",
+  "topic": "an1l35",
+  "topics": [
+   "an1l35"
+  ],
+  "gs": "Paper I",
+  "subject": "Anthropological theories",
+  "title": "Structuralism: Lévi-Strauss and Edmund Leach",
+  "summary": "The theory that looked for the order behind customs in the human mind. The model of linguistics, models and social structure, kinship as exchange, totemism and the savage mind, the grammar of myth, Edmund Leach in Highland Burma and Ceylon, his work on categories and taboo, and the criticism of structuralism with its use in India.",
+  "concepts": [
+   "Under the surface: the idea and its teachers",
+   "Models, structures and history",
+   "Kinship as exchange",
+   "The savage mind and the end of totemism",
+   "The grammar of myth",
+   "Edmund Leach in Burma and Ceylon",
+   "Leach the structuralist: categories, taboo and communication",
+   "Criticism, heirs and India"
+  ],
+  "qa": 3
  }
 ]

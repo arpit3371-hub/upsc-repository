@@ -2547,7 +2547,7 @@
       "b20",
       "b21"
     ],
-    "gist": "Under India's presidency the African Union became a permanent member, which strengthened India's claim to speak for the Global South.",
+    "gist": "Under India's presidency the African Union became a permanent member, which strengthened India's claim to speak for the Global South. At the Miami summit of December 2026 it took part, while South Africa was not invited.",
     "use": "Multilateral reform, Africa policy.",
     "line": "India used its chair to add a seat for others.",
     "src": "G20 New Delhi Leaders' Declaration",
@@ -2555,7 +2555,7 @@
       "t": "All India Radio News",
       "u": "https://newsonair.gov.in/african-union-inducted-as-permanent-member-of-g20-on-indian-proposal"
     },
-    "checked": "2026-12-23",
+    "checked": "2027-01-02",
     "gs": [
       "GS2"
     ]
@@ -2564,20 +2564,20 @@
     "id": "diaspora",
     "type": "report",
     "title": "Remittances and the Indian diaspora",
-    "meta": "Record $135.46 billion in 2024-25",
+    "meta": "Record net transfers of $144.8 billion in 2025-26",
     "topics": [
       "b20",
       "c01"
     ],
-    "gist": "The largest such inflow in the world. The foreign ministry counts about 3.7 crore people of Indian origin and citizens abroad. Later-year figures vary with the measure used.",
+    "gist": "Private transfers from abroad reached a net $144.8 billion in 2025-26, after $124.6 billion a year earlier. The figure is provisional. The foreign ministry counts about 3.7 crore people of Indian origin and citizens abroad. Other measures give other numbers.",
     "use": "Diaspora policy, balance of payments, migration.",
     "line": "The diaspora sends home money, skills and influence.",
     "src": "RBI; Ministry of External Affairs",
     "link": {
-      "t": "All India Radio News",
-      "u": "https://www.newsonair.gov.in/remittances-by-indians-working-abroad-scale-record-high-of-135-billion-in-fy25/"
+      "t": "The Tribune on a reply in the Lok Sabha",
+      "u": "https://www.tribuneindia.com/news/business/indias-net-private-transfers-rise-to-record-usd-144-8-billion-in-fy25-26-centre-says-no-war-wise-remittance-data-maintained/"
     },
-    "checked": "2026-12-23",
+    "checked": "2027-01-02",
     "gs": [
       "GS2",
       "GS3"
@@ -2624,7 +2624,7 @@
       "t": "World Economic Forum on MC14",
       "u": "https://weforum.org/stories/2026/04/mc14-yaounde-wto-trade"
     },
-    "checked": "2026-12-23",
+    "checked": "2027-01-02",
     "gs": [
       "GS2"
     ]
@@ -2684,7 +2684,7 @@
       "c02",
       "c12"
     ],
-    "gist": "An open system that lets any bank or app send money instantly. Indian travellers can use it in at least nine countries, including the UAE, France and Singapore.",
+    "gist": "An open system that lets any bank or app send money instantly. Indian travellers can use it in at least nine countries, including the UAE, France, Singapore and, since 2026, Cambodia.",
     "use": "Digital public infrastructure, fintech, soft power.",
     "line": "UPI made the payment system a public road on which private vehicles run.",
     "src": "National Payments Corporation of India",
@@ -2692,7 +2692,7 @@
       "t": "Business Today, July 2026",
       "u": "https://www.businesstoday.in/amp/india/story/upi-goes-global-indians-can-now-pay-seamlessly-in-9-countries-see-the-full-list-here-544216-2026-07-21"
     },
-    "checked": "2026-12-23",
+    "checked": "2027-01-02",
     "gs": [
       "GS3"
     ]
@@ -2737,7 +2737,7 @@
       "t": "Down To Earth",
       "u": "https://www.downtoearth.org.in/environment/reduce-food-security-benefits-from-67-to-40-population-says-panel-on-restructuring-fci--48344"
     },
-    "checked": "2026-12-23",
+    "checked": "2027-01-02",
     "gs": [
       "GS3"
     ]
@@ -2751,7 +2751,7 @@
       "c04",
       "a14"
     ],
-    "gist": "Nearly 90% of treated waste water is reused, mainly on farms, where it supplies about half of all irrigation. Drip irrigation cuts the use of fresh water.",
+    "gist": "Between about 82% and 90% of treated waste water is reused, depending on the source and year, and most of it goes to farms. Drip irrigation cuts the use of fresh water.",
     "use": "Irrigation efficiency, water reuse.",
     "line": "Israel measures farming by the drop as well as by the acre.",
     "src": "US EPA; OECD",
@@ -2759,7 +2759,7 @@
       "t": "US Environmental Protection Agency",
       "u": "https://www.epa.gov/system/files/documents/2023-03/From%20Water%20Stressed%20to%20Water%20Secure%20-%20Lessons%20from%20Israel's%20Water%20Reuse%20Approach.pdf"
     },
-    "checked": "2026-12-23",
+    "checked": "2027-01-02",
     "gs": [
       "GS1",
       "GS3"
@@ -6246,6 +6246,117 @@
     "link": {
       "t": "Interstate River Water Disputes Act, 1956",
       "u": "https://en.wikipedia.org/wiki/Interstate_River_Water_Disputes_Act,_1956"
+    },
+    "checked": "2027-01-02",
+    "gs": [
+      "GS2"
+    ]
+  },
+  {
+    "id": "fss-act-2006",
+    "type": "law",
+    "title": "Food Safety and Standards Act",
+    "meta": "Act 34 of 2006",
+    "topics": [
+      "c06",
+      "b13"
+    ],
+    "gist": "The Act joined eight older laws and orders on food in one law, among them the act against adulteration of 1954. One authority sets standards based on science, while the States carry out most of the control. Since October 2026 some minor violations lead to administrative penalties instead of criminal cases.",
+    "use": "Food processing, public health, ease of doing business, regulation.",
+    "line": "One plate should not need eight rule books.",
+    "src": "Food Safety and Standards Act, 2006, Section 97 and Second Schedule",
+    "link": {
+      "t": "PRS, text of the Act",
+      "u": "https://prsindia.org/files/bills_acts/acts_parliament/2006/the-food-safety-and-standards-act-2006.pdf"
+    },
+    "checked": "2027-01-02",
+    "gs": [
+      "GS2",
+      "GS3"
+    ]
+  },
+  {
+    "id": "uk-pfi",
+    "type": "foreign",
+    "title": "The end of the Private Finance Initiative",
+    "meta": "United Kingdom, ended in October 2018",
+    "topics": [
+      "c10",
+      "c09"
+    ],
+    "gist": "Private firms built schools and hospitals, and the State paid for decades. The audit office counted more than 700 projects and could not find proof that the model gave good value. In 2018 the government stopped new contracts but honoured the old ones.",
+    "use": "Public private partnership, infrastructure finance, hidden public debt.",
+    "line": "A bill that is paid later is still a bill.",
+    "src": "Budget of October 2018 and report of the National Audit Office, January 2018",
+    "link": {
+      "t": "House of Commons Library, Goodbye PFI",
+      "u": "https://commonslibrary.parliament.uk/goodbye-pfi/"
+    },
+    "checked": "2027-01-02",
+    "gs": [
+      "GS3"
+    ]
+  },
+  {
+    "id": "sen-famines-1981",
+    "type": "study",
+    "title": "Poverty and Famines",
+    "meta": "Amartya Sen, 1981",
+    "topics": [
+      "a09",
+      "c05"
+    ],
+    "gist": "People starve when they lose the means to obtain food, and not only when there is too little food in the country. Sen showed this for the Bengal famine of 1943, when prices rose faster than the wages of labourers. Critics dispute some of his figures.",
+    "use": "Hunger, food security, poverty, work guarantee, price rise.",
+    "line": "A full granary does not feed an empty purse.",
+    "src": "Poverty and Famines: An Essay on Entitlement and Deprivation",
+    "link": {
+      "t": "The New York Review of Books on the work",
+      "u": "https://www.nybooks.com/articles/1982/07/15/why-people-go-hungry/"
+    },
+    "checked": "2027-01-02",
+    "gs": [
+      "GS1",
+      "GS3"
+    ]
+  },
+  {
+    "id": "ritzer-mcdonald",
+    "type": "thinker",
+    "title": "McDonaldization of society",
+    "meta": "George Ritzer, 1993",
+    "topics": [
+      "a11"
+    ],
+    "gist": "Ritzer saw the principles of the fast food restaurant spread through the whole of society. They are efficiency, calculability, predictability and control. He built on Max Weber and warned that rational systems can become unreasonable for the people in them.",
+    "use": "Globalisation, culture, uniform cities, work on digital platforms.",
+    "line": "When everything tastes the same, somebody has lost a recipe.",
+    "src": "The McDonaldization of Society, 1993",
+    "link": {
+      "t": "University of Missouri, St. Louis, summary of the book",
+      "u": "https://umsl.edu/%7ekeelr/010/mcdonsoc.html"
+    },
+    "checked": "2027-01-02",
+    "gs": [
+      "GS1"
+    ]
+  },
+  {
+    "id": "rte-sups-2012",
+    "type": "case",
+    "title": "Society for Unaided Private Schools v. Union of India",
+    "meta": "Supreme Court, 3 judges, 12 April 2012",
+    "topics": [
+      "b14",
+      "b12"
+    ],
+    "gist": "The Court upheld the duty of private schools to give 25% of the places in the first class to children from weaker sections. The majority saw this as a reasonable limit on the freedom of occupation. Unaided minority schools are exempt. Justice Radhakrishnan dissented. In 2014 a larger bench confirmed the law.",
+    "use": "Right to education, private schools, inclusion, minority rights.",
+    "line": "A classroom is the first place in which a republic can sit together.",
+    "src": "Society for Unaided Private Schools of Rajasthan v. Union of India, on Section 12(1)(c) of the Act of 2009",
+    "link": {
+      "t": "PRS on the judgment",
+      "u": "https://prsindia.org/theprsblog/supreme-court-upholds-25-reservation-in-private-schools"
     },
     "checked": "2027-01-02",
     "gs": [

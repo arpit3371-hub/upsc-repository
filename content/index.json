@@ -12,6 +12,7 @@
   }
  ],
  "days": [
+  "2027-01-02",
   "2027-01-01",
   "2026-12-31",
   "2026-12-30",
@@ -24,6 +25,16 @@
   "2026-12-23"
  ],
  "log": [
+  {
+   "date": "2027-01-02",
+   "text": "Twelve topics for 2 January 2027, among them the Maldives, China in 2027, avalanche warnings, the year of artificial intelligence, Nagas and Kukis, the neutrino laboratory and the Delimitation Commission.",
+   "ref": "i-maldives-redline"
+  },
+  {
+   "date": "2027-01-02",
+   "text": "Three new value additions: the judgment on adoptive mothers, the J.C. Pant Committee and the law on inter-State river disputes.",
+   "ref": "b-nanduri-2026"
+  },
   {
    "date": "2027-01-02",
    "text": "Anthropology Paper I, topic 6 (d): structuralism in eight chapters, with Lévi-Strauss on kinship, totemism and myth, Edmund Leach on Highland Burma and taboo, the criticism, and the use in India.",
@@ -163,16 +174,6 @@
    "date": "2026-12-29",
    "text": "Public Administration Paper II, Unit 13: law and order administration in seven chapters, from the colonial police to the reforms of today, with three model answers.",
    "ref": "s-pa-law-order"
-  },
-  {
-   "date": "2026-12-29",
-   "text": "Public Administration Paper II, Unit 12: urban local government, the 74th Amendment, the global-local debate, new localism and city management, with three model answers.",
-   "ref": "s-pa-urban-local-government"
-  },
-  {
-   "date": "2026-12-29",
-   "text": "Further model answers on emergency powers and on the removal of judges.",
-   "ref": "s-polity-emergency"
   }
  ],
  "months": [

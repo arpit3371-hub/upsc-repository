@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "groups": [
     {
       "id": "economy",
@@ -1495,6 +1495,16 @@
           "s": {
             "t": "European Commission on MC14",
             "u": "https://policy.trade.ec.europa.eu/news/outcome-14th-wto-ministerial-conference-2026-03-30_en"
+          }
+        },
+        {
+          "l": "Indians who joined the Russian forces",
+          "v": "325",
+          "d": "22 December 2026",
+          "n": "Of these, 140 had returned and 63 had died.",
+          "s": {
+            "t": "ETV Bharat on the Foreign Ministry",
+            "u": "https://www.etvbharat.com/en/bharat/several-indians-recruited-into-russian-army-dead-and-many-still-with-their-forces-says-mea-during-briefing-enn26122206996"
           }
         }
       ]

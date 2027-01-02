@@ -4778,6 +4778,31 @@
     "Article 217 deals with the appointment of High Court judges by the President.",
     "Article 222 permits the transfer of a judge from one High Court to another."
    ]
+  },
+  {
+   "id": "htt40-ankur",
+   "date": "2026-12-22",
+   "subject": "Defence",
+   "gs": [
+    "GS3"
+   ],
+   "title": "An Indian trainer for the first flight hours",
+   "text": "The Air Force took the HTT-40 trainer Ankur into service at Tambaram near Chennai. Hindustan Aeronautics designed and built it, while the engine comes from abroad. The contract covers 70 aircraft. First the flying instructors will learn the machine, and cadets are to follow from 2028.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "ANI on the induction",
+     "u": "https://www.aninews.in/news/national/general-news/indian-air-force-inducts-indigenous-htt-40-ankur-basic-trainer-aircraft-at-air-force-station-tambaram20261222202026/"
+    },
+    {
+     "t": "The Hindu, 2 January 2027",
+     "u": ""
+    }
+   ],
+   "pre": [
+    "A turboprop engine drives a propeller with a gas turbine.",
+    "The Pilatus PC-7 from Switzerland has served as basic trainer since 2013."
+   ]
   }
  ]
 }

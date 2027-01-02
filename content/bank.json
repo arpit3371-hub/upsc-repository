@@ -6184,5 +6184,72 @@
     "gs": [
       "GS2"
     ]
+  },
+  {
+    "id": "nanduri-2026",
+    "type": "case",
+    "title": "Hamsaanandini Nanduri v. Union of India",
+    "meta": "Supreme Court, 2 judges, 17 March 2026",
+    "topics": [
+      "a07",
+      "b12"
+    ],
+    "gist": "The law gave maternity benefit to adoptive mothers only if the child was younger than three months. The Court struck down this limit under Articles 14 and 21. Every adoptive mother now has 12 weeks from the day the child is handed over. The Court also urged the Union to recognise paternity leave as a social security benefit.",
+    "use": "Adoption, maternity and paternity leave, equality, rights of the child, care work.",
+    "line": "Motherhood begins with care and not with a date on a birth certificate.",
+    "src": "Writ Petition (Civil) 960 of 2021, on Section 60(4) of the Code on Social Security, 2020",
+    "link": {
+      "t": "Supreme Court of India: judgment of 17 March 2026",
+      "u": "https://api.sci.gov.in/supremecourt/2021/18032/18032_2021_7_1502_69584_Judgement_17-Mar-2026.pdf"
+    },
+    "checked": "2027-01-02",
+    "gs": [
+      "GS1",
+      "GS2"
+    ]
+  },
+  {
+    "id": "pant-2001",
+    "type": "committee",
+    "title": "J.C. Pant Committee",
+    "meta": "High Powered Committee on Disaster Management, 1999 to 2001. Chair: J.C. Pant",
+    "topics": [
+      "a15",
+      "c15"
+    ],
+    "gist": "The committee wanted India to move from relief after the event to early warning, mitigation and preparedness before it. It asked for a national response plan, a separate institution and a law. The subject passed to the Home Ministry in 2002, and the Disaster Management Act followed in 2005.",
+    "use": "Disaster management, early warning, institutions, avalanches, cyclones.",
+    "line": "Relief counts the dead. Preparedness counts the living.",
+    "src": "Report of October 2001",
+    "link": {
+      "t": "INFLIBNET on the institutions of disaster management",
+      "u": "https://ebooks.inflibnet.ac.in/geop15/chapter/policy-planning-issues-and-institutional-framework-in-disaster-management/"
+    },
+    "checked": "2027-01-02",
+    "gs": [
+      "GS1",
+      "GS3"
+    ]
+  },
+  {
+    "id": "isrwd-1956",
+    "type": "law",
+    "title": "Inter-State River Water Disputes Act",
+    "meta": "Act 33 of 1956, amended in 2002, based on Article 262",
+    "topics": [
+      "b02"
+    ],
+    "gist": "A State that feels harmed by the use of a shared river can ask the Union for a tribunal. The Union should first try negotiation. The published decision of the tribunal has the same force as a decree of the Supreme Court. The Act keeps the original dispute away from other courts.",
+    "use": "Water disputes, cooperative federalism, tribunals, Mahanadi, Cauvery.",
+    "line": "The Act knows a judge for every river, but no clock for the judge.",
+    "src": "Inter-State River Water Disputes Act, 1956, Sections 4, 6 and 11",
+    "link": {
+      "t": "Interstate River Water Disputes Act, 1956",
+      "u": "https://en.wikipedia.org/wiki/Interstate_River_Water_Disputes_Act,_1956"
+    },
+    "checked": "2027-01-02",
+    "gs": [
+      "GS2"
+    ]
   }
 ]

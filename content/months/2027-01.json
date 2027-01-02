@@ -2,6 +2,219 @@
  "month": "2027-01",
  "news": [
   {
+   "id": "tripura-ucc-panel",
+   "date": "2027-01-01",
+   "subject": "Polity",
+   "gs": [
+    "GS2"
+   ],
+   "title": "Tripura studies a uniform civil code, Assam names the year",
+   "text": "Tripura set up a committee of seven members under Justice Ranjana Prakash Desai, a retired judge of the Supreme Court. It will examine whether and how a uniform civil code can be introduced, and it will hear the public. On the same day the Chief Minister of Assam said that the code of his State would be implemented in 2027. Assam leaves out the Scheduled Tribes.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "IANS on the committee in Tripura",
+     "u": "https://ianslive.in/former-sc-judge-ranjana-prakash-desai-to-head-panel-on-ucc-implementation-in-tripura--20270101203401"
+    },
+    {
+     "t": "The Hindu, 2 January 2027",
+     "u": ""
+    }
+   ],
+   "pre": [
+    "Article 44 is a Directive Principle and cannot be enforced in court.",
+    "The Sixth Schedule covers tribal areas in Assam, Meghalaya, Tripura and Mizoram."
+   ]
+  },
+  {
+   "id": "motor-insurance-draft",
+   "date": "2027-01-01",
+   "subject": "Governance",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "title": "Careful drivers may pay a little less",
+   "text": "The Road Transport Ministry has published draft rules on third-party insurance. A vehicle without a traffic violation in the last year would receive 1% off the basic premium, and 2% after two clean years. Vehicles with violations would pay 1 or 2% more. The public has 30 days to comment.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "Deccan Herald on the draft",
+     "u": "https://www.deccanherald.com/india/drive-safe-pay-less-centre-links-third-party-motor-premiums-to-traffic-record-offers-up-to-2-discount-4274616"
+    },
+    {
+     "t": "The Hindu, 2 January 2027",
+     "u": ""
+    }
+   ],
+   "pre": [
+    "Third-party insurance is compulsory under the Motor Vehicles Act, 1988.",
+    "The regulator of the sector is the Insurance Regulatory and Development Authority of India."
+   ]
+  },
+  {
+   "id": "uk-ceta-second",
+   "date": "2027-01-01",
+   "subject": "Economy",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "title": "Second step of the trade agreement with Britain",
+   "text": "India lowered its duties on British goods for the second time since the agreement came into force on 15 July 2026. The change touches more than 11,000 tariff lines, among them whisky, beer and gin. The quota for British cars also grows. Importers need a proof of origin.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "Business Standard on the notification",
+     "u": "https://www.business-standard.com/economy/news/india-cuts-duties-on-uk-liquor-revises-car-import-rates-from-january-1-126123100426_1.html"
+    },
+    {
+     "t": "Millennium Post on the rates",
+     "u": "https://www.millenniumpost.in/business/india-notifies-2nd-phase-of-uk-trade-pact-concessions-from-january-1-689095"
+    }
+   ],
+   "pre": [
+    "A tariff quota allows a fixed amount at a lower duty.",
+    "Rules of origin prevent goods of third countries from using the agreement."
+   ]
+  },
+  {
+   "id": "us-copper-tariff",
+   "date": "2027-01-01",
+   "subject": "Economy",
+   "gs": [
+    "GS3"
+   ],
+   "title": "America taxes refined copper",
+   "text": "Since 1 January 2027 the United States takes a duty of 15% on refined copper. It is to rise to 30% in 2028. The proclamation rests on national security. Experts expect little direct harm for India, which exports little refined copper to America, but world prices may become higher and more unstable.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "White House on the proclamation",
+     "u": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
+    },
+    {
+     "t": "The Indian Express, 1 January 2027",
+     "u": ""
+    }
+   ],
+   "pre": [
+    "Section 232 of the Trade Expansion Act of 1962 allows duties for reasons of national security.",
+    "Chile is the largest producer of copper. Malanjkhand in Madhya Pradesh has the largest open copper mine in India."
+   ]
+  },
+  {
+   "id": "hormuz-seafarers",
+   "date": "2027-01-01",
+   "subject": "International relations",
+   "gs": [
+    "GS2",
+    "GS3"
+   ],
+   "title": "Indian sailors in danger near Hormuz",
+   "text": "A tanker under the flag of Liberia with 13 Indian sailors was hit by a projectile on 31 December 2026. Two Indians are missing. Some days earlier an Indian sailor died in a drone attack on another ship. The International Maritime Organization has counted more than 187 incidents since March 2026.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "The Hindu, 2 January 2027",
+     "u": ""
+    }
+   ],
+   "pre": [
+    "The Strait of Hormuz connects the Persian Gulf with the Gulf of Oman.",
+    "The International Maritime Organization is a specialised agency of the United Nations with its seat in London."
+   ]
+  },
+  {
+   "id": "certin-attached",
+   "date": "2027-01-02",
+   "subject": "Internal security",
+   "gs": [
+    "GS3"
+   ],
+   "title": "More hands for the cyber emergency team",
+   "text": "The Indian Computer Emergency Response Team is to grow to about three times its present size of some 150 employees, The Hindu reports. In 2026 it became an attached office of its Ministry, which gives it more independence. The reason is a rise in attacks by programs that act on their own.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "The Hindu, 2 January 2027",
+     "u": ""
+    }
+   ],
+   "pre": [
+    "CERT-In is the national agency for cyber incidents under Section 70B of the Information Technology Act, 2000.",
+    "Incidents must be reported to it within six hours under the directions of 2022."
+   ]
+  },
+  {
+   "id": "women-cyber-law",
+   "date": "2026-12-29",
+   "subject": "Governance",
+   "gs": [
+    "GS1",
+    "GS2"
+   ],
+   "title": "House panel asks for one law on the online safety of women",
+   "text": "The Committee on Empowerment of Women wants the government to examine a new law against cyber crime that harms women. Today the rules are scattered over the Information Technology Act, the penal code, the POCSO Act and the law against indecent representation. The panel asks for a proper answer within three months.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "The Hindu, 2 January 2027",
+     "u": ""
+    }
+   ],
+   "pre": [
+    "The Committee on Empowerment of Women has 30 members, 20 from the Lok Sabha and 10 from the Rajya Sabha.",
+    "An Action Taken Report shows how the government has dealt with earlier recommendations."
+   ]
+  },
+  {
+   "id": "e-samanvay",
+   "date": "2027-01-01",
+   "subject": "Governance",
+   "gs": [
+    "GS2"
+   ],
+   "title": "A dashboard for promises between Centre and States",
+   "text": "The Home Minister opened the portal e-Samanvay on 1 January 2027. It follows what States do with the directions of review meetings and with their own action plans. A second dashboard for 38 schemes in the Union Territories is planned for the middle of January.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "The Hindu, 2 January 2027",
+     "u": ""
+    }
+   ],
+   "pre": [
+    "The Zonal Councils were created by the States Reorganisation Act, 1956, and the Home Minister is their chair.",
+    "The Inter-State Council rests on Article 263."
+   ]
+  },
+  {
+   "id": "xposat-third-call",
+   "date": "2027-01-01",
+   "subject": "Science and technology",
+   "gs": [
+    "GS3"
+   ],
+   "title": "XPoSat opens its eye for a third round of proposals",
+   "text": "Three years after the launch the space agency invites scientists to propose targets for its X-ray satellite. XPoSat circles the Earth at a height of about 650 km. It measures how the waves of X-rays from neutron stars and black holes are aligned. The older data are open to everyone.",
+   "from": "Official or news source",
+   "src": [
+    {
+     "t": "The Hindu, 2 January 2027",
+     "u": ""
+    },
+    {
+     "t": "ISRO on the mission",
+     "u": "https://www.isro.gov.in/XPoSat.html"
+    }
+   ],
+   "pre": [
+    "XPoSat was launched on 1 January 2024 with a PSLV.",
+    "Its instruments are called POLIX and XSPECT."
+   ]
+  },
+  {
    "id": "gurez-avalanche",
    "date": "2027-01-01",
    "subject": "Disaster management",
